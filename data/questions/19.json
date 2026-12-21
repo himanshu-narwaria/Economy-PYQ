@@ -1,0 +1,1061 @@
+[
+ {
+  "id": "n19-1",
+  "point": "19.1",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Pradhan Mantri Jan Dhan Yojana, consider the following statements:\n\n1. Since 2018, its aim has been to give an account to every adult without one, and not just to every household.\n\n2. An account holder can use the overdraft facility from the day the account is opened.\n\n3. The account holder has to pay the premium for the accident insurance that comes with the RuPay debit card.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The scheme gives a basic savings account with no minimum balance, and joins other services to it: a debit card, insurance and a small overdraft.\n\n- **Statement 1: correct.** In that year the scheme was extended, and its focus moved from \"every household\" to \"every unbanked adult\".\n- **Statement 2: not correct.** It is given after six months of satisfactory operation of the account. One account holder in a household can get it, up to ₹10,000.\n- **Statement 3: not correct.** The National Payments Corporation of India (NPCI) pays it. The cover is ₹2 lakh for accounts opened after August 2018, and ₹1 lakh for older ones.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Pradhan Mantri Jan Dhan Yojana, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Since 2018, its aim has been to give an account to every adult without one, and not just to every household.",
+     "truth": true,
+     "why": "In that year the scheme was extended, and its focus moved from \"every household\" to \"every unbanked adult\"."
+    },
+    {
+     "label": "2",
+     "text": "An account holder can use the overdraft facility from the day the account is opened.",
+     "truth": false,
+     "why": "It is given after six months of satisfactory operation of the account. One account holder in a household can get it, up to ₹10,000."
+    },
+    {
+     "label": "3",
+     "text": "The account holder has to pay the premium for the accident insurance that comes with the RuPay debit card.",
+     "truth": false,
+     "why": "The National Payments Corporation of India (NPCI) pays it. The cover is ₹2 lakh for accounts opened after August 2018, and ₹1 lakh for older ones."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Since 2018 the focus has been on every unbanked adult; the overdraft of up to ₹10,000 is for one account holder per household after six months of satisfactory operation; the NPCI pays the premium; the cover is ₹1 lakh, or ₹2 lakh for accounts opened after August 2018.",
+    "basis": "PIB, Pradhan Mantri Jan Dhan Yojana, 27 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9716_20260827_14055201.pdf"
+   },
+   {
+    "claim": "The scheme was extended beyond 14 August 2018 with the focus shifting from \"every household\" to \"every unbanked adult\"; the account has no minimum balance requirement.",
+    "basis": "Department of Financial Services, Pradhan Mantri Jan Dhan Yojana: https://financialservices.gov.in/node/3463"
+   }
+  ]
+ },
+ {
+  "id": "n19-2",
+  "point": "19.1",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following facilities in a Basic Savings Bank Deposit account of a commercial bank:\n\n1. An ATM-cum-debit card without an annual fee\n\n2. A cheque book with at least 25 leaves a year\n\n3. Ten cash withdrawals in a month\n\nHow many of the above facilities must the bank give free of charge under the rules of the Reserve Bank of India?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Every commercial bank has to offer this account to all as a normal service. It needs no minimum balance, and the bank has to give some basic facilities free of charge.\n\n- **Facility 1: must be free.** The bank gives it if the customer asks for it.\n- **Facility 2: must be free.** This too is given when the customer asks for it.\n- **Facility 3: need not be free.** The bank has to allow at least **four** free withdrawals a month. Digital payments such as UPI are not counted in these four.\n\n**What changed after the book:** the RBI revised these facilities in December 2025. The new rules apply from 1 April 2026, and they also make internet and mobile banking free of charge.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following facilities in a Basic Savings Bank Deposit account of a commercial bank:",
+   "ask": "How many of the above facilities must the bank give free of charge under the rules of the Reserve Bank of India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An ATM-cum-debit card without an annual fee",
+     "truth": true,
+     "why": "The bank gives it if the customer asks for it."
+    },
+    {
+     "label": "2",
+     "text": "A cheque book with at least 25 leaves a year",
+     "truth": true,
+     "why": "This too is given when the customer asks for it."
+    },
+    {
+     "label": "3",
+     "text": "Ten cash withdrawals in a month",
+     "truth": false,
+     "why": "The bank has to allow at least **four** free withdrawals a month. Digital payments such as UPI are not counted in these four."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Basic minimum facilities, free of charge and without minimum balance: ATM or ATM-cum-debit card with no annual fee, cheque book with minimum 25 leaves per year, internet and mobile banking, and a minimum of four free withdrawals a month, not counting digital payments; card, cheque book and internet banking are given on request; effective 1 April 2026.",
+    "basis": "RBI, Commercial Banks – Responsible Business Conduct Amendment Directions, 4 December 2025: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13173"
+   }
+  ]
+ },
+ {
+  "id": "n19-3",
+  "point": "19.2",
+  "asOf": "2026-12-21",
+  "stem": "With reference to small savings schemes for women and girls in India, consider the following statements:\n\n1. A Sukanya Samriddhi Account matures on the day the girl becomes 21 years old.\n\n2. A Sukanya Samriddhi Account has to be opened before the girl completes ten years of age.\n\n3. The Mahila Samman Savings Certificate takes no new deposits.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "One of these schemes is a long-term account in the name of a girl child, and the other was a short-term deposit for women and girls.\n\n- **Statement 1: not correct.** It matures 21 years after the account was opened. If it was opened when she was five, she will be 26 by then.\n- **Statement 2: correct.** One girl can have one such account. It can be closed early for her marriage once she is 18.\n- **Statement 3: correct.** Applications were accepted until 31 March 2025. The deposits had a term of two years.\n\n**What changed after the book:** the Mahila Samman Savings Certificate closed at the end of March 2025, soon after the Budget for 2025-26.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to small savings schemes for women and girls in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Sukanya Samriddhi Account matures on the day the girl becomes 21 years old.",
+     "truth": false,
+     "why": "It matures 21 years after the account was opened. If it was opened when she was five, she will be 26 by then."
+    },
+    {
+     "label": "2",
+     "text": "A Sukanya Samriddhi Account has to be opened before the girl completes ten years of age.",
+     "truth": true,
+     "why": "One girl can have one such account. It can be closed early for her marriage once she is 18."
+    },
+    {
+     "label": "3",
+     "text": "The Mahila Samman Savings Certificate takes no new deposits.",
+     "truth": true,
+     "why": "Applications were accepted until 31 March 2025. The deposits had a term of two years."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A Sukanya Samriddhi Account is opened till the girl attains ten years of age, one account per girl; it matures 21 years from the date of opening; it can be closed for marriage after she attains 18 years.",
+    "basis": "National Savings Institute, Sukanya Samriddhi Account: https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=89"
+   },
+   {
+    "claim": "An application for the Mahila Samman Savings Certificate had to be made on or before 31 March 2025; the deposit matures in two years.",
+    "basis": "Mahila Samman Savings Certificate, 2023 (notification): https://www.nsiindia.gov.in/Download.aspx?FileName=writereaddata/FileUploads/Mahila%20Bachat%20Patra.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n19-4",
+  "point": "19.3",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the directions of the Reserve Bank of India for Kisan Credit Card loans given by commercial banks from January 2027, consider the following statements:\n\n1. Tenant farmers and sharecroppers are eligible, and not just farmers who own their land.\n\n2. One facility with a tenure of six years covers both the cost of growing crops and investment on the farm.\n\n3. Banks have to waive collateral for loans of up to ₹2 lakh.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The short-term part of this loan works as a revolving limit: a farmer can draw money, repay it and draw it again.\n\n- **Statement 1: correct.** For a sharecropper, the bank has to accept a certificate from the local administration or the panchayat about the crops he grows.\n- **Statement 2: correct.** The tenure was lengthened to match the crop seasons better, especially for crops that take longer.\n- **Statement 3: correct.** A farmer may still pledge gold or silver by choice. For larger loans, each bank follows its own credit policy.\n\n**What changed after the book:** these directions came in June 2026. Older loans stay under the old rules until they mature or are renewed. The limit for loans at reduced interest is a separate matter. The Budget for 2025-26 proposed to raise it from ₹3 lakh to ₹5 lakh, but the circular of the RBI in January 2026, which was for 2025-26, still had ₹3 lakh.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the directions of the Reserve Bank of India for Kisan Credit Card loans given by commercial banks from January 2027, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Tenant farmers and sharecroppers are eligible, and not just farmers who own their land.",
+     "truth": true,
+     "why": "For a sharecropper, the bank has to accept a certificate from the local administration or the panchayat about the crops he grows."
+    },
+    {
+     "label": "2",
+     "text": "One facility with a tenure of six years covers both the cost of growing crops and investment on the farm.",
+     "truth": true,
+     "why": "The tenure was lengthened to match the crop seasons better, especially for crops that take longer."
+    },
+    {
+     "label": "3",
+     "text": "Banks have to waive collateral for loans of up to ₹2 lakh.",
+     "truth": true,
+     "why": "A farmer may still pledge gold or silver by choice. For larger loans, each bank follows its own credit policy."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The directions apply to loans sanctioned from 1 January 2027, older loans continue under the earlier rules till maturity or renewal; composite facility with a tenure of six years for working capital and investment; tenant farmers, oral lessees and sharecroppers are eligible, with certificates from the local administration or panchayati raj institutions; collateral is waived up to ₹2 lakh and voluntary pledge of gold and silver is allowed; the short-term part is a revolving cash credit facility.",
+    "basis": "RBI, Commercial Banks – Kisan Credit Card Scheme Directions, 19 June 2026: https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13522"
+   },
+   {
+    "claim": "The tenure was extended to six years to match loan tenure with crop seasons, especially for longer duration crops.",
+    "basis": "RBI press release, 12 February 2026: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62211"
+   },
+   {
+    "claim": "The Budget proposed to raise the loan limit under the Modified Interest Subvention Scheme from ₹3 lakh to ₹5 lakh.",
+    "basis": "Budget Speech 2025-26: https://www.indiabudget.gov.in/budget2025-26/doc/budget_speech.pdf"
+   },
+   {
+    "claim": "For 2025-26 the scheme applies to loans up to ₹3 lakh.",
+    "basis": "RBI circular on the Modified Interest Subvention Scheme, 13 January 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13270&Mode=0"
+   }
+  ]
+ },
+ {
+  "id": "n19-5",
+  "point": "19.3",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the PM SVANidhi scheme for street vendors, consider the following statements:\n\n1. Its loans are given without collateral.\n\n2. A vendor who repays a loan on time can get a bigger loan the next time.\n\n3. It covers vendors in statutory towns, but not those in census towns and peri-urban areas.\n\n4. A vendor who has repaid the second loan can get a credit card linked to UPI.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The scheme began in June 2020 to help street vendors whose trade was hit by the pandemic. The size of the loan grows as the vendor builds a record of repayment.\n\n- **Statement 1: correct.** These are loans for working capital, and the scheme supports them with a credit guarantee.\n- **Statement 2: correct.** The three loans are of up to ₹15,000, ₹25,000 and ₹50,000. A vendor who repays on time also gets an interest subsidy.\n- **Statement 3: not correct.** Its coverage is being widened in stages beyond the statutory towns, to census towns and peri-urban areas.\n- **Statement 4: correct.** This is a RuPay credit card, linked to the Unified Payments Interface (UPI).\n\n**What changed after the book:** in August 2025 the Union Cabinet extended the lending period to 31 March 2030. It also raised the first two loans, from ₹10,000 and ₹20,000, and added the credit card.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the PM SVANidhi scheme for street vendors, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its loans are given without collateral.",
+     "truth": true,
+     "why": "These are loans for working capital, and the scheme supports them with a credit guarantee."
+    },
+    {
+     "label": "2",
+     "text": "A vendor who repays a loan on time can get a bigger loan the next time.",
+     "truth": true,
+     "why": "The three loans are of up to ₹15,000, ₹25,000 and ₹50,000. A vendor who repays on time also gets an interest subsidy."
+    },
+    {
+     "label": "3",
+     "text": "It covers vendors in statutory towns, but not those in census towns and peri-urban areas.",
+     "truth": false,
+     "why": "Its coverage is being widened in stages beyond the statutory towns, to census towns and peri-urban areas."
+    },
+    {
+     "label": "4",
+     "text": "A vendor who has repaid the second loan can get a credit card linked to UPI.",
+     "truth": true,
+     "why": "This is a RuPay credit card, linked to the Unified Payments Interface (UPI)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Lending period extended until 31 March 2030; first loan raised from ₹10,000 to ₹15,000 and second from ₹20,000 to ₹25,000, third stays at ₹50,000; UPI-linked RuPay credit card for those who have repaid the second loan; coverage expanded beyond statutory towns to census towns and peri-urban areas in a graded manner.",
+    "basis": "Cabinet decision on PM SVANidhi, 27 August 2025: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-restructuring-extension-of-lending-period-beyond-31-12-2024-of-pm-street-vendors-atmanirbhar-nidhi-pm-svanidhi-scheme/"
+   },
+   {
+    "claim": "The loans are collateral-free working capital loans with interest subsidy and credit guarantee support; vendors who repay on time become eligible for higher loans; launched in June 2020.",
+    "basis": "PIB, PM SVANidhi: FAQs, 30 May 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026530879701.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n19-6",
+  "point": "19.4",
+  "asOf": "2026-12-21",
+  "stem": "A bank gives a loan to a small enterprise and gets it covered by the Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE). What happens if the enterprise does not repay?",
+  "options": {
+   "a": "The trust pays the loan in full, and the enterprise owes nothing more",
+   "b": "The trust buys the loan from the bank and recovers it from the enterprise itself",
+   "c": "The trust gives the enterprise a new loan so that it can repay the bank",
+   "d": "The trust pays the bank a part of the loss, and the bank goes on with recovery"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A credit guarantee protects the **lender** and not the borrower. The trust pays the bank a fixed share of the amount in default, at most 90 per cent. As a rule, the bank has to start legal action first; this can be waived for small loans. The bank stays responsible for recovering the loan even after the trust has paid. So the enterprise still owes the money.\n\nThe work of the trust is to give guarantees, and not to buy loans or to lend. With its cover, small firms can get loans without collateral.\n\n**What changed after the book:** from April 2025, the highest cover for a bank loan went up from ₹5 crore to ₹10 crore. From April 2026, micro and small enterprises can get loans of up to ₹20 lakh without collateral, instead of ₹10 lakh.",
+  "facts": [
+   {
+    "claim": "The lender can claim after recalling the loan and starting recovery proceedings; the claim is limited to 75, 80, 85 or 90 per cent of the amount in default; the lender remains responsible for recovery even after the claim is settled.",
+    "basis": "CGTMSE, FAQs on extent of cover, invocation and claim: https://www.cgtmse.in/Home/VS/99"
+   },
+   {
+    "claim": "The scheme guarantees credit given without collateral security or third-party guarantee. For claims from 1 April 2023, legal action can be waived where up to ₹10 lakh is outstanding.",
+    "basis": "CGTMSE, Credit Guarantee Scheme for Banks, updated 1 April 2026: https://www.cgtmse.in/Default/ViewFile/?id=1743176302611_CGTMSE%20-%20Scheme%20Document%20CGS%20I_updated%20as%20on%20Apr%201%202026.pdf&path=Page"
+   },
+   {
+    "claim": "The ceiling of guarantee cover was raised from ₹5 crore to ₹10 crore for guarantees approved from 1 April 2025.",
+    "basis": "CGTMSE Circular No. 250, 18 March 2025: https://www.cgtmse.in/Default/ViewFile/?id=1742382157365_Circular%20No.%202502024-25%205cr%20to%2010%20cr.pdf&path=Circular"
+   },
+   {
+    "claim": "The limit for collateral-free loans to micro and small enterprises was raised from ₹10 lakh to ₹20 lakh from 1 April 2026.",
+    "basis": "RBI Annual Report 2025-26, chapter IV: https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1464"
+   }
+  ]
+ },
+ {
+  "id": "n19-7",
+  "point": "19.4",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Union Budget for 2024-25 said that public sector banks would build their own ability to assess micro, small and medium enterprises for loans.\n\n**Statement II:**  \nIn the new method announced in that Budget, a bank judges an enterprise by the value of its assets and its turnover.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The question here is how a bank decides whether a small enterprise is fit for a loan. The Budget wanted two changes: banks should do this work themselves, and they should look at different signs.\n\n- **Statement I: correct.** The Budget speech said that they would do so instead of relying on outside assessment.\n- **Statement II: not correct.** That is the traditional method. The new one gives a score to the **digital footprints** of the enterprise.\n\nThe Budget speech expected the new method to be a significant improvement. It would also cover enterprises that have no formal accounting system.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Union Budget for 2024-25 said that public sector banks would build their own ability to assess micro, small and medium enterprises for loans.",
+     "truth": true,
+     "why": "The Budget speech said that they would do so instead of relying on outside assessment."
+    },
+    {
+     "label": "2",
+     "text": "In the new method announced in that Budget, a bank judges an enterprise by the value of its assets and its turnover.",
+     "truth": false,
+     "why": "That is the traditional method. The new one gives a score to the **digital footprints** of the enterprise."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Public sector banks will build in-house capability to assess MSMEs for credit, instead of relying on external assessment, and develop a model based on scoring of digital footprints; it is an improvement over assessment based only on asset or turnover criteria and will also cover MSMEs without a formal accounting system.",
+    "basis": "Budget Speech 2024-25, paragraph 44: https://www.indiabudget.gov.in/budget2024-25/doc/budget_speech.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n19-8",
+  "point": "19.5",
+  "asOf": "2026-12-21",
+  "stem": "With reference to loans under the Pradhan Mantri Mudra Yojana, consider the following statements:\n\n1. MUDRA Limited gives these loans directly to small borrowers.\n\n2. A first-time borrower can get a loan of ₹20 lakh under the Tarun Plus category.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The scheme gives loans without collateral to very small businesses. MUDRA stands for Micro Units Development and Refinance Agency, and the word \"refinance\" tells its role.\n\n- **Statement 1: not correct.** It gives **refinance** to banks and other lending institutions. They are the ones who lend to the borrowers.\n- **Statement 2: not correct.** This category is for those who have already taken a loan in the Tarun category and repaid it successfully.\n\nThe loans come in four sizes: Shishu up to ₹50,000, Kishor up to ₹5 lakh, Tarun up to ₹10 lakh and Tarun Plus up to ₹20 lakh. The limit of ₹20 lakh was announced in the Budget for 2024-25, and Tarun Plus began in October 2024.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to loans under the Pradhan Mantri Mudra Yojana, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "MUDRA Limited gives these loans directly to small borrowers.",
+     "truth": false,
+     "why": "It gives **refinance** to banks and other lending institutions. They are the ones who lend to the borrowers."
+    },
+    {
+     "label": "2",
+     "text": "A first-time borrower can get a loan of ₹20 lakh under the Tarun Plus category.",
+     "truth": false,
+     "why": "This category is for those who have already taken a loan in the Tarun category and repaid it successfully."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "MUDRA Limited gives refinance to a network of lending institutions, which lend to the borrowers; the four categories and their limits; Tarun Plus is for borrowers who have successfully repaid previous loans under Tarun; the credit is collateral-free.",
+    "basis": "PIB, Pradhan Mantri Mudra Yojana, 8 April 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202648842601.pdf"
+   },
+   {
+    "claim": "The limit of Mudra loans will be raised to ₹20 lakh for entrepreneurs who have availed and repaid previous loans under the Tarun category (paragraph 46).",
+    "basis": "Budget Speech 2024-25: https://www.indiabudget.gov.in/budget2024-25/doc/budget_speech.pdf"
+   },
+   {
+    "claim": "The new limit and the new category, Tarun Plus, took effect on 24 October 2024.",
+    "basis": "PIB, October 2024: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2069170"
+   }
+  ]
+ },
+ {
+  "id": "n19-9",
+  "point": "19.6",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the PM Vishwakarma scheme for artisans, consider the following statements:\n\n1. The loan is given in two parts, without collateral.\n\n2. An artisan has to complete basic training before getting the first part of the loan.\n\n3. The Government bears a part of the interest on the loan.\n\n4. Husband and wife can both register if each of them is an artisan.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The scheme supports artisans and craftspeople in 18 traditional trades. It joins credit with training and tools, so the loan is only one part of it.\n\n- **Statement 1: correct.** The first part is up to ₹1 lakh. The second is up to ₹2 lakh, and it comes after the first has been repaid.\n- **Statement 2: correct.** This training takes about 40 hours, and it comes after an assessment of skills.\n- **Statement 3: correct.** The artisan pays 5 per cent, and the Government pays the bank up to 8 per cent more.\n- **Statement 4: not correct.** Only one member of a family can get the benefits. Husband, wife and unmarried children count as one family.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the PM Vishwakarma scheme for artisans, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The loan is given in two parts, without collateral.",
+     "truth": true,
+     "why": "The first part is up to ₹1 lakh. The second is up to ₹2 lakh, and it comes after the first has been repaid."
+    },
+    {
+     "label": "2",
+     "text": "An artisan has to complete basic training before getting the first part of the loan.",
+     "truth": true,
+     "why": "This training takes about 40 hours, and it comes after an assessment of skills."
+    },
+    {
+     "label": "3",
+     "text": "The Government bears a part of the interest on the loan.",
+     "truth": true,
+     "why": "The artisan pays 5 per cent, and the Government pays the bank up to 8 per cent more."
+    },
+    {
+     "label": "4",
+     "text": "Husband and wife can both register if each of them is an artisan.",
+     "truth": false,
+     "why": "Only one member of a family can get the benefits. Husband, wife and unmarried children count as one family."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Collateral-free loan in two tranches of up to ₹1 lakh and ₹2 lakh; the first after skill assessment and basic training of about 40 hours; the first must be repaid before the second; the beneficiary pays 5 per cent and the Government gives interest subvention up to 8 per cent; benefits are restricted to one member of the family (husband, wife and unmarried children); 18 trades.",
+    "basis": "PM Vishwakarma Guidelines: https://pmvishwakarma.gov.in/cdn/MiscFiles/eng_v30.0_PM_Vishwakarma_Guidelines_final.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n19-10",
+  "point": "19.7",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA farm loan waiver can make it harder for farmers to get new loans from banks later.\n\n**Statement II:**  \nSome farmers stop repaying their loans in the hope of a waiver, and this spoils their credit history.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "In a farm loan waiver, the Government takes over the dues of farmers. It gives relief at once, but it can also change how borrowers and banks behave afterwards.\n\n- **Statement I: correct.** Banks may shift their lending to borrowers who seem less risky.\n- **Statement II: correct.** Banks look at this history before they give a new loan. So Statement II explains Statement I.\n\nThere is another side as well. A waiver can free a farmer from a heavy burden of old debt, and a working group of the RBI found that lending to farmers picked up again in the years after a waiver.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A farm loan waiver can make it harder for farmers to get new loans from banks later.",
+     "truth": true,
+     "why": "Banks may shift their lending to borrowers who seem less risky."
+    },
+    {
+     "label": "2",
+     "text": "Some farmers stop repaying their loans in the hope of a waiver, and this spoils their credit history.",
+     "truth": true,
+     "why": "Banks look at this history before they give a new loan. So Statement II explains Statement I."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Many borrowers withhold repayment in anticipation of a loan waiver, which adversely affects their credit history and their future prospects of getting fresh loans; banks reallocate lending to lower-risk borrowers; a waiver can relieve debt overhang; the impact on credit was transitory, with growth bouncing back in the following years.",
+    "basis": "RBI, Report of the Internal Working Group to Review Agricultural Credit, 2019: https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?UrlPage=&ID=942"
+   }
+  ]
+ },
+ {
+  "id": "n19-11",
+  "point": "19.8",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) and the Pradhan Mantri Suraksha Bima Yojana (PMSBY), consider the following statements:\n\n1. The PMJJBY pays when the insured person dies of any cause.\n\n2. The PMSBY pays when the insured person dies or is disabled because of an accident.\n\n3. Under both schemes, a person who pays the premium once stays insured until the highest age allowed.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Both are cheap insurance schemes that started in May 2015 for people with a bank or post office account. They differ in the risk they cover: one is life insurance, the other is accident insurance.\n\n- **Statement 1: correct.** It is a life insurance of ₹2 lakh. In the first 30 days after joining, it pays only if the death is due to an accident.\n- **Statement 2: correct.** It pays ₹2 lakh for death or total disability, and ₹1 lakh for partial disability.\n- **Statement 3: not correct.** Both give cover for one year, from 1 June to 31 May. It has to be renewed every year, and the premium is taken from the bank or post office account of the person.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) and the Pradhan Mantri Suraksha Bima Yojana (PMSBY), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The PMJJBY pays when the insured person dies of any cause.",
+     "truth": true,
+     "why": "It is a life insurance of ₹2 lakh. In the first 30 days after joining, it pays only if the death is due to an accident."
+    },
+    {
+     "label": "2",
+     "text": "The PMSBY pays when the insured person dies or is disabled because of an accident.",
+     "truth": true,
+     "why": "It pays ₹2 lakh for death or total disability, and ₹1 lakh for partial disability."
+    },
+    {
+     "label": "3",
+     "text": "Under both schemes, a person who pays the premium once stays insured until the highest age allowed.",
+     "truth": false,
+     "why": "Both give cover for one year, from 1 June to 31 May. It has to be renewed every year, and the premium is taken from the bank or post office account of the person."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "PMJJBY: ₹2 lakh on death due to any cause, with a lien period of 30 days from enrolment; PMSBY: cover for death or disability due to an accident; both are one-year covers from 1 June to 31 May, renewable, with premium by auto-debit; launched on 9 May 2015.",
+    "basis": "PIB, Three Jan Suraksha Schemes complete 11 years, May 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251"
+   },
+   {
+    "claim": "PMJJBY: during the first 30 days from enrolment, no claim is admissible for a death other than due to accident.",
+    "basis": "Department of Financial Services, Pradhan Mantri Jeevan Jyoti Bima Yojana: https://financialservices.gov.in/pmjjby"
+   },
+   {
+    "claim": "PMSBY pays ₹2 lakh for accidental death or total permanent disability and ₹1 lakh for partial permanent disability.",
+    "basis": "Department of Financial Services, Pradhan Mantri Suraksha Bima Yojana: https://financialservices.gov.in/pradhan-mantri-suraksha-bima-yojana-pmsby"
+   }
+  ]
+ },
+ {
+  "id": "n19-12",
+  "point": "19.9",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Reserve Bank – Integrated Ombudsman Scheme, 2026, consider the following statements:\n\n1. There is no upper limit on the amount involved in a dispute that can be taken to the Ombudsman.\n\n2. A customer can go to the Ombudsman without first complaining to the bank.\n\n3. It covers complaints against credit information companies.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Ombudsman is an officer of the RBI who deals with complaints about poor service. The customer pays no fee.\n\n- **Statement 1: correct.** The **compensation** does have a limit: up to ₹30 lakh for a loss, and up to ₹3 lakh more for lost time, expenses and harassment.\n- **Statement 2: not correct.** The bank comes first. The customer can go to the Ombudsman if the bank does not reply within 30 days (longer in some cases), or if the reply is not satisfactory.\n- **Statement 3: correct.** It also covers banks, many non-banking financial companies, and companies other than banks that issue prepaid payment instruments.\n\n**What changed after the book:** this scheme replaced the one of 2021 on 1 July 2026. The old limits on compensation were ₹20 lakh and ₹1 lakh.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Reserve Bank – Integrated Ombudsman Scheme, 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "There is no upper limit on the amount involved in a dispute that can be taken to the Ombudsman.",
+     "truth": true,
+     "why": "The **compensation** does have a limit: up to ₹30 lakh for a loss, and up to ₹3 lakh more for lost time, expenses and harassment."
+    },
+    {
+     "label": "2",
+     "text": "A customer can go to the Ombudsman without first complaining to the bank.",
+     "truth": false,
+     "why": "The bank comes first. The customer can go to the Ombudsman if the bank does not reply within 30 days (longer in some cases), or if the reply is not satisfactory."
+    },
+    {
+     "label": "3",
+     "text": "It covers complaints against credit information companies.",
+     "truth": true,
+     "why": "It also covers banks, many non-banking financial companies, and companies other than banks that issue prepaid payment instruments."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In force from 1 July 2026, replacing the 2021 scheme; no fee; no limit on the amount in dispute; compensation up to ₹30 lakh for consequential loss and up to ₹3 lakh for time, expenses and harassment; the complainant must first approach the regulated entity and can complain if there is no reply within 30 days or the reply is not satisfactory; covers banks, NBFCs with conditions, non-bank prepaid payment instrument issuers and credit information companies.",
+    "basis": "RBI, FAQs on the Reserve Bank – Integrated Ombudsman Scheme, 2026: https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/RBIOS01072026.pdf"
+   },
+   {
+    "claim": "Under the 2021 scheme the compensation was capped at ₹20 lakh for loss and ₹1 lakh for harassment.",
+    "basis": "Vinod Kothari Consultants, RBI Integrated Ombudsman Scheme 2026 – Key Changes, January 2026: https://vinodkothari.com/2026/01/rbi-integrated-ombudsman-scheme-2026-key-changes/"
+   }
+  ]
+ },
+ {
+  "id": "n19-13",
+  "point": "19.9",
+  "asOf": "2026-12-21",
+  "stem": "The Reserve Bank of India has issued directions on frauds in electronic banking that take place from 1 January 2027. A customer of a commercial bank loses ₹20,000 in such a fraud in March 2027, for the first time, because of his own carelessness. He reports it within five days, both to the bank and to the cyber crime helpline. What can he get under these directions?",
+  "options": {
+   "a": "A part of the loss, but only once in his lifetime",
+   "b": "The full loss, however often it happens to him",
+   "c": "The full loss, but only once in his lifetime",
+   "d": "Nothing, because the fraud was due to his own carelessness"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "For a loss of up to ₹50,000, a careless customer can get 85 per cent of it or ₹25,000, whichever is less, once in a lifetime. The fraud has to be reported to the bank, and also to the National Cyber Crime Reporting Portal or the helpline 1930. The bank has to be satisfied that the loss is genuine.\n\nThe customer gets the **full** loss back in other cases, for example when the bank itself was at fault. If the bank says that the customer was careless, it is the bank that has to prove it.\n\n**What changed after the book:** these directions came in June 2026. The part on compensation covers frauds in the first year.",
+  "facts": [
+   {
+    "claim": "An individual victim with a gross loss up to ₹50,000 due to own negligence is compensated 85 per cent of the net loss or ₹25,000, whichever is less, once in a lifetime, if the loss is bona fide and is reported to the cyber crime portal or helpline 1930 and to the bank within five calendar days; payable for frauds up to one year from the effective date.",
+    "basis": "RBI, Commercial Banks – Responsible Business Conduct Directions, amendment on fraudulent electronic banking transactions, 24 June 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543"
+   },
+   {
+    "claim": "The customer has zero liability if the bank was negligent; the burden of proving customer liability lies on the bank; the directions apply to transactions from 1 January 2027.",
+    "basis": "RBI, Commercial Banks – Responsible Business Conduct Directions, amendment on fraudulent electronic banking transactions, 24 June 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543"
+   }
+  ]
+ },
+ {
+  "id": "n19-14",
+  "point": "19.10",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | Digital platform | Main use |\n| --- | --- | --- |\n| 1. | JanSamarth | Applying online for loans under schemes of the Central Government |\n| 2. | Unified Lending Interface | Sending money from one bank account to another by phone |\n| 3. | Complaint Management System | Sending a complaint against a bank to the Ombudsman of the Reserve Bank |\n| 4. | Kisan Rin Portal | Handling the claims for interest subvention on farm loans |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 4 only",
+   "c": "1, 2 and 3 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Each platform serves a different need: a person who wants a loan, a lender, a customer with a complaint, and claims for cheaper farm loans.\n\n- **Pair 1: correct.** It brings 16 credit-linked schemes and more than 250 lenders to one place.\n- **Pair 2: not correct.** It gives **lenders** digital access to information, such as land records, so that they can give loans more easily.\n- **Pair 3: correct.** One portal of the RBI takes complaints from the whole country.\n- **Pair 4: correct.** Interest subvention means that the Government pays a part of the interest. The claims are tracked digitally here.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "JanSamarth – Applying online for loans under schemes of the Central Government",
+     "truth": true,
+     "why": "It brings 16 credit-linked schemes and more than 250 lenders to one place."
+    },
+    {
+     "label": "2",
+     "text": "Unified Lending Interface – Sending money from one bank account to another by phone",
+     "truth": false,
+     "why": "It gives **lenders** digital access to information, such as land records, so that they can give loans more easily."
+    },
+    {
+     "label": "3",
+     "text": "Complaint Management System – Sending a complaint against a bank to the Ombudsman of the Reserve Bank",
+     "truth": true,
+     "why": "One portal of the RBI takes complaints from the whole country."
+    },
+    {
+     "label": "4",
+     "text": "Kisan Rin Portal – Handling the claims for interest subvention on farm loans",
+     "truth": true,
+     "why": "Interest subvention means that the Government pays a part of the interest. The claims are tracked digitally here."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Digital platform",
+    "Main use"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "JanSamarth is a single window for applications under 16 credit-linked Central Government schemes, with 269 member lending institutions.",
+    "basis": "PIB, note on the JanSamarth portal, June 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202665884401.pdf"
+   },
+   {
+    "claim": "The Unified Lending Interface ensures digital access for lenders to information from diverse data sources, including digital land records.",
+    "basis": "RBI Annual Report 2025-26, chapter VI: https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1466"
+   },
+   {
+    "claim": "There is one centralised portal, the CMS portal, for online complaints; the scheme follows a \"One Nation One Ombudsman\" approach.",
+    "basis": "RBI, FAQs on the Reserve Bank – Integrated Ombudsman Scheme, 2026: https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/RBIOS01072026.pdf"
+   },
+   {
+    "claim": "The Kisan Rin Portal was launched to track interest subvention claims digitally.",
+    "basis": "PIB, Modified Interest Subvention Scheme, 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2132139"
+   }
+  ]
+ },
+ {
+  "id": "n19-15",
+  "point": "19.11",
+  "asOf": "2026-12-21",
+  "stem": "Which one of the following is prepared by asking adults in a large number of countries how they save, borrow and make payments?",
+  "options": {
+   "a": "Financial Access Survey",
+   "b": "Global Findex Database",
+   "c": "Financial Inclusion Index",
+   "d": "Financial Stability Report"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The World Bank brings out the Global Findex Database. It gives the view of the **users** of financial services, taken from interviews with about 1,000 people in each economy. It started in 2011, and the latest edition is of 2025.\n\nThe Financial Access Survey of the International Monetary Fund (IMF) also measures access to financial services and their use, but its data come from financial regulators and not from people. The Financial Inclusion Index of the RBI is worked out for India from the data of banking, investment, insurance, postal and pension sectors. The Financial Stability Report of the RBI is about risks to the financial system of India.\n\n**What changed after the book:** the 2025 edition also measures how people get and use mobile technology. In India, 89 per cent of adults had an account.",
+  "facts": [
+   {
+    "claim": "The Global Findex Database is a demand-side survey on how adults around the world access and use financial services, since 2011; the 2025 edition adds the Digital Connectivity Tracker.",
+    "basis": "World Bank, Global Findex Database: https://www.worldbank.org/en/publication/globalfindex"
+   },
+   {
+    "claim": "Data are collected through surveys of approximately 1,000 people in each economy, aged 15 and up.",
+    "basis": "World Bank, Global Findex, Methodology: https://www.worldbank.org/en/publication/globalfindex/methodology"
+   },
+   {
+    "claim": "Findex is based on household surveys on saving, borrowing and making payments; the IMF's Financial Access Survey collects data annually from financial regulators.",
+    "basis": "IMF, Financial Access Survey 2024 Highlights: https://data.imf.org/-/media/iData/External-Storage/Documents/6283296788924FC692761C4DE4A71BA7/en/FAS-2024-Highlights-Report.pdf"
+   },
+   {
+    "claim": "The Financial Inclusion Index is based on data from banking, investment, insurance, postal and pension sectors.",
+    "basis": "RBI Annual Report 2025-26, chapter IV: https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1464"
+   },
+   {
+    "claim": "The Financial Stability Report gives the collective assessment of the FSDC Sub-Committee on risks to the stability of the Indian financial system.",
+    "basis": "RBI, Financial Stability Report, June 2025, overview: https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1298"
+   },
+   {
+    "claim": "Account ownership in India reached 89 per cent in the Global Findex 2025.",
+    "basis": "PIB factsheet on Global Findex 2025: https://pib.gov.in/FactsheetDetails.aspx?Id=150832"
+   }
+  ]
+ },
+ {
+  "id": "n19-16",
+  "point": "19.11",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe National Strategy for Financial Inclusion for 2025-30 focuses on better use and better quality of financial services, and not just on access to them.\n\n**Statement II:**  \nThe National Strategy for Financial Inclusion for 2025-30 was approved by a sub-committee of the Financial Stability and Development Council.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The strategy looks beyond the opening of accounts. It wants people to find good services near them and to use them well.\n\n- **Statement I: correct.** For example, it wants to link financial services with training in skills and with livelihoods, so that people really use them.\n- **Statement II: correct.** This tells us who approved the strategy, and not why it has this focus. So Statement II does not explain Statement I.\n\n**What changed after the book:** the RBI released this strategy on 1 December 2025. It follows the strategy for 2019-24.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The National Strategy for Financial Inclusion for 2025-30 focuses on better use and better quality of financial services, and not just on access to them.",
+     "truth": true,
+     "why": "For example, it wants to link financial services with training in skills and with livelihoods, so that people really use them."
+    },
+    {
+     "label": "2",
+     "text": "The National Strategy for Financial Inclusion for 2025-30 was approved by a sub-committee of the Financial Stability and Development Council.",
+     "truth": true,
+     "why": "This tells us who approved the strategy, and not why it has this focus. So Statement II does not explain Statement I."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The focus of the recommendations is on the usage and quality dimensions of financial inclusion while improving last-mile access, with linkages to skilling and livelihood initiatives; approved by the Sub-Committee of the FSDC; unveiled on 1 December 2025; it builds on the strategy for 2019-24.",
+    "basis": "RBI Annual Report 2025-26, chapter IV: https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1464"
+   },
+   {
+    "claim": "The strategy for 2025-30 was approved by the FSDC Sub-Committee and released on 1 December 2025.",
+    "basis": "RBI press release, 1 December 2025: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=61712"
+   }
+  ]
+ }
+]

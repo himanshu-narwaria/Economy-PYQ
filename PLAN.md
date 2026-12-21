@@ -1,0 +1,196 @@
+# Economy MCQ app: the plan
+
+UPSC-style practice questions on every topic in the book's index, arranged in Mrunal's six pillars, in an app
+that looks and works like the UPSC app (`../UPSC/pyq-app`). Built in 32 short steps. Each step ends with
+something you can open and use.
+
+Written 21 December 2026. **Steps 1 to 10 are done** (21 December 2026), so pillar 1 is complete: open `Open Economy Practice.html`.
+Step 11 is next.
+
+## What the index shows
+
+The pillar is hidden in the chapter number: its first digit is the pillar.
+
+| Pillar | Chapters | Topics to cover | Topics that can change | UPSC questions 2016-2026 | New questions planned |
+|---|---|---|---|---|---|
+| 1. Money, Banking, Finance, Insurance | 10-19 | 182 | 82 | 84 | 225 |
+| 2. Budget, Tax, Finance Commission, GST, FRBM | 20-28 | 108 | 41 | 21 | 125 |
+| 3. International Trade and BoP | 30-36 | 79 | 45 | 38 | 100 |
+| 4. Sectors, GDP, Inflation, Microeconomics | 40-49 | 122 | 69 | 45 | 150 |
+| 5. Infrastructure | 50-59 | 69 | 54 | 27 | 75 |
+| 6. HRD and Social Sector | 60-68 | 78 | 55 | 7 | 75 |
+| **Total** | **55** | **638** | **346** | **222** | **750** |
+
+- The index has 646 numbered topics. Eight are not question material (disclaimers, "Mains Answer Writing", "What
+  next?"), which leaves 638.
+- The UPSC column counts only questions the UPSC app labels Economy. Step 1 read all 222 and put each in one chapter
+  (`data/upsc-chapters.json`). Pillars 3, 5 and 6 are also asked under Current Affairs, Science and Polity, so their
+  real share is higher.
+- Twelve chapters have no UPSC question of their own: 20, 28, 52, 54, 56, 57, 58, 60, 62, 63, 65 and 68.
+- The book prints chapter 40 twice (called 40A and 40B here) and prints one topic of chapter 46 as "32.17".
+- Only the index is in the folder, not the book's pages. Questions will follow the index topic by topic, but the
+  facts come from official and standard sources, not from the book's own text.
+
+## The biggest risk: the book is older than the facts
+
+Going by its index, the book stops around Budget 2025. More than half the topics (346) can change, and several already have. These were
+looked up on 21 December 2026; each is confirmed on the official page in its own step.
+
+| Index topic | Book, going by its date (pages not seen) | Now |
+|---|---|---|
+| 21, 24.12 Income tax | Income tax **Bill** 2025 | [Income-tax Act, 2025 in force since 1 April 2026](https://www.incometaxindia.gov.in/w/income-tax-act-2025-comes-into-force-from-1st-april-2026) |
+| 22.13, 22.14 GST rates | 5, 12, 18, 28% | [5% and 18%, plus 40% on select goods, from 22 September 2025](https://www.gstcouncil.gov.in/sites/default/files/Minutes/minutes_56th_gstcm.pdf) |
+| 23.4, 23.5 Finance Commission | 15th FC formula | [16th FC, 2026-31: 41% kept, "contribution to GDP" added](https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31) |
+| 43.5 to 43.9 Labour laws | Codes passed, not in force | [All four Codes in force since 21 November 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2192463) |
+| 64.7 MGNREGA | 100 days | [Repealed; VB-G RAM G Act, 125 days, from 1 July 2026](https://www.newsonair.gov.in/centre-notifies-implementation-of-viksit-bharat-g-ram-g-act-from-1st-of-july/) |
+| 17.13 Insurance FDI | 74% | [100%, rules notified on 2 May 2026; LIC stays at 20%](https://theprint.in/economy/finance-ministry-notifies-100-pc-fdi-in-insurance-sector-amends-fema-rules/2920380/) |
+| 13.11 Urban co-operative banks | No new licences since 2004 | [New licences open again, 30 November 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772) |
+| 14.6, 14.8 Insolvency law | Code before the 2026 changes | [Amendment Act, 2026](https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf) |
+| 14.11 Deposit insurance premium | One flat rate for all banks | [Lower rate for safer banks from 1 April 2026](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62183) |
+| 18.1 EPFO | Wage ceiling ₹15,000; Scheme of 1952 | [₹25,000 from 17 September 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310973); [new Schemes of 2026](https://newsonair.gov.in/central-govt-notifies-employees-provident-fund-scheme-2026/) |
+| 18.5 NPS exit | 40% must buy an annuity | [20% for non-government subscribers](https://www.pfrda.org.in/schemes/national-pension-system/nps-for-all-citizen-models) |
+| 19.9 RBI Ombudsman | Scheme of 2021 | [Scheme of 2026, from 1 July 2026](https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/RBIOS01072026.pdf) |
+| 10.17 MDR on UPI | No MDR on UPI | [0.4% announced for some merchant payments above ₹2,000; start put off, no date yet](https://theprint.in/economy/npci-defers-levy-of-mdr-on-upi-transactions-no-new-date-announced-for-implementation/3070301/) |
+| 12.2 CRR | 4% | [3% after four cuts, September to November 2025](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12858) |
+| 12.12 Priority sector, small finance banks | 75% | [60% from 2025-26](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12875&Mode=0) |
+| 48, 49 GDP, CPI, IIP | Base years 2011-12 and 2012 | [GDP 2022-23](https://theprint.in/economy/explainer-mospi-releases-new-gdp-series-with-base-year-2022-23/2865933), CPI 2024, IIP 2022-23 |
+| 12.5, 12.15 Repo rate | 2024 figures | [6.00% after the December 2026 meeting](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116) |
+
+Two rules follow. The question uses today's position, and the explanation says what changed since the book. A figure
+that moves every few months, like the repo rate, is never the answer: the question asks how the tool works.
+
+## How errors are kept out
+
+Same rules as the UPSC app, where a wrong fact is worse than no question.
+
+1. **Write.** Every fact the answer depends on carries its source: an Article, an Act and section, NCERT, or an
+   official page (RBI, Budget, PIB, SEBI, MoSPI). A fact without a source is left out.
+2. **Check blind.** A second AI, which has not seen the answers, answers every question first and then checks every
+   fact. If it disagrees with the answer, the question is fixed and checked again, or dropped.
+3. **Date.** Anything that can change is confirmed on an official page and stamped "as of" with the month.
+4. **Run the script.** It rejects a question that has more than one possible key, a broken format, a guessable answer
+   pattern, or wording close to a UPSC question, to the 1,357 "From the options" questions, or to another question here.
+5. **Report.** After each step you get the numbers: written, accepted, fixed, dropped, and anything doubtful.
+
+This makes errors rare. It cannot promise zero, so each question also has "Report an error" and is labelled
+"AI-written, checked by a second AI, not a UPSC question".
+
+**Question types** follow what UPSC did in its 71 Economy questions of 2023-2026. In each set of 25: 12 "which
+statements are correct", 5 direct, 3 "how many are correct", 3 Statement I and II, 2 pairs.
+
+## The app
+
+A separate app in this folder, made from the UPSC app's own code, so the look is the same and not a copy by eye: white
+page, Lexend headings, Atkinson Hyperlegible text, green buttons, progress rings, dark theme, phone width. It opens
+by double-click. Your live UPSC app is not touched, and progress is saved separately from it.
+
+| Screen | What is on it | UPSC app screen it comes from |
+|---|---|---|
+| Today | One thing to do next, daily ring, six pillar cards with progress | Today |
+| Pillar | Chapters as cards: "Asked N times", progress bar, Practise button | Subject page |
+| Practice | Judge each statement, pick, lock as Sure / Fairly sure / Guess, then explanation and sources | Practice |
+| Questions | All questions, with pillar, chapter, type and status filters, and search | Questions |
+| Tests | 25-question timed test per pillar and a mixed one, with UPSC marking (last step) | Mocks, timed tests |
+| Revise | Wrong answers and guesses return after 1, 3, 7, 21 and 60 days | Revise |
+| Me | Accuracy by pillar, weak chapters, backup, theme | Me |
+
+Each pillar gets one colour. Each chapter also lists the real UPSC questions asked from it, marked "UPSC" and
+counted apart from the new ones. Sign-in, mentor pages, CSAT and Trends are left out.
+
+## The steps
+
+Each question step is 25 questions and takes me about 15 to 20 minutes, writing and checking included. One step per
+"go". If a run stops midway, finished questions are saved and the next run continues from there.
+
+| Step | What | Topics |
+|---|---|---|
+| 1 (done) | The app with all screens except Tests, and the 222 UPSC Economy questions sorted into chapters | - |
+
+**Pillar 1: Money, Banking, Finance, Insurance**
+
+| Step | What | Topics |
+|---|---|---|
+| 2 (done) | Money, UPI, cards, crypto, digital rupee. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 11 questions and the sources of 3 more | 10.3-10.27 |
+| 3 (done) | Money supply; monetary policy tools. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 11 questions and the sources of 4 more | 11.1-11.7, 12.1-12.13 |
+| 4 (done) | Monetary policy in practice; RBI and types of banks. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 11 questions and the sources of 2 more | 12.14-12.22, 13.1-13.12 |
+| 5 (done) | NBFCs, fintech; NPAs, SARFAESI, IBC. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 12 questions and the sources of 1 more | 13.13-13.22, 14.1-14.10 |
+| 6 (done) | Bad bank, PCA, Basel; debt market basics. 25 written, 25 accepted, 0 dropped (one was replaced before the check because it repeated an idea). The second AI got the same 25 answers; its points led to fixes in the text of 7 questions | 14.11-14.23, 15.2-15.8 |
+| 7 (done) | Bonds; shares, exchanges, SEBI. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 11 questions | 15.9-15.15, 16.2-16.14 |
+| 8 (done) | Funds, derivatives, P-notes, company law. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers, but found that one question was about a platform SEBI had closed in May 2026, so that question was replaced; its points led to fixes in the text of 11 more | 16.15-16.36 |
+| 9 (done) | Insurance; EPFO, NPS, UPS. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 8 questions and the sources of 1 more | 17.2-17.14, 18.1-18.5 |
+| 10 (done) | Pension schemes; financial inclusion. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 13 questions | 18.6-18.10, 19.1-19.11 |
+
+**Pillar 2: Budget, Tax, Finance Commission, GST, FRBM**
+
+| Step | What | Topics |
+|---|---|---|
+| 11 | Budget process; direct taxes | 20.1-20.9, 21.2-21.15 |
+| 12 | Indirect taxes and GST | 22.1-22.24 |
+| 13 | Finance Commission; black money | 23.1-23.8, 24.1-24.17 |
+| 14 | Subsidies, pay, disinvestment, capex; deficits | 25.1-25.5, 26.2-26.4, 27.2-27.9 |
+| 15 | FRBM, State finances; types of budget | 27.10-27.18, 28.1-28.11 |
+
+**Pillar 3: International Trade and BoP**
+
+| Step | What | Topics |
+|---|---|---|
+| 16 | BoP, exports and imports, SEZ, trade policy | 30.2-30.18 |
+| 17 | FDI, FPI, GIFT City; forex reserves; exchange rate | 30.19-30.27, 31.1-31.4, 32.1-32.7 |
+| 18 | LRS, FCRA, currency terms; World Bank, IMF, WTO | 32.8-32.16, 34.1-34.5, 35.2-35.8 |
+| 19 | Trade agreements; world groupings | 35.9-35.14, 36.1-36.15 |
+
+**Pillar 4: Sectors, GDP, Inflation, Microeconomics**
+
+| Step | What | Topics |
+|---|---|---|
+| 20 | Farm inputs; APMC, MSP, PDS, PM-KISAN | 40A.2-40A.14, 40B.1-40B.8 |
+| 21 | Food inflation, dairy, fisheries; LPG reforms | 40B.9-40B.23, 41.1-41.4 |
+| 22 | Make in India, startups; patents and IPR | 41.5-41.11, 42.2-42.9, 43.2-43.4 |
+| 23 | Labour codes; textiles, MSME, e-commerce; planning | 43.5-43.12, 44.1-44.4, 45.2-45.4, 46.2-46.4 |
+| 24 | NITI Aayog, NSO; unemployment; how GDP is counted | 46.5-46.10, 47.1-47.10, 48.1-48.5 |
+| 25 | GDP growth and income; inflation and indices | 48.6-48.18, 49.1-49.11 |
+
+**Pillar 5: Infrastructure**
+
+| Step | What | Topics |
+|---|---|---|
+| 26 | Mining, coal; electricity, renewables, fuels; sanitation | 50.1-50.5, 51.2-51.18, 52.1 |
+| 27 | Ports, roads, EVs, railways, aviation; cities and housing | 53.2, 54.2-54.11, 55.2-55.6, 56.1-56.5 |
+| 28 | Rural and border; telecom, IT, space; PPP and NIP | 57.2-57.7, 58.2-58.12, 59.1-59.8 |
+
+**Pillar 6: HRD and Social Sector**
+
+| Step | What | Topics |
+|---|---|---|
+| 29 | Population; health and nutrition | 60.2-60.7, 61.2-61.22 |
+| 30 | Education; skilling | 62.2-62.18, 63.1-63.8 |
+| 31 | Poverty; SC, ST, women, children; HDI; SDGs | 64.2-64.10, 65.1-65.4, 66.2-66.7, 67.2-67.5, 68.2-68.4 |
+
+**Finish**
+
+| Step | What | Topics |
+|---|---|---|
+| 32 | Timed tests; a check that all 638 topics are covered; a last look for repeats across steps | - |
+
+Before Prelims 2027, about April, the dated facts need one more check, because Budget 2027 will change some of them.
+
+**Pillar 1: likely to change first**
+
+| What to look for | Questions |
+|---|---|
+| SEBI's board meeting of 22 December 2026 | n16-3, n16-5, n16-6, n16-31 |
+| Corporate Laws (Amendment) Bill, 2026: it would raise the small-company limits | n16-37 |
+| Securities Markets Code, 2025: not passed yet | n16-14, n16-15, n16-33 |
+| EPFO: the shorter wait for withdrawal is approved but not notified | n18-1 |
+| National Social Assistance Programme: new guidelines are due | n18-12, n18-13 |
+| Futures in seven farm goods are stopped until 31 March 2027 | n16-33 |
+| Tax rates in Budget 2027 | n16-32 |
+
+## Choices made for you (say so if you want any changed)
+
+- **A separate app** in this folder, not a new section in the live UPSC app. It can be moved in later.
+- **750 questions**: every topic covered at least once, with more where UPSC asks more.
+- **English**, like the UPSC app.
+- **Index order**, so practice follows your reading. Pillar 1 comes first and is also the one UPSC asks most.
+- **Nothing goes online** unless you ask. You asked for the code to be kept at
+  `github.com/himanshu-narwaria/Economy-PYQ`; the photos of the book's index are left out, because that repository is public.

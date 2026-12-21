@@ -1,0 +1,1832 @@
+[
+ {
+  "id": "n13-1",
+  "point": "13.1",
+  "stem": "Consider the following functions:\n\n1. Managing foreign exchange under the Foreign Exchange Management Act, 1999\n\n2. Regulating the payment and settlement systems of the country\n\n3. Regulating stock exchanges and mutual funds\n\n4. Keeping the accounts of scheduled banks\n\nHow many of the above are functions of the Reserve Bank of India?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The RBI looks after **money, banks, payments and foreign exchange**. The share market has its own regulator.\n\n- **Function 1: yes.** The aim is to help external trade and payments and to keep the foreign exchange market orderly.\n- **Function 2: yes.** It does so under the Payment and Settlement Systems Act, 2007.\n- **Function 3: no.** That is the work of the **Securities and Exchange Board of India (SEBI)**.\n- **Function 4: yes.** For this reason it is called the \"banker to banks\".\n\nSo three of the four are its functions. It also issues banknotes, runs monetary policy and is banker to the Central and State Governments.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following functions:",
+   "ask": "How many of the above are functions of the Reserve Bank of India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Managing foreign exchange under the Foreign Exchange Management Act, 1999",
+     "truth": true,
+     "why": "The aim is to help external trade and payments and to keep the foreign exchange market orderly."
+    },
+    {
+     "label": "2",
+     "text": "Regulating the payment and settlement systems of the country",
+     "truth": true,
+     "why": "It does so under the Payment and Settlement Systems Act, 2007."
+    },
+    {
+     "label": "3",
+     "text": "Regulating stock exchanges and mutual funds",
+     "truth": false,
+     "why": "That is the work of the **Securities and Exchange Board of India (SEBI)**."
+    },
+    {
+     "label": "4",
+     "text": "Keeping the accounts of scheduled banks",
+     "truth": true,
+     "why": "For this reason it is called the \"banker to banks\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Main functions of the RBI: monetary authority, regulator and supervisor of the financial system, manager of foreign exchange (FEMA, 1999), issuer of currency, developmental role, regulator and supervisor of payment and settlement systems, banker to the Government and banker to banks (maintains banking accounts of all scheduled banks).",
+    "basis": "RBI, About us: https://www.rbi.org.in/scripts/AboutusDisplay.aspx"
+   },
+   {
+    "claim": "SEBI regulates the business in stock exchanges and registers and regulates mutual funds.",
+    "basis": "SEBI Act, 1992, section 11"
+   }
+  ]
+ },
+ {
+  "id": "n13-2",
+  "point": "13.1",
+  "stem": "With reference to the history of the Reserve Bank of India, consider the following statements:\n\n1. When it began to work in 1935, it was owned by private shareholders.\n\n2. It has been fully owned by the Government of India since 1949.\n\n3. For some time after Partition, it was also the central bank of Pakistan.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Reserve Bank is older than independent India. It began on 1 April 1935, on the recommendation of the Hilton Young Commission.\n\n- **Statement 1: correct.** It was set up as a shareholders' bank under the RBI Act, 1934.\n- **Statement 2: correct.** It was nationalised from 1 January 1949, and the shareholders were paid compensation.\n- **Statement 3: correct.** It did this work until the end of June 1948. The State Bank of Pakistan then took over.\n\nIt served as the central bank of Burma (Myanmar) too, even after Burma was separated from India in 1937.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the history of the Reserve Bank of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When it began to work in 1935, it was owned by private shareholders.",
+     "truth": true,
+     "why": "It was set up as a shareholders' bank under the RBI Act, 1934."
+    },
+    {
+     "label": "2",
+     "text": "It has been fully owned by the Government of India since 1949.",
+     "truth": true,
+     "why": "It was nationalised from 1 January 1949, and the shareholders were paid compensation."
+    },
+    {
+     "label": "3",
+     "text": "For some time after Partition, it was also the central bank of Pakistan.",
+     "truth": true,
+     "why": "It did this work until the end of June 1948. The State Bank of Pakistan then took over."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The RBI was set up on the recommendations of the Hilton Young Commission and commenced operations on 1 April 1935; it was originally set up as a shareholders' bank.",
+    "basis": "RBI, Brief History: https://rbi.org.in/history/Brief_History.html"
+   },
+   {
+    "claim": "After the partition of India the RBI served as the central bank of Pakistan up to June 1948; it also acted as the central bank of Burma after 1937.",
+    "basis": "RBI, Brief History: https://rbi.org.in/history/Brief_History.html"
+   },
+   {
+    "claim": "It was nationalised with effect from 1 January 1949 under the Reserve Bank of India (Transfer to Public Ownership) Act, 1948; all shares were transferred to the Central Government on payment of compensation.",
+    "basis": "RBI, History, Nationalisation: https://rbi.org.in/scripts/His_RBI_Nationalisation.aspx"
+   }
+  ]
+ },
+ {
+  "id": "n13-3",
+  "point": "13.2",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nMoney due to the Government can be paid at an authorised branch of a private sector bank.\n\n**Statement II:**  \nThe Reserve Bank of India can appoint only public sector banks as its agents for the business of the Government.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The RBI is the banker of the Government, but it has few offices. So it also uses the branches of other banks as its **agents**.\n\n- **Statement I: correct.** Private sector banks can be agency banks of the RBI. Agency banks collect revenue and pay out pensions for the Government.\n- **Statement II: not correct.** All public sector banks are eligible, and so are scheduled **private sector banks, payments banks and small finance banks**.\n\nThe RBI appoints them by agreement under section 45 of the RBI Act, 1934 and pays them an **agency commission** for this work. Four private sector banks were allowed in 2003 and all scheduled private sector banks in 2012. Payments banks and small finance banks were added in 2021.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Money due to the Government can be paid at an authorised branch of a private sector bank.",
+     "truth": true,
+     "why": "Private sector banks can be agency banks of the RBI. Agency banks collect revenue and pay out pensions for the Government."
+    },
+    {
+     "label": "2",
+     "text": "The Reserve Bank of India can appoint only public sector banks as its agents for the business of the Government.",
+     "truth": false,
+     "why": "All public sector banks are eligible, and so are scheduled **private sector banks, payments banks and small finance banks**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The RBI carries out the general banking business of the Governments through its own offices and through agency banks appointed under section 45 of the RBI Act, by mutual agreement; all public sector banks and scheduled private sector banks, payments banks and small finance banks are eligible.",
+    "basis": "RBI, Conduct of Government Business by Agency Banks Directions, 2026: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13443"
+   },
+   {
+    "claim": "Four private sector banks were authorised from 22 February 2003 and all scheduled private sector banks became eligible from 31 January 2012; payments banks and small finance banks were added from 15 December 2021.",
+    "basis": "RBI, Conduct of Government Business by Agency Banks Directions, 2026: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13443"
+   },
+   {
+    "claim": "Agency commission is the remuneration paid by the RBI to an agency bank; revenue receipts and pension payments are eligible for it.",
+    "basis": "RBI, Conduct of Government Business by Agency Banks Directions, 2026: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13443"
+   }
+  ]
+ },
+ {
+  "id": "n13-4",
+  "point": "13.3",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | Portal of the Reserve Bank of India | What a person can do on it |\n| --- | --- | --- |\n| 1. | PRAVAAH | Search for forgotten money in old bank accounts |\n| 2. | UDGAM | Apply for a licence or an approval of the Reserve Bank |\n| 3. | Sachet | Check whether a company may take deposits and complain about illegal ones |\n| 4. | Retail Direct | Buy and sell Government securities |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 and 4 only",
+   "c": "1, 2 and 4 only",
+   "d": "2, 3 and 4 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Learn each portal by the person who needs it: an **heir** looking for old deposits, a **company** seeking approval, a **saver** afraid of a fraud, or an **investor**.\n\n- **Pair 1: not correct.** PRAVAAH is for **applying to the RBI** for a licence, permission or approval.\n- **Pair 2: not correct.** UDGAM is for **searching unclaimed deposits** in many banks at one place. The money itself has to be claimed from the bank. Pairs 1 and 2 have been swapped.\n- **Pair 3: correct.** It was started in 2016 against people who cheat savers with illegal deposit schemes.\n- **Pair 4: correct.** A person can open a securities account directly with the RBI.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "PRAVAAH – Search for forgotten money in old bank accounts",
+     "truth": false,
+     "why": "PRAVAAH is for **applying to the RBI** for a licence, permission or approval."
+    },
+    {
+     "label": "2",
+     "text": "UDGAM – Apply for a licence or an approval of the Reserve Bank",
+     "truth": false,
+     "why": "UDGAM is for **searching unclaimed deposits** in many banks at one place. The money itself has to be claimed from the bank. Pairs 1 and 2 have been swapped."
+    },
+    {
+     "label": "3",
+     "text": "Sachet – Check whether a company may take deposits and complain about illegal ones",
+     "truth": true,
+     "why": "It was started in 2016 against people who cheat savers with illegal deposit schemes."
+    },
+    {
+     "label": "4",
+     "text": "Retail Direct – Buy and sell Government securities",
+     "truth": true,
+     "why": "A person can open a securities account directly with the RBI."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Portal of the Reserve Bank of India",
+    "What a person can do on it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "UDGAM was launched in August 2023 to make it easier for the public to search their unclaimed deposits across multiple banks at one place.",
+    "basis": "RBI press release, 17 August 2023: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=56216"
+   },
+   {
+    "claim": "PRAVAAH makes it convenient for any individual or entity to apply online for various regulatory approvals.",
+    "basis": "RBI press release, 28 May 2024: https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=57990"
+   },
+   {
+    "claim": "On the Sachet website the public can obtain information on entities allowed to accept deposits, lodge complaints and share information on illegal acceptance of deposits.",
+    "basis": "RBI press release, August 2016: https://www.rbi.org.in/commonman/english/scripts/PressReleases.aspx?Id=1828"
+   },
+   {
+    "claim": "Under the Retail Direct Scheme individual investors can open a gilt securities account with the RBI and buy and sell Government securities online.",
+    "basis": "RBI, FAQs on the Retail Direct Scheme: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=145"
+   }
+  ]
+ },
+ {
+  "id": "n13-5",
+  "point": "13.4",
+  "stem": "With reference to scheduled banks in India, consider the following statements:\n\n1. A scheduled bank is a bank that is listed in the Second Schedule to the Reserve Bank of India Act, 1934.\n\n2. A cooperative bank cannot become a scheduled bank.\n\n3. A scheduled commercial bank has to keep a cash balance with the Reserve Bank of India.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "\"Scheduled\" does not mean public or private. It only means that the name of the bank is in a **schedule**, that is, a list at the end of an Act.\n\n- **Statement 1: correct.** A bank can get on this list if it meets the conditions of section 42 of the Act.\n- **Statement 2: not correct.** An urban cooperative bank can apply for it once it has large enough deposits and enough capital, and there are no major worries about it.\n- **Statement 3: correct.** This is the Cash Reserve Ratio, which rests on the same section 42.\n\nPayments banks and small finance banks can be scheduled banks too.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to scheduled banks in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A scheduled bank is a bank that is listed in the Second Schedule to the Reserve Bank of India Act, 1934.",
+     "truth": true,
+     "why": "A bank can get on this list if it meets the conditions of section 42 of the Act."
+    },
+    {
+     "label": "2",
+     "text": "A cooperative bank cannot become a scheduled bank.",
+     "truth": false,
+     "why": "An urban cooperative bank can apply for it once it has large enough deposits and enough capital, and there are no major worries about it."
+    },
+    {
+     "label": "3",
+     "text": "A scheduled commercial bank has to keep a cash balance with the Reserve Bank of India.",
+     "truth": true,
+     "why": "This is the Cash Reserve Ratio, which rests on the same section 42."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Commercial banks which conduct the business of banking in India and satisfy the criteria are entitled to be included in the Second Schedule to the RBI Act, 1934, and are then known as scheduled commercial banks.",
+    "basis": "RBI, Explanatory Notes: https://www.rbi.org.in/annualdata/explanatorynotes.html"
+   },
+   {
+    "claim": "Licensed urban cooperative banks that keep the deposits of a Tier 3 bank for two years in a row, have extra capital and no major supervisory concerns may apply for inclusion in the Second Schedule under section 42(6) of the RBI Act.",
+    "basis": "RBI, Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification Guidelines, 30 November 2026: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772"
+   },
+   {
+    "claim": "Every bank maintains an average daily balance with the RBI as Cash Reserve Ratio, under section 42(1) of the RBI Act for scheduled banks.",
+    "basis": "RBI, Commercial Banks – CRR and SLR Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13160"
+   },
+   {
+    "claim": "Scheduled payments banks and scheduled small finance banks are among the banks eligible for Government business.",
+    "basis": "RBI, Conduct of Government Business by Agency Banks Directions, 2026: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13443"
+   }
+  ]
+ },
+ {
+  "id": "n13-6",
+  "point": "13.5",
+  "stem": "It was formed in 1921 by joining the three Presidency banks. Until 1935 it also did some of the work of a central bank. In 1955 it was turned into the State Bank of India. Which bank was it?",
+  "options": {
+   "a": "Bank of Hindustan",
+   "b": "Imperial Bank of India",
+   "c": "Central Bank of India",
+   "d": "Punjab National Bank"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The three Presidency banks, of **Bengal, Bombay and Madras**, were joined in 1921 as the **Imperial Bank of India**.\n\nIt did three kinds of work: ordinary banking, some central banking and the banking of the Government. When the Reserve Bank was set up in 1935, the central banking work went to it. The Imperial Bank went on as a commercial bank and became the State Bank of India in 1955.\n\n- The **Central Bank of India**, in spite of its name, is an ordinary commercial bank. It has never been the central bank of the country.\n- The **Bank of Hindustan** and the **Punjab National Bank** were not made from the Presidency banks.",
+  "facts": [
+   {
+    "claim": "The presidency banks were amalgamated into a single bank, the Imperial Bank of India, in 1921; until the RBI was established in 1935 it performed commercial banking, central banking and the functions of banker to the Government; its undertaking was transferred to the State Bank of India.",
+    "basis": "RBI, Report on Currency and Finance 2006-08, chapter III, Evolution of Banking in India: https://www.rbi.org.in/scripts/publicationsview.aspx?id=10487"
+   },
+   {
+    "claim": "The Imperial Bank of India was converted into the State Bank of India in 1955 by the State Bank of India Act, 1955.",
+    "basis": "RBI History, chronology 1950 to 1960: https://rbi.org.in/history/Brief_Chro1950to1960.html"
+   }
+  ]
+ },
+ {
+  "id": "n13-7",
+  "point": "13.6",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | Public sector bank that was merged | Bank it was merged into |\n| --- | --- | --- |\n| 1. | Oriental Bank of Commerce | Punjab National Bank |\n| 2. | Syndicate Bank | Canara Bank |\n| 3. | Allahabad Bank | Bank of India |\n| 4. | Dena Bank | Bank of Baroda |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "In April 2020 ten public sector banks became four: **Punjab National Bank, Canara Bank, Union Bank of India and Indian Bank**.\n\n- **Pair 1: correct.** United Bank of India was merged into it at the same time, in April 2020.\n- **Pair 2: correct.** This too took effect in April 2020.\n- **Pair 3: not correct.** Allahabad Bank was merged into **Indian Bank**. Bank of India was not a part of this round.\n- **Pair 4: correct.** Vijaya Bank was merged into it as well. This was the round before, in April 2019.\n\nSo only three pairs are correctly matched. The fourth bank of 2020, Union Bank of India, took in Andhra Bank and Corporation Bank.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Oriental Bank of Commerce – Punjab National Bank",
+     "truth": true,
+     "why": "United Bank of India was merged into it at the same time, in April 2020."
+    },
+    {
+     "label": "2",
+     "text": "Syndicate Bank – Canara Bank",
+     "truth": true,
+     "why": "This too took effect in April 2020."
+    },
+    {
+     "label": "3",
+     "text": "Allahabad Bank – Bank of India",
+     "truth": false,
+     "why": "Allahabad Bank was merged into **Indian Bank**. Bank of India was not a part of this round."
+    },
+    {
+     "label": "4",
+     "text": "Dena Bank – Bank of Baroda",
+     "truth": true,
+     "why": "Vijaya Bank was merged into it as well. This was the round before, in April 2019."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Public sector bank that was merged",
+    "Bank it was merged into"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "From 1 April 2020: Oriental Bank of Commerce and United Bank of India into Punjab National Bank; Syndicate Bank into Canara Bank; Andhra Bank and Corporation Bank into Union Bank of India; Allahabad Bank into Indian Bank.",
+    "basis": "PIB, 4 March 2020: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1605147"
+   },
+   {
+    "claim": "Vijaya Bank and Dena Bank were amalgamated with Bank of Baroda with effect from 1 April 2019.",
+    "basis": "RBI, list of banks with notes on mergers: https://www.rbi.org.in/scripts/Bs_viewcontent.aspx?Id=3385"
+   }
+  ]
+ },
+ {
+  "id": "n13-8",
+  "point": "13.7",
+  "asOf": "2026-12-21",
+  "stem": "With reference to universal banks in the private sector in India, consider the following statements:\n\n1. Licences for new universal banks are given 'on tap', so an application can be sent to the Reserve Bank of India at any time.\n\n2. A small finance bank can apply to become a universal bank.\n\n3. A new universal bank has to get its shares listed on the stock exchanges within six years of starting business.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A **universal bank** is a full bank. Payments banks and small finance banks are \"differentiated\" banks, which work under special limits.\n\n- **Statement 1: correct.** Before 2016 the RBI called for applications only once in many years.\n- **Statement 2: correct.** It must have a good record, a minimum net worth and shares listed on a stock exchange, among other conditions.\n- **Statement 3: correct.** Listing brings in outside shareholders, and a listed company has to make more facts about itself public.\n\n**What changed after the book:** in December 2026 the RBI issued new norms for the change from small finance bank to universal bank.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to universal banks in the private sector in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Licences for new universal banks are given 'on tap', so an application can be sent to the Reserve Bank of India at any time.",
+     "truth": true,
+     "why": "Before 2016 the RBI called for applications only once in many years."
+    },
+    {
+     "label": "2",
+     "text": "A small finance bank can apply to become a universal bank.",
+     "truth": true,
+     "why": "It must have a good record, a minimum net worth and shares listed on a stock exchange, among other conditions."
+    },
+    {
+     "label": "3",
+     "text": "A new universal bank has to get its shares listed on the stock exchanges within six years of starting business.",
+     "truth": true,
+     "why": "Listing brings in outside shareholders, and a listed company has to make more facts about itself public."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The guidelines provide for 'on tap' licensing of universal banks in the private sector.",
+    "basis": "RBI, Universal Banks – Licensing Guidelines, 2025 (updated 3 December 2026): https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13168"
+   },
+   {
+    "claim": "The bank shall get its shares listed on the stock exchanges within six years of the commencement of business.",
+    "basis": "RBI, Universal Banks – Licensing Guidelines, 2025 (updated 3 December 2026): https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13168"
+   },
+   {
+    "claim": "A small finance bank may continue as a differentiated bank; if it wants to become a universal bank it has to apply to the RBI and meet conditions on profit, bad loans, net worth and listing on a recognised stock exchange.",
+    "basis": "RBI, Universal Banks – Licensing Amendment Guidelines, 3 December 2026: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0"
+   },
+   {
+    "claim": "The guidelines for 'on tap' licensing were first released on 1 August 2016.",
+    "basis": "RBI press release, 1 August 2016: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=37658"
+   }
+  ]
+ },
+ {
+  "id": "n13-9",
+  "point": "13.8",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the present rules for a new universal bank in the private sector in India, consider the following statements:\n\n1. A company connected with a large industrial house is barred from holding any share in such a bank.\n\n2. A non-banking financial company (NBFC) can apply to convert itself into a bank.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The worry is **connected lending**: an industrial group with its own bank could use the savings of the public for its own companies.\n\n- **Statement 1: not correct.** It may hold up to **10 per cent**. What it cannot do is to have control of the bank.\n- **Statement 2: correct.** It must be controlled by residents and have a successful record of at least ten years, among other conditions.\n\nSo the doors are different. A finance company with a clean record may become a bank, while a large industrial house may only be a small shareholder. If the NBFC belongs to a large group, most of the business of that group must be in finance.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the present rules for a new universal bank in the private sector in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A company connected with a large industrial house is barred from holding any share in such a bank.",
+     "truth": false,
+     "why": "It may hold up to **10 per cent**. What it cannot do is to have control of the bank."
+    },
+    {
+     "label": "2",
+     "text": "A non-banking financial company (NBFC) can apply to convert itself into a bank.",
+     "truth": true,
+     "why": "It must be controlled by residents and have a successful record of at least ten years, among other conditions."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Individuals and companies connected with large industrial houses are permitted to participate in the equity of a new private sector bank up to 10 per cent and shall not have controlling interest in the bank.",
+    "basis": "RBI, Universal Banks – Licensing Guidelines, 2025 (updated 3 December 2026): https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13168"
+   },
+   {
+    "claim": "Existing NBFCs that are controlled by residents and have a successful track record of at least 10 years are eligible to convert into a bank; if the group has assets of ₹5,000 crore or more, its non-financial business must be below 40 per cent.",
+    "basis": "RBI, Universal Banks – Licensing Guidelines, 2025 (updated 3 December 2026): https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13168"
+   },
+   {
+    "claim": "There were problems of connected lending in the years before the nationalisation of banks.",
+    "basis": "RBI, Report on Currency and Finance 2006-08, chapter III, Evolution of Banking in India: https://www.rbi.org.in/scripts/publicationsview.aspx?id=10487"
+   }
+  ]
+ },
+ {
+  "id": "n13-10",
+  "point": "13.9",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nEvery foreign bank that works in India has to do so through a wholly owned subsidiary.\n\n**Statement II:**  \nA wholly owned subsidiary of a foreign bank has its own capital and its own board of directors in India.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A foreign bank can work in India in one of two ways: through **branches** of the parent bank or through a **wholly owned subsidiary**, which is a company formed in India.\n\n- **Statement I: not correct.** Branches are still allowed. Only some foreign banks must form a subsidiary, for example those with a complex structure that came to India after August 2010.\n- **Statement II: correct.** It is a separate legal person, so its money is kept apart from that of the foreign parent. This helps to protect depositors in India if the parent gets into trouble.\n\nA foreign bank has to choose one way; it cannot use both. A subsidiary gets \"near national treatment\": it is treated almost like an Indian bank.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Every foreign bank that works in India has to do so through a wholly owned subsidiary.",
+     "truth": false,
+     "why": "Branches are still allowed. Only some foreign banks must form a subsidiary, for example those with a complex structure that came to India after August 2010."
+    },
+    {
+     "label": "2",
+     "text": "A wholly owned subsidiary of a foreign bank has its own capital and its own board of directors in India.",
+     "truth": true,
+     "why": "It is a separate legal person, so its money is kept apart from that of the foreign parent. This helps to protect depositors in India if the parent gets into trouble."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Foreign banks are allowed to operate in India either through branch mode or through a wholly owned subsidiary with near national treatment, on the principle of a single mode of presence.",
+    "basis": "RBI, Setting Up of Wholly Owned Subsidiaries by Foreign Banks Guidelines, 2025 (updated 1 April 2026): https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13167&Mode=0"
+   },
+   {
+    "claim": "Local incorporation creates separate legal entities with their own capital base and local board of directors, with ring-fenced capital and assets within the host country.",
+    "basis": "RBI, Setting Up of Wholly Owned Subsidiaries by Foreign Banks Guidelines, 2025 (updated 1 April 2026): https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13167&Mode=0"
+   },
+   {
+    "claim": "Banks that began business in India after August 2010, or that come in future, have to work through a subsidiary if they have a complex structure, among other cases.",
+    "basis": "RBI, Setting Up of Wholly Owned Subsidiaries by Foreign Banks Guidelines, 2025 (updated 1 April 2026): https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13167&Mode=0"
+   }
+  ]
+ },
+ {
+  "id": "n13-11",
+  "point": "13.10",
+  "asOf": "2026-12-21",
+  "stem": "With reference to payments banks in India, consider the following statements:\n\n1. At the end of the day, the balance of one individual customer cannot be more than ₹2 lakh.\n\n2. They have to keep most of the money in their demand deposits in short-term Government securities.\n\n3. A payments bank cannot be converted into any other type of bank.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A payments bank is meant to **move and hold** money, not to lend it to the public. Its limits follow from this.\n\n- **Statement 1: correct.** The limit keeps these banks focused on small savers and payments. A larger sum may come in during the day.\n- **Statement 2: correct.** At least 75 per cent must be in Government securities or Treasury Bills of up to one year. Money is also kept with other banks.\n- **Statement 3: not correct.** After five years of work, a payments bank controlled by residents can apply to become a **small finance bank**.\n\nThe limit of ₹2 lakh covers the balance in the prepaid wallet of the same customer as well.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to payments banks in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "At the end of the day, the balance of one individual customer cannot be more than ₹2 lakh.",
+     "truth": true,
+     "why": "The limit keeps these banks focused on small savers and payments. A larger sum may come in during the day."
+    },
+    {
+     "label": "2",
+     "text": "They have to keep most of the money in their demand deposits in short-term Government securities.",
+     "truth": true,
+     "why": "At least 75 per cent must be in Government securities or Treasury Bills of up to one year. Money is also kept with other banks."
+    },
+    {
+     "label": "3",
+     "text": "A payments bank cannot be converted into any other type of bank.",
+     "truth": false,
+     "why": "After five years of work, a payments bank controlled by residents can apply to become a **small finance bank**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Payments banks are restricted to holding a maximum balance of ₹2,00,000 per individual customer at the end of the day; the limit applies to balances in prepaid instruments also.",
+    "basis": "RBI, directions for payments banks, 2025, paragraph 11: https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13087"
+   },
+   {
+    "claim": "A payments bank shall keep not less than 75 per cent of demand deposit balances in Government securities or Treasury Bills with maturity up to one year, and also maintain balances with other banks.",
+    "basis": "RBI, Payments Banks – Classification, Valuation and Operation of Investment Portfolio Directions, 2025, paragraphs 86 and 87: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13094&Mode=0"
+   },
+   {
+    "claim": "Existing payments banks which are controlled by residents and have completed five years of operations are eligible for conversion into small finance banks.",
+    "basis": "RBI, Small Finance Banks – Licensing Guidelines, 2025: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13135"
+   }
+  ]
+ },
+ {
+  "id": "n13-12",
+  "point": "13.10",
+  "asOf": "2026-12-21",
+  "stem": "With reference to small finance banks in India, consider the following statements:\n\n1. At least half of their loan portfolio has to be made up of loans of up to ₹25 lakh.\n\n2. They cannot accept more than ₹2 lakh as deposits from one person.\n\n3. An urban cooperative bank that meets certain conditions can apply to change into a small finance bank.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "A small finance bank takes deposits **and** lends, mainly to small borrowers. A payments bank cannot lend to the public.\n\n- **Statement 1: correct.** This keeps them close to their purpose, which is to lend to small borrowers.\n- **Statement 2: not correct.** There is no such limit for them. The limit of ₹2 lakh applies to **payments banks**.\n- **Statement 3: correct.** The change is voluntary. The bank needs enough capital to begin with, and then has to raise its net worth in steps.\n\nSo two statements are correct. Large industrial houses and public sector bodies are not allowed to promote small finance banks.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to small finance banks in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "At least half of their loan portfolio has to be made up of loans of up to ₹25 lakh.",
+     "truth": true,
+     "why": "This keeps them close to their purpose, which is to lend to small borrowers."
+    },
+    {
+     "label": "2",
+     "text": "They cannot accept more than ₹2 lakh as deposits from one person.",
+     "truth": false,
+     "why": "There is no such limit for them. The limit of ₹2 lakh applies to **payments banks**."
+    },
+    {
+     "label": "3",
+     "text": "An urban cooperative bank that meets certain conditions can apply to change into a small finance bank.",
+     "truth": true,
+     "why": "The change is voluntary. The bank needs enough capital to begin with, and then has to raise its net worth in steps."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "At least 50 per cent of the loan portfolio of a small finance bank should constitute loans and advances of up to ₹25 lakh.",
+    "basis": "RBI, Small Finance Banks – Licensing Guidelines, 2025: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13135"
+   },
+   {
+    "claim": "Primary (urban) cooperative banks desirous of voluntarily transiting into small finance banks are eligible; proposals from public sector entities and large industrial houses are not entertained; the minimum net worth of a bank that comes from an urban cooperative bank rises from ₹150 crore to ₹300 crore within five years.",
+    "basis": "RBI, Small Finance Banks – Licensing Guidelines, 2025: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13135"
+   },
+   {
+    "claim": "The limit of ₹2,00,000 per individual customer at the end of the day is a rule for payments banks.",
+    "basis": "RBI, directions for payments banks, 2025, paragraph 11: https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13087"
+   }
+  ]
+ },
+ {
+  "id": "n13-13",
+  "point": "13.11",
+  "asOf": "2026-12-21",
+  "stem": "With reference to cooperatives and banking in India, consider the following statements:\n\n1. Primary agricultural credit societies are regulated by the Reserve Bank of India like banks.\n\n2. The Reserve Bank of India can supersede the board of directors of a cooperative bank.\n\n3. An ordinary director of an urban cooperative bank can stay on the board for a maximum of ten years in a row.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Cooperative **banks** come under the RBI for their banking business. The amendment of 2020 to the Banking Regulation Act gave the RBI more power over them. Village credit societies stay outside.\n\n- **Statement 1: not correct.** The Banking Regulation Act, 1949 does **not** apply to them, and they may not use the word \"bank\" in their name.\n- **Statement 2: correct.** An administrator named by the RBI then runs the bank for a time. If the bank is registered in one State, the RBI consults the State Government first.\n- **Statement 3: correct.** The limit was raised from eight to ten years in August 2025. It does not apply to the chairperson and whole-time directors.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to cooperatives and banking in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Primary agricultural credit societies are regulated by the Reserve Bank of India like banks.",
+     "truth": false,
+     "why": "The Banking Regulation Act, 1949 does **not** apply to them, and they may not use the word \"bank\" in their name."
+    },
+    {
+     "label": "2",
+     "text": "The Reserve Bank of India can supersede the board of directors of a cooperative bank.",
+     "truth": true,
+     "why": "An administrator named by the RBI then runs the bank for a time. If the bank is registered in one State, the RBI consults the State Government first."
+    },
+    {
+     "label": "3",
+     "text": "An ordinary director of an urban cooperative bank can stay on the board for a maximum of ten years in a row.",
+     "truth": true,
+     "why": "The limit was raised from eight to ten years in August 2025. It does not apply to the chairperson and whole-time directors."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Act does not apply to primary agricultural credit societies, which must not use the word bank in their name; the RBI may supersede the board of a cooperative bank, after consultation with the State Government if the bank is registered with the Registrar of a State.",
+    "basis": "PRS Legislative Research, Banking Regulation (Amendment) Bill, 2020: https://prsindia.org/billtrack/the-banking-regulation-amendment-bill-2020"
+   },
+   {
+    "claim": "The maximum continuous tenure of directors of urban cooperative banks was raised from eight to ten years by the Banking Laws (Amendment) Act, 2025, with effect from 1 August 2025.",
+    "basis": "RBI, Urban Co-operative Banks – Governance Amendment Directions, 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13461"
+   },
+   {
+    "claim": "The tenure of directors in cooperative banks, excluding the chairperson and whole-time directors, was raised from 8 to 10 years.",
+    "basis": "PIB, July 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150371"
+   }
+  ]
+ },
+ {
+  "id": "n13-14",
+  "point": "13.11",
+  "asOf": "2026-12-21",
+  "stem": "In November 2026 the Reserve Bank of India opened the door to new urban cooperative banks after a gap of more than 20 years. Under the new rules, which one of the following can be eligible for a licence?",
+  "options": {
+   "a": "A credit cooperative society that is at least ten years old",
+   "b": "A group of at least ten persons who live in the same town or district",
+   "c": "A non-banking financial company that lends to small businesses",
+   "d": "A State Government that wants a bank for its cooperative sector"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The RBI does not want a cooperative bank to start from nothing. Only an existing **credit cooperative society** with a record of at least ten years can turn into an urban cooperative bank.\n\nThe society must also have large deposits, enough capital and few bad loans. It must be registered under a State cooperative law or the Multi-State Co-operative Societies Act, 2002.\n\n- **(b)** A new group has no record that the RBI could check.\n- **(c)** An NBFC can become a small finance bank or a universal bank, but not a cooperative bank.\n- **(d)** A State Government is not among those who can apply.\n\nNew licences had been stopped in 2004, because the financial health of the sector was getting worse.",
+  "facts": [
+   {
+    "claim": "Credit cooperative societies in existence for at least 10 years are eligible to apply, with conditions on deposits, net worth, capital ratio and net NPA; the society should be registered under the Multi-State Co-operative Societies Act, 2002 or the State Act.",
+    "basis": "RBI, Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification Guidelines, 30 November 2026: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772"
+   },
+   {
+    "claim": "In June 2004, in light of the deteriorating financial health of the sector, it was decided to consider fresh licences only after a comprehensive policy was in place.",
+    "basis": "RBI, Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification Guidelines, 30 November 2026: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772"
+   },
+   {
+    "claim": "NBFCs can convert into small finance banks, and into universal banks, if they meet the conditions.",
+    "basis": "RBI, Small Finance Banks – Licensing Guidelines, 2025: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13135; RBI, Universal Banks – Licensing Guidelines, 2025 (updated 3 December 2026): https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13168"
+   }
+  ]
+ },
+ {
+  "id": "n13-15",
+  "point": "13.12",
+  "stem": "The National Urban Co-operative Finance and Development Corporation (NUCFDC), launched in 2024, is best described as",
+  "options": {
+   "a": "a fund that insures the deposits of people in urban cooperative banks",
+   "b": "a body that settles disputes between cooperative banks and their members",
+   "c": "a bank formed by merging the weak urban cooperative banks of different States",
+   "d": "an umbrella organisation that supports urban cooperative banks"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "An **umbrella organisation** does for many small banks what each of them finds hard to do alone: shared technology, cyber security, training, and help when a bank is short of money.\n\n- **(a)** Deposits in cooperative banks are insured by the **Deposit Insurance and Credit Guarantee Corporation (DICGC)**.\n- **(b)** Its work is support, not the settling of disputes.\n- **(c)** The banks stay separate. They become shareholders of NUCFDC; they are not merged into it.\n\nIt is a company registered with the RBI. It has started common services for its members, such as a UPI-based payment platform and a digital lending platform.",
+  "facts": [
+   {
+    "claim": "NUCFDC gives urban cooperative banks that are its shareholder-members capital support, credit lines and refinance, and non-fund services; it got its registration from the RBI on 8 February 2024.",
+    "basis": "PIB, Ministry of Cooperation, December 2024: https://pib.gov.in/PressReleasePage.aspx?PRID=2085686"
+   },
+   {
+    "claim": "NUCFDC, the umbrella organisation of urban cooperative banks, launched Sahakar DigiPay, a UPI-based payment platform, and Sahakar DigiLoan, a digital lending platform, in November 2025; it also supports shared cyber security and training.",
+    "basis": "PIB, 16 December 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204697"
+   },
+   {
+    "claim": "The Corporation was to be launched on 2 March 2024 as the umbrella organisation for urban cooperative banks.",
+    "basis": "PIB, 29 February 2024: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010318"
+   },
+   {
+    "claim": "DICGC insures the deposits of commercial banks and of cooperative banks.",
+    "basis": "RBI, FAQs on deposit insurance: https://www.rbi.org.in/scripts/FAQView.aspx?Id=64"
+   }
+  ]
+ },
+ {
+  "id": "n13-16",
+  "point": "13.13",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following institutions:\n\n1. National Bank for Financing Infrastructure and Development (NaBFID)\n\n2. Life Insurance Corporation of India (LIC)\n\n3. National Housing Bank (NHB)\n\n4. Indian Renewable Energy Development Agency (IREDA)\n\nHow many of the above are classified by the Reserve Bank of India as All-India Financial Institutions?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The rules of the Reserve Bank of India (RBI) name only five bodies as All-India Financial Institutions. A Government-owned lender or insurer is not one of them just because it is large and works in the whole country.\n\n- **Institution 1: included.** It is one of the five. As its name says, its field is infrastructure.\n- **Institution 2: not included.** It is a **life insurance** company.\n- **Institution 3: included.** It is one of the five. Its field is housing.\n- **Institution 4: not included.** It is a Government company registered with the RBI as a **non-banking financial company (NBFC)**.\n\nThe other three are the Export-Import Bank of India (EXIM Bank), the National Bank for Agriculture and Rural Development (NABARD) and the Small Industries Development Bank of India (SIDBI). So two of the four are included.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following institutions:",
+   "ask": "How many of the above are classified by the Reserve Bank of India as All-India Financial Institutions?",
+   "items": [
+    {
+     "label": "1",
+     "text": "National Bank for Financing Infrastructure and Development (NaBFID)",
+     "truth": true,
+     "why": "It is one of the five. As its name says, its field is infrastructure."
+    },
+    {
+     "label": "2",
+     "text": "Life Insurance Corporation of India (LIC)",
+     "truth": false,
+     "why": "It is a **life insurance** company."
+    },
+    {
+     "label": "3",
+     "text": "National Housing Bank (NHB)",
+     "truth": true,
+     "why": "It is one of the five. Its field is housing."
+    },
+    {
+     "label": "4",
+     "text": "Indian Renewable Energy Development Agency (IREDA)",
+     "truth": false,
+     "why": "It is a Government company registered with the RBI as a **non-banking financial company (NBFC)**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The All-India Financial Institutions are EXIM Bank, NABARD, SIDBI, NHB and NaBFID.",
+    "basis": "RBI (All India Financial Institutions – Miscellaneous) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12966"
+   },
+   {
+    "claim": "IREDA is a Government company registered with the RBI as an NBFC.",
+    "basis": "IREDA, Background: https://www.ireda.in/IredaWebPortal/about/background"
+   },
+   {
+    "claim": "LIC is a life insurance corporation.",
+    "basis": "LIC, About Us: https://licindia.in/en/web/guest/about-us"
+   }
+  ]
+ },
+ {
+  "id": "n13-17",
+  "point": "13.13",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the rules of the Reserve Bank of India (RBI) for non-banking financial companies (NBFCs), consider the following statements:\n\n1. An NBFC that uses no public funds, has no dealings with customers and has assets below ₹1,000 crore can work without registration with the RBI, if it meets certain conditions.\n\n2. An NBFC owned by the Government is not placed in the Upper Layer, whatever its size.\n\n3. The RBI now uses the size of assets, ₹1,00,000 crore or more, to decide which NBFCs belong to the Upper Layer.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The RBI places NBFCs in **layers**, and the rules become stricter as one goes up. In 2026, it made the rules lighter for small companies that use no public funds and have no dealings with customers, and the limit for the very large ones clearer.\n\n- **Statement 1: correct.** Public funds include public deposits, bank loans and debentures. The exemption began on **1 July 2026**.\n- **Statement 2: not correct.** Government-owned NBFCs can also be placed in this layer now. The RBI's list of August 2026 has, for example, the Indian Railway Finance Corporation.\n- **Statement 3: correct.** This one clear limit replaced the earlier method. The RBI will review it every three years.\n\n**What changed after the book:** the RBI made these changes in April and June 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the rules of the Reserve Bank of India (RBI) for non-banking financial companies (NBFCs), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An NBFC that uses no public funds, has no dealings with customers and has assets below ₹1,000 crore can work without registration with the RBI, if it meets certain conditions.",
+     "truth": true,
+     "why": "Public funds include public deposits, bank loans and debentures. The exemption began on **1 July 2026**."
+    },
+    {
+     "label": "2",
+     "text": "An NBFC owned by the Government is not placed in the Upper Layer, whatever its size.",
+     "truth": false,
+     "why": "Government-owned NBFCs can also be placed in this layer now. The RBI's list of August 2026 has, for example, the Indian Railway Finance Corporation."
+    },
+    {
+     "label": "3",
+     "text": "The RBI now uses the size of assets, ₹1,00,000 crore or more, to decide which NBFCs belong to the Upper Layer.",
+     "truth": true,
+     "why": "This one clear limit replaced the earlier method. The RBI will review it every three years."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "From 1 July 2026, NBFCs without public funds and customer interface, with assets below ₹1,000 crore, are exempt from registration, subject to conditions.",
+    "basis": "RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Amendment Directions, 2026, 29 April 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13407&Mode=0"
+   },
+   {
+    "claim": "The Upper Layer consists of NBFCs with assets of ₹1,00,000 crore and above; the limit is reviewed every three years.",
+    "basis": "RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Second Amendment Directions, 2026, 24 June 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13539&Mode=0"
+   },
+   {
+    "claim": "The June 2026 changes include Government-owned NBFCs in the Upper Layer and replace the earlier method of identification.",
+    "basis": "RBI press release, 24 June 2026: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63009"
+   },
+   {
+    "claim": "The Upper Layer list for 2026-27 includes the Indian Railway Finance Corporation, REC, Power Finance Corporation and HUDCO.",
+    "basis": "RBI press release, 6 August 2026, list of NBFCs in the Upper Layer: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63301"
+   },
+   {
+    "claim": "NBFCs are regulated in layers, with more rules for the higher ones; public funds include public deposits and bank finance; the Directions apply to Government companies.",
+    "basis": "RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025 (updated as on July 01, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12965"
+   }
+  ]
+ },
+ {
+  "id": "n13-18",
+  "point": "13.14",
+  "asOf": "2026-12-21",
+  "stem": "With reference to credit cards issued by non-banking financial companies (NBFCs), consider the following statements:\n\n1. An NBFC needs the prior approval of the Reserve Bank of India (RBI) to start this business, even if it is already registered as an NBFC.\n\n2. The NBFC must have a net owned fund of at least ₹100 crore.\n\n3. The permission is given only to those NBFCs that accept deposits from the public.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "NBFCs can do credit card business, but only after the RBI allows them.\n\n- **Statement 1: correct.** The certificate of registration alone is not enough. The RBI gives a separate permission for credit cards.\n- **Statement 2: correct.** This is ten times the ₹10 crore that an ordinary NBFC needs for registration.\n- **Statement 3: not correct.** A company that **does not take deposits** can also apply.\n\nA card that the customer never agreed to take is strictly prohibited. If such a card is activated without consent and the person is billed, the company must reverse the charges and pay a penalty of **twice** that amount.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to credit cards issued by non-banking financial companies (NBFCs), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An NBFC needs the prior approval of the Reserve Bank of India (RBI) to start this business, even if it is already registered as an NBFC.",
+     "truth": true,
+     "why": "The certificate of registration alone is not enough. The RBI gives a separate permission for credit cards."
+    },
+    {
+     "label": "2",
+     "text": "The NBFC must have a net owned fund of at least ₹100 crore.",
+     "truth": true,
+     "why": "This is ten times the ₹10 crore that an ordinary NBFC needs for registration."
+    },
+    {
+     "label": "3",
+     "text": "The permission is given only to those NBFCs that accept deposits from the public.",
+     "truth": false,
+     "why": "A company that **does not take deposits** can also apply."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An NBFC cannot start credit card business without prior approval of the RBI; it needs a certificate of registration, specific permission and a net owned fund of ₹100 crore; non-deposit-taking companies are covered too.",
+    "basis": "RBI (Non-Banking Financial Companies – Credit Cards: Issuance and Conduct) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12956"
+   },
+   {
+    "claim": "Unsolicited cards are strictly prohibited; charges must be reversed and a penalty of twice their value paid.",
+    "basis": "RBI (Non-Banking Financial Companies – Credit Cards: Issuance and Conduct) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12956"
+   },
+   {
+    "claim": "The usual minimum net owned fund for registration as an NBFC is ₹10 crore.",
+    "basis": "RBI FAQ, All you wanted to know about NBFCs: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=92"
+   }
+  ]
+ },
+ {
+  "id": "n13-19",
+  "point": "13.15",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | Type of NBFC | Main work |\n| --- | --- | --- |\n| 1. | Account Aggregator | Collects a customer's financial information and shares it with the customer's consent |\n| 2. | Factor | Takes over the amounts that buyers owe to a seller and gives the seller money |\n| 3. | Core Investment Company | Invests mainly in companies outside its own group |\n| 4. | Mortgage Guarantee Company | Promises a lender that a housing loan will be repaid |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "All four are types of non-banking financial company (NBFC) that the Reserve Bank of India (RBI) regulates. Each type is known by its **main business**.\n\n- **Pair 1: correct.** Without this consent it cannot collect or share anything. The information does not become its property.\n- **Pair 2: correct.** The seller does not have to wait until the buyers pay. This business is called **factoring**.\n- **Pair 3: not correct.** It invests in the companies of **its own group**: at least 90 per cent of its net assets.\n- **Pair 4: correct.** If the borrower fails to pay, it pays the lender up to the guaranteed amount.\n\nSo three pairs are correctly matched.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Account Aggregator – Collects a customer's financial information and shares it with the customer's consent",
+     "truth": true,
+     "why": "Without this consent it cannot collect or share anything. The information does not become its property."
+    },
+    {
+     "label": "2",
+     "text": "Factor – Takes over the amounts that buyers owe to a seller and gives the seller money",
+     "truth": true,
+     "why": "The seller does not have to wait until the buyers pay. This business is called **factoring**."
+    },
+    {
+     "label": "3",
+     "text": "Core Investment Company – Invests mainly in companies outside its own group",
+     "truth": false,
+     "why": "It invests in the companies of **its own group**: at least 90 per cent of its net assets."
+    },
+    {
+     "label": "4",
+     "text": "Mortgage Guarantee Company – Promises a lender that a housing loan will be repaid",
+     "truth": true,
+     "why": "If the borrower fails to pay, it pays the lender up to the guaranteed amount."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Type of NBFC",
+    "Main work"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Definitions of Account Aggregator, Factor (with factoring), Core Investment Company and Mortgage Guarantee Company.",
+    "basis": "RBI FAQ, All you wanted to know about NBFCs: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=92"
+   },
+   {
+    "claim": "An Account Aggregator serves a customer on the basis of explicit consent and shares information only as the customer allows.",
+    "basis": "RBI (Non-Banking Financial Companies - Account Aggregator) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12936"
+   }
+  ]
+ },
+ {
+  "id": "n13-20",
+  "point": "13.15",
+  "asOf": "2026-12-21",
+  "stem": "With reference to public deposits with non-banking financial companies (NBFCs) in India, consider the following statements:\n\n1. An NBFC is free to decide the rate of interest that it pays on public deposits.\n\n2. An NBFC cannot accept a public deposit for a period of less than 12 months.\n\n3. Since 1997, the RBI has not given any new NBFC the permission to accept public deposits.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Not every NBFC can take deposits from the public. Those that can must follow strict limits.\n\n- **Statement 1: not correct.** The Reserve Bank of India (RBI) sets a **ceiling** on this rate. NBFCs can decide for themselves only the rate that they charge on their loans.\n- **Statement 2: correct.** The period must be from **12 to 60 months**. The deposit cannot be repayable on demand.\n- **Statement 3: correct.** As a policy, the RBI wants only banks to take deposits from the public. Only NBFCs that hold the permission can do so.\n\nSuch an NBFC also needs an **investment grade** credit rating, and its public deposits cannot be more than 1.5 times its net owned funds. These deposits have no deposit insurance.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to public deposits with non-banking financial companies (NBFCs) in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An NBFC is free to decide the rate of interest that it pays on public deposits.",
+     "truth": false,
+     "why": "The Reserve Bank of India (RBI) sets a **ceiling** on this rate. NBFCs can decide for themselves only the rate that they charge on their loans."
+    },
+    {
+     "label": "2",
+     "text": "An NBFC cannot accept a public deposit for a period of less than 12 months.",
+     "truth": true,
+     "why": "The period must be from **12 to 60 months**. The deposit cannot be repayable on demand."
+    },
+    {
+     "label": "3",
+     "text": "Since 1997, the RBI has not given any new NBFC the permission to accept public deposits.",
+     "truth": true,
+     "why": "As a policy, the RBI wants only banks to take deposits from the public. Only NBFCs that hold the permission can do so."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Public deposits: only with a deposit-accepting certificate and a rating of at least BBB–; up to 1.5 times the net owned fund; 12 to 60 months; a maximum rate of interest; not repayable on demand; no deposit insurance.",
+    "basis": "RBI FAQ, All you wanted to know about NBFCs: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=92"
+   },
+   {
+    "claim": "Since 1997 the RBI has not issued a certificate to new NBFCs for accepting public deposits, as only banks should do so.",
+    "basis": "RBI FAQ, All you wanted to know about NBFCs: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=92"
+   },
+   {
+    "claim": "The RBI has deregulated the interest rates that NBFCs charge borrowers.",
+    "basis": "RBI FAQ, All you wanted to know about NBFCs: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=92"
+   }
+  ]
+ },
+ {
+  "id": "n13-21",
+  "point": "13.16",
+  "asOf": "2026-12-21",
+  "stem": "A commercial bank gives small loans through the mobile app of a fintech (financial technology) company. The company finds the borrowers and works for the bank as its Lending Service Provider. Under the rules of the Reserve Bank of India (RBI), which one of the following is correct in such a case?",
+  "options": {
+   "a": "The borrower pays a separate fee to the fintech company for its service.",
+   "b": "The bank is responsible for what the fintech company does for it.",
+   "c": "The borrower repays the loan into the account of the fintech company.",
+   "d": "The app can read the contact list on the borrower's phone to recover the loan."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The fintech company only works for the bank. **The loan is the bank's loan**, so the bank stays fully responsible and liable for everything that its Lending Service Provider does or fails to do.\n\nThe other options are not allowed. The bank itself pays the fee of the fintech company, which cannot collect it separately from the borrower. As a rule, the loan goes straight to the borrower's bank account, and the borrower repays straight into the bank's account. The app must not open the contact list, call logs, files or media on the phone. It can collect only the data that is needed, after the borrower clearly agrees.",
+  "facts": [
+   {
+    "claim": "The bank remains fully responsible and liable for all acts and omissions of the Lending Service Provider.",
+    "basis": "RBI (Commercial Banks – Credit Facilities) Directions, 2025 (updated as on October 1, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156"
+   },
+   {
+    "claim": "Fees of the Lending Service Provider are paid by the bank; disbursal goes to the borrower's account and repayment to the bank's account, with a few exceptions; data collection is need-based with consent; the app cannot access contact list, call logs, files and media.",
+    "basis": "RBI (Commercial Banks – Credit Facilities) Directions, 2025 (updated as on October 1, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156"
+   }
+  ]
+ },
+ {
+  "id": "n13-22",
+  "point": "13.17",
+  "asOf": "2026-12-21",
+  "stem": "With reference to self-regulatory organisations for the fintech (financial technology) sector in India, consider the following statements:\n\n1. The Reserve Bank of India (RBI) can recognise only one such organisation at a time.\n\n2. Such an organisation must be set up as a company that does not work for profit.\n\n3. A fintech company that arranges loans has to be a member of such an organisation.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In self-regulation, an industry body sets standards of good conduct for its own members, and it reports to the regulator.\n\n- **Statement 1: not correct.** The RBI decides the number from the applications it receives. It has recognised **two** so far.\n- **Statement 2: correct.** It has to be registered under **Section 8** of the Companies Act, 2013. No single holder should have 10 per cent or more of its share capital.\n- **Statement 3: not correct.** Membership is **voluntary**.\n\nThe first to be recognised was the FinTech Association for Consumer Empowerment (FACE), in August 2024. **What changed after the book:** the Unified Fintech Forum (UFF) was also recognised, in September 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to self-regulatory organisations for the fintech (financial technology) sector in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Reserve Bank of India (RBI) can recognise only one such organisation at a time.",
+     "truth": false,
+     "why": "The RBI decides the number from the applications it receives. It has recognised **two** so far."
+    },
+    {
+     "label": "2",
+     "text": "Such an organisation must be set up as a company that does not work for profit.",
+     "truth": true,
+     "why": "It has to be registered under **Section 8** of the Companies Act, 2013. No single holder should have 10 per cent or more of its share capital."
+    },
+    {
+     "label": "3",
+     "text": "A fintech company that arranges loans has to be a member of such an organisation.",
+     "truth": false,
+     "why": "Membership is **voluntary**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The organisation is a not-for-profit company under Section 8; no entity holds 10 per cent or more; membership is voluntary; the number to be recognised depends on the applications; it sets standards of conduct and sends reports to the RBI.",
+    "basis": "RBI, Framework for Self-Regulatory Organisation(s) in the FinTech Sector, 30 May 2024: https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1263"
+   },
+   {
+    "claim": "FACE was recognised in August 2024.",
+    "basis": "RBI press release, 28 August 2024: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=58586"
+   },
+   {
+    "claim": "UFF was recognised in September 2026; FACE was the first.",
+    "basis": "RBI press release, 10 September 2026: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63566"
+   }
+  ]
+ },
+ {
+  "id": "n13-23",
+  "point": "13.18",
+  "stem": "A company collects money from many people, puts it into one pool and uses it to run a teak plantation. It promises them a share of the profit. The investors have no say in the daily working. For this business, the company has to be registered with the",
+  "options": {
+   "a": "Reserve Bank of India, as a non-banking financial company that takes deposits.",
+   "b": "State Government, as a chit fund company.",
+   "c": "Central Government, as a Nidhi company.",
+   "d": "Securities and Exchange Board of India, for a collective investment scheme."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "This is a **collective investment scheme**: the money of many investors is pooled, someone else manages it, and the investors get a share of the profit or produce. Such schemes are regulated by the Securities and Exchange Board of India (SEBI), not by the Reserve Bank of India (RBI).\n\nIn a chit fund, the members pay instalments, and each of them gets the chit amount by turn. A Nidhi company takes deposits from its own members and lends to them. SEBI also registers merchant bankers, stock brokers and alternative investment funds. The RBI exempts such companies from registration with itself, so that they do not have two regulators.",
+  "facts": [
+   {
+    "claim": "A collective investment scheme pools the money of investors, manages it for them, and gives them no day-to-day control; its management company is registered with SEBI.",
+    "basis": "SEBI, FAQ- Collective Investment Schemes: https://www.sebi.gov.in/sebi_data/faqfiles/jan-2017/1485846814724.pdf"
+   },
+   {
+    "claim": "Collective investment schemes come under SEBI, not the RBI. Merchant banking, stock broking and alternative investment fund companies registered with SEBI are exempted from registration with the RBI to avoid dual regulation. How a chit works.",
+    "basis": "RBI FAQ, All you wanted to know about NBFCs: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=92"
+   },
+   {
+    "claim": "A Nidhi company accepts deposits from and lends to its members only.",
+    "basis": "Nidhi Rules, 2014 (rules 6 and 15), under the Companies Act, 2013: https://ca2013.com/rule/nidhi-rules-2014/"
+   }
+  ]
+ },
+ {
+  "id": "n13-24",
+  "point": "13.19",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | Business | Position under the law |\n| --- | --- | --- |\n| 1. | Chit fund company | Regulated by the State Government |\n| 2. | Nidhi company | Can lend only to its own members |\n| 3. | Housing finance company | Registered with the National Housing Bank |\n| 4. | Money circulation scheme | Banned by a law of 1978 |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 and 4 only",
+   "c": "1, 2 and 3 only",
+   "d": "1, 2 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "The Reserve Bank of India (RBI) does not regulate every business that deals in money. Some are under a State Government or another Central law, and some are not allowed at all.\n\n- **Pair 1: correct.** The Chit Funds Act, 1982 is a **Central** Act, but the State Governments carry it out. Each chit is registered with a Registrar of the State.\n- **Pair 2: correct.** It also takes deposits only from its members. It works under rules made under the Companies Act.\n- **Pair 3: not correct.** Since August 2019, such a company applies for registration to the **RBI**. The National Housing Bank still supervises it.\n- **Pair 4: correct.** Taking money under such a scheme is an offence under the Prize Chits and Money Circulation Schemes (Banning) Act, 1978.\n\nChit fund companies are not required to register with the RBI. This avoids two regulators for the same business.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Chit fund company – Regulated by the State Government",
+     "truth": true,
+     "why": "The Chit Funds Act, 1982 is a **Central** Act, but the State Governments carry it out. Each chit is registered with a Registrar of the State."
+    },
+    {
+     "label": "2",
+     "text": "Nidhi company – Can lend only to its own members",
+     "truth": true,
+     "why": "It also takes deposits only from its members. It works under rules made under the Companies Act."
+    },
+    {
+     "label": "3",
+     "text": "Housing finance company – Registered with the National Housing Bank",
+     "truth": false,
+     "why": "Since August 2019, such a company applies for registration to the **RBI**. The National Housing Bank still supervises it."
+    },
+    {
+     "label": "4",
+     "text": "Money circulation scheme – Banned by a law of 1978",
+     "truth": true,
+     "why": "Taking money under such a scheme is an offence under the Prize Chits and Money Circulation Schemes (Banning) Act, 1978."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   },
+   "columns": [
+    "Business",
+    "Position under the law"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Chit fund companies are registered and regulated by the State Government under a Central Act and need no RBI registration; money circulation schemes are banned under the 1978 Act.",
+    "basis": "RBI FAQ, All you wanted to know about NBFCs: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=92"
+   },
+   {
+    "claim": "The State Government appoints a Registrar of Chits (section 61).",
+    "basis": "Chit Funds Act, 1982: https://revenue.py.gov.in/downloads/actsandrules/Chit%20Fund%20Act%201982.pdf"
+   },
+   {
+    "claim": "A Nidhi company accepts deposits from and lends to its members only.",
+    "basis": "Nidhi Rules, 2014 (rules 6 and 15), under the Companies Act, 2013: https://ca2013.com/rule/nidhi-rules-2014/"
+   },
+   {
+    "claim": "From 9 August 2019 the RBI has powers to regulate housing finance companies; applications for registration go to the RBI; the National Housing Bank continues to supervise.",
+    "basis": "RBI press release, 13 August 2019, on the regulation of housing finance companies: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=47871"
+   }
+  ]
+ },
+ {
+  "id": "n13-25",
+  "point": "13.20",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe term 'shadow banking' is used for loans given in secret, against the law.\n\n**Statement II:**  \nTrouble in non-bank lenders can spread to other parts of the financial system.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The word 'shadow' does not mean illegal here. It is about finance by institutions that are not banks.\n\n- **Statement I: not correct.** It is a name for **finance from outside the banking system**. Investment funds, insurance companies and pension funds, which work under their own rules, are part of it.\n- **Statement II: correct.** They are connected with other financial institutions, also across countries, so trouble in one part can move to the others.\n\nThe Financial Stability Board, an international body, now says **non-bank financial intermediation** in place of 'shadow banking'. It calls this a valuable alternative to bank finance. The risk grows when these institutions borrow heavily, or borrow for short periods and lend for long ones.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The term 'shadow banking' is used for loans given in secret, against the law.",
+     "truth": false,
+     "why": "It is a name for **finance from outside the banking system**. Investment funds, insurance companies and pension funds, which work under their own rules, are part of it."
+    },
+    {
+     "label": "2",
+     "text": "Trouble in non-bank lenders can spread to other parts of the financial system.",
+     "truth": true,
+     "why": "They are connected with other financial institutions, also across countries, so trouble in one part can move to the others."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Non-bank financial intermediation, formerly called shadow banking, includes investment funds, insurance companies and pension funds under their own regulatory frameworks, is a valuable alternative to bank financing, and can become a source of systemic risk through maturity transformation, leverage and interconnections.",
+    "basis": "Financial Stability Board, Non-Bank Financial Intermediation: https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/non-bank-financial-intermediation/"
+   }
+  ]
+ },
+ {
+  "id": "n13-26",
+  "point": "13.21",
+  "asOf": "2026-12-21",
+  "stem": "With reference to Islamic banking, consider the following statements:\n\n1. It is based on the principle that no interest is charged on loans.\n\n2. In 2017, the Reserve Bank of India (RBI) decided to let commercial banks open an 'Islamic window' for such business.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Islamic banking, also called Sharia banking, is a form of interest-free banking.\n\n- **Statement 1: correct.** Interest is prohibited under Islam, so this system works without it.\n- **Statement 2: not correct.** A separate window in ordinary banks had been suggested earlier. In 2017, the RBI said that it had decided **not to pursue** the proposal.\n\nThe RBI pointed to the 'wider and equal opportunities' that all citizens have to use banking and financial services. Earlier, in 2008, a committee headed by Raghuram Rajan had asked for a closer look at interest-free banking, because some people stay away from banks for reasons of faith.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Islamic banking, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is based on the principle that no interest is charged on loans.",
+     "truth": true,
+     "why": "Interest is prohibited under Islam, so this system works without it."
+    },
+    {
+     "label": "2",
+     "text": "In 2017, the Reserve Bank of India (RBI) decided to let commercial banks open an 'Islamic window' for such business.",
+     "truth": false,
+     "why": "A separate window in ordinary banks had been suggested earlier. In 2017, the RBI said that it had decided **not to pursue** the proposal."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Islamic banking rests on not charging interest; the RBI decided not to pursue it, citing wider and equal opportunities; an Islamic window had been recommended in February 2016; the 2008 Rajan committee asked for a closer look at interest-free banking.",
+    "basis": "Business Standard (PTI), 13 November 2017: https://www.business-standard.com/article/pti-stories/not-to-pursue-islamic-banking-in-india-says-rbi-117111200134_1.html; the same report in The Pioneer: https://dailypioneer.com/2017/page1/rbi-not-to-pursue-sharia-compliant-banking-in-india.html"
+   }
+  ]
+ },
+ {
+  "id": "n13-27",
+  "point": "13.22",
+  "stem": "With reference to informal finance in India, consider the following statements:\n\n1. A hundi is a written order by which one person directs another to pay a sum of money.\n\n2. A partnership firm whose main business is giving loans can accept deposits from the general public.\n\n3. Hundis were used to send money from one place to another and also to borrow money.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The hundi is an instrument that grew up in the Indian subcontinent for trade and credit. **Indigenous bankers** often used it in the way that banks use cheques.\n\n- **Statement 1: correct.** The order names the person who is to receive the money, and it carries no condition.\n- **Statement 2: not correct.** The Reserve Bank of India Act, 1934 does not allow such a firm, or an individual in this business, to take deposits from the public.\n- **Statement 3: correct.** They were also used in trade, as bills of exchange.\n\nThe Reserve Bank describes hundis as a part of the informal system that is not covered by the Negotiable Instruments Act, 1881. So two of the three statements are correct.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to informal finance in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A hundi is a written order by which one person directs another to pay a sum of money.",
+     "truth": true,
+     "why": "The order names the person who is to receive the money, and it carries no condition."
+    },
+    {
+     "label": "2",
+     "text": "A partnership firm whose main business is giving loans can accept deposits from the general public.",
+     "truth": false,
+     "why": "The Reserve Bank of India Act, 1934 does not allow such a firm, or an individual in this business, to take deposits from the public."
+    },
+    {
+     "label": "3",
+     "text": "Hundis were used to send money from one place to another and also to borrow money.",
+     "truth": true,
+     "why": "They were also used in trade, as bills of exchange."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "What a hundi is, its three uses, its link with indigenous bankers, and its position outside the Negotiable Instruments Act, 1881.",
+    "basis": "RBI, Hundies: https://www.rbi.org.in/Scripts/ms_hundies.aspx"
+   },
+   {
+    "claim": "Individuals, partnership firms and other unincorporated bodies are prohibited from accepting public deposits under the RBI Act (section 45S).",
+    "basis": "RBI FAQ, All you wanted to know about NBFCs: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=92"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1352 @@
+[
+ {
+  "id": "n15-1",
+  "point": "15.2",
+  "stem": "With reference to a manufacturing firm, consider the following changes, other things remaining the same:\n\n1. The firm gives its customers more time to pay for the goods\n\n2. The suppliers of raw materials give the firm more time to pay\n\n3. It takes longer to turn raw materials into finished goods\n\n4. The prices of raw materials rise\n\nHow many of the above changes increase the firm's need for working capital?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "**Working capital** is the money used for the day-to-day running of a firm. It is tied up in cash, stocks, half-finished goods and payments due from customers. So ask whether a change blocks more money in these things or less.\n\n- **Change 1: increases the need.** More money stays with the customers, so the firm needs more funds to run its daily work.\n- **Change 2: reduces the need.** The suppliers now pay for a part of the stock for some time, so the need goes **down**.\n- **Change 3: increases the need.** Money stays blocked for a longer time in materials and half-finished goods.\n- **Change 4: increases the need.** More money is needed to keep up the same amount of production.\n\nMoney put into assets that last for years, such as machines, land and buildings, is **fixed capital**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a manufacturing firm, consider the following changes, other things remaining the same:",
+   "ask": "How many of the above changes increase the firm's need for working capital?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The firm gives its customers more time to pay for the goods",
+     "truth": true,
+     "why": "More money stays with the customers, so the firm needs more funds to run its daily work."
+    },
+    {
+     "label": "2",
+     "text": "The suppliers of raw materials give the firm more time to pay",
+     "truth": false,
+     "why": "The suppliers now pay for a part of the stock for some time, so the need goes **down**."
+    },
+    {
+     "label": "3",
+     "text": "It takes longer to turn raw materials into finished goods",
+     "truth": true,
+     "why": "Money stays blocked for a longer time in materials and half-finished goods."
+    },
+    {
+     "label": "4",
+     "text": "The prices of raw materials rise",
+     "truth": true,
+     "why": "More money is needed to keep up the same amount of production."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Current assets such as cash, debtors, finished goods, work in progress and raw materials facilitate the smooth day-to-day operations of the business.",
+    "basis": "NCERT Class XII, Business Studies Part II, \"Financial Management\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/lebs201.pdf"
+   },
+   {
+    "claim": "A liberal credit policy to customers increases the working capital requirement. Credit availed from suppliers reduces it.",
+    "basis": "NCERT Class XII, Business Studies Part II, \"Financial Management\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/lebs201.pdf"
+   },
+   {
+    "claim": "The working capital requirement is higher for firms with a longer production cycle. With rising prices, larger amounts are needed even to maintain a constant volume of production.",
+    "basis": "NCERT Class XII, Business Studies Part II, \"Financial Management\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/lebs201.pdf"
+   },
+   {
+    "claim": "Fixed capital refers to investment in long-term assets, such as plant and machinery, land and building.",
+    "basis": "NCERT Class XII, Business Studies Part II, \"Financial Management\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/lebs201.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n15-2",
+  "point": "15.3",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Securities Contracts (Regulation) Act, 1956, consider the following:\n\n1. Units of a mutual fund scheme\n\n2. Security receipts issued by an asset reconstruction company\n\n3. Unit linked insurance policies\n\n4. Derivatives\n\nWhich of the above are included in the definition of 'securities' in the Act?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 and 4 only",
+   "c": "1, 2 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act defines 'securities' much more widely than shares and bonds. It also **leaves out one product by name**, although part of the money in that product is invested.\n\n- **Item 1: included.** The definition names units issued to investors under any mutual fund scheme.\n- **Item 2: included.** The definition names security receipts as defined in the **SARFAESI Act, 2002**, the law under which such companies take over bad loans.\n- **Item 3: not included.** An explanation in the Act says that a policy which joins **life insurance with investment** is not a security.\n- **Item 4: included.** The definition names them along with shares, bonds and debentures.\n\nA Securities Markets Code that would replace this Act was introduced in the Lok Sabha in December 2025. It had not become law when this question was checked in December 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Securities Contracts (Regulation) Act, 1956, consider the following:",
+   "ask": "Which of the above are included in the definition of 'securities' in the Act?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Units of a mutual fund scheme",
+     "truth": true,
+     "why": "The definition names units issued to investors under any mutual fund scheme."
+    },
+    {
+     "label": "2",
+     "text": "Security receipts issued by an asset reconstruction company",
+     "truth": true,
+     "why": "The definition names security receipts as defined in the **SARFAESI Act, 2002**, the law under which such companies take over bad loans."
+    },
+    {
+     "label": "3",
+     "text": "Unit linked insurance policies",
+     "truth": false,
+     "why": "An explanation in the Act says that a policy which joins **life insurance with investment** is not a security."
+    },
+    {
+     "label": "4",
+     "text": "Derivatives",
+     "truth": true,
+     "why": "The definition names them along with shares, bonds and debentures."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Securities include shares, bonds, debentures, derivatives, units of collective investment schemes, security receipts as defined in the SARFAESI Act, 2002 and units issued under any mutual fund scheme.",
+    "basis": "Securities Contracts (Regulation) Act, 1956, section 2(h): https://lawgist.in/securities-contracts-regulation-act/2"
+   },
+   {
+    "claim": "Securities shall not include any unit linked insurance policy that provides a combined benefit of risk on life and investment and is issued by an insurer.",
+    "basis": "Securities Contracts (Regulation) Act, 1956, section 2(h): https://lawgist.in/securities-contracts-regulation-act/2"
+   },
+   {
+    "claim": "NARCL, an asset reconstruction company registered under the SARFAESI Act, 2002, issues security receipts when it acquires stressed loans.",
+    "basis": "NARCL, home page: https://www.narcl.co.in/"
+   },
+   {
+    "claim": "The Securities Markets Code, 2025 was introduced in the Lok Sabha in December 2025 to consolidate three Acts into one law, and was referred to a Standing Committee. It is not shown as passed.",
+    "basis": "PRS Legislative Research, The Securities Markets Code, 2025: https://prsindia.org/billtrack/the-securities-markets-code-2025"
+   }
+  ]
+ },
+ {
+  "id": "n15-3",
+  "point": "15.4",
+  "stem": "In which one of the following cases does the company itself receive fresh money from investors?",
+  "options": {
+   "a": "Its early investors sell their shares to the public in an offer for sale",
+   "b": "It gives bonus shares to its existing shareholders out of its reserves",
+   "c": "An investor sells the company's listed bonds to another on a stock exchange",
+   "d": "It issues new shares to its existing shareholders in a rights issue"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Fresh money reaches a company only when it **issues new securities and investors pay for them**. This happens in the **primary market**. In a rights issue, a listed company offers new shares to the people who already hold its shares, and those who accept pay the company for them.\n\nIn an offer for sale the shares already exist, so the money goes to the investors who sell them. Bonus shares come out of the company's own reserves, and the shareholders pay nothing. A sale on a stock exchange belongs to the **secondary market**, where investors buy from other investors. This market gives investors a way to sell what they hold.",
+  "facts": [
+   {
+    "claim": "The primary market is the new issues market, where companies raise funds by issuing new securities. Its issues include public, preferential, rights and bonus issues.",
+    "basis": "SEBI investor education, \"How to invest in Initial Public Offer\", 30 September 2022: https://investor.sebi.gov.in/pdf/reference-material/ppt/PPT-3%20How%20to%20invest%20in%20Intial%20Public%20Offer%20Updated%2030%20Sep%202022.pdf"
+   },
+   {
+    "claim": "A rights issue is an issue of securities by a listed company to its existing shareholders. For bonus shares, shareholders need not make any payment; they are issued out of free reserves or the share premium account.",
+    "basis": "SEBI investor education, \"How to invest in Initial Public Offer\", 30 September 2022: https://investor.sebi.gov.in/pdf/reference-material/ppt/PPT-3%20How%20to%20invest%20in%20Intial%20Public%20Offer%20Updated%2030%20Sep%202022.pdf"
+   },
+   {
+    "claim": "Existing shareholders on the record date are offered a right to subscribe to the rights issue, and make the payment with their application.",
+    "basis": "SEBI investor education, \"How to Invest in Rights Issue\", February 2025: https://investor.sebi.gov.in/pdf/reference-material/ppt/PPT-4%20IHow%20to%20Invest%20in%20Rights%20Issue%20-%20Feb%202025.pdf"
+   },
+   {
+    "claim": "In a fresh issue the issuer receives the proceeds. In an offer for sale, existing shareholders sell their shares and receive the proceeds; the issuer receives nothing from that part.",
+    "basis": "King Stubb & Kasiva, \"Where Does IPO Money Go? Strengthening Accountability for Utilisation of Issue Proceeds\", 7 December 2026: https://ksandk.com/newsletter/ipo-proceeds-utilisation-monitoring-sebi/"
+   },
+   {
+    "claim": "In the secondary market, investors buy securities from existing investors through stock brokers.",
+    "basis": "SEBI, Financial Education Booklet, November 2020: https://investor.sebi.gov.in/pdf/downloadable-documents/Financial%20Education%20Booklet%20-%20English.pdf"
+   },
+   {
+    "claim": "One purpose of the secondary market is to provide liquidity to investors.",
+    "basis": "SEBI investor education, \"How to invest in Initial Public Offer\", 30 September 2022: https://investor.sebi.gov.in/pdf/reference-material/ppt/PPT-3%20How%20to%20invest%20in%20Intial%20Public%20Offer%20Updated%2030%20Sep%202022.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n15-4",
+  "point": "15.5",
+  "asOf": "2026-12-21",
+  "stem": "With reference to short-term debt instruments in India, consider the following statements:\n\n1. Commercial paper is unsecured, whereas non-convertible debentures issued for up to one year under the rules of the RBI are secured.\n\n2. Individuals are not allowed to invest in commercial paper.\n\n3. A certificate of deposit issued by a bank can be sold to another investor before it matures.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "These are all money market instruments, used to borrow for a short time. They differ in **who issues them and what stands behind them**.\n\n- **Statement 1: correct.** Commercial paper rests only on a written **promise to pay**. The RBI rules define these short-term debentures as a **secured** instrument.\n- **Statement 2: not correct.** All **residents** can invest in it, though not in the paper of a related party. The smallest amount is ₹5 lakh.\n- **Statement 3: correct.** It is a **negotiable** paper that a bank gives against money deposited with it, and it can be traded in the market.\n\nCommercial paper is issued by companies, non-banking financial companies and some other bodies for 7 days to one year. For the short-term debentures the shortest period is 90 days.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to short-term debt instruments in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Commercial paper is unsecured, whereas non-convertible debentures issued for up to one year under the rules of the RBI are secured.",
+     "truth": true,
+     "why": "Commercial paper rests only on a written **promise to pay**. The RBI rules define these short-term debentures as a **secured** instrument."
+    },
+    {
+     "label": "2",
+     "text": "Individuals are not allowed to invest in commercial paper.",
+     "truth": false,
+     "why": "All **residents** can invest in it, though not in the paper of a related party. The smallest amount is ₹5 lakh."
+    },
+    {
+     "label": "3",
+     "text": "A certificate of deposit issued by a bank can be sold to another investor before it matures.",
+     "truth": true,
+     "why": "It is a **negotiable** paper that a bank gives against money deposited with it, and it can be traded in the market."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Commercial paper is an unsecured money market instrument issued as a promissory note. A non-convertible debenture under these Directions is a secured money market instrument with a maturity of up to one year.",
+    "basis": "RBI Master Direction on Commercial Paper and Non-Convertible Debentures of original or initial maturity upto one year, 3 January 2024: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12592"
+   },
+   {
+    "claim": "All residents are eligible to invest. No person can invest in paper issued by related parties. The minimum denomination is ₹5 lakh.",
+    "basis": "RBI Master Direction on Commercial Paper and Non-Convertible Debentures of original or initial maturity upto one year, 3 January 2024: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12592"
+   },
+   {
+    "claim": "Issuers include companies, NBFCs, InvITs, REITs, All India Financial Institutions and other bodies. The tenor of commercial paper is seven days to one year, and of the debentures ninety days to one year.",
+    "basis": "RBI Master Direction on Commercial Paper and Non-Convertible Debentures of original or initial maturity upto one year, 3 January 2024: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12592"
+   },
+   {
+    "claim": "A certificate of deposit is a negotiable, unsecured money market instrument issued by a bank against funds deposited, for up to one year. It can be traded over the counter or on recognised stock exchanges.",
+    "basis": "RBI Master Direction on Certificate of Deposit, 4 June 2021: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12108"
+   }
+  ]
+ },
+ {
+  "id": "n15-5",
+  "point": "15.5",
+  "stem": "A company can use the following to pay for its business:\n\n1. Debentures\n\n2. Retained earnings\n\n3. Public deposits\n\n4. Commercial paper\n\nHow many of the above are borrowed funds of the company?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Borrowed funds have to be **paid back**, and interest is due on them whether or not the company makes a profit. Owners' funds carry no such promise to pay.\n\n- **Item 1: borrowed funds.** The people who buy them are **lenders** to the company.\n- **Item 2: owners' funds.** This is profit that the company has kept instead of paying it out as dividend. It belongs to the **shareholders**.\n- **Item 3: borrowed funds.** The company takes this money from the public and has to return it at a fixed time.\n- **Item 4: borrowed funds.** It is a written promise of the company to pay back money within **one year**.\n\nIf a company borrows too much, it may not be able to make these fixed payments. This danger is called **financial risk**. That is why a company needs a sensible mix of debt and equity.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A company can use the following to pay for its business:",
+   "ask": "How many of the above are borrowed funds of the company?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Debentures",
+     "truth": true,
+     "why": "The people who buy them are **lenders** to the company."
+    },
+    {
+     "label": "2",
+     "text": "Retained earnings",
+     "truth": false,
+     "why": "This is profit that the company has kept instead of paying it out as dividend. It belongs to the **shareholders**."
+    },
+    {
+     "label": "3",
+     "text": "Public deposits",
+     "truth": true,
+     "why": "The company takes this money from the public and has to return it at a fixed time."
+    },
+    {
+     "label": "4",
+     "text": "Commercial paper",
+     "truth": true,
+     "why": "It is a written promise of the company to pay back money within **one year**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Owners' funds consist of equity share capital, preference share capital and reserves and surpluses or retained earnings. Borrowed funds can be loans, debentures, public deposits and so on, borrowed from banks, debenture holders and the public.",
+    "basis": "NCERT Class XII, Business Studies Part II, \"Financial Management\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/lebs201.pdf"
+   },
+   {
+    "claim": "Interest on borrowed funds has to be paid regardless of whether the firm has earned a profit, and borrowed funds have to be repaid at a fixed time. The risk of default on payment is known as financial risk. A firm needs a judicious mix of debt and equity.",
+    "basis": "NCERT Class XII, Business Studies Part II, \"Financial Management\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/lebs201.pdf"
+   },
+   {
+    "claim": "Shareholders' funds involve no commitment regarding returns or repayment. Retained earnings are profits re-invested in the business instead of being paid as dividend.",
+    "basis": "NCERT Class XII, Business Studies Part II, \"Financial Management\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/lebs201.pdf"
+   },
+   {
+    "claim": "Commercial paper is an unsecured promissory note with a tenor of seven days to one year.",
+    "basis": "RBI Master Direction on Commercial Paper and Non-Convertible Debentures of original or initial maturity upto one year, 3 January 2024: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12592"
+   }
+  ]
+ },
+ {
+  "id": "n15-6",
+  "point": "15.6",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Trade Receivables Discounting System (TReDS), on which financiers bid for the unpaid bills of micro, small and medium enterprises (MSMEs), consider the following statements:\n\n1. After accepting a bill on TReDS, the buyer can pay less if it has a complaint about the quality of the goods.\n\n2. All operating Central Public Sector Enterprises have to settle the bills of their MSME suppliers through a TReDS platform.\n\n3. An MSME that supplies to a Central Public Sector Enterprise has to take early payment by getting its bill discounted on TReDS.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "On TReDS a small supplier can get its money **before the due date** from a financier, at a discount. On the due date the buyer pays the financier.\n\n- **Statement 1: not correct.** Once the buyer has accepted the bill, it must pay on the due date. It **cannot cut the amount** because of quality or anything else.\n- **Statement 2: correct.** The Ministry of MSME made this compulsory by a notification of **30 June 2026**.\n- **Statement 3: not correct.** Only the **route** is compulsory. The MSME can choose whether to have the bill discounted or just use the platform to be paid.\n\n**What changed after the book:** apart from this notification, the RBI issued new TReDS Directions in June 2026. As before, financing is 'without recourse' to the seller: if the buyer does not pay, the financier cannot ask the MSME for the money.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Trade Receivables Discounting System (TReDS), on which financiers bid for the unpaid bills of micro, small and medium enterprises (MSMEs), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "After accepting a bill on TReDS, the buyer can pay less if it has a complaint about the quality of the goods.",
+     "truth": false,
+     "why": "Once the buyer has accepted the bill, it must pay on the due date. It **cannot cut the amount** because of quality or anything else."
+    },
+    {
+     "label": "2",
+     "text": "All operating Central Public Sector Enterprises have to settle the bills of their MSME suppliers through a TReDS platform.",
+     "truth": true,
+     "why": "The Ministry of MSME made this compulsory by a notification of **30 June 2026**."
+    },
+    {
+     "label": "3",
+     "text": "An MSME that supplies to a Central Public Sector Enterprise has to take early payment by getting its bill discounted on TReDS.",
+     "truth": false,
+     "why": "Only the **route** is compulsory. The MSME can choose whether to have the bill discounted or just use the platform to be paid."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The buyer has an unconditional obligation to pay on the due date once the factoring unit is accepted, with no option for set-offs on account of quality of goods or otherwise. Factoring units are discounted without recourse to the seller, and the buyer makes the final payment to the financier on the due date.",
+    "basis": "RBI (Trade Receivables Discounting System) Directions, 2026, 23 June 2026: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13526"
+   },
+   {
+    "claim": "By a notification of 30 June 2026, all operating Central Public Sector Enterprises must route the settlement of MSME invoices through TReDS platforms. MSME suppliers have the option to convert approved invoices into cash before the due date.",
+    "basis": "PIB, \"Government Mandates TReDS for Settlement of All MSME Invoices by Central Public Sector Enterprises\", 10 July 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2283195"
+   },
+   {
+    "claim": "The notification does not mandate invoice discounting. MSMEs may avail financing or simply use the platform for settlement.",
+    "basis": "SCC Times, \"Mandatory Use of TReDS by CPSEs for MSME Invoice Payments\", 6 July 2026: https://www.scconline.com/blog/post/2026/07/06/msme-ministry-notifies-mandatory-use-of-treds-by-cpses/"
+   }
+  ]
+ },
+ {
+  "id": "n15-7",
+  "point": "15.7",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the overnight reference rates that are used in place of LIBOR, consider the following pairs:\n\n|  | Reference rate | Currency |\n| --- | --- | --- |\n| 1. | SOFR | US dollar |\n| 2. | SONIA | Pound sterling |\n| 3. | SARON | Swedish krona |\n| 4. | TONA | Japanese yen |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The London Interbank Offered Rate (LIBOR) was one name used for several currencies. In its place, **each currency has its own overnight rate**, and the full name often gives a hint of the country or city.\n\n- **Pair 1: correct.** The Secured Overnight Financing Rate is published by the Federal Reserve Bank of New York. It shows the cost of borrowing cash overnight against US Treasury securities.\n- **Pair 2: correct.** The Sterling Overnight Index Average is run by the Bank of England.\n- **Pair 3: not correct.** The Swiss Average Rate Overnight is for the **Swiss franc**.\n- **Pair 4: correct.** This is the Tokyo Overnight Average Rate.\n\nThe RBI told banks to move away from LIBOR completely from 1 July 2023 and not to use US dollar LIBOR in any new deal.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "With reference to the overnight reference rates that are used in place of LIBOR, consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "SOFR – US dollar",
+     "truth": true,
+     "why": "The Secured Overnight Financing Rate is published by the Federal Reserve Bank of New York. It shows the cost of borrowing cash overnight against US Treasury securities."
+    },
+    {
+     "label": "2",
+     "text": "SONIA – Pound sterling",
+     "truth": true,
+     "why": "The Sterling Overnight Index Average is run by the Bank of England."
+    },
+    {
+     "label": "3",
+     "text": "SARON – Swedish krona",
+     "truth": false,
+     "why": "The Swiss Average Rate Overnight is for the **Swiss franc**."
+    },
+    {
+     "label": "4",
+     "text": "TONA – Japanese yen",
+     "truth": true,
+     "why": "This is the Tokyo Overnight Average Rate."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Reference rate",
+    "Currency"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "SOFR is a broad measure of the cost of borrowing cash overnight collateralised by Treasury securities, published by the New York Fed.",
+    "basis": "Federal Reserve Bank of New York, Secured Overnight Financing Rate Data: https://www.newyorkfed.org/markets/reference-rates/sofr"
+   },
+   {
+    "claim": "The Bank of England runs SONIA (Sterling Overnight Index Average), the risk-free rate for sterling markets.",
+    "basis": "Bank of England, SONIA interest rate benchmark: https://www.bankofengland.co.uk/markets/sonia-benchmark"
+   },
+   {
+    "claim": "SARON (Swiss Average Rate Overnight) is the overnight reference rate for Swiss francs.",
+    "basis": "SIX, Swiss Average Rate Overnight (SARON): https://www.six-group.com/en/market-data/indices/switzerland/saron.html"
+   },
+   {
+    "claim": "The alternative rate for US dollar LIBOR is SOFR, for sterling LIBOR SONIA, for Swiss franc LIBOR SARON and for yen LIBOR the Tokyo Overnight Average Rate (TONA).",
+    "basis": "ISDA, supplement on LIBOR and other IBORs (alternative risk-free rates), 10 September 2019: https://www.isda.org/2019/09/10/supplement-to-the-plain-english-disclosures-for-derivatives-referencing-libor-and-other-ibors/"
+   },
+   {
+    "claim": "Banks were advised to complete the transition away from LIBOR from 1 July 2023 and to ensure that no new transaction is priced using US dollar LIBOR.",
+    "basis": "RBI press release \"Cessation of LIBOR: Complete Transition\", 12 May 2023: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=55671"
+   }
+  ]
+ },
+ {
+  "id": "n15-8",
+  "point": "15.7",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the overnight interest rate benchmarks MIBOR (Mumbai Interbank Outright Rate) and SORR (Secured Overnight Rupee Rate), consider the following statements:\n\n1. MIBOR is worked out from deals in the call money market, whereas SORR is worked out from repo deals.\n\n2. Both of them are published by Financial Benchmarks India Private Limited.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A benchmark is a rate to which other deals are linked, so it should come from a market where **many real deals** take place. In India, most overnight lending has moved from call money to repo.\n\n- **Statement 1: correct.** Call money is lent **without security**. In the repo deals used for SORR, the loan is backed by Government securities.\n- **Statement 2: correct.** This company runs benchmarks for interest rates and foreign exchange. It has published SORR since **7 July 2025**.\n\n**What changed after the book:** SORR is new. In its first weeks it was lower than MIBOR on almost every day. One likely reason is that a loan backed by securities carries less risk.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the overnight interest rate benchmarks MIBOR (Mumbai Interbank Outright Rate) and SORR (Secured Overnight Rupee Rate), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "MIBOR is worked out from deals in the call money market, whereas SORR is worked out from repo deals.",
+     "truth": true,
+     "why": "Call money is lent **without security**. In the repo deals used for SORR, the loan is backed by Government securities."
+    },
+    {
+     "label": "2",
+     "text": "Both of them are published by Financial Benchmarks India Private Limited.",
+     "truth": true,
+     "why": "This company runs benchmarks for interest rates and foreign exchange. It has published SORR since **7 July 2025**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "SORR is computed from trades in the tri-party repo and basket repo markets, and overnight MIBOR from trades in the call money market. Both are published by Financial Benchmarks India Private Limited, an administrator of benchmarks for interest rates and foreign exchange.",
+    "basis": "Business India, \"Secured Overnight Rupee Rate: Beginning of a journey\", 25 September 2025: https://businessindia.co/magazine/business-notes/secured-overnight-rupee-rate-beginning-of-a-journey"
+   },
+   {
+    "claim": "Of the first 29 days, SORR was lower than MIBOR on 28. SORR is based on transactions backed by Government securities, those for MIBOR are not collateralised.",
+    "basis": "Business India, \"Secured Overnight Rupee Rate: Beginning of a journey\", 25 September 2025: https://businessindia.co/magazine/business-notes/secured-overnight-rupee-rate-beginning-of-a-journey"
+   },
+   {
+    "claim": "Collateralised markets have become the dominant segment of the money market. Publication of SORR began on 7 July 2025.",
+    "basis": "RBI Annual Report 2025-26, Chapter V \"Financial Markets and Foreign Exchange Management\", 29 May 2026: https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1465"
+   },
+   {
+    "claim": "Call money means borrowing or lending in unsecured funds on an overnight basis.",
+    "basis": "RBI (Call, Notice and Term Money Markets) Directions, 2026, 30 November 2026: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13769"
+   },
+   {
+    "claim": "MIBOR draws on a progressively lower number and volume of deals, while repo markets account for 98 per cent of overnight transactions.",
+    "basis": "RBI, Report of the Committee on MIBOR Benchmark, 1 October 2024: https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1277"
+   }
+  ]
+ },
+ {
+  "id": "n15-9",
+  "point": "15.8",
+  "stem": "A bond with a face value of ₹1,000 pays interest at a fixed rate of 8 per cent a year. Its market price has fallen to ₹800. Which one of the following is correct?",
+  "options": {
+   "a": "A person who buys it now earns more than 8 per cent a year on the price paid",
+   "b": "The interest paid on the bond every year now comes down from ₹80 to ₹64",
+   "c": "The issuer has to raise the rate of interest on the bond to 10 per cent a year",
+   "d": "The issuer has to pay back only ₹800 for the bond when it reaches maturity"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The interest rate of a bond, called the **coupon**, is worked out on its **face value**. This bond therefore goes on paying ₹80 a year, whatever its market price is. A buyer who pays ₹800 and gets ₹80 a year earns **10 per cent** on the price. This is the **current yield**.\n\nThe yearly interest of ₹80, the coupon of 8 per cent and the repayment of ₹1,000 at maturity are fixed for this bond. The market price does not change them. So the price and the yield of a bond move in **opposite directions**. A buyer who holds this bond until maturity earns even more, because the issuer pays back ₹1,000 for a bond that cost ₹800.",
+  "facts": [
+   {
+    "claim": "The coupon is paid on the face value. On a fixed rate bond the coupon rate is fixed for the entire life of the bond.",
+    "basis": "RBI, Frequently Asked Questions on Government securities: https://www.rbi.org.in/scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "Current yield is the annual coupon as a percentage of the purchase price of the bond.",
+    "basis": "RBI, Frequently Asked Questions on Government securities: https://www.rbi.org.in/scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "The yield of a bond is inversely related to its price. When a bond sells at a discount, its yield to maturity is higher than its coupon yield.",
+    "basis": "RBI, Frequently Asked Questions on Government securities: https://www.rbi.org.in/scripts/FAQView.aspx?Id=79"
+   }
+  ]
+ },
+ {
+  "id": "n15-10",
+  "point": "15.9",
+  "asOf": "2026-12-21",
+  "stem": "With reference to Sovereign Gold Bonds, consider the following statements:\n\n1. They pay interest on the current market value of the gold they stand for.\n\n2. On maturity, the investor is paid in rupees and not in physical gold.\n\n3. Since April 2026, the gain at redemption is free of tax only for an individual who has held the bond from the day it was issued till maturity.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Sovereign Gold Bonds were issued by the RBI on behalf of the Government and are measured in grams of gold. The last series came out in February 2024. **The price of gold decides what the investor gets back, but not the interest.**\n\n- **Statement 1: not correct.** Interest is fixed at 2.50 per cent a year on the amount first invested, so it does not rise with the price of gold.\n- **Statement 2: correct.** The amount in rupees is based on the average closing price of gold on the three business days before repayment.\n- **Statement 3: correct.** A person who bought the bond later on a stock exchange does not get this exemption any more. Nor does a person who gives it back before maturity.\n\n**What changed after the book:** the condition in Statement 3 is new. The Finance Act, 2026 brought it in. Earlier, the law spoke only of redemption by an individual. It did not say when he or she must have bought the bond.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Sovereign Gold Bonds, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "They pay interest on the current market value of the gold they stand for.",
+     "truth": false,
+     "why": "Interest is fixed at 2.50 per cent a year on the amount first invested, so it does not rise with the price of gold."
+    },
+    {
+     "label": "2",
+     "text": "On maturity, the investor is paid in rupees and not in physical gold.",
+     "truth": true,
+     "why": "The amount in rupees is based on the average closing price of gold on the three business days before repayment."
+    },
+    {
+     "label": "3",
+     "text": "Since April 2026, the gain at redemption is free of tax only for an individual who has held the bond from the day it was issued till maturity.",
+     "truth": true,
+     "why": "A person who bought the bond later on a stock exchange does not get this exemption any more. Nor does a person who gives it back before maturity."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The bonds are issued by the RBI on behalf of the Government of India and are denominated in grams of gold.",
+    "basis": "RBI, Frequently Asked Questions: Sovereign Gold Bond Scheme, updated as on 4 February 2019: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=109"
+   },
+   {
+    "claim": "Interest is a fixed 2.50 per cent a year on the amount of the initial investment.",
+    "basis": "RBI, Frequently Asked Questions: Sovereign Gold Bond Scheme, updated as on 4 February 2019: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=109"
+   },
+   {
+    "claim": "No new series has been issued since February 2024.",
+    "basis": "Outlook Business, Sovereign Gold Bond issuance paused since February 2024, July 2025: https://www.outlookbusiness.com/ampstories/markets/sovereign-gold-bond-issuance-paused-since-feb-2024heres-when-next-tranche-may-arrive"
+   },
+   {
+    "claim": "Redemption is in Indian rupees, on the simple average of the closing price of gold of the previous three business days.",
+    "basis": "RBI, Frequently Asked Questions: Sovereign Gold Bond Scheme, updated as on 4 February 2019: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=109"
+   },
+   {
+    "claim": "The exemption from capital gains tax is available only where the bond is subscribed to at the original issue and held continuously until redemption on maturity, from the tax year 2026-27.",
+    "basis": "Budget 2026-27, Memorandum explaining the provisions in the Finance Bill, 2026 (clause 35): https://www.indiabudget.gov.in/doc/memo.pdf"
+   },
+   {
+    "claim": "Section 43 of the Act replaced section 70(1)(x) of the Income-tax Act, 2025. It now covers redemption of a Sovereign Gold Bond \"if held by an individual from the date of original issue till maturity\".",
+    "basis": "Finance Act, 2026, Gazette of India, 30 March 2026: https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+   },
+   {
+    "claim": "Before the change, section 70(1)(x) spoke of a Sovereign Gold Bond \"by way of redemption, by an individual\", with no condition about the original issue or maturity.",
+    "basis": "NISM blog, \"How Budget 2026 changes Sovereign Gold Bond (SGB) taxation?\": https://www.nism.ac.in/blog/how-budget-2026-changes-sovereign-gold-bond-sgb-taxation"
+   }
+  ]
+ },
+ {
+  "id": "n15-11",
+  "point": "15.9",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | Government security | Its purpose or feature |\n| --- | --- | --- |\n| 1. | Special securities given to oil marketing companies | Given in place of a cash subsidy |\n| 2. | Recapitalisation bonds | Issued to add to the capital of public sector banks |\n| 3. | Floating Rate Savings Bonds, 2020 | Interest rate linked to the RBI's repo rate |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Besides its ordinary bonds, the Government issues some securities for a special purpose. **Ask who receives the security and what it is meant to do.**\n\n- **Pair 1: correct.** These \"oil bonds\" made up for a subsidy that the Government did not pay in cash. Fertiliser companies and the Food Corporation of India got such securities as well.\n- **Pair 2: correct.** Recapitalisation means adding to the capital of a bank. The Government issued such securities to some public sector banks in 2018.\n- **Pair 3: not correct.** The rate is linked to the rate on the National Savings Certificate (NSC). It is 0.35 percentage points above the NSC rate and is reset every six months.\n\nIn the Budget papers for 2026-27, no oil bonds are left to be repaid at the end of 2025-26, but recapitalisation bonds still are.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Special securities given to oil marketing companies – Given in place of a cash subsidy",
+     "truth": true,
+     "why": "These \"oil bonds\" made up for a subsidy that the Government did not pay in cash. Fertiliser companies and the Food Corporation of India got such securities as well."
+    },
+    {
+     "label": "2",
+     "text": "Recapitalisation bonds – Issued to add to the capital of public sector banks",
+     "truth": true,
+     "why": "Recapitalisation means adding to the capital of a bank. The Government issued such securities to some public sector banks in 2018."
+    },
+    {
+     "label": "3",
+     "text": "Floating Rate Savings Bonds, 2020 – Interest rate linked to the RBI's repo rate",
+     "truth": false,
+     "why": "The rate is linked to the rate on the National Savings Certificate (NSC). It is 0.35 percentage points above the NSC rate and is reset every six months."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   },
+   "columns": [
+    "Government security",
+    "Its purpose or feature"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Special securities were issued to oil marketing companies, fertiliser companies and the Food Corporation of India as compensation in lieu of cash subsidies.",
+    "basis": "RBI, Frequently Asked Questions: Government Securities Market in India, A Primer, 1 April 2020: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "The Government issued Bank Recapitalisation Bonds to specific public sector banks in 2018.",
+    "basis": "RBI, Frequently Asked Questions: Government Securities Market in India, A Primer, 1 April 2020: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "The coupon of the Floating Rate Savings Bonds is linked to the prevailing NSC rate with a spread of 35 basis points and is reset half-yearly.",
+    "basis": "RBI notification, Floating Rate Savings Bonds 2020 (Taxable), 26 June 2020, updated on 27 June 2022: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11923&Mode=0"
+   },
+   {
+    "claim": "Table 2E shows no special securities of oil marketing companies outstanding in the revised figures for 2025-26; table 2J still lists the securities given to public sector banks for recapitalisation.",
+    "basis": "Receipt Budget 2026-27, tables 2E and 2J: https://www.indiabudget.gov.in/doc/rec/allrec.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n15-12",
+  "point": "15.10",
+  "asOf": "2026-12-21",
+  "stem": "With reference to debentures issued by companies in India, consider the following statements:\n\n1. A company cannot issue debentures that give their holders a right to vote.\n\n2. Debentures that can be converted into shares need a special resolution passed at a general meeting of the company.\n\n3. A 'secured' debenture means that the Government has guaranteed its repayment.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A debenture is **proof of a debt**. Its holder has lent money to the company and has not become an owner.\n\n- **Statement 1: correct.** The Companies Act, 2013 does not allow debentures that carry voting rights.\n- **Statement 2: correct.** The Act asks for this whether the debentures can be converted fully or partly.\n- **Statement 3: not correct.** Secured debentures are backed by a charge on the properties or assets of the company, or of a company in its group. The value of these must be enough to repay the debt with interest. As an exception, a Government guarantee can take the place of the charge when a Government company issues the debentures.\n\nBefore a company offers debentures to the public, it must appoint a debenture trustee, who protects the interests of the holders.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to debentures issued by companies in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A company cannot issue debentures that give their holders a right to vote.",
+     "truth": true,
+     "why": "The Companies Act, 2013 does not allow debentures that carry voting rights."
+    },
+    {
+     "label": "2",
+     "text": "Debentures that can be converted into shares need a special resolution passed at a general meeting of the company.",
+     "truth": true,
+     "why": "The Act asks for this whether the debentures can be converted fully or partly."
+    },
+    {
+     "label": "3",
+     "text": "A 'secured' debenture means that the Government has guaranteed its repayment.",
+     "truth": false,
+     "why": "Secured debentures are backed by a charge on the properties or assets of the company, or of a company in its group. The value of these must be enough to repay the debt with interest. As an exception, a Government guarantee can take the place of the charge when a Government company issues the debentures."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No company shall issue any debentures carrying any voting rights.",
+    "basis": "Companies Act, 2013, section 71 (Debentures): https://ca2013.com/debentures/"
+   },
+   {
+    "claim": "An issue of debentures with an option to convert them into shares, wholly or partly, needs a special resolution passed at a general meeting.",
+    "basis": "Companies Act, 2013, section 71 (Debentures): https://ca2013.com/debentures/"
+   },
+   {
+    "claim": "A debenture is an instrument of a company evidencing a debt; a trustee must be appointed before an offer to the public and must protect the interests of the holders.",
+    "basis": "Companies Act, 2013, section 71 (Debentures): https://ca2013.com/debentures/"
+   },
+   {
+    "claim": "Secured debentures are secured by a charge on the properties or assets of the company or its subsidiaries, holding company or associate companies, of a value sufficient for the due repayment with interest; the charge is not required for a Government company whose issue is fully secured by a Government guarantee.",
+    "basis": "Companies (Share Capital and Debentures) Rules, 2014, rule 18: https://ca2013.com/rule-18-companies-share-capital-and-debentures-rules-2014/"
+   }
+  ]
+ },
+ {
+  "id": "n15-13",
+  "point": "15.11",
+  "asOf": "2026-12-21",
+  "stem": "With reference to municipal bonds, which city bodies issue to raise money, consider the following statements:\n\n1. A revenue bond of a city body is repaid out of its general income, such as property tax.\n\n2. The Union Budget of 2026-27 proposed an incentive for a single bond issue of more than ₹1,000 crore.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "For any municipal bond, first ask **where the money for repayment will come from**.\n\n- **Statement 1: not correct.** A revenue bond is repaid from what a particular project earns, such as tolls or lease fees. It is the general obligation bond that rests on the overall financial strength of the city body.\n- **Statement 2: correct.** The proposed incentive is ₹100 crore. Its aim is to encourage large cities to issue municipal bonds of higher value.\n\n**What changed after the book:** the incentive for very large issues is new. The older incentive under the AMRUT scheme, for issues of up to ₹200 crore, continues for smaller and medium towns.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to municipal bonds, which city bodies issue to raise money, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A revenue bond of a city body is repaid out of its general income, such as property tax.",
+     "truth": false,
+     "why": "A revenue bond is repaid from what a particular project earns, such as tolls or lease fees. It is the general obligation bond that rests on the overall financial strength of the city body."
+    },
+    {
+     "label": "2",
+     "text": "The Union Budget of 2026-27 proposed an incentive for a single bond issue of more than ₹1,000 crore.",
+     "truth": true,
+     "why": "The proposed incentive is ₹100 crore. Its aim is to encourage large cities to issue municipal bonds of higher value."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "General obligation bonds are backed by the overall financial strength of the issuer; revenue bonds are repaid from the revenues of specific projects, such as highway tolls or lease fees.",
+    "basis": "Mongabay-India, \"Municipal bonds need more than incentives to fund India's cities\" (commentary), 11 March 2026: https://india.mongabay.com/2026/03/municipal-bonds-need-more-than-incentives-to-fund-indias-cities-commentary/"
+   },
+   {
+    "claim": "The Budget proposed an incentive of ₹100 crore for a single bond issuance of more than ₹1,000 crore, to encourage large cities to issue municipal bonds of higher value; the AMRUT incentive for issuances up to ₹200 crore continues for smaller and medium towns.",
+    "basis": "Budget Speech 2026-27, paragraph 46: https://www.indiabudget.gov.in/doc/budget_speech.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n15-14",
+  "point": "15.12",
+  "asOf": "2026-12-21",
+  "stem": "A person can save tax on some long-term capital gains by putting them in certain notified bonds. This benefit was in section 54EC of the Income-tax Act, 1961 and is now in section 85 of the Income-tax Act, 2025. With reference to it, consider the following statements:\n\n1. The benefit is also available on the gain from selling listed shares.\n\n2. The investment that counts for it cannot be more than ₹50 lakh in the year of the sale and the next year taken together.\n\n3. Bonds of the Indian Renewable Energy Development Agency (IREDA) were made eligible for it in 2025.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The relief is meant for people who sell **land or a building** and put the gain in certain bonds, such as those of REC, a Government company that lends for power projects.\n\n- **Statement 1: not correct.** The gain must come from the sale of land or a building, or both, and must be invested within six months of the sale.\n- **Statement 2: correct.** One ceiling covers both years, so spreading the investment over two years does not double it.\n- **Statement 3: correct.** The tax department notified them with effect from 9 July 2025. The money raised is to be used for renewable energy projects.\n\nIf the holder sells the bonds or takes a loan against them within five years, the gain becomes taxable. **What changed after the book:** the new Act gave the benefit a new section number, and bonds of IREDA and of HUDCO (Housing and Urban Development Corporation) were added in 2025.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A person can save tax on some long-term capital gains by putting them in certain notified bonds. This benefit was in section 54EC of the Income-tax Act, 1961 and is now in section 85 of the Income-tax Act, 2025. With reference to it, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The benefit is also available on the gain from selling listed shares.",
+     "truth": false,
+     "why": "The gain must come from the sale of land or a building, or both, and must be invested within six months of the sale."
+    },
+    {
+     "label": "2",
+     "text": "The investment that counts for it cannot be more than ₹50 lakh in the year of the sale and the next year taken together.",
+     "truth": true,
+     "why": "One ceiling covers both years, so spreading the investment over two years does not double it."
+    },
+    {
+     "label": "3",
+     "text": "Bonds of the Indian Renewable Energy Development Agency (IREDA) were made eligible for it in 2025.",
+     "truth": true,
+     "why": "The tax department notified them with effect from 9 July 2025. The money raised is to be used for renewable energy projects."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The gain must arise from the transfer of land or building, or both, and be invested within six months; the investment shall not exceed ₹50 lakh in the year of transfer and in the subsequent tax year.",
+    "basis": "Income-tax Act, 2025, section 85, Income Tax Department: https://www.incometaxindia.gov.in/w/section-85-59"
+   },
+   {
+    "claim": "Eligible bonds are redeemable after five years and are issued by the National Highways Authority of India or the Rural Electrification Corporation, or are other bonds notified by the Central Government; a transfer, or a loan on the security of the bond, within five years makes the gain taxable.",
+    "basis": "Income-tax Act, 2025, section 85, Income Tax Department: https://www.incometaxindia.gov.in/w/section-85-59"
+   },
+   {
+    "claim": "Bonds of IREDA were notified as a long-term specified asset under section 54EC from 9 July 2025, and the money is to be used for renewable energy projects.",
+    "basis": "PIB, \"Centre Grants Section 54EC Tax Benefit Status to IREDA Bonds\", 10 July 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2143668"
+   },
+   {
+    "claim": "Bonds of the Housing and Urban Development Corporation (HUDCO) issued on or after 1 April 2025 and redeemable after five years were notified for section 54EC by Notification No. 31/2025 of 7 April 2025.",
+    "basis": "TaxGuru, \"HUDCO Bonds Notified as Long-Term Assets for Section 54EC\" (CBDT Notification No. 31/2025, 7 April 2025): https://taxguru.in/income-tax/hudco-bonds-notified-long-term-assets-section-54ec.html"
+   }
+  ]
+ },
+ {
+  "id": "n15-15",
+  "point": "15.12",
+  "asOf": "2026-12-21",
+  "stem": "Some investors pay for a programme that helps girls to learn better. The money is raised through a social impact bond, also called a \"pay for success\" contract. As a rule, when are the investors repaid?",
+  "options": {
+   "a": "On fixed dates, whether or not the programme gives good results",
+   "b": "When the families of the girls have paid the fees of the programme",
+   "c": "When the bond has been sold to other investors on a stock exchange",
+   "d": "When the results that were agreed in advance have been achieved"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "In a social impact bond, **repayment depends on results**. The investors give the money at the start. If the agreed results are measured and achieved, an \"outcome payer\", which is often a government body and sometimes a charity, pays for them. The investors then get their money back, often with a return. If the results are not achieved, the investors can lose money.\n\nOne example of this model is the Educate Girls development impact bond in the Bhilwara district of Rajasthan, which began in 2015. There, a charity and not the Government paid for the results. The programme crossed its final targets for enrolment and learning, and the investor got its money back with a return of 15 per cent a year.",
+  "facts": [
+   {
+    "claim": "Impact bonds have two features: payment for the achievement of measurable outcomes, and up-front financing from a third party that is repaid based on the outcomes achieved. They have also been called \"pay-for-success\".",
+    "basis": "Government Outcomes Lab, University of Oxford, \"Social outcomes partnerships\" (impact bonds): https://golab.bsg.ox.ac.uk/the-basics/impact-bonds/"
+   },
+   {
+    "claim": "Typically the investment is repaid only if the agreed outcomes are achieved, often with some additional return; outcome payers are often government bodies and in some cases philanthropic funds; the investor bears the financial risk of failure.",
+    "basis": "Government Outcomes Lab, University of Oxford, \"Social outcomes partnerships\" (impact bonds): https://golab.bsg.ox.ac.uk/the-basics/impact-bonds/"
+   },
+   {
+    "claim": "The Educate Girls bond was launched in Bhilwara, Rajasthan in 2015; the Children's Investment Fund Foundation was the outcome payer; it reached 116 per cent of its enrolment target and 160 per cent of its learning target, and the investor was repaid with a 15 per cent internal rate of return.",
+    "basis": "Brookings, \"Are impact bonds delivering outcomes and paying out returns?\", September 2020: https://www.brookings.edu/wp-content/uploads/2020/09/Are-impact-bonds-delivering-outcomes-and-paying-out-returns-FINAL.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n15-16",
+  "point": "15.13",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Electoral Bond Scheme, 2018, consider the following statements:\n\n1. The bonds were issued by the State Bank of India (SBI), and buyers had to meet the \"know your customer\" (KYC) rules.\n\n2. A political party earned interest on a bond until it encashed it.\n\n3. The Supreme Court held that the scheme violated the voters' right to information.\n\n4. After the judgment of the Supreme Court, a company can no longer give money to a political party.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1, 2 and 3 only",
+   "c": "2 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An electoral bond was a **bearer instrument for giving money to a political party**. It did not carry the name of the buyer.\n\n- **Statement 1: correct.** SBI was the bank authorised to issue and encash the bonds. An application that did not meet the KYC rules was to be rejected.\n- **Statement 2: not correct.** No interest was payable. A bond was valid for 15 days from the date of issue.\n- **Statement 3: correct.** On 15 February 2024, five judges held that it violated Article 19(1)(a) of the Constitution.\n- **Statement 4: not correct.** The Court did not ban such contributions. It struck down the change of 2017 that had removed the limit on them. That limit was 7.5 per cent of the average net profit of the last three years.\n\nThe Court told SBI to stop issuing the bonds and to give the details of the purchases made since 12 April 2019 to the Election Commission, which was to publish them.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Electoral Bond Scheme, 2018, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The bonds were issued by the State Bank of India (SBI), and buyers had to meet the \"know your customer\" (KYC) rules.",
+     "truth": true,
+     "why": "SBI was the bank authorised to issue and encash the bonds. An application that did not meet the KYC rules was to be rejected."
+    },
+    {
+     "label": "2",
+     "text": "A political party earned interest on a bond until it encashed it.",
+     "truth": false,
+     "why": "No interest was payable. A bond was valid for 15 days from the date of issue."
+    },
+    {
+     "label": "3",
+     "text": "The Supreme Court held that the scheme violated the voters' right to information.",
+     "truth": true,
+     "why": "On 15 February 2024, five judges held that it violated Article 19(1)(a) of the Constitution."
+    },
+    {
+     "label": "4",
+     "text": "After the judgment of the Supreme Court, a company can no longer give money to a political party.",
+     "truth": false,
+     "why": "The Court did not ban such contributions. It struck down the change of 2017 that had removed the limit on them. That limit was 7.5 per cent of the average net profit of the last three years."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The bond was in the nature of a promissory note, a bearer instrument that did not carry the name of the buyer; SBI was authorised to issue and encash it; an application that was not KYC compliant was to be rejected; it was valid for fifteen days; no interest was payable (paragraph 24).",
+    "basis": "Supreme Court of India, Association for Democratic Reforms v. Union of India, judgment of 15 February 2024: https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf"
+   },
+   {
+    "claim": "The scheme violates Article 19(1)(a); the deletion of the proviso to section 182(1) of the Companies Act, which permitted unlimited corporate contributions, is arbitrary and violates Article 14 (paragraph 216).",
+    "basis": "Supreme Court of India, Association for Democratic Reforms v. Union of India, judgment of 15 February 2024: https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf"
+   },
+   {
+    "claim": "Before the change of 2017, a company could contribute up to 7.5 per cent of its average net profits of the three preceding financial years (paragraph 7).",
+    "basis": "Supreme Court of India, Association for Democratic Reforms v. Union of India, judgment of 15 February 2024: https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf"
+   },
+   {
+    "claim": "SBI was to stop the issue of the bonds and submit details of purchases since 12 April 2019 to the Election Commission, which was to publish them on its website (paragraph 219).",
+    "basis": "Supreme Court of India, Association for Democratic Reforms v. Union of India, judgment of 15 February 2024: https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf"
+   },
+   {
+    "claim": "A five-judge Constitution Bench struck down the scheme unanimously on 15 February 2024 for violating the right to information of voters.",
+    "basis": "Supreme Court Observer, \"Electoral Bonds Constitution Bench | Judgement Summary\": https://www.scobserver.in/reports/electoral-bonds-constitution-bench-judgement-summary/"
+   }
+  ]
+ },
+ {
+  "id": "n15-17",
+  "point": "15.14",
+  "stem": "Consider the following pairs:\n\n|  | Kind of bond | What it means |\n| --- | --- | --- |\n| 1. | Callable bond | The issuer may repay it before its due date |\n| 2. | Puttable bond | The investor may sell it back to the issuer before its due date |\n| 3. | Zero-coupon bond | It pays no interest during its life and is sold below its face value |\n| 4. | Junk bond | It has a high credit rating and so pays low interest |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Two ideas solve this question: **who has the right to end the bond early**, and **how a higher risk brings a higher return**.\n\n- **Pair 1: correct.** The issuer has a \"call\" option. When it uses the option, it pays off the bond early and stops paying interest.\n- **Pair 2: correct.** The investor has a \"put\" option, which is the right to sell the bond to the issuer while the bond is still running.\n- **Pair 3: correct.** The investor pays a lower price at the start and gets the full face value when the bond matures.\n- **Pair 4: not correct.** A junk bond has a low credit rating. It usually offers a higher return because the risk of default is higher.\n\nOne bond can have both a call and a put option. The first security of the Government of India with both was issued in 2002.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Callable bond – The issuer may repay it before its due date",
+     "truth": true,
+     "why": "The issuer has a \"call\" option. When it uses the option, it pays off the bond early and stops paying interest."
+    },
+    {
+     "label": "2",
+     "text": "Puttable bond – The investor may sell it back to the issuer before its due date",
+     "truth": true,
+     "why": "The investor has a \"put\" option, which is the right to sell the bond to the issuer while the bond is still running."
+    },
+    {
+     "label": "3",
+     "text": "Zero-coupon bond – It pays no interest during its life and is sold below its face value",
+     "truth": true,
+     "why": "The investor pays a lower price at the start and gets the full face value when the bond matures."
+    },
+    {
+     "label": "4",
+     "text": "Junk bond – It has a high credit rating and so pays low interest",
+     "truth": false,
+     "why": "A junk bond has a low credit rating. It usually offers a higher return because the risk of default is higher."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Kind of bond",
+    "What it means"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Callable or redeemable bonds can be paid off by the issuer before the maturity date, and the issuer then stops making interest payments.",
+    "basis": "Investor.gov (US SEC), Callable or Redeemable Bonds: https://www.investor.gov/introduction-investing/investing-basics/glossary/callable-or-redeemable-bonds"
+   },
+   {
+    "claim": "A call option lets the issuer buy back the bond, and a put option lets the investor sell the bond to the issuer, during the currency of the bond; the first Government security with both options was issued on 18 July 2002.",
+    "basis": "RBI, Frequently Asked Questions: Government Securities Market in India, A Primer, 1 April 2020: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "Zero coupon bonds pay no interest during their life; investors buy them at a deep discount from the face value, which they receive at maturity.",
+    "basis": "Investor.gov (US SEC), Zero Coupon Bond: https://www.investor.gov/introduction-investing/investing-basics/glossary/zero-coupon-bond"
+   },
+   {
+    "claim": "High-yield or junk bonds have low ratings and are typically issued at a higher yield, reflecting the higher risk of default.",
+    "basis": "Investor.gov (US SEC), High-yield Bond (or Junk Bond): https://www.investor.gov/introduction-investing/investing-basics/glossary/high-yield-bond-or-junk-bond"
+   }
+  ]
+ },
+ {
+  "id": "n15-18",
+  "point": "15.15",
+  "asOf": "2026-12-21",
+  "stem": "Some funds are built up in advance to meet a debt that will or may have to be paid later. With reference to such funds, consider the following statements:\n\n1. The Consolidated Sinking Fund (CSF) helps State Governments to repay their debt.\n\n2. A listed company that issues debentures has to build up a Debenture Redemption Reserve out of its profits.\n\n3. The Guarantee Redemption Fund (GRF) helps a State to pay when a guarantee given by it is called upon.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Match each fund with **the promise it protects**. The CSF is for what a State has borrowed, and the GRF is for what a State has guaranteed.\n\n- **Statement 1: correct.** States put money into it by choice, and the RBI manages it for them. It was set up in 1999.\n- **Statement 2: not correct.** Listed companies were freed from this reserve in 2019. For the unlisted companies that still need it, it was cut from 25 to 10 per cent of the outstanding debentures.\n- **Statement 3: correct.** A State may guarantee the loan of an enterprise that it owns. If the enterprise defaults, the State may have to pay, and the GRF is meant for this.\n\nA State can also take an advance from the RBI, called the Special Drawing Facility, against its money in the CSF and the GRF.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Some funds are built up in advance to meet a debt that will or may have to be paid later. With reference to such funds, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Consolidated Sinking Fund (CSF) helps State Governments to repay their debt.",
+     "truth": true,
+     "why": "States put money into it by choice, and the RBI manages it for them. It was set up in 1999."
+    },
+    {
+     "label": "2",
+     "text": "A listed company that issues debentures has to build up a Debenture Redemption Reserve out of its profits.",
+     "truth": false,
+     "why": "Listed companies were freed from this reserve in 2019. For the unlisted companies that still need it, it was cut from 25 to 10 per cent of the outstanding debentures."
+    },
+    {
+     "label": "3",
+     "text": "The Guarantee Redemption Fund (GRF) helps a State to pay when a guarantee given by it is called upon.",
+     "truth": true,
+     "why": "A State may guarantee the loan of an enterprise that it owns. If the enterprise defaults, the State may have to pay, and the GRF is meant for this."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The RBI administers the CSF and the GRF on behalf of the States from their voluntary contributions; the CSF is an amortisation fund for repayment of State debt and the GRF meets obligations arising from guarantees; the CSF was set up in 1999.",
+    "basis": "RBI, Report of the Advisory Committee on Ways and Means Advances to State Governments, 29 September 2026, chapter VII: https://rbi.org.in/ScriptS/PublicationReportDetails.aspx?ID=1329"
+   },
+   {
+    "claim": "State guarantees may help State-owned enterprises to borrow at a lower cost, but an invocation after a default can hurt the State; the Special Drawing Facility is provided against contributions in the CSF and the GRF.",
+    "basis": "RBI, Report of the Advisory Committee on Ways and Means Advances to State Governments, 29 September 2026, chapter VII: https://rbi.org.in/ScriptS/PublicationReportDetails.aspx?ID=1329"
+   },
+   {
+    "claim": "The Debenture Redemption Reserve requirement was removed for listed companies, NBFCs and housing finance companies, and cut from 25 to 10 per cent for unlisted companies, in August 2019.",
+    "basis": "PIB, \"Government removes Debenture Redemption Reserve requirement for Listed Companies, NBFCs and HFCs\", 19 August 2019: https://pib.gov.in/PressReleasePage.aspx?PRID=1582337"
+   },
+   {
+    "claim": "The current rule 18(7) keeps the reserve at ten per cent of the outstanding debentures for other unlisted companies and does not require it for listed companies.",
+    "basis": "Companies (Share Capital and Debentures) Rules, 2014, rule 18: https://ca2013.com/rule-18-companies-share-capital-and-debentures-rules-2014/"
+   }
+  ]
+ }
+]

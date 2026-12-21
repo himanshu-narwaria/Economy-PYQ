@@ -1,0 +1,1647 @@
+[
+ {
+  "id": "n10-1",
+  "point": "10.3",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn a barter economy, two people can exchange goods directly only if each of them wants what the other has to offer.\n\n**Statement II:**  \nIn a barter economy, there is no common unit in which the value of all goods can be expressed.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both statements describe real drawbacks of barter, but they are two separate drawbacks.\n\n- **Statement I: correct.** This is the \"double coincidence of wants\". A weaver who wants rice must find a rice farmer who wants cloth. It arises because barter has no common **medium of exchange**.\n- **Statement II: correct.** Without money, the price of a pen has to be stated separately in pencils, in rice, in cloth and so on. This is the lack of a **unit of account**.\n\nII does not explain I. Even if everyone agreed on a common unit for stating values, the weaver would still have to find a farmer who wants cloth.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In a barter economy, two people can exchange goods directly only if each of them wants what the other has to offer.",
+     "truth": true,
+     "why": "This is the \"double coincidence of wants\". A weaver who wants rice must find a rice farmer who wants cloth. It arises because barter has no common **medium of exchange**."
+    },
+    {
+     "label": "2",
+     "text": "In a barter economy, there is no common unit in which the value of all goods can be expressed.",
+     "truth": true,
+     "why": "Without money, the price of a pen has to be stated separately in pencils, in rice, in cloth and so on. This is the lack of a **unit of account**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Barter needs a double coincidence of wants, so people face high costs in searching for a suitable person to trade with.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   },
+   {
+    "claim": "Money acts as a medium of exchange and, separately, as a unit of account in which the value of all goods and services can be expressed.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n10-2",
+  "point": "10.4",
+  "stem": "In a country with very high inflation, people hurry to turn their savings into gold and foreign currency. Shops, however, still quote their prices in the national currency and accept it for purchases. Which function of money has the national currency largely stopped performing?",
+  "options": {
+   "a": "Medium of exchange",
+   "b": "Store of value",
+   "c": "Unit of account",
+   "d": "Both medium of exchange and unit of account"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "People no longer trust the currency to hold its worth over time, so it has failed as a **store of value**. Rising prices eat into the purchasing power of money that is kept for later.\n\n- **Medium of exchange: still working.** Shops accept the currency for purchases.\n- **Unit of account: still working.** Prices are still quoted in it.\n- **Both together:** wrong for the same two reasons.\n\nGold, land, houses and bonds can also store value. What they lack is the easy, universal acceptance of money. For money to do this job well, its own value must be reasonably stable.",
+  "facts": [
+   {
+    "claim": "Money can store value only if its own value is sufficiently stable; a rising price level erodes its purchasing power.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   },
+   {
+    "claim": "Assets other than money, such as gold, landed property, houses and bonds, can also act as a store of value.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n10-3",
+  "point": "10.5",
+  "stem": "With reference to legal tender in India, consider the following statements:\n\n1. Coins of one rupee and above are legal tender for a sum of up to one thousand rupees.\n\n2. The one-rupee note issued by the Government of India is treated as a 'coin' under the Coinage Act, 2011.\n\n3. Banknotes issued by the Reserve Bank of India are legal tender only up to a limit fixed by law for each payment.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Coins are legal tender up to a limit; banknotes are not limited in this way.\n\n- **Statement 1: correct.** Section 6 of the Coinage Act, 2011 sets this limit. A half-rupee coin is legal tender only up to ₹10.\n- **Statement 2: correct.** Section 2 defines \"coin\" to include commemorative coins and the Government of India one-rupee note. Credit cards, debit cards and e-money are kept out.\n- **Statement 3: not correct.** Only coins have such a limit. Under section 26 of the RBI Act, 1934, a banknote is legal tender anywhere in India for the amount written on it, and there is no legal-tender limit on the total paid in notes. (Tax law separately bars receiving ₹2 lakh or more in cash.)\n\nNobody can be forced to take coins beyond the limit, but a person may accept more of their own choice.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to legal tender in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Coins of one rupee and above are legal tender for a sum of up to one thousand rupees.",
+     "truth": true,
+     "why": "Section 6 of the Coinage Act, 2011 sets this limit. A half-rupee coin is legal tender only up to ₹10."
+    },
+    {
+     "label": "2",
+     "text": "The one-rupee note issued by the Government of India is treated as a 'coin' under the Coinage Act, 2011.",
+     "truth": true,
+     "why": "Section 2 defines \"coin\" to include commemorative coins and the Government of India one-rupee note. Credit cards, debit cards and e-money are kept out."
+    },
+    {
+     "label": "3",
+     "text": "Banknotes issued by the Reserve Bank of India are legal tender only up to a limit fixed by law for each payment.",
+     "truth": false,
+     "why": "Only coins have such a limit. Under section 26 of the RBI Act, 1934, a banknote is legal tender anywhere in India for the amount written on it, and there is no legal-tender limit on the total paid in notes. (Tax law separately bars receiving ₹2 lakh or more in cash.)"
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A coin of any denomination not lower than one rupee is legal tender for any sum not exceeding one thousand rupees (section 6).",
+    "basis": "The Coinage Act, 2011, text on the RBI site: https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/COIN281114.pdf"
+   },
+   {
+    "claim": "\"Coin\" includes commemorative coins and the Government of India one-rupee note, and excludes credit cards, debit cards, postal orders and e-money (section 2).",
+    "basis": "The Coinage Act, 2011, text on the RBI site: https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/COIN281114.pdf"
+   },
+   {
+    "claim": "Every banknote issued by the RBI is legal tender at any place in India for the amount expressed in it; accepting coins beyond the limit voluntarily is not prohibited.",
+    "basis": "RBI, FAQs on Indian Currency (15 April 2025): https://rbidocs.rbi.org.in/rdocs/faqs/PDFs/INDIANCURRENCY15042025.PDF"
+   },
+   {
+    "claim": "No person shall receive two lakh rupees or more except through banking or other electronic modes (from 1 April 2026).",
+    "basis": "Income-tax Act, 2025, section 186: https://www.aubsp.com/income-tax-act-2025-section-186/"
+   }
+  ]
+ },
+ {
+  "id": "n10-4",
+  "point": "10.6",
+  "stem": "With reference to the demonetisation of banknotes in India, consider the following statements:\n\n1. Notes of ₹1,000 were demonetised in 1946, in 1978 and in 2016.\n\n2. Notes of ₹500 were demonetised in 1978.\n\n3. Notes of ₹10,000 were demonetised in 1946 and in 1978.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Match each year with its notes: **1946** – ₹500, ₹1,000, ₹10,000; **1978** – ₹1,000, ₹5,000, ₹10,000; **2016** – ₹500, ₹1,000.\n\n- **Statement 1: correct.** It is the one denomination hit all three times. It was brought back in 1954 and again in 2000.\n- **Statement 2: not correct.** The 1978 step covered ₹1,000, ₹5,000 and ₹10,000. The ₹500 note was demonetised in 1946 and in 2016; after 1946 it was not issued again until 1987.\n- **Statement 3: correct.** The ₹10,000 note, first printed in 1938, was demonetised in January 1946, reintroduced in 1954 and demonetised again in January 1978.\n\nSo two statements are correct.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the demonetisation of banknotes in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Notes of ₹1,000 were demonetised in 1946, in 1978 and in 2016.",
+     "truth": true,
+     "why": "It is the one denomination hit all three times. It was brought back in 1954 and again in 2000."
+    },
+    {
+     "label": "2",
+     "text": "Notes of ₹500 were demonetised in 1978.",
+     "truth": false,
+     "why": "The 1978 step covered ₹1,000, ₹5,000 and ₹10,000. The ₹500 note was demonetised in 1946 and in 2016; after 1946 it was not issued again until 1987."
+    },
+    {
+     "label": "3",
+     "text": "Notes of ₹10,000 were demonetised in 1946 and in 1978.",
+     "truth": true,
+     "why": "The ₹10,000 note, first printed in 1938, was demonetised in January 1946, reintroduced in 1954 and demonetised again in January 1978."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In January 1946 notes of ₹500, ₹1,000 and ₹10,000 were demonetised to curb unaccounted money.",
+    "basis": "RBI History, chronology 1935 to 1949: https://rbi.org.in/scripts/his_Chro1935to1949.aspx"
+   },
+   {
+    "claim": "Notes of ₹1,000, ₹5,000 and ₹10,000 were reintroduced in 1954 and demonetised again in January 1978.",
+    "basis": "RBI Monetary Museum, Republic India issues: https://rbi.org.in/Scripts/pm_republicindia.aspx; RBI History, chronology 1968 to 1985: https://www.rbi.org.in/scripts/his_Chro1968to1985.aspx"
+   },
+   {
+    "claim": "Notes of ₹500 and ₹1,000 lost legal tender status from the midnight of 8 November 2016; the ₹10,000 note was first printed in 1938.",
+    "basis": "RBI, FAQs on Indian Currency (15 April 2025): https://rbidocs.rbi.org.in/rdocs/faqs/PDFs/INDIANCURRENCY15042025.PDF"
+   },
+   {
+    "claim": "The ₹500 note was introduced again in October 1987 and the ₹1,000 note in October 2000.",
+    "basis": "RBI Monetary Museum, Republic India issues: https://rbi.org.in/Scripts/pm_republicindia.aspx"
+   }
+  ]
+ },
+ {
+  "id": "n10-5",
+  "point": "10.7",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the ₹2,000 banknote, consider the following statements:\n\n1. It ceased to be legal tender when bank branches stopped accepting it in October 2023.\n\n2. It was introduced in November 2016 mainly to meet the need for currency quickly after ₹500 and ₹1,000 notes lost their legal tender status.\n\n3. It was withdrawn from circulation under the Reserve Bank's 'Clean Note Policy'.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Withdrawal from circulation is not demonetisation: a withdrawn note keeps its legal tender status, a demonetised note loses it.\n\n- **Statement 1: not correct.** Bank branches took these notes until 7 October 2023, but the notes are still legal tender. The RBI repeats this in its updates.\n- **Statement 2: correct.** Once enough notes of other values were available, printing of ₹2,000 notes was stopped in 2018-19.\n- **Statement 3: correct.** The RBI announced this on 19 May 2023. The policy aims to give the public good-quality notes, and most ₹2,000 notes were near the end of their expected life.\n\nThe notes can still be exchanged, or paid into a bank account, through the RBI's 19 Issue Offices. They can also be sent there by India Post.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the ₹2,000 banknote, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It ceased to be legal tender when bank branches stopped accepting it in October 2023.",
+     "truth": false,
+     "why": "Bank branches took these notes until 7 October 2023, but the notes are still legal tender. The RBI repeats this in its updates."
+    },
+    {
+     "label": "2",
+     "text": "It was introduced in November 2016 mainly to meet the need for currency quickly after ₹500 and ₹1,000 notes lost their legal tender status.",
+     "truth": true,
+     "why": "Once enough notes of other values were available, printing of ₹2,000 notes was stopped in 2018-19."
+    },
+    {
+     "label": "3",
+     "text": "It was withdrawn from circulation under the Reserve Bank's 'Clean Note Policy'.",
+     "truth": true,
+     "why": "The RBI announced this on 19 May 2023. The policy aims to give the public good-quality notes, and most ₹2,000 notes were near the end of their expected life."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The ₹2,000 note was introduced in November 2016 under section 24(1) of the RBI Act to meet the currency need quickly; printing stopped in 2018-19; it was withdrawn in pursuance of the Clean Note Policy and keeps its legal tender status.",
+    "basis": "RBI, FAQs on ₹2000 banknotes: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=157"
+   },
+   {
+    "claim": "Bank branches accepted the notes until 7 October 2023; RBI Issue Offices still take them, also by India Post; the notes continue to be legal tender.",
+    "basis": "RBI press release, 1 May 2026: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62669"
+   }
+  ]
+ },
+ {
+  "id": "n10-6",
+  "point": "10.8",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nDemand deposits held by the public in commercial banks are counted as a part of the money supply in India.\n\n**Statement II:**  \nA creditor is bound by law to accept a cheque drawn on a demand deposit in settlement of a debt.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Bank deposits are money, but they are not legal tender.\n\n- **Statement I: correct.** Narrow money (M1) is currency held by the public plus net demand deposits of commercial banks. People can spend these deposits at any time by cheque or transfer.\n- **Statement II: not correct.** A cheque can be refused by anyone as a mode of payment. Only legal tender, that is currency notes and coins within their limits, cannot be refused.\n\nThis is why deposits are called bank money or deposit money: they work through trust in the bank, not through legal force.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Demand deposits held by the public in commercial banks are counted as a part of the money supply in India.",
+     "truth": true,
+     "why": "Narrow money (M1) is currency held by the public plus net demand deposits of commercial banks. People can spend these deposits at any time by cheque or transfer."
+    },
+    {
+     "label": "2",
+     "text": "A creditor is bound by law to accept a cheque drawn on a demand deposit in settlement of a debt.",
+     "truth": false,
+     "why": "A cheque can be refused by anyone as a mode of payment. Only legal tender, that is currency notes and coins within their limits, cannot be refused."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "M1 = CU + DD, where CU is currency held by the public and DD is net demand deposits held by commercial banks.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   },
+   {
+    "claim": "Cheques drawn on savings or current accounts can be refused by anyone as a mode of payment; hence demand deposits are not legal tender.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n10-7",
+  "point": "10.9",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | Payment system | What it is designed for |\n| --- | --- | --- |\n| 1. | Real Time Gross Settlement (RTGS) | Settling large payments one by one, as they are received |\n| 2. | National Automated Clearing House (NACH) | Instant transfer of money by an individual at any hour |\n| 3. | Immediate Payment Service (IMPS) | Bulk and repetitive payments such as salaries and pensions |\n| 4. | Aadhaar Enabled Payment System (AePS) | Withdrawing cash or sending money with Aadhaar number and biometric verification |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Separate the systems by the job each one does.\n\n- **Pair 1: correct.** It is India's large-value system. \"Gross\" means no payment is netted against another.\n- **Pair 2: not correct.** NACH handles **bulk, repetitive** payments such as salaries, pensions, dividends and loan instalments.\n- **Pair 3: not correct.** IMPS is the **instant** transfer service, open round the clock on phone, internet, ATM and SMS. Pairs 2 and 3 have been swapped.\n- **Pair 4: correct.** It works on Aadhaar-linked bank accounts, without a card or a phone.\n\nSo only two pairs are correctly matched. RTGS is run by the RBI; NACH, IMPS and AePS are run by the National Payments Corporation of India.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Real Time Gross Settlement (RTGS) – Settling large payments one by one, as they are received",
+     "truth": true,
+     "why": "It is India's large-value system. \"Gross\" means no payment is netted against another."
+    },
+    {
+     "label": "2",
+     "text": "National Automated Clearing House (NACH) – Instant transfer of money by an individual at any hour",
+     "truth": false,
+     "why": "NACH handles **bulk, repetitive** payments such as salaries, pensions, dividends and loan instalments."
+    },
+    {
+     "label": "3",
+     "text": "Immediate Payment Service (IMPS) – Bulk and repetitive payments such as salaries and pensions",
+     "truth": false,
+     "why": "IMPS is the **instant** transfer service, open round the clock on phone, internet, ATM and SMS. Pairs 2 and 3 have been swapped."
+    },
+    {
+     "label": "4",
+     "text": "Aadhaar Enabled Payment System (AePS) – Withdrawing cash or sending money with Aadhaar number and biometric verification",
+     "truth": true,
+     "why": "It works on Aadhaar-linked bank accounts, without a card or a phone."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Payment system",
+    "What it is designed for"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "RTGS is the Large Value Payment System, owned and operated by the RBI, settling transaction by transaction on a gross basis in real time.",
+    "basis": "RBI, Payment Systems Report, December 2024: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23127"
+   },
+   {
+    "claim": "NACH, operated by NPCI, clears high-volume transactions that are repetitive and periodic; IMPS is an instant transfer service available 24x7.",
+    "basis": "RBI, Payment Systems Report, December 2024: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23127"
+   },
+   {
+    "claim": "AePS offers fund transfer and cash withdrawal on Aadhaar-linked bank accounts, authenticated by Aadhaar number and biometrics.",
+    "basis": "RBI, Payment Systems Report, December 2024: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23127"
+   }
+  ]
+ },
+ {
+  "id": "n10-8",
+  "point": "10.10",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following:\n\n1. National Electronic Toll Collection, which works through FASTag\n\n2. Bharat Bill Payment System, now called Bharat Connect\n\n3. National Electronic Funds Transfer (NEFT)\n\n4. RuPay card network\n\nHow many of the above are operated by the National Payments Corporation of India (NPCI) or its wholly owned subsidiary?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "NPCI is the umbrella body for **retail** payments in India, but two systems, RTGS and NEFT, are run by the RBI itself.\n\n- **Item 1: yes.** NETC was started and is run by NPCI.\n- **Item 2: yes.** It is run by NPCI Bharat BillPay Limited, a wholly owned subsidiary of NPCI.\n- **Item 3: no.** NEFT is owned and operated by the **Reserve Bank of India**, and so is RTGS.\n- **Item 4: yes.** RuPay is the card network of NPCI.\n\nSo three of the four are operated by NPCI or its subsidiary. Other NPCI systems are UPI, IMPS, NACH and AePS.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "How many of the above are operated by the National Payments Corporation of India (NPCI) or its wholly owned subsidiary?",
+   "items": [
+    {
+     "label": "1",
+     "text": "National Electronic Toll Collection, which works through FASTag",
+     "truth": true,
+     "why": "NETC was started and is run by NPCI."
+    },
+    {
+     "label": "2",
+     "text": "Bharat Bill Payment System, now called Bharat Connect",
+     "truth": true,
+     "why": "It is run by NPCI Bharat BillPay Limited, a wholly owned subsidiary of NPCI."
+    },
+    {
+     "label": "3",
+     "text": "National Electronic Funds Transfer (NEFT)",
+     "truth": false,
+     "why": "NEFT is owned and operated by the **Reserve Bank of India**, and so is RTGS."
+    },
+    {
+     "label": "4",
+     "text": "RuPay card network",
+     "truth": true,
+     "why": "RuPay is the card network of NPCI."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "NETC is an initiative of NPCI and enables payment through FASTag; NEFT is a retail payment system owned and operated by the RBI.",
+    "basis": "RBI, Payment Systems Report, December 2024: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23127"
+   },
+   {
+    "claim": "NPCI Bharat BillPay Limited, a wholly owned subsidiary of NPCI, is the entity authorised to operate the Bharat Bill Payment System.",
+    "basis": "RBI, Bharat Bill Payment System Directions, 2024: https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12616"
+   },
+   {
+    "claim": "NPCI is authorised to operate the affiliation of RuPay cards.",
+    "basis": "RBI, list of authorised payment system operators: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=12043"
+   }
+  ]
+ },
+ {
+  "id": "n10-9",
+  "point": "10.11",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the features of the Unified Payments Interface (UPI), consider the following statements:\n\n1. UPI Lite allows small payments from a wallet kept on the phone, without entering the UPI PIN.\n\n2. In a payment made through UPI Circle, the money is debited from the secondary user's own bank account.\n\n3. UPI123PAY enables users of feature phones to make UPI payments.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Each feature brings a different user into UPI: Lite for small payments, Circle for people without their own linked account, 123PAY for feature phones.\n\n- **Statement 1: correct.** The user first loads a small amount into the on-device wallet. Payments then come from this wallet and not from the bank account, which also reduces the load on the bank's system.\n- **Statement 2: not correct.** It is debited from the **primary** user's account. The primary user lets a trusted person, such as a parent or a child, pay within a set limit.\n- **Statement 3: correct.** Launched by the RBI in March 2022, it works through options such as a call to an IVR number, a missed call, an app on the feature phone and sound-based payment.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the features of the Unified Payments Interface (UPI), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "UPI Lite allows small payments from a wallet kept on the phone, without entering the UPI PIN.",
+     "truth": true,
+     "why": "The user first loads a small amount into the on-device wallet. Payments then come from this wallet and not from the bank account, which also reduces the load on the bank's system."
+    },
+    {
+     "label": "2",
+     "text": "In a payment made through UPI Circle, the money is debited from the secondary user's own bank account.",
+     "truth": false,
+     "why": "It is debited from the **primary** user's account. The primary user lets a trusted person, such as a parent or a child, pay within a set limit."
+    },
+    {
+     "label": "3",
+     "text": "UPI123PAY enables users of feature phones to make UPI payments.",
+     "truth": true,
+     "why": "Launched by the RBI in March 2022, it works through options such as a call to an IVR number, a missed call, an app on the feature phone and sound-based payment."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "UPI Lite payments are made from an on-device wallet, without entering the UPI PIN and not from the bank account.",
+    "basis": "RBI, Payment Systems Report, December 2024: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23127"
+   },
+   {
+    "claim": "UPI Circle lets a secondary user make payments on the primary user's bank account, within limits set by the primary user.",
+    "basis": "PIB, Ministry of Finance Year Ender 2024, Department of Financial Services: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2088182"
+   },
+   {
+    "claim": "UPI123Pay is for feature phone users and has four options: app-based, missed call, IVR and proximity sound.",
+    "basis": "RBI press release, 8 March 2022: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53385"
+   }
+  ]
+ },
+ {
+  "id": "n10-10",
+  "point": "10.12",
+  "asOf": "2026-12-21",
+  "stem": "With reference to pre-sanctioned credit lines that can be used through the Unified Payments Interface (UPI), consider the following statements:\n\n1. Payments banks are allowed to offer them.\n\n2. The Reserve Bank of India fixes the credit limit and the rate of interest on them.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A credit line is a loan limit that a bank approves in advance. Since September 2023 a customer can link it to UPI and pay from it, as was already possible with savings accounts, overdraft accounts, wallets and credit cards.\n\n- **Statement 1: not correct.** The RBI allows scheduled commercial banks but leaves out payments banks and regional rural banks. Payments banks are not permitted to lend to customers.\n- **Statement 2: not correct.** The bank decides the limit, the period and the interest rate, under a policy approved by its own board.\n\nThe customer must give prior consent. **Small finance banks**, left out at first, were allowed to offer it from February 2025.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to pre-sanctioned credit lines that can be used through the Unified Payments Interface (UPI), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Payments banks are allowed to offer them.",
+     "truth": false,
+     "why": "The RBI allows scheduled commercial banks but leaves out payments banks and regional rural banks. Payments banks are not permitted to lend to customers."
+    },
+    {
+     "label": "2",
+     "text": "The Reserve Bank of India fixes the credit limit and the rate of interest on them.",
+     "truth": false,
+     "why": "The bank decides the limit, the period and the interest rate, under a policy approved by its own board."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Pre-sanctioned credit lines of scheduled commercial banks (excluding payments banks and regional rural banks) can be used through UPI with the prior consent of the customer; the words \"small finance banks\" were deleted from the exclusion on 12 February 2025.",
+    "basis": "RBI circular of 4 September 2023, updated 12 February 2025: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12532&Mode=0"
+   },
+   {
+    "claim": "The terms, including credit limit, period of credit and rate of interest, are set by the bank under its board-approved policy.",
+    "basis": "Same RBI circular, paragraph 3"
+   },
+   {
+    "claim": "A payments bank shall not lend to any person, except to its own employees out of its own funds.",
+    "basis": "RBI, directions for payments banks, 2025, paragraph 46: https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13087"
+   }
+  ]
+ },
+ {
+  "id": "n10-11",
+  "point": "10.13",
+  "stem": "Which one of the following best describes e-RUPI, launched in India in 2021?",
+  "options": {
+   "a": "The retail form of the digital rupee issued by the Reserve Bank of India",
+   "b": "A bank account in which subsidies from different schemes are credited together",
+   "c": "A small loan approved in advance that is spent through a UPI application",
+   "d": "A prepaid digital voucher meant for a specific person and a specific purpose"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "e-RUPI is a **prepaid voucher** that reaches the beneficiary's phone as an SMS or a QR code. A voucher given for a vaccine or a hospital treatment can be used only for that.\n\n- **(a)** describes the digital rupee, a central bank digital currency. e-RUPI is not a currency.\n- **(b)** is wrong because the beneficiary does not even need a bank account, a card or a payment app.\n- **(c)** describes a pre-sanctioned credit line on UPI.\n\nIt was developed by NPCI on its UPI platform with the Department of Financial Services, the Health Ministry and the National Health Authority. Because the money can be used only for its purpose, it is meant to stop leakages in welfare delivery.",
+  "facts": [
+   {
+    "claim": "e-RUPI is a one-time, person-specific and purpose-specific prepaid digital voucher received as an SMS or QR code; the beneficiary needs no bank account, card, digital payments app or internet banking.",
+    "basis": "PIB, e-RUPI explained (August 2021): https://www.pib.gov.in/PressReleasePage.aspx?PRID=1743056"
+   },
+   {
+    "claim": "e-RUPI is different from the digital currency that the RBI was then considering.",
+    "basis": "Same PIB release"
+   }
+  ]
+ },
+ {
+  "id": "n10-12",
+  "point": "10.14",
+  "stem": "With reference to the directions issued by the Reserve Bank of India in October 2020 on Quick Response (QR) codes for payments, consider the following statements:\n\n1. Payment system operators using their own proprietary QR codes had to shift to interoperable QR codes by 31 March 2022.\n\n2. Payment system operators were barred from launching any new proprietary QR code.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The aim was that one QR code at a shop should work with every payment app.\n\n- **Statement 1: correct.** A proprietary code works only with the app of the company that made it. An interoperable code can be scanned with any participating app.\n- **Statement 2: correct.** The bar covered every kind of payment transaction, so that the problem would not come back.\n\nThe two interoperable codes already in use, **UPI QR** and **Bharat QR**, were allowed to continue. The directions followed the report of the committee chaired by Prof. Deepak Phatak.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the directions issued by the Reserve Bank of India in October 2020 on Quick Response (QR) codes for payments, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Payment system operators using their own proprietary QR codes had to shift to interoperable QR codes by 31 March 2022.",
+     "truth": true,
+     "why": "A proprietary code works only with the app of the company that made it. An interoperable code can be scanned with any participating app."
+    },
+    {
+     "label": "2",
+     "text": "Payment system operators were barred from launching any new proprietary QR code.",
+     "truth": true,
+     "why": "The bar covered every kind of payment transaction, so that the problem would not come back."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Operators using proprietary QR codes had to shift to one or more interoperable QR codes by 31 March 2022, and no new proprietary QR code could be launched by any operator for any payment transaction.",
+    "basis": "RBI circular, 22 October 2020: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11987&Mode=0"
+   },
+   {
+    "claim": "UPI QR and Bharat QR were the two interoperable codes in existence and were to continue; the review was done by the Deepak Phatak committee.",
+    "basis": "Same RBI circular"
+   }
+  ]
+ },
+ {
+  "id": "n10-13",
+  "point": "10.15",
+  "stem": "With reference to payment cards in India, consider the following statements:\n\n1. As a rule, a bank can issue a debit card only to a customer who has a savings or current account.\n\n2. Only banks are allowed to issue prepaid cards and wallets.\n\n3. An online shop may store a customer's full card number for future purchases if the customer agrees.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Whose money is spent separates the three cards. A **debit** card uses money in your account, a **credit** card uses a loan from the issuer, and a **prepaid** card uses money loaded earlier.\n\n- **Statement 1: correct.** A debit card spends the customer's own money, so banks may not issue it on cash credit or loan accounts. The only relaxation: the overdraft on a Jan Dhan account, or a Kisan Credit Card account, may be linked to a debit card.\n- **Statement 2: not correct.** Prepaid payment instruments can be issued by banks and by **non-bank companies** authorised by the RBI.\n- **Statement 3: not correct.** Since 1 October 2022, only the card issuer and the card network may store the full card number. A shop keeps a **token**, a substitute number, instead.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to payment cards in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "As a rule, a bank can issue a debit card only to a customer who has a savings or current account.",
+     "truth": true,
+     "why": "A debit card spends the customer's own money, so banks may not issue it on cash credit or loan accounts. The only relaxation: the overdraft on a Jan Dhan account, or a Kisan Credit Card account, may be linked to a debit card."
+    },
+    {
+     "label": "2",
+     "text": "Only banks are allowed to issue prepaid cards and wallets.",
+     "truth": false,
+     "why": "Prepaid payment instruments can be issued by banks and by **non-bank companies** authorised by the RBI."
+    },
+    {
+     "label": "3",
+     "text": "An online shop may store a customer's full card number for future purchases if the customer agrees.",
+     "truth": false,
+     "why": "Since 1 October 2022, only the card issuer and the card network may store the full card number. A shop keeps a **token**, a substitute number, instead."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Debit cards shall only be issued to customers having savings bank or current accounts, and not to cash credit or loan accounts (an overdraft with a Jan Dhan account or a Kisan Credit Card account may be linked).",
+    "basis": "RBI, Commercial Banks – Credit Cards and Debit Cards: Issuance and Conduct Directions, 2025, paragraphs 46 and 47: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13155"
+   },
+   {
+    "claim": "Prepaid payment instruments can be issued by banks and non-banks.",
+    "basis": "RBI, FAQs on Prepaid Payment Instruments: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=126"
+   },
+   {
+    "claim": "From 1 October 2022 no entity in the payment chain other than card issuers and card networks may store card-on-file data.",
+    "basis": "RBI circular, 28 July 2022: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12363&Mode=0"
+   }
+  ]
+ },
+ {
+  "id": "n10-14",
+  "point": "10.16",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the National Common Mobility Card (NCMC), consider the following statements:\n\n1. It can be used for shopping as well as for paying metro and bus fares.\n\n2. Banks issue it on their debit, credit and prepaid cards.\n\n3. Money stored on the card can be used to pay even without an internet connection at the time.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "NCMC lets one bank card work across the transport systems of different cities, and in shops.\n\n- **Statement 1: correct.** It is a \"One Nation, One Card\" system covering metro, bus, suburban rail, toll, parking and retail payments.\n- **Statement 2: correct.** It is not a separate card of each metro company. The NCMC feature sits on an ordinary bank card.\n- **Statement 3: correct.** The card carries a stored value, so a gate or a bus machine can take the fare offline.\n\nIt was brought out by the Ministry of Housing and Urban Affairs and launched in Ahmedabad in March 2019. NPCI wrote the technical standards for the card.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Common Mobility Card (NCMC), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It can be used for shopping as well as for paying metro and bus fares.",
+     "truth": true,
+     "why": "It is a \"One Nation, One Card\" system covering metro, bus, suburban rail, toll, parking and retail payments."
+    },
+    {
+     "label": "2",
+     "text": "Banks issue it on their debit, credit and prepaid cards.",
+     "truth": true,
+     "why": "It is not a separate card of each metro company. The NCMC feature sits on an ordinary bank card."
+    },
+    {
+     "label": "3",
+     "text": "Money stored on the card can be used to pay even without an internet connection at the time.",
+     "truth": true,
+     "why": "The card carries a stored value, so a gate or a bus machine can take the fare offline."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "NCMC cards are bank-issued cards on the debit, credit or prepaid platform, usable for metro, bus, suburban railways, toll, parking, smart city and retail; the stored value supports offline transactions.",
+    "basis": "PIB, One Nation One Card (4 March 2019): https://pib.gov.in/PressReleasePage.aspx?PRID=1567345"
+   },
+   {
+    "claim": "The Ministry of Housing and Urban Affairs brought out the programme and NPCI was asked to develop the specifications.",
+    "basis": "Same PIB release"
+   }
+  ]
+ },
+ {
+  "id": "n10-15",
+  "point": "10.17",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Merchant Discount Rate (MDR) in India, consider the following statements:\n\n1. It is a tax collected by the Government on digital payments.\n\n2. It is an extra charge that the customer pays over the price of the goods.\n\n3. Money sent by one individual to another through UPI does not attract it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "MDR is what a **merchant** pays to its bank and payment partners for accepting a digital payment.\n\n- **Statement 1: not correct.** It is a fee, not a tax. It is shared by the banks and payment companies that make the payment possible; neither the Government nor NPCI collects it.\n- **Statement 2: not correct.** It is borne by the **merchant**. For debit cards and UPI, banks have been told to see that merchants do not pass it on to customers.\n- **Statement 3: correct.** MDR is a charge on payments to merchants. Person-to-person transfers are free, whatever the amount.\n\n**What changed after the book:** UPI payments from a bank account had been free for merchants too since January 2020. In September 2026 a small MDR was announced on some UPI payments to merchants above ₹2,000; payments up to ₹2,000 stay free. The start was then put off, and no new date had been announced up to early December 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Merchant Discount Rate (MDR) in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is a tax collected by the Government on digital payments.",
+     "truth": false,
+     "why": "It is a fee, not a tax. It is shared by the banks and payment companies that make the payment possible; neither the Government nor NPCI collects it."
+    },
+    {
+     "label": "2",
+     "text": "It is an extra charge that the customer pays over the price of the goods.",
+     "truth": false,
+     "why": "It is borne by the **merchant**. For debit cards and UPI, banks have been told to see that merchants do not pass it on to customers."
+    },
+    {
+     "label": "3",
+     "text": "Money sent by one individual to another through UPI does not attract it.",
+     "truth": true,
+     "why": "MDR is a charge on payments to merchants. Person-to-person transfers are free, whatever the amount."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "MDR is neither a tax nor a charge collected by the Government or NPCI; it is shared among banks and payment application providers and is not a charge on customers, and banks are to see that merchants do not pass it on; person-to-person UPI transfers are free irrespective of amount.",
+    "basis": "PIB, September 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310586"
+   },
+   {
+    "claim": "Banks are to ensure that merchants do not pass on MDR charges to customers while accepting payments through debit cards.",
+    "basis": "RBI circular, 6 December 2017: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11183&Mode=0"
+   },
+   {
+    "claim": "UPI has been free of charge for merchants as well as citizens since January 2020.",
+    "basis": "PIB: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296594"
+   },
+   {
+    "claim": "A small MDR on some merchant payments above ₹2,000 was due from 15 October 2026 but was deferred until after Diwali, on a date to be announced.",
+    "basis": "ThePrint, October 2026: https://theprint.in/economy/npci-defers-levy-of-mdr-on-upi-transactions-no-new-date-announced-for-implementation/3070301/"
+   }
+  ]
+ },
+ {
+  "id": "n10-16",
+  "point": "10.18",
+  "asOf": "2026-12-21",
+  "stem": "The Payments Infrastructure Development Fund (PIDF), which the Reserve Bank of India made operational in 2021, was meant mainly to",
+  "options": {
+   "a": "subsidise card and QR payment devices for merchants in smaller towns and villages",
+   "b": "pay for the central servers and network through which UPI payments are processed",
+   "c": "help banks to open more ATMs in the metropolitan cities of the country",
+   "d": "give loans to start-ups that build new payment applications for customers"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A shop can take digital payments only if it has a device to accept them. PIDF paid a part of the cost of card machines and QR codes in **Tier-3 to Tier-6 centres**, where such devices were few.\n\nIt gave special focus to the North-Eastern States and to Jammu & Kashmir and Ladakh, and later covered PM SVANidhi and PM Vishwakarma beneficiaries as well.\n\n- The money came from the RBI, the card networks and the banks that issue cards, not from the Union Budget.\n- **(b)**, **(c)** and **(d)** were never its aims. It worked at the point where a **merchant** accepts a payment: card machines, QR codes and, later, soundbox and Aadhaar-based devices.\n\nThe fund ran from 1 January 2021 for three years and was extended to 31 December 2025.",
+  "facts": [
+   {
+    "claim": "PIDF is intended to subsidise deployment of payment acceptance infrastructure in Tier-3 to Tier-6 centres with special focus on North Eastern States; it became operational from 1 January 2021, with contributions from the RBI, card networks and card issuing banks.",
+    "basis": "RBI circular, 5 January 2021: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12009&Mode=0"
+   },
+   {
+    "claim": "The scheme was extended to 31 December 2025 and PM Vishwakarma beneficiaries were included.",
+    "basis": "RBI circular, December 2023: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12584&Mode=0"
+   }
+  ]
+ },
+ {
+  "id": "n10-17",
+  "point": "10.19",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA SWIFT message by itself does not move money from one bank to another.\n\n**Statement II:**  \nSWIFT provides a messaging service to financial institutions and is neither a payment system nor a settlement system.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "SWIFT carries the message about a payment, not the money.\n\n- **Statement I: correct.** It is only an instruction. The money moves when the banks debit and credit the accounts they hold with each other, or through a payment system.\n- **Statement II: correct.** It gives banks a safe and standard way to send financial messages to each other.\n\nII is the reason for I: because SWIFT only carries messages, a message cannot settle a payment. SWIFT is a cooperative owned by its members, with headquarters in Belgium. The National Bank of Belgium leads its oversight, together with other G10 central banks.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A SWIFT message by itself does not move money from one bank to another.",
+     "truth": true,
+     "why": "It is only an instruction. The money moves when the banks debit and credit the accounts they hold with each other, or through a payment system."
+    },
+    {
+     "label": "2",
+     "text": "SWIFT provides a messaging service to financial institutions and is neither a payment system nor a settlement system.",
+     "truth": true,
+     "why": "It gives banks a safe and standard way to send financial messages to each other."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "SWIFT is a member-owned cooperative headquartered in Belgium that operates a messaging service for financial messages between banks; it is neither a payment system nor a settlement system; the National Bank of Belgium is its lead overseer with the G10 central banks.",
+    "basis": "US Federal Reserve Board: https://www.federalreserve.gov/paymentsystems/over_pssystems.htm"
+   },
+   {
+    "claim": "Swift is a limited-liability cooperative that provides messaging services to financial institutions and plays a role in correspondent banking.",
+    "basis": "National Bank of Belgium, FMI and Payment Services Report 2025: https://www.nbb.be/doc/ts/publications/fmi-and-paymentservices/2025/fmi-2025_swift.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n10-18",
+  "point": "10.20",
+  "stem": "Consider the following:\n\n1. A card payment network such as Visa or RuPay\n\n2. A non-bank company that issues prepaid wallets\n\n3. A stock exchange\n\n4. A platform under the Trade Receivables Discounting System (TReDS)\n\nWhich of the above need the Reserve Bank of India's authorisation under the Payment and Settlement Systems Act, 2007 to operate?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 and 4 only",
+   "c": "1, 2 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Under section 4 of the Act, nobody other than the RBI can run a payment system in India without its authorisation.\n\n- **Item 1: needs it.** The Act expressly covers systems that enable credit card and debit card operations.\n- **Item 2: needs it.** Issuers of prepaid payment instruments are payment system operators.\n- **Item 3: does not need it.** Section 34 keeps stock exchanges and their clearing corporations out of the Act. They are regulated by **SEBI**.\n- **Item 4: needs it.** TReDS platforms, where bills of small businesses are financed, also work with RBI authorisation.\n\nOther authorised operators include NPCI, the Clearing Corporation of India (CCIL) and white-label ATM operators.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "Which of the above need the Reserve Bank of India's authorisation under the Payment and Settlement Systems Act, 2007 to operate?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A card payment network such as Visa or RuPay",
+     "truth": true,
+     "why": "The Act expressly covers systems that enable credit card and debit card operations."
+    },
+    {
+     "label": "2",
+     "text": "A non-bank company that issues prepaid wallets",
+     "truth": true,
+     "why": "Issuers of prepaid payment instruments are payment system operators."
+    },
+    {
+     "label": "3",
+     "text": "A stock exchange",
+     "truth": false,
+     "why": "Section 34 keeps stock exchanges and their clearing corporations out of the Act. They are regulated by **SEBI**."
+    },
+    {
+     "label": "4",
+     "text": "A platform under the Trade Receivables Discounting System (TReDS)",
+     "truth": true,
+     "why": "TReDS platforms, where bills of small businesses are financed, also work with RBI authorisation."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A payment system includes systems enabling credit card, debit card, smart card and money transfer operations, but not a stock exchange; section 34 keeps stock exchanges and their clearing corporations out of the Act.",
+    "basis": "RBI, FAQs on the Payment and Settlement Systems Act, 2007: https://rbi.org.in/scripts/FAQDisplay.aspx?Id=73"
+   },
+   {
+    "claim": "Authorised operators include CCIL, NPCI, card payment networks, ATM networks, prepaid payment instrument issuers and TReDS platforms.",
+    "basis": "RBI, Payment Systems Report, December 2024: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23127; list of authorised operators: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=12043"
+   }
+  ]
+ },
+ {
+  "id": "n10-19",
+  "point": "10.21",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Payments Regulatory Board, which came into being in 2025, consider the following statements:\n\n1. Its chairperson is the Governor of the Reserve Bank of India.\n\n2. Three of its six members are nominated by the Central Government.\n\n3. It replaced a board that was a committee of the Central Board of the Reserve Bank of India.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The change gave the Central Government a formal place in regulating payment systems, while the RBI stays in the chair.\n\n- **Statement 1: correct.** The Governor heads it by virtue of office.\n- **Statement 2: correct.** The other three come from the RBI: the Governor, the Deputy Governor and one officer (an Executive Director) in charge of payment systems.\n- **Statement 3: correct.** That was the Board for Regulation and Supervision of Payment and Settlement Systems (BPSS), which had no members nominated to it by the Central Government.\n\nIt works under section 3 of the Payment and Settlement Systems Act, 2007. The change was made by the Finance Act, 2017 but came into force only on 9 May 2025.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Payments Regulatory Board, which came into being in 2025, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its chairperson is the Governor of the Reserve Bank of India.",
+     "truth": true,
+     "why": "The Governor heads it by virtue of office."
+    },
+    {
+     "label": "2",
+     "text": "Three of its six members are nominated by the Central Government.",
+     "truth": true,
+     "why": "The other three come from the RBI: the Governor, the Deputy Governor and one officer (an Executive Director) in charge of payment systems."
+    },
+    {
+     "label": "3",
+     "text": "It replaced a board that was a committee of the Central Board of the Reserve Bank of India.",
+     "truth": true,
+     "why": "That was the Board for Regulation and Supervision of Payment and Settlement Systems (BPSS), which had no members nominated to it by the Central Government."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Payments Regulatory Board has the Governor as chairperson, the Deputy Governor and an Executive Director in charge of payment systems, and three members nominated by the Central Government.",
+    "basis": "RBI press release, 30 September 2025: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61318"
+   },
+   {
+    "claim": "The amended section 3 of the Act came into effect from 9 May 2025, and the Board replaced the erstwhile BPSS.",
+    "basis": "Same RBI press release"
+   },
+   {
+    "claim": "BPSS was a committee of the Central Board of the RBI, chaired by the Governor, with Deputy Governors and up to three Directors of the Central Board nominated by the Governor.",
+    "basis": "RBI, Payment Systems Report, December 2024: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23127"
+   },
+   {
+    "claim": "Sections 152 and 153 of the Finance Act, 2017, which amend the Act, came into force on 9 May 2025.",
+    "basis": "Taxscan, 6 May 2025: https://www.taxscan.in/govt-brings-pss-act-amendments-into-force-empowers-rbi-as-central-payments-regulator/515007"
+   }
+  ]
+ },
+ {
+  "id": "n10-20",
+  "point": "10.22",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Reserve Bank of India's Digital Payments Index (RBI-DPI), consider the following statements:\n\n1. Its base period is March 2018.\n\n2. Among its parameters, 'Payment Performance' carries the largest weight.\n\n3. It is published every month.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "RBI-DPI is one combined number that shows how far payments in India have become digital.\n\n- **Statement 1: correct.** The score for March 2018 is set at 100, so a later score of 500 would mean five times the level of March 2018.\n- **Statement 2: correct.** It has a weight of 45%. The others are payment enablers (25%), supply-side infrastructure (15%), demand-side infrastructure (10%) and consumer centricity (5%).\n- **Statement 3: not correct.** It is published **twice a year**, for March and September, some months later.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Reserve Bank of India's Digital Payments Index (RBI-DPI), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its base period is March 2018.",
+     "truth": true,
+     "why": "The score for March 2018 is set at 100, so a later score of 500 would mean five times the level of March 2018."
+    },
+    {
+     "label": "2",
+     "text": "Among its parameters, 'Payment Performance' carries the largest weight.",
+     "truth": true,
+     "why": "It has a weight of 45%. The others are payment enablers (25%), supply-side infrastructure (15%), demand-side infrastructure (10%) and consumer centricity (5%)."
+    },
+    {
+     "label": "3",
+     "text": "It is published every month.",
+     "truth": false,
+     "why": "It is published **twice a year**, for March and September, some months later."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "RBI-DPI has five parameters: Payment Enablers 25%, Payment Infrastructure demand-side 10%, supply-side 15%, Payment Performance 45%, Consumer Centricity 5%; base March 2018 = 100; to be published semi-annually from March 2021.",
+    "basis": "RBI press release, 1 January 2021: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=50901"
+   },
+   {
+    "claim": "The latest release, for March 2026, still uses March 2018 as the base and follows the one for September 2025.",
+    "basis": "RBI press release on RBI-DPI for March 2026: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64090"
+   }
+  ]
+ },
+ {
+  "id": "n10-21",
+  "point": "10.23",
+  "stem": "A private company issues a digital token on a public blockchain. It keeps dollar deposits and government bonds as a reserve, so that one token can always be exchanged for one dollar. Such a token is best described as a",
+  "options": {
+   "a": "central bank digital currency",
+   "b": "non-fungible token",
+   "c": "governance token",
+   "d": "stablecoin"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A **stablecoin** is a crypto-asset that aims to keep a stable value against a chosen asset, or a group of assets. Here that asset is the US dollar.\n\n- **Central bank digital currency:** it is issued by a central bank and is its liability. This token comes from a private company.\n- **Non-fungible token:** each one is unique. Here every token is the same and is worth one dollar.\n- **Governance token:** it gives its holder a vote in how a blockchain project is run. It has no fixed price.\n\nBitcoin has no such reserve behind it, so its price can swing widely. The word \"stable\" describes an aim, not a guarantee: a stablecoin can lose its peg if the reserve is weak.",
+  "facts": [
+   {
+    "claim": "A stablecoin is a cryptoasset that aims to maintain a stable value relative to a specified asset, or a pool or basket of assets (definition of the Financial Stability Board).",
+    "basis": "BIS Financial Stability Institute, summary on global stablecoins: https://www.bis.org/fsi/fsisummaries/global_stablecoins.htm"
+   },
+   {
+    "claim": "A central bank digital currency is a liability of the central bank.",
+    "basis": "RBI, FAQs on the Digital Rupee: https://www.rbi.org.in/scripts/FAQView.aspx?Id=169"
+   }
+  ]
+ },
+ {
+  "id": "n10-22",
+  "point": "10.24",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the legal position of cryptocurrencies, consider the following statements:\n\n1. Mainland China treats business activities related to cryptocurrencies as illegal financial activities.\n\n2. Merchants in El Salvador are bound by law to accept Bitcoin as payment.\n\n3. India has banned by law the buying and selling of cryptocurrencies.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Countries fall into three groups: some ban crypto business (China), a very few made it legal tender (El Salvador was the first), and many, like India, neither ban it nor accept it as money.\n\n- **Statement 1: correct.** The People's Bank of China and seven other authorities repeated this in February 2026.\n- **Statement 2: not correct.** They were, after Bitcoin became legal tender in 2021. A reform of January 2025, a condition for an IMF loan, made acceptance **voluntary**.\n- **Statement 3: not correct.** There is no such ban. These assets are **unregulated**, but the profits are taxed and the exchanges must follow the anti-money-laundering law.\n\nSo only one statement is correct. Being unregulated is not the same as being legal tender: no one in India is bound to accept a cryptocurrency.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the legal position of cryptocurrencies, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Mainland China treats business activities related to cryptocurrencies as illegal financial activities.",
+     "truth": true,
+     "why": "The People's Bank of China and seven other authorities repeated this in February 2026."
+    },
+    {
+     "label": "2",
+     "text": "Merchants in El Salvador are bound by law to accept Bitcoin as payment.",
+     "truth": false,
+     "why": "They were, after Bitcoin became legal tender in 2021. A reform of January 2025, a condition for an IMF loan, made acceptance **voluntary**."
+    },
+    {
+     "label": "3",
+     "text": "India has banned by law the buying and selling of cryptocurrencies.",
+     "truth": false,
+     "why": "There is no such ban. These assets are **unregulated**, but the profits are taxed and the exchanges must follow the anti-money-laundering law."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Eight Chinese authorities, including the PBoC, stated on 6 February 2026 that business activities related to virtual currencies are illegal financial activities and are strictly prohibited.",
+    "basis": "People's Daily and China Daily, 6 February 2026: https://global.chinadaily.com.cn/a/202602/06/WS6985f03ca310d6866eb37f9e.html"
+   },
+   {
+    "claim": "Merchants in El Salvador, the first country to make bitcoin legal tender, are no longer obliged to accept it, under a reform adopted to meet the conditions of an IMF loan.",
+    "basis": "AFP on France 24, 30 January 2025: https://www.france24.com/en/live-news/20250130-el-salvador-merchants-no-longer-obliged-to-accept-bitcoin"
+   },
+   {
+    "claim": "Virtual digital assets are unregulated in India; service providers fall under anti-money-laundering rules and the Income-tax Act applies.",
+    "basis": "Lok Sabha, unstarred question 309, 2 February 2026: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU309_hUU4jL.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n10-23",
+  "point": "10.25",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the rules for crypto-assets, consider the following statements:\n\n1. Under the 'travel rule', a crypto service provider has to pass on details of the sender and the receiver along with a transfer.\n\n2. The Crypto-Asset Reporting Framework, for sharing tax information between countries, was developed by the International Monetary Fund.\n\n3. Crypto exchanges serving users in India have to register with the Financial Intelligence Unit-India.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Remember who does what: **FATF** sets rules against money laundering, the **OECD** works on tax information, and **FIU-IND** is the Indian agency that receives reports of suspicious transactions.\n\n- **Statement 1: correct.** It is a standard of the Financial Action Task Force (FATF). It helps the authorities trace money laundering and terror funding.\n- **Statement 2: not correct.** It was developed by the **OECD** with the G20 countries. India has also begun to put it in place.\n- **Statement 3: correct.** Since March 2023 they have been reporting entities under the Prevention of Money Laundering Act, 2002. This applies to offshore exchanges too.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the rules for crypto-assets, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the 'travel rule', a crypto service provider has to pass on details of the sender and the receiver along with a transfer.",
+     "truth": true,
+     "why": "It is a standard of the Financial Action Task Force (FATF). It helps the authorities trace money laundering and terror funding."
+    },
+    {
+     "label": "2",
+     "text": "The Crypto-Asset Reporting Framework, for sharing tax information between countries, was developed by the International Monetary Fund.",
+     "truth": false,
+     "why": "It was developed by the **OECD** with the G20 countries. India has also begun to put it in place."
+    },
+    {
+     "label": "3",
+     "text": "Crypto exchanges serving users in India have to register with the Financial Intelligence Unit-India.",
+     "truth": true,
+     "why": "Since March 2023 they have been reporting entities under the Prevention of Money Laundering Act, 2002. This applies to offshore exchanges too."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The travel rule requires service providers to obtain, hold and send originator and beneficiary information with transfers of virtual digital assets.",
+    "basis": "FIU-IND, AML/CFT guidelines for virtual digital asset service providers, 10 March 2023: https://fiuindia.gov.in/pdfs/AML_legislation/AMLCFTguidelines10032023.pdf"
+   },
+   {
+    "claim": "The Crypto-Asset Reporting Framework was developed by the OECD with G20 countries; the CBDT has issued a guidance note to operate it in India.",
+    "basis": "Business Standard, July 2026: https://www.business-standard.com/markets/cryptocurrency/cbdt-brings-crypto-under-global-tax-reporting-what-it-means-for-investors-126072900665_1.html; KPMG, August 2026: https://kpmg.com/us/en/taxnewsflash/news/2026/08/tnf-india-guidance-on-implementation-of-cryptoasset-reporting-framework.html"
+   },
+   {
+    "claim": "Virtual digital asset service providers operating in India, offshore or onshore, must register with FIU-IND as reporting entities; they were brought under the PMLA in March 2023.",
+    "basis": "PIB, 9 September 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308131"
+   }
+  ]
+ },
+ {
+  "id": "n10-24",
+  "point": "10.26",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | Digital currency | Country whose central bank introduced it |\n| --- | --- | --- |\n| 1. | Sand Dollar | The Bahamas |\n| 2. | JAM-DEX | Japan |\n| 3. | eNaira | Nigeria |\n| 4. | e-CNY | China |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Only three countries have **fully launched** a central bank digital currency: the Bahamas, Jamaica and Nigeria.\n\n- **Pair 1: correct.** Launched in October 2020, it is known as the first central bank digital currency open to a whole country.\n- **Pair 2: not correct.** JAM-DEX belongs to **Jamaica** and was issued by the Bank of Jamaica. Japan has not launched one.\n- **Pair 3: correct.** The naira is the currency of Nigeria. The eNaira is its digital form, issued by the Central Bank of Nigeria.\n- **Pair 4: correct.** This is the digital yuan of the People's Bank of China, the largest project of its kind, though still called a pilot.\n\nIndia's digital rupee (e₹) is also still a pilot.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Sand Dollar – The Bahamas",
+     "truth": true,
+     "why": "Launched in October 2020, it is known as the first central bank digital currency open to a whole country."
+    },
+    {
+     "label": "2",
+     "text": "JAM-DEX – Japan",
+     "truth": false,
+     "why": "JAM-DEX belongs to **Jamaica** and was issued by the Bank of Jamaica. Japan has not launched one."
+    },
+    {
+     "label": "3",
+     "text": "eNaira – Nigeria",
+     "truth": true,
+     "why": "The naira is the currency of Nigeria. The eNaira is its digital form, issued by the Central Bank of Nigeria."
+    },
+    {
+     "label": "4",
+     "text": "e-CNY – China",
+     "truth": true,
+     "why": "This is the digital yuan of the People's Bank of China, the largest project of its kind, though still called a pilot."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Digital currency",
+    "Country whose central bank introduced it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Three countries have fully launched a central bank digital currency: the Bahamas, Jamaica and Nigeria; the digital yuan (e-CNY) is the largest pilot.",
+    "basis": "Atlantic Council, CBDC Tracker: https://www.atlanticcouncil.org/cbdctracker/"
+   },
+   {
+    "claim": "JAM-DEX is the central bank digital currency of Jamaica.",
+    "basis": "Bank of Jamaica: https://boj.org.jm/core-functions/currency/cbdc/"
+   },
+   {
+    "claim": "The eNaira is a central bank digital currency issued by the Central Bank of Nigeria as legal tender.",
+    "basis": "Central Bank of Nigeria: https://www.cbn.gov.ng/Currency/eNaira.html"
+   },
+   {
+    "claim": "The Sand Dollar is the digital currency of the Bahamas, released nationally from October 2020.",
+    "basis": "Sand Dollar, Central Bank of The Bahamas: https://www.sanddollar.bs/"
+   },
+   {
+    "claim": "The Central Bank of The Bahamas was the first central bank in the world to issue a retail central bank digital currency.",
+    "basis": "Central Banking, 23 November 2020: https://www.centralbanking.com/fintech/cbdc/7713961/the-worlds-first-retail-cbdc-tiptoes-into-existence"
+   }
+  ]
+ },
+ {
+  "id": "n10-25",
+  "point": "10.27",
+  "stem": "An asset is said to be 'fungible' when",
+  "options": {
+   "a": "it can be sold for cash quickly without a loss in its price",
+   "b": "it keeps its purchasing power over a long period of time",
+   "c": "any unit of it can be replaced by another unit of the same kind",
+   "d": "the law requires a creditor to accept it in payment of a debt"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Fungible means **interchangeable**. If you lend a ₹100 note, you do not mind which ₹100 note comes back, because each is worth the same.\n\n- **(a)** describes **liquidity**.\n- **(b)** describes a good **store of value**.\n- **(d)** describes **legal tender**.\n\nMoney, and one bitcoin compared with another, are fungible. A painting, a plot of land or a non-fungible token (NFT) is not, because each one is different from every other. Being fungible is not the same as having a steady price: one share of a company can replace another, even though the share price keeps changing.",
+  "facts": [
+   {
+    "claim": "Money is fungible: every unit has the same value, no matter where it comes from or what it will be used for.",
+    "basis": "Federal Reserve Bank of St. Louis, Page One Economics, April 2026: https://www.stlouisfed.org/publications/page-one-economics/2026/apr/how-mental-accounting-shapes-our-financial-choices"
+   }
+  ]
+ }
+]

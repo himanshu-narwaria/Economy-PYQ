@@ -1,0 +1,23 @@
+# installed packages (reinstall with `npm install`)
+node_modules/
+
+# made by `npm run build` in economy-app
+economy-app/dist/
+economy-app/public/data/bank.js
+*.tsbuildinfo
+
+# photos of the book's index: pages of someone else's book, so not for a public repository
+Index/
+
+# scratch work
+smoke-shots/
+economy-app/shots/
+*.log
+
+# local tool and editor files
+.claude/settings.local.json
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*

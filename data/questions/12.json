@@ -1,0 +1,1747 @@
+[
+ {
+  "id": "n12-1",
+  "point": "12.1",
+  "stem": "With reference to the reserve requirements of scheduled commercial banks in India, consider the following statements:\n\n1. Banks have to keep the Cash Reserve Ratio (CRR) as a balance with the Reserve Bank of India.\n\n2. The Reserve Bank pays interest to banks on their CRR balances.\n\n3. Banks have to keep the Statutory Liquidity Ratio (SLR) as cash with the Reserve Bank.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "CRR and SLR both limit how much a bank can lend, but they differ in form and in place: CRR is **cash with the RBI**, SLR is **safe assets that the bank owns**.\n\n- **Statement 1: correct.** It is an average daily balance, worked out as a percentage of the net demand and time liabilities of the bank.\n- **Statement 2: not correct.** It has paid no interest on them since March 2007, after the RBI Act was amended.\n- **Statement 3: not correct.** Banks meet it by **owning** Government securities, gold or cash. They do not have to deposit cash with the RBI for it.\n\nSLR assets such as Government securities earn interest, while the CRR balance earns none. So a rise in CRR hurts the profit of a bank more than an equal rise in SLR.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the reserve requirements of scheduled commercial banks in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Banks have to keep the Cash Reserve Ratio (CRR) as a balance with the Reserve Bank of India.",
+     "truth": true,
+     "why": "It is an average daily balance, worked out as a percentage of the net demand and time liabilities of the bank."
+    },
+    {
+     "label": "2",
+     "text": "The Reserve Bank pays interest to banks on their CRR balances.",
+     "truth": false,
+     "why": "It has paid no interest on them since March 2007, after the RBI Act was amended."
+    },
+    {
+     "label": "3",
+     "text": "Banks have to keep the Statutory Liquidity Ratio (SLR) as cash with the Reserve Bank.",
+     "truth": false,
+     "why": "Banks meet it by **owning** Government securities, gold or cash. They do not have to deposit cash with the RBI for it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "CRR is the average daily balance that a bank has to maintain with the RBI as a per cent of its NDTL; SLR is maintained in assets such as unencumbered Government securities, cash and gold.",
+    "basis": "RBI, Overview of Monetary Policy: https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752"
+   },
+   {
+    "claim": "The RBI does not pay any interest on the CRR balances of scheduled commercial banks (paragraph 22).",
+    "basis": "RBI, Commercial Banks – CRR and SLR Directions, 2025 (updated 27 November 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13160"
+   },
+   {
+    "claim": "It has paid none with effect from the fortnight beginning 31 March 2007.",
+    "basis": "RBI, Master Circular on CRR and SLR: https://www.rbi.org.in/Scripts/BS_ViewMasCirculardetails.aspx?id=9905"
+   }
+  ]
+ },
+ {
+  "id": "n12-2",
+  "point": "12.1",
+  "stem": "Suppose banks hold no more than the required Statutory Liquidity Ratio (SLR). If the Reserve Bank of India raises the SLR while everything else stays the same, which one of the following is most likely to happen first?",
+  "options": {
+   "a": "The cash balances of banks with the Reserve Bank will go up",
+   "b": "The demand of banks for Government securities will go up",
+   "c": "The interest income of banks from Government securities will fall",
+   "d": "The rate at which banks borrow from the Reserve Bank will fall"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Banks meet the SLR mostly with **Government securities**. A higher SLR forces them to buy more of these, which leaves less money for loans to companies and people.\n\n- **(a)** describes a rise in the **CRR**, which is kept as a balance with the RBI.\n- **(c)** is the opposite of what happens: with more securities in hand, banks earn more interest from them.\n- **(d)** is wrong because the repo rate is decided separately, by the Monetary Policy Committee.\n\nA high SLR therefore makes it easier for the Government to borrow, but it can squeeze credit to the private sector.",
+  "facts": [
+   {
+    "claim": "SLR is maintained in assets typically in the form of unencumbered Government securities, cash and gold, while CRR is kept as a balance with the RBI.",
+    "basis": "RBI, Overview of Monetary Policy: https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752"
+   },
+   {
+    "claim": "The MPC determines the policy repo rate.",
+    "basis": "RBI, Overview of Monetary Policy: https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752"
+   }
+  ]
+ },
+ {
+  "id": "n12-3",
+  "point": "12.2",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Cash Reserve Ratio (CRR) and the Statutory Liquidity Ratio (SLR) in India, consider the following statements:\n\n1. The Reserve Bank of India Act, 1934 lays down no minimum or maximum limit for the CRR of scheduled commercial banks.\n\n2. The law does not allow the SLR to be fixed above 40 per cent.\n\n3. In 2025, the Reserve Bank reduced the CRR in stages to release more funds to the banking system.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The two ratios rest on two different laws: CRR on the **RBI Act, 1934** and SLR on the **Banking Regulation Act, 1949**.\n\n- **Statement 1: correct.** Section 42 leaves the rate to the RBI. An earlier floor and ceiling were removed by amendment.\n- **Statement 2: correct.** Section 24 of the Banking Regulation Act, 1949 sets this ceiling, as a share of the demand and time liabilities of a bank. There is no longer a floor.\n- **Statement 3: correct.** The cut was made in four equal steps between September and November 2025, to give durable liquidity to banks.\n\n**What changed after the book:** the CRR came down by one percentage point in 2025. The present rates of CRR and SLR are on the RBI website; check them close to the exam.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Cash Reserve Ratio (CRR) and the Statutory Liquidity Ratio (SLR) in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Reserve Bank of India Act, 1934 lays down no minimum or maximum limit for the CRR of scheduled commercial banks.",
+     "truth": true,
+     "why": "Section 42 leaves the rate to the RBI. An earlier floor and ceiling were removed by amendment."
+    },
+    {
+     "label": "2",
+     "text": "The law does not allow the SLR to be fixed above 40 per cent.",
+     "truth": true,
+     "why": "Section 24 of the Banking Regulation Act, 1949 sets this ceiling, as a share of the demand and time liabilities of a bank. There is no longer a floor."
+    },
+    {
+     "label": "3",
+     "text": "In 2025, the Reserve Bank reduced the CRR in stages to release more funds to the banking system.",
+     "truth": true,
+     "why": "The cut was made in four equal steps between September and November 2025, to give durable liquidity to banks."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The amended section 42(1) of the RBI Act came into force on 1 April 2007; since then the RBI prescribes the CRR for scheduled commercial banks without any floor or ceiling rate.",
+    "basis": "RBI circular, April 2007: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=3429&Mode=0"
+   },
+   {
+    "claim": "SLR assets shall not be less than such percentage, not exceeding 40 per cent of demand and time liabilities, as the RBI may specify (paragraph 24).",
+    "basis": "RBI, Commercial Banks – CRR and SLR Directions, 2025 (updated 27 November 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13160"
+   },
+   {
+    "claim": "The CRR of all banks was reduced by 100 basis points in four equal tranches from 6 September, 4 October, 1 November and 29 November 2025.",
+    "basis": "RBI circular, 6 June 2025: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12858"
+   },
+   {
+    "claim": "The reduction was made to provide durable liquidity to the banking system.",
+    "basis": "RBI, Governor's Statement, 6 June 2025: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=60605"
+   }
+  ]
+ },
+ {
+  "id": "n12-4",
+  "point": "12.3",
+  "stem": "With reference to the 'net interest margin' of a bank, consider the following statements:\n\n1. It is based on the gap between the interest the bank earns and the interest it pays.\n\n2. Other things remaining the same, a rise in the Cash Reserve Ratio tends to increase it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Net interest margin shows how well a bank earns from its basic business of taking deposits and giving loans.\n\n- **Statement 1: correct.** This gap, the net interest income, is divided by the average interest-earning assets of the bank.\n- **Statement 2: not correct.** It tends to **reduce** it. The bank still pays interest to depositors, but the part kept as CRR earns nothing.\n\nA **liquidity overhang** means that banks hold much more money than they need. This happened in 2023, partly because ₹2,000 notes came back as deposits. Such money costs a bank interest but earns little until it is lent.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the 'net interest margin' of a bank, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is based on the gap between the interest the bank earns and the interest it pays.",
+     "truth": true,
+     "why": "This gap, the net interest income, is divided by the average interest-earning assets of the bank."
+    },
+    {
+     "label": "2",
+     "text": "Other things remaining the same, a rise in the Cash Reserve Ratio tends to increase it.",
+     "truth": false,
+     "why": "It tends to **reduce** it. The bank still pays interest to depositors, but the part kept as CRR earns nothing."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Net interest margin is the net interest income divided by average interest earning assets.",
+    "basis": "RBI, Glossary: https://www.rbi.org.in/scripts/glossary.aspx"
+   },
+   {
+    "claim": "The RBI does not pay any interest on the CRR balances of banks.",
+    "basis": "RBI, Commercial Banks – CRR and SLR Directions, 2025 (updated 27 November 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13160"
+   },
+   {
+    "claim": "The return of ₹2,000 notes to the banking system was one of the factors behind the surplus liquidity of 2023, which the RBI called a liquidity overhang.",
+    "basis": "RBI press release, 8 September 2023: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=56336"
+   }
+  ]
+ },
+ {
+  "id": "n12-5",
+  "point": "12.4",
+  "stem": "With reference to the incremental Cash Reserve Ratio (I-CRR) introduced by the Reserve Bank of India in August 2023, consider the following statements:\n\n1. It had to be kept on all the deposits of a bank.\n\n2. The return of ₹2,000 notes to banks was one of the reasons for introducing it.\n\n3. It was a temporary measure and was withdrawn in stages by October 2023.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "\"Incremental\" is the clue: the extra reserve was taken only on the **new** deposits of a short period, over and above the normal CRR.\n\n- **Statement 1: not correct.** It applied only to the **increase** in the net demand and time liabilities of a bank between 19 May and 28 July 2023.\n- **Statement 2: correct.** These notes came back as deposits after 19 May 2023. Along with other inflows, they left banks with more money than they needed.\n- **Statement 3: correct.** The money was released to banks in three parts, on 9 September, 23 September and 7 October 2023.\n\nRaising the normal CRR would have hit every bank equally. The I-CRR took money mainly from banks whose deposits had just grown.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the incremental Cash Reserve Ratio (I-CRR) introduced by the Reserve Bank of India in August 2023, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It had to be kept on all the deposits of a bank.",
+     "truth": false,
+     "why": "It applied only to the **increase** in the net demand and time liabilities of a bank between 19 May and 28 July 2023."
+    },
+    {
+     "label": "2",
+     "text": "The return of ₹2,000 notes to banks was one of the reasons for introducing it.",
+     "truth": true,
+     "why": "These notes came back as deposits after 19 May 2023. Along with other inflows, they left banks with more money than they needed."
+    },
+    {
+     "label": "3",
+     "text": "It was a temporary measure and was withdrawn in stages by October 2023.",
+     "truth": true,
+     "why": "The money was released to banks in three parts, on 9 September, 23 September and 7 October 2023."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The I-CRR was 10 per cent of the increase in NDTL between 19 May and 28 July 2023, effective from the fortnight beginning 12 August 2023.",
+    "basis": "RBI circular, 10 August 2023: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12526&Mode=0"
+   },
+   {
+    "claim": "It was meant to absorb surplus liquidity, including from the return of ₹2,000 notes, was a temporary measure, and was discontinued in a phased manner.",
+    "basis": "RBI press release, 8 September 2023: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=56336"
+   }
+  ]
+ },
+ {
+  "id": "n12-6",
+  "point": "12.5",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn a repo, a bank gets money from the Reserve Bank of India by giving securities that it agrees to buy back later.\n\n**Statement II:**  \nThe repo rate is kept above the Marginal Standing Facility (MSF) rate.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The repo rate sits in the **middle** of the corridor of the Liquidity Adjustment Facility (LAF), not at the top.\n\n- **Statement I: correct.** The securities, mostly Government securities, work like a guarantee. The interest charged is the repo rate.\n- **Statement II: not correct.** It is the other way round. The MSF rate is a penal rate for emergency borrowing, so it is kept **above** the repo rate and forms the ceiling of the corridor.\n\nThe floor of the corridor is the Standing Deposit Facility (SDF) rate, at which the RBI takes surplus money from banks. From top to bottom, then: MSF, repo, SDF.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In a repo, a bank gets money from the Reserve Bank of India by giving securities that it agrees to buy back later.",
+     "truth": true,
+     "why": "The securities, mostly Government securities, work like a guarantee. The interest charged is the repo rate."
+    },
+    {
+     "label": "2",
+     "text": "The repo rate is kept above the Marginal Standing Facility (MSF) rate.",
+     "truth": false,
+     "why": "It is the other way round. The MSF rate is a penal rate for emergency borrowing, so it is kept **above** the repo rate and forms the ceiling of the corridor."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Under repo, securities are bought with an agreement on the date and price of their resale; the interest rate at which money is lent in this way is the repo rate.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   },
+   {
+    "claim": "The LAF corridor has the MSF rate as its ceiling and the SDF rate as its floor, with the policy repo rate in the middle; the MSF rate is a penal rate.",
+    "basis": "RBI, Overview of Monetary Policy: https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752"
+   },
+   {
+    "claim": "After the December 2026 policy too, the MSF rate is above the repo rate and the SDF rate is below it.",
+    "basis": "RBI, Monetary Policy Statement, 4 December 2026: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+   }
+  ]
+ },
+ {
+  "id": "n12-7",
+  "point": "12.5",
+  "asOf": "2026-12-21",
+  "stem": "When the Reserve Bank of India holds a 'variable rate reverse repo' (VRRR) auction, it",
+  "options": {
+   "a": "lends money to banks for a few days at an interest rate that it has fixed in advance",
+   "b": "sells Government securities to banks for good to reduce the money supply",
+   "c": "takes dollars from banks and gives them rupees for a fixed period of time",
+   "d": "takes surplus money from banks for a short period at a rate decided by bidding"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**Reverse repo** means that money flows from banks to the RBI. **Variable rate** means that the interest is decided in an auction and not fixed by the RBI.\n\n- **(a)** describes a fixed rate repo, where money flows the other way.\n- **(b)** describes an outright open market sale, which is permanent.\n- **(c)** describes a dollar-rupee swap.\n\nThe RBI uses VRRR when banks have more money than they need for a while. When banks are short of money, it holds a **variable rate repo (VRR)** auction instead. Since the revised framework of September 2025, such operations of 7 days are the main tool for managing short-term liquidity; earlier it was the 14-day operation.",
+  "facts": [
+   {
+    "claim": "Under a reverse repo the RBI absorbs liquidity from banks against the collateral of eligible Government securities; the LAF includes fixed and variable rate repos and reverse repos.",
+    "basis": "RBI, Overview of Monetary Policy: https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752"
+   },
+   {
+    "claim": "The 14-day VRR/VRRR was discontinued as the main operation, and short-term liquidity is now managed primarily through 7-day VRR/VRRR auctions.",
+    "basis": "RBI press release, 30 September 2025: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61317"
+   }
+  ]
+ },
+ {
+  "id": "n12-8",
+  "point": "12.6",
+  "stem": "With reference to monetary policy, consider the following statements:\n\n1. At the 'neutral rate' of interest, monetary policy neither boosts nor slows the economy.\n\n2. The Reserve Bank of India announces the neutral rate after every meeting of the Monetary Policy Committee.\n\n3. The 'terminal rate' is the level at which the policy rate is expected to settle at the end of a cycle of rate changes.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The repo rate is a fact that is announced. The neutral rate and the terminal rate are ideas used to judge it: \"Is the policy tight or loose?\" and \"Where will it stop?\"\n\n- **Statement 1: correct.** Output is then near its full capacity and inflation is stable. A policy rate below it supports growth; a rate above it cools inflation.\n- **Statement 2: not correct.** What is announced is the **repo rate**. The neutral rate cannot be observed; economists can only estimate it, and the estimates differ widely.\n- **Statement 3: correct.** Markets try to guess it, to know how far a central bank will go in raising or cutting rates.\n\nThe two may be close, but when inflation is high a central bank may have to stop above the neutral rate.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to monetary policy, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "At the 'neutral rate' of interest, monetary policy neither boosts nor slows the economy.",
+     "truth": true,
+     "why": "Output is then near its full capacity and inflation is stable. A policy rate below it supports growth; a rate above it cools inflation."
+    },
+    {
+     "label": "2",
+     "text": "The Reserve Bank of India announces the neutral rate after every meeting of the Monetary Policy Committee.",
+     "truth": false,
+     "why": "What is announced is the **repo rate**. The neutral rate cannot be observed; economists can only estimate it, and the estimates differ widely."
+    },
+    {
+     "label": "3",
+     "text": "The 'terminal rate' is the level at which the policy rate is expected to settle at the end of a cycle of rate changes.",
+     "truth": true,
+     "why": "Markets try to guess it, to know how far a central bank will go in raising or cutting rates."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The natural or neutral rate serves as a reference for gauging the stance of monetary policy; it is not observable and has to be estimated, with wide bands of uncertainty.",
+    "basis": "RBI Bulletin, July 2024: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22718"
+   },
+   {
+    "claim": "\"Terminal rates\" refer to the level at which policy rates will eventually settle; they cannot be observed directly.",
+    "basis": "BIS Quarterly Review, December 2024: https://www.bis.org/publications/growing-uncertainty-about-terminal-rates"
+   },
+   {
+    "claim": "Cyclical factors may require interest rates to move above or below the long-term equilibrium level for inflation to stabilise at target.",
+    "basis": "European Central Bank, speech of 29 August 2022: https://www.ecb.europa.eu/press/key/date/2022/html/ecb.sp220829~b9fac50217.en.html"
+   }
+  ]
+ },
+ {
+  "id": "n12-9",
+  "point": "12.7",
+  "stem": "With reference to the special measures taken by the Reserve Bank of India in 2020 during the COVID-19 pandemic, consider the following statements:\n\n1. Under Targeted Long-Term Repo Operations (TLTRO), banks could borrow from the Reserve Bank for up to three years.\n\n2. Special refinance facilities were given to NABARD, SIDBI and the National Housing Bank.\n\n3. Banks had to invest the money taken under TLTRO 2.0 in Government securities.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "\"Targeted\" means that the RBI decided where the money must go. The aim was to reach companies that were starved of funds, not the Government.\n\n- **Statement 1: correct.** A normal repo lasts only for days. The rate here was linked to the repo rate.\n- **Statement 2: correct.** They could then lend further to rural and cooperative banks, small industries and housing finance companies.\n- **Statement 3: not correct.** They had to invest it in the bonds and other debt papers of **non-banking financial companies (NBFCs)**, at least half of it in small and mid-sized NBFCs and micro finance institutions.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the special measures taken by the Reserve Bank of India in 2020 during the COVID-19 pandemic, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under Targeted Long-Term Repo Operations (TLTRO), banks could borrow from the Reserve Bank for up to three years.",
+     "truth": true,
+     "why": "A normal repo lasts only for days. The rate here was linked to the repo rate."
+    },
+    {
+     "label": "2",
+     "text": "Special refinance facilities were given to NABARD, SIDBI and the National Housing Bank.",
+     "truth": true,
+     "why": "They could then lend further to rural and cooperative banks, small industries and housing finance companies."
+    },
+    {
+     "label": "3",
+     "text": "Banks had to invest the money taken under TLTRO 2.0 in Government securities.",
+     "truth": false,
+     "why": "They had to invest it in the bonds and other debt papers of **non-banking financial companies (NBFCs)**, at least half of it in small and mid-sized NBFCs and micro finance institutions."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "TLTRO: auctions of term repos of up to three years at a floating rate linked to the policy repo rate, to be deployed in investment grade corporate bonds, commercial paper and non-convertible debentures.",
+    "basis": "RBI press release, 27 March 2020: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=49582"
+   },
+   {
+    "claim": "TLTRO 2.0 money was to be invested in bonds, commercial paper and debentures of NBFCs, with at least 50 per cent going to small and mid-sized NBFCs and MFIs; special refinance facilities were given to NABARD, SIDBI and NHB.",
+    "basis": "PIB, 17 April 2020: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1615349"
+   }
+  ]
+ },
+ {
+  "id": "n12-10",
+  "point": "12.8",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen the Reserve Bank of India injects money through a repo, the money stays in the banking system even after the repo ends.\n\n**Statement II:**  \nWhen the Reserve Bank buys securities through an outright open market operation, it makes no promise to sell them back.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Open market operations are of two types: **outright**, which is permanent, and **repo**, which is reversed on a fixed date.\n\n- **Statement I: not correct.** It goes back to the RBI when the bank buys back its securities, after a day, a week or some other agreed period.\n- **Statement II: correct.** So the money it has paid stays in the system, unless the RBI later decides to sell securities.\n\nThis is why the RBI uses repos for shortages that last a few days, and outright purchases when the banking system needs **durable** liquidity.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When the Reserve Bank of India injects money through a repo, the money stays in the banking system even after the repo ends.",
+     "truth": false,
+     "why": "It goes back to the RBI when the bank buys back its securities, after a day, a week or some other agreed period."
+    },
+    {
+     "label": "2",
+     "text": "When the Reserve Bank buys securities through an outright open market operation, it makes no promise to sell them back.",
+     "truth": true,
+     "why": "So the money it has paid stays in the system, unless the RBI later decides to sell securities."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Outright open market operations are permanent in nature, without any promise to sell or buy back later; in a repo the agreement specifies the date and price of resale.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   },
+   {
+    "claim": "Open market operations include outright purchase and sale of Government securities for injection or absorption of durable liquidity.",
+    "basis": "RBI, Overview of Monetary Policy: https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752"
+   }
+  ]
+ },
+ {
+  "id": "n12-11",
+  "point": "12.9",
+  "stem": "With reference to the special open market operations that the Reserve Bank of India began in December 2019, popularly called 'Operation Twist', consider the following statements:\n\n1. The Reserve Bank sold long-term Government securities and bought short-term ones at the same time.\n\n2. Their main aim was to add a large amount of money to the banking system.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "When the RBI buys long-term bonds, their price goes up and their yield falls. Other long-term borrowing, such as the bonds that companies issue, is priced from these yields, so it can become cheaper.\n\n- **Statement 1: not correct.** It did the reverse: it **bought long-term** securities and **sold short-term** ones.\n- **Statement 2: not correct.** The purchases and sales were generally equal, so the total money hardly changed. The aim was to bring down **long-term interest rates**.\n\nIt is called a \"twist\" because it changes the **slope** of the yield curve: long-term rates come down and short-term rates move up a little. The US Federal Reserve first used it in 1961.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the special open market operations that the Reserve Bank of India began in December 2019, popularly called 'Operation Twist', consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Reserve Bank sold long-term Government securities and bought short-term ones at the same time.",
+     "truth": false,
+     "why": "It did the reverse: it **bought long-term** securities and **sold short-term** ones."
+    },
+    {
+     "label": "2",
+     "text": "Their main aim was to add a large amount of money to the banking system.",
+     "truth": false,
+     "why": "The purchases and sales were generally equal, so the total money hardly changed. The aim was to bring down **long-term interest rates**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In December 2019 the RBI announced special OMOs involving the simultaneous purchase of long-term and sale of short-term securities; they were generally liquidity neutral and aimed at reducing the slope of the yield curve.",
+    "basis": "RBI Bulletin article on open market operations and G-SAP: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=21536"
+   },
+   {
+    "claim": "The US Federal Reserve used Operation Twist in 1961.",
+    "basis": "Same RBI Bulletin article: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=21536"
+   }
+  ]
+ },
+ {
+  "id": "n12-12",
+  "point": "12.10",
+  "stem": "With reference to the Government Securities Acquisition Programme (G-SAP) of the Reserve Bank of India, consider the following statements:\n\n1. The Reserve Bank announced in advance the amount of securities that it would buy.\n\n2. The Reserve Bank bought the securities directly from the Government.\n\n3. It was run in 2021.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "G-SAP was an open market purchase with a promise: the market knew beforehand how much the RBI would buy.\n\n- **Statement 1: correct.** This upfront commitment is what set G-SAP apart from ordinary open market purchases.\n- **Statement 2: not correct.** It bought them in the **secondary market**, from banks and others who already held them.\n- **Statement 3: correct.** G-SAP 1.0 ran from April to June 2021 and G-SAP 2.0 from July to September 2021.\n\nSo two statements are correct. By removing doubt about its purchases, the RBI tried to keep bond yields orderly while the Government borrowed heavily during the pandemic.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Government Securities Acquisition Programme (G-SAP) of the Reserve Bank of India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Reserve Bank announced in advance the amount of securities that it would buy.",
+     "truth": true,
+     "why": "This upfront commitment is what set G-SAP apart from ordinary open market purchases."
+    },
+    {
+     "label": "2",
+     "text": "The Reserve Bank bought the securities directly from the Government.",
+     "truth": false,
+     "why": "It bought them in the **secondary market**, from banks and others who already held them."
+    },
+    {
+     "label": "3",
+     "text": "It was run in 2021.",
+     "truth": true,
+     "why": "G-SAP 1.0 ran from April to June 2021 and G-SAP 2.0 from July to September 2021."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "G-SAP was implemented during April to September 2021 with an upfront commitment on the size of purchases, to enable a stable and orderly evolution of the yield curve; it was confined to the secondary market.",
+    "basis": "RBI Bulletin article on open market operations and G-SAP: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=21536"
+   }
+  ]
+ },
+ {
+  "id": "n12-13",
+  "point": "12.11",
+  "stem": "Consider the following tools of the Reserve Bank of India:\n\n1. Moral suasion\n\n2. Bank Rate\n\n3. Margin requirement\n\nWhich of the above are qualitative tools of credit control?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "**Quantitative** tools change how much money there is in the economy. **Qualitative**, or selective, tools change **where** the credit goes.\n\n- **Tool 1: qualitative.** The RBI persuades banks, through meetings, letters and appeals, to lend more or less to some purpose.\n- **Tool 2: quantitative.** It works on the **quantity** of money in the whole economy, like CRR and open market operations.\n- **Tool 3: qualitative.** This is the part of the value of the security that a bank will not lend against. A higher margin on, say, shares or foodgrains means smaller loans against them.\n\nAnother example of a qualitative tool is **selective credit control**, under which the RBI used to restrict bank loans against commodities like foodgrains and sugar, to stop hoarding.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following tools of the Reserve Bank of India:",
+   "ask": "Which of the above are qualitative tools of credit control?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Moral suasion",
+     "truth": true,
+     "why": "The RBI persuades banks, through meetings, letters and appeals, to lend more or less to some purpose."
+    },
+    {
+     "label": "2",
+     "text": "Bank Rate",
+     "truth": false,
+     "why": "It works on the **quantity** of money in the whole economy, like CRR and open market operations."
+    },
+    {
+     "label": "3",
+     "text": "Margin requirement",
+     "truth": true,
+     "why": "This is the part of the value of the security that a bank will not lend against. A higher margin on, say, shares or foodgrains means smaller loans against them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Quantitative tools control the extent of money supply by changing the CRR, bank rate or open market operations; qualitative tools include moral suasion and margin requirement.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   },
+   {
+    "claim": "Under selective credit control the RBI restricted bank advances against sensitive commodities.",
+    "basis": "RBI, Master Circular on Loans and Advances – Statutory and Other Restrictions, 2011: https://www.rbi.org.in/commonman/english/scripts/Notification.aspx?Id=900"
+   }
+  ]
+ },
+ {
+  "id": "n12-14",
+  "point": "12.12",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following areas of bank lending:\n\n1. Export credit\n\n2. Buying shares in the stock market\n\n3. Renewable energy\n\n4. Building shopping malls\n\nHow many of the above are categories of priority sector lending under the Reserve Bank of India's directions?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The priority sector covers parts of the economy that may not get enough credit on their own.\n\n- **Area 1: a category.** It counts up to certain limits.\n- **Area 2: not a category.** Such loans are not priority sector loans; they are among the lending that the RBI restricts.\n- **Area 3: a category.** It covers, for example, solar and biomass power projects, up to a loan limit.\n- **Area 4: not a category.** This is commercial real estate, which is not on the list. Loans for **housing**, schools and health centres count, within set limits.\n\nSo two of the four are categories. The full list: agriculture; micro, small and medium enterprises; export credit; education; housing; social infrastructure; renewable energy; and others.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following areas of bank lending:",
+   "ask": "How many of the above are categories of priority sector lending under the Reserve Bank of India's directions?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Export credit",
+     "truth": true,
+     "why": "It counts up to certain limits."
+    },
+    {
+     "label": "2",
+     "text": "Buying shares in the stock market",
+     "truth": false,
+     "why": "Such loans are not priority sector loans; they are among the lending that the RBI restricts."
+    },
+    {
+     "label": "3",
+     "text": "Renewable energy",
+     "truth": true,
+     "why": "It covers, for example, solar and biomass power projects, up to a loan limit."
+    },
+    {
+     "label": "4",
+     "text": "Building shopping malls",
+     "truth": false,
+     "why": "This is commercial real estate, which is not on the list. Loans for **housing**, schools and health centres count, within set limits."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The categories under priority sector are agriculture, MSMEs, export credit, education, housing, social infrastructure, renewable energy and others.",
+    "basis": "RBI, Priority Sector Lending – Targets and Classification Directions, 2025 (updated 11 September 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12799"
+   },
+   {
+    "claim": "Banks may lend to individuals against shares and other eligible securities only up to set limits.",
+    "basis": "RBI press release, 30 March 2026: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62476"
+   }
+  ]
+ },
+ {
+  "id": "n12-15",
+  "point": "12.12",
+  "asOf": "2026-12-21",
+  "stem": "With reference to priority sector lending in India, consider the following statements:\n\n1. A small finance bank has to lend a larger share of its credit to the priority sector than State Bank of India.\n\n2. A bank that falls short of its target can buy Priority Sector Lending Certificates (PSLCs) from a bank that has lent more than its own target.\n\n3. When a bank buys such a certificate, the loans and their risk are transferred to it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Most banks must give a fixed share of their credit to the priority sector, but the share differs with the type of bank.\n\n- **Statement 1: correct.** Small finance banks were set up to serve small borrowers, so their target is higher than the common target for large commercial banks.\n- **Statement 2: correct.** The buyer pays a fee decided by the market, so a bank that lends well to the priority sector is rewarded.\n- **Statement 3: not correct.** Only the **credit for meeting the target** moves. The loans, and the risk that they are not repaid, stay with the selling bank.\n\nA bank that still falls short has to put money in funds such as the **Rural Infrastructure Development Fund (RIDF)** with NABARD. **What changed after the book:** the target for small finance banks was lowered in 2025, from 75 to 60 per cent. It is still above the 40 per cent for large commercial banks.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to priority sector lending in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A small finance bank has to lend a larger share of its credit to the priority sector than State Bank of India.",
+     "truth": true,
+     "why": "Small finance banks were set up to serve small borrowers, so their target is higher than the common target for large commercial banks."
+    },
+    {
+     "label": "2",
+     "text": "A bank that falls short of its target can buy Priority Sector Lending Certificates (PSLCs) from a bank that has lent more than its own target.",
+     "truth": true,
+     "why": "The buyer pays a fee decided by the market, so a bank that lends well to the priority sector is rewarded."
+    },
+    {
+     "label": "3",
+     "text": "When a bank buys such a certificate, the loans and their risk are transferred to it.",
+     "truth": false,
+     "why": "Only the **credit for meeting the target** moves. The loans, and the risk that they are not repaid, stay with the selling bank."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The total priority sector target is 40 per cent of adjusted net bank credit for domestic commercial banks and 60 per cent for small finance banks.",
+    "basis": "RBI, Priority Sector Lending – Targets and Classification Directions, 2025 (updated 11 September 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12799"
+   },
+   {
+    "claim": "From 2025-26 the overall priority sector target of small finance banks was reduced from 75 to 60 per cent.",
+    "basis": "RBI circular, June 2025: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12875&Mode=0"
+   },
+   {
+    "claim": "In a PSLC the seller sells the fulfilment of priority sector obligation and the buyer buys it; there is no transfer of risks or loan assets; the fee is market determined.",
+    "basis": "RBI circular, 7 April 2016: https://rbi.org.in/Scripts/NotificationUser.aspx?Id=10339&Mode=0"
+   },
+   {
+    "claim": "Banks with a shortfall are allocated amounts for contribution to RIDF and other funds with NABARD, NHB, SIDBI and MUDRA.",
+    "basis": "RBI, Priority Sector Lending – Targets and Classification Directions, 2025 (updated 11 September 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12799"
+   }
+  ]
+ },
+ {
+  "id": "n12-16",
+  "point": "12.13",
+  "stem": "Consider the following pairs:\n\n|  | Tool or rate | How it works |\n| --- | --- | --- |\n| 1. | Marginal Standing Facility (MSF) | Banks borrow overnight from the Reserve Bank by dipping into the securities kept for SLR |\n| 2. | Standing Deposit Facility (SDF) | The Reserve Bank takes overnight deposits from banks without giving them any security |\n| 3. | Bank Rate | The rate to which the penalty for falling short of the CRR or SLR is linked |\n| 4. | Repo rate | The rate at which banks lend to one another overnight |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "For each tool ask three things: who gives the money, who takes it, and is any security given?\n\n- **Pair 1: correct.** It is a safety valve for a sudden shortage, so its rate is higher than the repo rate.\n- **Pair 2: correct.** It began in April 2022 and took the place of the fixed rate reverse repo as the floor of the corridor.\n- **Pair 3: correct.** The penalty is the Bank Rate plus 3 percentage points, or plus 5 if the shortfall goes on. The Bank Rate itself moves together with the MSF rate.\n- **Pair 4: not correct.** That is the **call money rate**. The repo rate is the rate at which the **RBI** lends to banks against securities.\n\nSo only three pairs are correctly matched. The RBI tries to keep the average call money rate close to the repo rate; this is how a change in the repo rate spreads through the economy.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Marginal Standing Facility (MSF) – Banks borrow overnight from the Reserve Bank by dipping into the securities kept for SLR",
+     "truth": true,
+     "why": "It is a safety valve for a sudden shortage, so its rate is higher than the repo rate."
+    },
+    {
+     "label": "2",
+     "text": "Standing Deposit Facility (SDF) – The Reserve Bank takes overnight deposits from banks without giving them any security",
+     "truth": true,
+     "why": "It began in April 2022 and took the place of the fixed rate reverse repo as the floor of the corridor."
+    },
+    {
+     "label": "3",
+     "text": "Bank Rate – The rate to which the penalty for falling short of the CRR or SLR is linked",
+     "truth": true,
+     "why": "The penalty is the Bank Rate plus 3 percentage points, or plus 5 if the shortfall goes on. The Bank Rate itself moves together with the MSF rate."
+    },
+    {
+     "label": "4",
+     "text": "Repo rate – The rate at which banks lend to one another overnight",
+     "truth": false,
+     "why": "That is the **call money rate**. The repo rate is the rate at which the **RBI** lends to banks against securities."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Tool or rate",
+    "How it works"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "MSF: banks borrow overnight by dipping into their SLR portfolio at a penal rate; SDF: the RBI accepts uncollateralised overnight deposits, since April 2022, and its rate replaced the fixed reverse repo rate as the floor; Bank Rate: aligned with the MSF rate.",
+    "basis": "RBI, Overview of Monetary Policy: https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752"
+   },
+   {
+    "claim": "For a shortfall in CRR or SLR, penal interest is charged at three per cent per annum above the Bank Rate, rising to five per cent above it if the shortfall continues.",
+    "basis": "RBI circular, 4 December 2026: https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13777&Mode=0"
+   },
+   {
+    "claim": "The repo rate is the rate at which the RBI provides liquidity to LAF participants against securities; the operating target of monetary policy is the weighted average call rate.",
+    "basis": "RBI, Overview of Monetary Policy: https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752"
+   }
+  ]
+ },
+ {
+  "id": "n12-17",
+  "point": "12.14",
+  "asOf": "2026-12-21",
+  "stem": "With reference to India's present monetary policy framework, consider the following statements:\n\n1. The inflation target is set for a period of five years at a time.\n\n2. The target is measured by the Wholesale Price Index.\n\n3. The public can find out how each member of the Monetary Policy Committee voted.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "This system is called **flexible inflation targeting**. The Government sets the target, and a committee decides the repo rate needed to meet it.\n\n- **Statement 1: correct.** The Central Government sets it in consultation with the RBI. In March 2026 it kept the target at 4 per cent, with a band of 2 to 6 per cent, for April 2026 to March 2031.\n- **Statement 2: not correct.** It is measured by the **Consumer Price Index (CPI)**, which shows the prices that households pay.\n- **Statement 3: correct.** The minutes come out on the 14th day after every meeting, with the vote of each member and a short written statement of the reasons.\n\nThe committee has six members, three from the RBI and three appointed by the Government from outside it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to India's present monetary policy framework, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The inflation target is set for a period of five years at a time.",
+     "truth": true,
+     "why": "The Central Government sets it in consultation with the RBI. In March 2026 it kept the target at 4 per cent, with a band of 2 to 6 per cent, for April 2026 to March 2031."
+    },
+    {
+     "label": "2",
+     "text": "The target is measured by the Wholesale Price Index.",
+     "truth": false,
+     "why": "It is measured by the **Consumer Price Index (CPI)**, which shows the prices that households pay."
+    },
+    {
+     "label": "3",
+     "text": "The public can find out how each member of the Monetary Policy Committee voted.",
+     "truth": true,
+     "why": "The minutes come out on the 14th day after every meeting, with the vote of each member and a short written statement of the reasons."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Central Government, in consultation with the RBI, determines the inflation target in terms of the Consumer Price Index once in five years; on 25 March 2026 it retained the target and the tolerance band for 1 April 2026 to 31 March 2031.",
+    "basis": "RBI, Overview of Monetary Policy: https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752"
+   },
+   {
+    "claim": "Minutes are published on the 14th day after every meeting and include the vote of each member and written statements of individual members; the committee has six members, headed by the Governor.",
+    "basis": "RBI, Overview of Monetary Policy: https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752"
+   }
+  ]
+ },
+ {
+  "id": "n12-18",
+  "point": "12.15",
+  "asOf": "2026-12-21",
+  "stem": "In October 2026 the Monetary Policy Committee changed its stance from 'neutral' to 'calibrated tightening'. By this stance, it signalled that in the near term",
+  "options": {
+   "a": "the repo rate would be raised by an equal amount at every meeting",
+   "b": "the repo rate could be raised, kept the same or lowered",
+   "c": "the repo rate would not be changed until inflation reached the target",
+   "d": "the repo rate could be raised or kept the same, but not lowered"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The **stance** tells people which way the next steps may go. \"Calibrated tightening\" takes a rate **cut** off the table for the time being.\n\n- **(a)** goes too far. The stance fixes neither the size nor the time of a rise.\n- **(b)** describes a **neutral** stance, which leaves all three choices open.\n- **(c)** is wrong because the rate can be raised under this stance, and it was raised again in December 2026.\n\nAn **accommodative** stance is the opposite signal: money is to be kept easy to support growth. The stance and the repo rate are two separate decisions, taken in the same meeting.",
+  "facts": [
+   {
+    "claim": "On 7 October 2026 the MPC changed the stance to calibrated tightening, which signals that rate cuts are off the table in the near term and policy action ahead can only be a rate hike or a pause.",
+    "basis": "RBI, Minutes of the MPC meeting of 5 to 7 October 2026: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63839"
+   },
+   {
+    "claim": "The repo rate was raised again on 4 December 2026 and the stance of calibrated tightening was retained.",
+    "basis": "RBI, Monetary Policy Statement, 4 December 2026: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+   },
+   {
+    "claim": "A neutral stance is consistent with all three policy options: cut, hike and pause.",
+    "basis": "RBI, Minutes of the MPC meeting of 5 to 7 October 2026: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63839"
+   },
+   {
+    "claim": "In 2020 the MPC kept the accommodative stance as long as necessary to revive growth.",
+    "basis": "RBI Annual Report 2019-20, monetary policy operations: https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=1287"
+   }
+  ]
+ },
+ {
+  "id": "n12-19",
+  "point": "12.16",
+  "stem": "With reference to the monetary policy of the Reserve Bank of India around the beginning of the COVID-19 pandemic, consider the following statements:\n\n1. The repo rate was already being lowered in 2019, before the pandemic.\n\n2. In March 2020, the reverse repo rate was cut by more than the repo rate.\n\n3. In March 2020, the Cash Reserve Ratio was raised to protect depositors.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In a crisis a central bank makes money **cheaper** and **more plentiful**. A step that would lock up the money of banks does not fit.\n\n- **Statement 1: correct.** The cuts began in February 2019, and the stance became accommodative in June 2019.\n- **Statement 2: correct.** The aim was to make it less attractive for banks to park their money with the RBI, so that they would lend it instead.\n- **Statement 3: not correct.** It was **lowered** by one percentage point, for one year at first, so that banks had more money to lend.\n\nWith cheap money alone, banks may still be afraid to lend. This is why the RBI also gave special loans, such as TLTRO, for chosen uses.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the monetary policy of the Reserve Bank of India around the beginning of the COVID-19 pandemic, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The repo rate was already being lowered in 2019, before the pandemic.",
+     "truth": true,
+     "why": "The cuts began in February 2019, and the stance became accommodative in June 2019."
+    },
+    {
+     "label": "2",
+     "text": "In March 2020, the reverse repo rate was cut by more than the repo rate.",
+     "truth": true,
+     "why": "The aim was to make it less attractive for banks to park their money with the RBI, so that they would lend it instead."
+    },
+    {
+     "label": "3",
+     "text": "In March 2020, the Cash Reserve Ratio was raised to protect depositors.",
+     "truth": false,
+     "why": "It was **lowered** by one percentage point, for one year at first, so that banks had more money to lend."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The MPC reduced the policy rate by a cumulative 250 basis points during February 2019 to June 2020 and shifted the stance from neutral to accommodative in June 2019.",
+    "basis": "RBI Annual Report 2019-20, monetary policy operations: https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=1287"
+   },
+   {
+    "claim": "The reverse repo rate was cut by 90 basis points against 75 for the repo rate, to make it relatively unattractive for banks to passively deposit funds with the RBI and to use them for on-lending instead.",
+    "basis": "RBI, Governor's Statement, 27 March 2020: https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=3847"
+   },
+   {
+    "claim": "The CRR was reduced by 100 basis points to 3 per cent from the fortnight beginning 28 March 2020, for a period of one year; targeted long-term repo operations were announced on the same day.",
+    "basis": "RBI, Statement on Developmental and Regulatory Policies, 27 March 2020: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=49582"
+   }
+  ]
+ },
+ {
+  "id": "n12-20",
+  "point": "12.17",
+  "asOf": "2026-12-21",
+  "stem": "With reference to India's monetary policy from 2022 to 2024, consider the following statements:\n\n1. Between May 2022 and February 2023, the repo rate was raised in several steps.\n\n2. The repo rate was lowered twice in 2024.\n\n3. In October 2024, the policy stance was changed from 'withdrawal of accommodation' to 'neutral'.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Remember the order: rise (2022 to early 2023), a long pause (to the end of 2024), and then cuts (2025).\n\n- **Statement 1: correct.** Inflation had gone well above the 6 per cent limit after the war in Ukraine began. The total rise was 2.5 percentage points.\n- **Statement 2: not correct.** It did not change at all in 2024. It stayed at the level of February 2023 until the first cut, in **February 2025**.\n- **Statement 3: correct.** This gave the committee freedom to move the rate either way, before it began to cut.\n\n**What changed after the book:** after the cuts of 2025 the direction turned once more. The repo rate was raised in October and December 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to India's monetary policy from 2022 to 2024, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Between May 2022 and February 2023, the repo rate was raised in several steps.",
+     "truth": true,
+     "why": "Inflation had gone well above the 6 per cent limit after the war in Ukraine began. The total rise was 2.5 percentage points."
+    },
+    {
+     "label": "2",
+     "text": "The repo rate was lowered twice in 2024.",
+     "truth": false,
+     "why": "It did not change at all in 2024. It stayed at the level of February 2023 until the first cut, in **February 2025**."
+    },
+    {
+     "label": "3",
+     "text": "In October 2024, the policy stance was changed from 'withdrawal of accommodation' to 'neutral'.",
+     "truth": true,
+     "why": "This gave the committee freedom to move the rate either way, before it began to cut."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The policy repo rate was raised by a cumulative 250 basis points in the tightening that began in May 2022, and was still unchanged in August 2024.",
+    "basis": "RBI Bulletin, October 2024, Monetary Policy Transmission in India – The Recent Experience: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22929"
+   },
+   {
+    "claim": "On 8 February 2023 the MPC increased the policy repo rate to 6.50 per cent and stayed focused on withdrawal of accommodation.",
+    "basis": "RBI, Minutes of the MPC meeting of 6 to 8 February 2023: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=55267"
+   },
+   {
+    "claim": "On 9 October 2024 the MPC changed the stance to 'neutral'.",
+    "basis": "RBI, 9 October 2024: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58850"
+   },
+   {
+    "claim": "On 7 February 2025 the MPC reduced the policy repo rate from 6.50 to 6.25 per cent.",
+    "basis": "RBI, 7 February 2025: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=59694"
+   },
+   {
+    "claim": "The repo rate was raised by 25 basis points on 7 October 2026 and by 50 on 4 December 2026.",
+    "basis": "RBI, Minutes of the MPC meeting of 5 to 7 October 2026: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63839; RBI, Monetary Policy Statement, 4 December 2026: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+   }
+  ]
+ },
+ {
+  "id": "n12-21",
+  "point": "12.18",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen the Governor announces a new rule for banks on the day of the monetary policy, that rule has not been put to the vote of the Monetary Policy Committee.\n\n**Statement II:**  \nThe task that the law gives to the Monetary Policy Committee is to decide the policy rate needed to meet the inflation target.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Two different things come out on the same day: the decision of the **Committee** on the repo rate, and other measures of the **RBI** as a regulator.\n\n- **Statement I: correct.** Such measures are announced by the RBI itself. They usually come out in a separate \"Statement on Developmental and Regulatory Policies\".\n- **Statement II: correct.** This is laid down in section 45ZB of the RBI Act, 1934. Rules for banks, payments or currency are not part of this task.\n\nII is the reason for I: because the task of the Committee is the policy rate, other rules do not go to it. In March 2020, for example, the Committee cut the repo rate, while the loan moratorium and the cut in the Cash Reserve Ratio came in the separate statement of the RBI.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When the Governor announces a new rule for banks on the day of the monetary policy, that rule has not been put to the vote of the Monetary Policy Committee.",
+     "truth": true,
+     "why": "Such measures are announced by the RBI itself. They usually come out in a separate \"Statement on Developmental and Regulatory Policies\"."
+    },
+    {
+     "label": "2",
+     "text": "The task that the law gives to the Monetary Policy Committee is to decide the policy rate needed to meet the inflation target.",
+     "truth": true,
+     "why": "This is laid down in section 45ZB of the RBI Act, 1934. Rules for banks, payments or currency are not part of this task."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 45ZB of the RBI Act provides for a six-member Monetary Policy Committee to determine the policy rate required to achieve the inflation target.",
+    "basis": "RBI, Overview of Monetary Policy: https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752"
+   },
+   {
+    "claim": "The Statement on Developmental and Regulatory Policies of 27 March 2020 set out the cut in CRR and the moratorium on loans, apart from the resolution of the MPC of the same day.",
+    "basis": "RBI, 27 March 2020: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=49582; MPC resolution: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=49581"
+   }
+  ]
+ },
+ {
+  "id": "n12-22",
+  "point": "12.19",
+  "stem": "The systems named in the options were introduced in India, one after another, for pricing the floating rate loans of banks. Which one of the following gives the correct order, from the oldest to the newest?",
+  "options": {
+   "a": "Base rate – Benchmark prime lending rate – External benchmark – Marginal cost of funds based lending rate",
+   "b": "Benchmark prime lending rate – Marginal cost of funds based lending rate – Base rate – External benchmark",
+   "c": "Marginal cost of funds based lending rate – Base rate – Benchmark prime lending rate – External benchmark",
+   "d": "Benchmark prime lending rate – Base rate – Marginal cost of funds based lending rate – External benchmark"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The order is **BPLR (2003) → Base rate (2010) → MCLR (2016) → External benchmark (2019)**. One aim of these changes was to pass the rate cuts of the RBI on to borrowers better.\n\n- **BPLR** was a reference rate, but most loans were given below it, so it stopped being a real guide.\n- **Base rate** came next. The loan rate was the base rate plus the charges for that borrower.\n- **MCLR** looks at the cost of **new** funds, so it reacts faster to a change in the repo rate.\n- The **external benchmark** is outside the control of the bank, for example the repo rate itself.\n\nThe first three are called internal benchmarks, because each bank works them out from its own costs.",
+  "facts": [
+   {
+    "claim": "The RBI introduced the benchmark prime lending rate system in 2003, the base rate system in 2010 and the marginal cost of funds based lending rate system in 2016; transmission improved only partially, as all of these relied on the own cost of funds of banks, that is, internal benchmarks.",
+    "basis": "RBI Bulletin article on the external benchmark system: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=20939"
+   },
+   {
+    "claim": "The dominance of lending below BPLR defeated the purpose of that system; under the base rate system the lending rate was the base rate plus borrower-specific charges.",
+    "basis": "RBI, Report of the Internal Study Group to Review the Working of the MCLR System: https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=878"
+   },
+   {
+    "claim": "Linking to an external benchmark became mandatory for certain new loans from 1 October 2019.",
+    "basis": "RBI circular, 4 September 2019: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11677&Mode=0"
+   }
+  ]
+ },
+ {
+  "id": "n12-23",
+  "point": "12.20",
+  "asOf": "2026-12-21",
+  "stem": "With reference to bank loans that are linked to an external benchmark in India, consider the following statements:\n\n1. The repo rate is the only external benchmark that a bank is allowed to use.\n\n2. The bank is free to decide the spread that it adds to the benchmark.\n\n3. The rate of interest on such a loan has to be reset at least once in three months.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Loan rate = **benchmark** (a rate that the bank does not control, such as the repo rate) + **spread** (decided by the bank).\n\n- **Statement 1: not correct.** A bank may also use the 3-month or 6-month **Treasury Bill yield**, or another market rate published by Financial Benchmarks India Private Limited (FBIL).\n- **Statement 2: correct.** The loan rate is the benchmark plus this spread. There are limits on changing the spread later, during the life of the loan.\n- **Statement 3: correct.** So a change in the repo rate reaches the borrower within about three months. Under the older MCLR system, the gap can be as long as one year.\n\nA bank has to use one and the same benchmark for all loans of one category, so that borrowers can compare.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to bank loans that are linked to an external benchmark in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The repo rate is the only external benchmark that a bank is allowed to use.",
+     "truth": false,
+     "why": "A bank may also use the 3-month or 6-month **Treasury Bill yield**, or another market rate published by Financial Benchmarks India Private Limited (FBIL)."
+    },
+    {
+     "label": "2",
+     "text": "The bank is free to decide the spread that it adds to the benchmark.",
+     "truth": true,
+     "why": "The loan rate is the benchmark plus this spread. There are limits on changing the spread later, during the life of the loan."
+    },
+    {
+     "label": "3",
+     "text": "The rate of interest on such a loan has to be reset at least once in three months.",
+     "truth": true,
+     "why": "So a change in the repo rate reaches the borrower within about three months. Under the older MCLR system, the gap can be as long as one year."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The external benchmark rate includes the RBI's policy repo rate, the three-month and six-month Treasury Bill yields published by FBIL, and any other benchmark market interest rate published by FBIL; a bank must adopt a uniform external benchmark within a loan category.",
+    "basis": "RBI, Commercial Banks – Interest Rates on Advances Directions, 2025: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13149&Mode=0"
+   },
+   {
+    "claim": "A bank is free to decide the spread over the external benchmark; the credit risk premium can change only when the credit assessment of the borrower changes substantially, and other components can be altered once in three years, though they may be reduced earlier.",
+    "basis": "RBI, Commercial Banks – Interest Rates on Advances Directions, 2025: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13149&Mode=0"
+   },
+   {
+    "claim": "The interest rate under an external benchmark shall be reset at least once in three months; under MCLR the period of reset shall be one year or lower.",
+    "basis": "RBI, Commercial Banks – Interest Rates on Advances Directions, 2025: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13149&Mode=0"
+   }
+  ]
+ },
+ {
+  "id": "n12-24",
+  "point": "12.20",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following new loans given by a commercial bank in India:\n\n1. A floating rate home loan to a teacher\n\n2. A floating rate loan to a medium-sized enterprise\n\n3. A floating rate loan to a large steel company\n\n4. A fixed rate car loan to a doctor\n\nHow many of the above must be linked to an external benchmark rate?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Two tests decide it: is the rate **floating**, and is the borrower a **person, or a micro, small or medium enterprise**?\n\n- **Loan 1: must be linked.** All new floating rate personal or retail loans, such as housing and vehicle loans, are covered.\n- **Loan 2: must be linked.** Floating rate loans to micro, small and medium enterprises are covered.\n- **Loan 3: need not be linked.** The bank **may** link it to an external benchmark, but it does not have to. It can use its MCLR.\n- **Loan 4: need not be linked.** A fixed rate stays the same till the end of the loan. The rule on external benchmarks covers only floating rate loans.\n\nSo only two of the four must be linked. The rule began with retail loans and loans to micro and small enterprises in October 2019. Medium enterprises were added in April 2020.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following new loans given by a commercial bank in India:",
+   "ask": "How many of the above must be linked to an external benchmark rate?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A floating rate home loan to a teacher",
+     "truth": true,
+     "why": "All new floating rate personal or retail loans, such as housing and vehicle loans, are covered."
+    },
+    {
+     "label": "2",
+     "text": "A floating rate loan to a medium-sized enterprise",
+     "truth": true,
+     "why": "Floating rate loans to micro, small and medium enterprises are covered."
+    },
+    {
+     "label": "3",
+     "text": "A floating rate loan to a large steel company",
+     "truth": false,
+     "why": "The bank **may** link it to an external benchmark, but it does not have to. It can use its MCLR."
+    },
+    {
+     "label": "4",
+     "text": "A fixed rate car loan to a doctor",
+     "truth": false,
+     "why": "A fixed rate stays the same till the end of the loan. The rule on external benchmarks covers only floating rate loans."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "All floating rate personal or retail loans (housing, auto, etc.) and floating rate loans to MSMEs shall be benchmarked to an external benchmark rate; a bank is free to offer such loans to other types of borrowers as well.",
+    "basis": "RBI, Commercial Banks – Interest Rates on Advances Directions, 2025: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13149&Mode=0"
+   },
+   {
+    "claim": "A fixed rate loan is a loan on which the interest rate is fixed for the entire tenor; other floating rate rupee loans are priced with reference to MCLR.",
+    "basis": "RBI, Commercial Banks – Interest Rates on Advances Directions, 2025: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13149&Mode=0"
+   },
+   {
+    "claim": "The rule applied to new floating rate personal or retail loans and loans to micro and small enterprises from 1 October 2019.",
+    "basis": "RBI circular, 4 September 2019: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11677&Mode=0"
+   },
+   {
+    "claim": "New floating rate loans to medium enterprises were covered from 1 April 2020.",
+    "basis": "RBI circular, 26 February 2020: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11815&Mode=0"
+   }
+  ]
+ },
+ {
+  "id": "n12-25",
+  "point": "12.21",
+  "stem": "Consider the following:\n\n1. Food prices rise because a poor monsoon has damaged the crops.\n\n2. Interest rates on small savings schemes are not lowered when the repo rate is cut.\n\n3. More bank loans are linked directly to the repo rate.\n\nWhich of the above make it harder for the Reserve Bank of India to control inflation or support growth through the repo rate?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The repo rate works only if a change in it reaches the loans, deposits and spending of people. This journey is called **monetary policy transmission**.\n\n- **Item 1: makes it harder.** A higher repo rate cannot grow more vegetables. It works mainly on **demand**, while this shortage is on the side of **supply**.\n- **Item 2: makes it harder.** Banks then fear that savers will leave them for these schemes. So they are slow to lower their deposit rates, and also their loan rates.\n- **Item 3: does not make it harder.** This makes the policy **more** effective, because a change in the repo rate reaches the borrower quickly.\n\nEven against a supply shock, a central bank may have to act if high food prices start to push up wages and other prices.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "Which of the above make it harder for the Reserve Bank of India to control inflation or support growth through the repo rate?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Food prices rise because a poor monsoon has damaged the crops.",
+     "truth": true,
+     "why": "A higher repo rate cannot grow more vegetables. It works mainly on **demand**, while this shortage is on the side of **supply**."
+    },
+    {
+     "label": "2",
+     "text": "Interest rates on small savings schemes are not lowered when the repo rate is cut.",
+     "truth": true,
+     "why": "Banks then fear that savers will leave them for these schemes. So they are slow to lower their deposit rates, and also their loan rates."
+    },
+    {
+     "label": "3",
+     "text": "More bank loans are linked directly to the repo rate.",
+     "truth": false,
+     "why": "This makes the policy **more** effective, because a change in the repo rate reaches the borrower quickly."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Indian agriculture is vulnerable to supply shocks; in a supply shock the RBI generally tries to look through the first-round impact if it is transitory, but not when second-round effects on wages and other costs spread.",
+    "basis": "RBI Governor, remarks on Monetary Policy in a Time of Heightened Uncertainty, May 2026: https://rbi.org.in/scripts/BS_SpeechesView.aspx?Id=1559"
+   },
+   {
+    "claim": "Competition from small savings constrains banks from lowering deposit rates in step with the repo rate; the rising share of loans linked to external benchmarks contributed to a significant improvement in transmission.",
+    "basis": "RBI Bulletin, July 2021, Monetary Policy Transmission in India – Recent Developments: https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=20378"
+   }
+  ]
+ },
+ {
+  "id": "n12-26",
+  "point": "12.22",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the failure of the Reserve Bank of India to meet the inflation target in 2022, consider the following statements:\n\n1. It was a failure under the rules because average inflation had stayed above the upper limit for three quarters in a row.\n\n2. The report of the Reserve Bank on the failure was laid before Parliament and made public.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The law does not fine or punish the RBI for missing the target. It makes the RBI **explain** itself in writing.\n\n- **Statement 1: correct.** Average inflation was above 6 per cent in the three quarters from January to September 2022. Staying below the lower limit of 2 per cent for three quarters would count as a failure too.\n- **Statement 2: not correct.** The RBI sent the report to the **Central Government**, as the law requires. The Government told Parliament that the law has no provision for making it public.\n\nThe report has to give three things: the reasons for the failure, the steps the RBI will take, and the time in which inflation will come back to the target.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the failure of the Reserve Bank of India to meet the inflation target in 2022, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It was a failure under the rules because average inflation had stayed above the upper limit for three quarters in a row.",
+     "truth": true,
+     "why": "Average inflation was above 6 per cent in the three quarters from January to September 2022. Staying below the lower limit of 2 per cent for three quarters would count as a failure too."
+    },
+    {
+     "label": "2",
+     "text": "The report of the Reserve Bank on the failure was laid before Parliament and made public.",
+     "truth": false,
+     "why": "The RBI sent the report to the **Central Government**, as the law requires. The Government told Parliament that the law has no provision for making it public."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Failure means that average inflation is more than the upper tolerance level, or less than the lower one, for any three consecutive quarters.",
+    "basis": "RBI, Overview of Monetary Policy: https://www.rbi.org.in/scripts/FS_Overview.aspx?fn=2752"
+   },
+   {
+    "claim": "Under section 45ZN of the RBI Act the RBI has to report to the Central Government the reasons for the failure, the remedial actions proposed and the estimated time for reaching the target.",
+    "basis": "RBI, Report on Currency and Finance 2020-21, chapter III: https://rbi.org.in/scripts/PublicationsView.aspx?id=20344"
+   },
+   {
+    "claim": "The Government told the Lok Sabha on 12 December 2022 that the RBI had furnished the report, and that the Act and its regulations do not provide for making it public; inflation had been above 6 per cent for the three quarters of January to September 2022.",
+    "basis": "PTI in Deccan Herald, 12 December 2022: https://www.deccanherald.com/business/government-not-to-make-public-rbi-report-stating-reasons-for-breach-of-inflation-target-for-3-quarters-1170992.html; Business Today, 12 December 2022: https://www.businesstoday.in/latest/economy/story/rbis-report-on-breach-of-inflation-target-for-three-straight-quarters-not-to-be-made-public-govt-356070-2022-12-12"
+   }
+  ]
+ }
+]

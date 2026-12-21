@@ -1,0 +1,81 @@
+/* What this app adds to the Prelims PYQ app's styles. Those are in the other files, copied as they are. */
+
+.quick.is-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* ---- colours: a dark pillar colour on a dark page is hard to see on rings, bars and card edges */
+@supports (color: color-mix(in srgb, red, blue)) {
+  @media (prefers-color-scheme: dark) {
+    html:not([data-theme='light']) [style*='--subj'] {
+      --subj-edge: color-mix(in srgb, var(--subj) 62%, #fff);
+    }
+  }
+  html[data-theme='dark'] [style*='--subj'] {
+    --subj-edge: color-mix(in srgb, var(--subj) 62%, #fff);
+  }
+}
+
+/* ---- questions per year, as small bars. styles.css has a second .spark (an svg this app does not use)
+   that would otherwise flatten these. Phones leave them out, as before. */
+span.spark {
+  display: inline-flex;
+  width: auto;
+  height: 26px;
+}
+
+/* ---- pillar page */
+.chapter-order {
+  margin-bottom: 14px;
+}
+.chapter-n {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.chapter-empty {
+  margin: 0;
+}
+.topic-card.is-target {
+  outline: 2px solid var(--subj);
+  outline-offset: 2px;
+}
+.book-points ul {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  columns: 2 280px;
+  column-gap: 24px;
+}
+.book-points li {
+  break-inside: avoid;
+  padding: 3px 0;
+  overflow-wrap: anywhere;
+}
+
+/* ---- Me: "Settings" is the second part of the page, as large as its title */
+h2.h1-second {
+  font-size: var(--fs-2xl);
+}
+
+/* ---- Sure / Fairly sure / Guess on phones 351 to 400px wide: with the key hints the three were wider than the
+   card. r3-a11y.css does this only up to 350px. */
+@media (max-width: 400px) {
+  .commit-buttons {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .commit-buttons .btn {
+    padding: 8px 4px;
+    font-size: var(--fs-sm);
+  }
+  .commit-buttons kbd {
+    display: none;
+  }
+}
+
+/* the "New question" label stands in one line with the pillar and chapter beside it */
+.q-meta .options-badge {
+  align-self: center;
+}
+.answer-panel .sources + .muted {
+  margin-top: 10px;
+}

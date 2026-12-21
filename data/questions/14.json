@@ -1,0 +1,2029 @@
+[
+ {
+  "id": "n14-1",
+  "point": "14.1",
+  "asOf": "2026-12-21",
+  "stem": "With reference to loans given by commercial banks in India, consider the following statements:\n\n1. An individual can close a floating-rate home loan before time without paying a charge for it.\n\n2. A bank guarantee is a non-fund-based facility.\n\n3. The interest rate on a new floating-rate home loan has to be linked to an external benchmark.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Loans can be sorted in many ways: by the interest rate (fixed or floating), or by whether the bank gives money (fund-based) or only a promise (non-fund-based).\n\n- **Statement 1: correct.** Banks cannot take a **pre-payment charge** on floating-rate loans that individuals take for purposes other than business.\n- **Statement 2: correct.** The bank gives a promise, not money. It has to pay only if its customer fails to do what he promised to someone else.\n- **Statement 3: correct.** The benchmark comes from outside the bank, for example the repo rate of the Reserve Bank of India (RBI). The rate is reset at least once in three months.\n\n**What changed after the book:** for loans given or renewed from 1 January 2026, banks also cannot take a pre-payment charge on floating-rate **business** loans of individuals and of micro and small enterprises.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to loans given by commercial banks in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An individual can close a floating-rate home loan before time without paying a charge for it.",
+     "truth": true,
+     "why": "Banks cannot take a **pre-payment charge** on floating-rate loans that individuals take for purposes other than business."
+    },
+    {
+     "label": "2",
+     "text": "A bank guarantee is a non-fund-based facility.",
+     "truth": true,
+     "why": "The bank gives a promise, not money. It has to pay only if its customer fails to do what he promised to someone else."
+    },
+    {
+     "label": "3",
+     "text": "The interest rate on a new floating-rate home loan has to be linked to an external benchmark.",
+     "truth": true,
+     "why": "The benchmark comes from outside the bank, for example the repo rate of the Reserve Bank of India (RBI). The rate is reset at least once in three months."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No pre-payment charges on floating-rate loans to individuals for non-business purposes and, from 1 January 2026, on floating-rate business loans to individuals and micro and small enterprises.",
+    "basis": "RBI (Commercial Banks - Responsible Business Conduct) Directions, 2025 (updated as on October 1, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13140"
+   },
+   {
+    "claim": "A guarantee is a contract to discharge the liability of a third person in case of his default; guarantees and letters of credit are non-fund-based facilities.",
+    "basis": "RBI (Commercial Banks – Credit Facilities) Directions, 2025 (updated as on October 1, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13156"
+   },
+   {
+    "claim": "Floating-rate housing loans are benchmarked to an external rate such as the repo rate, with a reset at least once in three months.",
+    "basis": "RBI (Commercial Banks – Interest Rates on Advances) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13149"
+   }
+  ]
+ },
+ {
+  "id": "n14-2",
+  "point": "14.2",
+  "asOf": "2026-12-21",
+  "stem": "A person has a home loan and a car loan from the same commercial bank. The instalments of the home loan have been overdue for more than 90 days. The car loan is being paid on time. Under the rules of the Reserve Bank of India (RBI),",
+  "options": {
+   "a": "both the loans become non-performing assets.",
+   "b": "only the home loan becomes a non-performing asset.",
+   "c": "the home loan becomes a non-performing asset only if the house has lost value.",
+   "d": "neither loan becomes a non-performing asset until one full year has passed."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A loan like this becomes a **non-performing asset (NPA)** when interest or an instalment stays overdue for more than 90 days. The label is given **to the borrower, not to one loan**. If one of his loans in a bank turns bad, his other loans in that bank are, as a rule, also treated as NPAs.\n\nThe value of the house does not matter here: as a rule, a bank must not look at the security when it decides whether a loan is an NPA. One year is a different limit: an NPA is 'sub-standard' for up to 12 months, and after that it becomes 'doubtful'. The loans become standard again only when the borrower pays all the overdue interest and principal on all of them.",
+  "facts": [
+   {
+    "claim": "A term loan is an NPA when interest or an instalment is overdue for more than 90 days; classification is borrower-wise and not facility-wise; the security is not taken into account; upgrade only after all arrears on all facilities are paid; sub-standard up to 12 months, then doubtful.",
+    "basis": "RBI (Commercial Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (updated as on October 01, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13146"
+   }
+  ]
+ },
+ {
+  "id": "n14-3",
+  "point": "14.2",
+  "asOf": "2026-12-21",
+  "stem": "In April 2026, the Reserve Bank of India (RBI) issued directions on provisioning by banks based on 'expected credit loss'. With reference to these directions, consider the following statements:\n\n1. A bank will, as a rule, set money aside even for a loan that is being repaid on time.\n\n2. They apply to small finance banks and payments banks as well.\n\n3. A term loan will still become a non-performing asset (NPA) when a payment is overdue for more than 90 days.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Provisioning means that a bank keeps money aside for loans that may not be repaid. Under the new method, the amount depends on **the loss that the bank expects**, and it grows as the risk of the loan grows.\n\n- **Statement 1: correct.** For such a loan (Stage 1), the bank provides for the losses expected from defaults that are possible in the next **12 months**.\n- **Statement 2: not correct.** Small finance banks, payments banks and local area banks are **left out**.\n- **Statement 3: correct.** The 90-day rule stays. For such a loan, the bank provides for the loss expected over the whole life of the loan.\n\n**What changed after the book:** the directions begin on **1 April 2027**. Until then, banks follow the present rules. If the risk of a loan rises clearly before it becomes an NPA (Stage 2), the bank must already provide for its whole life.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In April 2026, the Reserve Bank of India (RBI) issued directions on provisioning by banks based on 'expected credit loss'. With reference to these directions, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A bank will, as a rule, set money aside even for a loan that is being repaid on time.",
+     "truth": true,
+     "why": "For such a loan (Stage 1), the bank provides for the losses expected from defaults that are possible in the next **12 months**."
+    },
+    {
+     "label": "2",
+     "text": "They apply to small finance banks and payments banks as well.",
+     "truth": false,
+     "why": "Small finance banks, payments banks and local area banks are **left out**."
+    },
+    {
+     "label": "3",
+     "text": "A term loan will still become a non-performing asset (NPA) when a payment is overdue for more than 90 days.",
+     "truth": true,
+     "why": "The 90-day rule stays. For such a loan, the bank provides for the loss expected over the whole life of the loan."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Directions of 27 April 2026 come into force on 1 April 2027; until then the 2025 Directions apply; small finance banks, payment banks and local area banks are excluded.",
+    "basis": "RBI (Commercial Banks - Asset Classification, Provisioning and Income Recognition) Directions, 2026, 27 April 2026: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13400"
+   },
+   {
+    "claim": "Stage 1: 12-month expected loss, with some low-risk exposures exempted; Stage 2 and Stage 3: lifetime expected loss; a term loan is an NPA when overdue for more than ninety days.",
+    "basis": "RBI (Commercial Banks - Asset Classification, Provisioning and Income Recognition) Directions, 2026, 27 April 2026: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13400"
+   }
+  ]
+ },
+ {
+  "id": "n14-4",
+  "point": "14.3",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn 2020, a bank could let a borrower stop paying instalments for some months without the loan becoming a non-performing asset for that reason.\n\n**Statement II:**  \nDuring those months, no interest was added to the loan.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A moratorium shifts the payments to a later date. It is not the same as a loan waiver.\n\n- **Statement I: correct.** This was the COVID-19 **moratorium**. The relief by itself did not lower the class of the loan, and it was not reported as a default.\n- **Statement II: not correct.** Interest **continued to accrue** on the unpaid part of a term loan. The borrower got more time, not a waiver.\n\nIt covered instalments due from 1 March to 31 August 2020. Banks were permitted, not ordered, to give it. After a Supreme Court judgment of March 2021, lenders had to refund or adjust the **interest on interest** charged for that period, but not the interest itself.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In 2020, a bank could let a borrower stop paying instalments for some months without the loan becoming a non-performing asset for that reason.",
+     "truth": true,
+     "why": "This was the COVID-19 **moratorium**. The relief by itself did not lower the class of the loan, and it was not reported as a default."
+    },
+    {
+     "label": "2",
+     "text": "During those months, no interest was added to the loan.",
+     "truth": false,
+     "why": "Interest **continued to accrue** on the unpaid part of a term loan. The borrower got more time, not a waiver."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Lenders were permitted to grant a moratorium of three months from 1 March 2020; interest continued to accrue; it did not by itself lead to a downgrade and was not a default for credit reporting.",
+    "basis": "RBI, COVID-19 – Regulatory Package, 27 March 2020: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11835&Mode=0"
+   },
+   {
+    "claim": "The moratorium was extended up to 31 August 2020.",
+    "basis": "RBI, COVID-19 – Regulatory Package, 23 May 2020: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11902&Mode=0"
+   },
+   {
+    "claim": "After the Supreme Court judgment of 23 March 2021, lenders had to refund or adjust interest on interest for 1 March to 31 August 2020.",
+    "basis": "RBI, Asset Classification and Income Recognition following the expiry of Covid-19 regulatory package, 7 April 2021: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12071&Mode=0"
+   }
+  ]
+ },
+ {
+  "id": "n14-5",
+  "point": "14.4",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn February 2018, the Reserve Bank of India (RBI) withdrew its special schemes for stressed loans, such as Corporate Debt Restructuring and Strategic Debt Restructuring.\n\n**Statement II:**  \nBy then, a law had been made to deal with insolvent companies through a process with a time limit.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Over the years, the RBI had brought in one scheme after another for stressed loans. Once the law on insolvency was in place, it replaced them with a single, simpler framework.\n\n- **Statement I: correct.** It withdrew some other schemes too, among them the Scheme for Sustainable Structuring of Stressed Assets (S4A), and put one common framework in their place.\n- **Statement II: correct.** This is the **Insolvency and Bankruptcy Code, 2016**. The RBI itself pointed to this law when it replaced the old schemes.\n\nUnder **Strategic Debt Restructuring**, lenders changed their loans into shares, so that together they held at least 51 per cent of the company and could later sell it to a new owner. In April 2019, the Supreme Court struck down the circular of February 2018. The framework of June 2019 took its place and also kept the old schemes withdrawn. Since November 2025, new directions of the RBI cover this subject.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In February 2018, the Reserve Bank of India (RBI) withdrew its special schemes for stressed loans, such as Corporate Debt Restructuring and Strategic Debt Restructuring.",
+     "truth": true,
+     "why": "It withdrew some other schemes too, among them the Scheme for Sustainable Structuring of Stressed Assets (S4A), and put one common framework in their place."
+    },
+    {
+     "label": "2",
+     "text": "By then, a law had been made to deal with insolvent companies through a process with a time limit.",
+     "truth": true,
+     "why": "This is the **Insolvency and Bankruptcy Code, 2016**. The RBI itself pointed to this law when it replaced the old schemes."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In view of the enactment of the Insolvency and Bankruptcy Code, 2016, the RBI replaced the existing guidelines with one simplified framework and withdrew Corporate Debt Restructuring, Strategic Debt Restructuring, S4A and other schemes.",
+    "basis": "RBI, Resolution of Stressed Assets – Revised Framework, 12 February 2018: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11218&Mode=0"
+   },
+   {
+    "claim": "The framework of 7 June 2019 also states that these schemes stand withdrawn.",
+    "basis": "RBI, Prudential Framework for Resolution of Stressed Assets, 7 June 2019: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11580&Mode=0"
+   },
+   {
+    "claim": "Present directions on the resolution of stressed assets of commercial banks, of 28 November 2025.",
+    "basis": "RBI (Commercial Banks – Resolution of Stressed Assets) Directions, 2025 (updated as on October 1, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13145"
+   },
+   {
+    "claim": "The Supreme Court, by its order of 2 April 2019, held the circular of 12 February 2018 on resolution of stressed assets to be ultra vires; the RBI then issued the revised framework of 7 June 2019.",
+    "basis": "RBI press release, 7 June 2019: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=47248"
+   },
+   {
+    "claim": "Under Strategic Debt Restructuring, lenders convert loans into equity, together hold 51 per cent or more, and later sell to a new promoter.",
+    "basis": "RBI, Strategic Debt Restructuring Scheme, 8 June 2015: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=9767&Mode=0"
+   },
+   {
+    "claim": "The Code provides for insolvency resolution in a time bound manner.",
+    "basis": "PIB, IBBI notifies Regulations for Insolvency Resolution and Bankruptcy Proceedings of Personal Guarantors to Corporate Debtors, 20 November 2019: https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1592517"
+   }
+  ]
+ },
+ {
+  "id": "n14-6",
+  "point": "14.5",
+  "asOf": "2026-12-21",
+  "stem": "A bank has the following secured loans, all of which have become non-performing assets:\n\n1. A loan of ₹80,000 against the machines of a small shop\n\n2. A loan of ₹20 lakh against land on which the borrower grows crops\n\n3. A loan of ₹30 lakh against the borrower's house, with most of the loan still unpaid\n\n4. A loan of ₹50 lakh against a factory, with only 10 per cent of the principal and interest still due\n\nHow many of the above are outside the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest (SARFAESI) Act, 2002?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The SARFAESI Act lets a bank take over and sell the security of a bad loan without going to a court first. **Section 31** lists the cases that are left out.\n\n- **Loan 1: outside the Act.** The Act does not cover a loan of up to **₹1 lakh**.\n- **Loan 2: outside the Act.** The Act does not apply to security in **agricultural land**.\n- **Loan 3: covered by the Act.** A house given as security for a loan can be taken over and sold under the Act.\n- **Loan 4: outside the Act.** The Act cannot be used when **less than 20 per cent** of the principal and interest is due.\n\nSo three of the four loans are outside the Act. In 2023, the Supreme Court said that for this exemption the land must really be **used for farming** when it is given as security.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A bank has the following secured loans, all of which have become non-performing assets:",
+   "ask": "How many of the above are outside the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest (SARFAESI) Act, 2002?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A loan of ₹80,000 against the machines of a small shop",
+     "truth": true,
+     "why": "The Act does not cover a loan of up to **₹1 lakh**."
+    },
+    {
+     "label": "2",
+     "text": "A loan of ₹20 lakh against land on which the borrower grows crops",
+     "truth": true,
+     "why": "The Act does not apply to security in **agricultural land**."
+    },
+    {
+     "label": "3",
+     "text": "A loan of ₹30 lakh against the borrower's house, with most of the loan still unpaid",
+     "truth": false,
+     "why": "A house given as security for a loan can be taken over and sold under the Act."
+    },
+    {
+     "label": "4",
+     "text": "A loan of ₹50 lakh against a factory, with only 10 per cent of the principal and interest still due",
+     "truth": true,
+     "why": "The Act cannot be used when **less than 20 per cent** of the principal and interest is due."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 31: the Act does not apply to security for a financial asset up to one lakh rupees, to security in agricultural land, or where the amount due is less than twenty per cent of the principal and interest.",
+    "basis": "SARFAESI Act, 2002 (text as amended up to 2021): https://www.legitquest.com/act/securitisation-and-reconstruction-of-financial-assets-and-enforcement-of-security-interest-act-2002-amended-upto-2021-sarfaesi/2839"
+   },
+   {
+    "claim": "Section 13: a secured creditor can take possession of the secured asset and sell it without the intervention of a court or tribunal.",
+    "basis": "SARFAESI Act, 2002 (text as amended up to 2021): https://www.legitquest.com/act/securitisation-and-reconstruction-of-financial-assets-and-enforcement-of-security-interest-act-2002-amended-upto-2021-sarfaesi/2839"
+   },
+   {
+    "claim": "For the exemption, the land must actually be used as agricultural land.",
+    "basis": "Supreme Court judgment, 5 January 2023: https://api.sci.gov.in/supremecourt/2020/26112/26112_2020_4_1502_40734_Judgement_05-Jan-2023.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n14-7",
+  "point": "14.5",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the recovery of a bad loan by a bank under the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest (SARFAESI) Act, 2002, consider the following statements:\n\n1. The bank needs an order of a civil court before it takes over the property given as security.\n\n2. The bank first gives the borrower a written notice to pay the full amount within 60 days.\n\n3. A borrower who is unhappy with the bank's action can go to the Debts Recovery Tribunal.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Before this Act, the recovery of bad loans was slow, and banks had no power to take over the security and sell it. The Act gives the bank this power, and it gives the borrower the right to complain to a tribunal.\n\n- **Statement 1: not correct.** The main power in this Act is that the bank can act **without a court or tribunal**.\n- **Statement 2: correct.** The notice is sent after the loan has been classified as a non-performing asset (NPA). The bank can act if the borrower does not pay in this time.\n- **Statement 3: correct.** He can apply within **45 days** of the action, such as the taking over of the property.\n\nIf the sale of the property does not cover the full dues, the bank can apply for the **balance**. The bank can also ask a magistrate for help in taking possession.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the recovery of a bad loan by a bank under the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest (SARFAESI) Act, 2002, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The bank needs an order of a civil court before it takes over the property given as security.",
+     "truth": false,
+     "why": "The main power in this Act is that the bank can act **without a court or tribunal**."
+    },
+    {
+     "label": "2",
+     "text": "The bank first gives the borrower a written notice to pay the full amount within 60 days.",
+     "truth": true,
+     "why": "The notice is sent after the loan has been classified as a non-performing asset (NPA). The bank can act if the borrower does not pay in this time."
+    },
+    {
+     "label": "3",
+     "text": "A borrower who is unhappy with the bank's action can go to the Debts Recovery Tribunal.",
+     "truth": true,
+     "why": "He can apply within **45 days** of the action, such as the taking over of the property."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 13: enforcement without court or tribunal; a notice of sixty days after the loan is classified as an NPA; then possession and sale; application for the balance.",
+    "basis": "SARFAESI Act, 2002 (text as amended up to 2021): https://www.legitquest.com/act/securitisation-and-reconstruction-of-financial-assets-and-enforcement-of-security-interest-act-2002-amended-upto-2021-sarfaesi/2839"
+   },
+   {
+    "claim": "Section 17: an aggrieved person, including the borrower, can apply to the Debts Recovery Tribunal within forty-five days. Section 14: help of the magistrate.",
+    "basis": "SARFAESI Act, 2002 (text as amended up to 2021): https://www.legitquest.com/act/securitisation-and-reconstruction-of-financial-assets-and-enforcement-of-security-interest-act-2002-amended-upto-2021-sarfaesi/2839"
+   },
+   {
+    "claim": "Statement of Objects and Reasons: recovery was slow, and banks had no power to take possession of securities and sell them.",
+    "basis": "SARFAESI Act, 2002 (text as amended up to 2021): https://www.legitquest.com/act/securitisation-and-reconstruction-of-financial-assets-and-enforcement-of-security-interest-act-2002-amended-upto-2021-sarfaesi/2839"
+   }
+  ]
+ },
+ {
+  "id": "n14-8",
+  "point": "14.6",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Insolvency and Bankruptcy Code, 2016, as amended in 2026, consider the following statements:\n\n1. If a default is proved and the application of a bank against a company is complete, the National Company Law Tribunal (NCLT) cannot reject it on the ground that the company may recover.\n\n2. Once liquidation of the company begins, the committee of creditors no longer supervises the case.\n\n3. If a tax law gives the Government a claim on the company's property, the Government is treated as a secured creditor in liquidation.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The changes of 2026 deal, among other things, with the start of a case, the control over liquidation and the order in which creditors are paid.\n\n- **Statement 1: correct.** The law now says that **no other ground** can be used to reject such an application. The tribunal should decide within 14 days and must write down the reasons for any delay.\n- **Statement 2: not correct.** The committee now **supervises** the work of the liquidator as well.\n- **Statement 3: not correct.** A security interest now counts only if it comes from an **agreement**. One created merely by a law does not count. Dues to the Government have a lower place of their own in the order of payment.\n\n**What changed after the book:** most sections of the Insolvency and Bankruptcy Code (Amendment) Act, 2026 came into force on **26 May 2026**. The Act also has a new process that creditors can start themselves, but its section was not among those brought into force on that day.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Insolvency and Bankruptcy Code, 2016, as amended in 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If a default is proved and the application of a bank against a company is complete, the National Company Law Tribunal (NCLT) cannot reject it on the ground that the company may recover.",
+     "truth": true,
+     "why": "The law now says that **no other ground** can be used to reject such an application. The tribunal should decide within 14 days and must write down the reasons for any delay."
+    },
+    {
+     "label": "2",
+     "text": "Once liquidation of the company begins, the committee of creditors no longer supervises the case.",
+     "truth": false,
+     "why": "The committee now **supervises** the work of the liquidator as well."
+    },
+    {
+     "label": "3",
+     "text": "If a tax law gives the Government a claim on the company's property, the Government is treated as a secured creditor in liquidation.",
+     "truth": false,
+     "why": "A security interest now counts only if it comes from an **agreement**. One created merely by a law does not count. Dues to the Government have a lower place of their own in the order of payment."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 7 as amended: admission if default has occurred and the application is complete, with no disciplinary case against the proposed resolution professional; no other ground to reject; reasons for delay beyond fourteen days. The committee of creditors supervises the liquidation. A security interest created merely by operation of law is not included.",
+    "basis": "Insolvency and Bankruptcy Code (Amendment) Act, 2026 (No. 6 of 2026): https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf"
+   },
+   {
+    "claim": "Most sections of the Amendment Act came into force on 26 May 2026; section 40, on the creditor-initiated process, is not in the list.",
+    "basis": "Ministry of Corporate Affairs notification S.O. 2625(E), 22 May 2026: https://ibbi.gov.in/uploads/legalframwork/d31669ba7f826ee9ebefe58e85d652ec.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n14-9",
+  "point": "14.6",
+  "asOf": "2026-12-21",
+  "stem": "The Insolvency and Bankruptcy Code, 2016 names different bodies to decide different cases. For the insolvency of an individual who has not given a guarantee for any company's loan, the body named in the Code is the",
+  "options": {
+   "a": "National Company Law Tribunal.",
+   "b": "Debts Recovery Tribunal.",
+   "c": "District Court.",
+   "d": "Insolvency and Bankruptcy Board of India."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Code has two tracks. For **companies**, it names the National Company Law Tribunal (NCLT). For **individuals and partnership firms**, it names the Debts Recovery Tribunal, which already hears cases of banks about unpaid loans.\n\nThere is one exception: a person who has given a guarantee for a company's loan comes under the NCLT, like the company. The Insolvency and Bankruptcy Board of India is the regulator, not a court. The part of the Code on individuals is being started in steps. It began on 1 December 2019, only for the guarantors of companies. For other individuals and for partnership firms **it has not begun yet**, so their cases do not go to the Debts Recovery Tribunal under the Code today.",
+  "facts": [
+   {
+    "claim": "Section 179 (with section 79): for individuals and firms, the Adjudicating Authority is the Debt Recovery Tribunal. Section 60: for corporate persons and the personal guarantors of companies it is the NCLT.",
+    "basis": "Insolvency and Bankruptcy Code, 2016 (text as amended up to 12 August 2021): https://ibbi.gov.in/uploads/legalframwork/2022-04-28-181717-r28jw-af0143991dbbd963f47def187e86517f.pdf"
+   },
+   {
+    "claim": "The Code is applied to individuals in phases; provisions for personal guarantors to corporate debtors began on 1 December 2019.",
+    "basis": "PIB, IBBI notifies Regulations for Insolvency Resolution and Bankruptcy Proceedings of Personal Guarantors to Corporate Debtors, 20 November 2019: https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1592517"
+   },
+   {
+    "claim": "For all other individuals, sole proprietorships and partnership firms, the provisions on personal insolvency are yet to come into effect.",
+    "basis": "The India Forum, \"Insolvency and Bankruptcy Code at 10 and the Road Ahead\", 2026: https://www.theindiaforum.in/amp/economy/insolvency-and-bankruptcy-code-10-and-road-ahead"
+   },
+   {
+    "claim": "The Insolvency and Bankruptcy Board of India is the regulator under the Code.",
+    "basis": "PIB, India's Insolvency Framework, 28 May 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026528877901.pdf"
+   },
+   {
+    "claim": "The Debts Recovery Tribunal, set up under the Act of 1993 on debts due to banks, hears applications on bank dues.",
+    "basis": "SARFAESI Act, 2002 (text as amended up to 2021): https://www.legitquest.com/act/securitisation-and-reconstruction-of-financial-assets-and-enforcement-of-security-interest-act-2002-amended-upto-2021-sarfaesi/2839"
+   }
+  ]
+ },
+ {
+  "id": "n14-10",
+  "point": "14.7",
+  "asOf": "2026-12-21",
+  "stem": "With reference to a 'wilful defaulter' under the directions of the Reserve Bank of India (RBI) for commercial banks, consider the following statements:\n\n1. A borrower who cannot repay only because his business has failed is also a wilful defaulter.\n\n2. A borrower who defaults after using the loan for some other purpose can be declared a wilful defaulter.\n\n3. The borrower gets a chance to give his side before he is declared a wilful defaulter.\n\n4. A person who gave a guarantee for the loan can also be declared a wilful defaulter.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 3 and 4 only",
+   "c": "2 and 3 only",
+   "d": "2, 3 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The question is not only whether the borrower failed to pay, but **why** he did not pay.\n\n- **Statement 1: not correct.** The default must be **intentional and deliberate**. Being unable to pay is not enough.\n- **Statement 2: correct.** This is called **diversion of funds**. Other signs are that he can pay but does not, or has sold the security without the bank's approval.\n- **Statement 3: correct.** He gets a show-cause notice, can reply in writing and is offered a personal hearing.\n- **Statement 4: correct.** This can happen if he has the means to pay but does not honour the guarantee.\n\nAt present, the label is used where ₹25 lakh or more is outstanding. A wilful defaulter gets no additional loan from banks until one year after his name is removed from the list, and no loan for a new venture for five years after that removal.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a 'wilful defaulter' under the directions of the Reserve Bank of India (RBI) for commercial banks, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A borrower who cannot repay only because his business has failed is also a wilful defaulter.",
+     "truth": false,
+     "why": "The default must be **intentional and deliberate**. Being unable to pay is not enough."
+    },
+    {
+     "label": "2",
+     "text": "A borrower who defaults after using the loan for some other purpose can be declared a wilful defaulter.",
+     "truth": true,
+     "why": "This is called **diversion of funds**. Other signs are that he can pay but does not, or has sold the security without the bank's approval."
+    },
+    {
+     "label": "3",
+     "text": "The borrower gets a chance to give his side before he is declared a wilful defaulter.",
+     "truth": true,
+     "why": "He gets a show-cause notice, can reply in writing and is offered a personal hearing."
+    },
+    {
+     "label": "4",
+     "text": "A person who gave a guarantee for the loan can also be declared a wilful defaulter.",
+     "truth": true,
+     "why": "This can happen if he has the means to pay but does not honour the guarantee."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Wilful default: capacity to pay, diversion or siphoning of funds, disposal of security without approval; must be intentional, deliberate and calculated; ₹25 lakh and above; guarantors are covered.",
+    "basis": "RBI (Commercial Banks – Treatment of Wilful Defaulters and Large Defaulters) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13144"
+   },
+   {
+    "claim": "Show-cause notice, written representation and personal hearing; no additional credit until one year, and no credit for new ventures until five years, after removal from the list.",
+    "basis": "RBI (Commercial Banks – Treatment of Wilful Defaulters and Large Defaulters) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13144"
+   }
+  ]
+ },
+ {
+  "id": "n14-11",
+  "point": "14.8",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the voluntary liquidation of a company under the Insolvency and Bankruptcy Code, 2016, consider the following statements:\n\n1. Only a company that has not defaulted on its debts can start it.\n\n2. If the company owes money to anyone, its creditors also have to approve the decision.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "This is a way to close a company that can pay its debts, when its own members want to end it. It is different from the insolvency process, which starts after a default.\n\n- **Statement 1: correct.** A majority of its directors must also declare that the company has no debt, or can **pay all its debts** by selling its assets.\n- **Statement 2: correct.** Creditors who hold **two-thirds of the debt by value** must approve it within seven days of the members' decision.\n\n**What changed after the book:** under the amendment of 2026, this process has to be finished within a fixed period of **not more than one year**. The members can also stop it midway by a special resolution, with the approval of creditors if there is any debt.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the voluntary liquidation of a company under the Insolvency and Bankruptcy Code, 2016, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Only a company that has not defaulted on its debts can start it.",
+     "truth": true,
+     "why": "A majority of its directors must also declare that the company has no debt, or can **pay all its debts** by selling its assets."
+    },
+    {
+     "label": "2",
+     "text": "If the company owes money to anyone, its creditors also have to approve the decision.",
+     "truth": true,
+     "why": "Creditors who hold **two-thirds of the debt by value** must approve it within seven days of the members' decision."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 59: a corporate person that has not committed any default; declaration by a majority of directors; resolution of members; approval by creditors with two-thirds of the debt in value within seven days.",
+    "basis": "Insolvency and Bankruptcy Code, 2016 (text as amended up to 12 August 2021): https://ibbi.gov.in/uploads/legalframwork/2022-04-28-181717-r28jw-af0143991dbbd963f47def187e86517f.pdf"
+   },
+   {
+    "claim": "Section 59 as amended: completion within a period of not more than one year; termination by special resolution and approval of creditors with two-thirds of the debt in value.",
+    "basis": "Insolvency and Bankruptcy Code (Amendment) Act, 2026 (No. 6 of 2026): https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf"
+   },
+   {
+    "claim": "Section 41 of the Amendment Act, which changes section 59, came into force on 26 May 2026.",
+    "basis": "Ministry of Corporate Affairs notification S.O. 2625(E), 22 May 2026: https://ibbi.gov.in/uploads/legalframwork/d31669ba7f826ee9ebefe58e85d652ec.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n14-12",
+  "point": "14.9",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the bodies and systems that keep records of loans in India, consider the following statements:\n\n1. Credit information companies, which prepare credit reports of borrowers, are registered with the Reserve Bank of India (RBI).\n\n2. An 'information utility', whose record can be used as proof of a default in an insolvency case, is registered with the Insolvency and Bankruptcy Board of India.\n\n3. Banks have to report every loan, big or small, to the Central Repository of Information on Large Credits (CRILC) of the RBI.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "These systems have different uses: to judge a borrower, to prove a default, and to watch large loans.\n\n- **Statement 1: correct.** They work under a separate law of 2005. Banks send them data on their borrowers **four times a month**.\n- **Statement 2: correct.** After the amendment of 2026, its record of a default is enough proof when a bank applies against a company.\n- **Statement 3: not correct.** As the name says, it is for large credits: borrowers to whom a bank has a total exposure of **₹5 crore or more**.\n\nA bank does not need the borrower's consent to send his data to credit information companies, because the law supports this sharing. If a complaint about wrong credit data is not settled in 30 days, the person gets ₹100 for each day of delay.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the bodies and systems that keep records of loans in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Credit information companies, which prepare credit reports of borrowers, are registered with the Reserve Bank of India (RBI).",
+     "truth": true,
+     "why": "They work under a separate law of 2005. Banks send them data on their borrowers **four times a month**."
+    },
+    {
+     "label": "2",
+     "text": "An 'information utility', whose record can be used as proof of a default in an insolvency case, is registered with the Insolvency and Bankruptcy Board of India.",
+     "truth": true,
+     "why": "After the amendment of 2026, its record of a default is enough proof when a bank applies against a company."
+    },
+    {
+     "label": "3",
+     "text": "Banks have to report every loan, big or small, to the Central Repository of Information on Large Credits (CRILC) of the RBI.",
+     "truth": false,
+     "why": "As the name says, it is for large credits: borrowers to whom a bank has a total exposure of **₹5 crore or more**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Credit information companies hold a certificate of registration from the RBI under the Act of 2005.",
+    "basis": "RBI (Credit Information Companies) Directions, 2025 (updated as on July 01, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12926"
+   },
+   {
+    "claim": "Data as on the 9th, 16th, 23rd and last day of each month; no consent of the borrower needed; ₹100 a day if a complaint is not resolved in 30 days.",
+    "basis": "RBI (Commercial Banks – Credit Information Reporting) Directions, 2025 (updated as on July 01, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13154"
+   },
+   {
+    "claim": "An information utility is registered with the Board under section 210.",
+    "basis": "Insolvency and Bankruptcy Code, 2016 (text as amended up to 12 August 2021): https://ibbi.gov.in/uploads/legalframwork/2022-04-28-181717-r28jw-af0143991dbbd963f47def187e86517f.pdf"
+   },
+   {
+    "claim": "Record of default with an information utility is sufficient when a financial institution applies.",
+    "basis": "Insolvency and Bankruptcy Code (Amendment) Act, 2026 (No. 6 of 2026): https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf"
+   },
+   {
+    "claim": "Banks report to CRILC all borrowers with aggregate exposure of ₹5 crore and above.",
+    "basis": "RBI (Commercial Banks – Resolution of Stressed Assets) Directions, 2025 (updated as on October 1, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13145"
+   }
+  ]
+ },
+ {
+  "id": "n14-13",
+  "point": "14.10",
+  "asOf": "2026-12-21",
+  "stem": "A Special Court declares a person a 'fugitive economic offender' under the Fugitive Economic Offenders Act, 2018. Which one of the following can follow from this order under the Act?",
+  "options": {
+   "a": "He is treated as guilty of the offence, and no trial is needed.",
+   "b": "He loses his property in India, but not his property abroad.",
+   "c": "The banks have to write off the loans that he did not repay.",
+   "d": "Courts in India may stop him from defending a civil case."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Act is for a person who has left India to avoid a criminal case, or refuses to come back to face it. After the order, any court or tribunal in India **may refuse to let him file or defend a civil claim**.\n\nThe order does not decide whether he is guilty; the criminal case goes on separately. The Special Court can also order that his property, **in India or abroad**, goes to the Central Government. Writing off loans is not a result of this Act. The Act needs an arrest warrant for an offence of ₹100 crore or more.",
+  "facts": [
+   {
+    "claim": "Sections 2, 12 and 14: who is a fugitive economic offender; confiscation of property in India or abroad to the Central Government; courts may disallow him from putting forward or defending any civil claim.",
+    "basis": "Fugitive Economic Offenders Act, 2018: https://legitquest.com/act/fugitive-economic-offenders-act-2018/2552"
+   },
+   {
+    "claim": "A person is declared a fugitive economic offender for having left India, or refusing to return, to avoid criminal prosecution (section 2); the effects are confiscation of property (section 12) and a possible bar on civil claims (section 14). The order is not a conviction for the scheduled offence.",
+    "basis": "Fugitive Economic Offenders Act, 2018: https://legitquest.com/act/fugitive-economic-offenders-act-2018/2552"
+   }
+  ]
+ },
+ {
+  "id": "n14-14",
+  "point": "14.11",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nSince 1 April 2026, the amount up to which a bank deposit is insured in India depends on the risk rating of the bank.\n\n**Statement II:**  \nAn insured bank that is rated less risky can be charged a lower deposit insurance premium than a bank that is rated more risky.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Two things are easy to mix up here: the **cover**, which protects the depositor, and the **premium**, which the bank pays for that cover. Only the premium was linked to risk.\n\n- **Statement I: not correct.** The cover is **₹5 lakh** for each depositor in a bank, principal and interest together. The rating of the bank does not change it.\n- **Statement II: correct.** Since 1 April 2026 banks pay a **risk-based premium**. A better-rated bank can pay less than the full rate of 12 paise a year for every ₹100 of deposits counted for the premium.\n\n**What changed after the book:** until then all insured banks paid the same flat rate. Payments banks and local area banks still pay the full rate. The whole premium is paid by the bank, not by the depositor.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Since 1 April 2026, the amount up to which a bank deposit is insured in India depends on the risk rating of the bank.",
+     "truth": false,
+     "why": "The cover is **₹5 lakh** for each depositor in a bank, principal and interest together. The rating of the bank does not change it."
+    },
+    {
+     "label": "2",
+     "text": "An insured bank that is rated less risky can be charged a lower deposit insurance premium than a bank that is rated more risky.",
+     "truth": true,
+     "why": "Since 1 April 2026 banks pay a **risk-based premium**. A better-rated bank can pay less than the full rate of 12 paise a year for every ₹100 of deposits counted for the premium."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Each depositor in a bank is insured up to a maximum of ₹5,00,000 for both principal and interest.",
+    "basis": "DICGC, Frequently Asked Questions: https://www.dicgc.org.in/FAQs"
+   },
+   {
+    "claim": "The risk-based premium framework applies from 1 April 2026. The card rate is 12 paise per ₹100 of assessable deposits a year. Payments banks and local area banks continue to pay the card rate.",
+    "basis": "RBI press release \"Risk-based Premium Framework for Deposit Insurance in India\", 6 February 2026: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62183"
+   },
+   {
+    "claim": "Banks in better risk categories pay lower rates than the earlier flat rate of 12 paise, which is now the highest rate.",
+    "basis": "DICGC circular \"Implementation of Risk Based Premium (RBP) Framework\", 6 February 2026: https://www.dicgc.org.in/sites/default/files/2026-02/implementation-of-rbp-framework.pdf"
+   },
+   {
+    "claim": "The premium is borne entirely by the insured bank.",
+    "basis": "DICGC, Frequently Asked Questions: https://www.dicgc.org.in/FAQs"
+   },
+   {
+    "claim": "Until the change, all insured banks paid a flat rate.",
+    "basis": "RBI press release \"Risk-based Premium Framework for Deposit Insurance in India\", 6 February 2026: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62183"
+   }
+  ]
+ },
+ {
+  "id": "n14-15",
+  "point": "14.11",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the insurance of bank deposits in India, consider the following statements:\n\n1. A person who has ₹4 lakh, interest included, in each of two insured banks is fully covered even if both banks are closed on the same day.\n\n2. If a person has three deposit accounts in her own name in three branches of the same bank, each account is insured separately up to the limit.\n\n3. If the RBI places a bank under directions that stop depositors from taking out their money, the insured amount can become payable even before the bank is wound up.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Deposit Insurance and Credit Guarantee Corporation (DICGC) insures **each depositor in a bank**, not each account. The limit is ₹5 lakh.\n\n- **Statement 1: correct.** The limit of ₹5 lakh applies **separately to each bank**, whatever the date on which the banks are closed.\n- **Statement 2: not correct.** Accounts held in the same name and capacity in one bank are **added together**, even if they are in different branches. The limit applies to the total.\n- **Statement 3: correct.** Since a change in the law in 2021, the insured amount has to be paid to the depositors in such a case, as a rule within **90 days**.\n\nDeposits held in a different capacity, for example as the guardian of a child, get a limit of their own. The 90 days can be extended when the RBI is finalising a merger or a rescue plan for the bank.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the insurance of bank deposits in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A person who has ₹4 lakh, interest included, in each of two insured banks is fully covered even if both banks are closed on the same day.",
+     "truth": true,
+     "why": "The limit of ₹5 lakh applies **separately to each bank**, whatever the date on which the banks are closed."
+    },
+    {
+     "label": "2",
+     "text": "If a person has three deposit accounts in her own name in three branches of the same bank, each account is insured separately up to the limit.",
+     "truth": false,
+     "why": "Accounts held in the same name and capacity in one bank are **added together**, even if they are in different branches. The limit applies to the total."
+    },
+    {
+     "label": "3",
+     "text": "If the RBI places a bank under directions that stop depositors from taking out their money, the insured amount can become payable even before the bank is wound up.",
+     "truth": true,
+     "why": "Since a change in the law in 2021, the insured amount has to be paid to the depositors in such a case, as a rule within **90 days**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Funds in two banks closed on the same day are insured separately, regardless of the date of closure.",
+    "basis": "DICGC, Frequently Asked Questions: https://www.dicgc.org.in/FAQs"
+   },
+   {
+    "claim": "Deposits kept in different branches of a bank are aggregated for the purpose of insurance cover, up to ₹5 lakh. Deposits held as guardian of a minor or partner of a firm are held in a different capacity and are covered separately.",
+    "basis": "DICGC, Frequently Asked Questions: https://www.dicgc.org.in/FAQs"
+   },
+   {
+    "claim": "Section 18A: when a direction restricts depositors from accessing their deposits, the Corporation becomes liable to pay the insured amount. The total time must not exceed ninety days, which may be extended by up to ninety days when the RBI is finalising an amalgamation or reconstruction.",
+    "basis": "Deposit Insurance and Credit Guarantee Corporation (Amendment) Bill, 2021, as passed by the Rajya Sabha on 4 August 2021 (DICGC website): https://www.dicgc.org.in/sites/default/files/2024-11/AmendmentToDICGC_ActPassedByParliament.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n14-16",
+  "point": "14.12",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the National Asset Reconstruction Company Limited (NARCL), often called the 'bad bank' of India, consider the following statements:\n\n1. It was planned to pay the banks for their bad loans partly in cash and partly in security receipts.\n\n2. The Central Government agreed to cover, up to a limit, the shortfall if less is recovered than the face value of these security receipts.\n\n3. The Central Government itself holds the majority of its shares.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "NARCL takes over large stressed loans from many banks and brings them together in one place. The aim is quicker decisions on recovery, so that the staff of the banks can go back to giving new loans.\n\n- **Statement 1: correct.** The plan was 15 per cent in **cash** and 85 per cent in **security receipts**. How much is later recovered decides what a security receipt brings.\n- **Statement 2: correct.** In 2021 the Union Cabinet approved a **guarantee** of up to ₹30,600 crore for this gap. It was to be valid for five years.\n- **Statement 3: not correct.** Public sector banks hold the **majority** of the shares, and private banks hold the rest.\n\nNARCL is registered with the RBI as an **asset reconstruction company**. A second company, India Debt Resolution Company Limited (IDRCL), helps it to decide how each stressed loan can best be resolved.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Asset Reconstruction Company Limited (NARCL), often called the 'bad bank' of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It was planned to pay the banks for their bad loans partly in cash and partly in security receipts.",
+     "truth": true,
+     "why": "The plan was 15 per cent in **cash** and 85 per cent in **security receipts**. How much is later recovered decides what a security receipt brings."
+    },
+    {
+     "label": "2",
+     "text": "The Central Government agreed to cover, up to a limit, the shortfall if less is recovered than the face value of these security receipts.",
+     "truth": true,
+     "why": "In 2021 the Union Cabinet approved a **guarantee** of up to ₹30,600 crore for this gap. It was to be valid for five years."
+    },
+    {
+     "label": "3",
+     "text": "The Central Government itself holds the majority of its shares.",
+     "truth": false,
+     "why": "Public sector banks hold the **majority** of the shares, and private banks hold the rest."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "NARCL intends to acquire stressed assets through 15 per cent cash and 85 per cent security receipts.",
+    "basis": "PIB, \"Cabinet approves Central Government guarantee to back Security Receipts issued by National Asset Reconstruction Company Limited for acquiring of stressed loan assets\", 15 September 2021: https://pib.gov.in/PressReleasePage.aspx?PRID=1755512"
+   },
+   {
+    "claim": "The Government guarantee of ₹30,600 crore, valid for five years, covers the shortfall between the face value of the security receipt and the actual realisation.",
+    "basis": "PIB, \"Cabinet approves Central Government guarantee to back Security Receipts issued by National Asset Reconstruction Company Limited for acquiring of stressed loan assets\", 15 September 2021: https://pib.gov.in/PressReleasePage.aspx?PRID=1755512"
+   },
+   {
+    "claim": "The structure consolidates debt spread over many lenders, leads to faster decisions, and frees bank personnel to focus on business and credit growth.",
+    "basis": "PIB, \"Cabinet approves Central Government guarantee to back Security Receipts issued by National Asset Reconstruction Company Limited for acquiring of stressed loan assets\", 15 September 2021: https://pib.gov.in/PressReleasePage.aspx?PRID=1755512"
+   },
+   {
+    "claim": "The majority stake in NARCL is held by public sector banks and the balance by private banks. It is registered with the RBI as an asset reconstruction company and takes over exposures of ₹500 crore and above. IDRCL assists it in the resolution of the assets.",
+    "basis": "NARCL, home page: https://www.narcl.co.in/"
+   }
+  ]
+ },
+ {
+  "id": "n14-17",
+  "point": "14.13",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Prompt Corrective Action (PCA) Framework of the Reserve Bank of India, consider the following statements:\n\n1. Profitability is one of the three key areas in which risk thresholds are fixed for commercial banks.\n\n2. For a commercial bank placed under PCA, a restriction on paying dividend applies from the very first risk threshold.\n\n3. Certain non-banking financial companies (NBFCs) and urban co-operative banks also come under PCA frameworks made for them.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "3 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Under PCA the RBI steps in when a bank becomes weak, so that the bank can be brought back to good health in time. The restrictions become stricter from one threshold to the next.\n\n- **Statement 1: not correct.** The three areas are **capital, asset quality** (judged by net non-performing assets) and **leverage**. Profitability is looked at later, for example when the RBI decides whether a bank can come out of PCA.\n- **Statement 2: correct.** At threshold 1 the restriction on **dividend** is mandatory, and the owners have to bring in capital. A restriction on opening branches is added at threshold 2.\n- **Statement 3: correct.** There is one for deposit-taking NBFCs and larger non-deposit NBFCs, with some exceptions. Since 1 April 2025 there is also one for urban co-operative banks, except those in Tier 1.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Prompt Corrective Action (PCA) Framework of the Reserve Bank of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Profitability is one of the three key areas in which risk thresholds are fixed for commercial banks.",
+     "truth": false,
+     "why": "The three areas are **capital, asset quality** (judged by net non-performing assets) and **leverage**. Profitability is looked at later, for example when the RBI decides whether a bank can come out of PCA."
+    },
+    {
+     "label": "2",
+     "text": "For a commercial bank placed under PCA, a restriction on paying dividend applies from the very first risk threshold.",
+     "truth": true,
+     "why": "At threshold 1 the restriction on **dividend** is mandatory, and the owners have to bring in capital. A restriction on opening branches is added at threshold 2."
+    },
+    {
+     "label": "3",
+     "text": "Certain non-banking financial companies (NBFCs) and urban co-operative banks also come under PCA frameworks made for them.",
+     "truth": true,
+     "why": "There is one for deposit-taking NBFCs and larger non-deposit NBFCs, with some exceptions. Since 1 April 2025 there is also one for urban co-operative banks, except those in Tier 1."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Capital, asset quality and leverage are the key areas for monitoring. The net NPA ratio is the indicator for asset quality.",
+    "basis": "RBI (Commercial Banks – Miscellaneous) Supervisory Directions, 2026 (updated as on 1 October 2026), Chapter IV: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13637"
+   },
+   {
+    "claim": "Mandatory at risk threshold 1: restriction on dividend distribution or remittance of profits, and promoters, owners or parent to bring in capital. Threshold 2 adds restriction on branch expansion, threshold 3 on capital expenditure.",
+    "basis": "RBI (Commercial Banks – Miscellaneous) Supervisory Directions, 2026 (updated as on 1 October 2026), Chapter IV: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13637"
+   },
+   {
+    "claim": "A bank can leave PCA after four quarterly statements without a breach and on supervisory comfort of the RBI, including an assessment of the sustainability of its profitability.",
+    "basis": "RBI (Commercial Banks – Miscellaneous) Supervisory Directions, 2026 (updated as on 1 October 2026), Chapter IV: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13637"
+   },
+   {
+    "claim": "The aim is supervisory intervention at the appropriate time so as to restore the financial health of the bank.",
+    "basis": "RBI (Commercial Banks – Miscellaneous) Supervisory Directions, 2026 (updated as on 1 October 2026), Chapter IV: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13637"
+   },
+   {
+    "claim": "A PCA framework applies to deposit-taking NBFCs and to non-deposit NBFCs in the Middle, Upper and Top Layers, with some exclusions.",
+    "basis": "RBI (Non-Banking Financial Companies – Miscellaneous) Supervisory Directions, 2026, 31 July 2026, Chapter V: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13586"
+   },
+   {
+    "claim": "The PCA framework for urban co-operative banks applies from 1 April 2025 to Tier 2, 3 and 4 banks. Tier 1 banks are excluded for the present.",
+    "basis": "RBI press release \"RBI issues Prompt Corrective Action (PCA) Framework for Primary (Urban) Co-operative Banks\", 26 July 2024: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=58375"
+   },
+   {
+    "claim": "The PCA chapter applies to urban co-operative banks in Tiers 2, 3 and 4, except those under All Inclusive Directions.",
+    "basis": "RBI (Urban Co-operative Banks – Miscellaneous) Supervisory Directions, 2026, 31 July 2026, Chapter III: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13610"
+   }
+  ]
+ },
+ {
+  "id": "n14-18",
+  "point": "14.14",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the capital of a commercial bank in India under the Basel III rules, consider the following pairs:\n\n|  | Kind of capital | Example of what is counted in it |\n| --- | --- | --- |\n| 1. | Common Equity Tier 1 | Perpetual non-cumulative preference shares |\n| 2. | Additional Tier 1 | Perpetual debt instruments |\n| 3. | Tier 2 | General provisions on standard assets |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Basel III ranks capital by how well it can take losses. **Ordinary shares take losses first**, so they stand at the top.\n\n- **Pair 1: not correct.** These preference shares count as **Additional Tier 1**. Common Equity Tier 1 is made up mainly of ordinary shares, share premium and reserves.\n- **Pair 2: correct.** These are bonds **without a maturity date**. Their value can be cut, or they can be turned into shares, when the bank's Common Equity Tier 1 ratio falls to a fixed level.\n- **Pair 3: correct.** This is money set aside for future losses that are **not yet identified**. It is counted in Tier 2, up to a limit.\n\nIn India, a commercial bank needs total capital of at least 9 per cent of its risk-weighted assets, with at least 5.5 per cent as Common Equity Tier 1. A capital conservation buffer of 2.5 per cent, also of Common Equity Tier 1, comes on top.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "With reference to the capital of a commercial bank in India under the Basel III rules, consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Common Equity Tier 1 – Perpetual non-cumulative preference shares",
+     "truth": false,
+     "why": "These preference shares count as **Additional Tier 1**. Common Equity Tier 1 is made up mainly of ordinary shares, share premium and reserves."
+    },
+    {
+     "label": "2",
+     "text": "Additional Tier 1 – Perpetual debt instruments",
+     "truth": true,
+     "why": "These are bonds **without a maturity date**. Their value can be cut, or they can be turned into shares, when the bank's Common Equity Tier 1 ratio falls to a fixed level."
+    },
+    {
+     "label": "3",
+     "text": "Tier 2 – General provisions on standard assets",
+     "truth": true,
+     "why": "This is money set aside for future losses that are **not yet identified**. It is counted in Tier 2, up to a limit."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   },
+   "columns": [
+    "Kind of capital",
+    "Example of what is counted in it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Common Equity Tier 1 comprises paid-up equity shares, share premium, statutory reserves and other listed reserves. Paid-up equity takes the first and proportionately greatest share of any losses.",
+    "basis": "RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025 (updated as on 7 October 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+   },
+   {
+    "claim": "Additional Tier 1 comprises perpetual non-cumulative preference shares and perpetual debt instruments, which absorb loss through conversion or write-down when a pre-specified trigger is breached.",
+    "basis": "RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025 (updated as on 7 October 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+   },
+   {
+    "claim": "General provisions on standard assets, held against future, presently unidentified losses, qualify for Tier 2 up to a limit.",
+    "basis": "RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025 (updated as on 7 October 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+   },
+   {
+    "claim": "Minimum: Common Equity Tier 1 of 5.5 per cent, total capital of 9 per cent, and a capital conservation buffer of 2.5 per cent made of Common Equity Tier 1.",
+    "basis": "RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025 (updated as on 7 October 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+   }
+  ]
+ },
+ {
+  "id": "n14-19",
+  "point": "14.14",
+  "asOf": "2026-12-21",
+  "stem": "The Reserve Bank of India (RBI) has placed the State Bank of India, HDFC Bank and ICICI Bank in its list of 'Domestic Systemically Important Banks'. What does this mean for these banks?",
+  "options": {
+   "a": "They must keep extra equity capital because of their importance",
+   "b": "Their deposits are insured for a higher amount than in other banks",
+   "c": "They are kept outside the Prompt Corrective Action Framework of the RBI",
+   "d": "The Government must hold the majority of the shares in each of them"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "These banks are so large and so closely linked with others that the failure of one of them would hurt the whole financial system. They are seen as **'too big to fail'**. People expect the Government to save such a bank, and this can lead it to take more risk. So the RBI asks it for **extra Common Equity Tier 1 capital**.\n\nThe extra capital is a small percentage of the risk-weighted assets of the bank, on top of the capital conservation buffer. The more important a bank is for the system, the higher is the group, called a bucket, in which it is placed, and the more extra capital it needs.\n\nThe list changes nothing else named here. Deposit insurance has **the same limit in every insured bank**. Prompt Corrective Action applies to large banks too. HDFC Bank and ICICI Bank are private sector banks and stay so.\n\nThe RBI publishes the list every year. The State Bank of India and ICICI Bank were the first to be named, in 2015. HDFC Bank was added in 2017.",
+  "facts": [
+   {
+    "claim": "State Bank of India, HDFC Bank and ICICI Bank continue to be identified as D-SIBs; the additional Common Equity Tier 1 requirement, from 0.20 to 1 per cent of risk-weighted assets by bucket, is in addition to the capital conservation buffer; SBI and ICICI Bank were announced in 2015 and 2016, and HDFC Bank was added in 2017.",
+    "basis": "RBI press release, 2026 list of Domestic Systemically Important Banks, 23 November 2026: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025"
+   },
+   {
+    "claim": "On 31 August 2015, the RBI named the State Bank of India and ICICI Bank as the first D-SIBs.",
+    "basis": "RBI, 31 August 2015: https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=34862"
+   },
+   {
+    "claim": "Such banks are perceived as 'too big to fail'; the expectation of Government support amplifies risk-taking and reduces market discipline, so they are subjected to additional policy measures.",
+    "basis": "RBI, Framework for Dealing with Domestic Systemically Important Banks: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=2861"
+   },
+   {
+    "claim": "The cover of deposit insurance is ₹5 lakh for each depositor in a bank, whatever the bank.",
+    "basis": "DICGC, Frequently Asked Questions: https://www.dicgc.org.in/FAQs"
+   },
+   {
+    "claim": "The Prompt Corrective Action Framework applies to commercial banks in India, large banks included.",
+    "basis": "RBI (Commercial Banks – Miscellaneous) Supervisory Directions, 2026 (updated as on 1 October 2026), Chapter IV: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13637"
+   }
+  ]
+ },
+ {
+  "id": "n14-20",
+  "point": "14.15",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the risk weights that the Reserve Bank of India fixes for bank loans, consider the following statements:\n\n1. When the risk weight of a kind of loan is raised, a bank needs more capital to back the same loan.\n\n2. The higher risk weight fixed in November 2023 for consumer credit also covered housing loans and education loans.\n\n3. The rise made in November 2023 for bank loans to non-banking financial companies (NBFCs) was withdrawn in 2025.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A risk weight tells how much capital a loan ties up. In 2023 the RBI raised it for some kinds of lending that were growing fast.\n\n- **Statement 1: correct.** The capital ratio is worked out on **risk-weighted** assets. At the minimum ratio of 9 per cent, a loan of ₹100 needs capital of ₹9 if its risk weight is 100 per cent, and ₹11.25 if it is 125 per cent.\n- **Statement 2: not correct.** Personal loans went up from 100 to 125 per cent, but **housing, education, vehicle and gold loans were left out**.\n- **Statement 3: correct.** From **1 April 2025** these loans again get the risk weight that goes with the credit rating of the company.\n\n**What changed after the book:** in February 2025 the RBI took back the rise for loans to NBFCs and brought consumer microfinance loans back to 100 per cent. The 125 per cent weight for personal loans is still in force.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the risk weights that the Reserve Bank of India fixes for bank loans, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When the risk weight of a kind of loan is raised, a bank needs more capital to back the same loan.",
+     "truth": true,
+     "why": "The capital ratio is worked out on **risk-weighted** assets. At the minimum ratio of 9 per cent, a loan of ₹100 needs capital of ₹9 if its risk weight is 100 per cent, and ₹11.25 if it is 125 per cent."
+    },
+    {
+     "label": "2",
+     "text": "The higher risk weight fixed in November 2023 for consumer credit also covered housing loans and education loans.",
+     "truth": false,
+     "why": "Personal loans went up from 100 to 125 per cent, but **housing, education, vehicle and gold loans were left out**."
+    },
+    {
+     "label": "3",
+     "text": "The rise made in November 2023 for bank loans to non-banking financial companies (NBFCs) was withdrawn in 2025.",
+     "truth": true,
+     "why": "From **1 April 2025** these loans again get the risk weight that goes with the credit rating of the company."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The capital ratio is worked out on risk-weighted assets, with a minimum of 9 per cent. Consumer credit, including personal loans, has a risk weight of 125 per cent, excluding housing, education, vehicle and gold loans.",
+    "basis": "RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025 (updated as on 7 October 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+   },
+   {
+    "claim": "In November 2023 the risk weight on consumer credit of banks went up from 100 to 125 per cent, excluding housing, education, vehicle and gold loans. The circular refers to the high growth in certain components of consumer credit and the increasing dependency of NBFCs on bank borrowings. Bank exposure to NBFCs got 25 percentage points more where the weight was below 100 per cent.",
+    "basis": "RBI circular \"Regulatory measures towards consumer credit and bank credit to NBFCs\", 16 November 2023: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12567"
+   },
+   {
+    "claim": "The risk weights on bank exposure to NBFCs were restored, as per external rating, from 1 April 2025.",
+    "basis": "RBI circular \"Exposures of Scheduled Commercial Banks (SCBs) to Non-Banking Financial Companies (NBFCs) – Review of Risk Weights\", 25 February 2025: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12787&Mode=0"
+   },
+   {
+    "claim": "Microfinance loans in the nature of consumer credit were brought back to a risk weight of 100 per cent.",
+    "basis": "RBI circular \"Review of Risk Weights on Microfinance Loans\", 25 February 2025: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12786&Mode=0"
+   }
+  ]
+ },
+ {
+  "id": "n14-21",
+  "point": "14.16",
+  "stem": "With reference to the relief from Basel III rules that the Reserve Bank of India gave to banks during the Covid-19 pandemic, consider the following statements:\n\n1. The capital conservation buffer, one part of which was put off, is meant to be built up in normal times and used when losses come in a period of stress.\n\n2. The Net Stable Funding Ratio (NSFR), which had been due from April 2020, came into effect only in October 2021.\n\n3. For a time, banks were allowed to keep a Liquidity Coverage Ratio (LCR) below 100 per cent.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The RBI did not cancel these rules. Because of the stress caused by the pandemic, it gave the banks **more time**, or a lower level for a while.\n\n- **Statement 1: correct.** That is the purpose of this buffer. In full it is 2.5 per cent of risk-weighted assets, and the last 0.625 per cent was put off.\n- **Statement 2: correct.** The RBI moved the date three times. The NSFR asks banks to have **stable sources of funds** over a period of one year.\n- **Statement 3: correct.** In April 2020 the requirement was cut to **80 per cent**. It then went up to 90 per cent, and to 100 per cent again from 1 April 2021.\n\nThe LCR makes a bank hold enough high-quality liquid assets to meet its net cash outgo for 30 days under stress.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the relief from Basel III rules that the Reserve Bank of India gave to banks during the Covid-19 pandemic, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The capital conservation buffer, one part of which was put off, is meant to be built up in normal times and used when losses come in a period of stress.",
+     "truth": true,
+     "why": "That is the purpose of this buffer. In full it is 2.5 per cent of risk-weighted assets, and the last 0.625 per cent was put off."
+    },
+    {
+     "label": "2",
+     "text": "The Net Stable Funding Ratio (NSFR), which had been due from April 2020, came into effect only in October 2021.",
+     "truth": true,
+     "why": "The RBI moved the date three times. The NSFR asks banks to have **stable sources of funds** over a period of one year."
+    },
+    {
+     "label": "3",
+     "text": "For a time, banks were allowed to keep a Liquidity Coverage Ratio (LCR) below 100 per cent.",
+     "truth": true,
+     "why": "In April 2020 the requirement was cut to **80 per cent**. It then went up to 90 per cent, and to 100 per cent again from 1 April 2021."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The capital conservation buffer is designed so that banks build up buffers in normal times which can be drawn down in a stressed period. The full buffer is 2.5 per cent, and the last tranche of 0.625 per cent was deferred on account of Covid-19.",
+    "basis": "RBI, Statement on Developmental and Regulatory Policies, 27 March 2020: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=49582"
+   },
+   {
+    "claim": "The NSFR asks for stable sources of funding over a time horizon of a year. It was due from 1 April 2020 and was first deferred to 1 October 2020.",
+    "basis": "RBI, Statement on Developmental and Regulatory Policies, 27 March 2020: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=49582"
+   },
+   {
+    "claim": "The NSFR was then deferred to 1 April 2021 and, by this circular, to 1 October 2021.",
+    "basis": "RBI circular \"Basel III Framework on Liquidity Standards – Net Stable Funding Ratio (NSFR)\", 5 February 2021: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12025"
+   },
+   {
+    "claim": "Banks were permitted to maintain an LCR of 80 per cent until 30 September 2020, 90 per cent until 31 March 2021 and 100 per cent from 1 April 2021. The LCR covers the net outgo of 30 days under stress with high-quality liquid assets.",
+    "basis": "RBI circular \"Basel III Framework on Liquidity Standards – Liquidity Coverage Ratio (LCR)\", 17 April 2020: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11870"
+   }
+  ]
+ },
+ {
+  "id": "n14-22",
+  "point": "14.17",
+  "stem": "With reference to the balance sheet of a commercial bank in India, consider the following:\n\n1. Money lent to another bank for a few days in the call and notice money market\n\n2. Certificates of deposit issued by the bank\n\n3. Bills of customers that the bank has purchased and discounted\n\n4. Refinance that the bank has taken from NABARD\n\nHow many of the above are shown as assets of the bank?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Ask who has to pay whom. What others **owe to the bank** is an asset. What the bank **owes to others** is a liability.\n\n- **Item 1: an asset.** It is shown under balances with banks and **money at call and short notice**.\n- **Item 2: a liability.** The bank owes this money to the holders of the certificates, so it is shown under **deposits**.\n- **Item 3: an asset.** The bank has already paid the customer and will collect the money when the bill falls due. This is shown under **advances**.\n- **Item 4: a liability.** The bank has to pay this money back, so it is shown under **borrowings**.\n\nA guarantee that the bank gives for a customer is shown apart from both, as a **contingent liability**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the balance sheet of a commercial bank in India, consider the following:",
+   "ask": "How many of the above are shown as assets of the bank?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Money lent to another bank for a few days in the call and notice money market",
+     "truth": true,
+     "why": "It is shown under balances with banks and **money at call and short notice**."
+    },
+    {
+     "label": "2",
+     "text": "Certificates of deposit issued by the bank",
+     "truth": false,
+     "why": "The bank owes this money to the holders of the certificates, so it is shown under **deposits**."
+    },
+    {
+     "label": "3",
+     "text": "Bills of customers that the bank has purchased and discounted",
+     "truth": true,
+     "why": "The bank has already paid the customer and will collect the money when the bill falls due. This is shown under **advances**."
+    },
+    {
+     "label": "4",
+     "text": "Refinance that the bank has taken from NABARD",
+     "truth": false,
+     "why": "The bank has to pay this money back, so it is shown under **borrowings**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Assets include \"Balances with banks and money at call and short notice\" (Schedule 7), which covers money lent in the call and notice money market.",
+    "basis": "RBI (Commercial Banks – Financial Statements: Presentation and Disclosures) Directions, 2025 (updated as on 1 July 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13143"
+   },
+   {
+    "claim": "Certificates of deposit are included under deposits.",
+    "basis": "RBI (Commercial Banks – Financial Statements: Presentation and Disclosures) Directions, 2025 (updated as on 1 July 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13143"
+   },
+   {
+    "claim": "Bills purchased and discounted are a part of advances (Schedule 9), on the assets side.",
+    "basis": "RBI (Commercial Banks – Financial Statements: Presentation and Disclosures) Directions, 2025 (updated as on 1 July 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13143"
+   },
+   {
+    "claim": "Borrowings include refinance obtained from the Export-Import Bank of India, NABARD and other institutions.",
+    "basis": "RBI (Commercial Banks – Financial Statements: Presentation and Disclosures) Directions, 2025 (updated as on 1 July 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13143"
+   },
+   {
+    "claim": "Guarantees given on behalf of constituents are shown under contingent liabilities (Schedule 12).",
+    "basis": "RBI (Commercial Banks – Financial Statements: Presentation and Disclosures) Directions, 2025 (updated as on 1 July 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13143"
+   }
+  ]
+ },
+ {
+  "id": "n14-23",
+  "point": "14.18",
+  "stem": "In 2017-18, the Government of India used 'recapitalisation bonds' to strengthen public sector banks. How did this arrangement work?",
+  "options": {
+   "a": "The RBI bought the bonds and lent the money to the weak public sector banks",
+   "b": "The banks sold bonds to the public with a guarantee of the Government",
+   "c": "The Government sold bonds to the public and lent the money to the banks",
+   "d": "The banks took the bonds of the Government and gave it shares in return"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Government had to add **share capital** to the banks without finding a very large sum of cash at once. It therefore issued special bonds **to the banks themselves** and got bank shares of equal value in return. The capital came first, and the cost was spread over many years.\n\nThe cost is the **interest** that the Government pays on the bonds every year, which adds to the fiscal deficit. The bonds also add to its debt. They were not sold to the public. The banks could not trade them and could not count them towards the statutory liquidity ratio (SLR). A loan or a guarantee would not have added to the share capital of the banks.",
+  "facts": [
+   {
+    "claim": "The Chief Economic Adviser said that the bonds were likely to be placed with the banks, for which the Government would get an equivalent holding of equity, and that the debt of the Centre would rise.",
+    "basis": "Business Standard, \"RBI, Centre see leap in economy\", October 2017: https://www.business-standard.com/article/economy-policy/rbi-centre-see-leap-in-economy-117102600046_1.html"
+   },
+   {
+    "claim": "The RBI Governor said that the plan front-loads capital and staggers the fiscal cost, and that the bonds are liquidity neutral for the Government except for the interest expense, which adds to the annual fiscal deficit.",
+    "basis": "Business Standard, \"RBI, Centre see leap in economy\", October 2017: https://www.business-standard.com/article/economy-policy/rbi-centre-see-leap-in-economy-117102600046_1.html"
+   },
+   {
+    "claim": "The Government of India issued special securities to public sector banks for recapitalisation.",
+    "basis": "Union Budget, Receipt Budget, Annex 10E: https://indiabudget.gov.in/doc/rec/annex10e.pdf"
+   },
+   {
+    "claim": "The bonds do not count for the statutory liquidity ratio and cannot be traded.",
+    "basis": "Business Standard, \"Bank recapitalisation bonds exempted from SLR amount, to be non-tradable\", 24 January 2018: https://www.business-standard.com/amp/article/finance/bank-recapitalisation-bonds-exempted-from-slr-amount-to-be-non-tradable-118012400967_1.html"
+   }
+  ]
+ },
+ {
+  "id": "n14-24",
+  "point": "14.19",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Banking Laws (Amendment) Act, 2025, consider the following statements:\n\n1. It raised the limit for a 'substantial interest' from ₹5 lakh to ₹2 crore.\n\n2. It raised the maximum tenure of directors from 8 years to 10 years in all kinds of banks.\n\n3. It provides for public sector banks to transfer unclaimed shares, interest and bond redemption money to the Investor Education and Protection Fund.\n\n4. It lets a depositor nominate up to four persons for a bank account.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 4 only",
+   "c": "1, 2 and 3 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act deals with the control of banks, audit and nomination. Some of its changes are meant for **one kind of bank only**, so check to which banks each change applies.\n\n- **Statement 1: correct.** The old limit had not been changed since **1968**.\n- **Statement 2: not correct.** This change is only for directors of **co-operative banks**, and not for their chairperson and whole-time directors. In other banks the tenure did not change.\n- **Statement 3: correct.** This brings them in line with what companies do under the **Companies Act**.\n- **Statement 4: correct.** The depositor can fix a **share for each** of them, or name them one after another.\n\n**What changed after the book:** the changes on substantial interest and unclaimed money are in force since 1 August 2025, and those on nomination since 1 November 2025.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Banking Laws (Amendment) Act, 2025, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It raised the limit for a 'substantial interest' from ₹5 lakh to ₹2 crore.",
+     "truth": true,
+     "why": "The old limit had not been changed since **1968**."
+    },
+    {
+     "label": "2",
+     "text": "It raised the maximum tenure of directors from 8 years to 10 years in all kinds of banks.",
+     "truth": false,
+     "why": "This change is only for directors of **co-operative banks**, and not for their chairperson and whole-time directors. In other banks the tenure did not change."
+    },
+    {
+     "label": "3",
+     "text": "It provides for public sector banks to transfer unclaimed shares, interest and bond redemption money to the Investor Education and Protection Fund.",
+     "truth": true,
+     "why": "This brings them in line with what companies do under the **Companies Act**."
+    },
+    {
+     "label": "4",
+     "text": "It lets a depositor nominate up to four persons for a bank account.",
+     "truth": true,
+     "why": "The depositor can fix a **share for each** of them, or name them one after another."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The threshold of substantial interest went from ₹5 lakh to ₹2 crore; the old limit was unchanged since 1968.",
+    "basis": "PIB, \"Key Provisions of the Banking Laws (Amendment) Act, 2025 to come into effect from 1st August 2025\", 30 July 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150371"
+   },
+   {
+    "claim": "The maximum tenure of directors in co-operative banks went from 8 to 10 years, excluding the chairperson and whole-time director.",
+    "basis": "PIB, \"Key Provisions of the Banking Laws (Amendment) Act, 2025 to come into effect from 1st August 2025\", 30 July 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150371"
+   },
+   {
+    "claim": "The tenure of directors in other banking companies remains unchanged.",
+    "basis": "PIB explainer \"Banking Laws (Amendment) Act, 2025: Step Towards New Age Banking in India\", 4 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025124716601.pdf"
+   },
+   {
+    "claim": "Public sector banks are to transfer unclaimed shares, interest and bond redemption amounts to the Investor Education and Protection Fund, in line with companies under the Companies Act.",
+    "basis": "PIB, \"Key Provisions of the Banking Laws (Amendment) Act, 2025 to come into effect from 1st August 2025\", 30 July 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150371"
+   },
+   {
+    "claim": "Depositors can nominate up to four persons through simultaneous nominations, with a percentage for each, or successive nominations. Sections 3 to 5 and 15 to 20 are in force from 1 August 2025, sections 10 to 13 from 1 November 2025.",
+    "basis": "PIB explainer \"Banking Laws (Amendment) Act, 2025: Step Towards New Age Banking in India\", 4 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025124716601.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n14-25",
+  "point": "14.20",
+  "stem": "In 2018, defaults by companies of the Infrastructure Leasing & Financial Services (IL&FS) group were followed by a shortage of funds for many non-banking financial companies (NBFCs). Which weakness of these NBFCs did this bring out?",
+  "options": {
+   "a": "Dependence on savings deposits that customers can take out on demand",
+   "b": "Dependence on short-term borrowing to pay for long-term assets",
+   "c": "Dependence on daily loans from the RBI taken at the repo rate",
+   "d": "Dependence on foreign loans that cost more when the rupee falls"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Many NBFCs borrowed for a few months, for example by selling **commercial paper** to mutual funds, and lent for much longer. This works only as long as an old loan can be replaced by a new one. After the defaults, investors pulled their money out of these funds, the funds held back from NBFCs, and new loans became hard to get. This is called **rollover risk**.\n\nThe Economic Survey 2019-20 traced the trouble to **too much dependence** on this short-term market funding. The other three options do not describe it.\n\nA working group of the RBI noted another weakness. The IL&FS group had four levels of companies below the main one. The borrowing of the main company alone was within the limit, but for the group as a whole it was considerably high.",
+  "facts": [
+   {
+    "claim": "Two IL&FS subsidiaries defaulted between June and September 2018. The defaults led to a run on liquid debt mutual funds and a liquidity crisis for NBFCs, which depended too much on short-term wholesale funding.",
+    "basis": "Economic Survey 2019-20, Volume 1, Chapter 8 \"Financial Fragility in the NBFC Sector\": https://www.indiabudget.gov.in/budget2020-21/economicsurvey/doc/vol1chapter/echap08_vol1.pdf"
+   },
+   {
+    "claim": "NBFCs raise money through commercial paper of 1 to 3 months and face the risk of rolling it over; short-term funds were used for long-term investments.",
+    "basis": "Economic Survey 2019-20, Volume 1, Chapter 8 \"Financial Fragility in the NBFC Sector\": https://www.indiabudget.gov.in/budget2020-21/economicsurvey/doc/vol1chapter/echap08_vol1.pdf"
+   },
+   {
+    "claim": "The working group noted that IL&FS had four levels of companies below the main core investment company. Its standalone leverage was within the limit, but at the consolidated level it was considerably high in March 2018.",
+    "basis": "RBI, Report of the Working Group on Core Investment Companies, 6 November 2019: https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=945"
+   }
+  ]
+ },
+ {
+  "id": "n14-26",
+  "point": "14.21",
+  "stem": "With reference to Letters of Undertaking (LoUs), which were at the centre of the bank fraud reported in 2018, consider the following statements:\n\n1. An LoU was given by an importer's bank in India, and on the strength of it a bank branch abroad paid for the import.\n\n2. When the RBI stopped LoUs for imports in March 2018, it stopped letters of credit for imports as well.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An LoU was a **promise to pay** made by one bank, while the money itself came from another bank. So the first bank had to record every such promise in its own books.\n\n- **Statement 1: correct.** It worked like a **bank guarantee**. The branch abroad paid first and later recovered the money from the bank that had given the LoU. That bank had to recover it from the importer.\n- **Statement 2: not correct.** Only LoUs and **letters of comfort** were stopped. Letters of credit and bank guarantees could go on, under the rules of the RBI.\n\nPunjab National Bank said that its LoU messages went out through SWIFT, a network for messages between banks. SWIFT was not linked to its core banking system, so its books did not show these promises. The RBI asked banks to link the two systems by the end of April 2018.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Letters of Undertaking (LoUs), which were at the centre of the bank fraud reported in 2018, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An LoU was given by an importer's bank in India, and on the strength of it a bank branch abroad paid for the import.",
+     "truth": true,
+     "why": "It worked like a **bank guarantee**. The branch abroad paid first and later recovered the money from the bank that had given the LoU. That bank had to recover it from the importer."
+    },
+    {
+     "label": "2",
+     "text": "When the RBI stopped LoUs for imports in March 2018, it stopped letters of credit for imports as well.",
+     "truth": false,
+     "why": "Only LoUs and **letters of comfort** were stopped. Letters of credit and bank guarantees could go on, under the rules of the RBI."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An LoU is issued by a bank to an importer and works like a bank guarantee. The issuing bank messages overseas branches of other banks through SWIFT; that bank pays against the LoU and recovers its dues from the issuing bank, which recovers them from its client.",
+    "basis": "Business Standard, \"PNB issued 1,213 fake LoUs to Nirav Modi's firms since March 2011: Jaitley\", 13 March 2018: https://business-standard.com/amp/article/finance/pnb-issued-1-213-fake-lous-to-nirav-modi-s-firms-since-march-2011-jaitley-118031301190_1.html"
+   },
+   {
+    "claim": "LoUs and letters of comfort for trade credits for imports were discontinued with immediate effect. Letters of credit and bank guarantees may continue to be issued.",
+    "basis": "RBI circular \"Discontinuance of Letters of Undertaking (LoUs) and Letters of Comfort (LoCs) for Trade Credits\", 13 March 2018: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11227"
+   },
+   {
+    "claim": "The bank said that its core banking system was not integrated with SWIFT and that the transactions were therefore not reported in its account books.",
+    "basis": "Business Standard, \"Govt tells PSBs to integrate banking systems, rotate staff as a policy\", 19 February 2018: https://business-standard.com/amp/article/finance/govt-tells-psbs-to-integrate-banking-systems-rotate-staff-as-a-policy-118021901566_1.html"
+   },
+   {
+    "claim": "The RBI asked banks to integrate SWIFT with their core banking system by the end of April 2018.",
+    "basis": "Business Standard, \"RBI asks banks to integrate SWIFT in core banking system by April end\", 23 February 2018: https://www.business-standard.com/article/finance/rbi-asks-banks-to-integrate-swift-in-core-banking-system-by-april-end-118022300438_1.html"
+   }
+  ]
+ },
+ {
+  "id": "n14-27",
+  "point": "14.22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn 2022, Silicon Valley Bank of the United States had large unrealised losses (losses on paper) on its bonds, although most of these bonds carried little risk of default.\n\n**Statement II:**  \nWhen market interest rates rise, the market price of fixed-rate bonds bought earlier falls.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A bond with little risk of **default** can still lose value when interest rates change. This second danger is called **interest rate risk**, and it is normally greater for long-term bonds.\n\n- **Statement I: correct.** The bank had put a large part of its deposits into **long-term** bonds, mostly issued by the government or its agencies. The danger of default was low, but their market value fell.\n- **Statement II: correct.** New bonds then pay more interest, so buyers pay less for the old ones. Interest rates in the United States began to rise in 2022, and this is what **caused the losses** on the bank's bonds.\n\nIn March 2023 the bank sold bonds at a loss of 1.8 billion dollars. Depositors whose money was not insured took out more than 40 billion dollars in one day, and the bank failed the next day.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In 2022, Silicon Valley Bank of the United States had large unrealised losses (losses on paper) on its bonds, although most of these bonds carried little risk of default.",
+     "truth": true,
+     "why": "The bank had put a large part of its deposits into **long-term** bonds, mostly issued by the government or its agencies. The danger of default was low, but their market value fell."
+    },
+    {
+     "label": "2",
+     "text": "When market interest rates rise, the market price of fixed-rate bonds bought earlier falls.",
+     "truth": true,
+     "why": "New bonds then pay more interest, so buyers pay less for the old ones. Interest rates in the United States began to rise in 2022, and this is what **caused the losses** on the bank's bonds."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The bank invested a large portion of deposits in long-dated government or agency-issued mortgage-backed securities, which are low risk from a credit perspective.",
+    "basis": "Federal Reserve Board, Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank, 28 April 2023: https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf"
+   },
+   {
+    "claim": "In 2022, as interest rates began to rise, the bank saw a rapid increase in unrealised losses on its securities.",
+    "basis": "Federal Reserve Board, Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank, 28 April 2023: https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf"
+   },
+   {
+    "claim": "If market interest rates rise, the price of a bond falls. Normally, the higher the maturity, the higher the interest rate risk.",
+    "basis": "RBI, Frequently Asked Questions on Government securities: https://www.rbi.org.in/scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "On 8 March 2023 the bank announced a loss of 1.8 billion dollars on a sale of securities. Uninsured depositors pulled out more than 40 billion dollars on 9 March, and the bank failed on 10 March 2023.",
+    "basis": "Federal Reserve Board, testimony by Vice Chair for Supervision Barr on bank oversight, 28 March 2023: https://www.federalreserve.gov/newsevents/testimony/barr20230328a.htm"
+   }
+  ]
+ },
+ {
+  "id": "n14-28",
+  "point": "14.23",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Economic Capital Framework of the Reserve Bank of India (RBI), as revised in 2025, consider the following statements:\n\n1. The Contingent Risk Buffer can be kept at any level between 4.5 and 7.5 per cent of the size of the RBI's balance sheet.\n\n2. If the available equity of the RBI is below the lower limit of what is needed, no surplus is transferred to the Government until that minimum is reached.\n\n3. Gains that come only from a rise in the market value of the RBI's gold and foreign currency assets are given to the Government as a part of the surplus.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The framework decides how much the RBI must hold against its risks and how much of its income it can pay to the Government as **surplus**.\n\n- **Statement 1: correct.** The earlier framework had a level of 6.5 per cent with a lower limit of 5.5 per cent. The wider range gives the **Central Board of the RBI** more room to decide.\n- **Statement 2: correct.** The RBI's own **financial strength comes first**. What is left of its net income after that is available for the Government.\n- **Statement 3: not correct.** Such gains are kept in **revaluation balances**, and the framework does not allow these to be distributed.\n\n**What changed after the book:** this revised framework was approved in May 2025. The earlier one, of 2019, was based on the advice of a committee headed by Bimal Jalan, which also asked for a review every five years.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Economic Capital Framework of the Reserve Bank of India (RBI), as revised in 2025, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Contingent Risk Buffer can be kept at any level between 4.5 and 7.5 per cent of the size of the RBI's balance sheet.",
+     "truth": true,
+     "why": "The earlier framework had a level of 6.5 per cent with a lower limit of 5.5 per cent. The wider range gives the **Central Board of the RBI** more room to decide."
+    },
+    {
+     "label": "2",
+     "text": "If the available equity of the RBI is below the lower limit of what is needed, no surplus is transferred to the Government until that minimum is reached.",
+     "truth": true,
+     "why": "The RBI's own **financial strength comes first**. What is left of its net income after that is available for the Government."
+    },
+    {
+     "label": "3",
+     "text": "Gains that come only from a rise in the market value of the RBI's gold and foreign currency assets are given to the Government as a part of the surplus.",
+     "truth": false,
+     "why": "Such gains are kept in **revaluation balances**, and the framework does not allow these to be distributed."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Contingent Risk Buffer is kept in the range of 6.0 ± 1.5 per cent of the balance sheet, as against 6.5 per cent with a lower bound of 5.5 per cent earlier. If available equity is below the lower bound, no surplus is transferred till the minimum is achieved.",
+    "basis": "RBI press release \"Highlights of the Revised Economic Capital Framework of the Reserve Bank of India approved by the Central Board\", 23 May 2025: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=60513"
+   },
+   {
+    "claim": "The 2019 framework was based on the committee chaired by Dr. Bimal Jalan, which recommended a review every five years.",
+    "basis": "RBI press release \"Highlights of the Revised Economic Capital Framework of the Reserve Bank of India approved by the Central Board\", 23 May 2025: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=60513"
+   },
+   {
+    "claim": "The Central Board approved the revised framework on 15 May 2025.",
+    "basis": "RBI press release on the meeting of the Central Board, 23 May 2025: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=60514"
+   },
+   {
+    "claim": "Revaluation balances continue to be treated as non-distributable. The wider range gives the Central Board flexibility. The residual net income is available for transfer to the Government.",
+    "basis": "RBI, \"Economic Capital Framework of the Reserve Bank of India – Internal Review of the Framework\", 23 May 2025: https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1293"
+   },
+   {
+    "claim": "Gains and losses on the valuation of foreign currency assets and gold are kept in the Currency and Gold Revaluation Account.",
+    "basis": "RBI Annual Report 2025-26, Chapter XII \"The Reserve Bank's Accounts for 2025-26\", 29 May 2026: https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1472"
+   }
+  ]
+ },
+ {
+  "id": "n14-29",
+  "point": "14.23",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe profit that remains with the Reserve Bank of India (RBI) after it has made its provisions is paid to the Central Government.\n\n**Statement II:**  \nThe RBI is not liable to pay income tax on its income and profits.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both are rules of the same Act, but one does not follow from the other. The profit goes to the Government because the Act **separately orders it**. The exemption only says that the RBI pays no income tax on what it earns. Even if it had to pay the tax, the rest of its profit would still go to the Government.\n\n- **Statement I: correct.** **Section 47** of the RBI Act, 1934 orders this. The provisions made first are for bad debts, fall in the value of assets, staff funds and similar needs.\n- **Statement II: correct.** **Section 48** of the Act gives this exemption.\n\nThe amount paid changes from year to year. It depends on the income of the RBI and on how much of it the RBI puts into its risk buffer.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The profit that remains with the Reserve Bank of India (RBI) after it has made its provisions is paid to the Central Government.",
+     "truth": true,
+     "why": "**Section 47** of the RBI Act, 1934 orders this. The provisions made first are for bad debts, fall in the value of assets, staff funds and similar needs."
+    },
+    {
+     "label": "2",
+     "text": "The RBI is not liable to pay income tax on its income and profits.",
+     "truth": true,
+     "why": "**Section 48** of the Act gives this exemption."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Under section 47 of the RBI Act, 1934, after provisions for bad and doubtful debts, depreciation in assets, staff and superannuation funds and other usual matters, the balance of the profits is paid to the Central Government.",
+    "basis": "RBI Annual Report 2025-26, Chapter XII \"The Reserve Bank's Accounts for 2025-26\", 29 May 2026: https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1472"
+   },
+   {
+    "claim": "Under section 48 of the RBI Act, 1934, the RBI is not liable to pay income tax or super tax on its income, profits or gains.",
+    "basis": "RBI Annual Report 2025-26, Chapter XII \"The Reserve Bank's Accounts for 2025-26\", 29 May 2026: https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1472"
+   },
+   {
+    "claim": "For 2025-26 the Central Board took financial performance and risk buffers into account, put ₹1,09,379.64 crore into the risk buffer as against ₹44,861.70 crore the year before, and approved a surplus of ₹2,86,588.46 crore.",
+    "basis": "RBI press release \"623rd Meeting of Central Board of the Reserve Bank of India\", 22 May 2026: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62789"
+   }
+  ]
+ }
+]

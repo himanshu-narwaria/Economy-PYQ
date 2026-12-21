@@ -1,0 +1,1133 @@
+[
+ {
+  "id": "n18-1",
+  "point": "18.1",
+  "asOf": "2026-12-21",
+  "stem": "With reference to withdrawals under the Employees' Provident Funds Scheme, 2026, consider the following statements:\n\n1. A member can make a partial withdrawal after completing 12 months of membership.\n\n2. Through partial withdrawals, a member can take out the whole balance while still in service.\n\n3. As a rule, a member who resigns can withdraw the full balance only after staying out of covered employment for some months.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The rules try to balance two needs: money for an emergency today, and savings for old age.\n\n- **Statement 1: correct.** It is allowed for illness, education, marriage and housing, and also in special circumstances.\n- **Statement 2: not correct.** A part of the total contributions, with interest, has to stay in the account. This **minimum balance** is 25 per cent in the Scheme.\n- **Statement 3: correct.** The Scheme asks for 12 months. A person who is moving abroad for good, or who retires after the age of 55, does not have to wait.\n\n**What changed after the book:** this Scheme took the place of the Employees' Provident Funds Scheme, 1952. It was notified on 29 June 2026 under the Code on Social Security, 2020. In November 2026 the board of the Employees' Provident Fund Organisation (EPFO) approved a wait of only 2 months and a minimum balance of 10 per cent. Both need a change in the Scheme. That change had not been notified when this question was checked in December 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to withdrawals under the Employees' Provident Funds Scheme, 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A member can make a partial withdrawal after completing 12 months of membership.",
+     "truth": true,
+     "why": "It is allowed for illness, education, marriage and housing, and also in special circumstances."
+    },
+    {
+     "label": "2",
+     "text": "Through partial withdrawals, a member can take out the whole balance while still in service.",
+     "truth": false,
+     "why": "A part of the total contributions, with interest, has to stay in the account. This **minimum balance** is 25 per cent in the Scheme."
+    },
+    {
+     "label": "3",
+     "text": "As a rule, a member who resigns can withdraw the full balance only after staying out of covered employment for some months.",
+     "truth": true,
+     "why": "The Scheme asks for 12 months. A person who is moving abroad for good, or who retires after the age of 55, does not have to wait."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Paragraph 46: partial withdrawal after twelve months' total membership for illness, education, marriage, housing and special circumstances, subject to a minimum balance of twenty-five per cent of the total contributions, inclusive of both shares and interest.",
+    "basis": "Employees' Provident Funds Scheme, 2026, Gazette, 29 June 2026: https://www.staffnews.in/wp-content/uploads/2026/07/Employees-Provident-Funds-Scheme-2026-273957.pdf"
+   },
+   {
+    "claim": "Paragraph 49: full withdrawal on retirement after 55 years, permanent incapacity, migration abroad for permanent settlement, and some other cases; otherwise only after not being employed in a covered establishment for a continuous period of twelve months.",
+    "basis": "Employees' Provident Funds Scheme, 2026, Gazette, 29 June 2026: https://www.staffnews.in/wp-content/uploads/2026/07/Employees-Provident-Funds-Scheme-2026-273957.pdf"
+   },
+   {
+    "claim": "The schemes were notified on 29 June 2026 and supersede the 1952 Scheme.",
+    "basis": "KPMG, New social security schemes, 2 July 2026: https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2026/07/KPMG-Flash-News-New-Social-Security-Schemes-2026.pdf"
+   },
+   {
+    "claim": "The Central Board of Trustees approved reducing the minimum balance from 25 to 10 per cent and the waiting period for final withdrawal from 12 to 2 months.",
+    "basis": "PIB, 19 November 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338531"
+   },
+   {
+    "claim": "The two-month rule will apply once the amendment is notified; the text of the Scheme still has twelve months.",
+    "basis": "Upstox, 2 December 2026: https://upstox.com/news/personal-finance/investing/epfo-cuts-the-final-settlement-wait-from-12-months-to-2-who-gains-and-the-catch-for-job-switchers/article-204346/"
+   }
+  ]
+ },
+ {
+  "id": "n18-2",
+  "point": "18.1",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the schemes run by the Employees' Provident Fund Organisation (EPFO), consider the following statements:\n\n1. An employee of a covered establishment with a wage of ₹20,000 a month now comes under compulsory coverage.\n\n2. A part of the employee's own contribution goes into the pension fund.\n\n3. The employer can recover from the employee's wages what it pays for the deposit-linked insurance.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "EPFO runs three schemes together: a provident fund (savings), a pension, and a life insurance cover linked to the provident fund.\n\n- **Statement 1: correct.** The wage ceiling for compulsory coverage went up from ₹15,000 to **₹25,000** a month on 17 September 2026.\n- **Statement 2: not correct.** The pension part, 8.33 per cent of the wage up to the ceiling, comes out of the **employer's** contribution. The Central Government adds a smaller amount.\n- **Statement 3: not correct.** The scheme forbids this. The employer has to bear the cost of this life cover.\n\nSo only one statement is correct. **What changed after the book:** the wage ceiling, which had stayed the same since September 2014.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the schemes run by the Employees' Provident Fund Organisation (EPFO), consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An employee of a covered establishment with a wage of ₹20,000 a month now comes under compulsory coverage.",
+     "truth": true,
+     "why": "The wage ceiling for compulsory coverage went up from ₹15,000 to **₹25,000** a month on 17 September 2026."
+    },
+    {
+     "label": "2",
+     "text": "A part of the employee's own contribution goes into the pension fund.",
+     "truth": false,
+     "why": "The pension part, 8.33 per cent of the wage up to the ceiling, comes out of the **employer's** contribution. The Central Government adds a smaller amount."
+    },
+    {
+     "label": "3",
+     "text": "The employer can recover from the employee's wages what it pays for the deposit-linked insurance.",
+     "truth": false,
+     "why": "The scheme forbids this. The employer has to bear the cost of this life cover."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The wage ceiling for mandatory EPFO coverage was raised from ₹15,000 to ₹25,000 per month with effect from 17 September 2026; it had been unchanged since September 2014; the three components are EPF, EPS and EDLI.",
+    "basis": "PIB, Ministry of Labour, 16 September 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310973"
+   },
+   {
+    "claim": "Paragraph 4: 8.33 per cent of wages up to the wage ceiling is remitted to the Pension Fund out of the contributions payable by the employer; the Central Government contributes 1.16 per cent.",
+    "basis": "Employees' Pension Scheme, 2026, Gazette, 29 June 2026: https://employmentlaw.lkslaw.com/file/updates/legacy/eps-scheme-2026.pdf"
+   },
+   {
+    "claim": "Paragraphs 5 and 8: the insurance contribution is payable by the employer, who shall not deduct it from the wages of the employees or recover it from them in any other manner.",
+    "basis": "Employees' Deposit-Linked Insurance Scheme, 2026, Gazette, 29 June 2026: https://employmentlaw.lkslaw.com/file/updates/legacy/edli-scheme-2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n18-3",
+  "point": "18.2",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Pradhan Mantri Viksit Bharat Rozgar Yojana, consider the following statements:\n\n1. A first-time employee gets the whole incentive in the first month of the job.\n\n2. Employers can get an incentive for additional employees who are kept for at least six months.\n\n3. Employers in manufacturing can get the incentive for a longer time than other employers.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The scheme rewards jobs that **last**, not just the act of hiring. This is why it pays both sides only after months of service.\n\n- **Statement 1: not correct.** It comes in **two instalments**, after 6 and 12 months of service. The second one also needs a course in financial literacy.\n- **Statement 2: correct.** It is up to ₹3,000 a month for each such employee, for two years.\n- **Statement 3: correct.** For them it goes on in the third and the fourth year as well.\n\nThe incentive for the new employee equals one month's wage for provident fund purposes, up to ₹15,000. **What changed after the book:** the scheme itself, which covers jobs created from 1 August 2025 to 31 July 2027.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Pradhan Mantri Viksit Bharat Rozgar Yojana, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A first-time employee gets the whole incentive in the first month of the job.",
+     "truth": false,
+     "why": "It comes in **two instalments**, after 6 and 12 months of service. The second one also needs a course in financial literacy."
+    },
+    {
+     "label": "2",
+     "text": "Employers can get an incentive for additional employees who are kept for at least six months.",
+     "truth": true,
+     "why": "It is up to ₹3,000 a month for each such employee, for two years."
+    },
+    {
+     "label": "3",
+     "text": "Employers in manufacturing can get the incentive for a longer time than other employers.",
+     "truth": true,
+     "why": "For them it goes on in the third and the fourth year as well."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Part A: first-time employees get one month's EPF wage, capped at ₹15,000, in two instalments, after six months and after twelve months of service, the second following a financial literacy programme.",
+    "basis": "PIB backgrounder on PM Viksit Bharat Rozgar Yojana, 1 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202681940301.pdf"
+   },
+   {
+    "claim": "Part B: employers receive up to ₹3,000 per month for two years for every additional employee retained for at least six months; for manufacturing the incentive extends to the third and fourth years.",
+    "basis": "PIB backgrounder on PM Viksit Bharat Rozgar Yojana, 1 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202681940301.pdf"
+   },
+   {
+    "claim": "The scheme covers jobs created between 1 August 2025 and 31 July 2027.",
+    "basis": "PIB backgrounder on PM Viksit Bharat Rozgar Yojana, 1 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202681940301.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n18-4",
+  "point": "18.3",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nFor an employee of the Central Government, the Government contributes more in all under the Unified Pension Scheme (UPS) than under the National Pension System (NPS).\n\n**Statement II:**  \nThe employee contributes 10 per cent of the basic pay and dearness allowance under both UPS and NPS.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "NPS promises no fixed pension, while UPS assures a payout. The difference in the Government's contribution comes from this promise.\n\n- **Statement I: correct.** It gives 14 per cent under NPS. Under UPS it gives 10 per cent to the account of the employee and about 8.5 per cent more to a common pool.\n- **Statement II: correct.** The share of the employee is the same in both. So it cannot be the reason why the Government pays more under UPS.\n\nThe real reason is the **pool corpus**: the extra 8.5 per cent is meant to support the assured payouts. The Government alone decides how the pool is invested.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "For an employee of the Central Government, the Government contributes more in all under the Unified Pension Scheme (UPS) than under the National Pension System (NPS).",
+     "truth": true,
+     "why": "It gives 14 per cent under NPS. Under UPS it gives 10 per cent to the account of the employee and about 8.5 per cent more to a common pool."
+    },
+    {
+     "label": "2",
+     "text": "The employee contributes 10 per cent of the basic pay and dearness allowance under both UPS and NPS.",
+     "truth": true,
+     "why": "The share of the employee is the same in both. So it cannot be the reason why the Government pays more under UPS."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "NPS: 10 per cent (employee) and 14 per cent (Government), no assured payout. UPS: 10 per cent (employee), 10 per cent (Government) and an estimated 8.5 per cent to the pool corpus, with an assured payout.",
+    "basis": "PFRDA, Unified Pension Scheme: https://www.pfrda.org.in/schemes/national-pension-system/unified-pension-scheme"
+   },
+   {
+    "claim": "The additional contribution of an estimated 8.5 per cent is for supporting assured payouts; the investment decisions for the pool corpus rest solely with the Central Government.",
+    "basis": "Ministry of Finance notification on UPS, 24 January 2025: https://www.pfrda.org.in/documents/33652/170175/Gazette_Notification+on+UPS.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n18-5",
+  "point": "18.4",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Unified Pension Scheme (UPS) for employees of the Central Government, consider the following statements:\n\n1. It is offered as an option under the National Pension System (NPS).\n\n2. The employee also has to contribute a part of the pay to it.\n\n3. An employee who moves from UPS to NPS cannot come back to UPS.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "UPS joins two ideas: contributions from both sides, as in NPS, and an assured payout.\n\n- **Statement 1: correct.** An employee who does not choose UPS in time stays in NPS.\n- **Statement 2: correct.** The employee pays 10 per cent of the basic pay and dearness allowance. The Government pays a matching sum and something more.\n- **Statement 3: correct.** The switch is allowed only once and only in one direction. It also has to be made in time, for example a year before retirement.\n\nIt has been in operation since 1 April 2025. An employee who resigns or is dismissed does not get the assured payout. **What changed after the book:** the switch back to NPS was allowed in August 2025.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Unified Pension Scheme (UPS) for employees of the Central Government, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is offered as an option under the National Pension System (NPS).",
+     "truth": true,
+     "why": "An employee who does not choose UPS in time stays in NPS."
+    },
+    {
+     "label": "2",
+     "text": "The employee also has to contribute a part of the pay to it.",
+     "truth": true,
+     "why": "The employee pays 10 per cent of the basic pay and dearness allowance. The Government pays a matching sum and something more."
+    },
+    {
+     "label": "3",
+     "text": "An employee who moves from UPS to NPS cannot come back to UPS.",
+     "truth": true,
+     "why": "The switch is allowed only once and only in one direction. It also has to be made in time, for example a year before retirement."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "UPS was introduced as an option under NPS from 1 April 2025; if no option is exercised the employee continues under NPS; there is a one-time, one-way switch option to NPS.",
+    "basis": "PFRDA, Unified Pension Scheme: https://www.pfrda.org.in/schemes/national-pension-system/unified-pension-scheme"
+   },
+   {
+    "claim": "The contribution of employees is 10 per cent of basic pay and dearness allowance; the assured payout is not available in case of removal, dismissal or resignation.",
+    "basis": "Ministry of Finance notification on UPS, 24 January 2025: https://www.pfrda.org.in/documents/33652/170175/Gazette_Notification+on+UPS.pdf"
+   },
+   {
+    "claim": "The one-time, one-way switch facility from UPS to NPS was introduced in August 2025.",
+    "basis": "Akashvani News, 26 August 2025: https://www.newsonair.gov.in/union-finance-ministry-introduced-a-one-time-one-way-switch-facility-from-ups-to-nps"
+   },
+   {
+    "claim": "Rule 11: the switch facility can be used not later than twelve months before superannuation.",
+    "basis": "Central Civil Services (Implementation of UPS under NPS) Rules, 2025: https://www.pfrda.org.in/documents/33652/184762/UPS+Rules+03092025.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n18-6",
+  "point": "18.4",
+  "asOf": "2026-12-21",
+  "stem": "An employee of the Central Government under the Unified Pension Scheme (UPS) retires at the normal age after 15 years of qualifying service. The average basic pay of the last 12 months was ₹1,00,000. All contributions were paid on time and invested in the default pattern, and nothing was withdrawn. What will be the assured payout per month, before dearness relief?",
+  "options": {
+   "a": "₹10,000",
+   "b": "₹15,000",
+   "c": "₹30,000",
+   "d": "₹50,000"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The full assured payout is **50 per cent** of the average basic pay of the last 12 months. It needs at least 25 years of service. For a shorter service, the payout falls in proportion.\n\nFull payout: 50 per cent of ₹1,00,000 = ₹50,000. Share earned: 15 years out of 25 = three-fifths. So the payout is ₹50,000 × 3/5 = **₹30,000**.\n\n- **(a)** is the minimum payout. It is promised to those who retire after 10 or more years of service, and matters only if the formula gives less.\n- **(b)** takes 15 per cent of the pay, but the service is counted as a share of 25 years.\n- **(d)** is the full payout, which this employee has not served long enough to get.\n\nDearness relief is paid on top of the payout.",
+  "facts": [
+   {
+    "claim": "The full assured payout is 50 per cent of the twelve monthly average basic pay before superannuation, after a minimum of 25 years of qualifying service; proportionate payout for less; a minimum of ₹10,000 per month after ten years or more.",
+    "basis": "Ministry of Finance notification on UPS, 24 January 2025: https://www.pfrda.org.in/documents/33652/170175/Gazette_Notification+on+UPS.pdf"
+   },
+   {
+    "claim": "Illustration in the notification: with 15 years (180 months) of service the payout is (P/2) × 180/300, plus dearness relief, when the individual corpus equals the benchmark corpus.",
+    "basis": "Ministry of Finance notification on UPS, 24 January 2025: https://www.pfrda.org.in/documents/33652/170175/Gazette_Notification+on+UPS.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n18-7",
+  "point": "18.5",
+  "asOf": "2026-12-21",
+  "stem": "An employee of a private company leaves the National Pension System (NPS) at the age of 60 with savings of ₹30 lakh in the account. Which one of the following is correct about this money?",
+  "options": {
+   "a": "At least 20 per cent of it has to be used to buy an annuity",
+   "b": "At least 40 per cent of it has to be used to buy an annuity",
+   "c": "The whole of it has to be used to buy an annuity",
+   "d": "The whole of it can be taken out as a lump sum"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "An **annuity** gives a regular income after retirement. NPS makes a person buy one with a part of the savings, so that all the money is not spent at once.\n\n- **(b)** is the rule for **government** employees at retirement. It was the rule for private subscribers too, until December 2025.\n- **(c)** is not the rule for anyone. Even a person who leaves early can take a part as a lump sum.\n- **(d)** is allowed at this exit when the savings are ₹8 lakh or less.\n\n**What changed after the book:** private subscribers can now take up to 80 per cent as a lump sum, instead of 60 per cent.",
+  "facts": [
+   {
+    "claim": "Non-government subscribers at normal exit: up to 80 per cent lump sum and at least 20 per cent annuity; 100 per cent lump sum for a corpus up to ₹8 lakh; premature exit: at least 80 per cent annuity.",
+    "basis": "PFRDA, NPS All Citizen Model: https://www.pfrda.org.in/schemes/national-pension-system/nps-for-all-citizen-models"
+   },
+   {
+    "claim": "Government sector: at least forty per cent of the accumulated pension wealth is used to buy an annuity at retirement.",
+    "basis": "PFRDA (Exits and Withdrawals under NPS) Amendment Regulations, 2025, text on TaxGuru: https://taxguru.in/finance/national-pension-system-exit-framework-revised-due-uniform-definitions.html"
+   },
+   {
+    "claim": "The compulsory annuity for non-government subscribers was cut from 40 to 20 per cent in December 2025.",
+    "basis": "Business Standard, NPS changes 2025, 22 December 2025: https://www.business-standard.com/finance/personal-finance/nps-changes-2025-80-withdrawal-more-lump-sum-less-annuity-exit-relief-125122200156_1.html"
+   }
+  ]
+ },
+ {
+  "id": "n18-8",
+  "point": "18.5",
+  "asOf": "2026-12-21",
+  "stem": "With reference to NPS Vatsalya, consider the following statements:\n\n1. The account is opened in the name of a child, and a parent or guardian runs it.\n\n2. The Government fixes the rate of return on it for each quarter.\n\n3. After turning 18, the subscriber can shift the savings to a regular NPS account.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "NPS Vatsalya lets a family start long-term savings for a child, so that the money has many more years to grow.\n\n- **Statement 1: correct.** The child is the subscriber and the only beneficiary. Any Indian citizen below 18 can have an account.\n- **Statement 2: not correct.** The returns are **linked to the market** and are not guaranteed. A pension fund invests the money.\n- **Statement 3: correct.** The subscriber can also keep the account as it is up to the age of 21, or leave the scheme.\n\nSo two statements are correct. The smallest contribution is ₹250 a year and there is no upper limit. The scheme was launched in September 2024 and is regulated by the Pension Fund Regulatory and Development Authority (PFRDA).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to NPS Vatsalya, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The account is opened in the name of a child, and a parent or guardian runs it.",
+     "truth": true,
+     "why": "The child is the subscriber and the only beneficiary. Any Indian citizen below 18 can have an account."
+    },
+    {
+     "label": "2",
+     "text": "The Government fixes the rate of return on it for each quarter.",
+     "truth": false,
+     "why": "The returns are **linked to the market** and are not guaranteed. A pension fund invests the money."
+    },
+    {
+     "label": "3",
+     "text": "After turning 18, the subscriber can shift the savings to a regular NPS account.",
+     "truth": true,
+     "why": "The subscriber can also keep the account as it is up to the age of 21, or leave the scheme."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Indian citizens below 18 are eligible; the minor is the subscriber and sole beneficiary and the parent or guardian operates the account; minimum ₹250 at opening and in each financial year, no maximum; returns are market-linked and not guaranteed; launched on 18 September 2024; regulated by PFRDA.",
+    "basis": "PFRDA, NPS Vatsalya: https://www.pfrda.org.in/schemes/national-pension-system/nps-vatsalya"
+   },
+   {
+    "claim": "At 18 the subscriber can continue up to 21 years, shift the entire corpus to NPS, or exit.",
+    "basis": "PFRDA, NPS Vatsalya: https://www.pfrda.org.in/schemes/national-pension-system/nps-vatsalya"
+   }
+  ]
+ },
+ {
+  "id": "n18-9",
+  "point": "18.6",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the schemes that give senior citizens a regular income from their savings, consider the following statements:\n\n1. Under certain conditions, a person who retires at the age of 57 can open an account in the Senior Citizens' Savings Scheme.\n\n2. When the Government changes the interest rate of the Senior Citizens' Savings Scheme, the new rate applies to the old deposits as well.\n\n3. The Pradhan Mantri Vaya Vandana Yojana is closed to new investors.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Both schemes are for older people who already have savings. They put in a lump sum and get a regular income from it.\n\n- **Statement 1: correct.** The usual entry age is 60 years. People who have retired on superannuation or under a voluntary retirement scheme can join from the age of 55, if they open the account soon after they get their retirement benefits.\n- **Statement 2: not correct.** A deposit goes on earning the rate of the day it was opened, for its full term of five years. A change in the rate affects new accounts.\n- **Statement 3: correct.** It was open from May 2017 to 31 March 2023. Those who joined get a pension for ten years.\n\nThe Government reviews the rate of the savings scheme every three months, so a person who joins gets **certainty**: the later changes do not touch the account.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the schemes that give senior citizens a regular income from their savings, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under certain conditions, a person who retires at the age of 57 can open an account in the Senior Citizens' Savings Scheme.",
+     "truth": true,
+     "why": "The usual entry age is 60 years. People who have retired on superannuation or under a voluntary retirement scheme can join from the age of 55, if they open the account soon after they get their retirement benefits."
+    },
+    {
+     "label": "2",
+     "text": "When the Government changes the interest rate of the Senior Citizens' Savings Scheme, the new rate applies to the old deposits as well.",
+     "truth": false,
+     "why": "A deposit goes on earning the rate of the day it was opened, for its full term of five years. A change in the rate affects new accounts."
+    },
+    {
+     "label": "3",
+     "text": "The Pradhan Mantri Vaya Vandana Yojana is closed to new investors.",
+     "truth": true,
+     "why": "It was open from May 2017 to 31 March 2023. Those who joined get a pension for ten years."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A person of 60 years or more, or a person of 55 to 60 years who has retired under superannuation, VRS or Special VRS, can open an SCSS account; the term is five years.",
+    "basis": "National Savings Institute, Senior Citizens' Savings Scheme: https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=62"
+   },
+   {
+    "claim": "The rate of interest depends on the date of the deposit (paragraph 5).",
+    "basis": "National Savings Institute, Senior Citizens' Savings Scheme, 2019 (rules): https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=168"
+   },
+   {
+    "claim": "The quarterly review of the rate affects only fresh accounts; an account carries the rate of its opening date for its entire five-year term.",
+    "basis": "Taxguru, Senior Citizens Savings Scheme from 1 July 2026: https://taxguru.in/finance/senior-citizens-savings-scheme-1-july-2026-rates-rules-changes.html"
+   },
+   {
+    "claim": "Pradhan Mantri Vaya Vandana Yojana was launched in May 2017 and remained open for subscription only until 31 March 2023.",
+    "basis": "Outlook Money, Varishtha Pension Bima Yojana, 29 July 2026: https://www.outlookmoney.com/retirement/varishtha-pension-bima-yojana-is-it-tax-exempt-for-senior-citizens"
+   },
+   {
+    "claim": "It gives people above 60 years of age an assured return for ten years.",
+    "basis": "New India Samachar (PIB), June 2023: https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2023/Jun/1st/English/files/basic-html/page21.html"
+   }
+  ]
+ },
+ {
+  "id": "n18-10",
+  "point": "18.7",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the money saved by a subscriber under the Atal Pension Yojana, consider the following statements:\n\n1. If the savings earn too little to pay the minimum pension, the Central Government makes up the shortfall.\n\n2. If the savings earn more than expected, the extra money goes to the Central Government.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A subscriber pays in regularly up to the age of 60 and then gets a guaranteed minimum pension of ₹1,000 to ₹5,000 a month. The question is who bears the risk of low returns, and who gains from high ones.\n\n- **Statement 1: correct.** The minimum pension is guaranteed by the Government, so it has to add money when the savings fall short.\n- **Statement 2: not correct.** The extra money goes to the subscribers, as higher benefits.\n\n**What changed after the book:** in January 2026 the Union Cabinet approved the continuation of the scheme till 2030-31, along with money to fill such gaps.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the money saved by a subscriber under the Atal Pension Yojana, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If the savings earn too little to pay the minimum pension, the Central Government makes up the shortfall.",
+     "truth": true,
+     "why": "The minimum pension is guaranteed by the Government, so it has to add money when the savings fall short."
+    },
+    {
+     "label": "2",
+     "text": "If the savings earn more than expected, the extra money goes to the Central Government.",
+     "truth": false,
+     "why": "The extra money goes to the subscribers, as higher benefits."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "If the returns are lower than estimated and the corpus is inadequate for the minimum guaranteed pension, the Central Government funds the inadequacy; if they are higher, the subscribers get enhanced pensionary benefits.",
+    "basis": "Department of Financial Services, Atal Pension Yojana: https://financialservices.gov.in/atal-pension-yojana-apy"
+   },
+   {
+    "claim": "The minimum pension is ₹1,000 to ₹5,000 a month after the age of 60; contributions are paid till that age.",
+    "basis": "PFRDA, FAQs on the Atal Pension Yojana: https://pfrda.org.in/web/pfrda/w/faqs/atal-pension-yojana"
+   },
+   {
+    "claim": "The Union Cabinet approved the continuation of the scheme till 2030-31, with gap funding.",
+    "basis": "Cabinet decision on the Atal Pension Yojana, 21 January 2026: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-for-continuation-of-atal-pension-yojana-apy-and-extension-of-funding-support-for-promotional-and-developmental-activities-and-gap-funding-till-2030-31/"
+   }
+  ]
+ },
+ {
+  "id": "n18-11",
+  "point": "18.7",
+  "asOf": "2026-12-21",
+  "stem": "Each of the following persons has a savings bank account. Which one of them is **not** eligible to open a new account under the Atal Pension Yojana today?",
+  "options": {
+   "a": "A 25-year-old Government employee who has never paid income tax",
+   "b": "A 35-year-old member of the National Pension System who has never paid income tax",
+   "c": "A 30-year-old woman who has never paid income tax, though her husband pays it",
+   "d": "A 28-year-old shopkeeper who paid income tax two years ago but not now"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Since 1 October 2022, a person who is, or has ever been, an income-tax payer cannot open a new account under this scheme. The past counts too, so the shopkeeper is out even though he pays no tax now.\n\nThe other three are between 18 and 40 years old and have never paid income tax. A Government job or membership of the National Pension System does not keep a person out, and neither does the tax paid by a husband or wife.\n\nA person who joins first and starts to pay income tax later can stay in the scheme.",
+  "facts": [
+   {
+    "claim": "From 1 October 2022, a citizen who is or has been an income-tax payer cannot open a new account; one who becomes a taxpayer later can continue.",
+    "basis": "PFRDA, FAQs on the Atal Pension Yojana: https://pfrda.org.in/web/pfrda/w/faqs/atal-pension-yojana"
+   },
+   {
+    "claim": "Government employees and National Pension System subscribers can join; so can the non-taxpaying spouse of a taxpayer. The entry age is 18 to 40 years.",
+    "basis": "PFRDA, FAQs on the Atal Pension Yojana: https://pfrda.org.in/web/pfrda/w/faqs/atal-pension-yojana"
+   }
+  ]
+ },
+ {
+  "id": "n18-12",
+  "point": "18.8",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the National Social Assistance Programme, as approved by the Union Cabinet in October 2026 for the next five years, consider the following statements:\n\n1. The Centre and the States share its cost in the ratio of 60:40.\n\n2. The level of disability needed for its disability pension has been lowered from 80 per cent to 40 per cent.\n\n3. The monthly old-age pension for people between 60 and 79 years of age has been raised.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "This programme is for people below the poverty line. It helps the old, widows, persons with disabilities, and families that have lost their breadwinner.\n\n- **Statement 1: not correct.** It is a Centrally Sponsored Scheme, but the Centre pays the assistance in full. The States are encouraged to add money of their own.\n- **Statement 2: correct.** This matches the \"benchmark disability\" of the Rights of Persons with Disabilities Act, 2016. The minimum age has been removed, and the monthly amount has been raised as well.\n- **Statement 3: not correct.** The old-age pension goes on in its existing form. The Centre gives ₹200 a month from 60 to 79 years of age, and ₹500 from the age of 80.\n\n**What changed after the book:** the programme runs till 2030-31 under a new name, Pradhan Mantri Samajik Sahayata Yojana. The guidelines for the new disability pension were to come within three months.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Social Assistance Programme, as approved by the Union Cabinet in October 2026 for the next five years, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Centre and the States share its cost in the ratio of 60:40.",
+     "truth": false,
+     "why": "It is a Centrally Sponsored Scheme, but the Centre pays the assistance in full. The States are encouraged to add money of their own."
+    },
+    {
+     "label": "2",
+     "text": "The level of disability needed for its disability pension has been lowered from 80 per cent to 40 per cent.",
+     "truth": true,
+     "why": "This matches the \"benchmark disability\" of the Rights of Persons with Disabilities Act, 2016. The minimum age has been removed, and the monthly amount has been raised as well."
+    },
+    {
+     "label": "3",
+     "text": "The monthly old-age pension for people between 60 and 79 years of age has been raised.",
+     "truth": false,
+     "why": "The old-age pension goes on in its existing form. The Centre gives ₹200 a month from 60 to 79 years of age, and ₹500 from the age of 80."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Cabinet approved the programme from 2026-27 to 2030-31, renamed it, cut the disability needed to 40 per cent, extended the disability pension to the age group 0-79 and 80+, raised it to ₹375 and ₹625, and kept the other schemes in their existing form; guidelines are to follow within three months.",
+    "basis": "Cabinet decision on the National Social Assistance Programme, 14 October 2026: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-continuation-of-the-national-social-assistance-programme-for-five-years-from-2026-27-to-2030-31/"
+   },
+   {
+    "claim": "It is a fully funded Centrally Sponsored Scheme for people below the poverty line; old-age assistance is ₹200 (60 to 79 years) and ₹500 (80 years and above) a month; States are encouraged to add top-ups.",
+    "basis": "PIB, National Social Assistance Programme, November 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025117686801.pdf"
+   },
+   {
+    "claim": "Family benefit is a lump sum on the death of the primary breadwinner.",
+    "basis": "PIB, National Social Assistance Programme, November 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025117686801.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n18-13",
+  "point": "18.8",
+  "asOf": "2026-12-21",
+  "stem": "The National Social Assistance Programme gives monthly assistance to poor people who are old, widowed or disabled. Which one of the following Articles of the Constitution is the Directive Principle behind it?",
+  "options": {
+   "a": "Article 39A",
+   "b": "Article 41",
+   "c": "Article 43",
+   "d": "Article 47"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article 41 asks the State to provide, within the limits of its economic capacity, for the right to work, to education and to **public assistance** in unemployment, old age, sickness and disablement. The programme was started on 15 August 1995 to carry out this duty towards poor households. In October 2026 the Union Cabinet gave it a new name, Pradhan Mantri Samajik Sahayata Yojana.\n\nArticle 39A is about equal justice and free legal aid, Article 43 about a living wage for workers, and Article 47 about nutrition, the standard of living and public health.",
+  "facts": [
+   {
+    "claim": "The programme was launched on 15 August 1995 to fulfil the responsibility of the Central Government under Article 41 of the Constitution.",
+    "basis": "Cabinet decision on the National Social Assistance Programme, 14 October 2026: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-continuation-of-the-national-social-assistance-programme-for-five-years-from-2026-27-to-2030-31/"
+   },
+   {
+    "claim": "Articles 39A, 41, 43 and 47: equal justice and free legal aid; right to work, to education and to public assistance in certain cases; living wage for workers; level of nutrition, standard of living and public health.",
+    "basis": "Constitution of India (Legislative Department): https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n18-14",
+  "point": "18.9",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Pension Fund Regulatory and Development Authority (PFRDA), consider the following statements:\n\n1. It regulates the provident fund scheme of the Employees' Provident Fund Organisation.\n\n2. It regulates the Atal Pension Yojana as well as the National Pension System.\n\n3. An appeal against its order goes to the Securities Appellate Tribunal.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The PFRDA is the pension regulator of India, but not every retirement scheme comes under it.\n\n- **Statement 1: not correct.** The PFRDA Act leaves out the schemes made under the Employees' Provident Funds law of 1952. In 2026 a new provident fund scheme, made under the Code on Social Security, 2020, took the place of the old one. The EPFO runs it.\n- **Statement 2: correct.** It began as an interim body in 2003. It got its present powers from an Act of 2013, which came into force in February 2014.\n- **Statement 3: correct.** This tribunal was set up under the law of the securities market, the SEBI Act, 1992. The appeal has to be filed within 45 days.\n\nIts Act leaves out some other funds that have a law of their own too, such as the provident funds of coal miners and seamen.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Pension Fund Regulatory and Development Authority (PFRDA), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It regulates the provident fund scheme of the Employees' Provident Fund Organisation.",
+     "truth": false,
+     "why": "The PFRDA Act leaves out the schemes made under the Employees' Provident Funds law of 1952. In 2026 a new provident fund scheme, made under the Code on Social Security, 2020, took the place of the old one. The EPFO runs it."
+    },
+    {
+     "label": "2",
+     "text": "It regulates the Atal Pension Yojana as well as the National Pension System.",
+     "truth": true,
+     "why": "It began as an interim body in 2003. It got its present powers from an Act of 2013, which came into force in February 2014."
+    },
+    {
+     "label": "3",
+     "text": "An appeal against its order goes to the Securities Appellate Tribunal.",
+     "truth": true,
+     "why": "This tribunal was set up under the law of the securities market, the SEBI Act, 1992. The appeal has to be filed within 45 days."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 12(3): the Act does not apply to schemes under the Employees' Provident Funds and Miscellaneous Provisions Act, 1952, the Coal Mines Provident Fund Act and the Seamen's Provident Fund Act, among others.",
+    "basis": "Pension Fund Regulatory and Development Authority Act, 2013: https://www.pfrda.org.in/documents/33652/103065/PFRDA+Act+-+2013.pdf"
+   },
+   {
+    "claim": "The Employees' Provident Fund Scheme, 2026, made as a part of the implementation of the Code on Social Security, 2020, replaced the Scheme of 1952 from 29 June 2026.",
+    "basis": "News on AIR, 2 July 2026: https://newsonair.gov.in/central-govt-notifies-employees-provident-fund-scheme-2026/"
+   },
+   {
+    "claim": "Section 36: a person aggrieved by an order can appeal to the Securities Appellate Tribunal within 45 days; the tribunal is the one established under the SEBI Act, 1992.",
+    "basis": "Pension Fund Regulatory and Development Authority Act, 2013: https://www.pfrda.org.in/documents/33652/103065/PFRDA+Act+-+2013.pdf"
+   },
+   {
+    "claim": "The PFRDA regulates the National Pension System and the Atal Pension Yojana.",
+    "basis": "PFRDA, History: https://www.pfrda.org.in/about-us/history"
+   },
+   {
+    "claim": "It was set up as an interim body in 2003; the Act was passed in September 2013 and came into force on 1 February 2014.",
+    "basis": "PFRDA, About the Authority: https://www.pfrda.org.in/about-us/authority/about-authority"
+   }
+  ]
+ },
+ {
+  "id": "n18-15",
+  "point": "18.9",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | Body in the National Pension System | Its work |\n| --- | --- | --- |\n| 1. | NPS Trust | Is the registered owner of all the assets under the system |\n| 2. | Central Recordkeeping Agency | Keeps the securities bought for subscribers in safe custody |\n| 3. | Trustee Bank | Decides in which securities the money is invested |\n| 4. | Point of Presence | Receives contributions and instructions from subscribers |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The Pension Fund Regulatory and Development Authority (PFRDA) makes the rules, but the daily work of the National Pension System (NPS) is divided among several bodies. The one that owns the assets, the one that invests and the one that keeps the accounts are separate.\n\n- **Pair 1: correct.** It holds them in the interest of the subscribers, who are the beneficial owners.\n- **Pair 2: not correct.** That is the work of the Custodian. This agency keeps the accounts, and gives each subscriber a Permanent Retirement Account Number (PRAN).\n- **Pair 3: not correct.** That is the work of the Pension Funds. The Trustee Bank moves the money between the different bodies.\n- **Pair 4: correct.** It is the main point of contact for a subscriber.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "NPS Trust – Is the registered owner of all the assets under the system",
+     "truth": true,
+     "why": "It holds them in the interest of the subscribers, who are the beneficial owners."
+    },
+    {
+     "label": "2",
+     "text": "Central Recordkeeping Agency – Keeps the securities bought for subscribers in safe custody",
+     "truth": false,
+     "why": "That is the work of the Custodian. This agency keeps the accounts, and gives each subscriber a Permanent Retirement Account Number (PRAN)."
+    },
+    {
+     "label": "3",
+     "text": "Trustee Bank – Decides in which securities the money is invested",
+     "truth": false,
+     "why": "That is the work of the Pension Funds. The Trustee Bank moves the money between the different bodies."
+    },
+    {
+     "label": "4",
+     "text": "Point of Presence – Receives contributions and instructions from subscribers",
+     "truth": true,
+     "why": "It is the main point of contact for a subscriber."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Body in the National Pension System",
+    "Its work"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The NPS Trust is the registered owner of all assets under the NPS and holds them in the interest of the subscribers.",
+    "basis": "PFRDA, NPS Trust: https://www.pfrda.org.in/intermediaries/registered-intermediaries/nps-trust"
+   },
+   {
+    "claim": "The Central Recordkeeping Agency does recordkeeping, accounting and customer service, and issues the PRAN.",
+    "basis": "PFRDA, Central Recordkeeping Agency: https://www.pfrda.org.in/intermediaries/registered-intermediaries/central-record-keeping-agency"
+   },
+   {
+    "claim": "The Trustee Bank facilitates fund transfers across the bodies; subscribers remain the beneficial owners of the funds.",
+    "basis": "PFRDA, Trustee Banks: https://www.pfrda.org.in/intermediaries/registered-intermediaries/trustee-banks"
+   },
+   {
+    "claim": "The Pension Funds manage and invest the money.",
+    "basis": "PFRDA, Pension Funds: https://www.pfrda.org.in/intermediaries/registered-intermediaries/pension-funds"
+   },
+   {
+    "claim": "The Custodian keeps the securities or assets in safe custody.",
+    "basis": "PFRDA, Custodian: https://www.pfrda.org.in/intermediaries/registered-intermediaries/custodian"
+   },
+   {
+    "claim": "The Point of Presence is the primary point of interaction and receives contributions and instructions from subscribers.",
+    "basis": "PFRDA, Point of Presence: https://www.pfrda.org.in/intermediaries/registered-intermediaries/point-of-presence"
+   }
+  ]
+ },
+ {
+  "id": "n18-16",
+  "point": "18.10",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following countries:\n\n1. Germany\n\n2. Japan\n\n3. United Kingdom\n\n4. United States of America\n\nHow many of the above countries have a social security agreement in force with India?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Under such an agreement, an employee sent from one country to work in the other does not pay social security contributions in both. The employer is saved from paying twice as well.\n\n- **Country 1: in force.** It was among the first partners of India. The agreement dates from 2009.\n- **Country 2: in force.** The agreement dates from 2016.\n- **Country 3: in force.** It is the newest partner. The agreement came into force on 15 July 2026.\n- **Country 4: not in force.** It is not among the 21 partners on the list of the Employees' Provident Fund Organisation (EPFO), as updated on 20 December 2026.\n\n**What changed after the book:** the agreement with the United Kingdom started together with the trade agreement between the two countries.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following countries:",
+   "ask": "How many of the above countries have a social security agreement in force with India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Germany",
+     "truth": true,
+     "why": "It was among the first partners of India. The agreement dates from 2009."
+    },
+    {
+     "label": "2",
+     "text": "Japan",
+     "truth": true,
+     "why": "The agreement dates from 2016."
+    },
+    {
+     "label": "3",
+     "text": "United Kingdom",
+     "truth": true,
+     "why": "It is the newest partner. The agreement came into force on 15 July 2026."
+    },
+    {
+     "label": "4",
+     "text": "United States of America",
+     "truth": false,
+     "why": "It is not among the 21 partners on the list of the Employees' Provident Fund Organisation (EPFO), as updated on 20 December 2026."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The list of 21 partners has Germany (2009), Japan (2016) and the United Kingdom (2026), and does not have the United States; the agreements save employers from double contributions.",
+    "basis": "EPFO, International Workers (updated 20 December 2026): https://www.epfo.gov.in/international-workers/"
+   },
+   {
+    "claim": "The agreement with the United Kingdom applies from 15 July 2026.",
+    "basis": "Government of the United Kingdom, UK and India: new social security agreement: https://www.gov.uk/government/publications/social-security-agreement-between-the-uk-and-india/uk-and-india-new-social-security-agreement"
+   },
+   {
+    "claim": "It came into effect on 15 July 2026 along with the Comprehensive Economic and Trade Agreement.",
+    "basis": "Business Today, 16 July 2026: https://www.businesstoday.in/personal-finance/story/epfo-issues-procedure-for-exemption-under-india-uk-social-security-agreement-543474-2026-07-16"
+   }
+  ]
+ },
+ {
+  "id": "n18-17",
+  "point": "18.10",
+  "asOf": "2026-12-21",
+  "stem": "With reference to social security for Indians who work abroad, consider the following statements:\n\n1. A certificate of coverage shows that an employee posted abroad is still covered by the social security system of India.\n\n2. A social security agreement can allow the years of work in the two countries to be added together to decide whether a worker can get a pension.\n\n3. The Pravasi Bharatiya Bima Yojana is a compulsory insurance for workers who need emigration clearance to work in certain countries.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two different groups are protected here. Agreements between governments help employees who are **posted** abroad, and insurance protects workers who go to **certain** countries for a job.\n\n- **Statement 1: correct.** With it, the employee does not have to contribute in a country that has an agreement with India. In India, the Employees' Provident Fund Organisation (EPFO) issues it.\n- **Statement 2: correct.** This is called **totalisation**.\n- **Statement 3: correct.** It pays ₹10 lakh for death or permanent disability due to an accident. The premium is ₹275 for two years or ₹375 for three years.\n\n**What changed after the book:** the agreement with the United Kingdom came into force on 15 July 2026. An Indian employee sent there for up to 60 months stays under the social security law of India.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to social security for Indians who work abroad, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A certificate of coverage shows that an employee posted abroad is still covered by the social security system of India.",
+     "truth": true,
+     "why": "With it, the employee does not have to contribute in a country that has an agreement with India. In India, the Employees' Provident Fund Organisation (EPFO) issues it."
+    },
+    {
+     "label": "2",
+     "text": "A social security agreement can allow the years of work in the two countries to be added together to decide whether a worker can get a pension.",
+     "truth": true,
+     "why": "This is called **totalisation**."
+    },
+    {
+     "label": "3",
+     "text": "The Pravasi Bharatiya Bima Yojana is a compulsory insurance for workers who need emigration clearance to work in certain countries.",
+     "truth": true,
+     "why": "It pays ₹10 lakh for death or permanent disability due to an accident. The premium is ₹275 for two years or ₹375 for three years."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Under the agreements, employees of the home country do not contribute in the other country and get the benefit of totalisation for deciding eligibility for pension; the EPFO is authorised to issue the certificate of coverage.",
+    "basis": "EPFO, International Workers (updated 20 December 2026): https://www.epfo.gov.in/international-workers/"
+   },
+   {
+    "claim": "The Pravasi Bharatiya Bima Yojana is mandatory for all workers of the emigration check required (ECR) category who go to ECR countries; the cover is ₹10 lakh for accidental death or permanent disability, at ₹275 for two years or ₹375 for three years.",
+    "basis": "Ministry of External Affairs, Overview of the work of Overseas Employment, 21 April 2026: https://www.mea.gov.in/images/pdf/01-Overview-of-work-of-Overseas-Employment-21-04-2026.pdf"
+   },
+   {
+    "claim": "Employees sent from India to the United Kingdom on or after 15 July 2026 remain under Indian social security legislation if the work is not expected to exceed 60 months.",
+    "basis": "Government of the United Kingdom, UK and India: new social security agreement: https://www.gov.uk/government/publications/social-security-agreement-between-the-uk-and-india/uk-and-india-new-social-security-agreement"
+   }
+  ]
+ }
+]

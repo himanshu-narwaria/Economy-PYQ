@@ -1,0 +1,1231 @@
+[
+ {
+  "id": "n17-1",
+  "point": "17.2",
+  "stem": "Consider the following pairs:\n\n|  | Law | What it did |\n| --- | --- | --- |\n| 1. | Insurance Act, 1938 | Brought the earlier insurance laws together in one law |\n| 2. | Life Insurance Corporation Act, 1956 | Set up one corporation to take over the business of life insurers |\n| 3. | General Insurance Business (Nationalisation) Act, 1972 | Merged the general insurers into one single company |\n| 4. | Insurance Regulatory and Development Authority Act, 1999 | Ended the sole right of public sector insurers to do insurance business |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Insurance in India went through three stages: private insurers under a common law, then a public monopoly, then an open market with a regulator.\n\n- **Pair 1: correct.** It joined and amended the earlier laws, and gave the State wide control over the work of insurers.\n- **Pair 2: correct.** The business of 245 Indian and foreign insurers and provident societies went to the Life Insurance Corporation of India (LIC).\n- **Pair 3: not correct.** It grouped 107 insurers into **four** companies. The General Insurance Corporation of India (GIC) was set up above them.\n- **Pair 4: correct.** LIC and the GIC group lost their sole right when it came into force. It also gave the insurance regulator its legal basis.\n\nThe monopoly therefore came in two steps: life insurance in 1956, and general insurance from 1973.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Insurance Act, 1938 – Brought the earlier insurance laws together in one law",
+     "truth": true,
+     "why": "It joined and amended the earlier laws, and gave the State wide control over the work of insurers."
+    },
+    {
+     "label": "2",
+     "text": "Life Insurance Corporation Act, 1956 – Set up one corporation to take over the business of life insurers",
+     "truth": true,
+     "why": "The business of 245 Indian and foreign insurers and provident societies went to the Life Insurance Corporation of India (LIC)."
+    },
+    {
+     "label": "3",
+     "text": "General Insurance Business (Nationalisation) Act, 1972 – Merged the general insurers into one single company",
+     "truth": false,
+     "why": "It grouped 107 insurers into **four** companies. The General Insurance Corporation of India (GIC) was set up above them."
+    },
+    {
+     "label": "4",
+     "text": "Insurance Regulatory and Development Authority Act, 1999 – Ended the sole right of public sector insurers to do insurance business",
+     "truth": true,
+     "why": "LIC and the GIC group lost their sole right when it came into force. It also gave the insurance regulator its legal basis."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Law",
+    "What it did"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The Insurance Act, 1938 consolidated and amended the earlier legislation, with comprehensive provisions for effective control over the activities of insurers.",
+    "basis": "IRDAI, Evolution of Insurance: https://irdai.gov.in/evolution-of-insurance"
+   },
+   {
+    "claim": "LIC absorbed 154 Indian and 16 non-Indian insurers and 75 provident societies, 245 in all.",
+    "basis": "IRDAI, Evolution of Insurance: https://irdai.gov.in/evolution-of-insurance"
+   },
+   {
+    "claim": "Under the General Insurance Business (Nationalisation) Act, 1972, general insurance was nationalised from 1 January 1973; 107 insurers were grouped into four companies.",
+    "basis": "IRDAI, Evolution of Insurance: https://irdai.gov.in/evolution-of-insurance"
+   },
+   {
+    "claim": "The exclusive privilege of LIC ceased from the commencement of the Insurance Regulatory and Development Authority Act, 1999 (section 30A).",
+    "basis": "LIC, LIC Act, 1956 (text as on 23 June 2026): https://licindia.in/web/guest/lic-act"
+   },
+   {
+    "claim": "The four companies were fully owned subsidiaries of GIC; the 1999 Act also ended the exclusive privilege of GIC and its subsidiaries.",
+    "basis": "GIC Re, About Us: https://www.gicre.in/en/about-us"
+   }
+  ]
+ },
+ {
+  "id": "n17-2",
+  "point": "17.3",
+  "stem": "Consider the following pairs:\n\n|  | Life insurance policy | When it ordinarily pays |\n| --- | --- | --- |\n| 1. | Whole life policy | After the death of the insured person |\n| 2. | Endowment policy | At a fixed age, or on death if that comes earlier |\n| 3. | Joint life policy | After all the insured persons have died |\n| 4. | Annuity policy | As a lump sum on the death of the insured person |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Life policies cover two opposite risks: dying too early, and living too long to be able to earn.\n\n- **Pair 1: correct.** The person never gets the money. It goes to the heirs or beneficiaries.\n- **Pair 2: correct.** It ends after a limited number of years, and pays even if the person is still alive.\n- **Pair 3: not correct.** As a rule, it pays on the **first** death, to the person or persons who survive. A husband and wife, or two business partners, often take it.\n- **Pair 4: not correct.** It pays a **regular income**, monthly or yearly for example, after the person reaches a certain age.\n\nSo only two pairs are correctly matched. An annuity covers the second risk. The National Pension System, for example, usually makes people buy one with a part of their savings.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Whole life policy – After the death of the insured person",
+     "truth": true,
+     "why": "The person never gets the money. It goes to the heirs or beneficiaries."
+    },
+    {
+     "label": "2",
+     "text": "Endowment policy – At a fixed age, or on death if that comes earlier",
+     "truth": true,
+     "why": "It ends after a limited number of years, and pays even if the person is still alive."
+    },
+    {
+     "label": "3",
+     "text": "Joint life policy – After all the insured persons have died",
+     "truth": false,
+     "why": "As a rule, it pays on the **first** death, to the person or persons who survive. A husband and wife, or two business partners, often take it."
+    },
+    {
+     "label": "4",
+     "text": "Annuity policy – As a lump sum on the death of the insured person",
+     "truth": false,
+     "why": "It pays a **regular income**, monthly or yearly for example, after the person reaches a certain age."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Life insurance policy",
+    "When it ordinarily pays"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Whole life: payable only after the death of the assured, to the beneficiaries or heirs. Endowment: payable when the insured attains a particular age or on death, whichever is earlier.",
+    "basis": "NCERT, Business Studies, Class XI, Chapter 4 (Business Services), reprint 2026-27: https://ncert.nic.in/textbook/pdf/kebs104.pdf"
+   },
+   {
+    "claim": "Joint life: payable on the death of any one person to the other survivor or survivors. Annuity: payable after a certain age in monthly, quarterly, half yearly or annual instalments.",
+    "basis": "NCERT, Business Studies, Class XI, Chapter 4 (Business Services), reprint 2026-27: https://ncert.nic.in/textbook/pdf/kebs104.pdf"
+   },
+   {
+    "claim": "The risks covered are death and living too long, when a person may become too old to earn.",
+    "basis": "NCERT, Business Studies, Class XI, Chapter 4 (Business Services), reprint 2026-27: https://ncert.nic.in/textbook/pdf/kebs104.pdf"
+   },
+   {
+    "claim": "At normal exit from NPS a part of the corpus has to be used to buy an annuity.",
+    "basis": "PFRDA, NPS All Citizen Model: https://www.pfrda.org.in/schemes/national-pension-system/nps-for-all-citizen-models"
+   }
+  ]
+ },
+ {
+  "id": "n17-3",
+  "point": "17.4",
+  "asOf": "2026-12-21",
+  "stem": "With reference to Postal Life Insurance (PLI), consider the following statements:\n\n1. It began in the nineteenth century as a welfare scheme for postal employees.\n\n2. It is now open also to professionals such as doctors, and to employees of companies listed on the stock exchanges.\n\n3. It was merged into the Life Insurance Corporation of India (LIC) in 1956.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "LIC is not the only public provider of life insurance in India. The Department of Posts runs its own, older scheme.\n\n- **Statement 1: correct.** It was started on 1 February 1884. The Department of Posts calls it the oldest life insurer in the country.\n- **Statement 2: correct.** Cover was widened in steps. Government, bank and defence staff, and all graduates and diploma holders, can take it as well.\n- **Statement 3: not correct.** The LIC Act does not apply to the life insurance scheme of the post office, which the Central Government runs. India Post still offers it.\n\nFor people in villages, the Department also runs **Rural Postal Life Insurance**, started in 1995 in line with the recommendations of the Malhotra Committee.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Postal Life Insurance (PLI), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It began in the nineteenth century as a welfare scheme for postal employees.",
+     "truth": true,
+     "why": "It was started on 1 February 1884. The Department of Posts calls it the oldest life insurer in the country."
+    },
+    {
+     "label": "2",
+     "text": "It is now open also to professionals such as doctors, and to employees of companies listed on the stock exchanges.",
+     "truth": true,
+     "why": "Cover was widened in steps. Government, bank and defence staff, and all graduates and diploma holders, can take it as well."
+    },
+    {
+     "label": "3",
+     "text": "It was merged into the Life Insurance Corporation of India (LIC) in 1956.",
+     "truth": false,
+     "why": "The LIC Act does not apply to the life insurance scheme of the post office, which the Central Government runs. India Post still offers it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "PLI was introduced on 1 February 1884 as a welfare scheme for postal employees; it is the oldest life insurer in the country; it now covers government and public sector employees, professionals, employees of companies listed on NSE or BSE, and all graduate or diploma holders.",
+    "basis": "India Post, Postal Life Insurance: https://www.indiapost.gov.in/insurance-services/pli"
+   },
+   {
+    "claim": "Section 44(d): the LIC Act does not apply to the scheme run by the Central Government known as the Post Office Life Insurance Fund.",
+    "basis": "LIC, LIC Act, 1956 (text as on 23 June 2026): https://licindia.in/web/guest/lic-act"
+   },
+   {
+    "claim": "Rural PLI was introduced on 24 March 1995 in line with the recommendations of the Malhotra Committee.",
+    "basis": "India Post, Rural Postal Life Insurance: https://www.indiapost.gov.in/insurance-services/rpli"
+   }
+  ]
+ },
+ {
+  "id": "n17-4",
+  "point": "17.5",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Life Insurance Corporation of India (LIC), consider the following statements:\n\n1. The Central Government guarantees the sums assured by its policies.\n\n2. After its listing on the stock market, the Central Government is free to bring its holding below 51 per cent.\n\n3. The law still gives it the sole right to do life insurance business in India.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "LIC is a corporation set up by its own Act of Parliament. Its sole right has gone, but its special guarantee has stayed.\n\n- **Statement 1: correct.** Section 37 of the LIC Act, 1956 says so. The guarantee also covers the bonuses that LIC has declared.\n- **Statement 2: not correct.** The Act says that the Central Government must hold at least 51 per cent of the equity shares **at all times**.\n- **Statement 3: not correct.** This right ended in 2000, when the Insurance Regulatory and Development Authority Act, 1999 came into force.\n\n**What changed after the book:** in August 2026 the Government sold another 6.5 per cent of LIC. The share held by the public rose from 3.5 per cent to 10 per cent.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Life Insurance Corporation of India (LIC), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Central Government guarantees the sums assured by its policies.",
+     "truth": true,
+     "why": "Section 37 of the LIC Act, 1956 says so. The guarantee also covers the bonuses that LIC has declared."
+    },
+    {
+     "label": "2",
+     "text": "After its listing on the stock market, the Central Government is free to bring its holding below 51 per cent.",
+     "truth": false,
+     "why": "The Act says that the Central Government must hold at least 51 per cent of the equity shares **at all times**."
+    },
+    {
+     "label": "3",
+     "text": "The law still gives it the sole right to do life insurance business in India.",
+     "truth": false,
+     "why": "This right ended in 2000, when the Insurance Regulatory and Development Authority Act, 1999 came into force."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 37: the sums assured by all policies issued by the Corporation, including any bonuses declared, are guaranteed as to payment in cash by the Central Government.",
+    "basis": "LIC, LIC Act, 1956 (text as on 23 June 2026): https://licindia.in/web/guest/lic-act"
+   },
+   {
+    "claim": "Section 5(4): the Central Government shall hold at all times not less than 51 per cent of the issued equity share capital.",
+    "basis": "LIC, LIC Act, 1956 (text as on 23 June 2026): https://licindia.in/web/guest/lic-act"
+   },
+   {
+    "claim": "Section 30A, in force from 19 April 2000: the exclusive privilege of carrying on life insurance business ceased from the commencement of the 1999 Act.",
+    "basis": "LIC, LIC Act, 1956 (text as on 23 June 2026): https://licindia.in/web/guest/lic-act"
+   },
+   {
+    "claim": "The 6.5 per cent offer for sale of August 2026 raised the public shareholding from 3.5 to 10 per cent.",
+    "basis": "Angel One, LIC OFS raises record ₹31,552 crore, August 2026: https://www.angelone.in/news/stocks/lic-ofs-raises-record-31-552-crore-as-government-achieves-10-public-shareholding-ahead-of-sebi-deadline"
+   }
+  ]
+ },
+ {
+  "id": "n17-5",
+  "point": "17.6",
+  "stem": "A trader insures the same goods against fire with two insurance companies. A fire destroys goods worth ₹3 lakh, which is less than the sum insured under either policy. How much can the trader recover?",
+  "options": {
+   "a": "₹3 lakh from each company, as a premium was paid to both",
+   "b": "The full sum insured under both the policies taken together",
+   "c": "Nothing, as the same goods cannot be insured twice",
+   "d": "₹3 lakh in all, which the two companies share"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Fire insurance follows the principle of **indemnity**: it puts the insured person back where he was just before the loss. He should not gain from a fire.\n\n- **(a)** and **(b)** would leave the trader richer than before the fire. A second premium does not change the size of the loss.\n- **(c)** is wrong because insuring the same goods twice is allowed. It is called double insurance.\n\nBy the principle of **contribution**, the two insurers share the loss in proportion to the sum that each has insured. If one of them pays the full loss, it can ask the other for its share.\n\nLife insurance is different. The loss of a life cannot be measured, so the policy pays a sum fixed in advance.",
+  "facts": [
+   {
+    "claim": "Indemnity: the insurer undertakes to put the insured, in the event of loss, in the same position that he occupied immediately before the event; it does not apply to life insurance.",
+    "basis": "NCERT, Business Studies, Class XI, Chapter 4 (Business Services), reprint 2026-27: https://ncert.nic.in/textbook/pdf/kebs104.pdf"
+   },
+   {
+    "claim": "Contribution: in double insurance the insurers share the loss in proportion to the amount assured by each; the insured cannot recover more than the full amount of his actual loss; an insurer that has paid can call upon the others to contribute.",
+    "basis": "NCERT, Business Studies, Class XI, Chapter 4 (Business Services), reprint 2026-27: https://ncert.nic.in/textbook/pdf/kebs104.pdf"
+   },
+   {
+    "claim": "In life insurance the loss of life cannot be compensated, and the sum payable is fixed at the time of entering into the contract.",
+    "basis": "NCERT, Business Studies, Class XI, Chapter 4 (Business Services), reprint 2026-27: https://ncert.nic.in/textbook/pdf/kebs104.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n17-6",
+  "point": "17.7",
+  "asOf": "2026-12-21",
+  "stem": "With reference to health insurance policies in India, consider the following statements:\n\n1. Individual health policies, including family floater policies, are exempt from the Goods and Services Tax (GST).\n\n2. A person who moves from one insurer to another has to begin the waiting period all over again.\n\n3. After 60 months of cover, an insurer cannot reject a claim for non-disclosure unless it proves fraud.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Health cover is now cheaper to buy. It can be moved between insurers, and it is harder for the insurer to refuse.\n\n- **Statement 1: correct.** The exemption began on 22 September 2025. The rate was 18 per cent before that.\n- **Statement 2: not correct.** This is the use of **portability**: the person keeps the credit for the waiting period already served, and also the no-claim bonus.\n- **Statement 3: correct.** This is called the moratorium period. The regulator cut it from 8 years to 60 months in 2024.\n\nSo two statements are correct. **What changed after the book:** the GST exemption. It also covers all individual life insurance policies.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to health insurance policies in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Individual health policies, including family floater policies, are exempt from the Goods and Services Tax (GST).",
+     "truth": true,
+     "why": "The exemption began on 22 September 2025. The rate was 18 per cent before that."
+    },
+    {
+     "label": "2",
+     "text": "A person who moves from one insurer to another has to begin the waiting period all over again.",
+     "truth": false,
+     "why": "This is the use of **portability**: the person keeps the credit for the waiting period already served, and also the no-claim bonus."
+    },
+    {
+     "label": "3",
+     "text": "After 60 months of cover, an insurer cannot reject a claim for non-disclosure unless it proves fraud.",
+     "truth": true,
+     "why": "This is called the moratorium period. The regulator cut it from 8 years to 60 months in 2024."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "GST exemption on all individual life insurance policies and health insurance policies (including family floater) with effect from 22 September 2025; the 18 per cent GST was removed.",
+    "basis": "PIB backgrounder, Insurance for All, 23 April 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026423855201.pdf"
+   },
+   {
+    "claim": "Policyholders can move between products or insurers while keeping waiting period credits and no-claim bonuses.",
+    "basis": "PIB backgrounder, Insurance for All, 23 April 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026423855201.pdf"
+   },
+   {
+    "claim": "Moratorium period reduced from 8 years to 60 months in 2024; after it insurers cannot deny claims for non-disclosure or misrepresentation except on established fraud.",
+    "basis": "PIB backgrounder, Insurance for All, 23 April 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026423855201.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n17-7",
+  "point": "17.8",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the cover for persons aged 70 years or more under the Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY), consider the following statements:\n\n1. Such a person must belong to a low-income family to be eligible.\n\n2. If the family is already covered under the scheme, such a person gets a further cover that younger members of the family cannot use.\n\n3. A person who is under the Central Government Health Scheme can choose to move to AB PM-JAY.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The scheme began as cover for the poorest families, about 40 per cent of the population. In September 2024 the Union Cabinet opened it to everyone aged 70 or more, on the basis of **age alone**.\n\n- **Statement 1: not correct.** Everyone aged 70 or more is eligible, whatever the income or the social position of the family.\n- **Statement 2: correct.** This is a **top-up** of up to ₹5 lakh a year, and it is not shared with members below 70.\n- **Statement 3: correct.** Such a person has to pick one: stay in the present public scheme or take AB PM-JAY.\n\nA senior citizen whose family is not covered under the scheme gets up to ₹5 lakh a year on a family basis. Having a private health policy does not shut a person out.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the cover for persons aged 70 years or more under the Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Such a person must belong to a low-income family to be eligible.",
+     "truth": false,
+     "why": "Everyone aged 70 or more is eligible, whatever the income or the social position of the family."
+    },
+    {
+     "label": "2",
+     "text": "If the family is already covered under the scheme, such a person gets a further cover that younger members of the family cannot use.",
+     "truth": true,
+     "why": "This is a **top-up** of up to ₹5 lakh a year, and it is not shared with members below 70."
+    },
+    {
+     "label": "3",
+     "text": "A person who is under the Central Government Health Scheme can choose to move to AB PM-JAY.",
+     "truth": true,
+     "why": "Such a person has to pick one: stay in the present public scheme or take AB PM-JAY."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "All senior citizens aged 70 and above are eligible irrespective of their socio-economic status; those in families already covered get an additional top-up cover of up to ₹5 lakh per year for themselves, not shared with members below 70; all others get up to ₹5 lakh per year on a family basis.",
+    "basis": "PIB, Cabinet approves health coverage to all senior citizens of the age 70 years and above, September 2024: https://pib.gov.in/PressReleasePage.aspx?PRID=2053883"
+   },
+   {
+    "claim": "Beneficiaries of CGHS, ECHS and Ayushman CAPF may choose their existing scheme or AB PM-JAY; those with private health policies or under the Employees' State Insurance scheme are eligible.",
+    "basis": "PIB, Cabinet approves health coverage to all senior citizens of the age 70 years and above, September 2024: https://pib.gov.in/PressReleasePage.aspx?PRID=2053883"
+   },
+   {
+    "claim": "The scheme initially covered 10.74 crore families identified under the Socio-Economic and Caste Census, 2011, the bottom 40 per cent of the population.",
+    "basis": "PIB, Update on AB PM-JAY, 28 July 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2290627"
+   }
+  ]
+ },
+ {
+  "id": "n17-8",
+  "point": "17.8",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the health cover under the Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY), consider the following statements:\n\n1. It is meant for secondary and tertiary care.\n\n2. Diseases that a person had before joining are covered only after a waiting period.\n\n3. Each member of a covered family gets a separate cover of ₹5 lakh a year.\n\n4. A person from one State can use it in an empanelled hospital in another State.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 4 only",
+   "c": "2 and 3 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "AB PM-JAY pays for costly hospital treatment. Its rules try to make sure that nobody is left out for being ill, old or away from home.\n\n- **Statement 1: correct.** It pays for treatment for which a patient is admitted to a hospital, public or private.\n- **Statement 2: not correct.** Such diseases are covered **from day one**.\n- **Statement 3: not correct.** The ₹5 lakh a year is for the **whole family**, which shares it. Members aged 70 or more get a top-up of their own.\n- **Statement 4: correct.** This is called national portability.\n\nThe scheme sets no limit on the size of the family or on the age of its members. It now runs in all 36 States and Union Territories.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the health cover under the Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is meant for secondary and tertiary care.",
+     "truth": true,
+     "why": "It pays for treatment for which a patient is admitted to a hospital, public or private."
+    },
+    {
+     "label": "2",
+     "text": "Diseases that a person had before joining are covered only after a waiting period.",
+     "truth": false,
+     "why": "Such diseases are covered **from day one**."
+    },
+    {
+     "label": "3",
+     "text": "Each member of a covered family gets a separate cover of ₹5 lakh a year.",
+     "truth": false,
+     "why": "The ₹5 lakh a year is for the **whole family**, which shares it. Members aged 70 or more get a top-up of their own."
+    },
+    {
+     "label": "4",
+     "text": "A person from one State can use it in an empanelled hospital in another State.",
+     "truth": true,
+     "why": "This is called national portability."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The scheme gives cover of ₹5 lakh per family per year for secondary and tertiary care; it covers all pre-existing diseases from day one, places no restriction on age, gender or family size, and is portable across empanelled hospitals in the country.",
+    "basis": "PIB backgrounder, Insurance for All, 23 April 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026423855201.pdf"
+   },
+   {
+    "claim": "The cover is for secondary and tertiary care hospitalisation.",
+    "basis": "PIB, Ministry of Health, 17 March 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241085"
+   },
+   {
+    "claim": "Members aged 70 and above of covered families get a separate top-up cover.",
+    "basis": "PIB, Cabinet approves health coverage to all senior citizens of the age 70 years and above, September 2024: https://pib.gov.in/PressReleasePage.aspx?PRID=2053883"
+   },
+   {
+    "claim": "The scheme is implemented across all 36 States and Union Territories, with nationwide portability.",
+    "basis": "PIB, Update on AB PM-JAY, 28 July 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2290627"
+   }
+  ]
+ },
+ {
+  "id": "n17-9",
+  "point": "17.9",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Pradhan Mantri Fasal Bima Yojana (PMFBY), consider the following statements:\n\n1. Tenant farmers and sharecroppers can take cover under it.\n\n2. In the north-eastern and Himalayan States, the Centre bears a larger part of the premium subsidy than the State.\n\n3. A State can add cover for crop loss caused by wild animals, at its own cost.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Under PMFBY the farmer pays a small, capped share of the premium. The Centre and the State pay the rest as subsidy.\n\n- **Statement 1: correct.** They need papers such as a tenure agreement or a sowing certificate, as the State requires.\n- **Statement 2: correct.** There the Centre and the State share it in the ratio 90:10. In other States the ratio is 50:50.\n- **Statement 3: correct.** It is an **add-on** cover, not a part of the basic cover. The loss is assessed on the individual farm.\n\n**What changed after the book:** the wild animal cover was announced in November 2025 and applies from the Kharif season of 2026. Flooding of paddy fields was also brought back as a local calamity.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Pradhan Mantri Fasal Bima Yojana (PMFBY), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Tenant farmers and sharecroppers can take cover under it.",
+     "truth": true,
+     "why": "They need papers such as a tenure agreement or a sowing certificate, as the State requires."
+    },
+    {
+     "label": "2",
+     "text": "In the north-eastern and Himalayan States, the Centre bears a larger part of the premium subsidy than the State.",
+     "truth": true,
+     "why": "There the Centre and the State share it in the ratio 90:10. In other States the ratio is 50:50."
+    },
+    {
+     "label": "3",
+     "text": "A State can add cover for crop loss caused by wild animals, at its own cost.",
+     "truth": true,
+     "why": "It is an **add-on** cover, not a part of the basic cover. The loss is assessed on the individual farm."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Tenant farmers and sharecroppers are covered, with land documents, tenure agreements or sowing certificates as per State requirements.",
+    "basis": "PIB backgrounder, Pradhan Mantri Fasal Bima Yojana, 29 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9735_20260829_18493301.pdf"
+   },
+   {
+    "claim": "The Central and State Governments share the remaining premium 50:50, and 90:10 in the north-eastern and Himalayan States and Union Territories.",
+    "basis": "PIB backgrounder, Pradhan Mantri Fasal Bima Yojana, 29 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9735_20260829_18493301.pdf"
+   },
+   {
+    "claim": "States may notify losses by wild animals, on individual assessment, as an add-on cover at the cost of the State Government.",
+    "basis": "PIB, Ministry of Agriculture, 3 February 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2222799"
+   },
+   {
+    "claim": "Wild animal attack was recognised as the fifth add-on cover and paddy inundation was reintroduced under localised calamity, to be implemented from Kharif 2026.",
+    "basis": "PIB, Ministry of Agriculture, 18 November 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2191224"
+   }
+  ]
+ },
+ {
+  "id": "n17-10",
+  "point": "17.9",
+  "asOf": "2026-12-21",
+  "stem": "Under the Restructured Weather Based Crop Insurance Scheme (RWBCIS), what mainly decides whether the insured farmers of an area get a payment?",
+  "options": {
+   "a": "The average yield of the crop measured in that area",
+   "b": "The crop loss on each farm, as assessed through a field visit",
+   "c": "The fall in the market price of the crop after the harvest",
+   "d": "The weather recorded at the notified weather stations"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "RWBCIS is an **index-based** scheme. It uses the weather, such as rain, heat or wind, as a stand-in for the damage to the crop.\n\n- **(a)** is the basis used by the Pradhan Mantri Fasal Bima Yojana (PMFBY) for losses spread over an area. RWBCIS does not measure the yield.\n- **(b)** is not the main basis, because the scheme works on an area approach. A State can only add farm-level cover for local events such as hailstorms and cloudbursts.\n- **(c)** is a price risk. Neither of the two crop insurance schemes is meant for it.\n\nPayment starts when the recorded weather goes beyond a fixed limit, for example too little or too much rain.",
+  "facts": [
+   {
+    "claim": "RWBCIS is a weather index-based scheme where claims are determined using weather parameters as a proxy for crop damage rather than actual assessed yield losses.",
+    "basis": "PIB backgrounder, Pradhan Mantri Fasal Bima Yojana, 29 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9735_20260829_18493301.pdf"
+   },
+   {
+    "claim": "It operates on an area approach in Reference Unit Areas; payouts are triggered when weather variables measured at notified stations deviate from the thresholds. States can also offer add-on farm-level coverage for severe localised perils such as hailstorms and cloudbursts.",
+    "basis": "PIB backgrounder, Pradhan Mantri Fasal Bima Yojana, 29 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9735_20260829_18493301.pdf"
+   },
+   {
+    "claim": "PMFBY covers yield losses on a notified area basis; crop cutting experiments give the actual yield of the insurance unit, on which claims are calculated. It covers natural risks, not man-made or preventable ones.",
+    "basis": "PIB backgrounder, Pradhan Mantri Fasal Bima Yojana, 29 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9735_20260829_18493301.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n17-11",
+  "point": "17.10",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nUnder insurance law, insurers in India can be required to pass on a minimum share of the risk on a policy to Indian reinsurers.\n\n**Statement II:**  \nThe General Insurance Corporation of India (GIC Re) is the only company that does reinsurance business in India.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Reinsurance is insurance for insurers: a company passes on a part of its risk to another insurer, and pays a premium for this.\n\n- **Statement I: correct.** The regulator fixes this share with the approval of the Central Government. It is called the **obligatory cession**.\n- **Statement II: not correct.** Foreign reinsurers such as Munich Re and Swiss Re, and Lloyd's of London, also work here through **branches**.\n\n**What changed after the book:** under the amendment law of 2025, a foreign reinsurer needs own funds of only ₹1,000 crore to open a branch, instead of ₹5,000 crore.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under insurance law, insurers in India can be required to pass on a minimum share of the risk on a policy to Indian reinsurers.",
+     "truth": true,
+     "why": "The regulator fixes this share with the approval of the Central Government. It is called the **obligatory cession**."
+    },
+    {
+     "label": "2",
+     "text": "The General Insurance Corporation of India (GIC Re) is the only company that does reinsurance business in India.",
+     "truth": false,
+     "why": "Foreign reinsurers such as Munich Re and Swiss Re, and Lloyd's of London, also work here through **branches**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Re-insurance means the insurance of part of one insurer's risk by another insurer who accepts the risk for a mutually acceptable premium.",
+    "basis": "Insurance Laws (Amendment) Act, 2015 (copy of the Insurance Brokers Association of India): https://ibai-enirmaan.s3.ap-south-1.amazonaws.com/media/news_letter/insurance-amendment-act-2015_19012024-175333.pdf"
+   },
+   {
+    "claim": "Section 101A: every insurer shall reinsure with Indian re-insurers such percentage of the sum assured on each policy as the Authority may specify with the previous approval of the Central Government.",
+    "basis": "Insurance Act, 1938, section 101A (copy of the Insurance Brokers Association of India): https://ibai-enirmaan.s3.ap-south-1.amazonaws.com/media/news_letter/insurance-act-1938_19012024-175358.pdf"
+   },
+   {
+    "claim": "The 2025 Act added the words “a minimum of” to section 101A and cut the net owned fund for foreign reinsurance branches from ₹5,000 crore to ₹1,000 crore.",
+    "basis": "Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025, Gazette text: https://prsindia.org/files/bills_acts/bills_parliament/2025/Sabka_Bima_Sabki_Raksha_(Amendment_of_Insurance_Laws)_Act_2025.pdf"
+   },
+   {
+    "claim": "The regulator notifies the obligatory cessions for each financial year.",
+    "basis": "IRDAI, Re-insurance department: https://irdai.gov.in/about-re-insurance"
+   },
+   {
+    "claim": "Foreign reinsurance branches in India include those of Munich Re, Swiss Re, Hannover Re and Lloyd's.",
+    "basis": "IRDAI, List of Foreign Reinsurance Branches: https://irdai.gov.in/frbs"
+   }
+  ]
+ },
+ {
+  "id": "n17-12",
+  "point": "17.11",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the powers of the Insurance Regulatory and Development Authority of India (IRDAI) under the amendment law of 2025, consider the following statements:\n\n1. It can order an insurer that has made a wrongful gain by breaking the law to give up that gain.\n\n2. The penalties that it collects are credited to the Consolidated Fund of India.\n\n3. It has to publish its draft regulations for public comment, except in urgent or purely internal matters.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025 gave the regulator stronger powers, along with a duty to consult.\n\n- **Statement 1: correct.** This is called **disgorgement**. The order can also be given to insurance intermediaries.\n- **Statement 2: not correct.** They go to a new **Policyholders' Education and Protection Fund**, which IRDAI itself runs.\n- **Statement 3: correct.** It also has to publish a reply to the comments that it receives.\n\n**What changed after the book:** all of this. Most of the Act came into force on 5 February 2026. The highest penalty for not obeying IRDAI also rose from ₹1 crore to ₹10 crore.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the powers of the Insurance Regulatory and Development Authority of India (IRDAI) under the amendment law of 2025, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It can order an insurer that has made a wrongful gain by breaking the law to give up that gain.",
+     "truth": true,
+     "why": "This is called **disgorgement**. The order can also be given to insurance intermediaries."
+    },
+    {
+     "label": "2",
+     "text": "The penalties that it collects are credited to the Consolidated Fund of India.",
+     "truth": false,
+     "why": "They go to a new **Policyholders' Education and Protection Fund**, which IRDAI itself runs."
+    },
+    {
+     "label": "3",
+     "text": "It has to publish its draft regulations for public comment, except in urgent or purely internal matters.",
+     "truth": true,
+     "why": "It also has to publish a reply to the comments that it receives."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 34 as substituted: directions to insurers and intermediaries may include disgorgement of wrongful gain made by a contravention.",
+    "basis": "Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025, Gazette text: https://prsindia.org/files/bills_acts/bills_parliament/2025/Sabka_Bima_Sabki_Raksha_(Amendment_of_Insurance_Laws)_Act_2025.pdf"
+   },
+   {
+    "claim": "New section 16A of the 1999 Act: sums realised by way of penalties are credited to the Policyholders' Education and Protection Fund, administered by the Authority.",
+    "basis": "Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025, Gazette text: https://prsindia.org/files/bills_acts/bills_parliament/2025/Sabka_Bima_Sabki_Raksha_(Amendment_of_Insurance_Laws)_Act_2025.pdf"
+   },
+   {
+    "claim": "Section 26 as amended: the Authority shall publish draft regulations and a general statement of its response to public comments, except in urgent or internal matters.",
+    "basis": "Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025, Gazette text: https://prsindia.org/files/bills_acts/bills_parliament/2025/Sabka_Bima_Sabki_Raksha_(Amendment_of_Insurance_Laws)_Act_2025.pdf"
+   },
+   {
+    "claim": "The Act commenced on 5 February 2026, with the amendments to section 32A kept in abeyance.",
+    "basis": "Khaitan & Co, Insurance law updates, 4 February 2026: https://www.khaitanco.com/sites/default/files/2026-02/ERGO%20-%20Insurance%20law%20updates%20-%204%20February%202026.pdf"
+   },
+   {
+    "claim": "The maximum penalty was raised from ₹1 crore to ₹10 crore.",
+    "basis": "PIB backgrounder, Insurance for All, 23 April 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026423855201.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n17-13",
+  "point": "17.11",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Insurance Ombudsman in India, consider the following statements:\n\n1. A policyholder can approach the Ombudsman without first complaining to the insurance company.\n\n2. An award given by the Ombudsman is binding on the insurance company.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Insurance Ombudsman is a quick and free way to settle disputes between a policyholder and an insurance company.\n\n- **Statement 1: not correct.** The company must get the first chance. The Ombudsman steps in if the company rejects the complaint, gives a poor answer, or does not reply for 30 days.\n- **Statement 2: correct.** The award has to be given within three months, and the company has to carry it out within 30 days.\n\nThe Ombudsman first tries to bring both sides to an agreement, and gives an award only if that fails. The service covers personal policies, such as life or health cover, and also group policies and the policies of very small businesses.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Insurance Ombudsman in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A policyholder can approach the Ombudsman without first complaining to the insurance company.",
+     "truth": false,
+     "why": "The company must get the first chance. The Ombudsman steps in if the company rejects the complaint, gives a poor answer, or does not reply for 30 days."
+    },
+    {
+     "label": "2",
+     "text": "An award given by the Ombudsman is binding on the insurance company.",
+     "truth": true,
+     "why": "The award has to be given within three months, and the company has to carry it out within 30 days."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A complaint can be made after the insurer has rejected it, not resolved it to the person's satisfaction, or not responded for 30 days; the Ombudsman acts as mediator and, if that fails, passes an award within 3 months which is binding on the insurer, to be complied with within 30 days.",
+    "basis": "IRDAI policyholder site, Ombudsman: https://policyholder.gov.in/ombudsman"
+   },
+   {
+    "claim": "The award is binding on insurance companies and intermediaries; the procedure is quick and free of cost.",
+    "basis": "Council for Insurance Ombudsmen, About Us: https://www.cioins.co.in/About"
+   },
+   {
+    "claim": "Rules 2 and 3: the Rules cover complaints on all personal lines of insurance, group insurance policies, and policies issued to sole proprietorships and micro enterprises.",
+    "basis": "Council for Insurance Ombudsmen, Insurance Ombudsman Rules, 2017, as amended: https://cioins.co.in/notification/INSURANCE%20OMBUDSMAN%20RULES,%202017%20AS%20AMENDED-FINAL%20COPY.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n17-14",
+  "point": "17.12",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nInsurance penetration can fall even in a year in which insurers collect more premium than the year before.\n\n**Statement II:**  \nInsurance penetration measures the premium as a share of the GDP of the country.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Insurance penetration is a **ratio**. It depends on two things: the premium collected and the size of the economy.\n\n- **Statement I: correct.** Suppose the premium rises from 4 to 4.2 while the Gross Domestic Product (GDP) rises from 100 to 110. Penetration falls from 4 to about 3.8 per cent.\n- **Statement II: correct.** So it rises only when the premium grows faster than GDP. This is exactly why Statement I can happen.\n\nInsurance **density** is different: it is the premium per person. In 2024-25 the penetration in India was 3.7 per cent and the density was 97 US dollars.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Insurance penetration can fall even in a year in which insurers collect more premium than the year before.",
+     "truth": true,
+     "why": "Suppose the premium rises from 4 to 4.2 while the Gross Domestic Product (GDP) rises from 100 to 110. Penetration falls from 4 to about 3.8 per cent."
+    },
+    {
+     "label": "2",
+     "text": "Insurance penetration measures the premium as a share of the GDP of the country.",
+     "truth": true,
+     "why": "So it rises only when the premium grows faster than GDP. This is exactly why Statement I can happen."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Insurance penetration is gross premiums as a percentage of GDP; insurance density is premium per head of population.",
+    "basis": "PIB backgrounder, Insurance for All, 23 April 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026423855201.pdf"
+   },
+   {
+    "claim": "In 2024-25 penetration stood at 3.7 per cent and density at USD 97.",
+    "basis": "PIB backgrounder, Insurance for All, 23 April 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026423855201.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n17-15",
+  "point": "17.13",
+  "asOf": "2026-12-21",
+  "stem": "With reference to foreign direct investment (FDI) in insurance in India, consider the following statements:\n\n1. Foreign investors are allowed to own the whole of the Life Insurance Corporation of India (LIC).\n\n2. A foreign company can sell life insurance to people in India through its branch, without setting up an Indian company.\n\n3. FDI of up to 100 per cent is allowed in an Indian private insurance company under the automatic route.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The limit applies to **Indian companies** that do insurance. LIC and foreign branches come under rules of their own.\n\n- **Statement 1: not correct.** LIC has its own limit, which is **20 per cent**.\n- **Statement 2: not correct.** The law allows a foreign company to do only **reinsurance** through a branch.\n- **Statement 3: correct.** Under this route the investment does not need the prior approval of the Government.\n\n**What changed after the book:** the limit was 74 per cent. Parliament raised it to 100 per cent in December 2025, and the foreign exchange rules were changed on 2 May 2026. At least one among the chairperson, the managing director and the chief executive must be a resident Indian citizen.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to foreign direct investment (FDI) in insurance in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Foreign investors are allowed to own the whole of the Life Insurance Corporation of India (LIC).",
+     "truth": false,
+     "why": "LIC has its own limit, which is **20 per cent**."
+    },
+    {
+     "label": "2",
+     "text": "A foreign company can sell life insurance to people in India through its branch, without setting up an Indian company.",
+     "truth": false,
+     "why": "The law allows a foreign company to do only **reinsurance** through a branch."
+    },
+    {
+     "label": "3",
+     "text": "FDI of up to 100 per cent is allowed in an Indian private insurance company under the automatic route.",
+     "truth": true,
+     "why": "Under this route the investment does not need the prior approval of the Government."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "100 per cent FDI is allowed in insurance companies and intermediaries under the automatic route; the cap is 20 per cent for LIC; the limit was 74 per cent earlier; the rules were notified on 2 May 2026.",
+    "basis": "PTI in ThePrint, Finance Ministry notifies 100 pc FDI in insurance sector, 2 May 2026: https://theprint.in/economy/finance-ministry-notifies-100-pc-fdi-in-insurance-sector-amends-fema-rules/2920380/"
+   },
+   {
+    "claim": "Under the automatic route, an investment does not require the prior approval of the Central Government.",
+    "basis": "RBI, Master Direction – Foreign Investment in India: https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=11200"
+   },
+   {
+    "claim": "No company incorporated outside India shall carry on any class of insurance business other than re-insurance; a foreign body may set up a branch exclusively for re-insurance.",
+    "basis": "Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025, Gazette text: https://prsindia.org/files/bills_acts/bills_parliament/2025/Sabka_Bima_Sabki_Raksha_(Amendment_of_Insurance_Laws)_Act_2025.pdf"
+   },
+   {
+    "claim": "It is sufficient if at least one among the chairperson of the board, the managing director and the CEO is a resident Indian citizen.",
+    "basis": "Legal 500, Historic reform in India's insurance sector – 100% FDI now permitted: https://www.legal500.com/intelligence/india/government-public-sector/historic-reform-in-india%E2%80%99s-insurance-sector-%E2%80%93100-fdi-now-permitted"
+   }
+  ]
+ },
+ {
+  "id": "n17-16",
+  "point": "17.14",
+  "asOf": "2026-12-21",
+  "stem": "A factory owner wants help from a licensed person who will act for her and not for an insurer, who can arrange a policy from any insurance company, and who is paid by the company that she finally chooses. Whom should she approach?",
+  "options": {
+   "a": "An individual agent",
+   "b": "A corporate agent",
+   "c": "A third party administrator",
+   "d": "An insurance broker"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The main test is **whom the person represents**. A broker represents the customer, while an agent represents the insurance company.\n\n- **(a)** and **(b)** sell the policies of the insurers that they represent. When a bank is the corporate agent of an insurer, this is called **bancassurance**.\n- **(c)** works for an insurer, mainly on health policies. For example, it arranges cashless treatment and settles claims.\n\n**What changed after the book:** the registration of brokers and corporate agents no longer runs for three years at a time. Under the rules of 2026 it stays in force if the annual fee is paid, until it is suspended, cancelled or given up.",
+  "facts": [
+   {
+    "claim": "Insurance brokers represent the customer, are licensed to give policies from any insurance company, and are paid a brokerage by the company whose policy is finally chosen.",
+    "basis": "IRDAI policyholder site, Insurance Brokers: https://policyholder.gov.in/web/policy-holder/insurance-brokers"
+   },
+   {
+    "claim": "Corporate agents represent an insurance company and sell its policies; a bank as corporate agent is a bancassurance arrangement.",
+    "basis": "IRDAI policyholder site, Corporate Agents: https://policyholder.gov.in/web/policy-holder/corporate-agents"
+   },
+   {
+    "claim": "An individual agent represents insurers and sells their policies.",
+    "basis": "IRDAI policyholder site, Individual Agents: https://policyholder.gov.in/web/policy-holder/individual-agents"
+   },
+   {
+    "claim": "A third party administrator is a company engaged by an insurer, for a fee, for providing health services such as pre-authorisation of cashless treatment and settlement of claims.",
+    "basis": "IRDAI policyholder site, Third Party Administrators: https://policyholder.gov.in/web/policy-holder/third-party-administrators"
+   },
+   {
+    "claim": "The three-year validity has been done away with; registration remains in force subject to payment of the annual fee until suspended, cancelled or surrendered.",
+    "basis": "IRDAI, FAQs on Insurance Intermediaries (Amendment) Regulations, 2026: https://irdai.gov.in/faqs-on-insurance-intermediaries-amendment-regulations-2026"
+   }
+  ]
+ },
+ {
+  "id": "n17-17",
+  "point": "17.14",
+  "asOf": "2026-12-21",
+  "stem": "With reference to Bima Sugam, consider the following statements:\n\n1. It is run by the insurance regulator as a government portal.\n\n2. The insurance company that issues a policy on it stays responsible for settling the claims.\n\n3. All the insurers on it have to charge the same premium for the same cover.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Bima Sugam is an online **marketplace** for insurance. It brings buyers and insurers together, but does not insure anyone itself.\n\n- **Statement 1: not correct.** The insurance industry promotes it, and the Bima Sugam India Federation runs it. The regulator, IRDAI, only regulates it.\n- **Statement 2: correct.** The company also decides whether to accept the risk, services the policy and handles complaints.\n- **Statement 3: not correct.** Each insurer sets its own premium. Buyers can compare these premiums for equal cover.\n\n**What changed after the book:** sales began in December 2026 with motor policies for new private cars and two-wheelers. As people buy directly from the insurer, no commission is paid to an agent or broker.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Bima Sugam, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is run by the insurance regulator as a government portal.",
+     "truth": false,
+     "why": "The insurance industry promotes it, and the Bima Sugam India Federation runs it. The regulator, IRDAI, only regulates it."
+    },
+    {
+     "label": "2",
+     "text": "The insurance company that issues a policy on it stays responsible for settling the claims.",
+     "truth": true,
+     "why": "The company also decides whether to accept the risk, services the policy and handles complaints."
+    },
+    {
+     "label": "3",
+     "text": "All the insurers on it have to charge the same premium for the same cover.",
+     "truth": false,
+     "why": "Each insurer sets its own premium. Buyers can compare these premiums for equal cover."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Bima Sugam is an insurance industry-promoted electronic marketplace, regulated by IRDAI and operated by the Bima Sugam India Federation.",
+    "basis": "IRDAI press release, 15 December 2026, Bima Sugam commences insurance transactions: https://irdai.gov.in/press-releases/-/document_library/TEkaJIufHX2N/view_file/10139400"
+   },
+   {
+    "claim": "Premiums continue to be determined by individual insurers; the insurer issues the policy and remains responsible for underwriting, policy servicing, grievance redressal and claims settlement; there are no intermediary commissions.",
+    "basis": "IRDAI press release, 15 December 2026, Bima Sugam commences insurance transactions: https://irdai.gov.in/press-releases/-/document_library/TEkaJIufHX2N/view_file/10139400"
+   },
+   {
+    "claim": "Insurance transactions began with the beta launch of Bima Vahan for new private cars and two-wheelers, announced on 15 December 2026.",
+    "basis": "IRDAI press release, 15 December 2026, Bima Sugam commences insurance transactions: https://irdai.gov.in/press-releases/-/document_library/TEkaJIufHX2N/view_file/10139400"
+   }
+  ]
+ }
+]

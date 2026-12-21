@@ -1,0 +1,2845 @@
+[
+ {
+  "id": "n16-1",
+  "point": "16.2",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Basic Services Demat Account (BSDA), a low-cost account for small investors, consider the following statements:\n\n1. The securities held in it can be worth up to ₹10 lakh.\n\n2. A person can have it along with another demat account of which he or she is the first holder.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The BSDA is meant to bring more small investors into the market. SEBI therefore ties it to two things: **a small holding and a single account**.\n\n- **Statement 1: correct.** There is no yearly maintenance charge up to ₹4 lakh. From there up to ₹10 lakh, the charge is at most ₹100 a year. Above ₹10 lakh, the account is no longer a BSDA.\n- **Statement 2: not correct.** It is for an individual who has, or plans to have, just one demat account as the sole or first holder.\n\n**What changed after the book:** since 31 March 2026, delisted or suspended securities and zero coupon zero principal bonds are left out when this value is counted.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Basic Services Demat Account (BSDA), a low-cost account for small investors, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The securities held in it can be worth up to ₹10 lakh.",
+     "truth": true,
+     "why": "There is no yearly maintenance charge up to ₹4 lakh. From there up to ₹10 lakh, the charge is at most ₹100 a year. Above ₹10 lakh, the account is no longer a BSDA."
+    },
+    {
+     "label": "2",
+     "text": "A person can have it along with another demat account of which he or she is the first holder.",
+     "truth": false,
+     "why": "It is for an individual who has, or plans to have, just one demat account as the sole or first holder."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An individual is eligible if he or she has or proposes to have only one demat account as the sole or first holder, has only one BSDA across all depositories, and the value held does not exceed ₹10 lakh at any point of time.",
+    "basis": "SEBI circular, \"Facility for Basic Services Demat Account (BSDA) for Financial Inclusion and Ease of Investing\", 28 June 2024, text on TaxGuru: https://taxguru.in/sebi/sebi-circular-bsda-facility-financial-inclusion-ease-investing.html"
+   },
+   {
+    "claim": "The maximum annual maintenance charge is nil up to ₹4 lakh and ₹100 above ₹4 lakh and up to ₹10 lakh; above ₹10 lakh the account is not a BSDA. The aim is wider financial inclusion.",
+    "basis": "SEBI circular, \"Facility for Basic Services Demat Account (BSDA) for Financial Inclusion and Ease of Investing\", 28 June 2024, text on TaxGuru: https://taxguru.in/sebi/sebi-circular-bsda-facility-financial-inclusion-ease-investing.html"
+   },
+   {
+    "claim": "The value of suspended securities, delisted securities and zero coupon zero principal bonds is not considered for deciding eligibility, with effect from 31 March 2026.",
+    "basis": "SEBI circular of 24 December 2025, text on TaxGuru: https://taxguru.in/?p=1012678"
+   }
+  ]
+ },
+ {
+  "id": "n16-2",
+  "point": "16.3",
+  "stem": "With reference to the ratios that investors use to study a company, consider the following statements:\n\n1. If the price-to-earnings (P/E) ratio of a share is higher, investors are paying more for each rupee that the company earns.\n\n2. If the price of a share falls and its yearly dividend stays the same, its dividend yield rises.\n\n3. If the debt-to-equity ratio of a company rises, its debt has become larger in comparison with the money of its shareholders.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Read each ratio as **a fraction**, and see what is on the top and what is at the bottom.\n\n- **Statement 1: correct.** The P/E ratio is the price of one share divided by the earnings per share.\n- **Statement 2: correct.** Dividend yield is the yearly dividend as a percentage of the current price. A dividend of ₹5 is 5 per cent of ₹100, but it is 10 per cent of ₹50.\n- **Statement 3: correct.** This ratio is the total debt divided by the shareholders' equity. A higher ratio can mean a higher risk.\n\nSuch ratios are useful for comparing a company with its own past or with other companies in the same industry. A high P/E ratio may be a sign that the share is overpriced.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the ratios that investors use to study a company, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If the price-to-earnings (P/E) ratio of a share is higher, investors are paying more for each rupee that the company earns.",
+     "truth": true,
+     "why": "The P/E ratio is the price of one share divided by the earnings per share."
+    },
+    {
+     "label": "2",
+     "text": "If the price of a share falls and its yearly dividend stays the same, its dividend yield rises.",
+     "truth": true,
+     "why": "Dividend yield is the yearly dividend as a percentage of the current price. A dividend of ₹5 is 5 per cent of ₹100, but it is 10 per cent of ₹50."
+    },
+    {
+     "label": "3",
+     "text": "If the debt-to-equity ratio of a company rises, its debt has become larger in comparison with the money of its shareholders.",
+     "truth": true,
+     "why": "This ratio is the total debt divided by the shareholders' equity. A higher ratio can mean a higher risk."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "P/E ratio = price per share divided by earnings per share. A high P/E ratio might indicate an overvalued stock.",
+    "basis": "NISM blog, \"What are Financial Ratios? Meaning, Types & Importance\": https://www.nism.ac.in/blog/financial-ratios"
+   },
+   {
+    "claim": "Dividend yield = annual dividend per share divided by the current stock price, multiplied by 100.",
+    "basis": "NISM blog, \"What are Financial Ratios? Meaning, Types & Importance\": https://www.nism.ac.in/blog/financial-ratios"
+   },
+   {
+    "claim": "Debt-to-equity ratio = total debt divided by shareholders' equity. Higher ratios indicate higher leverage and potentially higher risk.",
+    "basis": "NISM blog, \"What are Financial Ratios? Meaning, Types & Importance\": https://www.nism.ac.in/blog/financial-ratios"
+   },
+   {
+    "claim": "Ratio analysis allows a comparison of the performance of a company over time, against its peers or within its industry.",
+    "basis": "NISM blog, \"What are Financial Ratios? Meaning, Types & Importance\": https://www.nism.ac.in/blog/financial-ratios"
+   }
+  ]
+ },
+ {
+  "id": "n16-3",
+  "point": "16.4",
+  "asOf": "2026-12-21",
+  "stem": "With reference to an initial public offering (IPO) of shares in India, consider the following statements:\n\n1. Under the ASBA facility, the application money stays in the investor's own bank account until the allotment of shares is decided.\n\n2. In an offer for sale, the company itself gets the money paid for the shares.\n\n3. Rules changed in 2026 allow the largest companies to offer a smaller part of their shares to the public than before.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An IPO can be a fresh issue of shares, an offer for sale, or a mix of both. **Ask whose shares are being sold** to know who gets the money.\n\n- **Statement 1: correct.** ASBA stands for \"Application Supported by Blocked Amount\". The bank only blocks the money. After the allotment is final, it moves the money for the shares given and unblocks the rest. If the issue fails, it unblocks all of it.\n- **Statement 2: not correct.** Here, existing shareholders sell their shares, so the money goes to them and not to the company.\n- **Statement 3: correct.** The rules were amended in March 2026. For companies worth more than ₹5 lakh crore, the lowest possible offer is now 2.5 per cent. Earlier, it was at least 5 per cent.\n\n**What changed after the book:** as a rule, a listed company must still bring the public shareholding to 25 per cent, but the amended rules give large companies more years to do this.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to an initial public offering (IPO) of shares in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the ASBA facility, the application money stays in the investor's own bank account until the allotment of shares is decided.",
+     "truth": true,
+     "why": "ASBA stands for \"Application Supported by Blocked Amount\". The bank only blocks the money. After the allotment is final, it moves the money for the shares given and unblocks the rest. If the issue fails, it unblocks all of it."
+    },
+    {
+     "label": "2",
+     "text": "In an offer for sale, the company itself gets the money paid for the shares.",
+     "truth": false,
+     "why": "Here, existing shareholders sell their shares, so the money goes to them and not to the company."
+    },
+    {
+     "label": "3",
+     "text": "Rules changed in 2026 allow the largest companies to offer a smaller part of their shares to the public than before.",
+     "truth": true,
+     "why": "The rules were amended in March 2026. For companies worth more than ₹5 lakh crore, the lowest possible offer is now 2.5 per cent. Earlier, it was at least 5 per cent."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The application money remains blocked in the bank account till the basis of allotment is finalised or till the issue is withdrawn or fails; after that it is transferred or unblocked.",
+    "basis": "SEBI Master Circular for the ICDR Regulations, last updated on 9 February 2026, chapter 9 (ASBA): https://nsdl.com/nsdl/2026-05/05_SEBI_Circular_dated_09_February_2026_0.pdf"
+   },
+   {
+    "claim": "An IPO is a fresh issue of shares, an offer for sale of shares by existing investors, or a combination of both.",
+    "basis": "NSE, \"How to invest in Initial Public Offer\" (presentation for investors): https://nsearchives.nseindia.com/web/sites/default/files/inline-files/How_to_invest_in_Intial_Public_Offer.pdf"
+   },
+   {
+    "claim": "In the offer-for-sale route, the proceeds flow to the selling shareholders rather than to the issuer.",
+    "basis": "Cyril Amarchand Mangaldas, India Corporate Law, \"Large Issuers, Easier Listings: MPO and MPS Norms Recast Under SCRR\", 17 March 2026: https://corporate.cyrilamarchandblogs.com/2026/03/large-issuers-easier-listings-mpo-and-mps-norms-recast-under-scrr/"
+   },
+   {
+    "claim": "Under the amendment notified on 13 March 2026, an issuer with a post-issue capital of more than ₹5 lakh crore must offer at least ₹15,000 crore and 1 per cent, subject to a minimum of 2.5 per cent; the earlier rule for issuers above ₹1 lakh crore was at least ₹5,000 crore and 5 per cent.",
+    "basis": "Cyril Amarchand Mangaldas, India Corporate Law, \"Large Issuers, Easier Listings: MPO and MPS Norms Recast Under SCRR\", 17 March 2026: https://corporate.cyrilamarchandblogs.com/2026/03/large-issuers-easier-listings-mpo-and-mps-norms-recast-under-scrr/"
+   },
+   {
+    "claim": "The new framework permits large issuers to undertake smaller IPOs and gives extended timelines to meet the 25 per cent threshold of public shareholding.",
+    "basis": "SEBI Annual Report 2025-26, chapter 3: https://www.sebi.gov.in/reports-and-statistics/publications/aug-2026/Chapter%2003.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-4",
+  "point": "16.4",
+  "asOf": "2026-12-21",
+  "stem": "Some public issues of shares have a \"green shoe option\". What is its main purpose?",
+  "options": {
+   "a": "To give the employees of the company some shares at a lower price",
+   "b": "To support the price of the share for a short time after listing",
+   "c": "To let the promoters buy the shares that the public does not want",
+   "d": "To give small investors more time to apply after the issue closes"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A green shoe option is **a tool to steady the price of a share just after it is listed**. Extra shares, up to 15 per cent of the issue, are borrowed from the promoters or other old shareholders and are given to investors along with the issue. The money received for them is kept apart. If the price stays below the issue price, this money is used to buy shares from the market. Such buying supports the price.\n\nThe support can be given for 30 days after listing. The company is free to have this option or not. SEBI's rules on it are in Regulation 57 of its Regulations of 2018 on the issue of capital. Tata Consultancy Services used it in its public issue of 2004.",
+  "facts": [
+   {
+    "claim": "The aim is to stabilise and support the share price during the first 30 days after listing.",
+    "basis": "Corporate Professionals, \"Green Shoe Option under Regulation 57 of the SEBI ICDR Regulations: How It Works and Why Adoption Is Low\", 5 August 2026: https://www.corporateprofessionals.com/articles/green-shoe-option-under-regulation-57-of-the-sebi-icdr-regulations-how-it-works-and-why-adoption-is-low/"
+   },
+   {
+    "claim": "The stabilising agent borrows shares of up to 15 per cent of the issue size from the promoters or pre-issue shareholders and allots them to investors; the money received is kept in a separate account and used to buy shares from the market if the price stays below the issue price.",
+    "basis": "Corporate Professionals, \"Green Shoe Option under Regulation 57 of the SEBI ICDR Regulations: How It Works and Why Adoption Is Low\", 5 August 2026: https://www.corporateprofessionals.com/articles/green-shoe-option-under-regulation-57-of-the-sebi-icdr-regulations-how-it-works-and-why-adoption-is-low/"
+   },
+   {
+    "claim": "It is governed by Regulation 57 of the SEBI ICDR Regulations, 2018, it is optional, and Tata Consultancy Services used it in 2004.",
+    "basis": "Corporate Professionals, \"Green Shoe Option under Regulation 57 of the SEBI ICDR Regulations: How It Works and Why Adoption Is Low\", 5 August 2026: https://www.corporateprofessionals.com/articles/green-shoe-option-under-regulation-57-of-the-sebi-icdr-regulations-how-it-works-and-why-adoption-is-low/"
+   }
+  ]
+ },
+ {
+  "id": "n16-5",
+  "point": "16.5",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the settlement of share trades in India, consider the following statements:\n\n1. Same-day (T+0) settlement has replaced T+1 settlement for all listed shares.\n\n2. Under T+1 settlement, a trade is settled on the working day after the day of the trade.\n\n3. In December 2024, SEBI decided to move from same-day settlement to instant settlement of each trade.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In settlement, the buyer gets the shares and the seller gets the money. **T+1 is the usual cycle, and T+0 is an extra choice.**\n\n- **Statement 1: not correct.** Same-day settlement is optional and runs side by side with T+1. SEBI decided in December 2024 to extend it in steps to the 500 largest companies.\n- **Statement 2: correct.** \"T\" stands for the day of the trade, and holidays are not counted. India moved fully to T+1 for shares in January 2023.\n- **Statement 3: not correct.** SEBI had proposed instant settlement earlier. In December 2024, it said that this was not under consideration for now.\n\n**What changed after the book:** in October 2025, SEBI gave the large \"qualified\" stockbrokers more time to get their systems ready for same-day settlement. It did not fix a new date in that circular.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the settlement of share trades in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Same-day (T+0) settlement has replaced T+1 settlement for all listed shares.",
+     "truth": false,
+     "why": "Same-day settlement is optional and runs side by side with T+1. SEBI decided in December 2024 to extend it in steps to the 500 largest companies."
+    },
+    {
+     "label": "2",
+     "text": "Under T+1 settlement, a trade is settled on the working day after the day of the trade.",
+     "truth": true,
+     "why": "\"T\" stands for the day of the trade, and holidays are not counted. India moved fully to T+1 for shares in January 2023."
+    },
+    {
+     "label": "3",
+     "text": "In December 2024, SEBI decided to move from same-day settlement to instant settlement of each trade.",
+     "truth": false,
+     "why": "SEBI had proposed instant settlement earlier. In December 2024, it said that this was not under consideration for now."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The optional T+0 cycle continues to co-exist with the T+1 cycle; it is to be extended every month till the top 500 companies are available; the earlier proposal of optional instantaneous settlement is not under consideration for now.",
+    "basis": "SEBI, \"Enhancement of scope of Optional T+0 Settlement Cycle\" (decision of December 2024): https://www.sebi.gov.in/sebi_data/meetingfiles/dec-2024/1735625879400_2.pdf"
+   },
+   {
+    "claim": "NSE Clearing follows a T+1 rolling settlement: trades are settled on the T+1 day, and intervening holidays are excluded.",
+    "basis": "NSE Clearing Limited, Settlement Cycle: https://www.nseindia.com/products-services/equity-market-settlement-cycle"
+   },
+   {
+    "claim": "T+1 means trade plus one day; India moved completely to T+1 for the equity segment in January 2023; the same-day framework is optional and runs parallel to T+1.",
+    "basis": "Business Standard, \"T+0 settlement kick starts today: Exchanges witness token trades on day 1\", 28 March 2024: https://www.business-standard.com/markets/news/t-0-settlement-kick-starts-today-exchanges-witness-token-trades-on-day-1-124032800877_1.html"
+   },
+   {
+    "claim": "In a settlement by delivery versus payment, the seller transfers the securities at the same time as the buyer transfers the funds.",
+    "basis": "RBI, Frequently Asked Questions: Government Securities Market in India, A Primer, 1 April 2020: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "The timeline for Qualified Stock Brokers to put in place systems for the optional T+0 cycle was extended beyond 1 November 2025, with further guidance to be given at a later date.",
+    "basis": "SEBI circular, \"Further extension of timeline for mandatory implementation of systems and processes by Qualified Stock Brokers (QSBs) with respect to T+0 settlement cycle\", 30 October 2025: https://www.sebi.gov.in/sebi_data/attachdocs/oct-2025/1761825190101.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-6",
+  "point": "16.5",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen the National Stock Exchange (NSE) listed its own shares in September 2026, they were listed on BSE and not on NSE.\n\n**Statement II:**  \nSEBI's rules ask stockbrokers to hold, among themselves, at least 51 per cent of the shares of a stock exchange.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A stock exchange is a company with shareholders of its own. **SEBI's Regulations of 2018 decide who may own its shares and where they may be listed.**\n\n- **Statement I: correct.** SEBI's rules let a stock exchange list its shares on another recognised exchange, but not on itself. NSE shares began trading on BSE on 24 September 2026.\n- **Statement II: not correct.** The rules say that the public must hold at least 51 per cent. The trading members of an exchange and their associates are not counted as the public.\n\nThe whole issue was an offer for sale by existing shareholders, so NSE did not issue any new shares in it.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When the National Stock Exchange (NSE) listed its own shares in September 2026, they were listed on BSE and not on NSE.",
+     "truth": true,
+     "why": "SEBI's rules let a stock exchange list its shares on another recognised exchange, but not on itself. NSE shares began trading on BSE on 24 September 2026."
+    },
+    {
+     "label": "2",
+     "text": "SEBI's rules ask stockbrokers to hold, among themselves, at least 51 per cent of the shares of a stock exchange.",
+     "truth": false,
+     "why": "The rules say that the public must hold at least 51 per cent. The trading members of an exchange and their associates are not counted as the public."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A recognised stock exchange may apply for listing of its securities on any recognised stock exchange other than itself and its associated stock exchange (regulation 45).",
+    "basis": "SEBI, Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) Regulations, 2018, regulations 2, 17 and 45: https://www.sebi.gov.in/sebi_data/attachdocs/feb-2025/1740630187164.pdf"
+   },
+   {
+    "claim": "The public holding in a recognised stock exchange shall not be less than fifty-one per cent of its paid-up equity share capital (regulation 17); \"public\" does not include any trading member or clearing member or their associates and agents (regulation 2).",
+    "basis": "SEBI, Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) Regulations, 2018, regulations 2, 17 and 45: https://www.sebi.gov.in/sebi_data/attachdocs/feb-2025/1740630187164.pdf"
+   },
+   {
+    "claim": "NSE shares were listed on BSE on Thursday, 24 September 2026; the issue was entirely an offer for sale by existing shareholders, with no fresh shares.",
+    "basis": "Free Press Journal, \"NSE IPO Listing: Shares Rise 5% After Flat Market Debut\", 24 September 2026: https://www.freepressjournal.in/business/nse-shares-rise-5-after-flat-market-debut"
+   }
+  ]
+ },
+ {
+  "id": "n16-7",
+  "point": "16.6",
+  "asOf": "2026-12-21",
+  "stem": "With reference to central counterparties (CCPs), which clear trades in financial markets, consider the following statements:\n\n1. Through novation, a CCP becomes the buyer to every seller and the seller to every buyer.\n\n2. Before the European regulator ESMA recognises a CCP from India, it needs a cooperation arrangement with the Indian regulator of that CCP.\n\n3. In 2026, ESMA recognised the Clearing Corporation of India Limited (CCIL), which works under the supervision of the RBI.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A CCP **stands in the middle of every trade that it clears**. When foreign banks use a CCP, their own regulator also wants to be sure of it.\n\n- **Statement 1: correct.** By novation, the CCP places itself between the two sides of a trade, so each side then deals with the CCP.\n- **Statement 2: correct.** ESMA is the European Securities and Markets Authority. It signed such agreements in 2026 with the RBI and with SEBI.\n- **Statement 3: correct.** The recognition took effect on 30 June 2026. It lets CCIL give clearing services to banks and other clearing members from the European Union.\n\n**What changed after the book:** in October 2022, ESMA decided to withdraw its recognition of CCIL and five other Indian CCPs, because it had no such agreement with their regulators. It wanted the right to inspect CCIL, and the RBI did not accept this. The agreement of January 2026 let CCIL apply again.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to central counterparties (CCPs), which clear trades in financial markets, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Through novation, a CCP becomes the buyer to every seller and the seller to every buyer.",
+     "truth": true,
+     "why": "By novation, the CCP places itself between the two sides of a trade, so each side then deals with the CCP."
+    },
+    {
+     "label": "2",
+     "text": "Before the European regulator ESMA recognises a CCP from India, it needs a cooperation arrangement with the Indian regulator of that CCP.",
+     "truth": true,
+     "why": "ESMA is the European Securities and Markets Authority. It signed such agreements in 2026 with the RBI and with SEBI."
+    },
+    {
+     "label": "3",
+     "text": "In 2026, ESMA recognised the Clearing Corporation of India Limited (CCIL), which works under the supervision of the RBI.",
+     "truth": true,
+     "why": "The recognition took effect on 30 June 2026. It lets CCIL give clearing services to banks and other clearing members from the European Union."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A CCP by way of novation interposes between system participants, thereby becoming the buyer to every seller and the seller to every buyer.",
+    "basis": "RBI, Directions for Central Counterparties (CCPs), 12 June 2019: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11587&Mode=0"
+   },
+   {
+    "claim": "The Memorandum of Understanding is a key requirement under Article 25 of the European Market Infrastructure Regulation for the recognition by ESMA of third-country CCPs.",
+    "basis": "ESMA, \"ESMA signs Memorandum of Understanding with the Reserve Bank of India\", 27 January 2026: https://www.esma.europa.eu/node/227091"
+   },
+   {
+    "claim": "CCIL was recognised with effect from 30 June 2026; the conditions include effective supervision by the RBI and cooperation arrangements between ESMA and the RBI; CCIL can serve EU clearing members and trading venues, including banks.",
+    "basis": "ESMA, \"ESMA recognises the Clearing Corporation of India Limited as a Tier 1 third-country CCP\", 1 July 2026: https://www.esma.europa.eu/node/231393"
+   },
+   {
+    "claim": "ESMA signed Memoranda of Understanding with the RBI in January 2026 and with SEBI in September 2026, and then with IFSCA.",
+    "basis": "ESMA, \"ESMA signs Memorandum of Understanding with the International Financial Services Centres Authority\", 16 December 2026: https://www.esma.europa.eu/node/237675"
+   },
+   {
+    "claim": "ESMA decided to withdraw the recognition of six Indian CCPs, among them CCIL, because it had no cooperation arrangements with the RBI, SEBI and the IFSCA.",
+    "basis": "ESMA, \"ESMA to withdraw recognition decisions of six Indian CCPs\", October 2022: https://www.esma.europa.eu/press-news/esma-news/esma-withdraw-recognition-decisions-six-indian-ccps"
+   },
+   {
+    "claim": "The impasse began in October 2022, when ESMA sought direct audit and inspection rights over CCIL and the RBI refused.",
+    "basis": "Business Standard, \"RBI-ESMA agreement allows CCIL to reapply for latter's recognition\", 27 January 2026: https://www.business-standard.com/finance/news/rbi-esma-agreement-allows-ccil-to-reapply-for-latter-s-recognition-126012701389_1.html"
+   }
+  ]
+ },
+ {
+  "id": "n16-8",
+  "point": "16.7",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following applicants in an initial public offering (IPO) of shares:\n\n1. A mutual fund registered with SEBI\n\n2. An individual who applies for shares worth ₹50 lakh\n\n3. A scheduled commercial bank\n\n4. An insurance company registered with the insurance regulator, IRDAI\n\nHow many of the above are treated as qualified institutional buyers (QIBs)?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "A QIB is **an institution that is on the list in SEBI's rules**. It is not just any investor with a lot of money.\n\n- **Applicant 1: a QIB.** Mutual funds registered with SEBI are on the list.\n- **Applicant 2: not a QIB.** A large application does not turn a person into an institution. An individual who applies for more than ₹2 lakh is a non-institutional investor.\n- **Applicant 3: a QIB.** Scheduled commercial banks are on the list.\n- **Applicant 4: a QIB.** Insurance companies registered with the Insurance Regulatory and Development Authority of India are on the list.\n\nIndividuals who apply for up to ₹2 lakh are called retail individual investors. An institution on the list does not have to register separately with SEBI as a QIB.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following applicants in an initial public offering (IPO) of shares:",
+   "ask": "How many of the above are treated as qualified institutional buyers (QIBs)?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A mutual fund registered with SEBI",
+     "truth": true,
+     "why": "Mutual funds registered with SEBI are on the list."
+    },
+    {
+     "label": "2",
+     "text": "An individual who applies for shares worth ₹50 lakh",
+     "truth": false,
+     "why": "A large application does not turn a person into an institution. An individual who applies for more than ₹2 lakh is a non-institutional investor."
+    },
+    {
+     "label": "3",
+     "text": "A scheduled commercial bank",
+     "truth": true,
+     "why": "Scheduled commercial banks are on the list."
+    },
+    {
+     "label": "4",
+     "text": "An insurance company registered with the insurance regulator, IRDAI",
+     "truth": true,
+     "why": "Insurance companies registered with the Insurance Regulatory and Development Authority of India are on the list."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The definition of a qualified institutional buyer includes a mutual fund registered with SEBI, a scheduled commercial bank and an insurance company registered with IRDAI.",
+    "basis": "SEBI, consultation paper \"Expanding Definition of Qualified Institutional Buyers for Debt Securities\", May 2023, which quotes the definition in the ICDR Regulations: https://www.sebi.gov.in/sebi_data/attachdocs/may-2023/1684240307248.pdf"
+   },
+   {
+    "claim": "It is not necessary for these entities to register as QIBs with SEBI.",
+    "basis": "SEBI, consultation paper \"Expanding Definition of Qualified Institutional Buyers for Debt Securities\", May 2023, which quotes the definition in the ICDR Regulations: https://www.sebi.gov.in/sebi_data/attachdocs/may-2023/1684240307248.pdf"
+   },
+   {
+    "claim": "Retail individual investors invest not more than ₹2 lakh in an issue; those who invest more are non-institutional investors; QIBs include mutual funds and scheduled commercial banks.",
+    "basis": "NSE, FAQs on ASBA IPO for Investors, January 2023: https://nsearchives.nseindia.com/web/sites/default/files/inline-files/FAQs%20on%20ASBA%20IPO%20for%20Investors_2.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-9",
+  "point": "16.8",
+  "stem": "Which one of the following does the index \"India VIX\" show?",
+  "options": {
+   "a": "The average change in the Nifty 50 over the last 30 days",
+   "b": "The share of foreign investors in the trading of Nifty 50 companies",
+   "c": "How much the Nifty 50 is expected to move in the next 30 days",
+   "d": "How many Nifty 50 companies are expected to report a fall in profit"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "India VIX is **a volatility index**, not an index of share prices like the Nifty 50 or the Sensex. The National Stock Exchange (NSE) works it out from the prices at which people offer to buy and sell options on the Nifty 50. It shows how much the market expects the Nifty 50 to go up and down over the next 30 calendar days.\n\nSo it looks forward and does not describe past changes. A higher figure means that larger swings are expected. In finance, volatility is often called risk.",
+  "facts": [
+   {
+    "claim": "India VIX is a volatility index based on Nifty index option prices; from the best bid and ask prices, a figure is calculated that indicates the expected market volatility over the next 30 calendar days.",
+    "basis": "NSE, India VIX Index: https://www.nseindia.com/products-services/indices-indiavix-index"
+   },
+   {
+    "claim": "A volatility index is a measure of the amount by which an underlying index is expected to fluctuate in the near term; volatility in finance is often referred to as risk.",
+    "basis": "NSE, India VIX Index: https://www.nseindia.com/products-services/indices-indiavix-index"
+   }
+  ]
+ },
+ {
+  "id": "n16-10",
+  "point": "16.9",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn March 2020, trading on the Indian stock exchanges was halted on two days after a steep fall in the main indices.\n\n**Statement II:**  \nIn March 2020, SEBI put limits on short positions in index derivatives, which bring a gain when the share index falls.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The halts came from **market-wide circuit breakers**. These stop trading across the country when the Sensex or the Nifty 50 moves by 10, 15 or 20 per cent. The limits on short positions were a separate step, meant to calm the market. So Statement II does not explain the halts.\n\n- **Statement I: correct.** Trading stopped for a time on 13 March and again on 23 March 2020, after falls of about 10 per cent.\n- **Statement II: correct.** SEBI announced these limits on 20 March 2020 to control the sharp movement of prices, and later extended them more than once.\n\nThe circuit breakers work in both directions, on a steep rise as well as on a steep fall.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In March 2020, trading on the Indian stock exchanges was halted on two days after a steep fall in the main indices.",
+     "truth": true,
+     "why": "Trading stopped for a time on 13 March and again on 23 March 2020, after falls of about 10 per cent."
+    },
+    {
+     "label": "2",
+     "text": "In March 2020, SEBI put limits on short positions in index derivatives, which bring a gain when the share index falls.",
+     "truth": true,
+     "why": "SEBI announced these limits on 20 March 2020 to control the sharp movement of prices, and later extended them more than once."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Market-wide circuit breakers apply at three stages of index movement, either way, at 10, 15 and 20 per cent; they are triggered by the Sensex or the Nifty 50, whichever is breached earlier, and halt all equity and equity derivative markets nationwide.",
+    "basis": "NSE, Circuit Breakers: https://www.nseindia.com/products-services/equity-market-circuit-breakers"
+   },
+   {
+    "claim": "The indices plunged 10 per cent and trading came to a halt twice, on 13 March 2020 and 23 March 2020.",
+    "basis": "Tickertape, \"Stock trading halt: circuit breaker and its significance\", 24 March 2020: https://www.tickertape.in/blog/stock-trading-halt-circuit-breaker-and-its-significance/"
+   },
+   {
+    "claim": "On 13 March 2020, trading was halted for 45 minutes after the fall.",
+    "basis": "Business Today, \"Sensex, Nifty crash: All you need to know about circuit breaker rules\", 13 March 2020: https://www.businesstoday.in/amp/markets/stocks/story/sensex-nifty-crash-circuit-breaker-rules-252013-2020-03-13"
+   },
+   {
+    "claim": "SEBI press release of 20 March 2020: short positions in index derivatives (short futures, short calls and long puts) shall not exceed, in notional value, the holding of stocks; an additional limit was given on top of this.",
+    "basis": "SEBI press release of 20 March 2020 (copy on TaxGuru): https://taxguru.in/sebi/regulatory-measures-sebi-view-ongoing-market-volatility.html"
+   },
+   {
+    "claim": "The measures were extended up to 26 November 2020; after that, the limits on index derivatives were to stay in force till further directions.",
+    "basis": "SEBI, press release 59/2020: https://www.sebi.gov.in/sebi_data/attachdocs/nov-2020/1606307655727.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-11",
+  "point": "16.10",
+  "stem": "Which one of the following buyers is acting in the way that the \"greater fool theory\" describes?",
+  "options": {
+   "a": "One who thinks a share costs too much, but buys it to resell at a still higher price",
+   "b": "One who thinks a share is priced below its true worth, and buys it to keep for many years",
+   "c": "One who buys a few shares of many industries, so that one bad result hurts less",
+   "d": "One who buys all the shares of an index, because beating the market seems too hard"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The greater fool theory is one way to explain a price bubble, in which the price of an asset goes far above its true worth. **The buyer knows that the price is too high, but hopes to sell the asset later at a profit to someone else.** That next buyer is the \"greater fool\". A bubble can arise when traders think in this way.\n\nThe other three buyers do not depend on finding a person who will overpay. One looks for a low price, one spreads the risk, and one simply follows the index.",
+  "facts": [
+   {
+    "claim": "Greater-fool theories argue that bubbles can arise if traders are willing to buy assets they know to be overvalued because they hope to later sell them at a profit to others.",
+    "basis": "Federal Reserve Bank of Chicago, Economic Perspectives, \"Bubbles and Fools\", 2015: https://www.chicagofed.org/publications/economic-perspectives/2015/2q-barlevy"
+   }
+  ]
+ },
+ {
+  "id": "n16-12",
+  "point": "16.11",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIf a share market is efficient in the weak form, an investor cannot regularly beat it by studying charts of past prices.\n\n**Statement II:**  \nIn a market that is efficient in the weak form, current prices already reflect past prices and trading volumes.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The efficient market hypothesis asks **how much information is already in the price** of a share. The weak form speaks only of past prices and past trading volumes.\n\n- **Statement I: correct.** What the charts show is already part of the price, so they do not help to find shares that are wrongly priced.\n- **Statement II: correct.** This is the meaning of the weak form. It is the reason why the study of past prices, called technical analysis, gives no lasting gain there.\n\nIn the semi-strong form, prices reflect all public information, such as company results. In the strong form, they reflect private information as well.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If a share market is efficient in the weak form, an investor cannot regularly beat it by studying charts of past prices.",
+     "truth": true,
+     "why": "What the charts show is already part of the price, so they do not help to find shares that are wrongly priced."
+    },
+    {
+     "label": "2",
+     "text": "In a market that is efficient in the weak form, current prices already reflect past prices and trading volumes.",
+     "truth": true,
+     "why": "This is the meaning of the weak form. It is the reason why the study of past prices, called technical analysis, gives no lasting gain there."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In the weak form, asset prices fully reflect all historical market information, including past prices and trading volumes, so investors cannot consistently outperform the market using technical analysis.",
+    "basis": "OpenStax, Principles of Finance 2e, section 11.5 Efficient Markets: https://openstax.org/books/principles-finance-2e/pages/11-5-efficient-markets"
+   },
+   {
+    "claim": "In the semi-strong form, prices reflect all publicly available information, such as financial statements and earnings reports; in the strong form, they reflect all information, both public and private.",
+    "basis": "OpenStax, Principles of Finance 2e, section 11.5 Efficient Markets: https://openstax.org/books/principles-finance-2e/pages/11-5-efficient-markets"
+   }
+  ]
+ },
+ {
+  "id": "n16-13",
+  "point": "16.12",
+  "stem": "Compared with a suitable market index, a mutual fund had an \"alpha\" of plus 3 per cent last year. What does this tell us?",
+  "options": {
+   "a": "For every 1 per cent rise in the market, its price rose by 3 per cent",
+   "b": "Its total return for the year was 3 per cent after all its costs",
+   "c": "It earned 3 per cent more than a safe government security did last year",
+   "d": "It earned 3 per cent more than expected for the market risk it took"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**Alpha is the return over and above what could be expected for the market risk taken.** That risk is measured by beta, which shows how strongly the fund moves with the market. Suppose that a fund was expected to earn 12 per cent for its beta, but it earned 15 per cent. Its alpha is plus 3 per cent.\n\nA fund that rises by 3 per cent for every 1 per cent rise in the market has a high beta, which is a different thing from alpha. An alpha can also be negative. It then means that the fund earned less than it should have earned for the market risk it took.",
+  "facts": [
+   {
+    "claim": "Jensen's alpha is the excess return over and above the expected return derived from the Capital Asset Pricing Model; a negative alpha means that the manager failed to generate the return expected for the amount of market risk taken.",
+    "basis": "CFA Institute, \"Let's Not Forget Treynor and Jensen\": https://rpc.cfainstitute.org/-/media/documents/code/gips/measures-risk-adjusted-return.pdf"
+   },
+   {
+    "claim": "Beta represents the sensitivity of a portfolio to market movements.",
+    "basis": "CFA Institute, \"Let's Not Forget Treynor and Jensen\": https://rpc.cfainstitute.org/-/media/documents/code/gips/measures-risk-adjusted-return.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-14",
+  "point": "16.13",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Securities Markets Code, 2025, as introduced in the Lok Sabha, consider the following statements:\n\n1. It seeks to replace three older laws on the securities market with one law.\n\n2. It seeks to increase the number of members of SEBI's board.\n\n3. It seeks to close the Securities Appellate Tribunal (SAT) and send appeals to the High Courts.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1 and 2 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Code is mainly **one law in place of three**. SEBI stays the regulator, and most of the old provisions are kept.\n\n- **Statement 1: correct.** These are the Securities Contracts (Regulation) Act, 1956, the SEBI Act, 1992 and the Depositories Act, 1996.\n- **Statement 2: correct.** SEBI now has nine members: the Chairperson, three officials and five others. The Code raises the number of these others from five to eleven.\n- **Statement 3: not correct.** The Code keeps SAT to hear appeals against SEBI, though some kinds of orders could no longer be taken to it.\n\n**What changed after the book:** the Code was introduced as a Bill on 18 December 2025, and the Standing Committee on Finance gave its report on it in July 2026. It had not been passed when this question was checked on 21 December 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Securities Markets Code, 2025, as introduced in the Lok Sabha, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It seeks to replace three older laws on the securities market with one law.",
+     "truth": true,
+     "why": "These are the Securities Contracts (Regulation) Act, 1956, the SEBI Act, 1992 and the Depositories Act, 1996."
+    },
+    {
+     "label": "2",
+     "text": "It seeks to increase the number of members of SEBI's board.",
+     "truth": true,
+     "why": "SEBI now has nine members: the Chairperson, three officials and five others. The Code raises the number of these others from five to eleven."
+    },
+    {
+     "label": "3",
+     "text": "It seeks to close the Securities Appellate Tribunal (SAT) and send appeals to the High Courts.",
+     "truth": false,
+     "why": "The Code keeps SAT to hear appeals against SEBI, though some kinds of orders could no longer be taken to it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Code was introduced in the Lok Sabha on 18 December 2025 and seeks to replace the Securities Contracts (Regulation) Act, 1956, the SEBI Act, 1992 and the Depositories Act, 1996; it retains most of the provisions.",
+    "basis": "PRS Legislative Research, Bill summary of the Securities Markets Code, 2025: https://prsindia.org/billtrack/prs-products/prs-bill-summary-1766387063"
+   },
+   {
+    "claim": "SEBI has nine members: the Chairperson, two officials of the Ministries of Finance and Corporate Affairs, one official of the RBI and five others; the Code raises the number of other members to eleven.",
+    "basis": "PRS Legislative Research, Bill summary of the Securities Markets Code, 2025: https://prsindia.org/billtrack/prs-products/prs-bill-summary-1766387063"
+   },
+   {
+    "claim": "The Code retains SEBI as the regulator and the Securities Appellate Tribunal to hear appeals against SEBI; the page lists its introduction and the report of the committee, and no passage.",
+    "basis": "PRS Legislative Research, The Securities Markets Code, 2025 (page of the Bill, opened on 21 December 2026): https://prsindia.org/billtrack/the-securities-markets-code-2025"
+   },
+   {
+    "claim": "The Code lets only listed kinds of orders be taken to SAT; people aggrieved by the others would have to file a writ petition in a High Court.",
+    "basis": "PRS, Legislative Brief on the Securities Markets Code: https://prsindia.org/billtrack/prs-products/prs-legislative-brief-1784527612"
+   },
+   {
+    "claim": "The Standing Committee on Finance presented its report on 23 July 2026.",
+    "basis": "PRS Legislative Research, Standing Committee report summary, Securities Markets Code, 2025: https://prsindia.org/billtrack/prs-products/standing-committee-report-summary-1785342848"
+   }
+  ]
+ },
+ {
+  "id": "n16-15",
+  "point": "16.13",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Securities and Exchange Board of India (SEBI) and appeals in the securities market, consider the following statements:\n\n1. One member of SEBI's board is an official of the Reserve Bank of India (RBI).\n\n2. The Securities Appellate Tribunal (SAT) hears appeals only against the orders of SEBI.\n\n3. An appeal against an order of SAT goes to a High Court.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Remember the path of a case under the SEBI Act: **first SEBI, then SAT, and then the Supreme Court**.\n\n- **Statement 1: correct.** This member is nominated by the RBI. Two more members are officials of the central ministries that deal with finance and company law.\n- **Statement 2: not correct.** SAT also hears appeals against the orders of the insurance regulator (IRDAI) and the pension regulator (PFRDA).\n- **Statement 3: not correct.** It goes to the Supreme Court, on a question of law. It must be filed within 60 days, though the Court can allow some more time.\n\nAn appeal against an order of SEBI has to be filed in SAT within 45 days of receiving a copy of the order.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Securities and Exchange Board of India (SEBI) and appeals in the securities market, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "One member of SEBI's board is an official of the Reserve Bank of India (RBI).",
+     "truth": true,
+     "why": "This member is nominated by the RBI. Two more members are officials of the central ministries that deal with finance and company law."
+    },
+    {
+     "label": "2",
+     "text": "The Securities Appellate Tribunal (SAT) hears appeals only against the orders of SEBI.",
+     "truth": false,
+     "why": "SAT also hears appeals against the orders of the insurance regulator (IRDAI) and the pension regulator (PFRDA)."
+    },
+    {
+     "label": "3",
+     "text": "An appeal against an order of SAT goes to a High Court.",
+     "truth": false,
+     "why": "It goes to the Supreme Court, on a question of law. It must be filed within 60 days, though the Court can allow some more time."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Board consists of a Chairman, two members from the officials of the Central Ministry dealing with finance and administration of the Companies Act, one member from the officials of the Reserve Bank, and five other members; the member from the Reserve Bank is nominated by it (section 4).",
+    "basis": "SEBI Act, 1992 as amended up to 2021, sections 4, 15T and 15Z: https://www.caalley.com/acts_reg/sebiacts/1618910643277.pdf"
+   },
+   {
+    "claim": "An appeal to SAT lies against orders of SEBI and also against orders of the insurance and pension regulators, and is to be filed within forty-five days (section 15T).",
+    "basis": "SEBI Act, 1992 as amended up to 2021, sections 4, 15T and 15Z: https://www.caalley.com/acts_reg/sebiacts/1618910643277.pdf"
+   },
+   {
+    "claim": "An appeal against an order of SAT lies to the Supreme Court within sixty days on any question of law; the Court may allow a further period of up to sixty days (section 15Z).",
+    "basis": "SEBI Act, 1992 as amended up to 2021, sections 4, 15T and 15Z: https://www.caalley.com/acts_reg/sebiacts/1618910643277.pdf"
+   },
+   {
+    "claim": "The present composition of SEBI, with one official of the RBI, is confirmed in the Bill summary of the Securities Markets Code, 2025.",
+    "basis": "PRS Legislative Research, Bill summary of the Securities Markets Code, 2025: https://prsindia.org/billtrack/prs-products/prs-bill-summary-1766387063"
+   }
+  ]
+ },
+ {
+  "id": "n16-16",
+  "point": "16.14",
+  "asOf": "2026-12-21",
+  "stem": "With reference to SEBI's Investor Charter and the settling of investors' disputes, consider the following statements:\n\n1. The charter lists the responsibilities of investors as well as their rights.\n\n2. SEBI has asked stock exchanges, depositories and market intermediaries to have investor charters of their own.\n\n3. On SMART ODR, the common online portal for disputes in the securities market, a dispute that conciliation does not settle can go to arbitration.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The charter tells an investor **what he or she can expect, what he or she must do, and where to complain**.\n\n- **Statement 1: correct.** For example, investors have a right to fair and equitable treatment, and they should operate their accounts only for their own benefit.\n- **Statement 2: correct.** They were told to write them on the lines of broad guidelines from SEBI. Stockbrokers and merchant bankers are examples of intermediaries.\n- **Statement 3: correct.** ODR stands for online dispute resolution. Conciliation always comes first there.\n\nAn investor should first take up the problem with the broker or company concerned. The next step is SCORES, the complaints portal of SEBI, or SMART ODR.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to SEBI's Investor Charter and the settling of investors' disputes, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The charter lists the responsibilities of investors as well as their rights.",
+     "truth": true,
+     "why": "For example, investors have a right to fair and equitable treatment, and they should operate their accounts only for their own benefit."
+    },
+    {
+     "label": "2",
+     "text": "SEBI has asked stock exchanges, depositories and market intermediaries to have investor charters of their own.",
+     "truth": true,
+     "why": "They were told to write them on the lines of broad guidelines from SEBI. Stockbrokers and merchant bankers are examples of intermediaries."
+    },
+    {
+     "label": "3",
+     "text": "On SMART ODR, the common online portal for disputes in the securities market, a dispute that conciliation does not settle can go to arbitration.",
+     "truth": true,
+     "why": "ODR stands for online dispute resolution. Conciliation always comes first there."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Investor Charter includes the vision and mission statement, the rights and responsibilities of investors, the grievance redressal mechanism and the do's and don'ts.",
+    "basis": "SEBI, Investor Charter: https://investor.sebi.gov.in/Investor-charter.html"
+   },
+   {
+    "claim": "SEBI issued broad guidelines to stock exchanges, depositories and market intermediaries, such as stockbrokers and merchant bankers, and advised them to develop their own charters.",
+    "basis": "SEBI, Investor Charter: https://investor.sebi.gov.in/Investor-charter.html"
+   },
+   {
+    "claim": "On the SMART ODR portal, conciliation is mandatory first; if it is unsuccessful, the matter may be taken up for online arbitration. The investor shall first take up the matter with the market participant and can then use SCORES or SMART ODR.",
+    "basis": "NSE, Online Dispute Resolution: https://www.nseindia.com/static/complaints/online-dispute-resolution"
+   },
+   {
+    "claim": "SCORES is the online complaints system of SEBI.",
+    "basis": "SEBI, Investor website, SEBI SCORES: https://investor.sebi.gov.in/sebi_scores.html"
+   }
+  ]
+ },
+ {
+  "id": "n16-17",
+  "point": "16.15",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the rules of the Securities and Exchange Board of India (SEBI) for algorithmic (algo) trading by retail investors, consider the following statements:\n\n1. An algo order sent through the API (computer link) of a broker carries an identification number given by the stock exchange.\n\n2. SEBI regulates the suppliers of algos in the same way as it regulates stock brokers.\n\n3. In a 'black box' algo, the user cannot see the logic on which the orders are based.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In algo trading, a computer programme places the orders by itself. SEBI wants small investors to use it safely, so it works through the **broker and the exchange**.\n\n- **Statement 1: correct.** This leaves an **audit trail**: the exchange can find out which algo an order came from.\n- **Statement 2: not correct.** SEBI does not regulate algo suppliers as such. They have to be **empanelled with the stock exchanges**, and the broker is the one who answers for them.\n- **Statement 3: correct.** So there is a special rule for these: the supplier has to register with SEBI as a **Research Analyst** and keep a research report on the algo. In a \"white box\" algo the logic is open to the user.\n\n**What changed after the book:** SEBI wrote these rules in February 2025, and they have applied to all brokers since 1 April 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the rules of the Securities and Exchange Board of India (SEBI) for algorithmic (algo) trading by retail investors, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An algo order sent through the API (computer link) of a broker carries an identification number given by the stock exchange.",
+     "truth": true,
+     "why": "This leaves an **audit trail**: the exchange can find out which algo an order came from."
+    },
+    {
+     "label": "2",
+     "text": "SEBI regulates the suppliers of algos in the same way as it regulates stock brokers.",
+     "truth": false,
+     "why": "SEBI does not regulate algo suppliers as such. They have to be **empanelled with the stock exchanges**, and the broker is the one who answers for them."
+    },
+    {
+     "label": "3",
+     "text": "In a 'black box' algo, the user cannot see the logic on which the orders are based.",
+     "truth": true,
+     "why": "So there is a special rule for these: the supplier has to register with SEBI as a **Research Analyst** and keep a research report on the algo. In a \"white box\" algo the logic is open to the user."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Algo orders flowing through the API of a broker are tagged with a unique identifier provided by the stock exchange, to establish an audit trail.",
+    "basis": "SEBI circular, Safer participation of retail investors in Algorithmic trading, 4 February 2025: https://www.sebi.gov.in/legal/circulars/feb-2025/safer-participation-of-retail-investors-in-algorithmic-trading_91614.html"
+   },
+   {
+    "claim": "Algo providers are not regulated by SEBI but have to be empanelled with the exchanges; the broker is the principal and the algo provider acts as its agent.",
+    "basis": "SEBI circular, Safer participation of retail investors in Algorithmic trading, 4 February 2025: https://www.sebi.gov.in/legal/circulars/feb-2025/safer-participation-of-retail-investors-in-algorithmic-trading_91614.html"
+   },
+   {
+    "claim": "Black box algos are those whose logic is not known to the user; their provider has to register as a Research Analyst and maintain a research report. In white box algos the logic is disclosed.",
+    "basis": "SEBI circular, Safer participation of retail investors in Algorithmic trading, 4 February 2025: https://www.sebi.gov.in/legal/circulars/feb-2025/safer-participation-of-retail-investors-in-algorithmic-trading_91614.html"
+   },
+   {
+    "claim": "Brokers that were ready could go live from 1 October 2025; the framework applies to all stock brokers with effect from 1 April 2026.",
+    "basis": "SEBI circular on the timeline for the algo framework, 30 September 2025: https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1759232056254.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-18",
+  "point": "16.16",
+  "asOf": "2026-12-21",
+  "stem": "With reference to a breakdown of trading systems in the Indian stock market, consider the following statements:\n\n1. If the system of a stock broker fails, the broker can close the open positions of its clients through a facility at the stock exchange.\n\n2. If the National Stock Exchange (NSE) breaks down, trading on BSE has to stop too until the NSE works again.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "If a system crashes while prices are moving, investors are stuck with their **open positions**. So there is one back-up for a failure at a broker and another for a failure at an exchange.\n\n- **Statement 1: correct.** It is called **Contingency Pool Trading**. The broker uses terminals inside the exchange, on the network of the exchange itself.\n- **Statement 2: not correct.** BSE stays open. Since April 2025, the NSE and BSE **stand in for each other**, so that investors still have a place to trade.\n\n**What changed after the book:** SEBI, the market regulator, closed the Investor Risk Reduction Access (IRRA) platform in May 2026. It had been started in October 2023 for the failure of a broker, but no broker had ever used it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a breakdown of trading systems in the Indian stock market, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If the system of a stock broker fails, the broker can close the open positions of its clients through a facility at the stock exchange.",
+     "truth": true,
+     "why": "It is called **Contingency Pool Trading**. The broker uses terminals inside the exchange, on the network of the exchange itself."
+    },
+    {
+     "label": "2",
+     "text": "If the National Stock Exchange (NSE) breaks down, trading on BSE has to stop too until the NSE works again.",
+     "truth": false,
+     "why": "BSE stays open. Since April 2025, the NSE and BSE **stand in for each other**, so that investors still have a place to trade."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Contingency Pool Trading facility of the stock exchanges allows stock brokers to square off outstanding open positions for their clients during business disruptions, on dedicated terminals within the premises of the exchange.",
+    "basis": "SEBI circular, Discontinuation of Investor Risk Reduction Access (IRRA) platform, 7 May 2026: https://www.sebi.gov.in/legal/circulars/may-2026/discontinuation-of-investor-risk-reduction-access-irra-platform_101300.html"
+   },
+   {
+    "claim": "The IRRA platform was operational from 1 October 2023, was not accessed by the stock brokers, and was discontinued with immediate effect on 7 May 2026.",
+    "basis": "SEBI circular, Discontinuation of Investor Risk Reduction Access (IRRA) platform, 7 May 2026: https://www.sebi.gov.in/legal/circulars/may-2026/discontinuation-of-investor-risk-reduction-access-irra-platform_101300.html"
+   },
+   {
+    "claim": "From 1 April 2025, the NSE acts as an alternative trading venue for BSE and vice versa in case of an outage.",
+    "basis": "SEBI circular, Business Continuity for Interoperable Segments of Stock Exchanges, 28 November 2024: https://www.sebi.gov.in/legal/circulars/nov-2024/business-continuity-for-interoperable-segments-of-stock-exchanges_89032.html"
+   }
+  ]
+ },
+ {
+  "id": "n16-19",
+  "point": "16.17",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Retail Direct Scheme of the Reserve Bank of India, consider the following statements:\n\n1. Non-resident Indians who are allowed to invest in Government securities can join it.\n\n2. In a primary auction, the investor under this scheme names the price that he or she wants to pay.\n\n3. It covers the securities of the Central Government but not those of the State Governments.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The scheme opens the market for Government securities, historically a market of large institutions, to **ordinary individuals**. They hold an account directly with the Reserve Bank, free of charge and without a middleman.\n\n- **Statement 1: correct.** The scheme is for individuals, living in India or abroad. Those abroad must be allowed to buy these securities under the **Foreign Exchange Management Act, 1999**.\n- **Statement 2: not correct.** Under this scheme, investors can bid only in the **non-competitive** part: they enter the amount, not a price. They pay the weighted average price of the successful competitive bids.\n- **Statement 3: not correct.** It covers both. The securities of the States are called **State Development Loans**.\n\nInvestors can buy in auctions, and can also buy and sell in the secondary market. Besides State Development Loans, the scheme covers Treasury Bills, dated Government securities and Sovereign Gold Bonds. No new gold bonds have come out since February 2024, but the old ones can still be traded.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Retail Direct Scheme of the Reserve Bank of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Non-resident Indians who are allowed to invest in Government securities can join it.",
+     "truth": true,
+     "why": "The scheme is for individuals, living in India or abroad. Those abroad must be allowed to buy these securities under the **Foreign Exchange Management Act, 1999**."
+    },
+    {
+     "label": "2",
+     "text": "In a primary auction, the investor under this scheme names the price that he or she wants to pay.",
+     "truth": false,
+     "why": "Under this scheme, investors can bid only in the **non-competitive** part: they enter the amount, not a price. They pay the weighted average price of the successful competitive bids."
+    },
+    {
+     "label": "3",
+     "text": "It covers the securities of the Central Government but not those of the State Governments.",
+     "truth": false,
+     "why": "It covers both. The securities of the States are called **State Development Loans**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Individual investors can open a Retail Direct Gilt account with the RBI; it is completely free of charge and does not involve any intermediary.",
+    "basis": "RBI, FAQ on the Retail Direct Scheme (page opened 21 December 2026): https://www.rbi.org.in/scripts/FAQView.aspx?Id=145"
+   },
+   {
+    "claim": "Primary auctions are open to them in the non-competitive segment only, by entering the amount without a price; allotment is at the weighted average price of the successful competitive bids.",
+    "basis": "RBI, FAQ on the Retail Direct Scheme (page opened 21 December 2026): https://www.rbi.org.in/scripts/FAQView.aspx?Id=145"
+   },
+   {
+    "claim": "They can buy in the primary and the secondary market: dated G-Secs, T-Bills, State Development Loans and Sovereign Gold Bonds. Non-resident retail investors eligible under FEMA, 1999 can also take part.",
+    "basis": "RBI, FAQ on the Retail Direct Scheme (page opened 21 December 2026): https://www.rbi.org.in/scripts/FAQView.aspx?Id=145"
+   },
+   {
+    "claim": "Major participants in the G-Secs market historically have been large institutional investors.",
+    "basis": "RBI, FAQ on the Government Securities Market in India (page opened 21 December 2026): https://www.rbi.org.in/Scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "No new series of Sovereign Gold Bonds has been issued since February 2024.",
+    "basis": "Outlook Business, July 2025: https://www.outlookbusiness.com/ampstories/markets/sovereign-gold-bond-issuance-paused-since-feb-2024heres-when-next-tranche-may-arrive"
+   }
+  ]
+ },
+ {
+  "id": "n16-20",
+  "point": "16.18",
+  "asOf": "2026-12-21",
+  "stem": "Government securities in India can be traded 'over the counter' or on the NDS-OM platform. How does trading on NDS-OM work?",
+  "options": {
+   "a": "Dealers settle a price on the telephone and report the deal afterwards",
+   "b": "Buyers send bids to the Reserve Bank of India for newly issued securities",
+   "c": "The Reserve Bank of India buys and sells at a price that it fixes each day",
+   "d": "Orders are matched on a screen and traders cannot see each other's names"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "NDS-OM stands for **Negotiated Dealing System – Order Matching**. It is an electronic screen on which buy and sell orders are matched by price, and at the same price the earlier order comes first. Because nobody knows who is on the other side, large and small traders are treated alike.\n\n- **(a)** is the **over the counter (OTC)** market. Such deals too are reported on NDS-OM, but only after the price is settled.\n- **(b)** is the **primary** market, where new securities are auctioned. NDS-OM is a secondary market.\n- **(c)** is wrong because the prices come from the orders of the traders.\n\n**What changed after the book:** since 2025, brokers registered with SEBI, the regulator of the stock market, can also give their individual clients access to NDS-OM.",
+  "facts": [
+   {
+    "claim": "NDS-OM is an anonymous, screen-based, order-driven electronic system introduced by the RBI in August 2005; anonymity ensures a level playing field; orders are matched by price and time priority.",
+    "basis": "RBI, FAQ on the Government Securities Market in India (page opened 21 December 2026): https://www.rbi.org.in/Scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "In the OTC (telephone) market the parties negotiate the price and quantity, and the deal has to be reported on NDS-OM.",
+    "basis": "RBI, FAQ on the Government Securities Market in India (page opened 21 December 2026): https://www.rbi.org.in/Scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "G-Secs are issued in the primary market through auctions conducted by the RBI; NDS-OM is a part of the secondary market.",
+    "basis": "RBI, FAQ on the Government Securities Market in India (page opened 21 December 2026): https://www.rbi.org.in/Scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "'Stock Broker Connect': a stock broker registered with SEBI provides access to NDS-OM to its individual clients with demat accounts.",
+    "basis": "RBI, Access Criteria for NDS-OM Directions, 2025, 7 February 2025 (updated 27 April 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13376"
+   }
+  ]
+ },
+ {
+  "id": "n16-21",
+  "point": "16.19",
+  "asOf": "2026-12-21",
+  "stem": "With reference to mutual funds in India, consider the following statements:\n\n1. A mutual fund is set up in the form of a trust.\n\n2. The asset management company holds the property of the fund in trust for the investors.\n\n3. The levies charged by the Government are kept outside the base expense ratio of a scheme.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "A mutual fund splits the work: one body **holds** the property on behalf of the investors, another **manages** it.\n\n- **Statement 1: correct.** A sponsor sets it up, and the fund raises money by selling **units** to the public.\n- **Statement 2: not correct.** That is the work of the **trustees**. The asset management company takes the investment decisions, and the trustees keep watch over it.\n- **Statement 3: correct.** The base expense ratio covers the costs of running the scheme. Government levies, transaction costs and brokerage (up to a limit) are added on top; the sum of all is the **total expense ratio**.\n\n**What changed after the book:** the base expense ratio is part of the new Mutual Funds Regulations of the Securities and Exchange Board of India (SEBI), in force from 1 April 2026. They set an upper limit on it for each kind of scheme.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to mutual funds in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A mutual fund is set up in the form of a trust.",
+     "truth": true,
+     "why": "A sponsor sets it up, and the fund raises money by selling **units** to the public."
+    },
+    {
+     "label": "2",
+     "text": "The asset management company holds the property of the fund in trust for the investors.",
+     "truth": false,
+     "why": "That is the work of the **trustees**. The asset management company takes the investment decisions, and the trustees keep watch over it."
+    },
+    {
+     "label": "3",
+     "text": "The levies charged by the Government are kept outside the base expense ratio of a scheme.",
+     "truth": true,
+     "why": "The base expense ratio covers the costs of running the scheme. Government levies, transaction costs and brokerage (up to a limit) are added on top; the sum of all is the **total expense ratio**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A mutual fund is established in the form of a trust by a sponsor and raises money by selling units to the public.",
+    "basis": "SEBI, Mutual Funds Regulations, 2026, last amended on October 10, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-mutual-funds-regulations-2026-last-amended-on-october-10-2026-_105356.html"
+   },
+   {
+    "claim": "The trustees hold the property of the mutual fund in trust for the benefit of the unit holders and oversee the asset management company, which manages the investments.",
+    "basis": "SEBI, Mutual Funds Regulations, 2026, last amended on October 10, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-mutual-funds-regulations-2026-last-amended-on-october-10-2026-_105356.html"
+   },
+   {
+    "claim": "The base expense ratio excludes statutory levies; the total expense ratio is the base expense ratio plus brokerage, transaction cost and statutory levies (regulations 66 and 67). A statutory levy is one imposed by the State or Central Government.",
+    "basis": "SEBI, Mutual Funds Regulations, 2026, last amended on October 10, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-mutual-funds-regulations-2026-last-amended-on-october-10-2026-_105356.html"
+   },
+   {
+    "claim": "The Regulations came into force on April 1, 2026 and set limits on the base expense ratio by the kind of scheme.",
+    "basis": "SEBI, Mutual Funds Regulations, 2026, last amended on October 10, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-mutual-funds-regulations-2026-last-amended-on-october-10-2026-_105356.html"
+   }
+  ]
+ },
+ {
+  "id": "n16-22",
+  "point": "16.19",
+  "asOf": "2026-12-21",
+  "stem": "With reference to a 'Specialised Investment Fund' (SIF) in India, consider the following statements:\n\n1. It is offered by a mutual fund, but it can follow more complex strategies than an ordinary scheme.\n\n2. It may take short positions through derivatives, within a limit.\n\n3. An investor who is not an accredited investor has to put in at least ₹10 lakh.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An SIF fills the gap between an ordinary **mutual fund** and a **Portfolio Management Service (PMS)**, which runs a separate portfolio for each client.\n\n- **Statement 1: correct.** It comes under the same regulations of the Securities and Exchange Board of India (SEBI) as mutual funds, but it is freer in how it invests and so carries more risk.\n- **Statement 2: correct.** A **short** position brings a gain when the price falls. Derivatives are contracts whose value follows the price of a share or an index.\n- **Statement 3: correct.** The limit is counted for all the strategies of one SIF taken together. **Accredited investors**, who are recognised as able to bear more risk, do not have to meet it.\n\nUnlike a PMS client, an SIF investor holds **units** of a common pool, as in a mutual fund.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a 'Specialised Investment Fund' (SIF) in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is offered by a mutual fund, but it can follow more complex strategies than an ordinary scheme.",
+     "truth": true,
+     "why": "It comes under the same regulations of the Securities and Exchange Board of India (SEBI) as mutual funds, but it is freer in how it invests and so carries more risk."
+    },
+    {
+     "label": "2",
+     "text": "It may take short positions through derivatives, within a limit.",
+     "truth": true,
+     "why": "A **short** position brings a gain when the price falls. Derivatives are contracts whose value follows the price of a share or an index."
+    },
+    {
+     "label": "3",
+     "text": "An investor who is not an accredited investor has to put in at least ₹10 lakh.",
+     "truth": true,
+     "why": "The limit is counted for all the strategies of one SIF taken together. **Accredited investors**, who are recognised as able to bear more risk, do not have to meet it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An SIF is a mutual fund product under the SEBI (Mutual Funds) Regulations, 2026, with greater portfolio flexibility, including limited unhedged short exposure through derivatives, and relatively higher risk; it bridges the gap between mutual fund schemes and PMS.",
+    "basis": "SEBI, FAQs on Specialized Investment Funds, 22 September 2026: https://www.sebi.gov.in/sebi_data/faqfiles/sep-2026/1790074512985.pdf"
+   },
+   {
+    "claim": "The minimum aggregate investment is ₹10 lakh at the PAN level across the strategies of an SIF; an accredited investor is exempt.",
+    "basis": "SEBI, FAQs on Specialized Investment Funds, 22 September 2026: https://www.sebi.gov.in/sebi_data/faqfiles/sep-2026/1790074512985.pdf"
+   },
+   {
+    "claim": "Investors in an SIF hold units of a pooled strategy, while PMS investors have an individually managed portfolio.",
+    "basis": "SEBI, FAQs on Specialized Investment Funds, 22 September 2026: https://www.sebi.gov.in/sebi_data/faqfiles/sep-2026/1790074512985.pdf"
+   },
+   {
+    "claim": "Short-selling means selling a security that one does not own.",
+    "basis": "US SEC, Investor.gov, Hedge Funds (page opened 21 December 2026): https://www.investor.gov/introduction-investing/investing-basics/investment-products/private-investment-funds/hedge-funds"
+   }
+  ]
+ },
+ {
+  "id": "n16-23",
+  "point": "16.20",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn India, a hedge fund may offer its units to the general public in the way that a mutual fund does.\n\n**Statement II:**  \nThe Securities and Exchange Board of India (SEBI) regulates hedge funds in India as a kind of Alternative Investment Fund.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A hedge fund is a **private pool** of money that is free to take bigger risks than a mutual fund, so it is kept for investors who can bear a loss.\n\n- **Statement I: not correct.** It has to raise its money through **private placement**, that is, from a limited number of chosen investors. In most cases each has to put in at least ₹1 crore.\n- **Statement II: correct.** They fall in **Category III**, the group for funds with diverse or complex trading strategies.\n\nHedge funds often borrow to invest more (leverage), use derivatives, and sell shares that they do not own (short selling). These methods can make both the gains and the losses larger.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In India, a hedge fund may offer its units to the general public in the way that a mutual fund does.",
+     "truth": false,
+     "why": "It has to raise its money through **private placement**, that is, from a limited number of chosen investors. In most cases each has to put in at least ₹1 crore."
+    },
+    {
+     "label": "2",
+     "text": "The Securities and Exchange Board of India (SEBI) regulates hedge funds in India as a kind of Alternative Investment Fund.",
+     "truth": true,
+     "why": "They fall in **Category III**, the group for funds with diverse or complex trading strategies."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Category III AIFs employ diverse or complex trading strategies and may employ leverage, including through derivatives; hedge funds are included.",
+    "basis": "SEBI, Alternative Investment Funds Regulations, 2012, last amended on October 15, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-alternative-investment-funds-regulations-2012-last-amended-on-october-15-2026-_105374.html"
+   },
+   {
+    "claim": "An AIF raises funds through private placement; the minimum investment is ₹1 crore, with exceptions such as employees of the fund and accredited investors.",
+    "basis": "SEBI, Alternative Investment Funds Regulations, 2012, last amended on October 15, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-alternative-investment-funds-regulations-2012-last-amended-on-october-15-2026-_105374.html"
+   },
+   {
+    "claim": "Hedge funds are private funds generally limited to investors who meet financial or sophistication criteria; they can use leverage, short-selling and derivatives, which magnify both gain and loss.",
+    "basis": "US SEC, Investor.gov, Hedge Funds (page opened 21 December 2026): https://www.investor.gov/introduction-investing/investing-basics/investment-products/private-investment-funds/hedge-funds"
+   },
+   {
+    "claim": "A mutual fund raises money by selling units to the public.",
+    "basis": "SEBI, Mutual Funds Regulations, 2026, last amended on October 10, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-mutual-funds-regulations-2026-last-amended-on-october-10-2026-_105356.html"
+   }
+  ]
+ },
+ {
+  "id": "n16-24",
+  "point": "16.21",
+  "asOf": "2026-12-21",
+  "stem": "The Government of India has used an Exchange Traded Fund (ETF) made up of the shares of Central Public Sector Enterprises (CPSEs). What did the Government gain from this fund?",
+  "options": {
+   "a": "It got loans against the shares of CPSEs without having to sell any",
+   "b": "It raised money by selling small stakes in several CPSEs together",
+   "c": "It brought fresh share capital into CPSEs that were making losses",
+   "d": "It gave the day-to-day control of CPSEs to a private fund manager"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "It is a tool of **disinvestment**. The Government places some of its shares in a basket of CPSEs with the fund, investors buy units of the fund, and the money goes to the Government.\n\n- **(a)** is wrong because the shares are sold, not pledged for a loan.\n- **(c)** is wrong because the Government sells its **own** existing shares; the companies do not issue new ones.\n- **(d)** is wrong because only a minority stake is sold.\n\nThe Department of Investment and Public Asset Management (DIPAM) says that this method is now **paused**. In many of these companies the share of the Government has come close to 51 per cent, and repeated sales were keeping investors away from public sector shares.",
+  "facts": [
+   {
+    "claim": "The CPSE-ETF lets the Government monetise its shareholding in the CPSEs that are part of the ETF basket; it is a tool for minority stake sale.",
+    "basis": "DIPAM, Frequently Asked Questions, question 6 (page opened 21 December 2026): https://dipam.gov.in/dipam-faq"
+   },
+   {
+    "claim": "An ETF is a basket of stocks that reflects an index and is traded through the day like any stock; the Government realised ₹98,949 crore of disinvestment proceeds from the CPSE-ETF and Bharat-22 ETF since 2016-17.",
+    "basis": "DIPAM, Frequently Asked Questions, question 6 (page opened 21 December 2026): https://dipam.gov.in/dipam-faq"
+   },
+   {
+    "claim": "Many stocks have reached close to the 51% level of Government equity, and repeated tranches acted as a disincentive for investors in PSU stocks; the Government has decided to pause equity ETFs as a tool for minority stake sale.",
+    "basis": "DIPAM, Frequently Asked Questions, question 6 (page opened 21 December 2026): https://dipam.gov.in/dipam-faq"
+   }
+  ]
+ },
+ {
+  "id": "n16-25",
+  "point": "16.22",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nAn index Exchange Traded Fund (ETF) usually costs its investors less than an actively managed share fund.\n\n**Statement II:**  \nThe manager of an index ETF copies an index and does not have to pick shares.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "An index ETF is a **passive** fund: it tries to match the market, not to beat it.\n\n- **Statement I: correct.** The Securities and Exchange Board of India (SEBI) also sets a lower limit on the yearly charges of index funds and ETFs than on those of most other share schemes.\n- **Statement II: correct.** The fund holds the shares of the index in the same proportion as the index. Fewer research staff are needed, and this keeps the cost low. So Statement II **explains** Statement I.\n\nA low cost does not mean a low risk. If the index falls, the fund falls with it. Its return can also differ a little from the index because of costs; this gap is called the **tracking error**.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An index Exchange Traded Fund (ETF) usually costs its investors less than an actively managed share fund.",
+     "truth": true,
+     "why": "The Securities and Exchange Board of India (SEBI) also sets a lower limit on the yearly charges of index funds and ETFs than on those of most other share schemes."
+    },
+    {
+     "label": "2",
+     "text": "The manager of an index ETF copies an index and does not have to pick shares.",
+     "truth": true,
+     "why": "The fund holds the shares of the index in the same proportion as the index. Fewer research staff are needed, and this keeps the cost low. So Statement II **explains** Statement I."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Index funds generally follow a passive style; the manager does not actively pick securities and does not need research analysts, which could mean lower costs. Not all index funds cost less than active funds.",
+    "basis": "US SEC, Investor.gov, Index Funds (page opened 21 December 2026): https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-4"
+   },
+   {
+    "claim": "An index fund has the same general risks as the securities in the index; it may not perfectly track the index because of fees and trading costs (tracking error).",
+    "basis": "US SEC, Investor.gov, Index Funds (page opened 21 December 2026): https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-4"
+   },
+   {
+    "claim": "The base expense ratio is capped at 0.90% for index funds and ETFs, against 2.10% on the first ₹500 crore of assets for open-ended equity-oriented schemes.",
+    "basis": "SEBI, Mutual Funds Regulations, 2026, last amended on October 10, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-mutual-funds-regulations-2026-last-amended-on-october-10-2026-_105356.html"
+   },
+   {
+    "claim": "Index funds and ETFs invest in the securities of an index in the same proportion as the index.",
+    "basis": "SEBI, Mutual Funds Regulations, 2026, last amended on October 10, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-mutual-funds-regulations-2026-last-amended-on-october-10-2026-_105356.html"
+   }
+  ]
+ },
+ {
+  "id": "n16-26",
+  "point": "16.23",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the 'spot bitcoin Exchange Traded Funds (ETFs)' allowed in the United States of America, consider the following statements:\n\n1. The fund holds bitcoin itself, so its investors do not have to store any.\n\n2. By allowing these funds in January 2024, the US market regulator certified bitcoin as a safe investment.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A spot bitcoin ETF gives an investor the ups and downs of bitcoin **through an ordinary listed fund**.\n\n- **Statement 1: correct.** That is the meaning of **spot**: the fund owns the asset, not a contract on its future price. Investors buy and sell units of the fund on a stock exchange.\n- **Statement 2: not correct.** The Securities and Exchange Commission (SEC) said clearly that it **did not approve or endorse bitcoin**. It allowed only the listing and trading of the funds, and told investors to stay careful.\n\n**What changed after the book:** in September 2025 the SEC approved general listing rules, so exchanges can list funds that hold commodities, including digital assets, without asking for permission each time, if the fund meets those rules.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the 'spot bitcoin Exchange Traded Funds (ETFs)' allowed in the United States of America, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The fund holds bitcoin itself, so its investors do not have to store any.",
+     "truth": true,
+     "why": "That is the meaning of **spot**: the fund owns the asset, not a contract on its future price. Investors buy and sell units of the fund on a stock exchange."
+    },
+    {
+     "label": "2",
+     "text": "By allowing these funds in January 2024, the US market regulator certified bitcoin as a safe investment.",
+     "truth": false,
+     "why": "The Securities and Exchange Commission (SEC) said clearly that it **did not approve or endorse bitcoin**. It allowed only the listing and trading of the funds, and told investors to stay careful."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "On 10 January 2024 the SEC allowed the first US ETFs that hold bitcoin; investors get exposure to the spot bitcoin market without having to hold bitcoin in custody themselves.",
+    "basis": "Simpson Thacher & Bartlett, SEC Approves Spot Bitcoin ETFs, 8 April 2024: https://www.stblaw.com/about-us/publications/view/2024/04/08/a-landmark-decision-for-the-cryptocurrency-markets-sec-approves-spot-bitcoin-etfs-registered-funds-regulatory-update"
+   },
+   {
+    "claim": "The SEC approved the listing and trading of certain spot bitcoin products but \"did not approve or endorse bitcoin\", and asked investors to remain cautious.",
+    "basis": "US SEC, Statement on the Approval of Spot Bitcoin Exchange-Traded Products, 10 January 2024: https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023"
+   },
+   {
+    "claim": "In September 2025 the SEC approved generic listing standards for products that hold spot commodities, including digital assets, without a separate proposed rule change for each.",
+    "basis": "US SEC press release 2025-121, September 2025: https://www.sec.gov/newsroom/press-releases/2025-121-sec-approves-generic-listing-standards-commodity-based-trust-shares"
+   }
+  ]
+ },
+ {
+  "id": "n16-27",
+  "point": "16.24",
+  "asOf": "2026-12-21",
+  "stem": "With reference to Alternative Investment Funds (AIFs) in India, consider the following statements:\n\n1. Category I and Category II funds are free to borrow in order to make bigger investments.\n\n2. They collect money through private placement and not through an offer to the public.\n\n3. Such a fund may be set up as a trust, a company or a limited liability partnership.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An AIF is a **privately pooled** fund for investors with large sums. The Securities and Exchange Board of India (SEBI) allows it more freedom than a mutual fund, but not the same freedom in every category.\n\n- **Statement 1: not correct.** They may borrow only for a **short, temporary need** of money, within tight limits. Borrowing to invest more (leverage) is open to Category III funds, such as hedge funds.\n- **Statement 2: correct.** This is a main difference from a **mutual fund**, which sells its units to the public.\n- **Statement 3: correct.** Any other body corporate is allowed too. A mutual fund, by contrast, has to be a trust.\n\nThe smallest investment is ₹1 crore in most cases. Category I covers areas such as start-ups, small businesses, social ventures and infrastructure; Category II covers funds such as private equity and debt funds.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Alternative Investment Funds (AIFs) in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Category I and Category II funds are free to borrow in order to make bigger investments.",
+     "truth": false,
+     "why": "They may borrow only for a **short, temporary need** of money, within tight limits. Borrowing to invest more (leverage) is open to Category III funds, such as hedge funds."
+    },
+    {
+     "label": "2",
+     "text": "They collect money through private placement and not through an offer to the public.",
+     "truth": true,
+     "why": "This is a main difference from a **mutual fund**, which sells its units to the public."
+    },
+    {
+     "label": "3",
+     "text": "Such a fund may be set up as a trust, a company or a limited liability partnership.",
+     "truth": true,
+     "why": "Any other body corporate is allowed too. A mutual fund, by contrast, has to be a trust."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Category I and II AIFs may not borrow or engage in leverage except to meet temporary funding needs for not more than thirty days, on not more than four occasions a year and not more than ten per cent of the investable funds; Category III AIFs may engage in leverage or borrow, subject to conditions.",
+    "basis": "SEBI, Alternative Investment Funds Regulations, 2012, last amended on October 15, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-alternative-investment-funds-regulations-2012-last-amended-on-october-15-2026-_105374.html"
+   },
+   {
+    "claim": "An AIF raises funds through private placement; it is a privately pooled investment vehicle set up as a trust, a company, a limited liability partnership or a body corporate; the minimum investment is ₹1 crore, with exceptions.",
+    "basis": "SEBI, Alternative Investment Funds Regulations, 2012, last amended on October 15, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-alternative-investment-funds-regulations-2012-last-amended-on-october-15-2026-_105374.html"
+   },
+   {
+    "claim": "Category I includes funds investing in start-ups, SMEs, social ventures and infrastructure; Category II includes private equity and debt funds; Category III includes hedge funds.",
+    "basis": "SEBI, Alternative Investment Funds Regulations, 2012, last amended on October 15, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-alternative-investment-funds-regulations-2012-last-amended-on-october-15-2026-_105374.html"
+   },
+   {
+    "claim": "A mutual fund is constituted in the form of a trust and sells units to the public.",
+    "basis": "SEBI, Mutual Funds Regulations, 2026, last amended on October 10, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-mutual-funds-regulations-2026-last-amended-on-october-10-2026-_105356.html"
+   }
+  ]
+ },
+ {
+  "id": "n16-28",
+  "point": "16.25",
+  "stem": "A farmer buys a put option that lets him sell his crop at ₹50 per kg on a fixed date. He pays a premium of ₹3 per kg for it. On that date the market price is ₹60 per kg. If he chooses what is best for him, how much does he earn per kg after taking the premium into account?",
+  "options": {
+   "a": "₹47",
+   "b": "₹50",
+   "c": "₹57",
+   "d": "₹60"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A put option gives its buyer the **right to sell** at a fixed price, but no duty to do so. As the market pays more (₹60) than the option (₹50), he lets the option lapse and sells in the market. The premium is gone in any case, so he earns 60 − 3 = **₹57**.\n\n- **(a)** is what he would earn if he used the option: 50 − 3. That is his **lowest** possible earning, however far the price falls.\n- **(b)** is what a **futures contract** at ₹50 would give. A futures contract binds both sides, so he could not gain from the higher price.\n- **(d)** forgets the premium.\n\nSo a put option works like an insurance policy: for a small cost it protects against a fall and leaves the gain from a rise.",
+  "facts": [
+   {
+    "claim": "A put option gives the buyer the right to sell at the strike price; if the market price is above the strike price at expiry, the option expires worthless and the buyer loses the premium, which is paid up front and is not refundable.",
+    "basis": "US SEC, Investor Bulletin: An Introduction to Options (page opened 21 December 2026): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63"
+   },
+   {
+    "claim": "The buyer of an option can lose no more than the premium paid.",
+    "basis": "US SEC, Investor Bulletin: An Introduction to Options (page opened 21 December 2026): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-63"
+   },
+   {
+    "claim": "A futures contract obligates each party to fulfil the contract at the specified price.",
+    "basis": "US CFTC, Futures Glossary (page opened 21 December 2026): https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm"
+   }
+  ]
+ },
+ {
+  "id": "n16-29",
+  "point": "16.26",
+  "stem": "The Economic Survey 2024-25 named 'financialisation' as a risk that India must guard against. What did the Survey mean by this word?",
+  "options": {
+   "a": "Households moving their savings from gold and land into shares and funds",
+   "b": "Banks lending much more to consumers than to factories and farms",
+   "c": "The Government meeting a growing part of its deficit from foreign loans",
+   "d": "Financial markets coming to dominate policy and economic outcomes"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Survey warned against a **finance sector that grows too powerful** for the real economy. In advanced economies this led to very high public and private debt, growth that leaned on rising asset prices, and more inequality.\n\n- **(a)** is the financialisation of household **savings**. The Survey speaks of it as a gain that comes with a growing capital market.\n- **(b)** The Survey does note that the share of consumer loans has grown, but as a separate trend.\n- **(c)** is about public borrowing, not about the power of markets.\n\n**Sachetisation** is a different idea: selling a financial product in very small packs, like a shampoo sachet, so that people with low incomes can join. An example is the **₹250 'Chhoti SIP'** (systematic investment plan) of mutual funds, started by the market regulator SEBI in February 2025.",
+  "facts": [
+   {
+    "claim": "The dominance of financial markets in shaping policy and macroeconomic outcomes is 'financialisation'; in advanced economies it led to unprecedented public and private debt, growth overly reliant on rising asset prices, and more inequality.",
+    "basis": "Economic Survey 2024-25, chapter 2, paragraph 2.90: https://www.indiabudget.gov.in/budget2025-26/economicsurvey/doc/eschapter/echap02.pdf"
+   },
+   {
+    "claim": "Capital markets support capital formation, the financialisation of domestic savings and wealth creation (paragraph 2.41); the share of consumer credit in bank credit rose from 18.3 to 32.4 per cent between FY14 and FY24 (paragraph 2.89).",
+    "basis": "Economic Survey 2024-25, chapter 2: https://www.indiabudget.gov.in/budget2025-26/economicsurvey/doc/eschapter/echap02.pdf"
+   },
+   {
+    "claim": "Sachetisation of mutual funds: a small-ticket SIP of ₹250 to draw in low-income groups and widen financial inclusion.",
+    "basis": "Zerodha Fund House, Sachetisation of Mutual Funds, 2025: https://www.zerodhafundhouse.com/blog/sachetisation-small-ticket-sips-rs-250/"
+   },
+   {
+    "claim": "SEBI introduced the ₹250 Chhoti SIP scheme in February 2025.",
+    "basis": "Business Standard, Chhoti SIPs gain scale but face high exit rush, 15 July 2026: https://www.business-standard.com/markets/news/chhoti-sips-gain-scale-but-face-high-exit-rush-amid-west-asia-conflict-126071501524_1.html"
+   }
+  ]
+ },
+ {
+  "id": "n16-30",
+  "point": "16.27",
+  "asOf": "2026-12-21",
+  "stem": "With reference to swaps in the financial market, consider the following statements:\n\n1. In an interest rate swap, the two sides hand over the loan amount to each other along with the interest.\n\n2. In a credit default swap, the buyer of protection pays a premium at regular intervals to the seller.\n\n3. In a total return swap, one side passes on all the gains and losses of an asset in return for a fixed or floating rate.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In a swap, two parties agree to exchange payments. What they swap is a **risk**: of interest rates, of a default, or of the price of an asset.\n\n- **Statement 1: not correct.** They exchange only the **interest payments**. These are worked out on a \"notional principal\", an amount that is used for the sum but does not change hands.\n- **Statement 2: correct.** In return the seller pays if a **credit event**, such as a default by the borrower, takes place. It works like insurance on a loan or bond.\n- **Statement 3: correct.** So the other side bears the ups and downs of the asset **without buying it**.\n\n**What changed after the book:** new directions of the Reserve Bank of India, issued in June 2026, allow total return swaps on corporate bonds and derivatives on credit indices.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to swaps in the financial market, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In an interest rate swap, the two sides hand over the loan amount to each other along with the interest.",
+     "truth": false,
+     "why": "They exchange only the **interest payments**. These are worked out on a \"notional principal\", an amount that is used for the sum but does not change hands."
+    },
+    {
+     "label": "2",
+     "text": "In a credit default swap, the buyer of protection pays a premium at regular intervals to the seller.",
+     "truth": true,
+     "why": "In return the seller pays if a **credit event**, such as a default by the borrower, takes place. It works like insurance on a loan or bond."
+    },
+    {
+     "label": "3",
+     "text": "In a total return swap, one side passes on all the gains and losses of an asset in return for a fixed or floating rate.",
+     "truth": true,
+     "why": "So the other side bears the ups and downs of the asset **without buying it**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An interest rate swap is the exchange of a stream of agreed interest payments on a notional principal amount during a specified period.",
+    "basis": "RBI, Rupee Interest Rate Derivatives Directions, 2025, 8 December 2025 (updated 22 September 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13214"
+   },
+   {
+    "claim": "The interest is worked out on a specified amount called the notional principal; in the entry on forward rate agreements, the notional amount is one that is never actually exchanged.",
+    "basis": "US CFTC, Futures Glossary (page opened 21 December 2026): https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm"
+   },
+   {
+    "claim": "In a CDS the protection buyer makes periodic payments (premium) to the protection seller, who commits to pay in the case of a credit event of a reference entity.",
+    "basis": "RBI, Credit Derivatives Directions, 2026, 25 June 2026 (updated 22 September 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13552"
+   },
+   {
+    "claim": "In a total return swap the total return payer transfers the entire economic performance of a reference asset and receives a fixed or floating rate.",
+    "basis": "RBI, Credit Derivatives Directions, 2026, 25 June 2026 (updated 22 September 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13552"
+   },
+   {
+    "claim": "The 2026 Directions introduce derivatives on credit indices and total return swaps on corporate bonds.",
+    "basis": "RBI, Credit Derivatives Directions, 2026, 25 June 2026 (updated 22 September 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13552"
+   }
+  ]
+ },
+ {
+  "id": "n16-31",
+  "point": "16.28",
+  "asOf": "2026-12-21",
+  "stem": "With reference to Participatory Notes (P-notes) on Indian securities, consider the following statements:\n\n1. They are issued outside India by a registered foreign portfolio investor against Indian securities that it holds.\n\n2. The holder of a P-note is free to sell it to any other foreign investor.\n\n3. The issuer cannot base a new P-note on derivatives.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "With a P-note, a foreign investor gains from the Indian market **without registering here**: it buys a claim on an Indian share from another foreign investor that is registered.\n\n- **Statement 1: correct.** In the rules of the Securities and Exchange Board of India (SEBI) they are a kind of **offshore derivative instrument (ODI)**: their value follows the Indian security that lies behind them.\n- **Statement 2: not correct.** It may go only to a person who also meets the SEBI conditions for holding one, and in most cases the **issuer has to agree first**. So SEBI can find out who stands behind the money.\n- **Statement 3: correct.** Only securities, such as shares and bonds, may lie behind it, and the issuer has to hold **the same security** in the same quantity.\n\nThe ban on derivatives dates from December 2024. SEBI also told issuers to use a separate registration for this business, except for P-notes on Government securities.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Participatory Notes (P-notes) on Indian securities, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "They are issued outside India by a registered foreign portfolio investor against Indian securities that it holds.",
+     "truth": true,
+     "why": "In the rules of the Securities and Exchange Board of India (SEBI) they are a kind of **offshore derivative instrument (ODI)**: their value follows the Indian security that lies behind them."
+    },
+    {
+     "label": "2",
+     "text": "The holder of a P-note is free to sell it to any other foreign investor.",
+     "truth": false,
+     "why": "It may go only to a person who also meets the SEBI conditions for holding one, and in most cases the **issuer has to agree first**. So SEBI can find out who stands behind the money."
+    },
+    {
+     "label": "3",
+     "text": "The issuer cannot base a new P-note on derivatives.",
+     "truth": true,
+     "why": "Only securities, such as shares and bonds, may lie behind it, and the issuer has to hold **the same security** in the same quantity."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An offshore derivative instrument is any instrument, by whatever name called, issued overseas by a foreign portfolio investor against securities held by it in India.",
+    "basis": "SEBI, Foreign Portfolio Investors Regulations, 2019, last amended on July 07, 2026: https://www.sebi.gov.in/legal/regulations/jul-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-regulations-2019-last-amended-on-july-07-2026-_102902.html"
+   },
+   {
+    "claim": "ODIs may be issued or transferred only to persons who meet the conditions of regulation 21, and a transfer needs the prior consent of the foreign portfolio investor unless the receiver is pre-approved; the issuer has to disclose the terms and the parties to SEBI.",
+    "basis": "SEBI, Foreign Portfolio Investors Regulations, 2019, last amended on July 07, 2026: https://www.sebi.gov.in/legal/regulations/jul-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-regulations-2019-last-amended-on-july-07-2026-_102902.html"
+   },
+   {
+    "claim": "P-notes let foreign funds invest in Indian securities without registering onshore; large ODI subscribers face granular disclosure.",
+    "basis": "Business Standard, Sebi mandates granular disclosures for ODIs, 17 December 2024: https://www.business-standard.com/markets/news/sebi-mandates-granular-disclosures-for-odis-restricts-derivatives-124121701237_1.html"
+   },
+   {
+    "claim": "An FPI shall not issue ODIs with derivatives as underlying; ODIs have to be fully hedged with the same securities on a one-to-one basis and issued through a separate dedicated registration.",
+    "basis": "SEBI circular, Measures to address regulatory arbitrage with respect to Offshore Derivative Instruments, 17 December 2024: https://www.sebi.gov.in/legal/circulars/dec-2024/measures-to-address-regulatory-arbitrage-with-respect-to-offshore-derivative-instruments-odis-and-fpis-with-segregated-portfolios-vis-vis-fpis_89986.html"
+   }
+  ]
+ },
+ {
+  "id": "n16-32",
+  "point": "16.29",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the tax on gains from investments under the Income-tax Act, 2025, as amended by the Finance Act, 2026, consider the following statements:\n\n1. A loss on the sale of a crypto asset can be adjusted against a profit on shares.\n\n2. The money that a shareholder gets when a company buys back its shares is taxed as a dividend.\n\n3. For listed shares sold on an exchange, the tax rate is higher on short-term gains than on long-term gains.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The law treats different assets differently: it is **kind to long-term holders of shares** and strict on crypto.\n\n- **Statement 1: not correct.** A loss on a **virtual digital asset** cannot be set off against any other income, nor carried forward to later years. Gains on such assets are taxed at 30 per cent.\n- **Statement 2: not correct.** Since April 2026 it is taxed as **capital gains**, so the shareholder first subtracts what the shares had cost. Promoters pay some extra tax.\n- **Statement 3: correct.** It is 20 per cent on short-term gains. On long-term gains it is 12.5 per cent, and only on the part above ₹1.25 lakh in a year.\n\n**What changed after the book:** the new Income-tax Act and the new rule on buy-backs apply from 1 April 2026. From the same day the **Securities Transaction Tax** on futures and options also went up, to check speculation.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the tax on gains from investments under the Income-tax Act, 2025, as amended by the Finance Act, 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A loss on the sale of a crypto asset can be adjusted against a profit on shares.",
+     "truth": false,
+     "why": "A loss on a **virtual digital asset** cannot be set off against any other income, nor carried forward to later years. Gains on such assets are taxed at 30 per cent."
+    },
+    {
+     "label": "2",
+     "text": "The money that a shareholder gets when a company buys back its shares is taxed as a dividend.",
+     "truth": false,
+     "why": "Since April 2026 it is taxed as **capital gains**, so the shareholder first subtracts what the shares had cost. Promoters pay some extra tax."
+    },
+    {
+     "label": "3",
+     "text": "For listed shares sold on an exchange, the tax rate is higher on short-term gains than on long-term gains.",
+     "truth": true,
+     "why": "It is 20 per cent on short-term gains. On long-term gains it is 12.5 per cent, and only on the part above ₹1.25 lakh in a year."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Income from the transfer of a virtual digital asset is taxed at 30%; no set-off of the loss against other income and no carry-forward is allowed (section 194).",
+    "basis": "Income-tax Act, 2025, section 194: https://www.incometaxindia.gov.in/w/section-194-78"
+   },
+   {
+    "claim": "What a shareholder receives in a buy-back, less the cost of acquisition, is capital gains; promoters pay an additional tax; as substituted by Act No. 4 of 2026 with effect from 1 April 2026 (section 69).",
+    "basis": "Income-tax Act, 2025, section 69: https://www.incometaxindia.gov.in/w/section-69-127"
+   },
+   {
+    "claim": "Short-term gains on equity shares whose sale is chargeable to securities transaction tax: 20% (section 196).",
+    "basis": "Income-tax Act, 2025, section 196: https://www.incometaxindia.gov.in/w/section-196-78"
+   },
+   {
+    "claim": "Long-term gains on equity shares with securities transaction tax paid: 12.5% on gains exceeding ₹1,25,000 (section 198).",
+    "basis": "Income-tax Act, 2025, section 198: https://www.incometaxindia.gov.in/w/section-198-78"
+   },
+   {
+    "claim": "From April 1, 2026 the securities transaction tax rose on futures (0.02% to 0.05%) and on options, to address the disproportionate increase in speculation.",
+    "basis": "Union Budget 2026-27, Memorandum explaining the provisions in the Finance Bill, 2026: https://www.indiabudget.gov.in/doc/memo.pdf"
+   },
+   {
+    "claim": "The new rates of securities transaction tax came into force on April 1, 2026.",
+    "basis": "Business Today, Stock market: new rules from April 1, 31 March 2026: https://www.businesstoday.in/markets/story/stock-market-new-rules-from-april-1-key-changes-for-traders-investors-523254-2026-03-31"
+   },
+   {
+    "claim": "The Income-tax Act, 2025 comes into effect from 1 April 2026.",
+    "basis": "Union Budget 2026-27, Budget Speech, 1 February 2026, paragraph 99: https://www.indiabudget.gov.in/doc/budget_speech.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-33",
+  "point": "16.30",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the commodity derivatives market in India, consider the following statements:\n\n1. The Forward Markets Commission was merged with the Securities and Exchange Board of India (SEBI) in 2015.\n\n2. Foreign portfolio investors are allowed to trade in futures of farm goods on Indian exchanges.\n\n3. Trading in commodity futures is governed by the Forward Contracts (Regulation) Act, 1952.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Commodity derivatives moved from a regulator of their own to the **regulator of the securities market**.\n\n- **Statement 1: correct.** The Budget of 2015-16 had proposed it, to strengthen regulation and to reduce wild speculation. SEBI is now the regulator of both the share market and the commodity derivatives market.\n- **Statement 2: not correct.** They may take part only in contracts on goods that are **not** farm goods.\n- **Statement 3: not correct.** That Act was **repealed** at the time of the merger. The Securities Contracts (Regulation) Act, 1956 was amended to make the merger possible.\n\nFarm goods are still handled with special care. SEBI has stopped derivatives trading in seven of them, among them wheat, chana, moong and mustard seed, until 31 March 2027.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the commodity derivatives market in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Forward Markets Commission was merged with the Securities and Exchange Board of India (SEBI) in 2015.",
+     "truth": true,
+     "why": "The Budget of 2015-16 had proposed it, to strengthen regulation and to reduce wild speculation. SEBI is now the regulator of both the share market and the commodity derivatives market."
+    },
+    {
+     "label": "2",
+     "text": "Foreign portfolio investors are allowed to trade in futures of farm goods on Indian exchanges.",
+     "truth": false,
+     "why": "They may take part only in contracts on goods that are **not** farm goods."
+    },
+    {
+     "label": "3",
+     "text": "Trading in commodity futures is governed by the Forward Contracts (Regulation) Act, 1952.",
+     "truth": false,
+     "why": "That Act was **repealed** at the time of the merger. The Securities Contracts (Regulation) Act, 1956 was amended to make the merger possible."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The FMC was merged with SEBI on 28 September 2015, as proposed in the Budget for 2015-16 \"to strengthen regulation of commodity forward markets and reduce wild speculation\".",
+    "basis": "SEBI press release, merger of the Forward Markets Commission with SEBI, 28 September 2015: https://www.sebi.gov.in/sebi_data/docfiles/32029_t.html"
+   },
+   {
+    "claim": "The Forward Contracts (Regulation) Act, 1952 was repealed with effect from September 29, 2015; the Finance Act, 2015 provided for amending the Securities Contracts (Regulation) Act, 1956.",
+    "basis": "SEBI press release, merger of the Forward Markets Commission with SEBI, 28 September 2015: https://www.sebi.gov.in/sebi_data/docfiles/32029_t.html"
+   },
+   {
+    "claim": "FPIs may participate in non-agricultural commodity derivative contracts and in indices of such commodities (only in cash-settled contracts until the new circular takes effect on 1 June 2027).",
+    "basis": "SEBI circular, FPI Participation in Exchange Traded Commodity Derivatives, 27 November 2026: https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html"
+   },
+   {
+    "claim": "The suspension of derivatives trading in seven commodities (paddy non-basmati, wheat, chana, mustard seeds, soya bean, crude palm oil, moong) is extended till March 31, 2027.",
+    "basis": "SEBI press release 21/2026, 27 March 2026: https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774619992149.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-34",
+  "point": "16.31",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Financial Stability and Development Council (FSDC), consider the following statements:\n\n1. Its work covers financial literacy and financial inclusion.\n\n2. It keeps watch over large financial groups that do business in several fields at once.\n\n3. The heads of the financial regulators are not members of it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "India has a separate regulator for banks, for the securities market, for insurance and for pensions. The FSDC is the **common table** at which they meet the Government.\n\n- **Statement 1: correct.** As its name says, it looks after the **development** of the financial sector as well as its stability.\n- **Statement 2: correct.** Such a group, called a **financial conglomerate**, may own a bank, an insurer and a mutual fund together, so no single regulator sees the whole of it.\n- **Statement 3: not correct.** They are **members** of it: the heads of the Reserve Bank and of the regulators of securities, insurance, pensions, insolvency and the international financial centres.\n\nThe Union Finance Minister chairs the Council, while the Governor of the Reserve Bank chairs its Sub-Committee. The Council was set up by a notification of the Government in December 2010.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Financial Stability and Development Council (FSDC), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its work covers financial literacy and financial inclusion.",
+     "truth": true,
+     "why": "As its name says, it looks after the **development** of the financial sector as well as its stability."
+    },
+    {
+     "label": "2",
+     "text": "It keeps watch over large financial groups that do business in several fields at once.",
+     "truth": true,
+     "why": "Such a group, called a **financial conglomerate**, may own a bank, an insurer and a mutual fund together, so no single regulator sees the whole of it."
+    },
+    {
+     "label": "3",
+     "text": "The heads of the financial regulators are not members of it.",
+     "truth": false,
+     "why": "They are **members** of it: the heads of the Reserve Bank and of the regulators of securities, insurance, pensions, insolvency and the international financial centres."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The FSDC was constituted by a government notification dated December 30, 2010; it is chaired by the Union Finance Minister and its sub-committee by the RBI Governor.",
+    "basis": "KNN India, Nirmala Sitharaman chairs 30th FSDC meeting, 24 October 2026: https://knnindia.co.in/news/newsdetails/sectors/financefintech/nirmala-sitharaman-chairs-30th-fsdc-meeting-on-financial-stability-regulatory-coordination"
+   },
+   {
+    "claim": "It is a forum for financial stability, financial sector development and coordination among regulators; its mandate also covers financial literacy, financial inclusion and oversight of large financial conglomerates.",
+    "basis": "KNN India, Nirmala Sitharaman chairs 30th FSDC meeting, 24 October 2026: https://knnindia.co.in/news/newsdetails/sectors/financefintech/nirmala-sitharaman-chairs-30th-fsdc-meeting-on-financial-stability-regulatory-coordination"
+   },
+   {
+    "claim": "The Council includes the RBI Governor, senior Finance Ministry officials and the heads of key financial regulators; the chairpersons of SEBI, IRDAI, IFSCA, PFRDA and IBBI attended its meeting of October 2026.",
+    "basis": "KNN India, Nirmala Sitharaman chairs 30th FSDC meeting, 24 October 2026: https://knnindia.co.in/news/newsdetails/sectors/financefintech/nirmala-sitharaman-chairs-30th-fsdc-meeting-on-financial-stability-regulatory-coordination"
+   },
+   {
+    "claim": "The Governor chaired the meeting of the FSDC Sub-Committee in May 2026.",
+    "basis": "RBI press release on the FSDC Sub-Committee, May 2026: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62739"
+   }
+  ]
+ },
+ {
+  "id": "n16-35",
+  "point": "16.32",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | International body | What it does |\n| --- | --- | --- |\n| 1. | Financial Action Task Force (FATF) | Sets standards against money laundering and the financing of terrorism |\n| 2. | Egmont Group | Links the financial intelligence units of different countries |\n| 3. | Financial Stability Board (FSB) | Makes rules that are legally binding on its member countries |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "All three pairs",
+   "d": "None of the pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "FATF fights **dirty money**, while the FSB guards against a **crisis of the financial system**.\n\n- **Pair 1: correct.** Its standards are known as the **Forty Recommendations**. It also names the countries with weak controls, in lists often called \"grey\" and \"black\".\n- **Pair 2: correct.** A financial intelligence unit collects reports of suspicious money dealings. The group helps these units to **share information** safely.\n- **Pair 3: not correct.** Its decisions are **not legally binding**. It watches over the world financial system, gives advice, and works by persuasion among its members.\n\nThe FSB was set up in April 2009 in place of the Financial Stability Forum. India is a member of it. Vivek Aggarwal of India has been the Vice President of the FATF since July 2026.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Financial Action Task Force (FATF) – Sets standards against money laundering and the financing of terrorism",
+     "truth": true,
+     "why": "Its standards are known as the **Forty Recommendations**. It also names the countries with weak controls, in lists often called \"grey\" and \"black\"."
+    },
+    {
+     "label": "2",
+     "text": "Egmont Group – Links the financial intelligence units of different countries",
+     "truth": true,
+     "why": "A financial intelligence unit collects reports of suspicious money dealings. The group helps these units to **share information** safely."
+    },
+    {
+     "label": "3",
+     "text": "Financial Stability Board (FSB) – Makes rules that are legally binding on its member countries",
+     "truth": false,
+     "why": "Its decisions are **not legally binding**. It watches over the world financial system, gives advice, and works by persuasion among its members."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "International body",
+    "What it does"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "FATF is an inter-governmental body that sets standards to combat money laundering and terrorist financing (the Forty Recommendations); the Egmont Group is an international network that improves communication among financial intelligence units.",
+    "basis": "Financial Intelligence Unit – India, International Organisations (page opened 21 December 2026): https://fiuindia.gov.in/files/International/International.html"
+   },
+   {
+    "claim": "FATF keeps a grey list (increased monitoring) and a black list; in June 2026 it approved the nomination of Vivek Aggarwal of India as its next Vice President.",
+    "basis": "US Treasury, readout of the FATF plenary, June 2026: https://home.treasury.gov/news/press-releases/sb0547"
+   },
+   {
+    "claim": "His term as Vice President runs from July 2026 to June 2027.",
+    "basis": "Outlook India, 20 June 2026: https://www.outlookindia.com/national/india-elected-fatf-vice-president-for-first-time-vivek-aggarwal-to-assume-office-in-july-2026"
+   },
+   {
+    "claim": "The FSB's decisions are not legally binding on its members; it operates by moral suasion and peer pressure and monitors and makes recommendations about the global financial system.",
+    "basis": "Financial Stability Board, About the FSB (page opened 21 December 2026): https://www.fsb.org/about/"
+   },
+   {
+    "claim": "The FSB was established in April 2009 as the successor to the Financial Stability Forum.",
+    "basis": "Financial Stability Board, History of the FSB (page opened 21 December 2026): https://www.fsb.org/about/history-of-the-fsb/"
+   },
+   {
+    "claim": "India (Ministry of Finance, RBI, SEBI) is a member of the FSB.",
+    "basis": "Financial Stability Board, Members (page opened 21 December 2026): https://www.fsb.org/about/organisation-and-governance/members-of-the-financial-stability-board/"
+   }
+  ]
+ },
+ {
+  "id": "n16-36",
+  "point": "16.33",
+  "asOf": "2026-12-21",
+  "stem": "With reference to listed companies to which the corporate governance rules of the Securities and Exchange Board of India (SEBI) apply, consider the following statements:\n\n1. An independent director cannot be given stock options of the company.\n\n2. The audit committee of the board is chaired by an independent director.\n\n3. One person can be an independent director in at most seven listed companies at the same time.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Corporate governance is about **who watches the managers**. An independent director is a director from outside, with no ties to the promoters or the management, who has to protect small shareholders in particular.\n\n- **Statement 1: correct.** A **stock option** is a right to buy shares of the company later at a fixed price. It would give the director a personal stake in the share price.\n- **Statement 2: correct.** This committee watches over the accounts and the auditors. At least **two-thirds** of its members have to be independent directors.\n- **Statement 3: correct.** With too many seats, a director could not give enough time to each company. For a person who is a whole-time director of a listed company, the limit is **three**.\n\nThe board also needs at least one woman director. In the top 1,000 listed companies, at least one woman on the board has to be an independent director.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to listed companies to which the corporate governance rules of the Securities and Exchange Board of India (SEBI) apply, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An independent director cannot be given stock options of the company.",
+     "truth": true,
+     "why": "A **stock option** is a right to buy shares of the company later at a fixed price. It would give the director a personal stake in the share price."
+    },
+    {
+     "label": "2",
+     "text": "The audit committee of the board is chaired by an independent director.",
+     "truth": true,
+     "why": "This committee watches over the accounts and the auditors. At least **two-thirds** of its members have to be independent directors."
+    },
+    {
+     "label": "3",
+     "text": "One person can be an independent director in at most seven listed companies at the same time.",
+     "truth": true,
+     "why": "With too many seats, a director could not give enough time to each company. For a person who is a whole-time director of a listed company, the limit is **three**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Independent directors shall not be entitled to any stock option (regulation 17(6)(d)).",
+    "basis": "SEBI, Listing Obligations and Disclosure Requirements Regulations, 2015, last amended on October 15, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-regulations-2015-last-amended-on-october-15-2026-_105365.html"
+   },
+   {
+    "claim": "At least two-thirds of the members of the audit committee shall be independent directors, and its chairperson shall be an independent director (regulation 18).",
+    "basis": "SEBI, Listing Obligations and Disclosure Requirements Regulations, 2015, last amended on October 15, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-regulations-2015-last-amended-on-october-15-2026-_105365.html"
+   },
+   {
+    "claim": "A person shall not serve as an independent director in more than seven listed entities; a whole-time director or managing director of a listed entity, in not more than three (regulation 17A).",
+    "basis": "SEBI, Listing Obligations and Disclosure Requirements Regulations, 2015, last amended on October 15, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-regulations-2015-last-amended-on-october-15-2026-_105365.html"
+   },
+   {
+    "claim": "Independent directors have to safeguard the interests of all stakeholders, particularly the minority shareholders (Schedule IV).",
+    "basis": "Companies Act, 2013, section 149 and Schedule IV: https://ca2013.com/149-company-to-have-board-of-directors/"
+   },
+   {
+    "claim": "The board shall have at least one woman director; in the top 1000 listed entities, at least one independent woman director (regulation 17).",
+    "basis": "SEBI, Listing Obligations and Disclosure Requirements Regulations, 2015, last amended on October 15, 2026: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-regulations-2015-last-amended-on-october-15-2026-_105365.html"
+   }
+  ]
+ },
+ {
+  "id": "n16-37",
+  "point": "16.34",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Companies Act, 2013 and the rules made under it, consider the following statements:\n\n1. A One Person Company is a kind of private company.\n\n2. An Indian citizen who lives abroad can form a One Person Company.\n\n3. To count as a small company, a company has to be within the limit for paid-up capital as well as the limit for turnover.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act has lighter forms of company for small businesses, so that a single owner or a small firm can also get the benefit of **limited liability**.\n\n- **Statement 1: correct.** It has a single member, who has to name another person to take his or her place in case of death or incapacity.\n- **Statement 2: correct.** Until March 2021 only citizens **resident in India** could do so. Now the rule covers Indian citizens living anywhere.\n- **Statement 3: correct.** Crossing **either** limit is enough to lose the status. A public company cannot get it at all.\n\n**What changed after the book:** since December 2025 a small company can have a paid-up capital of up to **₹10 crore** and a turnover of up to **₹100 crore**. The earlier limits were ₹4 crore and ₹40 crore.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Companies Act, 2013 and the rules made under it, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A One Person Company is a kind of private company.",
+     "truth": true,
+     "why": "It has a single member, who has to name another person to take his or her place in case of death or incapacity."
+    },
+    {
+     "label": "2",
+     "text": "An Indian citizen who lives abroad can form a One Person Company.",
+     "truth": true,
+     "why": "Until March 2021 only citizens **resident in India** could do so. Now the rule covers Indian citizens living anywhere."
+    },
+    {
+     "label": "3",
+     "text": "To count as a small company, a company has to be within the limit for paid-up capital as well as the limit for turnover.",
+     "truth": true,
+     "why": "Crossing **either** limit is enough to lose the status. A public company cannot get it at all."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "One person may form a One Person Company, \"that is to say, a private company\"; its memorandum names another person who becomes the member on the death or incapacity of the subscriber.",
+    "basis": "Companies Act, 2013, section 3, with the Companies (Incorporation) Rules, 2014, rule 3 (updated to November 2026): https://ca2013.com/formation-of-company/"
+   },
+   {
+    "claim": "Only a natural person who is an Indian citizen, whether resident in India or otherwise (with effect from 1 April 2021; earlier only if resident in India), can incorporate a One Person Company.",
+    "basis": "Companies Act, 2013, section 3, with the Companies (Incorporation) Rules, 2014, rule 3 (updated to November 2026): https://ca2013.com/formation-of-company/"
+   },
+   {
+    "claim": "A small company is a company, other than a public company, whose paid-up capital does not exceed ₹10 crore and whose turnover does not exceed ₹100 crore (Rules of 1 December 2025; earlier ₹4 crore and ₹40 crore).",
+    "basis": "Companies Act, 2013, section 2(85), with the Rules amended on 1 December 2025: https://ca2013.com/section-285-small-company/"
+   }
+  ]
+ },
+ {
+  "id": "n16-38",
+  "point": "16.34",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA Limited Liability Partnership (LLP) goes on existing even when its partners change.\n\n**Statement II:**  \nA partner of a Limited Liability Partnership (LLP) is not personally liable for the wrongful act of another partner.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "An LLP joins two ideas: it runs like a **partnership**, but it has a life of its own and limited liability like a **company**.\n\n- **Statement I: correct.** The law treats an LLP as a **legal entity separate from its partners**, with perpetual succession. That is the reason for it.\n- **Statement II: correct.** Each partner answers for his or her own wrongful acts. This is the \"limited liability\" part, and it says nothing about how long the firm lives. So Statement II does **not explain** Statement I.\n\nThere is one important exception. If the partners act in order to cheat creditors or for some other fraud, the liability of those who took part is **unlimited**.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Limited Liability Partnership (LLP) goes on existing even when its partners change.",
+     "truth": true,
+     "why": "The law treats an LLP as a **legal entity separate from its partners**, with perpetual succession. That is the reason for it."
+    },
+    {
+     "label": "2",
+     "text": "A partner of a Limited Liability Partnership (LLP) is not personally liable for the wrongful act of another partner.",
+     "truth": true,
+     "why": "Each partner answers for his or her own wrongful acts. This is the \"limited liability\" part, and it says nothing about how long the firm lives. So Statement II does **not explain** Statement I."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An LLP is a body corporate and a legal entity separate from its partners, with perpetual succession; a change in the partners does not affect its existence (section 3).",
+    "basis": "Limited Liability Partnership Act, 2008, section 3: https://www.advocatekhoj.com/library/bareacts/limited/section3.php"
+   },
+   {
+    "claim": "A partner is not personally liable for the wrongful act or omission of any other partner, but is liable for his own (section 28).",
+    "basis": "Limited Liability Partnership Act, 2008, section 28: https://www.advocatekhoj.com/library/bareacts/limited/section28.php"
+   },
+   {
+    "claim": "For acts done with intent to defraud, the liability of the LLP and of the partners who acted so is unlimited (section 30).",
+    "basis": "Limited Liability Partnership Act, 2008, section 30: https://www.advocatekhoj.com/library/bareacts/limited/section30.php"
+   },
+   {
+    "claim": "The LLP is an alternative corporate form to the traditional partnership firm; the liability of a partner is limited to the investment in the business.",
+    "basis": "PRS Legislative Research, The Limited Liability Partnership (Amendment) Bill, 2021: https://prsindia.org/billtrack/the-limited-liability-partnership-amendment-bill-2021"
+   }
+  ]
+ },
+ {
+  "id": "n16-39",
+  "point": "16.35",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | Body | Its work |\n| --- | --- | --- |\n| 1. | National Financial Reporting Authority (NFRA) | Watches over the work of auditors and checks that accounting standards are followed |\n| 2. | Serious Fraud Investigation Office (SFIO) | Investigates frauds in companies |\n| 3. | Investor Education and Protection Fund Authority (IEPFA) | Gives unclaimed dividends and shares back to the investors who claim them |\n| 4. | Insolvency and Bankruptcy Board of India (IBBI) | Decides the insolvency cases of companies |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1, 2 and 3 only",
+   "b": "1, 2 and 4 only",
+   "c": "3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Ask of each body whether it **regulates, investigates or judges**.\n\n- **Pair 1: correct.** It can also investigate and punish chartered accountants for professional misconduct in the companies under its watch.\n- **Pair 2: correct.** It works under section 211 of the Companies Act, 2013.\n- **Pair 3: correct.** A dividend that nobody claims for **seven years** goes to its Fund. Shares whose dividends stay unclaimed for seven years in a row go there too.\n- **Pair 4: not correct.** The **National Company Law Tribunal (NCLT)** decides these cases. The IBBI is the regulator: it makes the rules of the process and supervises the insolvency professionals.\n\nSo the first three pairs are correctly matched.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "National Financial Reporting Authority (NFRA) – Watches over the work of auditors and checks that accounting standards are followed",
+     "truth": true,
+     "why": "It can also investigate and punish chartered accountants for professional misconduct in the companies under its watch."
+    },
+    {
+     "label": "2",
+     "text": "Serious Fraud Investigation Office (SFIO) – Investigates frauds in companies",
+     "truth": true,
+     "why": "It works under section 211 of the Companies Act, 2013."
+    },
+    {
+     "label": "3",
+     "text": "Investor Education and Protection Fund Authority (IEPFA) – Gives unclaimed dividends and shares back to the investors who claim them",
+     "truth": true,
+     "why": "A dividend that nobody claims for **seven years** goes to its Fund. Shares whose dividends stay unclaimed for seven years in a row go there too."
+    },
+    {
+     "label": "4",
+     "text": "Insolvency and Bankruptcy Board of India (IBBI) – Decides the insolvency cases of companies",
+     "truth": false,
+     "why": "The **National Company Law Tribunal (NCLT)** decides these cases. The IBBI is the regulator: it makes the rules of the process and supervises the insolvency professionals."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Body",
+    "Its work"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "NFRA monitors and enforces compliance with accounting and auditing standards, oversees the quality of service of the professions associated with them, and can investigate and penalise professional misconduct of chartered accountants for prescribed classes of companies (section 132).",
+    "basis": "Companies Act, 2013, section 132, with the NFRA Rules, 2018: https://ca2013.com/132-constitution-of-national-financial-reporting-authority/"
+   },
+   {
+    "claim": "SFIO is the office set up under section 211 to investigate frauds relating to a company.",
+    "basis": "Companies Act, 2013, section 211: https://ca2013.com/211-establishment-of-serious-fraud-investigation-office/"
+   },
+   {
+    "claim": "A dividend unclaimed for seven years goes to the Investor Education and Protection Fund, and so do the shares on which it was unclaimed for seven consecutive years; the owner can claim them back (section 124).",
+    "basis": "Companies Act, 2013, section 124: https://ca2013.com/unpaid-dividend-account/"
+   },
+   {
+    "claim": "The authority administers the Fund and makes refunds to eligible investors (section 125 and Rules).",
+    "basis": "Companies Act, 2013, section 125: https://ca2013.com/investor-education-and-protection-fund/"
+   },
+   {
+    "claim": "IBBI writes and enforces rules for the insolvency processes and has regulatory oversight over insolvency professionals, their agencies and information utilities.",
+    "basis": "IBBI, About IBBI (page opened 21 December 2026): https://ibbi.gov.in/en/about"
+   },
+   {
+    "claim": "The adjudicating authority in corporate insolvency is the NCLT.",
+    "basis": "Economic Survey 2024-25, chapter 2: https://www.indiabudget.gov.in/budget2025-26/economicsurvey/doc/eschapter/echap02.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-40",
+  "point": "16.35",
+  "asOf": "2026-12-21",
+  "stem": "Consider the orders of the following bodies:\n\n1. Competition Commission of India (CCI)\n\n2. National Financial Reporting Authority (NFRA)\n\n3. Securities and Exchange Board of India (SEBI)\n\n4. National Company Law Tribunal (NCLT)\n\nWhich of the above can be challenged before the National Company Law Appellate Tribunal (NCLAT)?",
+  "options": {
+   "a": "1 and 4 only",
+   "b": "2 and 3 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The NCLAT is an **appeal body** for company law and for competition law.\n\n- **Body 1: yes.** The CCI acts against companies that agree to limit competition or misuse a dominant position. They can appeal here.\n- **Body 2: yes.** An auditor who is punished by the NFRA can appeal here.\n- **Body 3: no.** An appeal against SEBI goes to a different body, the **Securities Appellate Tribunal (SAT)**.\n- **Body 4: yes.** The NCLT is the first to hear company cases, and this tribunal is the next step above it.\n\nIt is formed under section 410 of the Companies Act, 2013. SEBI works under its own law, so it has a tribunal of its own.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the orders of the following bodies:",
+   "ask": "Which of the above can be challenged before the National Company Law Appellate Tribunal (NCLAT)?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Competition Commission of India (CCI)",
+     "truth": true,
+     "why": "The CCI acts against companies that agree to limit competition or misuse a dominant position. They can appeal here."
+    },
+    {
+     "label": "2",
+     "text": "National Financial Reporting Authority (NFRA)",
+     "truth": true,
+     "why": "An auditor who is punished by the NFRA can appeal here."
+    },
+    {
+     "label": "3",
+     "text": "Securities and Exchange Board of India (SEBI)",
+     "truth": false,
+     "why": "An appeal against SEBI goes to a different body, the **Securities Appellate Tribunal (SAT)**."
+    },
+    {
+     "label": "4",
+     "text": "National Company Law Tribunal (NCLT)",
+     "truth": true,
+     "why": "The NCLT is the first to hear company cases, and this tribunal is the next step above it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Appellate Tribunal hears appeals against the orders of the NCLT and of the NFRA, and appeals under section 53A of the Competition Act, 2002 (section 410).",
+    "basis": "Companies Act, 2013, section 410: https://ca2013.com/410-constitution-of-appellate-tribunal/"
+   },
+   {
+    "claim": "A person aggrieved by an order of the NFRA for misconduct may appeal to the Appellate Tribunal (section 132(5)).",
+    "basis": "Companies Act, 2013, section 132: https://ca2013.com/132-constitution-of-national-financial-reporting-authority/"
+   },
+   {
+    "claim": "The CCI deals with anti-competitive agreements and abuse of a dominant position under the Competition Act, 2002.",
+    "basis": "Competition Commission of India, About Us (page opened 21 December 2026): https://www.cci.gov.in/about-us"
+   },
+   {
+    "claim": "The Securities Appellate Tribunal hears appeals against SEBI.",
+    "basis": "PRS Legislative Research, The Securities Markets Code, 2025: https://prsindia.org/billtrack/the-securities-markets-code-2025"
+   }
+  ]
+ },
+ {
+  "id": "n16-41",
+  "point": "16.36",
+  "asOf": "2026-12-21",
+  "stem": "An unwanted buyer keeps collecting the shares of a company. To stop him, the company lets all its other shareholders buy new shares at a deep discount, so that his share in the company shrinks. What is this defence called?",
+  "options": {
+   "a": "Greenmail",
+   "b": "Golden parachute",
+   "c": "Poison pill",
+   "d": "Open offer"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "It is a **poison pill**: the new shares dilute the stake of the unwanted buyer, which makes the takeover far more costly for him.\n\n- **(a)** Greenmail: the company buys back the shares of the unwanted buyer at **more than the market price** so that he goes away.\n- **(b)** Golden parachute: a large payment promised to the top managers if they lose their jobs in a takeover.\n- **(d)** An open offer is not a defence. It is a duty of the **buyer**: under the rules of the Securities and Exchange Board of India (SEBI), a person who reaches 25 per cent of the voting rights of a listed company has to offer to buy at least 26 per cent more from the other shareholders.\n\nThe open offer gives the other shareholders a chance to sell too when a big buyer comes in.",
+  "facts": [
+   {
+    "claim": "Poison pill: if an unwanted buyer crosses a set percentage, every other shareholder may buy additional shares at a steep discount, which dilutes the buyer and makes the takeover far more expensive.",
+    "basis": "Cornell Law School, Legal Information Institute, Poison pill: https://www.law.cornell.edu/wex/poison_pill"
+   },
+   {
+    "claim": "Greenmail: a repurchase of shares from a hostile shareholder, typically for more than their market value.",
+    "basis": "Cornell Law School, Legal Information Institute, Greenmail: https://www.law.cornell.edu/wex/greenmail"
+   },
+   {
+    "claim": "Golden parachute: an agreement to pay officers and management if they lose their jobs due to a sale of the company.",
+    "basis": "Cornell Law School, Legal Information Institute, Golden parachute: https://www.law.cornell.edu/wex/golden_parachute"
+   },
+   {
+    "claim": "An acquirer who gets twenty-five per cent or more of the voting rights has to make an open offer for at least twenty-six per cent of the total shares of the target company.",
+    "basis": "SEBI, Substantial Acquisition of Shares and Takeovers Regulations, 2011, last amended on December 5, 2025: https://www.sebi.gov.in/legal/regulations/dec-2025/securities-and-exchange-board-of-india-substantial-acquisition-of-shares-and-takeovers-regulations-2011-last-amended-on-december-5-2025-_98643.html"
+   }
+  ]
+ }
+]

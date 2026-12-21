@@ -1,0 +1,521 @@
+[
+ {
+  "id": "n11-1",
+  "point": "11.1",
+  "stem": "The market rate of interest has fallen so low that everyone expects it to rise in future. According to the theory of liquidity preference, if the supply of money is now increased, people will most likely",
+  "options": {
+   "a": "buy more bonds with the extra money, pushing bond prices higher",
+   "b": "hold the extra money as cash, leaving the rate of interest unchanged",
+   "c": "borrow more from the banks, pushing the rate of interest higher",
+   "d": "move the extra money into fixed deposits, lowering the rate of interest"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "This is the **liquidity trap**. Bond prices and interest rates move in opposite directions. If everyone expects the rate to rise, everyone expects bond prices to fall, so nobody wants to hold bonds.\n\n- **(a)** is what happens in normal times: extra money goes into bonds, bond prices rise and the interest rate falls. In the trap this stops working.\n- **(c)** and **(d)** do not fit the theory, which compares only two ways of holding wealth, cash and bonds.\n\nPeople hold money for two main reasons: for **transactions**, which rises with income, and for **speculation**, which rises as the interest rate falls. In a liquidity trap the speculative demand becomes unlimited, so more money cannot push the rate any lower.",
+  "facts": [
+   {
+    "claim": "When the interest rate is so low that everybody expects it to rise, nobody wants to hold bonds; additional money is held as money balances without lowering the rate of interest further. This is the liquidity trap.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   },
+   {
+    "claim": "The price of a bond is inversely related to the market rate of interest, and the speculative demand for money is inversely related to the rate of interest.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n11-2",
+  "point": "11.2",
+  "stem": "With reference to deposits in commercial banks in India, consider the following statements:\n\n1. A current account deposit is a demand deposit.\n\n2. A recurring deposit is treated as a term deposit.\n\n3. As a rule, banks do not pay interest on money kept in a current account.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Deposits are of two broad kinds: **demand** deposits, payable at any time, and **time or term** deposits, placed for a fixed period.\n\n- **Statement 1: correct.** It can be withdrawn at any time, any number of times, so it is payable **on demand**. Businesses use it for daily payments.\n- **Statement 2: correct.** The money is placed for a fixed period, even though it is paid in monthly instalments. Fixed deposits are the other common kind.\n- **Statement 3: correct.** The RBI does not allow it. The exception is the account of a customer who has died, which earns interest at the savings rate until it is settled.\n\nCurrent and savings accounts together are called **CASA**. They are the cheapest money for a bank, because they carry little or no interest.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to deposits in commercial banks in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A current account deposit is a demand deposit.",
+     "truth": true,
+     "why": "It can be withdrawn at any time, any number of times, so it is payable **on demand**. Businesses use it for daily payments."
+    },
+    {
+     "label": "2",
+     "text": "A recurring deposit is treated as a term deposit.",
+     "truth": true,
+     "why": "The money is placed for a fixed period, even though it is paid in monthly instalments. Fixed deposits are the other common kind."
+    },
+    {
+     "label": "3",
+     "text": "As a rule, banks do not pay interest on money kept in a current account.",
+     "truth": true,
+     "why": "The RBI does not allow it. The exception is the account of a customer who has died, which earns interest at the savings rate until it is settled."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A current account is a non-interest bearing demand deposit; a demand deposit is withdrawable on demand; no interest is paid on current accounts, except on the balance of a deceased depositor.",
+    "basis": "RBI, Commercial Banks – Interest Rate on Deposits Directions, 2025 (updated 1 October 2026): https://rbi.org.in/scripts/NotificationUser.aspx?Id=13157&Mode=0"
+   },
+   {
+    "claim": "A term deposit is an interest-bearing deposit received for a fixed period and includes recurring, cumulative and reinvestment deposits.",
+    "basis": "RBI, Commercial Banks – Interest Rate on Deposits Directions, 2025 (updated 1 October 2026): https://rbi.org.in/scripts/NotificationUser.aspx?Id=13157&Mode=0"
+   },
+   {
+    "claim": "CASA deposit means deposits in current and savings accounts.",
+    "basis": "RBI, Glossary: https://www.rbi.org.in/scripts/glossary.aspx"
+   }
+  ]
+ },
+ {
+  "id": "n11-3",
+  "point": "11.3",
+  "stem": "Consider the following pairs:\n\n|  | Measure of money supply | What it includes |\n| --- | --- | --- |\n| 1. | M1 | Currency held by the public and net demand deposits of banks |\n| 2. | M2 | M1 and net time deposits of commercial banks |\n| 3. | M4 | M3 and all deposits with post office savings organisations, except National Savings Certificates |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Think of two steps: bank time deposits turn M1 into M3, while post office deposits turn M1 into M2 and M3 into M4.\n\n- **Pair 1: correct.** This is the most liquid measure, ready for spending at once.\n- **Pair 2: not correct.** That is **M3**. M2 is M1 plus savings deposits with **post office** savings banks.\n- **Pair 3: correct.** M4 is the widest of the four and the least liquid.\n\nM1 and M2 are called **narrow money**; M3 and M4 are called **broad money**. M3 is the measure used most often.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "M1 – Currency held by the public and net demand deposits of banks",
+     "truth": true,
+     "why": "This is the most liquid measure, ready for spending at once."
+    },
+    {
+     "label": "2",
+     "text": "M2 – M1 and net time deposits of commercial banks",
+     "truth": false,
+     "why": "That is **M3**. M2 is M1 plus savings deposits with **post office** savings banks."
+    },
+    {
+     "label": "3",
+     "text": "M4 – M3 and all deposits with post office savings organisations, except National Savings Certificates",
+     "truth": true,
+     "why": "M4 is the widest of the four and the least liquid."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   },
+   "columns": [
+    "Measure of money supply",
+    "What it includes"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "M1 = CU + DD; M2 = M1 + savings deposits with Post Office savings banks; M3 = M1 + net time deposits of commercial banks; M4 = M3 + total deposits with Post Office savings organisations, excluding National Savings Certificates.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   },
+   {
+    "claim": "M1 and M2 are narrow money, M3 and M4 are broad money; liquidity falls from M1 to M4; M3 is the most commonly used measure.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n11-4",
+  "point": "11.3",
+  "stem": "A shopkeeper moves ₹5 lakh from a current account to a one-year fixed deposit in the same bank. What is the immediate effect on the money supply?",
+  "options": {
+   "a": "M1 falls and M3 stays the same",
+   "b": "M1 stays the same and M3 rises",
+   "c": "Both M1 and M3 fall",
+   "d": "Neither M1 nor M3 changes"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "M1 counts only money that can be spent at once: currency with the public and **demand** deposits. M3 counts all of M1 and also **time** deposits.\n\n- The current account loses ₹5 lakh of demand deposits, so **M1 falls**.\n- The fixed deposit gains ₹5 lakh of time deposits. In M3 the two changes cancel each other, so **M3 stays the same**.\n\nThe money has not left the banking system; it has only become less liquid. Compare a cash withdrawal from a current account: there both M1 and M3 stay the same, because currency with the public replaces the demand deposit.",
+  "facts": [
+   {
+    "claim": "M1 is currency with the public plus net demand deposits; M3 is M1 plus net time deposits of commercial banks.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   },
+   {
+    "claim": "A current account is a demand deposit; a fixed deposit is a term deposit.",
+    "basis": "RBI, Commercial Banks – Interest Rate on Deposits Directions, 2025 (updated 1 October 2026): https://rbi.org.in/scripts/NotificationUser.aspx?Id=13157&Mode=0"
+   }
+  ]
+ },
+ {
+  "id": "n11-5",
+  "point": "11.4",
+  "stem": "The Cash Reserve Ratio is 20 per cent. A person deposits ₹100 of cash in a bank. If the public holds no cash and banks lend all that they are allowed to, what is the maximum total deposit, including the first ₹100, that the banking system can create?",
+  "options": {
+   "a": "₹80",
+   "b": "₹120",
+   "c": "₹400",
+   "d": "₹500"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "When people hold no cash, the money multiplier is **1 ÷ reserve ratio**. Here it is 1 ÷ 0.20 = 5, so ₹100 of reserves can support deposits of ₹500.\n\nThe bank keeps ₹20 and lends ₹80. That ₹80 comes back as a new deposit, of which ₹16 is kept and ₹64 is lent, and so on. The deposits add up: 100 + 80 + 64 + ... = ₹500.\n\n- **₹80** is only the first loan.\n- **₹120** adds the reserve to the deposit, which means nothing.\n- **₹400** is the total of the **loans**, that is, the ₹500 less the first deposit. The question asks for deposits.\n\nIn real life the figure is smaller, because people keep some cash and banks keep extra reserves.",
+  "facts": [
+   {
+    "claim": "With a reserve requirement of 20 per cent and no currency held by the public, reserves of ₹100 support deposits of ₹500, and the loans add up to ₹400.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n11-6",
+  "point": "11.4",
+  "stem": "Consider the following changes in an economy:\n\n1. People keep a larger part of their money as cash\n\n2. Banks keep larger reserves against their deposits\n\n3. People shift from cash payments to payments from their bank accounts\n\nWhich of the above would reduce the money multiplier, other things remaining the same?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The money multiplier is broad money divided by reserve money. It is inversely related to two ratios: **currency to deposits** and **reserves to deposits**.\n\n- **Change 1: reduces it.** Cash in the pocket cannot be lent by banks, so each round of lending becomes smaller.\n- **Change 2: reduces it.** A higher reserve ratio leaves less to lend out of every deposit.\n- **Change 3: does not reduce it.** More money then stays in banks and can be lent again, so the multiplier **rises**.\n\nDuring the COVID-19 years people in India held more cash, and the multiplier fell.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following changes in an economy:",
+   "ask": "Which of the above would reduce the money multiplier, other things remaining the same?",
+   "items": [
+    {
+     "label": "1",
+     "text": "People keep a larger part of their money as cash",
+     "truth": true,
+     "why": "Cash in the pocket cannot be lent by banks, so each round of lending becomes smaller."
+    },
+    {
+     "label": "2",
+     "text": "Banks keep larger reserves against their deposits",
+     "truth": true,
+     "why": "A higher reserve ratio leaves less to lend out of every deposit."
+    },
+    {
+     "label": "3",
+     "text": "People shift from cash payments to payments from their bank accounts",
+     "truth": false,
+     "why": "More money then stays in banks and can be lent again, so the multiplier **rises**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The money multiplier, (1+c)/(c+r), is inversely related to both the currency to deposit ratio (c) and the reserves to deposit ratio (r).",
+    "basis": "RBI Bulletin article on the RBI balance sheet and inflation, note 12: https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=21069"
+   },
+   {
+    "claim": "India's money multiplier declined between 2019-20 and 2021-22 as the currency to deposit ratio rose.",
+    "basis": "Same RBI Bulletin article: https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=21069"
+   }
+  ]
+ },
+ {
+  "id": "n11-7",
+  "point": "11.5",
+  "stem": "Consider the following:\n\n1. Notes and coins held by the public\n\n2. Cash kept by banks in their vaults\n\n3. Balances that banks keep with the Reserve Bank of India\n\n4. Demand deposits of the public with commercial banks\n\nHow many of the above are included in India's reserve money (M0)?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Reserve money is, broadly, what the **RBI** owes to others: **currency in circulation + bankers' deposits with the RBI + 'other' deposits with the RBI**.\n\n- **Item 1: included.** They are a part of currency in circulation.\n- **Item 2: included.** Currency in circulation covers all currency outside the RBI, including the cash that lies with banks.\n- **Item 3: included.** These bankers' deposits are kept mainly to meet the Cash Reserve Ratio.\n- **Item 4: not included.** These are created by **banks**, not by the RBI. They are a part of M1, not of M0.\n\nSo three of the four are included. M0 is also called base money or high-powered money, because banks can build many times more deposits on it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "How many of the above are included in India's reserve money (M0)?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Notes and coins held by the public",
+     "truth": true,
+     "why": "They are a part of currency in circulation."
+    },
+    {
+     "label": "2",
+     "text": "Cash kept by banks in their vaults",
+     "truth": true,
+     "why": "Currency in circulation covers all currency outside the RBI, including the cash that lies with banks."
+    },
+    {
+     "label": "3",
+     "text": "Balances that banks keep with the Reserve Bank of India",
+     "truth": true,
+     "why": "These bankers' deposits are kept mainly to meet the Cash Reserve Ratio."
+    },
+    {
+     "label": "4",
+     "text": "Demand deposits of the public with commercial banks",
+     "truth": false,
+     "why": "These are created by **banks**, not by the RBI. They are a part of M1, not of M0."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Reserve money = currency in circulation + bankers' deposits with the RBI + 'other' deposits with the RBI; it is also called base money or high-powered money.",
+    "basis": "RBI, Handbook on the Weekly Statistical Supplement (2014): https://rbi.org.in/scripts/PublicationsView.aspx?id=15762"
+   },
+   {
+    "claim": "Currency with the public is currency in circulation less cash with banks.",
+    "basis": "RBI, Handbook on the Weekly Statistical Supplement (2014): https://rbi.org.in/scripts/PublicationsView.aspx?id=15762"
+   }
+  ]
+ },
+ {
+  "id": "n11-8",
+  "point": "11.6",
+  "stem": "Consider the following actions of the Reserve Bank of India:\n\n1. Selling Government securities that it holds to banks\n\n2. Buying US dollars from banks in the foreign exchange market\n\n3. Lending to banks through repo operations\n\nWhich of the above increase reserve money (M0), other things remaining the same?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Ask one thing: does the RBI **pay out** rupees or **take in** rupees? When it pays for an asset or gives a loan, reserve money grows.\n\n- **Action 1: does not increase it.** Banks pay for them out of their balances with the RBI, so reserve money **falls**.\n- **Action 2: increases it.** The RBI pays in rupees, which adds to the balances of banks with it.\n- **Action 3: increases it.** The loan is credited to the balances of banks with the RBI. It is reversed when the repo ends.\n\nIf the RBI does not want its dollar purchases to raise the money supply, it sells securities at the same time. This is called **sterilisation**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following actions of the Reserve Bank of India:",
+   "ask": "Which of the above increase reserve money (M0), other things remaining the same?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Selling Government securities that it holds to banks",
+     "truth": false,
+     "why": "Banks pay for them out of their balances with the RBI, so reserve money **falls**."
+    },
+    {
+     "label": "2",
+     "text": "Buying US dollars from banks in the foreign exchange market",
+     "truth": true,
+     "why": "The RBI pays in rupees, which adds to the balances of banks with it."
+    },
+    {
+     "label": "3",
+     "text": "Lending to banks through repo operations",
+     "truth": true,
+     "why": "The loan is credited to the balances of banks with the RBI. It is reversed when the repo ends."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "On the sources side, reserve money = net RBI credit to the Government + RBI's claims on banks + RBI credit to the commercial sector + RBI's net foreign assets + Government's currency liabilities to the public – RBI's net non-monetary liabilities.",
+    "basis": "RBI, Handbook on the Weekly Statistical Supplement (2014): https://rbi.org.in/scripts/PublicationsView.aspx?id=15762"
+   },
+   {
+    "claim": "Open market purchases of Government securities add to reserve money, while sales reduce it.",
+    "basis": "RBI Bulletin article on open market operations and G-SAP: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=21536"
+   },
+   {
+    "claim": "The RBI's net purchase of foreign exchange from authorised dealers adds to the balances of banks with it.",
+    "basis": "RBI Working Paper 14/2012, Determinants of Liquidity and the Relationship between Liquidity and Money: https://rbi.org.in/scripts/PublicationsView.aspx?id=14331"
+   }
+  ]
+ },
+ {
+  "id": "n11-9",
+  "point": "11.7",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen the Government borrows directly from the Reserve Bank of India, reserve money tends to increase.\n\n**Statement II:**  \nThe Reserve Bank gives such a loan by crediting the Government's account, and when the Government spends this money it reaches the balances of banks with the Reserve Bank.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "When the RBI itself lends to the Government, new money is created. This is called **monetisation of the deficit**.\n\n- **Statement I: correct.** Borrowing from the public only moves existing money from people to the Government. Borrowing from the RBI adds new money.\n- **Statement II: correct.** Salaries and bills are paid into bank accounts, so the balances of banks with the RBI go up. These balances are a part of reserve money.\n\nII gives the reason for I. To check such money creation, the system of ad hoc Treasury Bills was ended from April 1997 and replaced by **Ways and Means Advances**, which meet only temporary gaps. Under the **FRBM Act, 2003**, the RBI has also stopped buying new Central Government securities in the primary market since April 2006, except in special circumstances.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When the Government borrows directly from the Reserve Bank of India, reserve money tends to increase.",
+     "truth": true,
+     "why": "Borrowing from the public only moves existing money from people to the Government. Borrowing from the RBI adds new money."
+    },
+    {
+     "label": "2",
+     "text": "The Reserve Bank gives such a loan by crediting the Government's account, and when the Government spends this money it reaches the balances of banks with the Reserve Bank.",
+     "truth": true,
+     "why": "Salaries and bills are paid into bank accounts, so the balances of banks with the RBI go up. These balances are a part of reserve money."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "When the RBI lends to the Government through ways and means advances, Government spending debits the Government's balance with the RBI and credits the bank of the receiver, which generates excess reserves with banks and can increase money supply.",
+    "basis": "RBI Working Paper 14/2012, Determinants of Liquidity and the Relationship between Liquidity and Money: https://rbi.org.in/scripts/PublicationsView.aspx?id=14331"
+   },
+   {
+    "claim": "Ad hoc Treasury Bills were discontinued from 1 April 1997 and Ways and Means Advances were introduced to meet temporary mismatches.",
+    "basis": "RBI press release on the agreement of March 1997: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=18542"
+   },
+   {
+    "claim": "The RBI's participation in primary issues of Government securities stands withdrawn from 1 April 2006 under the FRBM Act, except under exceptional circumstances.",
+    "basis": "RBI notification to primary dealers: https://rbi.org.in/scripts/NotificationUser.aspx?Id=2804&Mode=0"
+   }
+  ]
+ }
+]
