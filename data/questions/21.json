@@ -1,0 +1,1081 @@
+[
+ {
+  "id": "n21-1",
+  "point": "21.2",
+  "stem": "Which one of the following is an advantage of the personal income tax over a tax on everyday goods?",
+  "options": {
+   "a": "It is a part of the price, so the payer hardly notices it",
+   "b": "It takes the same sum of money from the rich and the poor",
+   "c": "It is also paid by people whose income is very small",
+   "d": "Its rate can be made to rise with the income of the payer"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The personal income tax can be **progressive**: the higher the income, the higher the rate. People with more income then give a larger share of it, and this helps to reduce inequality.\n\nThe other three options describe a tax on goods. It is the same for a rich and a poor buyer of the same article, so it takes a **larger share of a small income**. Such a tax is called **regressive**.\n\nThis is one reason to rely more on **direct taxes**, such as the personal income tax and the corporation tax.",
+  "facts": [
+   {
+    "claim": "The redistribution objective is sought to be achieved through progressive income taxation, in which the higher the income, the higher is the tax rate.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 5, Government Budget and the Economy, Reprint 2026-27, section 5.1.2: https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   },
+   {
+    "claim": "Indirect taxes are regressive in nature: they impact all income groups equally. In India the government has been trying to raise tax revenue with greater reliance on direct taxes.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 5, Government Budget and the Economy, Reprint 2026-27, part on deficit reduction: https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   },
+   {
+    "claim": "Under the Goods and Services Tax, the single comprehensive indirect tax, there is one rate for one type of goods or service throughout the country.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 5, Government Budget and the Economy, Reprint 2026-27, Box on GST: https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   },
+   {
+    "claim": "Direct taxes are the personal income tax and the corporation tax; indirect taxes are taxes such as excise and customs duties.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 5, Government Budget and the Economy, Reprint 2026-27, section 5.1.2: https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   },
+   {
+    "claim": "Under the new tax regime the rate rises by slabs from nil up to ₹4 lakh to 30% above ₹24 lakh.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 202: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-2",
+  "point": "21.3",
+  "asOf": "2026-12-21",
+  "stem": "An Indian company has chosen the lower income tax rate of 22 per cent. Its income tax at this rate comes to ₹10 crore. A surcharge of 10 per cent and the Health and Education Cess of 4 per cent are also due. How much does the company pay in all?",
+  "options": {
+   "a": "₹11.00 crore",
+   "b": "₹11.04 crore",
+   "c": "₹11.40 crore",
+   "d": "₹11.44 crore"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The surcharge is charged on the tax. The cess is charged on **the tax and the surcharge together**.\n\n- Tax ₹10 crore + surcharge ₹1 crore = ₹11 crore\n- Cess: 4 per cent of ₹11 crore = ₹0.44 crore\n- **Total: ₹11.44 crore**\n\n₹11.40 crore takes the cess on the tax alone, ₹11.04 crore takes it on the surcharge alone, and ₹11.00 crore leaves it out. With both added, the rate of 22 per cent really comes to about 25.17 per cent of the income.\n\nThe Finance Act calls this cess an **additional surcharge**, meant for health and education. Under Article 271 of the Constitution, the whole money from such a surcharge goes to the Union.",
+  "facts": [
+   {
+    "claim": "Income-tax as increased by the applicable surcharge is further increased by an additional surcharge for the purposes of the Union, called the \"Health and Education Cess on income-tax\", at 4% of such income-tax and surcharge, to finance health services and education.",
+    "basis": "Finance Act, 2026 (No. 4 of 2026), Gazette of India, 30 March 2026, section 3, eGazette: https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+   },
+   {
+    "claim": "Domestic companies that opt for taxation under section 200 (22%) pay a surcharge of 10% on such tax.",
+    "basis": "Union Budget 2026-27, Memorandum explaining the provisions in the Finance Bill, 2026, \"Rates of income-tax\": https://www.indiabudget.gov.in/doc/memo.pdf"
+   },
+   {
+    "claim": "An amending law of August 2026 raised this surcharge to 25% for one group: special purpose vehicles of business trusts.",
+    "basis": "The Taxation and Other Laws (Amendment) Bill, 2026, clause 6, LiveLaw: https://www.livelaw.in/pdf_upload/2026/08/11/taxationsbill2026-693043.pdf"
+   },
+   {
+    "claim": "A domestic company can opt to pay income-tax at the rate of 22%.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 200: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "Article 271: Parliament may increase duties and taxes by a surcharge for purposes of the Union, and the whole proceeds form part of the Consolidated Fund of India.",
+    "basis": "The Constitution of India, as on 1st May, 2024, Legislative Department, article 271: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-3",
+  "point": "21.4",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the corporation tax on domestic companies, consider the following statements:\n\n1. A company that has chosen the lower rate of 22 per cent cannot withdraw this choice in a later year.\n\n2. A company that pays this rate can still use all the deductions of the normal rules.\n\n3. A manufacturing company that starts production in 2026 can choose the special rate of 15 per cent.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A domestic company can pay **the normal rate with more deductions**, or choose **a lower rate with fewer deductions**.\n\n- **Statement 1: correct.** The choice also applies to all the years that follow, and the law does **not let the company take it back**.\n- **Statement 2: not correct.** The lower rate has a price: the company has to **give up a list of deductions**.\n- **Statement 3: not correct.** This rate is for companies set up from 1 October 2019 that **began production by 31 March 2024**.\n\nThe normal rate is 30 per cent, or 25 per cent for companies with a smaller turnover. The Health and Education Cess is added to all these rates. A surcharge is added too, but at the normal rates only if the income is above ₹1 crore.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the corporation tax on domestic companies, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A company that has chosen the lower rate of 22 per cent cannot withdraw this choice in a later year.",
+     "truth": true,
+     "why": "The choice also applies to all the years that follow, and the law does **not let the company take it back**."
+    },
+    {
+     "label": "2",
+     "text": "A company that pays this rate can still use all the deductions of the normal rules.",
+     "truth": false,
+     "why": "The lower rate has a price: the company has to **give up a list of deductions**."
+    },
+    {
+     "label": "3",
+     "text": "A manufacturing company that starts production in 2026 can choose the special rate of 15 per cent.",
+     "truth": false,
+     "why": "This rate is for companies set up from 1 October 2019 that **began production by 31 March 2024**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 200: a domestic company may opt to pay income-tax at 22%, without the listed deductions; the option applies to subsequent tax years and, once exercised, shall not be subsequently withdrawn.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 200: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "Section 201: the 15% rate is for a domestic manufacturing company set up and registered on or after 1 October 2019 that has commenced manufacturing or production on or before 31 March 2024.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 201: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "The normal rate for a domestic company is 25% where total turnover or gross receipts in 2024-25 do not exceed ₹400 crore, and 30% for others.",
+    "basis": "Union Budget 2026-27, Memorandum explaining the provisions in the Finance Bill, 2026, \"Rates of income-tax, E. Companies\": https://www.indiabudget.gov.in/doc/memo.pdf"
+   },
+   {
+    "claim": "Domestic companies pay a surcharge and the Health and Education Cess of 4% on the income-tax and surcharge.",
+    "basis": "Union Budget 2026-27, Memorandum explaining the provisions in the Finance Bill, 2026, \"Rates of income-tax\": https://www.indiabudget.gov.in/doc/memo.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-4",
+  "point": "21.5",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Minimum Alternate Tax (MAT) for the tax year 2026-27, consider the following statements:\n\n1. A domestic company that pays it gets a new credit, which lowers its income tax in later years.\n\n2. It is worked out on the book profit of the company.\n\n3. A company that has chosen the lower income tax rate of 22 per cent does not have to pay it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Deductions can make the taxable income of a company much smaller than the profit in its books. MAT then asks for **at least a fixed share of the book profit**.\n\n- **Statement 1: not correct.** MAT is now a **final tax** and gives no new credit. A domestic company can use the credit left over from earlier years only after it moves to a lower tax rate, and within limits.\n- **Statement 2: correct.** Book profit is the profit in the **statement of profit and loss**, after some adjustments. The general rate is 14 per cent of it.\n- **Statement 3: correct.** MAT applies only to companies that stay with the normal rules and their deductions.\n\n**What changed after the book:** the Finance Act, 2026 ended new MAT credit and cut the rate from 15 to 14 per cent, from the tax year 2026-27. The **Alternate Minimum Tax (AMT)**, a similar tax for some taxpayers that are not companies, still gives a credit.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Minimum Alternate Tax (MAT) for the tax year 2026-27, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A domestic company that pays it gets a new credit, which lowers its income tax in later years.",
+     "truth": false,
+     "why": "MAT is now a **final tax** and gives no new credit. A domestic company can use the credit left over from earlier years only after it moves to a lower tax rate, and within limits."
+    },
+    {
+     "label": "2",
+     "text": "It is worked out on the book profit of the company.",
+     "truth": true,
+     "why": "Book profit is the profit in the **statement of profit and loss**, after some adjustments. The general rate is 14 per cent of it."
+    },
+    {
+     "label": "3",
+     "text": "A company that has chosen the lower income tax rate of 22 per cent does not have to pay it.",
+     "truth": true,
+     "why": "MAT applies only to companies that stay with the normal rules and their deductions."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Where the income-tax of a company on its total income is less than the minimum alternate tax, computed on the book profit, the company pays the minimum alternate tax; book profit is the profit as shown in the statement of profit and loss with listed adjustments.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 206(1): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "The tax paid under MAT is made final tax in the old regime and no new MAT credit is allowed; the rate is reduced from 15% to 14% of book profit; set-off of existing credit is allowed for domestic companies only in the new regime, up to 25% of the tax liability; from the tax year 2026-27.",
+    "basis": "Union Budget 2026-27, Memorandum explaining the provisions in the Finance Bill, 2026, \"Rationalization of Minimum Alternate Tax provisions\": https://www.indiabudget.gov.in/doc/memo.pdf"
+   },
+   {
+    "claim": "The amendments to section 206 as enacted: 14% for 15%, and set-off of credit carried forward as on 31 March 2026 within limits.",
+    "basis": "Finance Act, 2026 (No. 4 of 2026), Gazette of India, 30 March 2026, section 59, eGazette: https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+   },
+   {
+    "claim": "The MAT provisions do not apply to a company that has exercised the option under section 200(5) or 201(2).",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 206(1)(q): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "The alternate minimum tax applies to persons other than companies that claim certain deductions, and credit is allowed for the excess over the regular income-tax.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 206(2): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-5",
+  "point": "21.6",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA business in India that pays a foreign company for online advertisements in 2026 has to deduct an equalisation levy of 6 per cent.\n\n**Statement II:**  \nAn equalisation levy is a charge on the payment for the service, and not on the profit of the foreign company.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A foreign internet company can earn a lot from India without an office here, and its profit is then hard to tax. The levy, often called the **Google Tax**, took a share of the **payment** instead.\n\n- **Statement I: not correct.** The levy does not apply to payments received or due on or after **1 April 2025**.\n- **Statement II: correct.** It took a share of what the Indian business paid. How much the foreign company earned from it did not matter.\n\nA second levy, of 2 per cent on foreign e-commerce operators, had already ended on 1 August 2024. The Finance Act, 2025 then ended the levy of 6 per cent. So India has no separate digital tax on foreign technology companies.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A business in India that pays a foreign company for online advertisements in 2026 has to deduct an equalisation levy of 6 per cent.",
+     "truth": false,
+     "why": "The levy does not apply to payments received or due on or after **1 April 2025**."
+    },
+    {
+     "label": "2",
+     "text": "An equalisation levy is a charge on the payment for the service, and not on the profit of the foreign company.",
+     "truth": true,
+     "why": "It took a share of what the Indian business paid. How much the foreign company earned from it did not matter."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 165 of the Finance Act, 2016 (equalisation levy) shall not apply to any consideration for any specified service received or receivable on or after 1 April 2025.",
+    "basis": "Finance Act, 2025 (No. 7 of 2025), Gazette of India, 29 March 2025, section 146: https://egazette.gov.in/WriteReadData/2025/262125.pdf"
+   },
+   {
+    "claim": "The Finance Act, 2016 introduced an equalisation levy of 6% on payments made by Indian businesses for certain services, at first online advertisement, provided by non-residents without a permanent establishment in India; it came to be known as the Google Tax.",
+    "basis": "Business Today, With the equalisation levy gone, how taxing digital profits has become complicated, 11 August 2026: https://www.businesstoday.in/magazine/deep-dive/story/with-the-equalisation-levy-gone-how-taxing-digital-profits-has-become-complicated-548581-2026-08-11"
+   },
+   {
+    "claim": "Business profits of a foreign enterprise are taxable in India only if it has a permanent establishment here; both phases of the levy have been withdrawn, and India has no dedicated digital services tax on foreign technology companies.",
+    "basis": "Business Today, With the equalisation levy gone, how taxing digital profits has become complicated, 11 August 2026: https://www.businesstoday.in/magazine/deep-dive/story/with-the-equalisation-levy-gone-how-taxing-digital-profits-has-become-complicated-548581-2026-08-11"
+   },
+   {
+    "claim": "The equalisation levy of 2% on e-commerce operators is not applicable on or after 1 August 2024.",
+    "basis": "Union Budget 2024-25, Memorandum explaining the provisions in the Finance (No. 2) Bill, 2024, \"Amendment of provisions related to Equalisation Levy\": https://www.indiabudget.gov.in/budget2024-25/doc/memo.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-6",
+  "point": "21.7",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the tax on the dividend that an Indian company pays to a resident individual in the tax year 2026-27, consider the following statements:\n\n1. The company first pays a Dividend Distribution Tax on it.\n\n2. It is taxed at the income tax rate that applies to the shareholder.\n\n3. If the shares were bought with a loan, the shareholder can deduct the interest from the dividend.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A dividend is now taxed **in the hands of the person who receives it**, not in the hands of the company.\n\n- **Statement 1: not correct.** This tax covers only dividends paid **up to 31 March 2020**. The company may now have to deduct tax at source, but that counts as tax paid for the shareholder.\n- **Statement 2: correct.** It is added to the other income of the shareholder. So a person in a higher slab pays more tax on the same dividend.\n- **Statement 3: not correct.** Since 1 April 2026 the law allows **no deduction** from dividend income.\n\nThe old tax had one flat rate for all, however rich or poor the shareholder was, and was criticised as **regressive**. **What changed after the book:** interest could be deducted up to 20 per cent of the dividend, until the Finance Act, 2026 ended this.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the tax on the dividend that an Indian company pays to a resident individual in the tax year 2026-27, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The company first pays a Dividend Distribution Tax on it.",
+     "truth": false,
+     "why": "This tax covers only dividends paid **up to 31 March 2020**. The company may now have to deduct tax at source, but that counts as tax paid for the shareholder."
+    },
+    {
+     "label": "2",
+     "text": "It is taxed at the income tax rate that applies to the shareholder.",
+     "truth": true,
+     "why": "It is added to the other income of the shareholder. So a person in a higher slab pays more tax on the same dividend."
+    },
+    {
+     "label": "3",
+     "text": "If the shares were bought with a loan, the shareholder can deduct the interest from the dividend.",
+     "truth": false,
+     "why": "Since 1 April 2026 the law allows **no deduction** from dividend income."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Dividend Distribution Tax covers dividends paid on or before 31 March 2020; after that the dividend is taxable in the hands of shareholders at the applicable rate and the company does not pay the tax. The flat rate, irrespective of the rate at which the recipient is taxed, was considered iniquitous and regressive.",
+    "basis": "Union Budget 2020-21, Memorandum explaining the provisions in the Finance Bill, 2020, \"Removing dividend distribution tax (DDT) and moving to classical system of taxing dividend in the hands of shareholders/unit holders\": https://www.indiabudget.gov.in/budget2020-21/doc/memo.pdf"
+   },
+   {
+    "claim": "Tax is deducted at 10% from dividends paid by a company; for an individual no tax is deducted if the dividend of the year does not exceed ₹10,000 and is not paid in cash.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 393: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "Tax deducted at source is treated as payment of tax on behalf of the person from whose income it was deducted.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 390(5): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "In respect of any dividend income, no deduction shall be allowed (section 93(2) as substituted).",
+    "basis": "Finance Act, 2026 (No. 4 of 2026), Gazette of India, 30 March 2026, section 44, eGazette: https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+   },
+   {
+    "claim": "Until then interest expenditure could be deducted up to a ceiling of 20% of the gross dividend; the change takes effect from 1 April 2026.",
+    "basis": "Union Budget 2026-27, Memorandum explaining the provisions in the Finance Bill, 2026, \"Non-allowability of Interest as a deduction against Dividend Income\": https://www.indiabudget.gov.in/doc/memo.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-7",
+  "point": "21.8",
+  "asOf": "2026-12-21",
+  "stem": "A company buys back some of its own shares from its shareholders in the tax year 2026-27. With reference to the tax on this buy-back, consider the following statements:\n\n1. The company has to pay a tax on the money that it distributes.\n\n2. A promoter pays an additional income tax on the gain, which other shareholders do not pay.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "For the company, a buy-back is a way to pass money to its shareholders. The tax falls on **the shareholder who gives up the shares**, and only on the gain.\n\n- **Statement 1: not correct.** Such a tax applied to buy-backs only **until 30 September 2024**. It is now the shareholder who is taxed.\n- **Statement 2: correct.** With it, the tax on the gain of a promoter comes to **30 per cent**, or to 22 per cent if the promoter is an Indian company (before surcharge and cess). The reason given is the influence that promoters have on the decisions of the company.\n\n**What changed after the book:** from October 2024 to March 2026, the whole amount was taxed as a dividend. Under the Finance Act, 2026, the gain is taxed as **capital gains** since 1 April 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A company buys back some of its own shares from its shareholders in the tax year 2026-27. With reference to the tax on this buy-back, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The company has to pay a tax on the money that it distributes.",
+     "truth": false,
+     "why": "Such a tax applied to buy-backs only **until 30 September 2024**. It is now the shareholder who is taxed."
+    },
+    {
+     "label": "2",
+     "text": "A promoter pays an additional income tax on the gain, which other shareholders do not pay.",
+     "truth": true,
+     "why": "With it, the tax on the gain of a promoter comes to **30 per cent**, or to 22 per cent if the promoter is an Indian company (before surcharge and cess). The reason given is the influence that promoters have on the decisions of the company."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The tax on the company for the buy-back of shares came with the Finance Act, 2013; for buy-backs on or after 1 October 2024 the sum paid is treated as dividend in the hands of the shareholders instead. Dividend and buy-back are both methods for a company to distribute accumulated reserves.",
+    "basis": "Union Budget 2024-25, Memorandum explaining the provisions in the Finance (No. 2) Bill, 2024, \"Tax on distributed income of domestic company for buy-back of shares\": https://www.indiabudget.gov.in/budget2024-25/doc/memo.pdf"
+   },
+   {
+    "claim": "From 1 April 2026 the consideration received on buy-back is taxed as capital gains instead of dividend. Because of the position and influence of promoters in corporate decision-making, their effective tax liability is 30%, or 22% for promoter companies, with an additional tax.",
+    "basis": "Union Budget 2026-27, Memorandum explaining the provisions in the Finance Bill, 2026, \"Taxation of buyback of shares\": https://www.indiabudget.gov.in/doc/memo.pdf"
+   },
+   {
+    "claim": "A promoter pays the normal income-tax on the capital gains and an additional income-tax: 2% or 9.5% if a domestic company, 10% or 17.5% in other cases.",
+    "basis": "Finance Act, 2026 (No. 4 of 2026), Gazette of India, 30 March 2026, section 42, new section 69(2) of the Income-tax Act, 2025, eGazette: https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+   },
+   {
+    "claim": "On a buy-back, the difference between the consideration received and the cost of acquisition is deemed to be capital gains of the shareholder.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 69(1): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-8",
+  "point": "21.9",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the tax on capital gains of a resident individual in India, consider the following statements:\n\n1. The gain is taxed for the year in which the asset is sold, and not year by year as its value rises.\n\n2. After 18 months, a gain on listed shares is long-term, while a gain on a flat is still short-term.\n\n3. The seller of a flat bought in 2015 can still benefit from indexation, which adjusts the cost for inflation.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Three things decide this tax: **when** the asset was sold, **how long** it was held, and **what kind** of asset it is.\n\n- **Statement 1: correct.** As a rule, the law treats the gain as income of the year in which the asset is **transferred**.\n- **Statement 2: correct.** For listed shares the line is **12 months**. For land, buildings and most other assets it is **24 months**.\n- **Statement 3: correct.** Long-term gains are taxed at 12.5 per cent without indexation. But for land or a building bought **before 23 July 2024**, the seller does not pay more than 20 per cent of the indexed gain.\n\nThe relief for older land and buildings is for **resident individuals and Hindu undivided families** only.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the tax on capital gains of a resident individual in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The gain is taxed for the year in which the asset is sold, and not year by year as its value rises.",
+     "truth": true,
+     "why": "As a rule, the law treats the gain as income of the year in which the asset is **transferred**."
+    },
+    {
+     "label": "2",
+     "text": "After 18 months, a gain on listed shares is long-term, while a gain on a flat is still short-term.",
+     "truth": true,
+     "why": "For listed shares the line is **12 months**. For land, buildings and most other assets it is **24 months**."
+    },
+    {
+     "label": "3",
+     "text": "The seller of a flat bought in 2015 can still benefit from indexation, which adjusts the cost for inflation.",
+     "truth": true,
+     "why": "Long-term gains are taxed at 12.5 per cent without indexation. But for land or a building bought **before 23 July 2024**, the seller does not pay more than 20 per cent of the indexed gain."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Gains from the transfer of a capital asset are deemed to be the income of the tax year in which the transfer took place, save as otherwise provided in some sections.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 67(1): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "A short-term capital asset is one held for not more than 24 months; for listed securities, units of equity-oriented funds and zero-coupon bonds the limit is 12 months.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 2(101): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "Long-term capital gains are taxed at 12.5%. For a resident individual or Hindu undivided family, for land or building acquired before 23 July 2024, the tax in excess of 20% on the gain computed with the indexed cost is ignored.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 197: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-9",
+  "point": "21.10",
+  "asOf": "2026-12-21",
+  "stem": "A resident individual is in the new tax regime. For the tax year 2026-27 she has a total income of ₹12,10,000, all of it taxed at the slab rates. The tax at these rates comes to ₹61,500. With an income of ₹12,00,000 she would have paid nothing, because of the tax rebate. How much income tax does she have to pay, before the cess?",
+  "options": {
+   "a": "Nil",
+   "b": "₹1,500",
+   "c": "₹10,000",
+   "d": "₹61,500"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The full rebate ends at ₹12 lakh. Without a further rule, ₹10,000 of extra income would bring a tax of ₹61,500. The law prevents this with **marginal relief**: the tax cannot be more than **the income above ₹12 lakh**, which is ₹10,000 here.\n\n₹61,500 leaves out this relief, and nil would stretch the full rebate beyond its limit. ₹1,500 is only the slab tax of 15 per cent on the last ₹10,000.\n\nThe relief gets smaller as income rises. At about ₹12.7 lakh, the slab tax is no longer more than the income above ₹12 lakh, and the relief ends.",
+  "facts": [
+   {
+    "claim": "New regime slabs: nil up to ₹4 lakh, 5% from ₹4 lakh to ₹8 lakh, 10% to ₹12 lakh, 15% to ₹16 lakh. On ₹12,10,000: ₹20,000 + ₹40,000 + ₹1,500 = ₹61,500.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 202(1): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "A resident individual in this regime gets a rebate of the whole tax up to ₹60,000 if the income does not exceed ₹12 lakh. Above that, if the tax is more than the income in excess of ₹12 lakh, the difference is deducted from the tax.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 156(2): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "This second part of the rebate, for income just above the limit, is called marginal relief.",
+    "basis": "Union Budget 2025-26, Memorandum explaining the provisions in the Finance Bill, 2025, part on the rebate under section 87A: https://www.indiabudget.gov.in/budget2025-26/doc/memo.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-10",
+  "point": "21.10",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nAn individual is taxed under the new tax regime unless he or she opts for the old one.\n\n**Statement II:**  \nIn the new tax regime, a standard deduction of up to ₹75,000 is allowed from salary.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Statement I is about **which regime applies** to a person. Statement II is about how the salary is counted **inside** the new regime.\n\n- **Statement I: correct.** The new regime is the **default**. A person without business income can opt for the old one in the return for the year.\n- **Statement II: correct.** Many deductions are not allowed in this regime, but this one is. It is higher than the ₹50,000 of the old regime.\n\nSo Statement II does not explain Statement I. The new regime applies by itself because **the law says so**, not because of this deduction. A person with business income has less freedom: after opting for the old regime, he or she can come back to the new one only once.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An individual is taxed under the new tax regime unless he or she opts for the old one.",
+     "truth": true,
+     "why": "The new regime is the **default**. A person without business income can opt for the old one in the return for the year."
+    },
+    {
+     "label": "2",
+     "text": "In the new tax regime, a standard deduction of up to ₹75,000 is allowed from salary.",
+     "truth": true,
+     "why": "Many deductions are not allowed in this regime, but this one is. It is higher than the ₹50,000 of the old regime."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The income-tax of an individual shall be computed at the rates of the new tax regime unless the person exercises the option not to be taxed under it; a person without income from business or profession does so along with the return for the tax year; a person with such income may withdraw the option only once.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 202(1) and (4): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "In the new regime the total income is computed without a list of exemptions and deductions.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 202(2): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "Standard deduction from salary: ₹75,000 or the salary, whichever is less, where income-tax is computed under section 202(1); ₹50,000 or the salary, whichever is less, in any other case.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 19(1), Table: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-11",
+  "point": "21.11",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Income-tax Act, 2025, consider the following statements:\n\n1. It uses the single term tax year in place of the two terms previous year and assessment year.\n\n2. Income earned in 2025-26 is taxed under the Income-tax Act, 1961, even if the return was filed after the new Act came into force.\n\n3. For a newly set up business, the first tax year can be shorter than twelve months.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Under the old Act, income was earned in one year and assessed in the next, and each of the two years had its own name. The new Act keeps only **the year in which the income is earned**.\n\n- **Statement 1: correct.** A tax year is the financial year in which the income is earned. So income of 2026-27 belongs to the **tax year 2026-27**.\n- **Statement 2: correct.** What counts is the year of the income, not the date of the return. For that year the old terms still apply: it is the **assessment year 2026-27**.\n- **Statement 3: correct.** It starts on the day the business is set up and ends with the financial year, on **31 March**.\n\n**What changed after the book:** the new Act applies from **1 April 2026**. It repeals the Act of 1961, which goes on only for the years before that date.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Income-tax Act, 2025, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It uses the single term tax year in place of the two terms previous year and assessment year.",
+     "truth": true,
+     "why": "A tax year is the financial year in which the income is earned. So income of 2026-27 belongs to the **tax year 2026-27**."
+    },
+    {
+     "label": "2",
+     "text": "Income earned in 2025-26 is taxed under the Income-tax Act, 1961, even if the return was filed after the new Act came into force.",
+     "truth": true,
+     "why": "What counts is the year of the income, not the date of the return. For that year the old terms still apply: it is the **assessment year 2026-27**."
+    },
+    {
+     "label": "3",
+     "text": "For a newly set up business, the first tax year can be shorter than twelve months.",
+     "truth": true,
+     "why": "It starts on the day the business is set up and ends with the financial year, on **31 March**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "\"Tax year\" means the twelve months period of the financial year commencing on 1 April; for a business newly set up it is the period beginning with the date of setting up and ending with that financial year.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 3: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "The tax year replaces the previous year, and the concept of assessment year is removed; it applies from 1 April 2026, for income earned in 2026-27 onwards; a business set up on 1 December 2026 has a tax year from that day to the end of the financial year.",
+    "basis": "Income Tax Department, Objective and scope of the New Act FAQs: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/objective-and-scope-new-act-faq"
+   },
+   {
+    "claim": "The return for income earned during 2025-26 is filed for the assessment year 2026-27 under the Income-tax Act, 1961, even when it is filed after 1 April 2026.",
+    "basis": "Income Tax Department, Income Tax Returns FAQs: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq"
+   },
+   {
+    "claim": "The Income-tax Act, 1961 is repealed; its provisions continue for tax years beginning before 1 April 2026.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 536: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-12",
+  "point": "21.12",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements about Tax Deducted at Source (TDS) and Tax Collected at Source (TCS):\n\n1. TDS is kept back by the person who pays, while TCS is collected by the person who receives the money.\n\n2. TCS on a foreign tour package is an extra cost, because the buyer cannot set it off against his or her income tax.\n\n3. When a student sends abroad money from a bank loan taken for education, no TCS is collected on it.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "TDS and TCS are not separate taxes. They are two ways to collect the income tax **at the moment when money changes hands**.\n\n- **Statement 1: correct.** An employer deducts tax from the salary that it pays. A seller of scrap, or of a foreign tour package, collects tax from the buyer.\n- **Statement 2: not correct.** It counts as **income tax already paid by the buyer**. It lowers the tax that is still due, and what is paid in excess comes back as a refund.\n- **Statement 3: correct.** The law leaves out money that comes from an **education loan** of a bank or another financial institution.\n\n**What changed after the book:** since 1 April 2026, TCS on a foreign tour package is 2 per cent, whatever the price. For other money sent abroad for education, it was cut from 5 to 2 per cent, on amounts above ₹10 lakh.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about Tax Deducted at Source (TDS) and Tax Collected at Source (TCS):",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "TDS is kept back by the person who pays, while TCS is collected by the person who receives the money.",
+     "truth": true,
+     "why": "An employer deducts tax from the salary that it pays. A seller of scrap, or of a foreign tour package, collects tax from the buyer."
+    },
+    {
+     "label": "2",
+     "text": "TCS on a foreign tour package is an extra cost, because the buyer cannot set it off against his or her income tax.",
+     "truth": false,
+     "why": "It counts as **income tax already paid by the buyer**. It lowers the tax that is still due, and what is paid in excess comes back as a refund."
+    },
+    {
+     "label": "3",
+     "text": "When a student sends abroad money from a bank loan taken for education, no TCS is collected on it.",
+     "truth": true,
+     "why": "The law leaves out money that comes from an **education loan** of a bank or another financial institution."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Any person responsible for paying salary shall deduct income-tax at the time of payment.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 392(1): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "The seller collects tax at source on, among other things, the sale of scrap and of an overseas tour programme package; the authorised dealer collects it on remittances above ₹10 lakh under the Liberalised Remittance Scheme.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 394(1): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "Tax collected at source is treated as payment of tax on behalf of the person from whom it has been collected.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 390(5): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "If the tax paid by a person or on his behalf exceeds the amount chargeable, he is entitled to a refund of the excess.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 431: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "The authorised dealer shall not collect tax if the amount remitted is a loan obtained from a financial institution, which includes a banking company, for the purpose of pursuing any education.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, sections 394(4) and 129(3)(b): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "TCS rates: overseas tour programme package 2% irrespective of the amount (earlier 5% and 20%); remittance for education or medical treatment above ₹10 lakh 2% (earlier 5%).",
+    "basis": "Union Budget 2026-27, Memorandum explaining the provisions in the Finance Bill, 2026, \"Rationalisation of TCS rates\": https://www.indiabudget.gov.in/doc/memo.pdf"
+   },
+   {
+    "claim": "The new rates as enacted.",
+    "basis": "Finance Act, 2026 (No. 4 of 2026), Gazette of India, 30 March 2026, section 85, eGazette: https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-13",
+  "point": "21.13",
+  "asOf": "2026-12-21",
+  "stem": "With reference to Tax Deducted at Source (TDS), consider the following statements:\n\n1. For a salary, the employer deducts tax on the basis of the income that the employee is expected to earn in the year.\n\n2. The tax can be deducted at a higher rate if the receiver does not give a Permanent Account Number (PAN).\n\n3. If the payer has not deducted the tax, the receiver does not have to pay it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "TDS is only a method of collection. The tax is on the income of **the receiver**, and the payer hands it over to the government on the receiver's behalf.\n\n- **Statement 1: correct.** The tax is deducted at the **average rate** on the estimated salary of the year. Many other payments have a fixed rate, such as 10 per cent for a dividend.\n- **Statement 2: correct.** In most such cases the rate is **at least 20 per cent**.\n- **Statement 3: not correct.** The receiver then has to pay the tax **directly**. Deduction at source does not change who owes the tax.\n\nA payer who does not deduct the tax can be treated as an **assessee in default** and may have to pay interest and a penalty.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Tax Deducted at Source (TDS), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "For a salary, the employer deducts tax on the basis of the income that the employee is expected to earn in the year.",
+     "truth": true,
+     "why": "The tax is deducted at the **average rate** on the estimated salary of the year. Many other payments have a fixed rate, such as 10 per cent for a dividend."
+    },
+    {
+     "label": "2",
+     "text": "The tax can be deducted at a higher rate if the receiver does not give a Permanent Account Number (PAN).",
+     "truth": true,
+     "why": "In most such cases the rate is **at least 20 per cent**."
+    },
+    {
+     "label": "3",
+     "text": "If the payer has not deducted the tax, the receiver does not have to pay it.",
+     "truth": false,
+     "why": "The receiver then has to pay the tax **directly**. Deduction at source does not change who owes the tax."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Income-tax on salaries is deducted at the time of payment at the average rate of income-tax computed on the estimated income of the assessee under this head for the year.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 392(1): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "Tax is deducted at 10% from a dividend paid by a company.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 393(1), Table: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "If the receiver does not furnish a valid Permanent Account Number, tax is deducted at the higher of the specified rate, the rates in force, or 20% (5% in two cases).",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 397(2): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "The tax on any income is payable directly by the assessee if income-tax has not been deducted; deduction at source does not affect the charge of tax on the income.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, sections 390(3) and 391(1): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "Tax deducted at source and paid to the Central Government is treated as payment of tax on behalf of the person from whose income it was deducted.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 390(5): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "A deductor who does not deduct the tax may be treated as an assessee in default, with recovery along with interest, and may be liable to a penalty.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, sections 398 and 448: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-14",
+  "point": "21.14",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the refund of income tax in India, consider the following statements:\n\n1. A person from whose income too much tax was deducted claims the refund by filing an income tax return.\n\n2. The interest that the government pays on a refund is simple interest.\n\n3. The tax department can use a refund to settle income tax that the same person still owes.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "A refund is **the person's own money**: the part of the tax paid in a year that is more than the tax due for it. It arises, for example, when too much tax was deducted at source or paid in advance.\n\n- **Statement 1: correct.** The return is the way in which the law lets a person claim it. When a refund results from an **appeal**, no claim is needed.\n- **Statement 2: correct.** It is **0.5 per cent for every month** or part of a month. In the usual case no interest is paid if the refund is less than 10 per cent of the tax.\n- **Statement 3: correct.** It can do so after it has informed the person **in writing**.\n\nIf an assessment is still pending, the department can also hold the refund back for some time. It must record its reasons and get the approval of a senior officer.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the refund of income tax in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A person from whose income too much tax was deducted claims the refund by filing an income tax return.",
+     "truth": true,
+     "why": "The return is the way in which the law lets a person claim it. When a refund results from an **appeal**, no claim is needed."
+    },
+    {
+     "label": "2",
+     "text": "The interest that the government pays on a refund is simple interest.",
+     "truth": true,
+     "why": "It is **0.5 per cent for every month** or part of a month. In the usual case no interest is paid if the refund is less than 10 per cent of the tax."
+    },
+    {
+     "label": "3",
+     "text": "The tax department can use a refund to settle income tax that the same person still owes.",
+     "truth": true,
+     "why": "It can do so after it has informed the person **in writing**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A person is entitled to a refund if the tax paid by him or on his behalf for a tax year exceeds the amount properly chargeable for that year.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 431: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "Every claim for refund shall be made by furnishing a return as per section 263; a refund that results from an order in appeal is paid without any claim.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, sections 433 and 435: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "Simple interest on refunds is calculated at 0.5% for every month or part of a month, on refunds out of tax collected or deducted at source or advance tax; no such interest is payable if the refund is less than 10% of the tax determined.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 437: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "The refund may be set off against a sum remaining payable under the Act, after an intimation in writing; where an assessment is pending, the refund may be withheld for reasons recorded in writing and with the approval of the Principal Commissioner or the Commissioner.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 438: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-15",
+  "point": "21.15",
+  "asOf": "2026-12-21",
+  "stem": "A person who lives in Kerala buys listed shares on a stock exchange in Mumbai, takes delivery of them and later sells them on the same exchange. With reference to the taxes on these two trades, consider the following statements:\n\n1. Securities Transaction Tax (STT) is charged on the purchase as well as on the sale.\n\n2. If the shares are sold at a loss, no STT is charged on the sale.\n\n3. The stamp duty on the purchase goes to the government of Kerala, although the exchange is in Mumbai.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A transaction tax falls on **the trade itself**. An income tax falls on what a person has gained from it.\n\n- **Statement 1: correct.** In a delivery trade the buyer pays 0.1 per cent and the seller also pays 0.1 per cent.\n- **Statement 2: not correct.** STT is charged on the **value of the trade**. Profit or loss does not matter.\n- **Statement 3: correct.** It is collected through the exchange and then passed on to the State in which the **buyer** lives.\n\n**What changed after the book:** since 1 April 2026, STT on futures and options is higher, to deal with the strong growth of speculation. On a futures sale it went up from 0.02 to 0.05 per cent. The rates for delivery trades stayed the same.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A person who lives in Kerala buys listed shares on a stock exchange in Mumbai, takes delivery of them and later sells them on the same exchange. With reference to the taxes on these two trades, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Securities Transaction Tax (STT) is charged on the purchase as well as on the sale.",
+     "truth": true,
+     "why": "In a delivery trade the buyer pays 0.1 per cent and the seller also pays 0.1 per cent."
+    },
+    {
+     "label": "2",
+     "text": "If the shares are sold at a loss, no STT is charged on the sale.",
+     "truth": false,
+     "why": "STT is charged on the **value of the trade**. Profit or loss does not matter."
+    },
+    {
+     "label": "3",
+     "text": "The stamp duty on the purchase goes to the government of Kerala, although the exchange is in Mumbai.",
+     "truth": true,
+     "why": "It is collected through the exchange and then passed on to the State in which the **buyer** lives."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Delivery-based equity shares: STT of 0.1% on the purchase, payable by the purchaser, and 0.1% on the sale, payable by the seller, no change; sale of futures raised from 0.02% to 0.05% and options to 0.15% from 1 April 2026.",
+    "basis": "National Stock Exchange of India, circular NSE/FATAX/73524, Changes in relation to rates of Securities Transaction Tax, 31 March 2026: https://nsearchives.nseindia.com/content/circulars/FATAX73524.pdf"
+   },
+   {
+    "claim": "STT is charged on the value of the taxable securities transaction, based on the volume weighted average price.",
+    "basis": "National Stock Exchange of India, SEBI Turnover Fees, STT and Other levies: https://www.nseindia.com/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies"
+   },
+   {
+    "claim": "The rise in STT on options and futures is meant to address the disproportionate increase in speculation.",
+    "basis": "Union Budget 2026-27, Memorandum explaining the provisions in the Finance Bill, 2026, \"Increase in tax rates of Securities Transaction Tax\": https://www.indiabudget.gov.in/doc/memo.pdf"
+   },
+   {
+    "claim": "Stock exchanges or authorised clearing corporations collect the stamp duty on exchange trades on behalf of the State Governments and transfer it to the State where the residence of the buyer is located.",
+    "basis": "Clearing Corporation of India, Stamp Duty, functional FAQs: https://www.ccilindia.com/stamp-duty"
+   },
+   {
+    "claim": "Stamp duties mentioned in the Union List are levied by the Government of India but, in the States, collected by the States; the proceeds are assigned to the State.",
+    "basis": "The Constitution of India, as on 1st May, 2024, Legislative Department, article 268: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ }
+]

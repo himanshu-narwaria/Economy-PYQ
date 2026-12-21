@@ -1,0 +1,737 @@
+[
+ {
+  "id": "n20-1",
+  "point": "20.1",
+  "stem": "The budget of a government has three functions: allocation, redistribution and stabilisation. Which one of the following is an example of the **stabilisation** function?",
+  "options": {
+   "a": "Building a road that people can use without paying for it",
+   "b": "Taxing high incomes at higher rates and paying cash help to the poor",
+   "c": "Paying for the defence of the country out of tax money",
+   "d": "Spending more when weak demand leaves workers without jobs"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Stabilisation means **steadying the total demand in the economy**. When demand is too low, workers stay without jobs, so the government spends more or taxes less. When demand is so high that prices rise, it does the opposite.\n\nRoads and defence are **public goods**. Everyone enjoys them, and nobody can easily be kept out, so the market does not supply them well. Providing them is the allocation function. Taxing the rich more and helping the poor changes how income is shared among households, which is redistribution.\n\nThe use of government spending and taxes to steady output and employment is what is meant by **fiscal policy**.",
+  "facts": [
+   {
+    "claim": "The stabilisation function is the intervention of the government to expand demand when employment is low or to reduce it when high demand gives rise to inflation.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 5, Government Budget and the Economy, Reprint 2026-27, section 5.1.1: https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   },
+   {
+    "claim": "National defence, roads and government administration are public goods; their benefits are available to all, there is no feasible way of excluding anyone, and they have to be provided by the government (allocation function).",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 5, Government Budget and the Economy, Reprint 2026-27, section 5.1.1: https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   },
+   {
+    "claim": "Through transfers and taxes the government changes the personal disposable income of households and the distribution of income (redistribution function).",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 5, Government Budget and the Economy, Reprint 2026-27, section 5.1.1: https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   },
+   {
+    "claim": "Fiscal policy: through changes in its expenditure and taxes the government attempts to stabilise the level of output and employment.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 5, Government Budget and the Economy, Reprint 2026-27, Box on fiscal policy: https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n20-2",
+  "point": "20.2",
+  "stem": "With reference to the Union Budget in the Constitution of India, consider the following statements:\n\n1. The Constitution does not use the word budget; it speaks of an annual financial statement.\n\n2. The Constitution fixes the day on which the statement must be presented.\n\n3. The statement has to be laid before both Houses of Parliament.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Constitution says **what** has to be laid before Parliament. The day comes from elsewhere.\n\n- **Statement 1: correct.** Article 112 asks for a statement of the **estimated receipts and expenditure** of the Government of India for the year. This is what everyone calls the budget.\n- **Statement 2: not correct.** The Constitution names no day. Under the rules of the Lok Sabha, the budget is presented on the day that the **President** directs.\n- **Statement 3: correct.** Article 112 says so. Voting is different: the demands for grants go to the **Lok Sabha** alone.\n\nThe statement shows the money of the government in three parts: the **Consolidated Fund**, the **Contingency Fund** and the **Public Account**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Union Budget in the Constitution of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Constitution does not use the word budget; it speaks of an annual financial statement.",
+     "truth": true,
+     "why": "Article 112 asks for a statement of the **estimated receipts and expenditure** of the Government of India for the year. This is what everyone calls the budget."
+    },
+    {
+     "label": "2",
+     "text": "The Constitution fixes the day on which the statement must be presented.",
+     "truth": false,
+     "why": "The Constitution names no day. Under the rules of the Lok Sabha, the budget is presented on the day that the **President** directs."
+    },
+    {
+     "label": "3",
+     "text": "The statement has to be laid before both Houses of Parliament.",
+     "truth": true,
+     "why": "Article 112 says so. Voting is different: the demands for grants go to the **Lok Sabha** alone."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 112(1): the President shall in respect of every financial year cause to be laid before both the Houses of Parliament a statement of the estimated receipts and expenditure of the Government of India for that year, the \"annual financial statement\". No date is given, and the word budget does not occur in the text.",
+    "basis": "The Constitution of India, as on 1st May, 2024, Legislative Department, article 112: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "The Budget is presented to the House on such day as the President may direct.",
+    "basis": "Rules of Procedure and Conduct of Business in Lok Sabha, 17th edition, May 2024, rule 204: https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf"
+   },
+   {
+    "claim": "Article 113(2): estimates of expenditure other than charged expenditure are submitted in the form of demands for grants to the House of the People.",
+    "basis": "The Constitution of India, as on 1st May, 2024, Legislative Department, article 113: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "The Annual Financial Statement shows receipts and disbursements under three parts: Consolidated Fund, Contingency Fund and Public Account.",
+    "basis": "Key to Budget Documents, Budget 2026-2027: https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n20-3",
+  "point": "20.3",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the passing of the Union Budget in the Lok Sabha, consider the following statements:\n\n1. The discussion on the Budget starts on the day it is presented.\n\n2. The general discussion ends with a vote on the Budget as a whole.\n\n3. Parliamentary committees study the demands for grants of the ministries before the House votes on them.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Budget moves from the general to the particular: it is **presented**, discussed as a whole, studied by committees, and only then **voted, demand by demand**.\n\n- **Statement 1: not correct.** The rules allow no discussion on that day. The **general discussion** is held on a later day, which the Speaker fixes.\n- **Statement 2: not correct.** No vote is taken at this stage; the Finance Minister replies to the discussion. The votes come later, on the separate **demands for grants**.\n- **Statement 3: correct.** After the general discussion the Houses take a break for a fixed period. In this time the **Standing Committees** study the demands and report on them.\n\nTwo Bills complete the process. The **Appropriation Bill** allows the money to be taken out of the Consolidated Fund of India, and the **Finance Bill** gives effect to the tax proposals.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the passing of the Union Budget in the Lok Sabha, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The discussion on the Budget starts on the day it is presented.",
+     "truth": false,
+     "why": "The rules allow no discussion on that day. The **general discussion** is held on a later day, which the Speaker fixes."
+    },
+    {
+     "label": "2",
+     "text": "The general discussion ends with a vote on the Budget as a whole.",
+     "truth": false,
+     "why": "No vote is taken at this stage; the Finance Minister replies to the discussion. The votes come later, on the separate **demands for grants**."
+    },
+    {
+     "label": "3",
+     "text": "Parliamentary committees study the demands for grants of the ministries before the House votes on them.",
+     "truth": true,
+     "why": "After the general discussion the Houses take a break for a fixed period. In this time the **Standing Committees** study the demands and report on them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "There shall be no discussion of the Budget on the day on which it is presented to the House.",
+    "basis": "Rules of Procedure and Conduct of Business in Lok Sabha, 17th edition, May 2024, rule 205: https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf"
+   },
+   {
+    "claim": "On a day appointed by the Speaker, subsequent to the day of presentation, the House discusses the Budget as a whole, but no motion is moved nor is the Budget submitted to the vote; the Finance Minister has a general right of reply.",
+    "basis": "Rules of Procedure and Conduct of Business in Lok Sabha, 17th edition, May 2024, rule 207: https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf"
+   },
+   {
+    "claim": "After the general discussion the Houses are adjourned for a fixed period; the Standing Committees consider the Demands for Grants during this period and report, and the House considers the Demands in the light of the reports.",
+    "basis": "Rules of Procedure and Conduct of Business in Lok Sabha, 17th edition, May 2024, rule 331G: https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf"
+   },
+   {
+    "claim": "After the grants are made, a Bill is introduced to provide for the appropriation of the money out of the Consolidated Fund of India.",
+    "basis": "The Constitution of India, as on 1st May, 2024, Legislative Department, article 114: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "The Finance Bill is the Bill introduced each year to give effect to the financial proposals of the Government of India for the following financial year.",
+    "basis": "Rules of Procedure and Conduct of Business in Lok Sabha, 17th edition, May 2024, rule 219: https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n20-4",
+  "point": "20.3",
+  "asOf": "2026-12-21",
+  "stem": "The Lok Sabha sets aside a number of days to discuss the demands for grants of the ministries. The last of these days comes to its end, and the demands of some ministries have still not been discussed. What happens to these demands?",
+  "options": {
+   "a": "The Speaker puts them to the vote without a discussion",
+   "b": "They lapse, and new demands have to be brought next year",
+   "c": "They go to the Rajya Sabha, which votes on them instead",
+   "d": "They are carried over to the next session of Parliament"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "On the last of these days, at the hour fixed, the Speaker puts **all the demands that are still open** to the vote. This step is known as the **guillotine**.\n\nSo no demand lapses for want of time, and none waits for the next session. The Rajya Sabha cannot take them over either: under the Constitution, only the Lok Sabha gives its assent to the demands for grants.\n\nIn March 2025, for example, the demands of several ministries, among them Power, and Commerce and Industry, were passed in this way.",
+  "facts": [
+   {
+    "claim": "The Speaker allots days for the discussion and voting of demands for grants; on the last of the allotted days, at 17.00 hours or another hour fixed in advance, the Speaker shall forthwith put every question necessary to dispose of all the outstanding matters in connection with the demands.",
+    "basis": "Rules of Procedure and Conduct of Business in Lok Sabha, 17th edition, May 2024, rule 208: https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf"
+   },
+   {
+    "claim": "Demands for grants are submitted to the House of the People, which has power to assent or to refuse to assent to any demand, or to assent subject to a reduction.",
+    "basis": "The Constitution of India, as on 1st May, 2024, Legislative Department, article 113: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "The Speaker applied the guillotine to pass the Demands for Grants for 2025-26 of ministries including Chemicals and Fertilisers, Power, and Commerce and Industry.",
+    "basis": "Akashvani News, Lok Sabha passes Demands for Grants, Appropriation Bill for 2025-26, 21 March 2025: https://www.newsonair.gov.in/lok-sabha-passes-demands-for-grants-appropriation-bill-for-2025-26"
+   }
+  ]
+ },
+ {
+  "id": "n20-5",
+  "point": "20.4",
+  "stem": "Consider the following pairs:\n\n|  | Kind of grant | When it is used |\n| --- | --- | --- |\n| 1. | Vote on account | Money is needed for a part of the year, before the full budget is passed |\n| 2. | Vote of credit | An unexpected need is so large or unclear that its details cannot be given |\n| 3. | Excess grant | The sum granted for the year is too small, and more is asked for before it is spent |\n| 4. | Exceptional grant | The need is not a part of the current service of any financial year |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The yearly grants cannot cover every need. So the Constitution allows some **special grants** in Articles 115 and 116, each for a different situation.\n\n- **Pair 1: correct.** It is a grant **in advance**. Parliament can then complete the voting on the full budget later.\n- **Pair 2: correct.** Parliament grants the money without the details that a budget normally gives.\n- **Pair 3: not correct.** That is a **supplementary grant**. An excess grant is for money that has **already been spent above** the grant.\n- **Pair 4: correct.** It stands outside the regular spending of a year.\n\nA law of Parliament is needed for all of them. It allows money to be taken out of the **Consolidated Fund of India**. For an excess grant, it approves what was already spent.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Vote on account – Money is needed for a part of the year, before the full budget is passed",
+     "truth": true,
+     "why": "It is a grant **in advance**. Parliament can then complete the voting on the full budget later."
+    },
+    {
+     "label": "2",
+     "text": "Vote of credit – An unexpected need is so large or unclear that its details cannot be given",
+     "truth": true,
+     "why": "Parliament grants the money without the details that a budget normally gives."
+    },
+    {
+     "label": "3",
+     "text": "Excess grant – The sum granted for the year is too small, and more is asked for before it is spent",
+     "truth": false,
+     "why": "That is a **supplementary grant**. An excess grant is for money that has **already been spent above** the grant."
+    },
+    {
+     "label": "4",
+     "text": "Exceptional grant – The need is not a part of the current service of any financial year",
+     "truth": true,
+     "why": "It stands outside the regular spending of a year."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Kind of grant",
+    "When it is used"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Article 116(1): the House of the People can make a grant in advance for a part of any financial year pending the completion of the voting and the law (vote on account); a grant for an unexpected demand when, on account of the magnitude or the indefinite character of the service, the details ordinarily given cannot be stated (vote of credit); and an exceptional grant which forms no part of the current service of any financial year.",
+    "basis": "The Constitution of India, as on 1st May, 2024, Legislative Department, article 116: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "Article 115(1): (a) if the amount authorised is found to be insufficient for the year, a supplementary statement is laid; (b) if any money has been spent on a service during a year in excess of the amount granted, a demand for such excess is presented.",
+    "basis": "The Constitution of India, as on 1st May, 2024, Legislative Department, article 115: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "Articles 115(2) and 116(2): the provisions on demands and on the law for appropriation of money out of the Consolidated Fund of India also apply to these grants.",
+    "basis": "The Constitution of India, as on 1st May, 2024, Legislative Department, articles 115 and 116: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n20-6",
+  "point": "20.5",
+  "asOf": "2026-12-21",
+  "stem": "With reference to an interim budget of the Union Government, consider the following statements:\n\n1. It gives estimates for the full year, though Parliament then votes money for only a part of the year.\n\n2. The Constitution bars the government from proposing any change in taxes through it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An interim budget bridges the time until the **regular budget** of the same year. What it leaves out is a matter of custom, not of law.\n\n- **Statement 1: correct.** The interim budget of 2024-25 gave the estimates of receipts and expenditure for the whole year. For the spending, the government asked for a **vote on account** for a part of it.\n- **Statement 2: not correct.** The Constitution has no such rule. Leaving the main tax proposals to the regular budget is a **convention**. The interim budget of 2019-20 still raised the standard deduction for salaried people and widened the income tax rebate.\n\nThe two terms do not mean the same. The interim budget is the whole statement of the government's money, while the vote on account is only a **grant in advance** for a part of the year.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to an interim budget of the Union Government, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It gives estimates for the full year, though Parliament then votes money for only a part of the year.",
+     "truth": true,
+     "why": "The interim budget of 2024-25 gave the estimates of receipts and expenditure for the whole year. For the spending, the government asked for a **vote on account** for a part of it."
+    },
+    {
+     "label": "2",
+     "text": "The Constitution bars the government from proposing any change in taxes through it.",
+     "truth": false,
+     "why": "The Constitution has no such rule. Leaving the main tax proposals to the regular budget is a **convention**. The interim budget of 2019-20 still raised the standard deduction for salaried people and widened the income tax rebate."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Interim Budget 2024-25 gave estimates of total receipts, total expenditure, tax receipts and fiscal deficit for 2024-25 (paragraph 82 onwards) and sought a vote on account through the Appropriation Bill for a part of the financial year (paragraph 86).",
+    "basis": "Interim Budget 2024-2025, Speech of the Minister of Finance, 1 February 2024: https://www.indiabudget.gov.in/doc/bspeech/bs2024_25%28I%29.pdf"
+   },
+   {
+    "claim": "In keeping with the convention, the Interim Budget 2024-25 proposed no changes in taxation (paragraph 92).",
+    "basis": "Interim Budget 2024-2025, Speech of the Minister of Finance, 1 February 2024: https://www.indiabudget.gov.in/doc/bspeech/bs2024_25%28I%29.pdf"
+   },
+   {
+    "claim": "The Interim Budget 2019-20 noted that by convention the main tax proposals come in the regular budget, but gave a full rebate to taxable income up to ₹5 lakh and raised the standard deduction from ₹40,000 to ₹50,000.",
+    "basis": "Interim Budget 2019-2020, Speech of the Minister of Finance, 1 February 2019, paragraphs 88 to 93: https://www.indiabudget.gov.in/doc/bspeech/bs201920%28I%29.pdf"
+   },
+   {
+    "claim": "Articles 112 to 117 on the financial procedure contain no provision on an interim budget; article 116 allows a grant in advance for a part of any financial year.",
+    "basis": "The Constitution of India, as on 1st May, 2024, Legislative Department, articles 112 to 117: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n20-7",
+  "point": "20.6",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Economic Survey of the Government of India, consider the following statements:\n\n1. It is prepared in the Department of Economic Affairs, under the guidance of the Chief Economic Adviser.\n\n2. It is laid before Parliament ahead of the Union Budget.\n\n3. The Constitution requires the government to bring it out every year.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The two documents have different jobs. The Survey **reviews the state of the economy** and its outlook, while the Budget sets out the receipts and expenditure of the government.\n\n- **Statement 1: correct.** The work is done by the **Economic Division** of this department, which is a part of the Ministry of Finance.\n- **Statement 2: correct.** The Survey of 2025-26, for example, came on 29 January 2026 and the Budget on 1 February 2026.\n- **Statement 3: not correct.** The Constitution asks for the **annual financial statement** and says nothing about a survey.\n\nThe documents that must come with the Budget are named in the Constitution and in the Fiscal Responsibility and Budget Management Act, and the Survey is not one of them. The Economic Division also brings out the **Monthly Economic Review**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Economic Survey of the Government of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is prepared in the Department of Economic Affairs, under the guidance of the Chief Economic Adviser.",
+     "truth": true,
+     "why": "The work is done by the **Economic Division** of this department, which is a part of the Ministry of Finance."
+    },
+    {
+     "label": "2",
+     "text": "It is laid before Parliament ahead of the Union Budget.",
+     "truth": true,
+     "why": "The Survey of 2025-26, for example, came on 29 January 2026 and the Budget on 1 February 2026."
+    },
+    {
+     "label": "3",
+     "text": "The Constitution requires the government to bring it out every year.",
+     "truth": false,
+     "why": "The Constitution asks for the **annual financial statement** and says nothing about a survey."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Economic Division of the Department of Economic Affairs anchors the publication of the Annual Economic Survey, laid on the table of Parliament prior to the Annual Union Budget; it also publishes the Monthly Economic Review and is headed by the Chief Economic Adviser.",
+    "basis": "Department of Economic Affairs, Economic Division: https://dea.gov.in/our-organizations/economic-division"
+   },
+   {
+    "claim": "The Economic Survey 2025-26, prepared by the Department of Economic Affairs under the guidance of the Chief Economic Adviser, was tabled on 29 January 2026; it is a review of the current state of the economy and its outlook.",
+    "basis": "Akashvani News, Economic Survey 2025-26 tabled; India's real GDP growth projected at 7.4%, 29 January 2026: https://www.newsonair.gov.in/fm-nirmala-sitharaman-to-table-economic-survey-2025-26-in-parliament-today/"
+   },
+   {
+    "claim": "The Budget 2026-27 was presented on 1 February 2026.",
+    "basis": "Budget 2026-2027, Speech of the Minister of Finance, 1 February 2026: https://www.indiabudget.gov.in/doc/Budget_Speech.pdf"
+   },
+   {
+    "claim": "The Budget documents mandated by articles 112, 113 and 110 of the Constitution and by the FRBM Act are listed; the Economic Survey is not among them.",
+    "basis": "Key to Budget Documents, Budget 2026-2027: https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf"
+   },
+   {
+    "claim": "Article 112 requires the annual financial statement; the text has no provision on an economic survey.",
+    "basis": "The Constitution of India, as on 1st May, 2024, Legislative Department, article 112: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n20-8",
+  "point": "20.7",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | Department of the Ministry of Finance | Work |\n| --- | --- | --- |\n| 1. | Department of Economic Affairs | Preparing the Union Budget |\n| 2. | Department of Revenue | Putting the recommendations of the Finance Commission into effect |\n| 3. | Department of Expenditure | Preparing the accounts of the Central Government |\n| 4. | Department of Financial Services | Matters of banking, insurance and pensions |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 4 only",
+   "c": "2 and 3 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "The word Revenue is the trap. The Department of Revenue deals with **the taxes of the Union**. Matters of State finances, such as the advice of the Finance Commission, are with another department.\n\n- **Pair 1: correct.** It also deals with foreign exchange management and with international financial institutions.\n- **Pair 2: not correct.** That is done by the **Department of Expenditure**. The Department of Revenue looks after the direct and indirect taxes of the Union, through two boards.\n- **Pair 3: correct.** The **Controller General of Accounts**, who prepares the monthly and annual accounts, is in this department.\n- **Pair 4: correct.** It is the nodal department for these sectors and looks after the Acts on them.\n\nThe two boards under the Department of Revenue are the Central Board of Direct Taxes and the Central Board of Indirect Taxes and Customs.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Department of Economic Affairs – Preparing the Union Budget",
+     "truth": true,
+     "why": "It also deals with foreign exchange management and with international financial institutions."
+    },
+    {
+     "label": "2",
+     "text": "Department of Revenue – Putting the recommendations of the Finance Commission into effect",
+     "truth": false,
+     "why": "That is done by the **Department of Expenditure**. The Department of Revenue looks after the direct and indirect taxes of the Union, through two boards."
+    },
+    {
+     "label": "3",
+     "text": "Department of Expenditure – Preparing the accounts of the Central Government",
+     "truth": true,
+     "why": "The **Controller General of Accounts**, who prepares the monthly and annual accounts, is in this department."
+    },
+    {
+     "label": "4",
+     "text": "Department of Financial Services – Matters of banking, insurance and pensions",
+     "truth": true,
+     "why": "It is the nodal department for these sectors and looks after the Acts on them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Department of the Ministry of Finance",
+    "Work"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The Department of Economic Affairs is responsible, among other things, for the preparation of the Union Budget, foreign exchange management and engagement with international financial institutions.",
+    "basis": "Department of Economic Affairs, About Us: https://dea.gov.in/about-us"
+   },
+   {
+    "claim": "The Department of Expenditure deals with matters connected with State finances and is responsible for the implementation of the recommendations of the Finance Commission and the Central Pay Commission and for the preparation of Central Government accounts.",
+    "basis": "Department of Expenditure, About DOE: https://doe.gov.in/about-department"
+   },
+   {
+    "claim": "The Controller General of Accounts, in the Department of Expenditure, prepares and consolidates the monthly and annual accounts of the Central Government.",
+    "basis": "Department of Expenditure, Controller General of Accounts (CGA): https://doe.gov.in/index.php/en/controller-general-accounts-cga"
+   },
+   {
+    "claim": "The Department of Revenue administers all the direct and indirect Union taxes through two statutory boards, the Central Board of Direct Taxes and the Central Board of Indirect Taxes and Customs.",
+    "basis": "Department of Revenue, home page: https://dor.gov.in/"
+   },
+   {
+    "claim": "The Department of Financial Services is the nodal department for the banking, financial services and insurance sector and administers various Acts related to banking, insurance and pensions.",
+    "basis": "Department of Financial Services, home page, About Us: https://financialservices.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "n20-9",
+  "point": "20.8",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Indian Audit and Accounts Department no longer compiles the accounts of the Union government, though it still compiles those of most State governments.\n\n**Statement II:**  \nIn 1976, the work of compiling the accounts of the Union government was moved from this department to the ministries.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The Indian Audit and Accounts Department works under the Comptroller and Auditor General of India (CAG). The CAG was once both the **auditor and the accountant** of the Union and of the States. In 1976 the accounting work was taken away for the Union only, and **that is why Statement I is true today**.\n\n- **Statement I: correct.** It has offices in the States for this work, headed by **Accountants General**. Goa is an exception.\n- **Statement II: correct.** The step is known as the **departmentalisation of accounts**. The accounts of the States were left where they were.\n\nThe accounts of the Union are now prepared under the Controller General of Accounts, in the Ministry of Finance. The CAG still **audits** them.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Indian Audit and Accounts Department no longer compiles the accounts of the Union government, though it still compiles those of most State governments.",
+     "truth": true,
+     "why": "It has offices in the States for this work, headed by **Accountants General**. Goa is an exception."
+    },
+    {
+     "label": "2",
+     "text": "In 1976, the work of compiling the accounts of the Union government was moved from this department to the ministries.",
+     "truth": true,
+     "why": "The step is known as the **departmentalisation of accounts**. The accounts of the States were left where they were."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The CAG is both audit and accounting authority; the accounting functions were taken away in the case of the Centre in 1976, while accounts of the States continue with the CAG (except of Goa).",
+    "basis": "Comptroller and Auditor General of India, thematic history of the department, chapter 1, Overview: https://cag.gov.in/uploads/cag_pdf/thematic_history/chap_1.pdf"
+   },
+   {
+    "claim": "The Departmentalised Accounting System was introduced in some ministries from 1 June 1976 and in all other ministries from 1 October 1976.",
+    "basis": "Comptroller and Auditor General of India, thematic history of the department, chapter 1, Overview: https://cag.gov.in/uploads/cag_pdf/thematic_history/chap_1.pdf"
+   },
+   {
+    "claim": "The CAG is assisted by the Indian Audit and Accounts Department; the offices of the Accountants General (A&E) compile the State accounts.",
+    "basis": "Comptroller and Auditor General of India, Frequently Asked Questions: https://cag.gov.in/en/faqs"
+   },
+   {
+    "claim": "The Controller General of Accounts, in the Department of Expenditure, Ministry of Finance, prepares and consolidates the accounts of the Central Government.",
+    "basis": "Department of Expenditure, Controller General of Accounts (CGA): https://doe.gov.in/index.php/en/controller-general-accounts-cga"
+   },
+   {
+    "claim": "Article 151: the reports of the CAG relating to the accounts of the Union are submitted to the President, who has them laid before each House of Parliament.",
+    "basis": "The Constitution of India, as on 1st May, 2024, Legislative Department, articles 149 to 151: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n20-10",
+  "point": "20.9",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following receipts of the Union Government:\n\n1. Health and Education Cess on income tax\n\n2. Dividend paid by public sector companies\n\n3. Commodities Transaction Tax\n\n4. Interest paid by the States on loans from the Union\n\nHow many of the above are shown as tax receipts in the Union Budget?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Ask in what role the government receives the money. What it takes **by the authority of a tax law** is a tax receipt. What it earns as an owner or a lender is not.\n\n- **Item 1: a tax receipt.** A cess is a tax for a named purpose. The Budget lists this one along with the corporation tax and the taxes on income.\n- **Item 2: not a tax receipt.** The government gets this money **as a shareholder**. The Budget shows it under non-tax revenue.\n- **Item 3: a tax receipt.** It is charged on trades in commodity derivatives, such as futures, and has a line of its own in the list of taxes.\n- **Item 4: not a tax receipt.** The government gets this money **as a lender**. It is non-tax revenue as well.\n\nDo not mix up two things: the dividend that the government **receives** is non-tax revenue, while the income tax that an investor pays **on a dividend** is a tax receipt.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following receipts of the Union Government:",
+   "ask": "How many of the above are shown as tax receipts in the Union Budget?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Health and Education Cess on income tax",
+     "truth": true,
+     "why": "A cess is a tax for a named purpose. The Budget lists this one along with the corporation tax and the taxes on income."
+    },
+    {
+     "label": "2",
+     "text": "Dividend paid by public sector companies",
+     "truth": false,
+     "why": "The government gets this money **as a shareholder**. The Budget shows it under non-tax revenue."
+    },
+    {
+     "label": "3",
+     "text": "Commodities Transaction Tax",
+     "truth": true,
+     "why": "It is charged on trades in commodity derivatives, such as futures, and has a line of its own in the list of taxes."
+    },
+    {
+     "label": "4",
+     "text": "Interest paid by the States on loans from the Union",
+     "truth": false,
+     "why": "The government gets this money **as a lender**. It is non-tax revenue as well."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Health and Education Cess is listed under Corporation Tax and under Taxes on Income; the Commodity Transaction Tax is a separate head of Tax Revenue.",
+    "basis": "Receipt Budget, 2026-2027, Tax Revenue: https://www.indiabudget.gov.in/doc/rec/tr.pdf"
+   },
+   {
+    "claim": "Dividends from public sector enterprises, and interest receipts from the States, are listed under Non Tax Revenue.",
+    "basis": "Receipt Budget, 2026-2027, Non Tax Revenue: https://www.indiabudget.gov.in/doc/rec/ntr.pdf"
+   },
+   {
+    "claim": "The Health and Education Cess on income-tax is charged to finance health services and basic, secondary and higher education.",
+    "basis": "Finance Act, 2026 (No. 4 of 2026), Gazette of India, 30 March 2026, section 3, eGazette: https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+   },
+   {
+    "claim": "The Commodities Transaction Tax was introduced by the Finance Act, 2013 on the sale of commodity derivatives, such as futures.",
+    "basis": "Union Budget 2020-21, Memorandum explaining the provisions in the Finance Bill, 2020, \"Widening the scope of Commodity Transaction Tax (CTT)\": https://www.indiabudget.gov.in/budget2020-21/doc/memo.pdf"
+   },
+   {
+    "claim": "Article 265: no tax shall be levied or collected except by authority of law.",
+    "basis": "The Constitution of India, as on 1st May, 2024, Legislative Department, article 265: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ }
+]

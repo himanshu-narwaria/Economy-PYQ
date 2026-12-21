@@ -1,0 +1,354 @@
+[
+ {
+  "id": "n26-1",
+  "point": "26.2",
+  "asOf": "2026-12-21",
+  "stem": "With reference to strategic disinvestment in India, consider the following statements:\n\n1. The transfer of the Government's shares and control in one public sector company to another public sector company can also be a strategic disinvestment.\n\n2. The sale of a part of the shares of the Life Insurance Corporation (LIC) through an offer for sale in 2026 was a strategic disinvestment.\n\n3. Under the sale of IDBI Bank shares approved by the Cabinet Committee on Economic Affairs in 2026, the buyer is to get control although the Government will still hold some shares.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The test is **control**, not whether the buyer is private and not whether the Government sells every share.\n\n- **Statement 1: correct.** What matters is that a large holding moves **together with management control**. When the buyer is private, it is called privatisation, which is one kind of strategic disinvestment.\n- **Statement 2: not correct.** It was a minority stake sale. The Government held 96.5 per cent of LIC and offered up to 6.5 per cent of its shares, so control did not change hands.\n- **Statement 3: correct.** The buyer is to take 60.72 per cent. The Government and LIC together will keep about 34 per cent, but control passes to the buyer.\n\n**What changed after the book:** the sale of IDBI Bank to a company of the Fairfax group was approved on 14 October 2026. It still needed the approval of the Reserve Bank of India (RBI) in December 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to strategic disinvestment in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The transfer of the Government's shares and control in one public sector company to another public sector company can also be a strategic disinvestment.",
+     "truth": true,
+     "why": "What matters is that a large holding moves **together with management control**. When the buyer is private, it is called privatisation, which is one kind of strategic disinvestment."
+    },
+    {
+     "label": "2",
+     "text": "The sale of a part of the shares of the Life Insurance Corporation (LIC) through an offer for sale in 2026 was a strategic disinvestment.",
+     "truth": false,
+     "why": "It was a minority stake sale. The Government held 96.5 per cent of LIC and offered up to 6.5 per cent of its shares, so control did not change hands."
+    },
+    {
+     "label": "3",
+     "text": "Under the sale of IDBI Bank shares approved by the Cabinet Committee on Economic Affairs in 2026, the buyer is to get control although the Government will still hold some shares.",
+     "truth": true,
+     "why": "The buyer is to take 60.72 per cent. The Government and LIC together will keep about 34 per cent, but control passes to the buyer."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Strategic disinvestment is the entire or substantial sale of Government shareholding along with transfer of management control. Privatisation is a sub-set with a private buyer; in other cases the equity goes to another CPSE along with control. A minority stake sale (IPO, offer for sale, buyback) is without transfer of control; in an offer for sale the Government retains management control.",
+    "basis": "DIPAM, Frequently Asked Questions: https://dipam.gov.in/dipam-faq"
+   },
+   {
+    "claim": "On 20 December 2026 the RBI was still checking the buyer of IDBI Bank; the deal also needs clearance from the Competition Commission of India and others.",
+    "basis": "The Pioneer, \"RBI begins due diligence on Fairfax arm as IDBI Bank sale awaits regulatory nod\", 20 December 2026: https://dailypioneer.com/business/rbi-begins-due-diligence-on-fairfax-arm-as-idbi-bank-sale-awaits-regulatory-nod"
+   },
+   {
+    "claim": "In August 2026 the Government, which held 96.5 per cent of LIC, offered up to 6.5 per cent through a two-day offer for sale, to help LIC reach the minimum public shareholding.",
+    "basis": "The Pioneer, \"Govt opens LIC stake sale to meet public shareholding norms\", 4 August 2026: https://dailypioneer.com/news/slug-lite/govt-opens-lic-stake-sale-to-meet-public-shareholding-norms?year=2026"
+   },
+   {
+    "claim": "On 14 October 2026 the Cabinet Committee on Economic Affairs approved the sale of 60.72 per cent of IDBI Bank to a Fairfax company, with transfer of control, subject to approvals; the Government and LIC together will hold 34 per cent.",
+    "basis": "The Federal, \"Cabinet clears historic IDBI Bank privatisation, Fairfax to take charge in Rs 52,878-cr deal\", 14 October 2026: https://thefederal.com/category/business/idbi-bank-privatisation-fairfax-lic-259574"
+   }
+  ]
+ },
+ {
+  "id": "n26-2",
+  "point": "26.2",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the shares of Central Public Sector Enterprises (CPSEs), consider the following statements:\n\n1. When a CPSE sells newly issued shares to the public, the Government gets the money as disinvestment receipts.\n\n2. When a CPSE buys back its own shares from the Government, this counts as a method of disinvestment.\n\n3. The Central Government can give public sector companies more time to reach the required minimum public shareholding.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 and 3 only",
+   "b": "3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Ask **whose shares** are being sold. Disinvestment means that the Government's own shares are turned into cash, whoever the buyer is: the public, a private company or the CPSE itself.\n\n- **Statement 1: not correct.** The money from **new** shares goes to the company, which can use it for its business. The Government gets money when its own existing shares are sold.\n- **Statement 2: correct.** In a buyback the company uses its spare cash to buy its shares from the holders. The Government holds fewer shares and gets money for them.\n- **Statement 3: correct.** The rules under the securities law allow the Government to extend the time for public sector companies.\n\nIn the Union Budget, disinvestment receipts are capital receipts that do not create debt.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the shares of Central Public Sector Enterprises (CPSEs), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When a CPSE sells newly issued shares to the public, the Government gets the money as disinvestment receipts.",
+     "truth": false,
+     "why": "The money from **new** shares goes to the company, which can use it for its business. The Government gets money when its own existing shares are sold."
+    },
+    {
+     "label": "2",
+     "text": "When a CPSE buys back its own shares from the Government, this counts as a method of disinvestment.",
+     "truth": true,
+     "why": "In a buyback the company uses its spare cash to buy its shares from the holders. The Government holds fewer shares and gets money for them."
+    },
+    {
+     "label": "3",
+     "text": "The Central Government can give public sector companies more time to reach the required minimum public shareholding.",
+     "truth": true,
+     "why": "The rules under the securities law allow the Government to extend the time for public sector companies."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "For CPSEs, buyback is a tool for the Government of India to disinvest its equity and to use the idle cash of CPSEs; the Government is competent to extend the time for minimum public shareholding for the public sector under Rule 19A of the Securities Contracts (Regulation) Rules, 1957. An IPO can be a fresh issue or an offer of existing shares.",
+    "basis": "DIPAM, Frequently Asked Questions: https://dipam.gov.in/dipam-faq"
+   },
+   {
+    "claim": "In a fresh issue the proceeds go to the company; in an offer for sale they go to the shareholders who sell.",
+    "basis": "Outlook Money, \"What Is A Fresh Issue Vs An Offer For Sale In An IPO?\", 2 March 2026: https://www.outlookmoney.com/magazine/what-is-a-fresh-issue-vs-an-offer-for-sale-in-an-ipo"
+   },
+   {
+    "claim": "Miscellaneous capital receipts include receipts from the management of equity investments and public assets.",
+    "basis": "Receipt Budget 2026-27, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/rec/allrec.pdf"
+   },
+   {
+    "claim": "Fiscal deficit is total expenditure minus total receipts other than debt capital receipts; other receipts of this kind are shown apart from borrowings.",
+    "basis": "Budget at a Glance 2026-27, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n26-3",
+  "point": "26.3",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the New Public Sector Enterprise (PSE) Policy of 2021, consider the following statements:\n\n1. Banking, insurance and financial services form one of the strategic sectors.\n\n2. In the strategic sectors, all the existing public sector enterprises are to stay under the control of the Government.\n\n3. An enterprise in a non-strategic sector that cannot be privatised is to be considered for closure.\n\n4. The policy does not apply to not-for-profit companies.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The policy wants the Government in few enterprises. \"Strategic\" does not mean that every enterprise there is safe. It means that at least a small presence of the Government is kept.\n\n- **Statement 1: correct.** The other three are atomic energy, space and defence; transport and telecommunications; and power, petroleum, coal and other minerals.\n- **Statement 2: not correct.** Only a **bare minimum** presence is to stay. The rest can be privatised, merged, made a subsidiary of another enterprise or closed.\n- **Statement 3: correct.** In non-strategic sectors privatisation comes first, where it is feasible. Closure is the other choice.\n- **Statement 4: correct.** These companies are left out, and so are enterprises that support vulnerable groups or have a development role.\n\nProgress has been slow. In February 2026 a parliamentary committee noted that no proposal to disinvest a non-strategic CPSE had been approved since the guidelines of December 2021.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the New Public Sector Enterprise (PSE) Policy of 2021, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Banking, insurance and financial services form one of the strategic sectors.",
+     "truth": true,
+     "why": "The other three are atomic energy, space and defence; transport and telecommunications; and power, petroleum, coal and other minerals."
+    },
+    {
+     "label": "2",
+     "text": "In the strategic sectors, all the existing public sector enterprises are to stay under the control of the Government.",
+     "truth": false,
+     "why": "Only a **bare minimum** presence is to stay. The rest can be privatised, merged, made a subsidiary of another enterprise or closed."
+    },
+    {
+     "label": "3",
+     "text": "An enterprise in a non-strategic sector that cannot be privatised is to be considered for closure.",
+     "truth": true,
+     "why": "In non-strategic sectors privatisation comes first, where it is feasible. Closure is the other choice."
+    },
+    {
+     "label": "4",
+     "text": "The policy does not apply to not-for-profit companies.",
+     "truth": true,
+     "why": "These companies are left out, and so are enterprises that support vulnerable groups or have a development role."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Four strategic sectors: atomic energy, space and defence; transport and telecommunications; power, petroleum, coal and other minerals; banking, insurance and financial services. Strategic: bare minimum presence, the rest privatised, merged, subsidiarised or closed. Non-strategic: privatised, otherwise closed.",
+    "basis": "PIB, \"Policy of Strategic Disinvestment announced; Clear Roadmap for Strategic and Non-Strategic Sectors\", 1 February 2021: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1693899"
+   },
+   {
+    "claim": "The policy does not apply to not-for-profit companies, CPSEs that support vulnerable groups, or those with developmental or promotional roles; non-strategic PSEs are considered for privatisation where feasible, otherwise for closure.",
+    "basis": "DIPAM, Frequently Asked Questions: https://dipam.gov.in/dipam-faq"
+   },
+   {
+    "claim": "The Standing Committee on Finance said that no proposal for disinvestment of a non-strategic CPSE had been approved since the guidelines of December 2021.",
+    "basis": "Business Standard, \"Govt must implement New Public Sector Enterprise Policy: Parl panel\", 12 February 2026: https://www.business-standard.com/india-news/govt-needs-to-implement-new-public-sector-enterprise-policy-without-delay-par-panel-126021201591_1.html"
+   }
+  ]
+ },
+ {
+  "id": "n26-4",
+  "point": "26.4",
+  "asOf": "2026-12-21",
+  "stem": "The Centre gives a State a grant for creating capital assets, and the State builds rural roads with it. How does the Union Budget count this grant?",
+  "options": {
+   "a": "As capital expenditure, because the money creates an asset that lasts for years",
+   "b": "As revenue expenditure that is also a part of effective capital expenditure",
+   "c": "As revenue expenditure that is kept outside effective capital expenditure",
+   "d": "As a loan to the State, which is a part of capital expenditure"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Centre does not own the roads and will not get the money back. Its own assets do not grow and its debts do not fall, so in its accounts the grant is **revenue expenditure**.\n\nBut the money does build something. So the Budget also shows a wider total: effective capital expenditure = capital expenditure + grants-in-aid for the creation of capital assets. This grant is a part of that wider total. Whoever calls it capital expenditure looks at the use of the money, not at the accounts of the Centre. A loan to a State is different: it has to be paid back, so it is an asset of the Centre and is counted as capital expenditure. In the Budget for 2026-27, capital expenditure is about ₹12.2 lakh crore and effective capital expenditure about ₹17.1 lakh crore.",
+  "facts": [
+   {
+    "claim": "Effective capital expenditure is the sum of capital expenditure and grants-in-aid for creation of capital assets; BE 2026-27: ₹12,21,821 crore and ₹17,14,523 crore.",
+    "basis": "Budget at a Glance 2026-27, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf"
+   },
+   {
+    "claim": "Grants-in-aid for creation of capital assets are capital in nature but accounted for as revenue expenditure of the Centre.",
+    "basis": "Statements of Fiscal Policy as required under the FRBM Act, 2003, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/frbm1.pdf"
+   },
+   {
+    "claim": "Expenditure that changes the government's assets or liabilities is capital expenditure; the rest is revenue expenditure. Loans to States for capital expenditure are a part of the capital expenditure of the Centre.",
+    "basis": "PRS Legislative Research, Union Budget 2026-27 Analysis, 1 February 2026: https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n26-5",
+  "point": "26.4",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Special Assistance to States for Capital Investment (SASCI) in 2026-27, consider the following statements:\n\n1. The money that a State gets under it is over and above the State's normal borrowing ceiling.\n\n2. A part of the money is given only to States that carry out certain reforms.\n\n3. The States do not have to pay this money back to the Centre.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Through SASCI the Centre lends to States so that they build more. The loan is very cheap and very long, but it is still a loan.\n\n- **Statement 1: correct.** It does not use up the room that a State has for its other borrowing in the year.\n- **Statement 2: correct.** One part is untied. Some other parts are linked to reforms, for example in mining, or to faster growth of capital spending by the State.\n- **Statement 3: not correct.** It is a **loan**, not a grant. It is free of interest and runs for 50 years.\n\nAs a loan, it is counted in the capital expenditure of the Centre. States and Union Territories that have a legislature can get it. **What changed after the book:** the scheme was redesigned for 2026-27 by the guidelines of 27 March 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Special Assistance to States for Capital Investment (SASCI) in 2026-27, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The money that a State gets under it is over and above the State's normal borrowing ceiling.",
+     "truth": true,
+     "why": "It does not use up the room that a State has for its other borrowing in the year."
+    },
+    {
+     "label": "2",
+     "text": "A part of the money is given only to States that carry out certain reforms.",
+     "truth": true,
+     "why": "One part is untied. Some other parts are linked to reforms, for example in mining, or to faster growth of capital spending by the State."
+    },
+    {
+     "label": "3",
+     "text": "The States do not have to pay this money back to the Centre.",
+     "truth": false,
+     "why": "It is a **loan**, not a grant. It is free of interest and runs for 50 years."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Assistance is given to States and Union Territories with legislatures as 50-year interest-free loans for capital investment projects, over and above the normal Net Borrowing Ceiling.",
+    "basis": "Department of Expenditure, Guidelines for SASCI 2026-27, 27 March 2026 (on the site of the Finance Department, Odisha): https://finance.odisha.gov.in/sites/default/files/2026-04/SASCI%20Guidelines%202026-27%20Dt%2027.03.2026.pdf"
+   },
+   {
+    "claim": "Part I is untied; other parts are linked to conditions such as growth in capital expenditure and reforms, among them mining sector reforms. The initiative was redesigned for 2026-27.",
+    "basis": "Department of Expenditure, Guidelines for SASCI 2026-27, 27 March 2026 (on the site of the Finance Department, Odisha): https://finance.odisha.gov.in/sites/default/files/2026-04/SASCI%20Guidelines%202026-27%20Dt%2027.03.2026.pdf"
+   },
+   {
+    "claim": "Special interest-free loans to States for capital expenditure are part of the capital expenditure of the Centre.",
+    "basis": "PRS Legislative Research, Union Budget 2026-27 Analysis, 1 February 2026: https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
+   }
+  ]
+ }
+]

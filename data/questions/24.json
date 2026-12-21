@@ -1,0 +1,1145 @@
+[
+ {
+  "id": "n24-1",
+  "point": "24.1",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the agencies that work against black money in India, consider the following statements:\n\n1. The Financial Intelligence Unit-India collects and studies reports of suspicious financial transactions.\n\n2. The Financial Intelligence Unit-India attaches property bought with the proceeds of crime and prosecutes the offenders.\n\n3. The Central Economic Intelligence Bureau serves as the secretariat of the Economic Intelligence Council, which is chaired by the Finance Minister.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Keep three jobs apart: **studying** reports, **bringing agencies together**, and **investigating** the crime.\n\n- **Statement 1: correct.** Banks and other reporting entities have to send it information under the Prevention of Money-laundering Act, 2002 (PMLA). It passes on what it finds to enforcement agencies and to similar units abroad.\n- **Statement 2: not correct.** The **Directorate of Enforcement** does this under the PMLA.\n- **Statement 3: correct.** One wing of the Bureau does this work. The Bureau, set up in 1985, also helps the different agencies to share information on economic offences.\n\nSo a report of a doubtful deposit goes from the bank to the Financial Intelligence Unit, which can pass it to the agency that investigates.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the agencies that work against black money in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Financial Intelligence Unit-India collects and studies reports of suspicious financial transactions.",
+     "truth": true,
+     "why": "Banks and other reporting entities have to send it information under the Prevention of Money-laundering Act, 2002 (PMLA). It passes on what it finds to enforcement agencies and to similar units abroad."
+    },
+    {
+     "label": "2",
+     "text": "The Financial Intelligence Unit-India attaches property bought with the proceeds of crime and prosecutes the offenders.",
+     "truth": false,
+     "why": "The **Directorate of Enforcement** does this under the PMLA."
+    },
+    {
+     "label": "3",
+     "text": "The Central Economic Intelligence Bureau serves as the secretariat of the Economic Intelligence Council, which is chaired by the Finance Minister.",
+     "truth": true,
+     "why": "One wing of the Bureau does this work. The Bureau, set up in 1985, also helps the different agencies to share information on economic offences."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Financial Intelligence Unit-India receives, processes, analyses and disseminates information relating to suspect financial transactions to enforcement agencies and foreign FIUs.",
+    "basis": "Financial Intelligence Unit-India, Ministry of Finance, home page: https://fiuindia.gov.in/"
+   },
+   {
+    "claim": "The Directorate of Enforcement investigates, provisionally attaches property and ensures prosecution under the PMLA.",
+    "basis": "What We Do, Directorate of Enforcement: https://enforcementdirectorate.gov.in/about-us/what-we-do/"
+   },
+   {
+    "claim": "The Central Economic Intelligence Bureau was set up in 1985; its Administration and Coordination Wing acts as the secretariat to the Economic Intelligence Council chaired by the Finance Minister.",
+    "basis": "CEIB, Department of Revenue: https://dor.gov.in/ceib"
+   },
+   {
+    "claim": "Section 12: every reporting entity maintains records and furnishes information to the Director.",
+    "basis": "The Prevention of Money-laundering Act, 2002: https://thc.nic.in/Central%20Governmental%20Acts/Prevention%20of%20Money-Laundering%20Act,%202002.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n24-2",
+  "point": "24.2",
+  "asOf": "2026-12-21",
+  "stem": "In which one of the following cases is the property held in a **benami transaction** under Indian law?",
+  "options": {
+   "a": "A trader pays for a plot of land bought in his driver's name, but keeps the benefit for himself.",
+   "b": "A teacher pays for a flat bought in her husband's name out of the salary shown in her tax returns.",
+   "c": "A man pays from his known income for a house that he and his brother own jointly under the sale deed.",
+   "d": "The head of a Hindu undivided family holds, for the family, a shop bought with the known income of the family."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "In a **benami** transaction one person pays, the property stands in the name of another, and it is held for the benefit of the one who paid. The trader and his driver fit this exactly.\n\nThe law leaves out some family cases, if the money comes from **known sources**: property in the name of the husband, wife or a child; property owned jointly with a brother, sister, parent or other person in the direct line; and property held by the head or a member of a Hindu undivided family for the family.\n\nProperty held benami can be confiscated by the Central Government.",
+  "facts": [
+   {
+    "claim": "Section 2(9): meaning of benami transaction and the exceptions for a Hindu undivided family, spouse or child, and joint ownership with brother, sister, lineal ascendant or descendant, paid from known sources.",
+    "basis": "The Prohibition of Benami Property Transactions Act, 1988: https://thc.nic.in/Central%20Governmental%20Acts/Prohibition%20of%20Benami%20Property%20Transactions%20Act,%201988..pdf"
+   },
+   {
+    "claim": "Section 5: property which is the subject matter of a benami transaction is liable to be confiscated by the Central Government.",
+    "basis": "The Prohibition of Benami Property Transactions Act, 1988: https://thc.nic.in/Central%20Governmental%20Acts/Prohibition%20of%20Benami%20Property%20Transactions%20Act,%201988..pdf"
+   }
+  ]
+ },
+ {
+  "id": "n24-3",
+  "point": "24.3",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nAs the Supreme Court read the law in 2022, a person can be convicted of money laundering even after a court has finally acquitted that person in the case about the crime from which the money is said to have come.\n\n**Statement II:**  \nWhen a person is charged with money laundering, the court has to presume that the proceeds of crime are involved in money laundering, unless the contrary is proved.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Two rules of the money laundering law are tested. The offence depends on another crime that brought the money, called the **scheduled offence**. And the **burden of proof** is turned round against the accused.\n\n- **Statement I: not correct.** The Court held that after a final discharge or acquittal in that first case, or if the case is quashed, there can be **no offence of money laundering** against that person.\n- **Statement II: correct.** Section 24 of the Prevention of Money-laundering Act, 2002 says so. In this way it puts the burden of proof on the accused.\n\nThe judgment is Vijay Madanlal Choudhary v. Union of India (27 July 2022). Petitions asking the Supreme Court to review it, also on the burden of proof, were still pending in November 2026. In another case, the Court said in February 2026 that it would look at how far a money laundering case depends on the result of the first case.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "As the Supreme Court read the law in 2022, a person can be convicted of money laundering even after a court has finally acquitted that person in the case about the crime from which the money is said to have come.",
+     "truth": false,
+     "why": "The Court held that after a final discharge or acquittal in that first case, or if the case is quashed, there can be **no offence of money laundering** against that person."
+    },
+    {
+     "label": "2",
+     "text": "When a person is charged with money laundering, the court has to presume that the proceeds of crime are involved in money laundering, unless the contrary is proved.",
+     "truth": true,
+     "why": "Section 24 of the Prevention of Money-laundering Act, 2002 says so. In this way it puts the burden of proof on the accused."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "If the person is finally discharged or acquitted of the scheduled offence, or the criminal case against him is quashed, there can be no offence of money-laundering against him.",
+    "basis": "Supreme Court, Vijay Madanlal Choudhary v. Union of India, judgment of 27 July 2022: https://api.sci.gov.in/supremecourt/2014/19062/19062_2014_3_1501_36844_Judgement_27-Jul-2022.pdf"
+   },
+   {
+    "claim": "Section 24(a): in the case of a person charged with the offence, the court shall, unless the contrary is proved, presume that such proceeds of crime are involved in money-laundering.",
+    "basis": "The Prevention of Money-laundering Act, 2002: https://thc.nic.in/Central%20Governmental%20Acts/Prevention%20of%20Money-Laundering%20Act,%202002.pdf"
+   },
+   {
+    "claim": "Order of 3 February 2026: whether the Act needs only the existence of a crime, notwithstanding a decision of the court dealing with the first offence, and the effect of a discharge or acquittal there.",
+    "basis": "Supreme Court of India, office report of 13 July 2026: https://api.sci.gov.in/officereport/2022/42315/42315_2022_2026-07-13.pdf"
+   },
+   {
+    "claim": "The Court said on 20 November 2026 that it would hear in January the pleas for a review of the 2022 verdict; notice had been issued on the ECIR copy and on the reversal of the burden of proof.",
+    "basis": "SC to hear review pleas on ED's powers in January, Press Trust of India in The Siasat Daily, 20 November 2026: https://www.siasat.com/sc-to-hear-review-pleas-on-eds-powers-in-january-3582110/"
+   }
+  ]
+ },
+ {
+  "id": "n24-4",
+  "point": "24.4",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the **Foreign Assets of Small Taxpayers – Disclosure Scheme, 2026**, a scheme of the Finance Act, 2026 open from 16 August to 31 December 2026, consider the following statements:\n\n1. Its rules also cover undisclosed cash and property kept within India.\n\n2. Its rules let a non-resident declare a foreign asset bought in a year in which that person was resident in India.\n\n3. A valid declaration, with the amount due paid, protects the person from further tax, penalty and prosecution under the Black Money Act for what was declared.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 2 and 3",
+   "c": "2 and 3 only",
+   "d": "3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "As its name says, the scheme is for **foreign** assets and for **small** taxpayers who did not report them.\n\n- **Statement 1: not correct.** They cover only assets located outside India and income from a source outside India.\n- **Statement 2: correct.** They look at where the person was resident in the year of buying the asset or earning the income.\n- **Statement 3: correct.** This protection is under the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015.\n\n**What changed after the book:** this is a new one-time scheme. The limit is ₹1 crore for foreign income or assets that escaped Indian tax. It is ₹5 crore for assets that were only left out of the return, because the money for them was already taxed in India or was earned abroad as a non-resident. The scheme is not open for proceeds of crime that face proceedings under the money laundering law.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the **Foreign Assets of Small Taxpayers – Disclosure Scheme, 2026**, a scheme of the Finance Act, 2026 open from 16 August to 31 December 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its rules also cover undisclosed cash and property kept within India.",
+     "truth": false,
+     "why": "They cover only assets located outside India and income from a source outside India."
+    },
+    {
+     "label": "2",
+     "text": "Its rules let a non-resident declare a foreign asset bought in a year in which that person was resident in India.",
+     "truth": true,
+     "why": "They look at where the person was resident in the year of buying the asset or earning the income."
+    },
+    {
+     "label": "3",
+     "text": "A valid declaration, with the amount due paid, protects the person from further tax, penalty and prosecution under the Black Money Act for what was declared.",
+     "truth": true,
+     "why": "This protection is under the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "One-time voluntary scheme under sections 130 to 144 of the Finance Act, 2026, for undisclosed foreign assets and income; in force from 16 August 2026, last date 31 December 2026; limits of ₹1 crore and ₹5 crore; a present non-resident can declare if resident in the relevant year; immunity from further tax, penalty and prosecution under the Black Money Act; not for proceeds of crime with proceedings under the PMLA.",
+    "basis": "FAQs, The Foreign Assets of Small Taxpayers Disclosure Scheme, 2026, Income Tax Department: https://www.incometaxindia.gov.in/documents/81799/15520974/FAST-DS-FAQs.pdf"
+   },
+   {
+    "claim": "Foreign assets acquired from disclosed income, or during status as a non-resident, are covered up to a value of ₹5 crore.",
+    "basis": "TaxGuru, Foreign Assets of Small Taxpayers Disclosure Scheme, 2026: Overview and FAQs: https://taxguru.in/corporate-law/foreign-assets-small-taxpayers-disclosure-scheme-2026-overview-faqs.html"
+   }
+  ]
+ },
+ {
+  "id": "n24-5",
+  "point": "24.5",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the General Anti-Avoidance Rule (GAAR) in India, consider the following statements:\n\n1. It can be used to deny a benefit claimed under a tax treaty with another country.\n\n2. It applies to every arrangement made to save tax, however small the tax benefit is.\n\n3. It covers the income from selling investments that were made before 1 April 2017.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "GAAR lets the tax department ignore an arrangement whose **main purpose is a tax benefit** and which fails a further test, such as having no real commercial substance.\n\n- **Statement 1: correct.** The Income-tax Act, 2025 says that the consequences include \"denial of tax benefit or a benefit under a tax treaty\".\n- **Statement 2: not correct.** It does not apply if the tax benefit of all the parties together is not more than ₹3 crore in the tax year.\n- **Statement 3: not correct.** The rules keep the income from the transfer of such old investments out of it.\n\n**What changed after the book:** since 1 April 2026, GAAR is in Chapter XI of the Income-tax Act, 2025, and the limits are in Rule 128 of the Income-tax Rules, 2026. A change notified on 31 March 2026 put the protection of investments made before April 2017 in clear words.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the General Anti-Avoidance Rule (GAAR) in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It can be used to deny a benefit claimed under a tax treaty with another country.",
+     "truth": true,
+     "why": "The Income-tax Act, 2025 says that the consequences include \"denial of tax benefit or a benefit under a tax treaty\"."
+    },
+    {
+     "label": "2",
+     "text": "It applies to every arrangement made to save tax, however small the tax benefit is.",
+     "truth": false,
+     "why": "It does not apply if the tax benefit of all the parties together is not more than ₹3 crore in the tax year."
+    },
+    {
+     "label": "3",
+     "text": "It covers the income from selling investments that were made before 1 April 2017.",
+     "truth": false,
+     "why": "The rules keep the income from the transfer of such old investments out of it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Sections 178 to 181: an impermissible avoidance arrangement has the main purpose of obtaining a tax benefit and meets one of four tests; consequences include denial of a benefit under a tax treaty.",
+    "basis": "The Income-tax Act, 2025, Gazette of India, 21 August 2025: https://www.staffnews.in/wp-content/uploads/2025/08/THE-INCOME-TAX-ACT-2025-265620.pdf"
+   },
+   {
+    "claim": "Chapter XI does not apply where the aggregate tax benefit in the relevant tax year to all the parties does not exceed ₹3 crore.",
+    "basis": "Rule 128, Income-tax Rules, 2026, Income Tax Department: https://www.incometaxindia.gov.in/w/rule-128-2"
+   },
+   {
+    "claim": "Income from the transfer of investments made before 1 April 2017 is excepted; in force from 1 April 2026.",
+    "basis": "Notification No. 55/2026, Income-tax (Amendment) Rules, 2026, CBDT, 31 March 2026: https://www.incometaxindia.gov.in/documents/d/guest/notification-no-55-2026-1-pdf"
+   }
+  ]
+ },
+ {
+  "id": "n24-6",
+  "point": "24.6",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn 2012 Parliament changed the Income-tax Act, 1961, with effect for past years also, so that the sale of shares of a foreign company could be taxed in India if their value came mainly from assets in India.\n\n**Statement II:**  \nThe Supreme Court had held that Vodafone's purchase of a foreign company, which held a stake in an Indian telecom company, was not taxable in India.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The **retrospective tax** was the Government's answer to a case that it had lost. The Court said that the law did not cover such a sale, so Parliament changed the law, also for the past. Statement II therefore explains Statement I.\n\n- **Statement I: correct.** The Finance Act, 2012 made this change. Such shares were to be treated as if they had always been situated in India.\n- **Statement II: correct.** The deal was made in 2007 between companies outside India. The Court held that it was outside the reach of the Indian tax authorities.\n\nIn 2021 a new law took away this tax demand for sales made before 28 May 2012, on some conditions. For later sales the rule stays, and the Income-tax Act, 2025 contains it as well.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In 2012 Parliament changed the Income-tax Act, 1961, with effect for past years also, so that the sale of shares of a foreign company could be taxed in India if their value came mainly from assets in India.",
+     "truth": true,
+     "why": "The Finance Act, 2012 made this change. Such shares were to be treated as if they had always been situated in India."
+    },
+    {
+     "label": "2",
+     "text": "The Supreme Court had held that Vodafone's purchase of a foreign company, which held a stake in an Indian telecom company, was not taxable in India.",
+     "truth": true,
+     "why": "The deal was made in 2007 between companies outside India. The Court held that it was outside the reach of the Indian tax authorities."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The 2012 Act made shares of a foreign company deemed to be, or to have always been, situated in India if they derive their value substantially from assets in India; the 2021 Bill, passed in August 2021, removed the liability for sales before 28 May 2012 on conditions.",
+    "basis": "PRS Legislative Research, The Taxation Laws (Amendment) Bill, 2021: https://prsindia.org/billtrack/the-taxation-laws-amendment-bill-2021"
+   },
+   {
+    "claim": "The Supreme Court held that the offshore transaction was outside the jurisdiction of the Indian tax authority and not taxable; the Finance Bill, 2012 proposed to nullify the decision, from 1 April 1962.",
+    "basis": "CMS legal update, Update on India 2, 2012: https://cms.law/en/gbr/legal-updates/update-on-india-2"
+   },
+   {
+    "claim": "Vodafone bought the stake in 2007 through an overseas holding company; after the judgment in its favour the Government amended the law retrospectively; for the future such sales remain taxable.",
+    "basis": "Explained | What is retrospective tax and why the Centre buried it, Deccan Herald, 6 August 2021: https://www.deccanherald.com/business/explained-what-is-retrospective-tax-and-why-the-centre-buried-it-1016814.html"
+   },
+   {
+    "claim": "Section 9(10)(a): a share of a foreign company is deemed to be situated in India if it derives its value substantially from assets located in India.",
+    "basis": "The Income-tax Act, 2025, Gazette of India, 21 August 2025: https://www.staffnews.in/wp-content/uploads/2025/08/THE-INCOME-TAX-ACT-2025-265620.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n24-7",
+  "point": "24.7",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the global minimum tax (Pillar Two) agreed under the OECD and the G20, consider the following statements:\n\n1. It sets a minimum effective tax rate of 15 per cent and is meant for very large groups of companies.\n\n2. Under its main rule, if a subsidiary pays less than the minimum rate in one country, the country of the parent company can collect the difference.\n\n3. Under the \"side-by-side\" arrangement of January 2026, groups with a parent in the United States are free from every kind of top-up tax in other countries.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "1 and 2 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The idea is that a big group should pay at least the minimum rate **in each country** where it works. If it pays less in one of them, a top-up tax is charged.\n\n- **Statement 1: correct.** The European Union, for example, applies it to groups with a yearly revenue of more than €750 million.\n- **Statement 2: correct.** This is called the **income inclusion rule**. The extra amount is called a top-up tax.\n- **Statement 3: not correct.** They can choose to stay out of two of the rules, one of them the income inclusion rule. But they still have to pay a country's own **domestic minimum top-up tax**.\n\n**What changed after the book:** the side-by-side arrangement was announced on 5 January 2026. India takes part in the agreement, but up to December 2026 it had not put the rules into its own law.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the global minimum tax (Pillar Two) agreed under the OECD and the G20, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It sets a minimum effective tax rate of 15 per cent and is meant for very large groups of companies.",
+     "truth": true,
+     "why": "The European Union, for example, applies it to groups with a yearly revenue of more than €750 million."
+    },
+    {
+     "label": "2",
+     "text": "Under its main rule, if a subsidiary pays less than the minimum rate in one country, the country of the parent company can collect the difference.",
+     "truth": true,
+     "why": "This is called the **income inclusion rule**. The extra amount is called a top-up tax."
+    },
+    {
+     "label": "3",
+     "text": "Under the \"side-by-side\" arrangement of January 2026, groups with a parent in the United States are free from every kind of top-up tax in other countries.",
+     "truth": false,
+     "why": "They can choose to stay out of two of the rules, one of them the income inclusion rule. But they still have to pay a country's own **domestic minimum top-up tax**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Minimum effective rate of 15 per cent, calculated per jurisdiction; groups with more than €750 million a year; top-up tax through the income inclusion rule, the undertaxed profits rule or a domestic minimum top-up tax.",
+    "basis": "European Commission, Minimum corporate taxation: https://taxation-customs.ec.europa.eu/taxation/business-taxation/minimum-corporate-taxation_en"
+   },
+   {
+    "claim": "5 January 2026: groups with an ultimate parent in a country with a qualified side-by-side regime, so far the United States, are not subject to the IIR or UTPR if they elect; they remain subject to qualified domestic minimum top-up taxes.",
+    "basis": "EY Global Tax News, OECD releases side-by-side package on Pillar Two global minimum tax, January 2026: https://globaltaxnews.ey.com/news/2026-0123-oecd-releases-side-by-side-package-on-pillar-two-global-minimum-tax-first-impressions"
+   },
+   {
+    "claim": "147 countries, including India, agreed on the arrangement; India is yet to adopt Pillar Two in the statute.",
+    "basis": "BDO India, Direct Tax Alert - Global Minimum Tax Framework - Agreement on Side-by-Side Package, 12 January 2026: https://www.bdo.in/en-gb/insights/alerts-updates/direct-tax-alert-global-minimum-tax-framework-agreement-on-side-by-side-package"
+   },
+   {
+    "claim": "India had not put any of these rules into law as of December 2026.",
+    "basis": "AapTaxLaw, Pillar Two Global Minimum Tax: What It Means for India, updated 15 December 2026: https://www.aaptaxlaw.com/international/global-minimum-tax-pillar-two-india.html"
+   }
+  ]
+ },
+ {
+  "id": "n24-8",
+  "point": "24.8",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the steps taken to reduce the harassment of income-tax payers, consider the following statements:\n\n1. In a faceless assessment, messages between the taxpayer and the assessment unit go through the National Faceless Assessment Centre.\n\n2. In small cases a taxpayer can go to a Dispute Resolution Committee, which can cut the penalty and grant immunity from prosecution.\n\n3. Under the income-tax law in force today, a wilful attempt to evade tax can bring up to seven years in jail.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The steps go in three directions: less personal contact, a quicker end to small disputes, and lighter punishment for tax offences.\n\n- **Statement 1: correct.** They are sent in electronic form. As a rule, the taxpayer and the officer do not deal with each other directly.\n- **Statement 2: correct.** It is for cases with a disputed addition of up to ₹10 lakh and a returned income of up to ₹50 lakh. Search cases are among those left out.\n- **Statement 3: not correct.** Since 1 April 2026 the longest term in section 478, which punishes this, is **two years**, and it is simple imprisonment. If the amount is not more than ₹10 lakh, there is only a fine. A person who is convicted again can get up to three years.\n\n**What changed after the book:** the Finance Act, 2026 rewrote these punishments in the Income-tax Act, 2025. As first passed, that section allowed up to seven years of rigorous imprisonment where the amount was above ₹25 lakh.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the steps taken to reduce the harassment of income-tax payers, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In a faceless assessment, messages between the taxpayer and the assessment unit go through the National Faceless Assessment Centre.",
+     "truth": true,
+     "why": "They are sent in electronic form. As a rule, the taxpayer and the officer do not deal with each other directly."
+    },
+    {
+     "label": "2",
+     "text": "In small cases a taxpayer can go to a Dispute Resolution Committee, which can cut the penalty and grant immunity from prosecution.",
+     "truth": true,
+     "why": "It is for cases with a disputed addition of up to ₹10 lakh and a returned income of up to ₹50 lakh. Search cases are among those left out."
+    },
+    {
+     "label": "3",
+     "text": "Under the income-tax law in force today, a wilful attempt to evade tax can bring up to seven years in jail.",
+     "truth": false,
+     "why": "Since 1 April 2026 the longest term in section 478, which punishes this, is **two years**, and it is simple imprisonment. If the amount is not more than ₹10 lakh, there is only a fine. A person who is convicted again can get up to three years."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 273(7): communications between the assessment unit and the assessee go through the National Faceless Assessment Centre, exclusively by electronic mode.",
+    "basis": "The Income-tax Act, 2025, Gazette of India, 21 August 2025: https://www.staffnews.in/wp-content/uploads/2025/08/THE-INCOME-TAX-ACT-2025-265620.pdf"
+   },
+   {
+    "claim": "Section 379: the Committee may reduce or waive a penalty or grant immunity from prosecution; variation up to ₹10 lakh, returned income up to ₹50 lakh; not for orders based on search, requisition or survey.",
+    "basis": "Section 379, Income-tax Act, 2025, Income Tax Department: https://www.incometaxindia.gov.in/w/section-379-6"
+   },
+   {
+    "claim": "Section 485, as changed by the Finance Act, 2026: a second or later offence brings simple imprisonment of six months to three years, with a fine.",
+    "basis": "Section 485, Income-tax Act, 2025, Taxsutra: https://www.taxsutra.com/lsi/act/section/print/147197"
+   },
+   {
+    "claim": "Section 478, substituted by Act No. 4 of 2026 with effect from 1 April 2026: simple imprisonment up to two years above ₹50 lakh, up to six months above ₹10 lakh and up to ₹50 lakh, fine in other cases; earlier text up to seven years above ₹25 lakh.",
+    "basis": "Section 478, Income-tax Act, 2025, Income Tax Department: https://www.incometaxindia.gov.in/w/section-478-5"
+   }
+  ]
+ },
+ {
+  "id": "n24-9",
+  "point": "24.9",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Taxpayers' Charter in India, consider the following statements:\n\n1. The Income-tax Act, 2025 makes it the duty of the Central Board of Direct Taxes to adopt and declare such a charter.\n\n2. Besides the promises of the tax department, it also lists what is expected of the taxpayers.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Charter works both ways. It holds **promises by the department** and **duties of the taxpayer**, and the income-tax law itself asks for it.\n\n- **Statement 1: correct.** Section 240 of the Act says that the Board \"shall adopt and declare a Taxpayer's Charter\". The Board can give its officers orders and guidelines for it.\n- **Statement 2: correct.** Taxpayers are expected, for example, to give full information honestly, to keep accurate records and to pay on time.\n\nAmong the promises are fair and polite treatment, treating a taxpayer as honest unless there is a reason not to, timely decisions, and respect for privacy. **What changed after the book:** the duty to have a Charter is now in the Income-tax Act, 2025, which has replaced the Act of 1961.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Taxpayers' Charter in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Income-tax Act, 2025 makes it the duty of the Central Board of Direct Taxes to adopt and declare such a charter.",
+     "truth": true,
+     "why": "Section 240 of the Act says that the Board \"shall adopt and declare a Taxpayer's Charter\". The Board can give its officers orders and guidelines for it."
+    },
+    {
+     "label": "2",
+     "text": "Besides the promises of the tax department, it also lists what is expected of the taxpayers.",
+     "truth": true,
+     "why": "Taxpayers are expected, for example, to give full information honestly, to keep accurate records and to pay on time."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Board shall adopt and declare a Taxpayer's Charter and issue orders, instructions, directions or guidelines for its administration.",
+    "basis": "Section 240, Income-tax Act, 2025, Income Tax Department: https://www.incometaxindia.gov.in/w/section-240-75"
+   },
+   {
+    "claim": "The charter comprises commitments by the Income Tax Department and obligations of the taxpayers; list of the 14 commitments and the first obligation.",
+    "basis": "Economic Survey 2020-21, Volume 2, page 65: https://www.indiabudget.gov.in/economicsurvey/ebook_es2021/files/basic-html/page438.html"
+   },
+   {
+    "claim": "Obligations of taxpayers, among them accurate records and timely payment.",
+    "basis": "Economic Survey 2020-21, Volume 2, page 66: https://www.indiabudget.gov.in/economicsurvey/ebook_es2021/files/basic-html/page439.html"
+   },
+   {
+    "claim": "The Income-tax Act, 2025 replaced the Income-tax Act, 1961 from 1 April 2026.",
+    "basis": "Press release, Income-tax Act, 2025 comes into force from 1st April, 2026, CBDT, 1 April 2026: https://www.incometaxindia.gov.in/documents/d/guest/press-release-income-tax-act-2025-comes-into-force-from-01-april-2026-pdf"
+   }
+  ]
+ },
+ {
+  "id": "n24-10",
+  "point": "24.10",
+  "asOf": "2026-12-21",
+  "stem": "The Economic Survey 2020-21 looked back at the Income Tax Ombudsman, an office that India created in 2003 and abolished in 2019. Consider the following statements about it:\n\n1. It worked under a separate Act passed by Parliament.\n\n2. The Ombudsmen were chosen from among serving officers.\n\n3. It could award compensation for the full loss that a complainant had suffered, however large.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "An ombudsman is an office that hears complaints against an institution. The Survey says that this one was not effective. It names two weak points: **no law** behind it and too little **independence** from the tax department.\n\n- **Statement 1: not correct.** It worked under **guidelines** of the Government. The Survey says that there was no law giving it powers.\n- **Statement 2: correct.** The Central Government appointed them, and it took them from among the serving officers.\n- **Statement 3: not correct.** It could pass an award, but the compensation was only a small **token** sum.\n\nThe Survey pointed to countries where such a body is independent of the tax administration. It wanted a body for complaints that has \"adequate teeth\" and is independent of the tax department.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Economic Survey 2020-21 looked back at the Income Tax Ombudsman, an office that India created in 2003 and abolished in 2019. Consider the following statements about it:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It worked under a separate Act passed by Parliament.",
+     "truth": false,
+     "why": "It worked under **guidelines** of the Government. The Survey says that there was no law giving it powers."
+    },
+    {
+     "label": "2",
+     "text": "The Ombudsmen were chosen from among serving officers.",
+     "truth": true,
+     "why": "The Central Government appointed them, and it took them from among the serving officers."
+    },
+    {
+     "label": "3",
+     "text": "It could award compensation for the full loss that a complainant had suffered, however large.",
+     "truth": false,
+     "why": "It could pass an award, but the compensation was only a small **token** sum."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Created in 2003; appointed from amongst the serving officers; governed by guidelines, with no act of law empowering it; ineffective; it could pass an award with a token compensation; abolished in February 2019; bodies in other countries independent of the tax administration.",
+    "basis": "Economic Survey 2020-21, Volume 2, page 66: https://www.indiabudget.gov.in/economicsurvey/ebook_es2021/files/basic-html/page439.html"
+   },
+   {
+    "claim": "An award could carry a token compensation of not more than ₹1,000 for the loss suffered by the complainant.",
+    "basis": "Income Tax Ombudsman Guidelines, 2010, Department of Revenue: https://dor.gov.in/files/orders_circulars_documents/4_0_0.pdf"
+   },
+   {
+    "claim": "A possible reason for its failure may have been inadequate independence from the tax department; the redressal organisation should have adequate teeth and be independent of the tax department.",
+    "basis": "Economic Survey 2020-21, Volume 2, page 67: https://www.indiabudget.gov.in/economicsurvey/ebook_es2021/files/basic-html/page440.html"
+   },
+   {
+    "claim": "The Union Cabinet approved the abolition of the institution.",
+    "basis": "Cabinet approves Abolition of Institution of Income-Tax Ombudsman and Indirect Tax Ombudsman, Prime Minister of India: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-abolition-of-institution-of-income-tax-ombudsman-and-indirect-tax-ombudsman/"
+   }
+  ]
+ },
+ {
+  "id": "n24-11",
+  "point": "24.11",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the attempts to bring a Direct Taxes Code in India, consider the following statements:\n\n1. The Direct Taxes Code Bill, 2010 was meant to replace both the Income-tax Act, 1961 and the Wealth-tax Act, 1957.\n\n2. The Direct Taxes Code Bill, 2010 contained general anti-avoidance rules.\n\n3. The law drafted by the Task Force of 2017-19 was passed by Parliament as the Direct Taxes Code.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "India tried more than once to write its direct tax law afresh. The law that came in the end has another name: the **Income-tax Act, 2025**.\n\n- **Statement 1: correct.** Its aim was one law for these direct taxes in place of the two old Acts.\n- **Statement 2: correct.** With these rules the tax authorities could act against arrangements made to escape tax.\n- **Statement 3: not correct.** The Task Force gave its report in August 2019, but **no Direct Taxes Code** was passed. The Act of 1961 stayed in force until the Income-tax Act, 2025 took over.\n\n**What changed after the book:** the new Act came out of a review announced in the Budget speech of 23 July 2024. It is in force since 1 April 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the attempts to bring a Direct Taxes Code in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Direct Taxes Code Bill, 2010 was meant to replace both the Income-tax Act, 1961 and the Wealth-tax Act, 1957.",
+     "truth": true,
+     "why": "Its aim was one law for these direct taxes in place of the two old Acts."
+    },
+    {
+     "label": "2",
+     "text": "The Direct Taxes Code Bill, 2010 contained general anti-avoidance rules.",
+     "truth": true,
+     "why": "With these rules the tax authorities could act against arrangements made to escape tax."
+    },
+    {
+     "label": "3",
+     "text": "The law drafted by the Task Force of 2017-19 was passed by Parliament as the Direct Taxes Code.",
+     "truth": false,
+     "why": "The Task Force gave its report in August 2019, but **no Direct Taxes Code** was passed. The Act of 1961 stayed in force until the Income-tax Act, 2025 took over."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Bill replaces the Income Tax Act, 1961 and the Wealth Tax Act, 1957, and introduces General Anti Avoidance Rules.",
+    "basis": "PRS Legislative Research, The Direct Taxes Code Bill, 2010: https://prsindia.org/billtrack/the-direct-taxes-code-bill-2010"
+   },
+   {
+    "claim": "The Government set up a Task Force to review the Act of 1961 and draft a new direct tax law.",
+    "basis": "Constitution of Task Force for drafting a new Direct Tax legislation, SCC Times, 23 November 2017: https://www.scconline.com/blog/post/2017/11/23/constitution-task-force-drafting-new-direct-tax-legislation/"
+   },
+   {
+    "claim": "The Task Force submitted its report to the Finance Minister on 19 August 2019.",
+    "basis": "Committee Report on New Direct Tax Code, nasscom, August 2019: https://community.nasscom.in/communities/policy-advocacy/committee-report-on-new-direct-tax-code.html"
+   },
+   {
+    "claim": "The Income-tax Act, 2025 came from a review announced in the Budget speech of 23 July 2024.",
+    "basis": "Salient Features of New Income Tax Act, Income Tax Department: https://www.incometaxindia.gov.in/documents/d/guest/english-salient-features-of-new-income-tax-act-pdf"
+   },
+   {
+    "claim": "It replaced the Income-tax Act, 1961 from 1 April 2026.",
+    "basis": "Press release, Income-tax Act, 2025 comes into force from 1st April, 2026, CBDT, 1 April 2026: https://www.incometaxindia.gov.in/documents/d/guest/press-release-income-tax-act-2025-comes-into-force-from-01-april-2026-pdf"
+   }
+  ]
+ },
+ {
+  "id": "n24-12",
+  "point": "24.12",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Income-tax Act, 2025, consider the following statements:\n\n1. The first Bill for it was withdrawn, and a second Bill was brought in and passed.\n\n2. It keeps most of the provisions of the Income-tax Act, 1961.\n\n3. In a search, an officer can override the access code of a social media account if the code is not made available.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The new Act mainly makes the law **shorter and simpler**. It was not meant as a new tax policy.\n\n- **Statement 1: correct.** The first Bill came in February 2025 and was studied by a Select Committee of the Lok Sabha. It was withdrawn on 8 August 2025. The second one, with the advice of the Committee worked in, came three days later.\n- **Statement 2: correct.** The main aim was to make the language simpler and to remove what was no longer needed. Tax rates were not changed by it.\n- **Statement 3: correct.** The power covers any computer system. The Act counts \"virtual digital space\" as part of a computer system, and names email servers and social media accounts in it.\n\n**What changed after the book:** the Bill became an Act on 21 August 2025 and is in force since 1 April 2026. As passed, the new law had 536 sections in place of 819, and 23 chapters in place of 47.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Income-tax Act, 2025, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The first Bill for it was withdrawn, and a second Bill was brought in and passed.",
+     "truth": true,
+     "why": "The first Bill came in February 2025 and was studied by a Select Committee of the Lok Sabha. It was withdrawn on 8 August 2025. The second one, with the advice of the Committee worked in, came three days later."
+    },
+    {
+     "label": "2",
+     "text": "It keeps most of the provisions of the Income-tax Act, 1961.",
+     "truth": true,
+     "why": "The main aim was to make the language simpler and to remove what was no longer needed. Tax rates were not changed by it."
+    },
+    {
+     "label": "3",
+     "text": "In a search, an officer can override the access code of a social media account if the code is not made available.",
+     "truth": true,
+     "why": "The power covers any computer system. The Act counts \"virtual digital space\" as part of a computer system, and names email servers and social media accounts in it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Income-tax Bill, 2025 was introduced on 13 February 2025, referred to a Select Committee (report 21 July 2025) and withdrawn on 8 August 2025.",
+    "basis": "PRS Legislative Research, The Income-tax Bill, 2025: https://prsindia.org/billtrack/the-income-tax-bill-2025"
+   },
+   {
+    "claim": "The second Bill was introduced and passed in the Lok Sabha on 11 August 2025; it includes the recommendations of the Select Committee, retains most of the provisions of the 1961 Act, primarily aims to simplify the language, and leaves tax rates unchanged.",
+    "basis": "PRS Legislative Research, The Income-Tax (No.2) Bill, 2025: https://prsindia.org/billtrack/the-income-tax-no2-bill-2025"
+   },
+   {
+    "claim": "No major policy changes; sections cut from 819 to 536 and chapters from 47 to 23.",
+    "basis": "Salient Features of New Income Tax Act, Income Tax Department: https://www.incometaxindia.gov.in/documents/d/guest/english-salient-features-of-new-income-tax-act-pdf"
+   },
+   {
+    "claim": "Section 247(1)(iii): the authorised officer may override the access code to any computer system where it is not available. Section 261(e) and (j): computer system includes virtual digital space, which includes email servers and social media account.",
+    "basis": "The Income-tax Act, 2025, Gazette of India, 21 August 2025: https://www.staffnews.in/wp-content/uploads/2025/08/THE-INCOME-TAX-ACT-2025-265620.pdf"
+   },
+   {
+    "claim": "Assent on 21 August 2025; in force from 1 April 2026.",
+    "basis": "Press release, Income-tax Act, 2025 comes into force from 1st April, 2026, CBDT, 1 April 2026: https://www.incometaxindia.gov.in/documents/d/guest/press-release-income-tax-act-2025-comes-into-force-from-01-april-2026-pdf"
+   }
+  ]
+ },
+ {
+  "id": "n24-13",
+  "point": "24.13",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | Index or agreement | Body behind it |\n| --- | --- | --- |\n| 1. | Financial Secrecy Index | Tax Justice Network |\n| 2. | Basel AML Index | Bank for International Settlements |\n| 3. | Corruption Perceptions Index | Transparency International |\n| 4. | Convention on Mutual Administrative Assistance in Tax Matters | OECD and Council of Europe |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Look for the body that does the work, not for a familiar word in the name. The word \"Basel\" in a name does not always point to the Bank for International Settlements.\n\n- **Pair 1: correct.** It ranks the countries that help people most to hide their money.\n- **Pair 2: not correct.** It is made by the **Basel Institute on Governance**. AML stands for anti-money laundering. The mix-up is easy, because the Bank for International Settlements hosts the Basel Committee on Banking Supervision.\n- **Pair 3: correct.** It scores countries by how corrupt their public sector is seen to be.\n- **Pair 4: correct.** At first it was open only to the members of these two bodies. After a change in 2010 it was opened to all countries, and India signed it in January 2012.\n\nThe Convention lets tax authorities of many countries exchange information and help each other to recover tax.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Financial Secrecy Index – Tax Justice Network",
+     "truth": true,
+     "why": "It ranks the countries that help people most to hide their money."
+    },
+    {
+     "label": "2",
+     "text": "Basel AML Index – Bank for International Settlements",
+     "truth": false,
+     "why": "It is made by the **Basel Institute on Governance**. AML stands for anti-money laundering. The mix-up is easy, because the Bank for International Settlements hosts the Basel Committee on Banking Supervision."
+    },
+    {
+     "label": "3",
+     "text": "Corruption Perceptions Index – Transparency International",
+     "truth": true,
+     "why": "It scores countries by how corrupt their public sector is seen to be."
+    },
+    {
+     "label": "4",
+     "text": "Convention on Mutual Administrative Assistance in Tax Matters – OECD and Council of Europe",
+     "truth": true,
+     "why": "At first it was open only to the members of these two bodies. After a change in 2010 it was opened to all countries, and India signed it in January 2012."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Index or agreement",
+    "Body behind it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The Financial Secrecy Index ranks jurisdictions most complicit in helping individuals and legal vehicles to hide their finances; produced by the Tax Justice Network.",
+    "basis": "Frequently asked questions, Financial Secrecy Index: https://fsi.taxjustice.net/faq/"
+   },
+   {
+    "claim": "The Basel AML Index is developed and maintained by the Basel Institute on Governance.",
+    "basis": "Basel AML Index 2025, Basel Institute on Governance, 8 December 2025: https://baselgovernance.org/publications/basel-aml-index-2025"
+   },
+   {
+    "claim": "The BIS hosts committees, among them the Basel Committee on Banking Supervision.",
+    "basis": "About the BIS, Bank for International Settlements: https://www.bis.org/about/index.htm"
+   },
+   {
+    "claim": "The Corruption Perceptions Index is published by Transparency International and shows perceived levels of public sector corruption.",
+    "basis": "Corruption Perceptions Index 2025, Transparency International: https://www.transparency.org/en/cpi/2025"
+   },
+   {
+    "claim": "India signed on 26 January 2012; the instrument, earlier available for members of the OECD and the Council of Europe, was amended in 2010 and opened for all countries.",
+    "basis": "Press release on the signing of the Convention on Mutual Administrative Assistance in Tax Matters, taxguru.in, January 2012: https://taxguru.in/income-tax/press-release-signing-convention-mutual-administrative-assistance-tax-matters-amended-2010-protocol-india.html"
+   },
+   {
+    "claim": "Text of the Convention: exchange of information, assistance in recovery; the Council of Europe and the OECD are its depositaries.",
+    "basis": "Notification of the Convention under section 90, taxguru.in: https://taxguru.in/?p=52366"
+   }
+  ]
+ },
+ {
+  "id": "n24-14",
+  "point": "24.14",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the withdrawal of the old ₹500 and ₹1,000 notes in 2016 and the law on it, consider the following statements:\n\n1. The Supreme Court has held that the Reserve Bank of India Act, 1934 allows the Central Government to end the legal tender status of all the series of a denomination.\n\n2. The Reserve Bank of India can on its own accept old notes brought in after the period fixed by the Government.\n\n3. A person may still keep up to ten of the old notes without breaking the law.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two sources answer this: the judgment in **Vivek Narayan Sharma v. Union of India** (2 January 2023) and the Specified Bank Notes (Cessation of Liabilities) Act, 2017.\n\n- **Statement 1: correct.** Section 26(2) speaks of \"any series\" of bank notes. In January 2023 the majority of the judges read this as covering **all series**, if the Central Board of the Reserve Bank recommends it.\n- **Statement 2: not correct.** The Court said that the Reserve Bank has **no independent power** to do so under the Act of 2017.\n- **Statement 3: correct.** The Act of 2017 allows ten notes in all, or 25 notes for study, research or coin and note collecting.\n\nThe judgment was by four judges to one. Justice B.V. Nagarathna disagreed. In her view this should have been done through a law or an ordinance, not through a notification.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the withdrawal of the old ₹500 and ₹1,000 notes in 2016 and the law on it, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Supreme Court has held that the Reserve Bank of India Act, 1934 allows the Central Government to end the legal tender status of all the series of a denomination.",
+     "truth": true,
+     "why": "Section 26(2) speaks of \"any series\" of bank notes. In January 2023 the majority of the judges read this as covering **all series**, if the Central Board of the Reserve Bank recommends it."
+    },
+    {
+     "label": "2",
+     "text": "The Reserve Bank of India can on its own accept old notes brought in after the period fixed by the Government.",
+     "truth": false,
+     "why": "The Court said that the Reserve Bank has **no independent power** to do so under the Act of 2017."
+    },
+    {
+     "label": "3",
+     "text": "A person may still keep up to ten of the old notes without breaking the law.",
+     "truth": true,
+     "why": "The Act of 2017 allows ten notes in all, or 25 notes for study, research or coin and note collecting."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Para 304: the power under section 26(2) can be exercised for all series of bank notes; it has to be exercised on the recommendation of the Central Board; the RBI does not possess independent power to accept the notes beyond the period specified.",
+    "basis": "Supreme Court, Vivek Narayan Sharma v. Union of India, judgment of 2 January 2023: https://api.sci.gov.in/supremecourt/2016/37662/37662_2016_3_1501_40708_Judgement_02-Jan-2023.pdf"
+   },
+   {
+    "claim": "4:1 majority; dissent of Justice B.V. Nagarathna, who wrote that it ought to have been done through a legislation or an ordinance.",
+    "basis": "Challenge to Union's 2016 Demonetisation Scheme, Judgement Summary, Supreme Court Observer: https://www.scobserver.in/reports/challenge-to-unions-2016-demonetisation-scheme-judgement-summary/"
+   },
+   {
+    "claim": "Section 5: holding is allowed for not more than ten notes in total, or not more than twenty-five notes for study, research or numismatics.",
+    "basis": "The Specified Bank Notes (Cessation of Liabilities) Act, 2017: https://www.thc.nic.in/Central%20Governmental%20Acts/Specified%20Bank%20Notes%20(Cessation%20of%20Liabilities)%20Act,%202017.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n24-15",
+  "point": "24.15",
+  "asOf": "2026-12-21",
+  "stem": "The Receipt Budget of the Union Government contains a \"Statement of Revenue Impact of Tax Incentives\". Which one of the following do the figures in this statement show?",
+  "options": {
+   "a": "Taxes that have been demanded from taxpayers but have not yet been collected",
+   "b": "Taxes that could be gained if the incentives were removed and nothing else changed",
+   "c": "Taxes that the Government has waived because the taxpayers were not able to pay them",
+   "d": "Taxes that were lost because taxpayers hid their income, as estimated from searches"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Exemptions, deductions and special rates reduce the tax that the Government collects. This statement puts a figure on that effect. It is an **estimate**: it assumes that the tax base would stay the same if the incentive were removed. In real life people may change what they do, so the true gain could be different.\n\nTaxes demanded but not realised are shown in a separate statement of the Receipt Budget. The Budget paper itself says that the figures do not mean that this revenue has been waived. Nor do they measure hidden income. Until 2014-15 the document was called the \"Statement of Revenue Forgone\".",
+  "facts": [
+   {
+    "claim": "The estimates indicate the potential revenue gain in case of removal of the measures, assuming that the tax base would not be affected and that other provisions stay unchanged; as behaviour could change, the revenue implications could be different; it does not imply that this revenue has been waived; earlier called Statement of Revenue Forgone, renamed in the Budget 2015-16.",
+    "basis": "Receipt Budget, 2026-2027, Annexure-7, Statement of Revenue Impact of Tax Incentives under the Central Tax System: https://www.indiabudget.gov.in/doc/rec/annex7.pdf"
+   },
+   {
+    "claim": "The Receipt Budget has a separate statement, Tax Revenues raised but not realised.",
+    "basis": "Receipt Budget, 2026-2027: https://www.indiabudget.gov.in/doc/rec/allrec.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n24-16",
+  "point": "24.16",
+  "asOf": "2026-12-21",
+  "stem": "A foreign company gives its Indian subsidiary very little share capital. Instead it gives the subsidiary large loans at the normal market rate of interest. The interest paid on them reduces the profit that is taxed in India. What is this practice called?",
+  "options": {
+   "a": "Treaty shopping",
+   "b": "Transfer mispricing",
+   "c": "Thin capitalisation",
+   "d": "Round-tripping of funds"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The subsidiary has a \"thin\" layer of share capital and much debt. Interest is deducted before profit is taxed, but dividend is not. So a group can save tax by lending instead of investing in shares. This is **thin capitalisation**.\n\nIn treaty shopping, a person uses a tax treaty that was made for the residents of another country. In transfer mispricing, companies of one group deal with each other at a price that is not the normal market price; here the rate of interest is normal. In round-tripping, money is sent round through a chain of deals that has no real business purpose.\n\nIndia limits the practice. Under section 177 of the Income-tax Act, 2025, interest paid to a foreign company of the same group is, as a rule, not deductible beyond 30 per cent of the borrower's earnings before interest, taxes, depreciation and amortisation. Banks and insurers are left out.",
+  "facts": [
+   {
+    "claim": "Thin capitalisation is a situation in which a company is financed through a relatively high level of debt compared to equity.",
+    "basis": "Understanding 'Thin Capitalization', taxguru.in, 3 July 2021: https://taxguru.in/income-tax/understanding-thin-capitalization.html"
+   },
+   {
+    "claim": "Interest is deductible while dividend is not, so a higher level of debt lowers taxable profit; the limit of 30 per cent was brought in to counter shifting of profit through excessive interest.",
+    "basis": "Memorandum Explaining the Provisions in the Finance Bill, 2017: https://www.indiabudget.gov.in/budget2017-2018/ub2017-18/memo/memo.pdf"
+   },
+   {
+    "claim": "Section 177: excess interest above 30 per cent of EBITDA paid to a non-resident associated enterprise is not deductible; banking and insurance are excluded. Section 159(3)(b) mentions treaty-shopping, section 161 the arm's length price, section 180(2) round trip financing.",
+    "basis": "The Income-tax Act, 2025, Gazette of India, 21 August 2025: https://www.staffnews.in/wp-content/uploads/2025/08/THE-INCOME-TAX-ACT-2025-265620.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n24-17",
+  "point": "24.17",
+  "asOf": "2026-12-21",
+  "stem": "Which one of the following is a part of the **non-tax revenue** of the Union Government?",
+  "options": {
+   "a": "Royalty on crude oil produced from oil fields on land in Assam",
+   "b": "Money that the States pay back on loans taken from the Centre",
+   "c": "Money that the Government raises by selling Treasury Bills",
+   "d": "Royalty on crude oil produced from offshore areas"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Companies pay royalty on the crude oil and gas that they produce. It is income of the Government but not a tax. For oil and gas from **offshore** areas, that is, from under the sea, it goes to the Union Government.\n\nFor oil found **on land**, the royalty goes to the State Government concerned. Loans that come back from the States and money raised through Treasury Bills are **capital receipts**. The Budget lists the first as a non-debt receipt and the second as a debt receipt.\n\nOther parts of non-tax revenue are interest received on loans, dividends of public sector enterprises and the surplus of the Reserve Bank of India.",
+  "facts": [
+   {
+    "claim": "Royalty on production from onland areas is payable to the State Government concerned and to the Central Government on production from offshore areas; the receipts are shown under non-tax revenue, Petroleum.",
+    "basis": "Receipt Budget, 2026-2027: https://www.indiabudget.gov.in/doc/rec/allrec.pdf"
+   },
+   {
+    "claim": "Recoveries of loans and advances are non-debt capital receipts; Treasury Bill borrowings are debt receipts; interest receipts and dividends and profits, with the surplus of the Reserve Bank, are non-tax revenue.",
+    "basis": "Receipt Budget, 2026-2027: https://www.indiabudget.gov.in/doc/rec/allrec.pdf"
+   }
+  ]
+ }
+]

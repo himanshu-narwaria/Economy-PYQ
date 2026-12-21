@@ -1,0 +1,1740 @@
+[
+ {
+  "id": "n22-1",
+  "point": "22.1",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | Indirect tax | What it is charged on |\n| --- | --- | --- |\n| 1. | Central excise duty | Retail sale of goods |\n| 2. | Customs duty | Import and export of goods |\n| 3. | Central sales tax | Sale of goods inside one State |\n| 4. | Goods and services tax | Supply of goods or services |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Each indirect tax is tied to one event: making the goods, moving them across the national border, selling them to another State, or supplying them.\n\n- **Pair 1: not correct.** Central excise duty is charged on goods **produced or manufactured** in India. The sale in a shop is not what brings it in.\n- **Pair 2: correct.** It is a tax on goods that are brought into India or taken out of India.\n- **Pair 3: not correct.** It is a tax on sales **between States**. Before GST, tax on a sale inside a State was the job of that State.\n- **Pair 4: correct.** GST does not look for manufacture or sale as such. It is charged on the supply of goods or services.\n\nSo two of the four pairs are correct.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Central excise duty – Retail sale of goods",
+     "truth": false,
+     "why": "Central excise duty is charged on goods **produced or manufactured** in India. The sale in a shop is not what brings it in."
+    },
+    {
+     "label": "2",
+     "text": "Customs duty – Import and export of goods",
+     "truth": true,
+     "why": "It is a tax on goods that are brought into India or taken out of India."
+    },
+    {
+     "label": "3",
+     "text": "Central sales tax – Sale of goods inside one State",
+     "truth": false,
+     "why": "It is a tax on sales **between States**. Before GST, tax on a sale inside a State was the job of that State."
+    },
+    {
+     "label": "4",
+     "text": "Goods and services tax – Supply of goods or services",
+     "truth": true,
+     "why": "GST does not look for manufacture or sale as such. It is charged on the supply of goods or services."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Indirect tax",
+    "What it is charged on"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Excise taxes are duties levied on goods produced within the country; customs duties are taxes on goods imported into and exported out of India.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, Chapter 5, reprint 2026-27: https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   },
+   {
+    "claim": "Before GST the Centre could tax the manufacture of goods and the States the sale of goods; on inter-State sales the Centre had power to levy the Central Sales Tax.",
+    "basis": "CBIC, Goods and Services Tax (GST): Concept & Status, 1 January 2018: https://cbic-gst.gov.in/pdf/01012018-GST-Concept-and-Status.pdf"
+   },
+   {
+    "claim": "GST is charged on the supply of goods and services, not on manufacture, sale or provision of service.",
+    "basis": "PIB, Nine Years of GST: Simplifying Taxation, Strengthening India, 30 June 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026630905501.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n22-2",
+  "point": "22.2",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIndirect taxes bring in money even from people who earn too little to pay income tax.\n\n**Statement II:**  \nAn indirect tax on a basic good usually takes a larger share of a poor family's income than of a rich family's income.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The first statement is a merit of indirect taxes (**wide reach**), the second a demerit (**heavier on the poor**). Ask whether the second is the cause of the first.\n\n- **Statement I: correct.** An indirect tax is part of the price, so everyone who buys the good or service pays it, whatever the buyer earns.\n- **Statement II: correct.** Both families pay the same tax on the same packet, but the poor family has less income. Such a tax is called **regressive**.\n\nThe second is not the cause of the first. The reach comes from the tax being inside the price that every buyer pays. How heavy the tax is for a poor family is a result of that, not the reason for it.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Indirect taxes bring in money even from people who earn too little to pay income tax.",
+     "truth": true,
+     "why": "An indirect tax is part of the price, so everyone who buys the good or service pays it, whatever the buyer earns."
+    },
+    {
+     "label": "2",
+     "text": "An indirect tax on a basic good usually takes a larger share of a poor family's income than of a rich family's income.",
+     "truth": true,
+     "why": "Both families pay the same tax on the same packet, but the poor family has less income. Such a tax is called **regressive**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Indirect taxes cast a wide net over all consumers, irrespective of their financial standing, and burden lower-income households more.",
+    "basis": "BW Businessworld, The Regressive Bite Of Indirect Taxes: https://businessworld.in/article/the-regressive-bite-of-indirect-taxes-538726"
+   },
+   {
+    "claim": "A tax is called regressive when the share of income spent on the tax decreases with income; research finds indirect taxes regressive.",
+    "basis": "Social Policy and Society, Cambridge University Press, Taking from the Disadvantaged? Consumption Tax Induced Poverty across Household Types in Eleven OECD Countries: https://www.cambridge.org/core/product/318B6ABED8110E8A7F5D46217DAA1D72/core-reader"
+   },
+   {
+    "claim": "Indirect taxes are regressive in nature.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, Chapter 5, reprint 2026-27: https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n22-3",
+  "point": "22.3",
+  "stem": "Which one of the following levies is the best example of a \"Pigouvian tax\"?",
+  "options": {
+   "a": "A toll on the users of a new highway, fixed so that it recovers the cost of building the road",
+   "b": "A duty on cheap imported steel, fixed so that steel makers at home can match its price",
+   "c": "A charge on each tonne of smoke from a factory, fixed by the harm it does to others",
+   "d": "A cess on the income of rich taxpayers, fixed so that it pays for new village schools"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A **Pigouvian tax** is put on an activity that harms people who have no part in it (a **negative externality**). Its level follows the harm done to them, so the one who causes the harm has to count it as a cost and does less of it. A tax on carbon is a common example.\n\nThe other three have other aims. The toll gets back the cost of a road from those who use it, the duty on steel protects producers at home, and the cess raises money for a purpose. None of them is measured by the harm that the payer does to others.",
+  "facts": [
+   {
+    "claim": "A Pigouvian tax is levied to discourage actions that have negative effects on others who are not directly involved; its level is set to the social cost of the externality; pollution and carbon are examples.",
+    "basis": "Energy Education, University of Calgary, Pigouvian tax: https://energyeducation.ca/encyclopedia/Pigovian_tax"
+   }
+  ]
+ },
+ {
+  "id": "n22-4",
+  "point": "22.4",
+  "asOf": "2026-12-21",
+  "stem": "With reference to taxes on tobacco and pan masala in India, consider the following statements:\n\n1. Cigarettes bear both GST and central excise duty.\n\n2. The GST compensation cess is still collected on pan masala.\n\n3. The Health Security se National Security Cess on machine-packed pan masala is worked out from the capacity of the packing machines and not from the value of sales.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "When the compensation cess ended, two other levies took its place: a higher **excise duty** on tobacco and a new **cess based on machine capacity** for pan masala.\n\n- **Statement 1: correct.** Tobacco is inside GST, but the Constitution also lets the Centre keep charging excise duty on it.\n- **Statement 2: not correct.** The rate of this cess was made nil for all goods from 1 February 2026.\n- **Statement 3: correct.** The monthly cess depends on the speed of the machines and the weight of each pack. A maker who packs by hand pays a flat amount.\n\n**What changed after the book:** since 1 February 2026 most tobacco products and pan masala are in the 40 per cent GST slab, and both levies come on top of GST.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to taxes on tobacco and pan masala in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Cigarettes bear both GST and central excise duty.",
+     "truth": true,
+     "why": "Tobacco is inside GST, but the Constitution also lets the Centre keep charging excise duty on it."
+    },
+    {
+     "label": "2",
+     "text": "The GST compensation cess is still collected on pan masala.",
+     "truth": false,
+     "why": "The rate of this cess was made nil for all goods from 1 February 2026."
+    },
+    {
+     "label": "3",
+     "text": "The Health Security se National Security Cess on machine-packed pan masala is worked out from the capacity of the packing machines and not from the value of sales.",
+     "truth": true,
+     "why": "The monthly cess depends on the speed of the machines and the weight of each pack. A maker who packs by hand pays a flat amount."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Tobacco and tobacco products attract both GST and central excise duty.",
+    "basis": "NCERT Class XII, Introductory Macroeconomics, Chapter 5, reprint 2026-27: https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   },
+   {
+    "claim": "Entry 84 of the Union List keeps excise duty on tobacco and tobacco products.",
+    "basis": "The Constitution (One Hundred and First Amendment) Act, 2016, Gazette of India, 8 September 2016: https://gstcouncil.gov.in/sites/default/files/2024-02/consti-amend-act.pdf"
+   },
+   {
+    "claim": "The compensation cess rate became nil for all entries of the Schedule from 1 February 2026.",
+    "basis": "TaxO, Compensation Cess on all goods specified in the Schedule had been withdrawn with effect from 1 February 2026 (Notification 03/2025-Compensation Cess (Rate)), 1 January 2026: https://taxo.online/latest-news/01-01-2026-compensation-cess-on-all-goods-specified-in-the-schedule-had-been-withdrawn-with-effect-from-1-february-2026/"
+   },
+   {
+    "claim": "The cess is calculated per machine and month from the maximum rated speed and the weight in each pack; wholly manual production pays a fixed monthly amount.",
+    "basis": "PRS Legislative Research, The Health Security se National Security Cess Bill, 2025: https://prsindia.org/billtrack/the-health-security-se-national-security-cess-bill-2025"
+   },
+   {
+    "claim": "The cess is a capacity-based monthly levy, computed from maximum rated speed and weight per pack, with a flat amount for manual processes, in addition to other duties and taxes; it applies to pan masala.",
+    "basis": "PIB, The Health Security se National Security Cess Bill, 2025, 5 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025125719101.pdf"
+   },
+   {
+    "claim": "The cess on pan masala makers came into force on 1 February 2026.",
+    "basis": "LiveLaw, HSNS Cess Rules Notified: Pan Masala Makers to Pay Levy Based on Installed Machines From Feb 1, January 2026: https://www.livelaw.in/amp/tax-cases/health-security-national-security-cess-rules-notified-pan-masala-manufacturing-levy-to-start-from-feb-1-517019"
+   },
+   {
+    "claim": "Additional excise duty on tobacco products applies from 1 February 2026; the new levies on tobacco and pan masala are over and above GST and replace the compensation cess.",
+    "basis": "Akashvani News, Govt notifies February 1st as date from which additional excise duty to be levied on tobacco products, 1 January 2026: https://www.newsonair.gov.in/govt-notifies-february-1st-as-date-from-which-additional-excise-duty-to-be-levied-on-tobacco-products"
+   },
+   {
+    "claim": "Pan masala, cigarettes, cigars and other tobacco products are taxed at 40 per cent GST from 1 February 2026.",
+    "basis": "LiveLaw, New RSP Based Valuation Mechanism, 40% GST Rate On Pan Masala, Cigarettes, Cigars, Tobacco Products From February 01, January 2026: https://www.livelaw.in/amp/tax-cases/new-rsp-based-valuation-mechanism-40-gst-rate-on-pan-masala-cigarettes-cigars-tobacco-products-from-february-01-516688"
+   }
+  ]
+ },
+ {
+  "id": "n22-5",
+  "point": "22.5",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the cascading effect (\"tax on tax\") of indirect taxes in India, consider the following statements:\n\n1. Before GST, a trader could set off the central sales tax paid on goods from another State against State value added tax (VAT).\n\n2. Before GST, State VAT was charged on a price that already contained central excise duty.\n\n3. Even now, a factory cannot set off the tax on the diesel it uses against the GST on its products.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Cascading happens when a tax paid at an earlier stage **cannot be set off** and is taxed again at the next stage. So ask of each tax: was there a credit for it?\n\n- **Statement 1: not correct.** Central sales tax carried no set-off, so it stayed in the cost of the goods and was taxed again.\n- **Statement 2: correct.** The excise duty paid at the factory stayed in the value of the goods, and State VAT was charged on that value.\n- **Statement 3: correct.** Diesel is still outside GST. Input tax credit covers only GST paid on purchases, not excise duty or VAT.\n\nGST was designed to end this by giving credit across goods and services at every stage. What is left outside GST can still cascade.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the cascading effect (\"tax on tax\") of indirect taxes in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Before GST, a trader could set off the central sales tax paid on goods from another State against State value added tax (VAT).",
+     "truth": false,
+     "why": "Central sales tax carried no set-off, so it stayed in the cost of the goods and was taxed again."
+    },
+    {
+     "label": "2",
+     "text": "Before GST, State VAT was charged on a price that already contained central excise duty.",
+     "truth": true,
+     "why": "The excise duty paid at the factory stayed in the value of the goods, and State VAT was charged on that value."
+    },
+    {
+     "label": "3",
+     "text": "Even now, a factory cannot set off the tax on the diesel it uses against the GST on its products.",
+     "truth": true,
+     "why": "Diesel is still outside GST. Input tax credit covers only GST paid on purchases, not excise duty or VAT."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Central sales tax did not carry any set-off relief.",
+    "basis": "First Discussion Paper on Goods and Services Tax in India, Empowered Committee of State Finance Ministers, 10 November 2009: https://gstcouncil.gov.in/sites/default/files/2024-02/first_discussion_paper_on_gst.pdf"
+   },
+   {
+    "claim": "In the State VAT scheme the load of central excise (CENVAT) stayed in the value of goods that State VAT was charged on.",
+    "basis": "First Discussion Paper on Goods and Services Tax in India, Empowered Committee of State Finance Ministers, 10 November 2009: https://gstcouncil.gov.in/sites/default/files/2024-02/first_discussion_paper_on_gst.pdf"
+   },
+   {
+    "claim": "\"Input tax\" means central, State, integrated or Union territory tax charged on a supply, that is, GST.",
+    "basis": "Central Goods and Services Tax Act, 2017, copy of CBIC updated to 30 September 2020: https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf"
+   },
+   {
+    "claim": "Keeping five petroleum products out of GST could lead to cascading of taxes.",
+    "basis": "PRS Legislative Research, The Constitution (122nd Amendment) (GST) Bill, 2014: https://prsindia.org/billtrack/the-constitution-122nd-amendment-gst-bill-2014"
+   },
+   {
+    "claim": "Petrol, diesel, aviation turbine fuel and natural gas were still outside GST after the 57th meeting, so embedded taxes cascade.",
+    "basis": "Grant Thornton Bharat, 57th GST Council Insights 2026: https://www.grantthornton.in/insights/articles/57th-gst-council-meeting/"
+   },
+   {
+    "claim": "Input tax credit is available across goods and services at every stage of supply.",
+    "basis": "CBIC, Goods and Services Tax (GST): Concept & Status, 1 January 2018: https://cbic-gst.gov.in/pdf/01012018-GST-Concept-and-Status.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n22-6",
+  "point": "22.6",
+  "stem": "Which one of the following shows the correct order, from the earliest to the latest, in which these steps in India's indirect tax reform were taken?",
+  "options": {
+   "a": "Service tax of the Centre; MODVAT in central excise; VAT in the States; First Discussion Paper on GST",
+   "b": "MODVAT in central excise; service tax of the Centre; VAT in the States; First Discussion Paper on GST",
+   "c": "MODVAT in central excise; VAT in the States; service tax of the Centre; First Discussion Paper on GST",
+   "d": "MODVAT in central excise; service tax of the Centre; First Discussion Paper on GST; VAT in the States"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The reform went step by step. **1986:** MODVAT (modified value added tax) let factories set off the excise duty paid on their inputs. **1994:** the Centre began to tax services. **2005:** most States began to replace their sales taxes with VAT. **2009:** the Empowered Committee of State Finance Ministers brought out the First Discussion Paper on GST.\n\nThe logic helps too. First came credit inside one central tax, then a wider tax base, then credit inside the State taxes. GST, the last step, was to join most of the indirect taxes of the Centre and the States.",
+  "facts": [
+   {
+    "claim": "MODVAT came with effect from 1 March 1986; the States started implementing VAT from 1 April 2005; the paper itself is dated 10 November 2009.",
+    "basis": "First Discussion Paper on Goods and Services Tax in India, Empowered Committee of State Finance Ministers, 10 November 2009: https://gstcouncil.gov.in/sites/default/files/2024-02/first_discussion_paper_on_gst.pdf"
+   },
+   {
+    "claim": "Service tax was imposed in 1994.",
+    "basis": "Department of Revenue, Service tax: https://dor.gov.in/files/inline-documents/service_tax.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n22-7",
+  "point": "22.7",
+  "stem": "With reference to how GST came to India, consider the following statements:\n\n1. Under the original plan, GST was to begin on 1 April 2010.\n\n2. The Constitution (115th Amendment) Bill, 2011 was passed by Parliament but was not ratified by enough States.\n\n3. The GST Council was set up a few months after GST had begun.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "GST needed an amendment of the Constitution first, then a Council to design it, and only then the tax itself.\n\n- **Statement 1: correct.** That was the date first proposed. GST in fact began seven years later, on 1 July 2017.\n- **Statement 2: not correct.** It never got that far. It was still pending in the Lok Sabha when the House was dissolved, and so it **lapsed**.\n- **Statement 3: not correct.** The Council met for the first time in **September 2016**. It agreed on the rates and limits of the new tax before the start.\n\nA new Bill, the 122nd Amendment Bill, was brought in December 2014. It became the **101st Amendment Act, 2016**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to how GST came to India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the original plan, GST was to begin on 1 April 2010.",
+     "truth": true,
+     "why": "That was the date first proposed. GST in fact began seven years later, on 1 July 2017."
+    },
+    {
+     "label": "2",
+     "text": "The Constitution (115th Amendment) Bill, 2011 was passed by Parliament but was not ratified by enough States.",
+     "truth": false,
+     "why": "It never got that far. It was still pending in the Lok Sabha when the House was dissolved, and so it **lapsed**."
+    },
+    {
+     "label": "3",
+     "text": "The GST Council was set up a few months after GST had begun.",
+     "truth": false,
+     "why": "The Council met for the first time in **September 2016**. It agreed on the rates and limits of the new tax before the start."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Initially it was proposed that GST would be introduced from 1 April 2010; the 122nd Amendment Bill was introduced on 19 December 2014.",
+    "basis": "CBIC, Goods and Services Tax (GST): Concept & Status, 1 January 2018: https://cbic-gst.gov.in/pdf/01012018-GST-Concept-and-Status.pdf"
+   },
+   {
+    "claim": "The 2011 Bill, pending in the Lok Sabha, lapsed with the dissolution of the 15th Lok Sabha.",
+    "basis": "PRS Legislative Research, comparison of the 2014 and 2011 GST Bills: https://PRSINDIA.org/files/bills_acts/bills_parliament/2014/GST-_Table-_2014_v._2011.pdf"
+   },
+   {
+    "claim": "The GST Council was notified with effect from 12 September 2016 and took the decisions on limits and rates.",
+    "basis": "CBIC, Goods and Services Tax (GST): Concept & Status, 1 January 2018: https://cbic-gst.gov.in/pdf/01012018-GST-Concept-and-Status.pdf"
+   },
+   {
+    "claim": "The first GST Council meeting was held in September 2016 and GST was launched on 1 July 2017.",
+    "basis": "CBIC, GST: An Update (as on 1 June 2019): https://cbic-gst.gov.in/pdf/01062019-GST-An-Update.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n22-8",
+  "point": "22.8",
+  "stem": "With reference to the Constitution (One Hundred and First Amendment) Act, 2016, consider the following statements:\n\n1. Parliament alone can make laws on GST where goods or services are supplied from one State to another.\n\n2. The Act took away the Union's power to levy excise duty on petrol and diesel.\n\n3. An amendment of the Article on the GST Council must also be ratified by the legislatures of at least half of the States.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act gave GST powers to **both** the Centre and the States, and protected the States' share in the decisions by making the GST Council hard to change.\n\n- **Statement 1: correct.** Article 246A lets both Parliament and the States make GST laws, but it keeps **inter-State supply** for Parliament.\n- **Statement 2: not correct.** Entry 84 of the Union List was narrowed, not removed. It still covers petrol, diesel, crude oil, natural gas, aviation turbine fuel and tobacco.\n- **Statement 3: correct.** The Act added Article 279A to the list in Article 368(2), which asks for this ratification.\n\nOn inter-State supply, the Government of India levies and collects the GST (IGST), which is then divided between the Union and the States.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Constitution (One Hundred and First Amendment) Act, 2016, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Parliament alone can make laws on GST where goods or services are supplied from one State to another.",
+     "truth": true,
+     "why": "Article 246A lets both Parliament and the States make GST laws, but it keeps **inter-State supply** for Parliament."
+    },
+    {
+     "label": "2",
+     "text": "The Act took away the Union's power to levy excise duty on petrol and diesel.",
+     "truth": false,
+     "why": "Entry 84 of the Union List was narrowed, not removed. It still covers petrol, diesel, crude oil, natural gas, aviation turbine fuel and tobacco."
+    },
+    {
+     "label": "3",
+     "text": "An amendment of the Article on the GST Council must also be ratified by the legislatures of at least half of the States.",
+     "truth": true,
+     "why": "The Act added Article 279A to the list in Article 368(2), which asks for this ratification."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 246A: Parliament and State legislatures can make GST laws; Parliament has exclusive power for inter-State supply. Article 269A: GST on inter-State supply is levied and collected by the Government of India and apportioned between the Union and the States.",
+    "basis": "The Constitution (One Hundred and First Amendment) Act, 2016, Gazette of India, 8 September 2016: https://gstcouncil.gov.in/sites/default/files/2024-02/consti-amend-act.pdf"
+   },
+   {
+    "claim": "Entry 84 of the Union List keeps excise duty on petroleum crude, diesel, petrol, natural gas, aviation turbine fuel and tobacco.",
+    "basis": "The Constitution (One Hundred and First Amendment) Act, 2016, Gazette of India, 8 September 2016: https://gstcouncil.gov.in/sites/default/files/2024-02/consti-amend-act.pdf"
+   },
+   {
+    "claim": "Section 15 of the Act adds Article 279A to the proviso to Article 368(2), which requires ratification by the legislatures of not less than one-half of the States.",
+    "basis": "The Constitution (One Hundred and First Amendment) Act, 2016, Gazette of India, 8 September 2016: https://gstcouncil.gov.in/sites/default/files/2024-02/consti-amend-act.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n22-9",
+  "point": "22.9",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the GST Council, consider the following statements:\n\n1. A State government may send a Minister other than its Finance Minister as its member.\n\n2. The Vice-Chairperson is chosen by the State Ministers in the Council from among themselves.\n\n3. The Supreme Court has held that Parliament and the State legislatures must follow the recommendations of the Council.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1 and 2 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The GST Council is a body under Article 279A in which the Centre and the States sit together. Its job is to make **recommendations**.\n\n- **Statement 1: correct.** Each State nominates its Minister for finance or taxation **or any other Minister**.\n- **Statement 2: correct.** The Union Finance Minister is the Chairperson. The members from the States choose one of themselves as Vice-Chairperson.\n- **Statement 3: not correct.** In the **Mohit Minerals** case (2022) the Court held that the recommendations are not binding on the Union and the States. They have persuasive value.\n\nRates and rules are a different matter. The GST Acts themselves say that these are made on the recommendations of the Council, and there the Government treats them as binding.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the GST Council, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A State government may send a Minister other than its Finance Minister as its member.",
+     "truth": true,
+     "why": "Each State nominates its Minister for finance or taxation **or any other Minister**."
+    },
+    {
+     "label": "2",
+     "text": "The Vice-Chairperson is chosen by the State Ministers in the Council from among themselves.",
+     "truth": true,
+     "why": "The Union Finance Minister is the Chairperson. The members from the States choose one of themselves as Vice-Chairperson."
+    },
+    {
+     "label": "3",
+     "text": "The Supreme Court has held that Parliament and the State legislatures must follow the recommendations of the Council.",
+     "truth": false,
+     "why": "In the **Mohit Minerals** case (2022) the Court held that the recommendations are not binding on the Union and the States. They have persuasive value."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 279A: the Union Finance Minister is Chairperson; each State nominates the Minister in charge of Finance or Taxation or any other Minister; the State members choose the Vice-Chairperson from amongst themselves.",
+    "basis": "The Constitution (One Hundred and First Amendment) Act, 2016, Gazette of India, 8 September 2016: https://gstcouncil.gov.in/sites/default/files/2024-02/consti-amend-act.pdf"
+   },
+   {
+    "claim": "The recommendations of the GST Council are not binding on the Union and the States; they have persuasive value.",
+    "basis": "Supreme Court, Union of India v. Mohit Minerals Pvt. Ltd., 19 May 2022: https://indiankanoon.org/doc/98511521/"
+   },
+   {
+    "claim": "Reply of the Government on the Mohit Minerals judgment: recommendations on GST laws have persuasive value; those on rules, notifications and rates are binding under the Acts.",
+    "basis": "Rajya Sabha Unstarred Question No. 203, Judgement of Supreme Court on the GST Council, 19 July 2022: https://taxguru.in/wp-content/uploads/2022/07/Judgement-of-Supreme-Court-on-the-GST-Council.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n22-10",
+  "point": "22.9",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA proposal put to a vote in the GST Council cannot pass if the Centre votes against it, even if every State supports it.\n\n**Statement II:**  \nThe Centre's vote has a weight of one-third, and a decision needs at least three-fourths of the weighted votes of the members present and voting.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Put the two numbers side by side: without the Centre's one-third, at most two-thirds is left, and **two-thirds is less than three-fourths**. So the second statement is the reason for the first.\n\n- **Statement I: correct.** All the States together have two-thirds of the votes, about 67 per cent. That is less than the 75 per cent needed.\n- **Statement II: correct.** Article 279A fixes both figures. The other two-thirds of the weight belongs to all the State governments taken together.\n\nIt works the other way too: the Centre cannot pass anything with its own one-third. It needs the support of many States.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A proposal put to a vote in the GST Council cannot pass if the Centre votes against it, even if every State supports it.",
+     "truth": true,
+     "why": "All the States together have two-thirds of the votes, about 67 per cent. That is less than the 75 per cent needed."
+    },
+    {
+     "label": "2",
+     "text": "The Centre's vote has a weight of one-third, and a decision needs at least three-fourths of the weighted votes of the members present and voting.",
+     "truth": true,
+     "why": "Article 279A fixes both figures. The other two-thirds of the weight belongs to all the State governments taken together."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Every decision is taken by a majority of not less than three-fourths of the weighted votes of the members present and voting; the Centre has a weightage of one-third and all State governments together two-thirds of the votes cast.",
+    "basis": "The Constitution (One Hundred and First Amendment) Act, 2016, Gazette of India, 8 September 2016: https://gstcouncil.gov.in/sites/default/files/2024-02/consti-amend-act.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n22-11",
+  "point": "22.10",
+  "asOf": "2026-12-21",
+  "stem": "A trader in Pune buys goods from a supplier in Gujarat for ₹1,00,000 and pays ₹18,000 as integrated GST (IGST) on them. He sells the goods to a customer in Pune for ₹1,20,000 and charges ₹10,800 as central GST and ₹10,800 as State GST. He has no other purchase, sale or credit.\n\nHow much GST does he have to pay in cash after using his input tax credit?",
+  "options": {
+   "a": "₹3,600",
+   "b": "₹10,800",
+   "c": "₹18,000",
+   "d": "₹21,600"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The tax on his sale is ₹10,800 + ₹10,800 = **₹21,600**. The credit from his purchase is **₹18,000**. IGST credit is used against IGST first, and what is left can be used against both central GST and State GST. He pays the rest in cash: ₹21,600 - ₹18,000 = **₹3,600**, which is 18 per cent of the ₹20,000 he added to the price.\n\nThe answer ₹10,800 comes from thinking that IGST credit can be used against only one of the two taxes. The block is a different one: credit of central GST cannot be used for State GST, and credit of State GST cannot be used for central GST. The answer ₹21,600 forgets the credit.",
+  "facts": [
+   {
+    "claim": "Rule 88A: IGST credit is first used for IGST, and the amount remaining may be used for central tax and State tax in any order.",
+    "basis": "Central Goods and Services Tax Rules, 2017, Part A, copy of CBIC updated to 1 June 2021: https://cbic-gst.gov.in/pdf/01062021-CGST-Rules-2017-Part-A-Rules.pdf"
+   },
+   {
+    "claim": "Section 49(5): central tax credit cannot be used for State tax, and State tax credit cannot be used for central tax.",
+    "basis": "Central Goods and Services Tax Act, 2017, copy of CBIC updated to 30 September 2020: https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n22-12",
+  "point": "22.11",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following taxes of the Central Government:\n\n1. Service tax\n\n2. Securities transaction tax\n\n3. Excise duty on medicinal and toilet preparations\n\n4. Basic customs duty\n\nHow many of the above were replaced by GST?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "GST took in most of the Centre's taxes on the **supply** of goods and services at home. It did not take in the tax on trades in shares or the **basic** duty on imports.\n\n- **Tax 1: replaced.** GST taxes services as well as goods, so the separate tax on services was no longer needed.\n- **Tax 2: not replaced.** This tax on trades in the stock market is separate from GST and is still charged. Its rates for futures and options were raised from 1 April 2026.\n- **Tax 3: replaced.** The Act of 1955 under which it was charged was repealed by the Central GST Act, 2017.\n- **Tax 4: not replaced.** Imports still pay it. IGST is charged **in addition** to customs duty.\n\nTwo extra duties on imports were also taken into GST: the additional duty of customs (CVD) and the special additional duty (SAD). They were there to match the taxes on similar goods made at home.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following taxes of the Central Government:",
+   "ask": "How many of the above were replaced by GST?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Service tax",
+     "truth": true,
+     "why": "GST taxes services as well as goods, so the separate tax on services was no longer needed."
+    },
+    {
+     "label": "2",
+     "text": "Securities transaction tax",
+     "truth": false,
+     "why": "This tax on trades in the stock market is separate from GST and is still charged. Its rates for futures and options were raised from 1 April 2026."
+    },
+    {
+     "label": "3",
+     "text": "Excise duty on medicinal and toilet preparations",
+     "truth": true,
+     "why": "The Act of 1955 under which it was charged was repealed by the Central GST Act, 2017."
+    },
+    {
+     "label": "4",
+     "text": "Basic customs duty",
+     "truth": false,
+     "why": "Imports still pay it. IGST is charged **in addition** to customs duty."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "GST replaced service tax, duties of excise on medicinal and toilet preparations, additional duties of customs (CVD) and special additional duty of customs (SAD); import of goods is subject to IGST in addition to the applicable customs duties.",
+    "basis": "CBIC, Goods and Services Tax (GST): Concept & Status, 1 January 2018: https://cbic-gst.gov.in/pdf/01012018-GST-Concept-and-Status.pdf"
+   },
+   {
+    "claim": "Section 174 of the Act repealed the Medicinal and Toilet Preparations (Excise Duties) Act, 1955.",
+    "basis": "Central Goods and Services Tax Act, 2017, copy of CBIC updated to 30 September 2020: https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf"
+   },
+   {
+    "claim": "Higher securities transaction tax on futures and options applies from 1 April 2026.",
+    "basis": "Business Today, BT Explainer: How STT charges hike from April 1 will impact investors, F&O traders, 27 March 2026: https://businesstoday.in/markets/story/bt-explainer-how-stt-charges-hike-from-april-1-will-impact-investors-fo-traders-old-vs-new-tax-522755-2026-03-27"
+   }
+  ]
+ },
+ {
+  "id": "n22-13",
+  "point": "22.12",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following taxes:\n\n1. Excise duty on liquor for human consumption\n\n2. Sales tax on petrol and diesel\n\n3. Entertainment tax levied and collected by a municipality\n\nWhich of the above can still be levied in a State although GST is in force?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "GST took in most State taxes on goods and services, such as VAT, entry tax and luxury tax. But **liquor, five petroleum products and the entertainment tax of local bodies** were left out.\n\n- **Tax 1: can be levied.** Liquor for human consumption is outside the definition of GST. The States go on charging excise duty and VAT on it.\n- **Tax 2: can be levied.** These fuels pay no GST until the GST Council recommends a date. Till then the States tax their sale.\n- **Tax 3: can be levied.** The State's own entertainment tax went into GST, but the Constitution lets local bodies such as municipalities and panchayats levy one.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following taxes:",
+   "ask": "Which of the above can still be levied in a State although GST is in force?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Excise duty on liquor for human consumption",
+     "truth": true,
+     "why": "Liquor for human consumption is outside the definition of GST. The States go on charging excise duty and VAT on it."
+    },
+    {
+     "label": "2",
+     "text": "Sales tax on petrol and diesel",
+     "truth": true,
+     "why": "These fuels pay no GST until the GST Council recommends a date. Till then the States tax their sale."
+    },
+    {
+     "label": "3",
+     "text": "Entertainment tax levied and collected by a municipality",
+     "truth": true,
+     "why": "The State's own entertainment tax went into GST, but the Constitution lets local bodies such as municipalities and panchayats levy one."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "On alcoholic liquor for human consumption the States continue to levy State excise duty and sales tax/VAT; sales tax/VAT on petroleum products also continues; entertainment tax was subsumed except the tax levied by local bodies.",
+    "basis": "Department of Revenue, Concept Note on GST: https://dor.gov.in/concept-note-gst"
+   },
+   {
+    "claim": "State List: entry 54 covers sales tax on five petroleum products and liquor for human consumption; entry 62 covers taxes on entertainments levied and collected by a Panchayat, a Municipality, a Regional Council or a District Council.",
+    "basis": "The Constitution (One Hundred and First Amendment) Act, 2016, Gazette of India, 8 September 2016: https://gstcouncil.gov.in/sites/default/files/2024-02/consti-amend-act.pdf"
+   },
+   {
+    "claim": "State VAT, luxury tax and entry tax (all forms) were subsumed in GST.",
+    "basis": "CBIC, Goods and Services Tax (GST): Concept & Status, 1 January 2018: https://cbic-gst.gov.in/pdf/01012018-GST-Concept-and-Status.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n22-14",
+  "point": "22.13",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following services:\n\n1. Teaching of Class XI students by a recognised school\n\n2. Classes of a private coaching centre for an engineering entrance test\n\n3. Letting out a house to a salaried family that is not registered under GST, as its home\n\n4. Interest charged by a bank on a home loan\n\nHow many of the above services are exempt from GST?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "A few services that most families need carry no GST. The exemption hangs on **who gives** the service and **how it is used**, so read each item closely.\n\n- **Service 1: exempt.** Services of a school to its students are exempt, up to the higher secondary level.\n- **Service 2: taxable.** A coaching centre is not an \"educational institution\" in the GST law. Its course does not lead to a qualification recognised by law.\n- **Service 3: exempt.** Rent of a house used as a home is exempt. As a rule, the exemption is lost when the tenant is **registered under GST**.\n- **Service 4: exempt.** Loans and deposits are exempt so far as the charge is interest. Interest on credit card services is not covered.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following services:",
+   "ask": "How many of the above services are exempt from GST?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Teaching of Class XI students by a recognised school",
+     "truth": true,
+     "why": "Services of a school to its students are exempt, up to the higher secondary level."
+    },
+    {
+     "label": "2",
+     "text": "Classes of a private coaching centre for an engineering entrance test",
+     "truth": false,
+     "why": "A coaching centre is not an \"educational institution\" in the GST law. Its course does not lead to a qualification recognised by law."
+    },
+    {
+     "label": "3",
+     "text": "Letting out a house to a salaried family that is not registered under GST, as its home",
+     "truth": true,
+     "why": "Rent of a house used as a home is exempt. As a rule, the exemption is lost when the tenant is **registered under GST**."
+    },
+    {
+     "label": "4",
+     "text": "Interest charged by a bank on a home loan",
+     "truth": true,
+     "why": "Loans and deposits are exempt so far as the charge is interest. Interest on credit card services is not covered."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Entry 66: services by an educational institution to its students are exempt; the term covers education up to higher secondary school and a curriculum for a qualification recognised by law. Entry 12: renting of a residential dwelling for use as residence is exempt, except when rented to a registered person. Entry 27: loans and deposits are exempt so far as the consideration is interest, other than interest on credit card services.",
+    "basis": "Notification No. 12/2017-Central Tax (Rate), 28 June 2017, ICAI copy updated to September 2025: https://d23z1tp9il9etb.cloudfront.net/download/gstlaw/NOTIFICATION%20NO.%2012_2017-CENTRAL%20TAX%20(RATE)1758720188.pdf"
+   },
+   {
+    "claim": "Coaching for students is taxable because a coaching centre is not an educational institution under the notification.",
+    "basis": "Taxscan, Academic Coaching for Students Taxable at 18% GST: AAR Clarifies Scope of Educational Institution under Notification, 2026: https://www.taxscan.in/top-stories/academic-coaching-for-students-taxable-at-18gst-aarclarifies-scope-of-educational-institution-under-notification-read-order-1446273"
+   },
+   {
+    "claim": "The changes of 1 November 2026 to the exempt list do not touch these entries.",
+    "basis": "TaxGuru, GST changes from 1st November 2026: An item-wise guide with Notifications: https://taxguru.in/?p=1097734"
+   }
+  ]
+ },
+ {
+  "id": "n22-15",
+  "point": "22.14",
+  "asOf": "2026-12-21",
+  "stem": "With reference to goods on which the rate of GST is zero, consider the following statements:\n\n1. Packed roti and paratha sold in a shop are taxed at a nil rate.\n\n2. A shop that sells only nil-rated goods inside India can claim a refund of the GST it paid on its purchases.\n\n3. An exporter can get back the GST paid on the inputs of the goods that are sent abroad.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "\"Nil-rated\" and \"zero-rated\" sound alike but differ. Nil-rated goods are free of tax only at the last stage. Zero-rated supplies are free of tax through the **whole chain**.\n\n- **Statement 1: correct.** All Indian breads were moved to nil from 22 September 2025, whatever name they are sold under.\n- **Statement 2: not correct.** When the sale is exempt or nil-rated, there is no credit for the tax on inputs. That tax becomes part of the shop's cost.\n- **Statement 3: correct.** Exports are **zero-rated**: the final supply is free of tax and the input tax is also given back.\n\n**What changed after the book:** paratha and parotta paid a higher rate than roti before. The 56th meeting of the GST Council in September 2025 put all of them at nil.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to goods on which the rate of GST is zero, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Packed roti and paratha sold in a shop are taxed at a nil rate.",
+     "truth": true,
+     "why": "All Indian breads were moved to nil from 22 September 2025, whatever name they are sold under."
+    },
+    {
+     "label": "2",
+     "text": "A shop that sells only nil-rated goods inside India can claim a refund of the GST it paid on its purchases.",
+     "truth": false,
+     "why": "When the sale is exempt or nil-rated, there is no credit for the tax on inputs. That tax becomes part of the shop's cost."
+    },
+    {
+     "label": "3",
+     "text": "An exporter can get back the GST paid on the inputs of the goods that are sent abroad.",
+     "truth": true,
+     "why": "Exports are **zero-rated**: the final supply is free of tax and the input tax is also given back."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "GST on all Indian breads (chapati or roti, paratha, parotta and others) goes to nil, from 22 September 2025.",
+    "basis": "PIB, Recommendations of the 56th Meeting of the GST Council, 3 September 2025: https://gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau_0.pdf"
+   },
+   {
+    "claim": "When the output is exempt or nil-rated, credit on inputs is not allowed and the tax becomes a cost for the supplier; for zero-rated supplies such as exports the input tax is refunded.",
+    "basis": "GST Council, GST flyer: Zero Rating of Supplies: https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Zero%20ratings%20of%20suplies.pdf"
+   },
+   {
+    "claim": "Section 54(3): refund of unused input tax credit is allowed for zero-rated supplies and for an inverted rate structure, but not for nil-rated or fully exempt output.",
+    "basis": "Central Goods and Services Tax Act, 2017, copy of CBIC updated to 30 September 2020: https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n22-16",
+  "point": "22.15",
+  "asOf": "2026-12-21",
+  "stem": "With reference to a small trader who has chosen the composition scheme under GST, consider the following statements:\n\n1. The trader may not collect GST from customers on the bill.\n\n2. The trader is barred from selling goods through an online marketplace.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The composition scheme is a bargain. The small dealer gets **a low flat rate and little paperwork**, and gives up charging tax to customers, taking input tax credit and selling to other States.\n\n- **Statement 1: correct.** The tax is a small share of turnover and comes out of the trader's own pocket. The trader gives a **bill of supply**, not a tax invoice.\n- **Statement 2: not correct.** This bar was lifted for goods from 1 October 2023. The sale must still stay inside the trader's own State.\n\nTraders and manufacturers can join up to a yearly turnover of ₹1.5 crore. In some special category States the limit is ₹75 lakh.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a small trader who has chosen the composition scheme under GST, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The trader may not collect GST from customers on the bill.",
+     "truth": true,
+     "why": "The tax is a small share of turnover and comes out of the trader's own pocket. The trader gives a **bill of supply**, not a tax invoice."
+    },
+    {
+     "label": "2",
+     "text": "The trader is barred from selling goods through an online marketplace.",
+     "truth": false,
+     "why": "This bar was lifted for goods from 1 October 2023. The sale must still stay inside the trader's own State."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The words \"goods or\" were omitted from section 10(2)(d) and section 10(2A)(c), so the bar on supplies through an e-commerce operator now covers services.",
+    "basis": "Finance Act, 2023, section 137, GST Council: https://www.gstcouncil.gov.in/sites/default/files/2024-04/finance_act_of_2023.pdf"
+   },
+   {
+    "claim": "Section 10(4): a person under the composition levy shall not collect any tax from the recipient and is not entitled to input tax credit; section 10(2) bars inter-State outward supplies.",
+    "basis": "Central Goods and Services Tax Act, 2017, copy of CBIC updated to 30 September 2020: https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf"
+   },
+   {
+    "claim": "For 2026-27 the limit is ₹1.5 crore (₹75 lakh in specified States); a bill of supply is issued; since 1 October 2023 a composition dealer may supply goods through an e-commerce operator if the supplies stay intra-State.",
+    "basis": "CAclubindia, GST Composition Scheme 2026-27: Rates, Rules & Eligibility, 11 July 2026: https://www.caclubindia.com/articles/composition-scheme-under-gst-legal-framework-eligibility-rates-and-compliance-for-fy-202627-55901.asp"
+   }
+  ]
+ },
+ {
+  "id": "n22-17",
+  "point": "22.16",
+  "asOf": "2026-12-21",
+  "stem": "In which one of the following cases is GST paid under the \"reverse charge mechanism\"?",
+  "options": {
+   "a": "A large company pays its advocate the fee alone and deposits the GST on it with the government",
+   "b": "An online marketplace holds back a small part of the money due to its sellers and deposits it as tax",
+   "c": "A small restaurant pays a fixed share of its turnover as tax and takes no input tax credit",
+   "d": "An exporter pays GST on the goods that it sends abroad and then claims the money back"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Normally the seller collects GST from the buyer and pays it to the government. Under **reverse charge** the duty to pay moves to the one who **receives** the goods or service. The law names the cases in which this happens. One of them is the fee that a business pays to an advocate.\n\nThe marketplace collects tax at source out of the sellers' money. The restaurant is under the composition scheme. The exporter uses the refund for zero-rated supplies.\n\n**What changed after the book:** from 1 November 2026 a registered buyer also pays GST under reverse charge on used cooking oil, plastic waste, tyre scrap and e-waste bought from unregistered sellers.",
+  "facts": [
+   {
+    "claim": "Section 2(98): reverse charge means the liability to pay tax by the recipient of supply instead of the supplier; section 52: an e-commerce operator collects tax at source on supplies made through it; section 10: composition levy.",
+    "basis": "Central Goods and Services Tax Act, 2017, copy of CBIC updated to 30 September 2020: https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf"
+   },
+   {
+    "claim": "Serial number 2: legal services of an individual advocate or a firm of advocates to a business entity are taxed in the hands of the business entity.",
+    "basis": "Notification No. 13/2017-Central Tax (Rate), 28 June 2017, ICAI copy updated to January 2025: https://d23z1tp9il9etb.cloudfront.net/download/gstlaw/NOTIFICATION%20NO.%2013_2017-CENTRAL%20TAX%20(RATE)1737461987.pdf"
+   },
+   {
+    "claim": "From 1 November 2026 reverse charge applies to used cooking oil, plastic waste, tyre scrap and e-waste supplied by unregistered persons to registered persons.",
+    "basis": "TaxGuru, GST changes from 1st November 2026: An item-wise guide with Notifications: https://taxguru.in/?p=1097734"
+   },
+   {
+    "claim": "An exporter may pay integrated tax on exports and claim a refund of it.",
+    "basis": "GST Council, GST flyer: Zero Rating of Supplies: https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Zero%20ratings%20of%20suplies.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n22-18",
+  "point": "22.17",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the e-way bill under GST, consider the following statements:\n\n1. It is not needed for goods that stay inside one State.\n\n2. It may be needed even when goods are moved for a reason other than a sale.\n\n3. The time for which it is valid depends on the distance to be covered.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The e-way bill is an electronic document about **goods on the move**. It is made on a common portal before the journey starts, as a rule when the value of the goods is more than ₹50,000.\n\n- **Statement 1: not correct.** It is needed for movement inside a State too, though a State may fix a different value limit for such trips.\n- **Statement 2: correct.** The rule speaks of movement for a supply **or for reasons other than supply**. A delivery challan is then used in place of an invoice.\n- **Statement 3: correct.** As a rule, one day is allowed for every 200 km or part of it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the e-way bill under GST, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is not needed for goods that stay inside one State.",
+     "truth": false,
+     "why": "It is needed for movement inside a State too, though a State may fix a different value limit for such trips."
+    },
+    {
+     "label": "2",
+     "text": "It may be needed even when goods are moved for a reason other than a sale.",
+     "truth": true,
+     "why": "The rule speaks of movement for a supply **or for reasons other than supply**. A delivery challan is then used in place of an invoice."
+    },
+    {
+     "label": "3",
+     "text": "The time for which it is valid depends on the distance to be covered.",
+     "truth": true,
+     "why": "As a rule, one day is allowed for every 200 km or part of it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Rule 138(1): a registered person who causes movement of goods of value above ₹50,000, in relation to a supply or for reasons other than supply, furnishes the information on the common portal before the movement starts.",
+    "basis": "Central Goods and Services Tax Rules, 2017, Part A, copy of CBIC updated to 1 June 2021: https://cbic-gst.gov.in/pdf/01062021-CGST-Rules-2017-Part-A-Rules.pdf"
+   },
+   {
+    "claim": "An e-way bill is also required for movement within the State, and where goods are moved for reasons other than supply; a delivery challan is the basis in such cases. For every 200 km or part of it, one day of validity is given to a regular vehicle.",
+    "basis": "E-Way Bill System, FAQs: https://docs.ewaybillgst.gov.in/html/faq_new.html"
+   },
+   {
+    "claim": "The limit is ₹50,000 for inter-State movement; States may set different limits for movement inside the State.",
+    "basis": "Taxmann, E-way Bill Limit, 8 December 2026: https://www.taxmann.com/post/blog/e-way-bill-limit"
+   }
+  ]
+ },
+ {
+  "id": "n22-19",
+  "point": "22.18",
+  "asOf": "2026-12-21",
+  "stem": "When GST was being planned, States with many factories feared a loss of revenue and asked for compensation. What was the main reason for this fear?",
+  "options": {
+   "a": "All the GST collected on factory goods was to be kept by the Central Government",
+   "b": "Goods made in one State and sold in another State were to be free of GST",
+   "c": "GST was to be charged only on services, so the States would get no tax on goods",
+   "d": "GST on goods was to go to the State of the buyer and not to the State of the factory"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "GST is a **destination-based** tax: the revenue goes to the State where the goods are finally used. Before GST, a State that sent goods to other States kept the central sales tax on them. With GST this income was to end, so States that make a lot were afraid to lose and States that consume a lot stood to gain.\n\nThe other options describe a tax that GST is not. The Centre and the States both levy it, on goods as well as services, and supplies between States pay integrated GST. To win over the worried States, the Constitution amendment promised them compensation for five years.",
+  "facts": [
+   {
+    "claim": "Before GST, States exporting goods to other States collected a tax; GST is destination-based, so manufacturing States would lose out while consuming States would benefit; a compensation formula was created to convince the manufacturing States.",
+    "basis": "PRS Legislative Research, Making up for shortfalls in GST collection: https://prsindia.org/articles-by-prs-team/making-up-for-shortfalls-in-gst-collection"
+   },
+   {
+    "claim": "Central sales tax was collected and retained entirely by the originating States.",
+    "basis": "CBIC, Goods and Services Tax (GST): Concept & Status, 1 January 2018: https://cbic-gst.gov.in/pdf/01012018-GST-Concept-and-Status.pdf"
+   },
+   {
+    "claim": "Section 18: Parliament shall provide for compensation to the States for five years.",
+    "basis": "The Constitution (One Hundred and First Amendment) Act, 2016, Gazette of India, 8 September 2016: https://gstcouncil.gov.in/sites/default/files/2024-02/consti-amend-act.pdf"
+   },
+   {
+    "claim": "GST accrues to the State where the goods or services are finally consumed.",
+    "basis": "PIB, Nine Years of GST: Simplifying Taxation, Strengthening India, 30 June 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026630905501.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n22-20",
+  "point": "22.19",
+  "asOf": "2026-12-21",
+  "stem": "In 2020-21 and 2021-22 the GST compensation cess fell short, and the States were given \"back-to-back loans\". With reference to these loans and the cess, consider the following statements:\n\n1. The States had to repay the loans from their own tax revenue.\n\n2. The Centre borrowed the money and passed it on to the States.\n\n3. The cess was still collected after the period of compensation to States had ended.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1 and 2 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "\"Back-to-back\" means that the Centre borrows and lends the same money onwards. What paid it back was the **cess**, not the States' own money.\n\n- **Statement 1: not correct.** The money was recovered from the **GST Compensation Fund**, into which the cess flows.\n- **Statement 2: correct.** The Central Government raised it by selling its own securities, and then released it to the States as loans.\n- **Statement 3: correct.** Compensation was due only up to June 2022. The cess went on after that to repay the loans.\n\n**What changed after the book:** the rate of the cess was made nil on all goods from 1 February 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In 2020-21 and 2021-22 the GST compensation cess fell short, and the States were given \"back-to-back loans\". With reference to these loans and the cess, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The States had to repay the loans from their own tax revenue.",
+     "truth": false,
+     "why": "The money was recovered from the **GST Compensation Fund**, into which the cess flows."
+    },
+    {
+     "label": "2",
+     "text": "The Centre borrowed the money and passed it on to the States.",
+     "truth": true,
+     "why": "The Central Government raised it by selling its own securities, and then released it to the States as loans."
+    },
+    {
+     "label": "3",
+     "text": "The cess was still collected after the period of compensation to States had ended.",
+     "truth": true,
+     "why": "Compensation was due only up to June 2022. The cess went on after that to repay the loans."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Back-to-back loans of ₹1.10 lakh crore (2020-21) and ₹1.59 lakh crore (2021-22) were released to States in lieu of GST compensation, funded from borrowings of the Government of India through securities.",
+    "basis": "PIB release on GST compensation to States, 28 October 2021: https://gstcouncil.gov.in/sites/default/files/2024-02/pressrelease28102021.pdf"
+   },
+   {
+    "claim": "The back-to-back loans are being recovered from the GST Compensation Fund.",
+    "basis": "Union Budget 2026-27, Receipt Budget, Annex 10K, Back to Back Loan released to States/UTs in lieu of shortfall in GST Compensation: https://indiabudget.gov.in/doc/rec/annex10k.pdf"
+   },
+   {
+    "claim": "The cess is credited to a separate Compensation Fund.",
+    "basis": "PRS Legislative Research, Cost of GST compensation: https://prsindia.org/theprsblog/cost-of-gst-compensation"
+   },
+   {
+    "claim": "GST compensation was provided to States for five years, up to June 2022.",
+    "basis": "TaxGuru, GST Compensation Stopped After 2022 as Per Constitutional Limit (text of a Lok Sabha reply), December 2025: https://taxguru.in/?p=1005789"
+   },
+   {
+    "claim": "The cess was collected with the authority of the GST Council to repay the back-to-back loans.",
+    "basis": "Juris Hour, FM Nirmala Sitharaman Rebuts Claim That GST Compensation Cess Was Used for Centre's Debt Repayment: https://www.jurishour.in/?p=1436911"
+   },
+   {
+    "claim": "The cess rate became nil for all goods in the Schedule from 1 February 2026.",
+    "basis": "TaxO, Compensation Cess on all goods specified in the Schedule had been withdrawn with effect from 1 February 2026 (Notification 03/2025-Compensation Cess (Rate)), 1 January 2026: https://taxo.online/latest-news/01-01-2026-compensation-cess-on-all-goods-specified-in-the-schedule-had-been-withdrawn-with-effect-from-1-february-2026/"
+   }
+  ]
+ },
+ {
+  "id": "n22-21",
+  "point": "22.20",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | Body | Work under GST |\n| --- | --- | --- |\n| 1. | Goods and Services Tax Network (GSTN) | Runs the common computer system for registration, returns and payments |\n| 2. | GST Appellate Tribunal (GSTAT) | Hears appeals against the orders of an Appellate Authority |\n| 3. | Directorate General of GST Intelligence (DGGI) | Recommends the rates of GST to the Centre and the States |\n| 4. | Authority for Advance Ruling | Tells an applicant how GST applies to a planned or present supply |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 2 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Place each body at its stage: **deciding** the rates (Council), **running** the system (GSTN), **clearing doubts** (Advance Ruling), **catching** evasion (DGGI) and **settling** appeals (Tribunal).\n\n- **Pair 1: correct.** It is a company owned half by the Centre and half by the States. It gives them and the taxpayers a shared portal.\n- **Pair 2: correct.** It is the next step above the Appellate or Revisional Authority.\n- **Pair 3: not correct.** It collects and shares intelligence on **evasion** of GST. Recommending rates is the work of the GST Council.\n- **Pair 4: correct.** The taxpayer can ask before making the supply, and gets a binding answer on the tax.\n\n**What changed after the book:** the Tribunal was launched in September 2025, and its Principal Bench held its first hearing in December 2025.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Goods and Services Tax Network (GSTN) – Runs the common computer system for registration, returns and payments",
+     "truth": true,
+     "why": "It is a company owned half by the Centre and half by the States. It gives them and the taxpayers a shared portal."
+    },
+    {
+     "label": "2",
+     "text": "GST Appellate Tribunal (GSTAT) – Hears appeals against the orders of an Appellate Authority",
+     "truth": true,
+     "why": "It is the next step above the Appellate or Revisional Authority."
+    },
+    {
+     "label": "3",
+     "text": "Directorate General of GST Intelligence (DGGI) – Recommends the rates of GST to the Centre and the States",
+     "truth": false,
+     "why": "It collects and shares intelligence on **evasion** of GST. Recommending rates is the work of the GST Council."
+    },
+    {
+     "label": "4",
+     "text": "Authority for Advance Ruling – Tells an applicant how GST applies to a planned or present supply",
+     "truth": true,
+     "why": "The taxpayer can ask before making the supply, and gets a binding answer on the tax."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Body",
+    "Work under GST"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "GSTN is owned 50 per cent by the Centre and 50 per cent by State governments and provides common digital infrastructure.",
+    "basis": "PIB, Nine Years of GST: Simplifying Taxation, Strengthening India, 30 June 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026630905501.pdf"
+   },
+   {
+    "claim": "Registration, filing of returns and tax payment are services on the common GST portal of GSTN.",
+    "basis": "MyGov Blog, Goods and Services Tax Network (GSTN): https://blog.mygov.in/?p=23100"
+   },
+   {
+    "claim": "GSTAT hears appeals against orders of the Appellate or Revisional authorities; launched on 24 September 2025, first hearing by the Principal Bench on 18 December 2025.",
+    "basis": "Business Today, Introduced in 2017, GST Appellate Tribunal commences work, 17 February 2026: https://www.businesstoday.in/latest/economy/story/introduced-in-2017-gst-appellate-tribunal-commences-work-516482-2026-02-17"
+   },
+   {
+    "claim": "DGGI works for collection, collation and dissemination of intelligence on GST evasion.",
+    "basis": "TaxGuru, FAQs on working of Directorate General of GST Intelligence (DGGI) in India: https://taxguru.in/?p=900501"
+   },
+   {
+    "claim": "The Advance Ruling Authority enables the taxpayer to seek binding clarity on taxation matters from the department.",
+    "basis": "CBIC, Goods and Services Tax (GST): Concept & Status, 1 January 2018: https://cbic-gst.gov.in/pdf/01012018-GST-Concept-and-Status.pdf"
+   },
+   {
+    "claim": "Section 95: an advance ruling is about a supply being undertaken or proposed to be undertaken by the applicant.",
+    "basis": "Central Goods and Services Tax Act, 2017, copy of CBIC updated to 30 September 2020: https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf"
+   },
+   {
+    "claim": "Article 279A: the GST Council makes recommendations on rates.",
+    "basis": "The Constitution (One Hundred and First Amendment) Act, 2016, Gazette of India, 8 September 2016: https://gstcouncil.gov.in/sites/default/files/2024-02/consti-amend-act.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n22-22",
+  "point": "22.21",
+  "asOf": "2026-12-21",
+  "stem": "With reference to PAN (Permanent Account Number), GSTIN (GST Identification Number) and Aadhaar, consider the following statements:\n\n1. The PAN of a trader can be read inside the trader's GSTIN.\n\n2. A company that sells taxable goods from its shops in three States can use one GSTIN for all of them.\n\n3. A partnership firm that has a PAN can also get an Aadhaar number for the firm.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Ask who or what each number stands for: Aadhaar for a **person**, PAN for a **taxpayer** of any kind, GSTIN for a taxpayer's registration **in one State**.\n\n- **Statement 1: correct.** A GSTIN has 15 characters: two for the State, ten for the PAN, two for the entity and one check character.\n- **Statement 2: not correct.** Registration is **State-wise**. The company needs a separate registration, and so a separate GSTIN, in each of the three States.\n- **Statement 3: not correct.** Aadhaar is given only to individuals. A firm or a company can have a PAN but not an Aadhaar number.\n\nSo only the first statement is correct.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to PAN (Permanent Account Number), GSTIN (GST Identification Number) and Aadhaar, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The PAN of a trader can be read inside the trader's GSTIN.",
+     "truth": true,
+     "why": "A GSTIN has 15 characters: two for the State, ten for the PAN, two for the entity and one check character."
+    },
+    {
+     "label": "2",
+     "text": "A company that sells taxable goods from its shops in three States can use one GSTIN for all of them.",
+     "truth": false,
+     "why": "Registration is **State-wise**. The company needs a separate registration, and so a separate GSTIN, in each of the three States."
+    },
+    {
+     "label": "3",
+     "text": "A partnership firm that has a PAN can also get an Aadhaar number for the firm.",
+     "truth": false,
+     "why": "Aadhaar is given only to individuals. A firm or a company can have a PAN but not an Aadhaar number."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Rule 10: the registration number has two characters for the State code, ten for the PAN or the tax deduction account number, two for the entity code and one checksum character.",
+    "basis": "Central Goods and Services Tax Rules, 2017, Part A, copy of CBIC updated to 1 June 2021: https://cbic-gst.gov.in/pdf/01062021-CGST-Rules-2017-Part-A-Rules.pdf"
+   },
+   {
+    "claim": "Section 25(1): a person liable to be registered applies for registration in every State or Union territory in which he is so liable.",
+    "basis": "Central Goods and Services Tax Act, 2017, copy of CBIC updated to 30 September 2020: https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf"
+   },
+   {
+    "claim": "The Aadhaar number is a 12-digit random number assigned to an individual.",
+    "basis": "UIDAI, Your Aadhaar: https://uidai.gov.in/your-aadhaar"
+   },
+   {
+    "claim": "Firms and companies can get a PAN.",
+    "basis": "Taxmann, PAN Card: What is PAN, Documents, Eligibility, and How to Apply for PAN Card: https://www.taxmann.com/post/blog/pan-card"
+   }
+  ]
+ },
+ {
+  "id": "n22-23",
+  "point": "22.22",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the benefits expected from GST, consider the following statements:\n\n1. A business that wants input tax credit has a reason to insist on a proper tax invoice from its supplier.\n\n2. Trucks no longer have to stop at State borders to pay an entry tax on the goods that they carry.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two gains of GST come from its design: the **credit chain** makes hiding a sale harder, and **one tax in place of many** makes moving goods between States easier.\n\n- **Statement 1: correct.** Without a tax invoice there is no credit. This gives the tax a **built-in check**: buyers push sellers to record their sales.\n- **Statement 2: correct.** Entry tax became part of GST. When GST began, 22 States closed their check posts.\n\nThe check is not perfect. The same chain can be misused by claiming credit on bills for goods that were never received.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the benefits expected from GST, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A business that wants input tax credit has a reason to insist on a proper tax invoice from its supplier.",
+     "truth": true,
+     "why": "Without a tax invoice there is no credit. This gives the tax a **built-in check**: buyers push sellers to record their sales."
+    },
+    {
+     "label": "2",
+     "text": "Trucks no longer have to stop at State borders to pay an entry tax on the goods that they carry.",
+     "truth": true,
+     "why": "Entry tax became part of GST. When GST began, 22 States closed their check posts."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Set-off is given only if tax was duly paid on the inputs, so there is a built-in check on tax compliance.",
+    "basis": "First Discussion Paper on Goods and Services Tax in India, Empowered Committee of State Finance Ministers, 10 November 2009: https://gstcouncil.gov.in/sites/default/files/2024-02/first_discussion_paper_on_gst.pdf"
+   },
+   {
+    "claim": "Section 16(2): no credit unless the person holds a tax invoice or debit note issued by the supplier.",
+    "basis": "Central Goods and Services Tax Act, 2017, copy of CBIC updated to 30 September 2020: https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf"
+   },
+   {
+    "claim": "Entry tax (all forms) was subsumed in GST.",
+    "basis": "CBIC, Goods and Services Tax (GST): Concept & Status, 1 January 2018: https://cbic-gst.gov.in/pdf/01012018-GST-Concept-and-Status.pdf"
+   },
+   {
+    "claim": "With the roll-out of GST, 22 States abolished their check posts.",
+    "basis": "CBIC press note, With the roll out of GST check posts get abolished across India: https://cbic-gst.gov.in/pdf/press-release/abolishment-of-checkposts.pdf"
+   },
+   {
+    "claim": "Fraudulent availment of input tax credit without receipt of goods or services is an offence under section 132.",
+    "basis": "PIB, Recommendations of the 57th Meeting of the GST Council, 8 October 2026: https://gstcouncil.gov.in/sites/default/files/2026-10/press_release_0.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n22-24",
+  "point": "22.23",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the decriminalisation of offences under the GST law, consider the following statements:\n\n1. The Finance Act, 2023 took the obstruction of a GST officer out of the list of offences for which a person can be prosecuted under the GST law.\n\n2. In October 2026 the GST Council recommended that the power of arrest under GST be withdrawn.\n\n3. At the same meeting the Council recommended that prosecution under the GST law be ended and replaced by money penalties.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1 and 2 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Decriminalisation here goes in steps: some offences leave the criminal list, while **big fraud stays in it**.\n\n- **Statement 1: correct.** It also took out tampering with evidence and failure to supply information. The list is in section 132 of the Central GST Act.\n- **Statement 2: correct.** The 57th meeting recommended that section 69 of the Act, which gives this power, be omitted.\n- **Statement 3: not correct.** Prosecution was to stay for bigger cases. The Council asked for the limit to go up from ₹1 crore to ₹5 crore.\n\n**What changed after the book:** these two recommendations, on arrest and on the limit for prosecution, need a change in the law. Bills to amend the GST Acts were introduced in the Lok Sabha on 21 December 2026. On that day they were not yet law.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the decriminalisation of offences under the GST law, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Finance Act, 2023 took the obstruction of a GST officer out of the list of offences for which a person can be prosecuted under the GST law.",
+     "truth": true,
+     "why": "It also took out tampering with evidence and failure to supply information. The list is in section 132 of the Central GST Act."
+    },
+    {
+     "label": "2",
+     "text": "In October 2026 the GST Council recommended that the power of arrest under GST be withdrawn.",
+     "truth": true,
+     "why": "The 57th meeting recommended that section 69 of the Act, which gives this power, be omitted."
+    },
+    {
+     "label": "3",
+     "text": "At the same meeting the Council recommended that prosecution under the GST law be ended and replaced by money penalties.",
+     "truth": false,
+     "why": "Prosecution was to stay for bigger cases. The Council asked for the limit to go up from ₹1 crore to ₹5 crore."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 156 omits clauses (g), (j) and (k) of section 132(1) of the Central GST Act: obstructing an officer, tampering with evidence, failing to supply information.",
+    "basis": "Finance Act, 2023: https://www.gstcouncil.gov.in/sites/default/files/2024-04/finance_act_of_2023.pdf"
+   },
+   {
+    "claim": "The Council recommended complete withdrawal of arrest powers by omitting section 69, and raising the monetary threshold for prosecution from ₹1 crore to ₹5 crore.",
+    "basis": "PIB, Recommendations of the 57th Meeting of the GST Council, 8 October 2026: https://gstcouncil.gov.in/sites/default/files/2026-10/press_release_0.pdf"
+   },
+   {
+    "claim": "Three GST amendment Bills were introduced in the Lok Sabha on 21 December 2026.",
+    "basis": "DNP India, GST amendment Bills in Lok Sabha: why no more officer arrests, and what it means for you, 21 December 2026: https://www.dnpindia.in/business/gst-amendment-bills-lok-sabha-2026-arrest-powers-penalties-inspections/625252/"
+   }
+  ]
+ },
+ {
+  "id": "n22-25",
+  "point": "22.24",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nTo bring petrol and diesel under GST, the Constitution must be amended once more.\n\n**Statement II:**  \nThe Constitution asks the GST Council to recommend the date from which GST will be levied on petrol and diesel.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Two kinds of goods are outside GST for different reasons. **Liquor** for human consumption is left out by the definition of GST in the Constitution. The **five petroleum products** are only waiting for a date.\n\n- **Statement I: not correct.** The Constitution already allows GST on them. What is missing is a recommendation of the GST Council that fixes the date.\n- **Statement II: correct.** Article 279A(5) says this for five products: crude oil, diesel, petrol, natural gas and aviation turbine fuel.\n\nSo the hurdle is agreement, not the Constitution. Fuel brings large revenue to the Centre through excise duty and to the States through VAT. In July 2026 the Government told the Rajya Sabha that the GST Council had discussed this in September 2021 and felt that it was not the right time.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "To bring petrol and diesel under GST, the Constitution must be amended once more.",
+     "truth": false,
+     "why": "The Constitution already allows GST on them. What is missing is a recommendation of the GST Council that fixes the date."
+    },
+    {
+     "label": "2",
+     "text": "The Constitution asks the GST Council to recommend the date from which GST will be levied on petrol and diesel.",
+     "truth": true,
+     "why": "Article 279A(5) says this for five products: crude oil, diesel, petrol, natural gas and aviation turbine fuel."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 279A(5): the Council shall recommend the date on which GST be levied on petroleum crude, high speed diesel, motor spirit (petrol), natural gas and aviation turbine fuel. Article 366(12A): GST is a tax on supply of goods or services except alcoholic liquor for human consumption.",
+    "basis": "The Constitution (One Hundred and First Amendment) Act, 2016, Gazette of India, 8 September 2016: https://gstcouncil.gov.in/sites/default/files/2024-02/consti-amend-act.pdf"
+   },
+   {
+    "claim": "Reply in the Rajya Sabha, July 2026: the GST Council discussed petrol and diesel at its 45th meeting on 17 September 2021 and felt that it was not the right time.",
+    "basis": "A2Z Taxcorp, Not right time to bring auto fuels under GST, 23 July 2026: https://a2ztaxcorp.net/not-right-time-to-bring-auto-fuels-under-gst-govt/"
+   },
+   {
+    "claim": "Fuel is a vital revenue stream for the Centre (excise) and the States (VAT).",
+    "basis": "VATupdate, India Keeps Petrol and Diesel Outside GST as Fuel Levies Hit ₹3.27 Lakh Crore, 24 July 2026: https://www.vatupdate.com/2026/07/24/india-keeps-petrol-and-diesel-outside-gst-as-fuel-levies-hit-%e2%82%b93-27-lakh-crore/"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1581 @@
+[
+ {
+  "id": "n27-1",
+  "point": "27.2",
+  "stem": "In a year, a government has a revenue deficit of ₹40,000 crore and capital expenditure of ₹70,000 crore. It gets back ₹5,000 crore of old loans and ₹15,000 crore from disinvestment. It pays ₹60,000 crore as interest, which is already included in its revenue expenditure. What is its primary deficit?",
+  "options": {
+   "a": "₹90,000 crore",
+   "b": "₹50,000 crore",
+   "c": "₹45,000 crore",
+   "d": "₹30,000 crore"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Go in two steps: first the fiscal deficit, then take away the interest payments.\n\n- **Fiscal deficit** = revenue deficit + capital expenditure − capital receipts that create no debt = 40,000 + 70,000 − (5,000 + 15,000) = ₹90,000 crore.\n- **Primary deficit** = fiscal deficit − interest payments = 90,000 − 60,000 = **₹30,000 crore**.\n\n₹90,000 crore is the fiscal deficit itself. ₹50,000 crore comes out if both the loans recovered and the disinvestment are forgotten, and ₹45,000 crore if only the disinvestment is forgotten. Interest must not be added to the revenue deficit again, because it is already a part of revenue expenditure. The primary deficit shows how much the government borrows for reasons other than paying interest on its old debt.",
+  "facts": [
+   {
+    "claim": "Fiscal deficit = total expenditure − total receipts excluding debt capital receipts; revenue deficit = revenue expenditure − revenue receipts; primary deficit = fiscal deficit − interest payments.",
+    "basis": "Budget at a Glance 2026-27, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf"
+   },
+   {
+    "claim": "Interest payments are revenue expenditure.",
+    "basis": "PRS Legislative Research, Union Budget 2026-27 Analysis, 1 February 2026: https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-2",
+  "point": "27.2",
+  "stem": "Consider the following changes in the accounts of the Union Government in a year, each taking place by itself:\n\n1. It gives larger loans to the States.\n\n2. It has to pay more interest on its debt.\n\n3. It gets more money from the sale of its shares in companies.\n\nWhich of the above would change the revenue deficit?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 2 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Revenue deficit = revenue expenditure − revenue receipts. Items on the capital side, whether money spent or money received, leave it as it is.\n\n- **Change 1: does not change it.** A loan given is **capital expenditure**, because the Centre gets an asset: the right to be paid back.\n- **Change 2: changes it.** Interest payments are **revenue expenditure**. They create no asset and do not reduce the debt.\n- **Change 3: does not change it.** This is a **capital receipt**. It lowers the fiscal deficit, but it is not a part of revenue receipts.\n\nThis is why selling public assets can make the fiscal deficit look better while the revenue deficit stays where it was. All three changes would move the fiscal deficit.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following changes in the accounts of the Union Government in a year, each taking place by itself:",
+   "ask": "Which of the above would change the revenue deficit?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It gives larger loans to the States.",
+     "truth": false,
+     "why": "A loan given is **capital expenditure**, because the Centre gets an asset: the right to be paid back."
+    },
+    {
+     "label": "2",
+     "text": "It has to pay more interest on its debt.",
+     "truth": true,
+     "why": "Interest payments are **revenue expenditure**. They create no asset and do not reduce the debt."
+    },
+    {
+     "label": "3",
+     "text": "It gets more money from the sale of its shares in companies.",
+     "truth": false,
+     "why": "This is a **capital receipt**. It lowers the fiscal deficit, but it is not a part of revenue receipts."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Revenue deficit is the excess of revenue expenditure over revenue receipts; fiscal deficit is total expenditure minus total receipts other than debt capital receipts.",
+    "basis": "Budget at a Glance 2026-27, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf"
+   },
+   {
+    "claim": "Interest payments are revenue expenditure; loans and advances are part of capital expenditure; expenditure that changes assets or liabilities is capital expenditure.",
+    "basis": "PRS Legislative Research, Union Budget 2026-27 Analysis, 1 February 2026: https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
+   },
+   {
+    "claim": "Receipts from the management of equity investments and public assets are capital receipts.",
+    "basis": "Receipt Budget 2026-27, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/rec/allrec.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-3",
+  "point": "27.3",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Union Government can have a revenue deficit in a year in which its effective revenue deficit is zero.\n\n**Statement II:**  \nGrants given for the creation of capital assets are taken away from the revenue deficit to find the effective revenue deficit.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Effective revenue deficit = revenue deficit − grants-in-aid for the creation of capital assets. It shows the part of the revenue deficit that goes into day-to-day spending only.\n\n- **Statement I: correct.** Suppose the revenue deficit is ₹100 crore and grants for creating capital assets are also ₹100 crore. The effective revenue deficit is then zero.\n- **Statement II: correct.** The accounts treat these grants as revenue expenditure, although assets are built with them. The effective revenue deficit leaves them out.\n\nStatement II is the reason for Statement I: the whole gap between the two deficits is made up of these grants. In the Budget for 2026-27 the revenue deficit is about ₹5.9 lakh crore, but the effective revenue deficit is only about ₹1 lakh crore.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Union Government can have a revenue deficit in a year in which its effective revenue deficit is zero.",
+     "truth": true,
+     "why": "Suppose the revenue deficit is ₹100 crore and grants for creating capital assets are also ₹100 crore. The effective revenue deficit is then zero."
+    },
+    {
+     "label": "2",
+     "text": "Grants given for the creation of capital assets are taken away from the revenue deficit to find the effective revenue deficit.",
+     "truth": true,
+     "why": "The accounts treat these grants as revenue expenditure, although assets are built with them. The effective revenue deficit leaves them out."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Effective revenue deficit is the difference between revenue deficit and grants-in-aid for creation of capital assets. BE 2026-27: revenue deficit ₹5,92,344 crore, such grants ₹4,92,702 crore, effective revenue deficit ₹99,642 crore.",
+    "basis": "Budget at a Glance 2026-27, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf"
+   },
+   {
+    "claim": "These grants are capital in nature but are accounted for as revenue expenditure of the Centre.",
+    "basis": "Statements of Fiscal Policy as required under the FRBM Act, 2003, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/frbm1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-4",
+  "point": "27.4",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the 'fully serviced bonds' through which the Union Government raised Extra-Budgetary Resources, consider the following statements:\n\n1. Other public bodies issued the bonds, but the Union Government repays them and pays the interest.\n\n2. The spending from these bonds was included in the fiscal deficit of the year in which the money was spent.\n\n3. What is still to be repaid on these bonds is counted in the debt of the Central Government.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Extra-budgetary resources pay for government schemes with money that other bodies borrow. The deficit of the year looks smaller, but the burden comes back to the Government later.\n\n- **Statement 1: correct.** The borrower on paper is another body. The Union Government pays from its own budget in later years.\n- **Statement 2: not correct.** The spending stayed **outside the Budget** of that year. The Comptroller and Auditor General (CAG) said that such spending was not counted in the deficit figures.\n- **Statement 3: correct.** The Fiscal Responsibility and Budget Management (FRBM) Act counts what a body controlled by the Government owes, if the Government has to repay it.\n\n**What changed after the book:** no new bonds of this kind have been planned since 2022-23, and the repayment of the old ones begins in 2026-27.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the 'fully serviced bonds' through which the Union Government raised Extra-Budgetary Resources, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Other public bodies issued the bonds, but the Union Government repays them and pays the interest.",
+     "truth": true,
+     "why": "The borrower on paper is another body. The Union Government pays from its own budget in later years."
+    },
+    {
+     "label": "2",
+     "text": "The spending from these bonds was included in the fiscal deficit of the year in which the money was spent.",
+     "truth": false,
+     "why": "The spending stayed **outside the Budget** of that year. The Comptroller and Auditor General (CAG) said that such spending was not counted in the deficit figures."
+    },
+    {
+     "label": "3",
+     "text": "What is still to be repaid on these bonds is counted in the debt of the Central Government.",
+     "truth": true,
+     "why": "The Fiscal Responsibility and Budget Management (FRBM) Act counts what a body controlled by the Government owes, if the Government has to repay it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Schemes were financed through Government fully serviced bonds; these are treated as part of Central Government debt under section 2(aa)(iii) of the FRBM Act, which covers liabilities of a body controlled by the Central Government that the Government is to repay or service from the annual financial statement.",
+    "basis": "Expenditure Profile 2026-27, Statement 27: Statement of Extra Budgetary Resources, February 2026: https://www.indiabudget.gov.in/doc/eb/stat27.pdf"
+   },
+   {
+    "claim": "2022-23 to 2025-26 and BE 2026-27: no new bonds; the repayment of extra-budgetary resources begins from 2026-27 (₹6,990 crore).",
+    "basis": "Expenditure Profile 2026-27, Statement 27: Statement of Extra Budgetary Resources, February 2026: https://www.indiabudget.gov.in/doc/eb/stat27.pdf"
+   },
+   {
+    "claim": "Entities borrow and the Government undertakes to service the borrowings; such borrowings do not show in the accounts of the Government, and the expenditure is not factored into the fiscal indicators of the year.",
+    "basis": "CAG of India, Report No. 6 of 2021 on compliance of the FRBM Act for 2017-18: https://cag.gov.in/uploads/download_audit_report/2021/Report%20No%206%20of%202021_FRBM%202017-18_English-061a4c47f473659.46465019.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-5",
+  "point": "27.5",
+  "asOf": "2026-12-21",
+  "stem": "The Union Budget papers divide the liabilities of the Union Government into 'public debt' and 'other liabilities'. Consider the following:\n\n1. Dated securities sold in auctions\n\n2. Treasury Bills\n\n3. Balances in the General Provident Fund of government employees\n\n4. Loans from the World Bank\n\nHow many of the above are part of the 'public debt' of the Union Government?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Public debt = internal debt + external debt. Money of others that the Government keeps and must return, such as provident funds and deposits, is counted apart.\n\n- **Item 1: public debt.** These market loans are the main part of internal debt.\n- **Item 2: public debt.** They are short-term borrowing of the Government, for up to 364 days, and belong to internal debt.\n- **Item 3: not public debt.** The employees will get this money back, so it is a liability. But it stands under **other liabilities**, together with reserve funds and deposits.\n- **Item 4: public debt.** They are external debt, which is a part of public debt.\n\nBoth groups together make the total liabilities of the Government. So \"public debt\" is a smaller figure than \"total liabilities\".",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Union Budget papers divide the liabilities of the Union Government into 'public debt' and 'other liabilities'. Consider the following:",
+   "ask": "How many of the above are part of the 'public debt' of the Union Government?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Dated securities sold in auctions",
+     "truth": true,
+     "why": "These market loans are the main part of internal debt."
+    },
+    {
+     "label": "2",
+     "text": "Treasury Bills",
+     "truth": true,
+     "why": "They are short-term borrowing of the Government, for up to 364 days, and belong to internal debt."
+    },
+    {
+     "label": "3",
+     "text": "Balances in the General Provident Fund of government employees",
+     "truth": false,
+     "why": "The employees will get this money back, so it is a liability. But it stands under **other liabilities**, together with reserve funds and deposits."
+    },
+    {
+     "label": "4",
+     "text": "Loans from the World Bank",
+     "truth": true,
+     "why": "They are external debt, which is a part of public debt."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Statement of Liabilities of the Central Government: A. Public Debt = internal debt (market loans, Treasury Bills of 14, 91, 182 and 364 days, securities against small savings, and others) + external debt; B. Other Liabilities = National Small Savings Fund, State Provident Funds, other accounts, reserve funds and deposits.",
+    "basis": "Receipt Budget 2026-27, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/rec/allrec.pdf"
+   },
+   {
+    "claim": "State Provident Funds (major head 8009 of the Public Account) include the General Provident Fund.",
+    "basis": "Government accounts, list of heads of the Public Account, I. Small Savings, Provident Fund etc. (on the site of the Controller of Accounts, Delhi): https://coa.delhi.gov.in/sites/default/files/PAO/generic_multiple_files/15._public_account_small_savings_provident_funds_etc_0.pdf"
+   },
+   {
+    "claim": "Market loans are raised by the sale of dated Government securities by auction. External assistance from multilateral sources includes loans from the World Bank (IBRD and IDA).",
+    "basis": "Receipt Budget 2026-27, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/rec/allrec.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-6",
+  "point": "27.5",
+  "asOf": "2026-12-21",
+  "stem": "With reference to who has lent money to the government in India, consider the following statements:\n\n1. Most of the liabilities of the Union Government are domestic, not external.\n\n2. Most of the external loans of the Union Government come from bodies like the World Bank and not from single countries.\n\n3. Commercial banks hold more government securities than the Reserve Bank of India (RBI) does.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Union Government borrows mainly at home, from banks, insurance companies and provident funds. Only a small part of its debt is external.\n\n- **Statement 1: correct.** External debt was about 3 per cent of the total in the Budget papers of 2026-27, measured at book value.\n- **Statement 2: correct.** Such bodies are called multilateral agencies, because many countries own them together.\n- **Statement 3: correct.** At the end of March 2026 commercial banks held about 35 per cent and the RBI about 11 per cent of the securities of the Centre and the States.\n\nAfter banks, the next large holders were insurance companies, with 24 per cent. Foreign portfolio investors held less than 2 per cent.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to who has lent money to the government in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Most of the liabilities of the Union Government are domestic, not external.",
+     "truth": true,
+     "why": "External debt was about 3 per cent of the total in the Budget papers of 2026-27, measured at book value."
+    },
+    {
+     "label": "2",
+     "text": "Most of the external loans of the Union Government come from bodies like the World Bank and not from single countries.",
+     "truth": true,
+     "why": "Such bodies are called multilateral agencies, because many countries own them together."
+    },
+    {
+     "label": "3",
+     "text": "Commercial banks hold more government securities than the Reserve Bank of India (RBI) does.",
+     "truth": true,
+     "why": "At the end of March 2026 commercial banks held about 35 per cent and the RBI about 11 per cent of the securities of the Centre and the States."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Liabilities are mostly domestic; 3.3 per cent of total liabilities at book value come from the external sector, and most of these have been contracted through multilateral agencies.",
+    "basis": "Statements of Fiscal Policy as required under the FRBM Act, 2003, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/frbm1.pdf"
+   },
+   {
+    "claim": "At end-March 2026, holders of government securities (with Treasury Bills and State government securities): commercial banks 34.6 per cent, insurance companies 24.0 per cent, provident funds 10.9 per cent, RBI 10.9 per cent, foreign portfolio investors 1.8 per cent.",
+    "basis": "RBI Annual Report 2025-26, Chapter VII: Public Debt Management, 29 May 2026: https://rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1467"
+   },
+   {
+    "claim": "The World Bank is listed among the multilateral sources of external assistance.",
+    "basis": "Receipt Budget 2026-27, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/rec/allrec.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-7",
+  "point": "27.6",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following sources of money of the Union Government:\n\n1. Using a part of its own cash balance\n\n2. Getting back loans that it had given earlier\n\n3. Issuing securities against the money collected in small savings schemes\n\nHow many of the above are listed in the Union Budget as ways of financing the fiscal deficit?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The fiscal deficit is what is left after all revenue receipts and all non-debt capital receipts have been used. It is then filled by borrowing, and by using the cash balance.\n\n- **Source 1: finances the deficit.** The Budget calls it the draw down of cash balance and lists it as one of the ways to finance the deficit.\n- **Source 2: does not finance the deficit.** This is a **receipt that creates no debt**. It is subtracted while the fiscal deficit is worked out, so it cannot finance the deficit a second time.\n- **Source 3: finances the deficit.** The National Small Savings Fund puts its money into special securities of the Government. This is borrowing.\n\nThe largest source is the sale of dated securities in the market. Treasury Bills, provident funds and external loans are among the others.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following sources of money of the Union Government:",
+   "ask": "How many of the above are listed in the Union Budget as ways of financing the fiscal deficit?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Using a part of its own cash balance",
+     "truth": true,
+     "why": "The Budget calls it the draw down of cash balance and lists it as one of the ways to finance the deficit."
+    },
+    {
+     "label": "2",
+     "text": "Getting back loans that it had given earlier",
+     "truth": false,
+     "why": "This is a **receipt that creates no debt**. It is subtracted while the fiscal deficit is worked out, so it cannot finance the deficit a second time."
+    },
+    {
+     "label": "3",
+     "text": "Issuing securities against the money collected in small savings schemes",
+     "truth": true,
+     "why": "The National Small Savings Fund puts its money into special securities of the Government. This is borrowing."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Sources of financing the fiscal deficit: market borrowings, short-term borrowing, securities against small savings, State Provident Funds, other receipts, external debt, and draw down of cash balance. Recovery of loans is shown separately, among receipts.",
+    "basis": "Budget at a Glance 2026-27, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf"
+   },
+   {
+    "claim": "The fiscal deficit is financed by dated securities, investments of the National Small Savings Fund in special securities of the Central Government, external assistance and others.",
+    "basis": "Statements of Fiscal Policy as required under the FRBM Act, 2003, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/frbm1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-8",
+  "point": "27.6",
+  "stem": "The primary deficit of a government is zero year after year. In which of the following cases will its debt still become smaller as a share of GDP?",
+  "options": {
+   "a": "When the interest rate on its debt is higher than the growth rate of its GDP",
+   "b": "When the interest rate on its debt is equal to the growth rate of its GDP",
+   "c": "When the growth rate of its GDP is higher than the interest rate on its debt",
+   "d": "When it takes new loans every year to repay all the loans that fall due that year"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "With a primary deficit of zero, the government borrows only to pay interest. So the debt grows at the speed of the **interest rate**, while GDP grows at its own speed. The share falls if GDP grows faster.\n\nIf the interest rate is higher than the growth rate, the debt grows faster than GDP and the share rises. If the two are equal, the share stays the same. Taking new loans to repay old ones only changes the lender or the date, not the size of the debt. The Economic Survey 2020-21 used this idea for India: growth had been higher than the interest rate in most of the previous 25 years, which helped to lower the debt share. Both rates must be measured in the same way, with inflation in both or in neither.",
+  "facts": [
+   {
+    "claim": "The debt-to-GDP ratio depends on the primary deficit and on the difference between the interest rate and the growth rate; the more negative this difference, the easier it is to reduce the ratio.",
+    "basis": "Economic Survey 2020-21, Volume 1, Chapter 2, \"Does Growth Lead to Debt Sustainability? Yes, But Not Vice-Versa!\": https://www.indiabudget.gov.in/budget2021-22/economicsurvey/doc/vol1chapter/echap02_vol1.pdf"
+   },
+   {
+    "claim": "In India the interest rate-growth differential was negative for most of the years of the last two and a half decades, which caused debt levels to decline.",
+    "basis": "Economic Survey 2020-21, Volume 1, Chapter 2, \"Does Growth Lead to Debt Sustainability? Yes, But Not Vice-Versa!\": https://www.indiabudget.gov.in/budget2021-22/economicsurvey/doc/vol1chapter/echap02_vol1.pdf"
+   },
+   {
+    "claim": "If the growth rate is higher than the interest rate, a country can even run a primary deficit and keep its debt-to-GDP ratio from rising; if the interest rate is higher, it needs a primary surplus.",
+    "basis": "CORE Econ, \"Public debt\", Section 5: Analyzing debt dynamics: https://books.core-econ.org/insights/public-debt/05-analyzing-debt-dynamics.html"
+   }
+  ]
+ },
+ {
+  "id": "n27-9",
+  "point": "27.6",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the ad hoc Treasury Bills that the Union Government used until 1997, consider the following statements:\n\n1. They were issued to the Reserve Bank of India (RBI) to refill the Government's cash balance.\n\n2. They led to an automatic creation of new money to pay for the deficit.\n\n3. Since they were ended, the RBI has not been allowed to hold securities of the Government.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "When the central bank pays for the deficit with new money, it is called **monetisation** of the deficit. Ad hoc Treasury Bills made it automatic, which pushed up the money supply.\n\n- **Statement 1: correct.** The Government had agreed to keep a minimum balance with the RBI. When it fell short, such bills were created in favour of the RBI.\n- **Statement 2: correct.** When the RBI lends to the Government it creates new money. With these bills this happened without the RBI's choice, and before 1994 also without a limit.\n- **Statement 3: not correct.** What ended was the **automatic** lending. The RBI still holds a part of the securities of the Government.\n\nIn April 1997 they were replaced by Ways and Means Advances, a short loan from the RBI with a limit. It covers temporary gaps between receipts and payments and is not a way to finance the deficit.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the ad hoc Treasury Bills that the Union Government used until 1997, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "They were issued to the Reserve Bank of India (RBI) to refill the Government's cash balance.",
+     "truth": true,
+     "why": "The Government had agreed to keep a minimum balance with the RBI. When it fell short, such bills were created in favour of the RBI."
+    },
+    {
+     "label": "2",
+     "text": "They led to an automatic creation of new money to pay for the deficit.",
+     "truth": true,
+     "why": "When the RBI lends to the Government it creates new money. With these bills this happened without the RBI's choice, and before 1994 also without a limit."
+    },
+    {
+     "label": "3",
+     "text": "Since they were ended, the RBI has not been allowed to hold securities of the Government.",
+     "truth": false,
+     "why": "What ended was the **automatic** lending. The RBI still holds a part of the securities of the Government."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The RBI replenished the Government's cash balance by creating ad hoc Treasury Bills in its own favour, under an agreement on a minimum cash balance; they were created automatically and without any limit and contributed to rapid monetary expansion. Limits on their creation operated between 1994-95 and 1996-97.",
+    "basis": "RBI, \"Budget and RBI: New Directions\", address by Deputy Governor Y.V. Reddy, 8 March 1997: https://rbi.org.in/scripts/BS_SpeechesView.aspx?Id=227"
+   },
+   {
+    "claim": "Any investment in Central Government securities by the RBI results in monetisation of the deficit. Ad hoc bills are eliminated from April 1, 1997 and Ways and Means Advances are introduced for temporary mismatches; they are not a source of financing the budget deficit, and their limit is fixed.",
+    "basis": "RBI, \"Budget and RBI: New Directions\", address by Deputy Governor Y.V. Reddy, 8 March 1997: https://rbi.org.in/scripts/BS_SpeechesView.aspx?Id=227"
+   },
+   {
+    "claim": "The RBI held 10.9 per cent of government securities at end-March 2026.",
+    "basis": "RBI Annual Report 2025-26, Chapter VII: Public Debt Management, 29 May 2026: https://rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1467"
+   }
+  ]
+ },
+ {
+  "id": "n27-10",
+  "point": "27.7",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nUnder a counter-cyclical fiscal policy, a government spends more or taxes less when the economy slows down.\n\n**Statement II:**  \nAn extra rupee of government spending raises output more in a boom than in a slowdown.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The word \"cycle\" means the ups and downs of the economy. \"Counter\" means that the government leans the other way.\n\n- **Statement I: correct.** The policy works **against** the direction of the economy: it supports demand in a slowdown and holds back in a boom.\n- **Statement II: not correct.** The Economic Survey 2020-21 said the opposite. The effect of an extra rupee, called the fiscal multiplier, is larger in a crisis than in a boom.\n\nA pro-cyclical policy does the reverse: it cuts spending in a slowdown and spends freely in a boom, and so makes the ups and downs larger. The Survey added that support in a slowdown is not a call for careless spending.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under a counter-cyclical fiscal policy, a government spends more or taxes less when the economy slows down.",
+     "truth": true,
+     "why": "The policy works **against** the direction of the economy: it supports demand in a slowdown and holds back in a boom."
+    },
+    {
+     "label": "2",
+     "text": "An extra rupee of government spending raises output more in a boom than in a slowdown.",
+     "truth": false,
+     "why": "The Economic Survey 2020-21 said the opposite. The effect of an extra rupee, called the fiscal multiplier, is larger in a crisis than in a boom."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Fiscal multipliers are much higher during economic crises than during booms; counter-cyclical fiscal policy smooths out economic cycles and becomes critical in downturns; it is not a call for fiscal irresponsibility.",
+    "basis": "PIB, \"Economic Survey Calls for A more Active, Counter-Cyclical Fiscal Policy to Boost Growth\", 29 January 2021: https://pib.gov.in/PressReleasePage.aspx?PRID=1693194"
+   },
+   {
+    "claim": "Fiscal policy must be counter-cyclical to smooth out economic cycles instead of exacerbating them.",
+    "basis": "Economic Survey 2020-21, Volume 1, Chapter 2, \"Does Growth Lead to Debt Sustainability? Yes, But Not Vice-Versa!\": https://www.indiabudget.gov.in/budget2021-22/economicsurvey/doc/vol1chapter/echap02_vol1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-11",
+  "point": "27.8",
+  "stem": "An economy slows down. Which one of the following is an example of an automatic stabiliser at work?",
+  "options": {
+   "a": "The Government lowers the tax rate on cars so that more people buy them",
+   "b": "People pay less income tax because their incomes have become smaller",
+   "c": "Parliament approves extra money for building roads in the villages",
+   "d": "The Reserve Bank lowers the repo rate so that loans become cheaper"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "An automatic stabiliser starts to work **without any new decision**. The rules on tax or benefits are already there, and the slowdown itself sets them in motion.\n\nWhen incomes and profits fall, the tax collected on them falls too, although no rate has been changed. People keep a larger share of what they earn, and this softens the fall in demand. When incomes grow again, the tax grows with them and the support fades. A new tax rate on cars or extra money for roads needs a fresh decision, which is called discretionary policy. A change in the repo rate is also a decision, and it belongs to monetary policy. Benefits for the unemployed are another common example, because more people claim them in a slowdown.",
+  "facts": [
+   {
+    "claim": "Automatic stabilisers are built into government budgets and raise spending or lower taxes when the economy slows, without a vote or new law; when a household's income falls it generally owes less in tax, and it may become eligible for unemployment insurance; they support demand in bad times and phase down when times are better. Discretionary fiscal policy needs action by the legislature.",
+    "basis": "Brookings Institution, \"What are automatic stabilizers?\", 2 July 2019: https://www.brookings.edu/articles/what-are-automatic-stabilizers/"
+   }
+  ]
+ },
+ {
+  "id": "n27-12",
+  "point": "27.9",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Ways and Means Advances (WMA) that the Reserve Bank of India (RBI) gives to the Union Government, consider the following statements:\n\n1. Interest is charged on them at the repo rate.\n\n2. An overdraft costs the Government more than an advance within the limit.\n\n3. The RBI may start a fresh sale of government securities when the Government has used three-fourths of the limit.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "WMA is a short loan for days on which spending runs ahead of receipts. The last two rules push the Government to use it for a short time only and to borrow from the market for longer needs.\n\n- **Statement 1: correct.** The Government pays the RBI the same rate at which banks borrow from the RBI in a repo.\n- **Statement 2: correct.** An overdraft is what the Government draws above the WMA limit. It is charged at two percentage points above the repo rate.\n- **Statement 3: correct.** This moves the need for money from the RBI to the market before the limit is reached.\n\nThe limit is fixed for each half of the year by the RBI in consultation with the Government, and it can be revised at any time.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Ways and Means Advances (WMA) that the Reserve Bank of India (RBI) gives to the Union Government, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Interest is charged on them at the repo rate.",
+     "truth": true,
+     "why": "The Government pays the RBI the same rate at which banks borrow from the RBI in a repo."
+    },
+    {
+     "label": "2",
+     "text": "An overdraft costs the Government more than an advance within the limit.",
+     "truth": true,
+     "why": "An overdraft is what the Government draws above the WMA limit. It is charged at two percentage points above the repo rate."
+    },
+    {
+     "label": "3",
+     "text": "The RBI may start a fresh sale of government securities when the Government has used three-fourths of the limit.",
+     "truth": true,
+     "why": "This moves the need for money from the RBI to the market before the limit is reached."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "WMA limit for October 2026 to March 2027 fixed in consultation with the Government and open to revision at any time; interest on WMA at the repo rate, on overdraft at two per cent above the repo rate; the RBI may trigger fresh floatation of market loans when 75 per cent of the limit is used.",
+    "basis": "RBI press release 2026-2027/1192, \"WMA Limit for Government of India for October 2026 - March 2027\", 25 September 2026: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63670"
+   },
+   {
+    "claim": "WMA was evolved to accommodate temporary mismatches in Government receipts and payments; an overdraft is a drawal above the WMA limit.",
+    "basis": "RBI, \"Budget and RBI: New Directions\", address by Deputy Governor Y.V. Reddy, 8 March 1997: https://rbi.org.in/scripts/BS_SpeechesView.aspx?Id=227"
+   }
+  ]
+ },
+ {
+  "id": "n27-13",
+  "point": "27.9",
+  "stem": "Consider the following pairs:\n\n|  | Term | Meaning |\n| --- | --- | --- |\n| 1. | Twin deficits | A fiscal deficit and a current account deficit together |\n| 2. | Fiscal drag | Tax receipts grow faster than the economy as rising incomes move people into higher tax slabs |\n| 3. | Golden rule | A government borrows only to pay for its day-to-day spending |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "All three pairs",
+   "d": "None of the pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Think of what each word points at: \"twin\" is two deficits, \"drag\" is a tax that quietly takes more, and the \"golden rule\" is about what borrowed money may be used for.\n\n- **Pair 1: correct.** The idea is that a larger fiscal deficit lowers national saving, so the country has to borrow more from abroad.\n- **Pair 2: correct.** It happens even when no tax rate is raised. It is closely linked to \"bracket creep\", the rise in the share of income that people pay as tax.\n- **Pair 3: not correct.** The rule says the reverse: over the economic cycle, borrow only to **invest**, and do not borrow for current spending.\n\nThe link between the twin deficits is not a fixed law. Many studies have not found a strong relationship between the two.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Twin deficits – A fiscal deficit and a current account deficit together",
+     "truth": true,
+     "why": "The idea is that a larger fiscal deficit lowers national saving, so the country has to borrow more from abroad."
+    },
+    {
+     "label": "2",
+     "text": "Fiscal drag – Tax receipts grow faster than the economy as rising incomes move people into higher tax slabs",
+     "truth": true,
+     "why": "It happens even when no tax rate is raised. It is closely linked to \"bracket creep\", the rise in the share of income that people pay as tax."
+    },
+    {
+     "label": "3",
+     "text": "Golden rule – A government borrows only to pay for its day-to-day spending",
+     "truth": false,
+     "why": "The rule says the reverse: over the economic cycle, borrow only to **invest**, and do not borrow for current spending."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Term",
+    "Meaning"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The twin-deficit hypothesis argues that a larger fiscal deficit, through its effect on national saving, leads to a larger current account deficit; there is some support for it, but many empirical studies have failed to find a strong relationship.",
+    "basis": "Federal Reserve Bank of New York, Current Issues in Economics and Finance, \"Twin Deficits, Twenty Years Later\", October 2006: https://www.newyorkfed.org/medialibrary/media/research/current_issues/ci12-7.pdf"
+   },
+   {
+    "claim": "Bracket creep makes people pay a larger share of their income in tax even without changes in rates and thresholds; it causes tax receipts to grow faster than the economy, which is sometimes known as 'fiscal drag'.",
+    "basis": "Parliamentary Budget Office (Australia), \"Bracket creep and its fiscal impact\", 29 September 2021: https://www.pbo.gov.au/sites/default/files/2023-03/Bracket%20creep%20and%20its%20fiscal%20impact%20PDF.pdf"
+   },
+   {
+    "claim": "Fiscal drag is the increase in tax revenue that occurs when nominal tax bases grow but the nominal parameters of progressive tax law are not updated.",
+    "basis": "European Central Bank, Working Paper 3136: https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3136~7e214e2ce2.en.pdf"
+   },
+   {
+    "claim": "The golden rule: over the economic cycle the Government will borrow only to invest and not to fund current expenditure.",
+    "basis": "UK House of Commons, Hansard, written answer on Fiscal Policy, 26 October 1998: https://api.parliament.uk/historic-hansard/written-answers/1998/oct/26/fiscal-policy"
+   }
+  ]
+ },
+ {
+  "id": "n27-14",
+  "point": "27.10",
+  "asOf": "2026-12-21",
+  "stem": "The Union Government has announced a path for its debt up to the year 2030-31. With reference to this path, consider the following statements:\n\n1. It aims to bring the debt of the Central Government down to about half of the GDP.\n\n2. It also sets a limit on the debt of each State Government.\n\n3. The Government has given up the fiscal deficit as a tool for reaching the target.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Under this path, the Central Government aims mainly at a level of debt, measured as a share of the GDP (gross domestic product). This takes the place of rigid yearly targets for the deficit.\n\n- **Statement 1: correct.** The target is 50 per cent of the GDP, give or take 1 per cent, by March 2031. The Budget for 2026-27 puts this debt at 55.6 per cent.\n- **Statement 2: not correct.** The target is for the debt of the Central Government. The limits for a State are in its own fiscal responsibility law.\n- **Statement 3: not correct.** The fiscal deficit is still one of the main tools. Each year it has to be small enough for the debt ratio to go on falling.\n\n**What changed after the book:** the path began with the Budget for 2026-27, which repeated the target.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Union Government has announced a path for its debt up to the year 2030-31. With reference to this path, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It aims to bring the debt of the Central Government down to about half of the GDP.",
+     "truth": true,
+     "why": "The target is 50 per cent of the GDP, give or take 1 per cent, by March 2031. The Budget for 2026-27 puts this debt at 55.6 per cent."
+    },
+    {
+     "label": "2",
+     "text": "It also sets a limit on the debt of each State Government.",
+     "truth": false,
+     "why": "The target is for the debt of the Central Government. The limits for a State are in its own fiscal responsibility law."
+    },
+    {
+     "label": "3",
+     "text": "The Government has given up the fiscal deficit as a tool for reaching the target.",
+     "truth": false,
+     "why": "The fiscal deficit is still one of the main tools. Each year it has to be small enough for the debt ratio to go on falling."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Government targets a Central Government debt-to-GDP ratio of 50±1 per cent by 2030-31; the ratio is estimated at 55.6 per cent in BE 2026-27; the fiscal deficit is one of the main operational instruments for debt targeting.",
+    "basis": "Budget Speech 2026-27, paragraphs 92 to 94: https://www.indiabudget.gov.in/doc/budget_speech.pdf"
+   },
+   {
+    "claim": "From FY 2026-27 till FY 2030-31 the Government would endeavour to keep the fiscal deficit in each year such that Central Government debt is on a declining path; the fiscal deficit acts as the operational target.",
+    "basis": "Statements of Fiscal Policy under the FRBM Act, February 2026: https://www.indiabudget.gov.in/doc/frbm1.pdf"
+   },
+   {
+    "claim": "The debt level of about 50±1 per cent is to be attained by 31 March 2031; the debt anchor encourages a shift from rigid annual fiscal targets.",
+    "basis": "Statements of Fiscal Policy under the FRBM Act, February 2025: https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf"
+   },
+   {
+    "claim": "States have passed their own FRBM Acts, which prescribe limits for their deficits and outstanding liabilities.",
+    "basis": "PRS Legislative Research, State of State Finances 2026-27, November 2026: https://prsindia.org/files/budget/SOSF_2026-27.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-15",
+  "point": "27.10",
+  "asOf": "2026-12-21",
+  "stem": "The Central Government runs a fiscal deficit every year, so its debt in rupees keeps rising. Which one of the following can still bring its debt-to-GDP ratio down?",
+  "options": {
+   "a": "A rise in the interest rate on the loans of the Government",
+   "b": "A fall in the value of the rupee against foreign currencies",
+   "c": "A switch from short-term loans to long-term loans of equal value",
+   "d": "A faster growth of the nominal GDP than of the debt"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The ratio is the debt divided by the GDP at current prices, called the nominal GDP. If the debt grows by 8 per cent in a year and the nominal GDP by 10 per cent, the ratio falls, though the debt in rupees is larger than before. In the Government's own estimates of February 2025, the debt ratio for 2030-31 comes out lower if the nominal GDP grows by 11 per cent a year than if it grows by 10 per cent.\n\nThe other three do not help. Higher interest adds to the payments of the Government, and interest payments add to the debt. When the rupee falls, a foreign loan is worth more rupees. A switch to long-term loans changes the date of repayment, not the amount that is owed.",
+  "facts": [
+   {
+    "claim": "Charts of the Central Government debt-to-GDP ratio up to 2030-31 for nominal growth of 10, 10.5 and 11 per cent show a lower ratio with higher growth (for example 52.0, 51.0 and 50.1 per cent with mild fiscal calibration).",
+    "basis": "Statements of Fiscal Policy under the FRBM Act, February 2025: https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf"
+   },
+   {
+    "claim": "Deficits add to the stock of debt; interest payments themselves contribute to the debt.",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, chapter 5 (Reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   },
+   {
+    "claim": "External debt is valued at current exchange rates in the debt of the Central Government.",
+    "basis": "Fiscal Responsibility and Budget Management Act, 2003 (as amended up to 2018), section 2(aa): https://mail.hridc.co.in/pdf/FRBM-ACT.pdf"
+   },
+   {
+    "claim": "Gross domestic product, for the Act, is reckoned at current market prices.",
+    "basis": "Fiscal Responsibility and Budget Management Act, 2003 (as amended up to 2018), section 2(bc): https://mail.hridc.co.in/pdf/FRBM-ACT.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-16",
+  "point": "27.11",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nAn extra ₹100 crore of government spending on goods and services raises the national income by more than a tax cut of ₹100 crore does, other things being equal.\n\n**Statement II:**  \nPeople save a part of the money that a tax cut leaves in their hands.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A government can push up demand in two ways: it can spend more, or it can tax less. The two do not have the same effect.\n\n- **Statement I: correct.** When the Government itself buys goods and services, the whole ₹100 crore becomes spending at once.\n- **Statement II: correct.** A tax cut raises the income that people can use, but they spend only a part of it. So less than ₹100 crore becomes spending in the first round.\n\nStatement II is the reason for Statement I: the saved part does not become anyone's income in the next round. The NCERT book gives an example in which people spend 80 per cent of any extra income. There, ₹100 of extra government spending raises the national income by ₹500, and a tax cut of ₹100 raises it by ₹400.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An extra ₹100 crore of government spending on goods and services raises the national income by more than a tax cut of ₹100 crore does, other things being equal.",
+     "truth": true,
+     "why": "When the Government itself buys goods and services, the whole ₹100 crore becomes spending at once."
+    },
+    {
+     "label": "2",
+     "text": "People save a part of the money that a tax cut leaves in their hands.",
+     "truth": true,
+     "why": "A tax cut raises the income that people can use, but they spend only a part of it. So less than ₹100 crore becomes spending in the first round."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The tax multiplier is smaller in absolute value than the government spending multiplier, because government spending directly affects total spending whereas taxes work through disposable income and household consumption.",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, chapter 5 (Reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   },
+   {
+    "claim": "With a marginal propensity to consume of 0.8, government spending of 100 raises equilibrium income by 500 and a tax cut of 100 raises it by 400.",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, chapter 5 (Reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-17",
+  "point": "27.12",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Fiscal Responsibility and Budget Management Act, 2003 as it stands today, consider the following statements about the Central Government:\n\n1. The Act fixes a date by which the Government must wipe out its revenue deficit.\n\n2. The Act puts a limit on the additional guarantees that the Government can give in a year.\n\n3. The Act asks the Government to try to keep its debt within 40 per cent of the GDP.\n\n4. If the Government fails to meet its duties under the Act, the Finance Minister has to explain this in both Houses of Parliament.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "This Act, called the FRBM Act for short, sets rules for how much the Central Government can borrow. It was changed in a big way in 2018.\n\n- **Statement 1: not correct.** The amendment of 2018 removed the targets for the revenue deficit. The Act now has targets for the fiscal deficit and for debt.\n- **Statement 2: correct.** In any year, the Government cannot give additional guarantees for loans above 0.5 per cent of the GDP.\n- **Statement 3: correct.** The Government has to \"endeavour\" to do so. The debt is well above this level: it was put at 55.6 per cent in the Budget for 2026-27.\n- **Statement 4: correct.** The Minister has to explain the failure and say what the Government will do to set it right.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Fiscal Responsibility and Budget Management Act, 2003 as it stands today, consider the following statements about the Central Government:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Act fixes a date by which the Government must wipe out its revenue deficit.",
+     "truth": false,
+     "why": "The amendment of 2018 removed the targets for the revenue deficit. The Act now has targets for the fiscal deficit and for debt."
+    },
+    {
+     "label": "2",
+     "text": "The Act puts a limit on the additional guarantees that the Government can give in a year.",
+     "truth": true,
+     "why": "In any year, the Government cannot give additional guarantees for loans above 0.5 per cent of the GDP."
+    },
+    {
+     "label": "3",
+     "text": "The Act asks the Government to try to keep its debt within 40 per cent of the GDP.",
+     "truth": true,
+     "why": "The Government has to \"endeavour\" to do so. The debt is well above this level: it was put at 55.6 per cent in the Budget for 2026-27."
+    },
+    {
+     "label": "4",
+     "text": "If the Government fails to meet its duties under the Act, the Finance Minister has to explain this in both Houses of Parliament.",
+     "truth": true,
+     "why": "The Minister has to explain the failure and say what the Government will do to set it right."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The most significant amendment of the Union FRBM Act was in 2018, when the targets for revenue deficit and effective revenue deficit were completely removed.",
+    "basis": "Report of the Sixteenth Finance Commission, Volume I, paragraph 12.28: https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+   },
+   {
+    "claim": "Section 4(1): fiscal deficit up to 3 per cent of GDP by 31 March 2021; endeavour to ensure that general Government debt does not exceed 60 per cent and Central Government debt 40 per cent of GDP by the end of 2024-25, and that these are not exceeded afterwards; no additional guarantees above one-half per cent of GDP in any financial year.",
+    "basis": "Fiscal Responsibility and Budget Management Act, 2003 (as amended up to 2018), section 4: https://mail.hridc.co.in/pdf/FRBM-ACT.pdf"
+   },
+   {
+    "claim": "Section 7(3)(b): the Finance Minister makes a statement in both Houses explaining any deviation, whether it is substantial, and the remedial measures.",
+    "basis": "Fiscal Responsibility and Budget Management Act, 2003 (as amended up to 2018), section 7: https://mail.hridc.co.in/pdf/FRBM-ACT.pdf"
+   },
+   {
+    "claim": "Central Government debt is estimated at 55.6 per cent of GDP in BE 2026-27.",
+    "basis": "Statements of Fiscal Policy under the FRBM Act, February 2026: https://www.indiabudget.gov.in/doc/frbm1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-18",
+  "point": "27.12",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the meaning of \"Central Government debt\" in the Fiscal Responsibility and Budget Management Act, 2003, consider the following statements:\n\n1. Foreign loans are counted at the exchange rate of the day on which they were taken.\n\n2. The money that the Government owes on its Public Account is counted.\n\n3. A loan taken by a government company is counted if the Government has to repay it out of the Budget.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act got this definition through the amendment of 2018. It begins with the loans that the Government takes on the security of the Consolidated Fund of India, inside the country and abroad. It then adds some other dues.\n\n- **Statement 1: not correct.** They are counted at the current exchange rate. So a weaker rupee makes this part of the debt larger in rupees.\n- **Statement 2: correct.** The Public Account holds money that the Government keeps in trust and has to pay back, such as provident funds and small savings.\n- **Statement 3: correct.** The Act counts the dues of any body that the Government owns or controls, if they are to be repaid or serviced from the annual Budget.\n\nThe debt is worked out for a given date. The cash that the Government has in hand on that date is taken off the total.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the meaning of \"Central Government debt\" in the Fiscal Responsibility and Budget Management Act, 2003, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Foreign loans are counted at the exchange rate of the day on which they were taken.",
+     "truth": false,
+     "why": "They are counted at the current exchange rate. So a weaker rupee makes this part of the debt larger in rupees."
+    },
+    {
+     "label": "2",
+     "text": "The money that the Government owes on its Public Account is counted.",
+     "truth": true,
+     "why": "The Public Account holds money that the Government keeps in trust and has to pay back, such as provident funds and small savings."
+    },
+    {
+     "label": "3",
+     "text": "A loan taken by a government company is counted if the Government has to repay it out of the Budget.",
+     "truth": true,
+     "why": "The Act counts the dues of any body that the Government owns or controls, if they are to be repaid or serviced from the annual Budget."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 2(aa), substituted by the Finance Act, 2018: Central Government debt means liabilities on the security of the Consolidated Fund of India, including external debt valued at current exchange rates; outstanding liabilities in the public account; and financial liabilities of any body corporate or other entity owned or controlled by the Central Government which the Government is to repay or service from the annual financial statement, reduced by the cash balance.",
+    "basis": "Fiscal Responsibility and Budget Management Act, 2003 (as amended up to 2018), section 2(aa): https://mail.hridc.co.in/pdf/FRBM-ACT.pdf"
+   },
+   {
+    "claim": "Moneys held by Government in trust, such as provident funds and small savings collections, are kept in the Public Account and have to be paid back.",
+    "basis": "Key to Budget Documents 2026-27: https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-19",
+  "point": "27.13",
+  "asOf": "2026-12-21",
+  "stem": "The \"escape clause\" of the FRBM Act, 2003 was rewritten in 2018. It lets the Central Government miss its yearly target for the fiscal deficit in some cases. With reference to the text of this clause, consider the following statements:\n\n1. A collapse of agriculture that badly hits farm output and incomes is one of the grounds for using it.\n\n2. When growth in a quarter is far above its recent average, the clause allows a larger deficit.\n\n3. The Government has to tell Parliament how it will return to its targets.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The same change of 2018 asked the Government to set yearly targets for the fiscal deficit up to March 2021. The clause gives a list of grounds on which a target could be missed, by at most 0.5 per cent of the GDP in a year.\n\n- **Statement 1: correct.** The other grounds are national security, war, a national calamity, reforms with a cost that could not be foreseen, and a sharp fall in growth.\n- **Statement 2: not correct.** The Act asks for the opposite. If growth in a quarter is at least 3 percentage points above the average of the four quarters before it, the deficit has to be cut by at least 0.25 per cent of the GDP.\n- **Statement 3: correct.** A statement with the reasons and the path of return is laid before both Houses.\n\nIn 2020-21, the first year of Covid-19, this limit proved too small. The deficit reached 9.2 per cent of the GDP.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The \"escape clause\" of the FRBM Act, 2003 was rewritten in 2018. It lets the Central Government miss its yearly target for the fiscal deficit in some cases. With reference to the text of this clause, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A collapse of agriculture that badly hits farm output and incomes is one of the grounds for using it.",
+     "truth": true,
+     "why": "The other grounds are national security, war, a national calamity, reforms with a cost that could not be foreseen, and a sharp fall in growth."
+    },
+    {
+     "label": "2",
+     "text": "When growth in a quarter is far above its recent average, the clause allows a larger deficit.",
+     "truth": false,
+     "why": "The Act asks for the opposite. If growth in a quarter is at least 3 percentage points above the average of the four quarters before it, the deficit has to be cut by at least 0.25 per cent of the GDP."
+    },
+    {
+     "label": "3",
+     "text": "The Government has to tell Parliament how it will return to its targets.",
+     "truth": true,
+     "why": "A statement with the reasons and the path of return is laid before both Houses."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 4(2) proviso lists the grounds; section 4(3) limits the deviation to one-half per cent of GDP in a year; section 4(4) asks for a cut of at least one-quarter per cent of GDP when real output growth of a quarter is at least 3 percentage points above the average of the previous four quarters; section 4(5) asks for a statement with the reasons and the path of return before both Houses.",
+    "basis": "Fiscal Responsibility and Budget Management Act, 2003 (as amended up to 2018), section 4: https://mail.hridc.co.in/pdf/FRBM-ACT.pdf"
+   },
+   {
+    "claim": "The escape clause, with a maximum of 0.5 per cent of GDP, was found to be inadequate; the fiscal deficit reached 9.2 per cent of GDP in FY 2020-21.",
+    "basis": "Statements of Fiscal Policy under the FRBM Act, February 2025: https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-20",
+  "point": "27.14",
+  "stem": "In 2020, under the Atmanirbhar Bharat package, the Centre let the States borrow more to get through the Covid-19 year. With reference to this step, consider the following statements:\n\n1. The borrowing limit of the States for 2020-21 was raised to 5 per cent of their output.\n\n2. The whole of the increase was free of conditions.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The States were losing tax revenue in 2020-21 and had to spend more. The Centre allowed them to borrow more, and used the chance to push reforms.\n\n- **Statement 1: correct.** It had been 3 per cent of the gross State domestic product (GSDP). So the increase was of 2 per cent of the GSDP.\n- **Statement 2: not correct.** When it was announced, three-fourths of the increase had conditions. One part was linked to reforms in four areas: One Nation One Ration Card, ease of doing business, the distribution of electricity, and the revenues of urban local bodies. Another part was for States that completed at least three of the four. This last condition was later dropped for the States that took the Centre's loan plan for the GST shortfall.\n\nThis was a step for a difficult time. The normal limit was brought back in stages: the Fifteenth Finance Commission advised 4 per cent for 2021-22, 3.5 per cent for 2022-23 and 3 per cent after that.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In 2020, under the Atmanirbhar Bharat package, the Centre let the States borrow more to get through the Covid-19 year. With reference to this step, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The borrowing limit of the States for 2020-21 was raised to 5 per cent of their output.",
+     "truth": true,
+     "why": "It had been 3 per cent of the gross State domestic product (GSDP). So the increase was of 2 per cent of the GSDP."
+    },
+    {
+     "label": "2",
+     "text": "The whole of the increase was free of conditions.",
+     "truth": false,
+     "why": "When it was announced, three-fourths of the increase had conditions. One part was linked to reforms in four areas: One Nation One Ration Card, ease of doing business, the distribution of electricity, and the revenues of urban local bodies. Another part was for States that completed at least three of the four. This last condition was later dropped for the States that took the Centre's loan plan for the GST shortfall."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The borrowing limits of States were stepped up from 3 per cent to 5 per cent of GSDP for 2020-21. Of the additional 2 per cent, 0.5 per cent was unconditional and 1.5 per cent was conditional; 1 per cent was in four tranches of 0.25 per cent, each linked to reform actions on distribution of electricity, One Nation One Ration Card, ease of doing business and revenues of urban local bodies, and 0.5 per cent was for milestones in at least three of the four areas. Advice for later years: 4 per cent in 2021-22, 3.5 per cent in 2022-23 and 3 per cent from 2023-24 to 2025-26.",
+    "basis": "Fifteenth Finance Commission, Report for 2021-26, Volume I, paragraphs 12.60 to 12.63: https://fincomindia.nic.in/asset/doc/commission-reports/XVFC%20VOL%20I%20Main%20Report.pdf"
+   },
+   {
+    "claim": "An additional borrowing limit of up to 2 per cent of GSDP was allowed for 2020-21, of which 1 per cent was conditional on State-level reforms; the condition on the final 0.5 per cent was not applied to States that chose Option 1 for the GST shortfall, and all the 28 States chose it.",
+    "basis": "Economic Survey 2020-21, Volume 2, pages 451 and 452: https://www.indiabudget.gov.in/economicsurvey/ebook_es2021/files/basic-html/page451.html"
+   }
+  ]
+ },
+ {
+  "id": "n27-21",
+  "point": "27.15",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the borrowing of the State Governments, consider the following statements:\n\n1. The Supreme Court has ruled that the loans of State-owned companies cannot be counted in the borrowing limit of a State.\n\n2. The Sixteenth Finance Commission has recommended the same limit on the fiscal deficit, as a share of the State's output, for every State.\n\n3. The Sixteenth Finance Commission has asked the States to stop off-budget borrowing completely.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Centre sets a yearly limit on the borrowing of each State and is guided by the Finance Commission.\n\n- **Statement 1: not correct.** This question came up in Kerala's case against the Centre. In April 2024 the Court refused interim relief and sent such questions to a bench of five judges. The case was still pending there in October 2026.\n- **Statement 2: correct.** The limit is 3 per cent of the gross State domestic product (GSDP) of the State.\n- **Statement 3: correct.** These are loans that government bodies take but the government itself pays back. They can be used to borrow more than the limit allows.\n\n**What changed after the book:** the Commission's report covers the years 2026-31. The Government has accepted its borrowing limits for the States in principle, and will examine its advice on off-budget borrowing separately.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the borrowing of the State Governments, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Supreme Court has ruled that the loans of State-owned companies cannot be counted in the borrowing limit of a State.",
+     "truth": false,
+     "why": "This question came up in Kerala's case against the Centre. In April 2024 the Court refused interim relief and sent such questions to a bench of five judges. The case was still pending there in October 2026."
+    },
+    {
+     "label": "2",
+     "text": "The Sixteenth Finance Commission has recommended the same limit on the fiscal deficit, as a share of the State's output, for every State.",
+     "truth": true,
+     "why": "The limit is 3 per cent of the gross State domestic product (GSDP) of the State."
+    },
+    {
+     "label": "3",
+     "text": "The Sixteenth Finance Commission has asked the States to stop off-budget borrowing completely.",
+     "truth": true,
+     "why": "These are loans that government bodies take but the government itself pays back. They can be used to borrow more than the limit allows."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The questions referred to a bench of five judges include whether borrowing by State-owned enterprises can be included under Article 293(3); the interim injunction was refused.",
+    "basis": "Supreme Court of India, State of Kerala v. Union of India, order of 1 April 2024: https://api.sci.gov.in/supremecourt/2023/51385/51385_2023_4_1501_51772_Judgement_01-Apr-2024.pdf"
+   },
+   {
+    "claim": "The judgment of the Constitution Bench was still pending.",
+    "basis": "LiveLaw, Fiscal Federalism On Trial, 23 October 2026: https://www.livelaw.in/articles/fiscal-federalism-trial-article131-constitutional-economics-state-borrowing-555640"
+   },
+   {
+    "claim": "States' fiscal deficit should continue to be capped at 3 per cent of their respective GSDP.",
+    "basis": "Report of the Sixteenth Finance Commission, Volume I, paragraph 12.10: https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+   },
+   {
+    "claim": "Off-budget borrowings are borrowed by entities of governments and serviced by the government; they can be a vehicle for borrowing in excess of the limits; States should completely discontinue the practice. The Union uses Article 293(3) to keep the borrowings of States within the limits recommended by the Finance Commissions.",
+    "basis": "Report of the Sixteenth Finance Commission, Volume I, paragraphs 12.17, 12.22 and 12.25: https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+   },
+   {
+    "claim": "The Government accepts in principle the quantum of net borrowing ceilings for the States; recommendations on off-budget borrowings will be examined separately.",
+    "basis": "Explanatory Memorandum on the action taken on the report of the Sixteenth Finance Commission, February 2026: https://www.indiabudget.gov.in/doc/16fc.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-22",
+  "point": "27.16",
+  "asOf": "2026-12-21",
+  "stem": "The FRBM Review Committee, headed by N.K. Singh, proposed an independent Fiscal Council. Which one of the following was to be a task of this council?",
+  "options": {
+   "a": "To advise the Government whether it has grounds to miss the fiscal target",
+   "b": "To give the consent that a State needs before it can take a new loan",
+   "c": "To audit the accounts of the Government and report on them to Parliament",
+   "d": "To recommend the share of the States in the taxes collected by the Centre"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Committee gave its report in January 2017. It wanted a council that is not a part of the Government to make forecasts, to improve the quality of data and to say whether there are grounds to go off the fiscal target. Under its proposal, the Government would act on the advice of this council before missing the target.\n\nThe other tasks belong to bodies that already exist. The Centre gives the consent for State loans under Article 293 of the Constitution, the Comptroller and Auditor General audits the accounts, and the Finance Commission recommends the sharing of taxes. The council was not set up: in March 2023 the Government told the Rajya Sabha that it was not in favour of one.",
+  "facts": [
+   {
+    "claim": "The Committee, chaired by N.K. Singh, submitted its report in January 2017 and proposed an autonomous Fiscal Council whose role includes multi-year fiscal forecasts, improving the quality of fiscal data, and advising the Government if conditions exist to deviate from the fiscal target.",
+    "basis": "PRS Legislative Research, FRBM Review Committee Report Summary, 26 April 2017: https://prsindia.org/files/policy/policy_committee_reports/1493207354_FRBM%20Review%20Committee%20Report%20Summary.pdf"
+   },
+   {
+    "claim": "The Government informed the Rajya Sabha that it is not in favour of setting up a Fiscal Council.",
+    "basis": "Millennium Post, Central government not in favour of setting up Fiscal Council, 14 March 2023: https://www.millenniumpost.in/business/central-government-not-in-favour-of-setting-up-fiscal-council-511660"
+   },
+   {
+    "claim": "Articles 149 to 151 (Comptroller and Auditor General), 280 (Finance Commission) and 293(3) (consent of the Government of India for State loans).",
+    "basis": "Constitution of India"
+   }
+  ]
+ },
+ {
+  "id": "n27-23",
+  "point": "27.17",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the debate on \"freebies\", that is, free goods and cash that political parties promise and governments give, consider the following statements:\n\n1. The Sixteenth Finance Commission wants governments to lay down clearly who is to be kept out of subsidy schemes.\n\n2. In 2013 the Supreme Court held that the promise of free goods in a party's manifesto is a corrupt practice under the election law.\n\n3. The Supreme Court has said that the question of such promises should be heard by a bench of three judges.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The debate has two sides: whether such promises are fair in an election, and whether governments can afford them.\n\n- **Statement 1: correct.** It found that many schemes, above all those that pay cash without conditions, reach a large number of people and are poorly targeted.\n- **Statement 2: not correct.** In the case of S. Subramaniam Balaji, the Court held that such promises are not a corrupt practice. It asked the Election Commission to frame guidelines on manifestos.\n- **Statement 3: correct.** It sent the matter to such a bench in August 2022, after a request to look again at the ruling of 2013. It repeated this in February 2026.\n\n**What changed after the book:** in its report for 2026-31, the Finance Commission also advised governments not to pay for subsidies through off-budget borrowing.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the debate on \"freebies\", that is, free goods and cash that political parties promise and governments give, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Sixteenth Finance Commission wants governments to lay down clearly who is to be kept out of subsidy schemes.",
+     "truth": true,
+     "why": "It found that many schemes, above all those that pay cash without conditions, reach a large number of people and are poorly targeted."
+    },
+    {
+     "label": "2",
+     "text": "In 2013 the Supreme Court held that the promise of free goods in a party's manifesto is a corrupt practice under the election law.",
+     "truth": false,
+     "why": "In the case of S. Subramaniam Balaji, the Court held that such promises are not a corrupt practice. It asked the Election Commission to frame guidelines on manifestos."
+    },
+    {
+     "label": "3",
+     "text": "The Supreme Court has said that the question of such promises should be heard by a bench of three judges.",
+     "truth": true,
+     "why": "It sent the matter to such a bench in August 2022, after a request to look again at the ruling of 2013. It repeated this in February 2026."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Many subsidy schemes, especially those providing unconditional transfers, tend to have large and untargeted beneficiary bases; governments should have clearly defined exclusion criteria and a rigorous review process; off-budget borrowing for subsidies should be discontinued.",
+    "basis": "Report of the Sixteenth Finance Commission, Volume I, paragraphs 14.53 and 14.54: https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+   },
+   {
+    "claim": "Promises in the election manifesto do not constitute a corrupt practice under the prevailing law; the Election Commission was directed to frame guidelines.",
+    "basis": "Supreme Court of India, S. Subramaniam Balaji v. State of Tamil Nadu, 5 July 2013: https://www.adrindia.org/sites/default/files/SC_judgment_on_manifesto_July_05_2013.pdf"
+   },
+   {
+    "claim": "On 26 August 2022 the Supreme Court referred the matter to a three-judge bench; the petitioners had argued that the ruling of 2013 must be overruled.",
+    "basis": "The News Minute, Supreme Court refers freebies case to three-member bench, August 2022: https://www.thenewsminute.com/news/supreme-court-refers-freebies-case-three-member-bench-167223"
+   },
+   {
+    "claim": "In February 2026 the Supreme Court said that the plea should be heard by a three-judge bench.",
+    "basis": "Bar and Bench, Supreme Court says plea to ban freebies by political parties will be heard by 3-judge bench, 5 February 2026: https://www.barandbench.com/news/litigation/public-interest-supreme-court-says-plea-to-ban-freebies-by-political-parties-will-be-heard-by-3-judge-bench"
+   }
+  ]
+ },
+ {
+  "id": "n27-24",
+  "point": "27.18",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the bodies and tools that deal with the debt and the accounts of governments in India, consider the following statements:\n\n1. The Public Debt Management Cell has taken over the management of the Centre's domestic debt from the Reserve Bank of India.\n\n2. The Government Accounting Standards Advisory Board was set up by the Comptroller and Auditor General.\n\n3. The Fiscal Health Index of NITI Aayog compares the finances of the Union Government with those of the States.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Several bodies watch over the debt and the accounts of governments, and each has a job of its own.\n\n- **Statement 1: not correct.** The Cell is a part of the Finance Ministry. It plans borrowing and advises the Government, as a step towards an independent debt agency. The domestic debt of the Centre is still managed by the Reserve Bank.\n- **Statement 2: correct.** It was set up in August 2002. It frames accounting standards for the Union and the States.\n- **Statement 3: not correct.** The index compares States with one another. It looks at the quality of their spending, their revenue, their fiscal discipline and their debt.\n\n**What changed after the book:** the edition of the index released in March 2026 covers ten States of the North-East and the Himalayas as well as the 18 major States.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the bodies and tools that deal with the debt and the accounts of governments in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Public Debt Management Cell has taken over the management of the Centre's domestic debt from the Reserve Bank of India.",
+     "truth": false,
+     "why": "The Cell is a part of the Finance Ministry. It plans borrowing and advises the Government, as a step towards an independent debt agency. The domestic debt of the Centre is still managed by the Reserve Bank."
+    },
+    {
+     "label": "2",
+     "text": "The Government Accounting Standards Advisory Board was set up by the Comptroller and Auditor General.",
+     "truth": true,
+     "why": "It was set up in August 2002. It frames accounting standards for the Union and the States."
+    },
+    {
+     "label": "3",
+     "text": "The Fiscal Health Index of NITI Aayog compares the finances of the Union Government with those of the States.",
+     "truth": false,
+     "why": "The index compares States with one another. It looks at the quality of their spending, their revenue, their fiscal discipline and their debt."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Public Debt Management Cell is an interim arrangement before setting up an independent and statutory debt management agency; it plans borrowings and has advisory functions.",
+    "basis": "Department of Economic Affairs, Public Debt Management Cell (updated 17 December 2026): https://dea.gov.in/budget-division/536"
+   },
+   {
+    "claim": "The Internal Debt Management Department of the RBI manages the domestic debt of the Central Government under sections 20 and 21 of the RBI Act, 1934.",
+    "basis": "RBI Annual Report 2025-26, chapter VII, 29 May 2026: https://rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1467"
+   },
+   {
+    "claim": "The Board was constituted by the Comptroller and Auditor General of India on 12 August 2002 for the Union and States, to formulate Government Accounting Standards.",
+    "basis": "Comptroller and Auditor General of India, Journal of Government Audit and Accounts, The GASAB Narrative, August 2018: https://cag.gov.in/uploads/journal/journal_journal_journal_August_2018/gasab-narrative.html"
+   },
+   {
+    "claim": "The index assesses and compares the fiscal performance of Indian States on five pillars; the edition for 2023-24 covers 18 major States and 10 North-Eastern and Himalayan States.",
+    "basis": "NITI Aayog, Fiscal Health Index 2026: https://www.niti.gov.in/sites/default/files/2026-03/Fiscal-Health-Index-2026.pdf"
+   },
+   {
+    "claim": "It was released on 11 March 2026.",
+    "basis": "News On Air, NITI Aayog releases second annual edition of Fiscal Health Index 2026, 11 March 2026: https://www.newsonair.gov.in/niti-aayog-releases-fiscal-health-index-2026-highlights-key-policy-priorities-for-states"
+   }
+  ]
+ }
+]

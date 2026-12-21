@@ -1,0 +1,956 @@
+[
+ {
+  "id": "n28-1",
+  "point": "28.1",
+  "stem": "Consider the following transactions of the Central Government:\n\n1. Payment of interest on its old loans\n\n2. Dividend received from a public sector company\n\n3. Money raised through the sale of Treasury Bills\n\n4. Purchase of shares in a company\n\nHow many of the above are a part of the capital budget?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Union Budget has a revenue part and a capital part. The capital budget mainly has the loans that the Government takes, and the money that it spends on assets or lends to others.\n\n- **Item 1: revenue budget.** Paying interest does not create any asset, so it is revenue expenditure.\n- **Item 2: revenue budget.** This is a regular income on money that was invested earlier, so it is a revenue receipt.\n- **Item 3: capital budget.** Treasury Bills are a way of borrowing, and borrowed money is a capital receipt.\n- **Item 4: capital budget.** Shares are an asset, so the money spent on them is a capital payment.\n\nItems 2 and 4 show the difference well. Buying shares is a capital payment, because the Government gets an asset. The dividend that these shares bring in later is a revenue receipt.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following transactions of the Central Government:",
+   "ask": "How many of the above are a part of the capital budget?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Payment of interest on its old loans",
+     "truth": false,
+     "why": "Paying interest does not create any asset, so it is revenue expenditure."
+    },
+    {
+     "label": "2",
+     "text": "Dividend received from a public sector company",
+     "truth": false,
+     "why": "This is a regular income on money that was invested earlier, so it is a revenue receipt."
+    },
+    {
+     "label": "3",
+     "text": "Money raised through the sale of Treasury Bills",
+     "truth": true,
+     "why": "Treasury Bills are a way of borrowing, and borrowed money is a capital receipt."
+    },
+    {
+     "label": "4",
+     "text": "Purchase of shares in a company",
+     "truth": true,
+     "why": "Shares are an asset, so the money spent on them is a capital payment."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Non-tax receipts, a part of the revenue receipts, mainly consist of interest and dividend on investments made by the Government; revenue expenditure includes interest payments on debt; broadly, expenditure that does not create assets for the Government of India is revenue expenditure.",
+    "basis": "Key to Budget Documents 2026-27: https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf"
+   },
+   {
+    "claim": "Capital receipts include market loans and borrowings through the sale of Treasury Bills; capital payments include the acquisition of assets, investments in shares, and loans to States and others.",
+    "basis": "Key to Budget Documents 2026-27: https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n28-2",
+  "point": "28.1",
+  "stem": "The Central Government takes a loan from the World Bank and uses the money to pay the salaries of its staff. How are the two sides of this transaction shown in the Union Budget?",
+  "options": {
+   "a": "The loan as a revenue receipt and the salaries as capital expenditure",
+   "b": "The loan as a revenue receipt and the salaries as revenue expenditure",
+   "c": "The loan as a capital receipt and the salaries as capital expenditure",
+   "d": "The loan as a capital receipt and the salaries as revenue expenditure"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Each side is judged on its own. A loan has to be paid back, so it is a capital receipt, whether it comes from people in India, a foreign government or a foreign body. Salaries are a part of the normal running of the Government and create no asset, so they are revenue expenditure.\n\nThe use of the money does not change the nature of the receipt. A loan spent on salaries is still a capital receipt, and salaries paid out of a loan are still revenue expenditure. The source of the money does not turn a day-to-day cost into an investment.",
+  "facts": [
+   {
+    "claim": "Capital receipts include loans raised by the Government and loans received from foreign Governments and bodies; revenue expenditure is for the normal running of Government Departments and, broadly, does not create assets.",
+    "basis": "Key to Budget Documents 2026-27: https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf"
+   },
+   {
+    "claim": "Receipts that create a liability are capital receipts; salaries and pensions are among the main items of revenue expenditure.",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, chapter 5 (Reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n28-3",
+  "point": "28.2",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIndian Railways pays a yearly dividend to the Central Government on the capital invested in it.\n\n**Statement II:**  \nThe money that Indian Railways needs from the Budget is asked for in one of the Demands for Grants of the Union Budget.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The Railways had a separate budget till 2016-17. This budget was merged with the Union Budget from 2017-18.\n\n- **Statement I: not correct.** It did so before the merger. From 2017-18 the capital on which the dividend was paid has been wiped off, so the Railways has no dividend to pay.\n- **Statement II: correct.** In 2026-27 it is Demand No. 85, of the Ministry of Railways. The amounts then become a part of the main Appropriation Bill.\n\nThe merger did not make the Railways an ordinary office. It is still run as a commercial undertaking of the Government and keeps its freedom in day-to-day work. The separate budget had begun in 1924. It went on as a custom and was not required by the Constitution.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Indian Railways pays a yearly dividend to the Central Government on the capital invested in it.",
+     "truth": false,
+     "why": "It did so before the merger. From 2017-18 the capital on which the dividend was paid has been wiped off, so the Railways has no dividend to pay."
+    },
+    {
+     "label": "2",
+     "text": "The money that Indian Railways needs from the Budget is asked for in one of the Demands for Grants of the Union Budget.",
+     "truth": true,
+     "why": "In 2026-27 it is Demand No. 85, of the Ministry of Railways. The amounts then become a part of the main Appropriation Bill."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "From Budget 2017-18 the Railway budget is merged with the General budget; the capital at charge of the Railways will be wiped off and there will be no dividend liability from 2017-18; the appropriations for Railways form part of the main Appropriation Bill; Railways stay a departmentally run commercial undertaking with functional autonomy; the separate budget started in 1924 and continued as a convention.",
+    "basis": "Press Information Bureau text of the Cabinet decision on budgetary reforms, 22 September 2016 (SCC Online): https://www.scconline.com/blog/post/2016/09/22/cabinet-approves-landmark-budgetary-reforms/"
+   },
+   {
+    "claim": "Demand No. 85 is of the Ministry of Railways.",
+    "basis": "Notes on Demands for Grants 2026-27, Demand No. 85: https://www.indiabudget.gov.in/doc/eb/sbe85.pdf"
+   },
+   {
+    "claim": "From 2017-18 the Budget and the Demands for Grants of the Railways are presented with the Union Budget.",
+    "basis": "Key to Budget Documents 2026-27: https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n28-4",
+  "point": "28.3",
+  "asOf": "2026-12-21",
+  "stem": "The Union Budget stopped dividing its spending into Plan and Non-Plan from 2017-18. With reference to this change, consider the following statements:\n\n1. The practice of setting aside money for the Scheduled Castes and the Scheduled Tribes ended with it.\n\n2. One of the reasons given for it was that the upkeep of existing assets had been neglected.\n\n3. The division of spending into revenue and capital was also dropped.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Under the old system, the money for one service could be split between two heads. This made it hard to find the full cost of the service or to link the money with results.\n\n- **Statement 1: not correct.** The Cabinet decided that this practice would go on. The Budget still has separate statements of the money meant for the two groups.\n- **Statement 2: correct.** Governments favoured Plan spending. Essential spending on the upkeep of assets was neglected as a result.\n- **Statement 3: not correct.** This division stays, and the Budget now rests on it. The Constitution itself asks for spending on the revenue account to be shown apart from other spending.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Union Budget stopped dividing its spending into Plan and Non-Plan from 2017-18. With reference to this change, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The practice of setting aside money for the Scheduled Castes and the Scheduled Tribes ended with it.",
+     "truth": false,
+     "why": "The Cabinet decided that this practice would go on. The Budget still has separate statements of the money meant for the two groups."
+    },
+    {
+     "label": "2",
+     "text": "One of the reasons given for it was that the upkeep of existing assets had been neglected.",
+     "truth": true,
+     "why": "Governments favoured Plan spending. Essential spending on the upkeep of assets was neglected as a result."
+    },
+    {
+     "label": "3",
+     "text": "The division of spending into revenue and capital was also dropped.",
+     "truth": false,
+     "why": "This division stays, and the Budget now rests on it. The Constitution itself asks for spending on the revenue account to be shown apart from other spending."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Plan and Non-Plan were merged from 2017-18 with the earmarking of funds for the Scheduled Castes Sub-Plan and Tribal Sub-Plan continuing; the split gave a fragmented view, made it difficult to ascertain the cost of delivering a service and to link outlays to outcomes; the bias for Plan expenditure led to neglect of the maintenance of assets; the focus is now on revenue and capital expenditure.",
+    "basis": "Press Information Bureau text of the Cabinet decision on budgetary reforms, 22 September 2016 (SCC Online): https://www.scconline.com/blog/post/2016/09/22/cabinet-approves-landmark-budgetary-reforms/"
+   },
+   {
+    "claim": "Statements 10A and 10B show the allocations for the welfare of Scheduled Castes and Scheduled Tribes.",
+    "basis": "Expenditure Profile 2026-27, Statement 10A: https://www.indiabudget.gov.in/doc/eb/stat10a.pdf and Statement 10B: https://www.indiabudget.gov.in/doc/eb/stat10b.pdf"
+   },
+   {
+    "claim": "The Annual Financial Statement distinguishes expenditure on revenue account from other expenditure.",
+    "basis": "Constitution of India, Article 112(2); Key to Budget Documents 2026-27: https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n28-5",
+  "point": "28.4",
+  "stem": "Consider the following pairs:\n\n|  | What a department does | Way of budgeting |\n| --- | --- | --- |\n| 1. | It takes last year's budget as given and explains only the changes | Incremental budgeting |\n| 2. | It justifies the full cost of a twenty-year-old scheme as if the scheme were new | Zero-based budgeting |\n| 3. | It sets the cost of each programme beside the work done with it, such as kilometres of road built | Performance budgeting |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "All three pairs",
+   "d": "None of the pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The three ways ask different questions. What has changed since last year? Is this spending needed at all? How much work was done with the money?\n\n- **Pair 1: correct.** The base of last year is taken as approved. Only the difference has to be justified.\n- **Pair 2: correct.** Every item starts from zero and has to be approved again, without looking at what was spent on it before.\n- **Pair 3: correct.** The stress is on the work done. The report shows how much of the planned work was finished with the money.\n\nZero-based budgeting can bring out wasteful and outdated spending. The price is that it takes more time than incremental budgeting, and it is hard to use where results cannot be measured easily.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It takes last year's budget as given and explains only the changes – Incremental budgeting",
+     "truth": true,
+     "why": "The base of last year is taken as approved. Only the difference has to be justified."
+    },
+    {
+     "label": "2",
+     "text": "It justifies the full cost of a twenty-year-old scheme as if the scheme were new – Zero-based budgeting",
+     "truth": true,
+     "why": "Every item starts from zero and has to be approved again, without looking at what was spent on it before."
+    },
+    {
+     "label": "3",
+     "text": "It sets the cost of each programme beside the work done with it, such as kilometres of road built – Performance budgeting",
+     "truth": true,
+     "why": "The stress is on the work done. The report shows how much of the planned work was finished with the money."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "What a department does",
+    "Way of budgeting"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "In incremental budgeting, officers justify only variances versus past years, on the assumption that the baseline is automatically approved; in zero-based budgeting every line item must be approved, with no reference to the previous level of expenditure.",
+    "basis": "Government of Goa, Budget Manual, chapter 11: https://goabudget.gov.in/assets/documents/Budget_Manual%20final.pdf"
+   },
+   {
+    "claim": "Zero-based budgeting identifies wasteful and obsolete expenses, is more time-consuming than incremental budgeting, and is problematic for departments with intangible outputs.",
+    "basis": "Government of Goa, Budget Manual, chapter 11: https://goabudget.gov.in/assets/documents/Budget_Manual%20final.pdf"
+   },
+   {
+    "claim": "The performance budget of the ministries of the Union Government captured the physical targets achieved and extended budget management to output; it was followed by the outcome budget.",
+    "basis": "Journal of Defence Studies, IDSA: https://www.idsa.in/publisher/system/files/jds_5_2_smishra.pdf"
+   },
+   {
+    "claim": "The Performance Budget evaluates whether the money has been spent for the purpose for which it was sanctioned and the outcome of the fund usage.",
+    "basis": "Government of Goa, Budget Manual, chapter 11: https://goabudget.gov.in/assets/documents/Budget_Manual%20final.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n28-6",
+  "point": "28.5",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Gender Budget Statement of the Union Government, consider the following statements:\n\n1. A separate statement of this kind was included in the Budget documents of 2005-06.\n\n2. It covers schemes of ministries other than the Ministry of Women and Child Development.\n\n3. The money shown in it comes on top of the amounts in the Demands for Grants of the ministries.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The statement picks out, from the whole Budget, the money that is meant to benefit women and girls.\n\n- **Statement 1: correct.** The Finance Minister announced it in the Budget Speech of that year. It covered ten Demands for Grants.\n- **Statement 2: correct.** In 2026-27, for example, it has schemes of agriculture, external affairs, and housing and urban affairs.\n- **Statement 3: not correct.** It adds no new money. It shows how much of the money already given to the ministries is meant for women and girls.\n\nSo a gender budget is not a second budget for women. It is a way of looking at the ordinary Budget and asking whom the money reaches.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Gender Budget Statement of the Union Government, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A separate statement of this kind was included in the Budget documents of 2005-06.",
+     "truth": true,
+     "why": "The Finance Minister announced it in the Budget Speech of that year. It covered ten Demands for Grants."
+    },
+    {
+     "label": "2",
+     "text": "It covers schemes of ministries other than the Ministry of Women and Child Development.",
+     "truth": true,
+     "why": "In 2026-27, for example, it has schemes of agriculture, external affairs, and housing and urban affairs."
+    },
+    {
+     "label": "3",
+     "text": "The money shown in it comes on top of the amounts in the Demands for Grants of the ministries.",
+     "truth": false,
+     "why": "It adds no new money. It shows how much of the money already given to the ministries is meant for women and girls."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Budget documents of 2005-06 included a separate statement highlighting the gender sensitivities of the budgetary allocations under 10 demands for grants.",
+    "basis": "Budget Speech 2005-06, paragraph 25: https://www.indiabudget.gov.in/doc/bspeech/bs200506.pdf"
+   },
+   {
+    "claim": "The statement indicates budget provisions under different schemes for the benefit of women and girls; it lists schemes under the Demands of the Department of Agriculture and Farmers Welfare, the Ministry of External Affairs and the Ministry of Housing and Urban Affairs, among others.",
+    "basis": "Gender Budget, Statement 13 of the Expenditure Profile 2026-27: https://www.indiabudget.gov.in/doc/eb/stat13.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n28-7",
+  "point": "28.5",
+  "asOf": "2026-12-21",
+  "stem": "A scheme of the Central Government sets aside one-fifth of its money for women and girls. Where does the scheme appear in the Gender Budget Statement of the Union Budget for 2026-27?",
+  "options": {
+   "a": "In Part A",
+   "b": "In Part B",
+   "c": "In Part C",
+   "d": "It does not appear in the statement"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "One-fifth is 20 per cent. The statement places a scheme by the share of its money that is meant for women and girls. Part C is for schemes in which this share is below 30 per cent.\n\nPart A is for schemes in which all the money is meant for women and girls. Part B is for schemes in which 30 to 99 per cent is meant for them. The last option would have been right for an earlier statement: the one in the interim Budget of February 2024 had only Parts A and B, so a scheme with a share below 30 per cent had no place in it. Part C was there in the full Budget of July 2024.",
+  "facts": [
+   {
+    "claim": "Part A: 100 per cent provision for women and girls; Part B: 30 to 99 per cent; Part C: below 30 per cent.",
+    "basis": "Gender Budget, Statement 13 of the Expenditure Profile 2026-27: https://www.indiabudget.gov.in/doc/eb/stat13.pdf"
+   },
+   {
+    "claim": "The statement in the interim Budget 2024-25 had two parts, A and B.",
+    "basis": "Expenditure Profile 2024-25 (Interim), Statement 13: https://www.indiabudget.gov.in/budget2024-25(I)/doc/eb/stat13.pdf"
+   },
+   {
+    "claim": "The statement in the full Budget 2024-25 has three parts, with Part C for schemes below 30 per cent.",
+    "basis": "Expenditure Profile 2024-25, Statement 13: https://www.indiabudget.gov.in/budget2024-25/doc/eb/stat13.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n28-8",
+  "point": "28.6",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Development Action Plans for the Scheduled Castes and for the Scheduled Tribes in the Union Budget, consider the following statements:\n\n1. They were earlier called the Scheduled Caste Sub-Plan and the Tribal Sub-Plan.\n\n2. Their money comes out of the schemes of many ministries.\n\n3. Under the present guidelines, money that is not used for them by the end of the year cannot be carried over to the next year.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The two plans make sure that a part of the ordinary spending of the Government goes to these two groups.\n\n- **Statement 1: correct.** NITI Aayog suggested new names in its guidelines of 2017, since the Budget no longer had a Plan part.\n- **Statement 2: correct.** Each of these ministries sets aside a share of the money of its schemes. In August 2026 the Government said that 38 ministries and departments were doing so for the Scheduled Castes.\n- **Statement 3: correct.** The Union Budget works on a cash basis, and NITI Aayog found that carrying the money over was not feasible. The older guidelines of the Planning Commission had wanted this money to be \"non-lapsable\".\n\nThere is one safeguard within the year. If one scheme cannot use its share, another scheme of the same department can use it, but only for the same group.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Development Action Plans for the Scheduled Castes and for the Scheduled Tribes in the Union Budget, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "They were earlier called the Scheduled Caste Sub-Plan and the Tribal Sub-Plan.",
+     "truth": true,
+     "why": "NITI Aayog suggested new names in its guidelines of 2017, since the Budget no longer had a Plan part."
+    },
+    {
+     "label": "2",
+     "text": "Their money comes out of the schemes of many ministries.",
+     "truth": true,
+     "why": "Each of these ministries sets aside a share of the money of its schemes. In August 2026 the Government said that 38 ministries and departments were doing so for the Scheduled Castes."
+    },
+    {
+     "label": "3",
+     "text": "Under the present guidelines, money that is not used for them by the end of the year cannot be carried over to the next year.",
+     "truth": true,
+     "why": "The Union Budget works on a cash basis, and NITI Aayog found that carrying the money over was not feasible. The older guidelines of the Planning Commission had wanted this money to be \"non-lapsable\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "SCSP and TSP may be renamed DAPSC and DAPST in the new system of budgeting; earmarking is done against the overall allocation for the schemes of the ministries; money not used under one scheme should be used under other schemes of the department for DAPSC or DAPST as the case may be; non-lapsability is not feasible under cash-based budgeting.",
+    "basis": "NITI Aayog, Guidelines for earmarking of funds for DAPSC and DAPST, 2017: https://niti.gov.in/sites/default/files/2019-12/NITI_Aayog_Guideliens_for_SCSP_TSP_2017.pdf"
+   },
+   {
+    "claim": "As per the NITI Aayog Guidelines of 2017, 38 ministries and departments are earmarking funds under the Development Action Plan for Scheduled Castes, earlier known as the Scheduled Caste Sub-Plan.",
+    "basis": "PIB, Funds earmarked for welfare and development of Scheduled Castes under DAPSC, 9 August 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2296754"
+   },
+   {
+    "claim": "Funds not utilised before the close of the financial year stand lapsed.",
+    "basis": "General Financial Rules 2017, updated to 31 January 2026, Rule 62: https://doe.gov.in/files/circulars_document/GFRupdatedupto31012026.pdf"
+   },
+   {
+    "claim": "Earlier guidelines asked for provisions under the two sub-plans to be non-divertible and non-lapsable, and a separate pool was proposed for money left unused by the ministries.",
+    "basis": "Planning Commission, Task Force to review the guidelines on the Scheduled Caste Sub-Plan and the Tribal Sub-Plan, 2010: https://niti.gov.in/sites/default/files/2019-12/SCSP_TSP_Revised_Guidelines_2010.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n28-9",
+  "point": "28.7",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Output Outcome Monitoring Framework, which is presented along with the Union Budget, consider the following statements:\n\n1. In a training scheme for artisans, the number of persons trained is an output, and the number who become self-employed is an outcome.\n\n2. The document presented with the Budget covers every scheme of the Central Government, whatever its size.\n\n3. From 2026-27, the Outcome Budget is presented under this name.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The framework links the money given to a scheme with what the scheme is expected to do. It has three levels: outlay (the money), output and outcome.\n\n- **Statement 1: correct.** An output is what a scheme directly produces and can be counted. An outcome is the improvement that follows from it. The framework uses measures like these for the PM Vishwakarma scheme.\n- **Statement 2: not correct.** It covers the major schemes, those with a budget of ₹500 crore or more in the year. For smaller schemes, the ministry in charge prepares the framework and presents it with its own demands for grants.\n- **Statement 3: correct.** The Outcome Budget had been giving the expected outputs and outcomes of schemes in one document since 2017-18.\n\n**What changed after the book:** the new name came with the Budget for 2026-27. The document of that year covers 172 schemes.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Output Outcome Monitoring Framework, which is presented along with the Union Budget, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In a training scheme for artisans, the number of persons trained is an output, and the number who become self-employed is an outcome.",
+     "truth": true,
+     "why": "An output is what a scheme directly produces and can be counted. An outcome is the improvement that follows from it. The framework uses measures like these for the PM Vishwakarma scheme."
+    },
+    {
+     "label": "2",
+     "text": "The document presented with the Budget covers every scheme of the Central Government, whatever its size.",
+     "truth": false,
+     "why": "It covers the major schemes, those with a budget of ₹500 crore or more in the year. For smaller schemes, the ministry in charge prepares the framework and presents it with its own demands for grants."
+    },
+    {
+     "label": "3",
+     "text": "From 2026-27, the Outcome Budget is presented under this name.",
+     "truth": true,
+     "why": "The Outcome Budget had been giving the expected outputs and outcomes of schemes in one document since 2017-18."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The outlay is the amount provided in the Budget; output is the direct and measurable product of scheme activities; outcomes are the collective results or qualitative improvements; since 2017-18 these are presented in a consolidated Outcome Budget; starting FY 2026-27 the Outcome Budget is presented as the Output Outcome Monitoring Framework; it covers 172 schemes with an outlay of ₹500 crore or more.",
+    "basis": "Output Outcome Monitoring Framework 2026-27: https://www.indiabudget.gov.in/doc/OutcomeBudgetE2026_2027.pdf"
+   },
+   {
+    "claim": "For schemes with an outlay of less than ₹500 crore, the framework is prepared by the ministry or department concerned and presented in Parliament with its Detailed Demand for Grants.",
+    "basis": "Key to Budget Documents 2026-27: https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf"
+   },
+   {
+    "claim": "For PM Vishwakarma the outputs include the number of beneficiaries provided basic training, and the outcomes include the number of registered artisans provided with self-employment.",
+    "basis": "Output Outcome Monitoring Framework 2026-27: https://www.indiabudget.gov.in/doc/OutcomeBudgetE2026_2027.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n28-10",
+  "point": "28.8",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nUnder cash-based accounting, a road repaired in March but paid for in April is shown as an expense of the next financial year.\n\n**Statement II:**  \nBesides its cash accounts, Indian Railways also prepares financial statements on an accrual basis.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "There are two ways to keep accounts. The cash basis records money when it is received or paid. The accrual basis records income when it is earned and an expense when it is incurred, even if no money has moved yet.\n\n- **Statement I: correct.** Cash accounts record an expense when the money is paid out. The payment in April falls in the new financial year.\n- **Statement II: correct.** It began this work in 2014. The system runs in all its zones and was used for the year 2023-24.\n\nBoth statements are correct, but the second is not the reason for the first. Statement I follows from the way in which cash accounts work. On an accrual basis, the same repair would be an expense of the year in which it was done, with the unpaid bill shown as a liability.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under cash-based accounting, a road repaired in March but paid for in April is shown as an expense of the next financial year.",
+     "truth": true,
+     "why": "Cash accounts record an expense when the money is paid out. The payment in April falls in the new financial year."
+    },
+    {
+     "label": "2",
+     "text": "Besides its cash accounts, Indian Railways also prepares financial statements on an accrual basis.",
+     "truth": true,
+     "why": "It began this work in 2014. The system runs in all its zones and was used for the year 2023-24."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Cash basis recognises incomes only when cash is received and expenses when it is paid out; accrual basis recognises incomes when earned and expenses when incurred, with an unpaid expense shown as a payable (liability); a works bill paid after three months is recorded under the cash basis only when the contractor is paid.",
+    "basis": "NITI Aayog and ICAI, Transition to Accrual Accounting: Models and Learnings for Urban Local Bodies: https://www.niti.gov.in/sites/default/files/2023-03/Transition-toAccrualAccounting.pdf"
+   },
+   {
+    "claim": "On Indian Railways, accrual accounting runs parallel to the cash-based accounting system from 1 April 2023.",
+    "basis": "Accounting Reforms on Indian Railways, IRAS Times: https://irastimes.org/professional-articles/journey-of-accrual-accounting-over-indian-railways/"
+   },
+   {
+    "claim": "Indian Railways initiated accrual-based financial statements in 2014; the transition is operational across all its zones for the financial year 2023-24.",
+    "basis": "Outlook Business, Railways' Switch to Accrual-Based Accounting: https://www.outlookbusiness.com/news/railways-switch-to-accrual-based-accounting-to-boost-multilateral-green-financing-icai"
+   }
+  ]
+ },
+ {
+  "id": "n28-11",
+  "point": "28.9",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the way in which money in the Union Budget is released and spent, consider the following statements:\n\n1. As a rule, money that a ministry has not used by the close of the financial year lapses.\n\n2. A rush of spending in the closing months of the year is treated as a breach of financial propriety.\n\n3. Under the SNA-SPARSH system, money for a Centrally Sponsored Scheme leaves the Consolidated Fund of India only when an actual claim is raised from the State.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "When money lapses at the end of March, a department may be tempted to spend it in a hurry. The rules warn against this. A newer payment system also keeps money from lying idle after it is released.\n\n- **Statement 1: correct.** The General Financial Rules also ask ministries to give back in advance the savings that they expect.\n- **Statement 2: correct.** The same rules say so, and ask ministries to keep to a monthly plan of spending.\n- **Statement 3: correct.** Earlier, money was released in bulk and lay idle in bank accounts, while the Government had to borrow to bridge the gap.\n\n**What changed after the book:** in June 2025 the Finance Ministry decided to use SNA-SPARSH for all Centrally Sponsored Schemes from 1 November 2025. Schemes that work by reimbursement are exempt.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the way in which money in the Union Budget is released and spent, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "As a rule, money that a ministry has not used by the close of the financial year lapses.",
+     "truth": true,
+     "why": "The General Financial Rules also ask ministries to give back in advance the savings that they expect."
+    },
+    {
+     "label": "2",
+     "text": "A rush of spending in the closing months of the year is treated as a breach of financial propriety.",
+     "truth": true,
+     "why": "The same rules say so, and ask ministries to keep to a monthly plan of spending."
+    },
+    {
+     "label": "3",
+     "text": "Under the SNA-SPARSH system, money for a Centrally Sponsored Scheme leaves the Consolidated Fund of India only when an actual claim is raised from the State.",
+     "truth": true,
+     "why": "Earlier, money was released in bulk and lay idle in bank accounts, while the Government had to borrow to bridge the gap."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Funds provided during the financial year and not utilised before its close stand lapsed; anticipated savings are surrendered; rush of expenditure, particularly in the closing months, is a breach of financial propriety; ministries adhere to the Monthly Expenditure Plan.",
+    "basis": "General Financial Rules 2017, updated to 31 January 2026, Rule 62: https://doe.gov.in/files/circulars_document/GFRupdatedupto31012026.pdf"
+   },
+   {
+    "claim": "Under SNA SPARSH both Centre and State Consolidated Funds are impacted only when an actual claim is raised from the State; earlier the released funds remained idle in bank accounts and cash mismatches were bridged by borrowed funds; re-imbursement schemes are exempted.",
+    "basis": "Statement 4AA of the Expenditure Profile 2026-27, Status of SNA SPARSH: https://www.indiabudget.gov.in/doc/eb/stat4aa.pdf"
+   },
+   {
+    "claim": "From 1 November 2025 onwards all Centrally Sponsored Schemes are to be implemented through SNA SPARSH in all States and Union Territories with legislature.",
+    "basis": "Department of Expenditure, Office Memorandum of 10 June 2025: https://doe.gov.in/files/circulars_document/OM_dated_10062025_to_all_secys.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n28-12",
+  "point": "28.10",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs:\n\n|  | Fund kept in the Public Account | Use of its money |\n| --- | --- | --- |\n| 1. | Digital Bharat Nidhi | Telecom services in rural and remote areas |\n| 2. | Prarambhik Shiksha Kosh | Scholarships for college students |\n| 3. | Central Road and Infrastructure Fund | Village roads under the Pradhan Mantri Gram Sadak Yojana |\n| 4. | Nirbhaya Fund | Schemes for the safety of women |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2, 3 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "3 and 4 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Ordinary budget money lapses at the end of the year. Money kept in a reserve fund in the Public Account can be carried over to the next year.\n\n- **Pair 1: correct.** It was earlier called the Universal Service Obligation Fund. It pays for projects such as BharatNet.\n- **Pair 2: not correct.** This fund is for schools. It pays for Samagra Shiksha and for the school meals under PM POSHAN. Secondary and higher education have another fund, the Madhyamik and Uchchatar Shiksha Kosh.\n- **Pair 3: correct.** The fund also pays for national highways and railway works.\n- **Pair 4: correct.** Safe City projects and fast track special courts are examples.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Digital Bharat Nidhi – Telecom services in rural and remote areas",
+     "truth": true,
+     "why": "It was earlier called the Universal Service Obligation Fund. It pays for projects such as BharatNet."
+    },
+    {
+     "label": "2",
+     "text": "Prarambhik Shiksha Kosh – Scholarships for college students",
+     "truth": false,
+     "why": "This fund is for schools. It pays for Samagra Shiksha and for the school meals under PM POSHAN. Secondary and higher education have another fund, the Madhyamik and Uchchatar Shiksha Kosh."
+    },
+    {
+     "label": "3",
+     "text": "Central Road and Infrastructure Fund – Village roads under the Pradhan Mantri Gram Sadak Yojana",
+     "truth": true,
+     "why": "The fund also pays for national highways and railway works."
+    },
+    {
+     "label": "4",
+     "text": "Nirbhaya Fund – Schemes for the safety of women",
+     "truth": true,
+     "why": "Safe City projects and fast track special courts are examples."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Fund kept in the Public Account",
+    "Use of its money"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Major reserve funds operated in the Public Account, with their balances and the schemes financed: Universal Service Obligation Fund (BharatNet); Prarambhik Shiksha Kosh (PM POSHAN, Samagra Shiksha); Madhyamik and Uchchatar Shiksha Kosh (UGC, IITs, scholarships); Central Road and Infrastructure Fund (railway safety, national highways, Pradhan Mantri Gram Sadak Yojana); Nirbhaya Fund (Safe City projects, Fast Track Special Courts).",
+    "basis": "Statement 15 of the Expenditure Profile 2026-27, Major Reserve Funds operated in Public Account: https://www.indiabudget.gov.in/doc/eb/vol1.pdf"
+   },
+   {
+    "claim": "The Prarambhik Shiksha Kosh is a non-lapsable reserve fund used for Samagra Shiksha and PM POSHAN.",
+    "basis": "PRS Legislative Research, Demand for Grants 2023-24 Analysis: Education: https://prsindia.org/budgets/parliament/demand-for-grants-2023-24-analysis-education"
+   },
+   {
+    "claim": "The Universal Service Obligation Fund was renamed Digital Bharat Nidhi.",
+    "basis": "PRS Legislative Research, The Telecommunication Bill, 2023 (Act of 2023): https://prsindia.org/billtrack/the-telecommunication-bill-2023"
+   },
+   {
+    "claim": "Digital Bharat Nidhi supports mobile and digital services across the rural and remote areas of the country.",
+    "basis": "Department of Telecommunications, Digital Bharat Nidhi: https://dbn.gov.in/"
+   },
+   {
+    "claim": "Funds in the Union Budget not utilised before the close of the year stand lapsed.",
+    "basis": "General Financial Rules 2017, updated to 31 January 2026, Rule 62: https://doe.gov.in/files/circulars_document/GFRupdatedupto31012026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n28-13",
+  "point": "28.11",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following schemes of the Central Government:\n\n1. PM-KISAN\n\n2. PM Vishwakarma\n\n3. Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana\n\n4. Pradhan Mantri Ujjwala Yojana\n\nHow many of the above are Central Sector Schemes?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "In a Central Sector Scheme, the Centre pays the full cost and carries out the scheme itself. In a Centrally Sponsored Scheme, the Centre and the States share the cost by a fixed pattern, and the States carry it out.\n\n- **Scheme 1: a Central Sector Scheme.** It pays income support to farmers.\n- **Scheme 2: a Central Sector Scheme.** It helps artisans and craftspeople with training, tools and loans.\n- **Scheme 3: not a Central Sector Scheme.** This health scheme is a Centrally Sponsored Scheme, so the States share its cost.\n- **Scheme 4: a Central Sector Scheme.** It has given cooking gas (LPG) connections without a deposit to poor households.\n\nThe names give no clue, since schemes of both kinds may begin with \"Pradhan Mantri\". What matters is who pays and who runs the scheme.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following schemes of the Central Government:",
+   "ask": "How many of the above are Central Sector Schemes?",
+   "items": [
+    {
+     "label": "1",
+     "text": "PM-KISAN",
+     "truth": true,
+     "why": "It pays income support to farmers."
+    },
+    {
+     "label": "2",
+     "text": "PM Vishwakarma",
+     "truth": true,
+     "why": "It helps artisans and craftspeople with training, tools and loans."
+    },
+    {
+     "label": "3",
+     "text": "Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana",
+     "truth": false,
+     "why": "This health scheme is a Centrally Sponsored Scheme, so the States share its cost."
+    },
+    {
+     "label": "4",
+     "text": "Pradhan Mantri Ujjwala Yojana",
+     "truth": true,
+     "why": "It has given cooking gas (LPG) connections without a deposit to poor households."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A Central Sector Scheme is 100 per cent funded by the Union Government and implemented by the Central Government machinery.",
+    "basis": "Indian Economic Service, Arthapedia, Central Sector and Centrally Sponsored Schemes: https://ies.gov.in/arthapedia/concept/central-sector-and-centrally-sponsored-schemes"
+   },
+   {
+    "claim": "Centrally Sponsored Schemes are funded by both the Centre and the States as per the approved sharing pattern and implemented by States; Ayushman Bharat – PMJAY is listed among them.",
+    "basis": "Statement 4AA of the Expenditure Profile 2026-27, Status of SNA SPARSH: https://www.indiabudget.gov.in/doc/eb/stat4aa.pdf"
+   },
+   {
+    "claim": "The list of Central Sector Schemes has Pradhan Mantri Kisan Samman Nidhi, PM Vishwakarma and LPG Connection to Poor Households.",
+    "basis": "Statement 4B of the Expenditure Profile 2026-27, Central Sector Schemes: https://www.indiabudget.gov.in/doc/eb/stat4b.pdf"
+   },
+   {
+    "claim": "PM-KISAN (CS), PM Vishwakarma (CS), LPG Connection to Poor Households – PMUY (CS) and Ayushman Bharat – PMJAY (CSS).",
+    "basis": "Output Outcome Monitoring Framework 2026-27: https://www.indiabudget.gov.in/doc/OutcomeBudgetE2026_2027.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n28-14",
+  "point": "28.11",
+  "asOf": "2026-12-21",
+  "stem": "Under the VB-G RAM G Act, 2025, which provides for rural employment, the Centre fixes an allocation for each State every year. If the spending in a State goes above this allocation, who bears the extra cost?",
+  "options": {
+   "a": "The Central Government",
+   "b": "The State Government",
+   "c": "The Centre and the State in the ratio of 60:40",
+   "d": "The Gram Panchayats of that State"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Act makes this a Centrally Sponsored Scheme. The Centre and the States share the cost, but only up to the allocation that the Centre fixes for a State. The State Government has to pay for anything above it.\n\nThe ratio of 60:40 holds within the allocation, for most States. It is 90:10 for the States of the North-East and the Himalayas, and for Jammu and Kashmir. In Union Territories without a legislature, the Centre pays the whole cost. **What changed after the book:** this Act took the place of the MGNREGA of 2005 and came into force on 1 July 2026. Under the old law, there was no fixed allocation for a State, and the Centre paid the full wages of unskilled workers.",
+  "facts": [
+   {
+    "claim": "The scheme is a Centrally Sponsored Scheme; sharing is 90:10 for North Eastern and Himalayan States and Jammu and Kashmir, and 60:40 for other States and Union Territories with legislature; the Centre bears the entire expense in Union Territories without legislature; the Centre determines State-wise normative allocation; expenditure in excess of it is borne by the State Government.",
+    "basis": "Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, section 22: https://prsindia.org/files/bills_acts/bills_parliament/2025/Viksit_Bharat_G_RAM_G_Act_2025.pdf"
+   },
+   {
+    "claim": "Under MGNREGA the Centre paid 100 per cent of wages, and there was no fixed allocation; the new scheme is being implemented from 1 July 2026.",
+    "basis": "PRS Legislative Research, State of State Finances 2026-27, November 2026: https://prsindia.org/files/budget/SOSF_2026-27.pdf"
+   },
+   {
+    "claim": "The Act came into force on 1 July 2026.",
+    "basis": "News On Air, VB-G RAM G Act to come into force across India from tomorrow, 30 June 2026: https://newsonair.gov.in/vb-g-ram-g-act-to-come-into-force-across-india-from-tomorrow/"
+   },
+   {
+    "claim": "Under MGNREGA the Centre met the full wage cost of unskilled manual work.",
+    "basis": "PRS Legislative Research, The Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) Bill, 2025: https://prsindia.org/billtrack/the-viksit-bharat-%E2%80%93-guarantee-for-rozgar-and-ajeevika-mission-gramin-vb-%E2%80%93-g-ram-g-bill-2025"
+   }
+  ]
+ }
+]

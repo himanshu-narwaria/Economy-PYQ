@@ -7,7 +7,7 @@ folder and needs no server.
 once first (`npm install`, then `npm run build`, below), because the built app is not kept there.
 
 **What is in it now:** the 222 Economy questions of UPSC Prelims GS Paper 1, 2016 to 2026, each in one chapter,
-and 225 new practice questions on chapters 10 to 19 (pillar 1). The other pillars are added step by step (see `../PLAN.md`).
+and 350 new practice questions on chapters 10 to 28 (pillars 1 and 2). The other pillars are added step by step (see `../PLAN.md`).
 The new questions are written by an AI and checked by a second AI, with the source under each one. They are not UPSC
 questions, and "Asked N×" counts UPSC questions only.
 

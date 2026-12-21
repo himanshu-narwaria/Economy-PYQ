@@ -4,8 +4,8 @@ UPSC-style practice questions on every topic in the book's index, arranged in Mr
 that looks and works like the UPSC app (`../UPSC/pyq-app`). Built in 32 short steps. Each step ends with
 something you can open and use.
 
-Written 21 December 2026. **Steps 1 to 10 are done** (21 December 2026), so pillar 1 is complete: open `Open Economy Practice.html`.
-Step 11 is next.
+Written 21 December 2026. **Steps 1 to 15 are done** (21 December 2026), so pillars 1 and 2 are complete: open
+`Open Economy Practice.html`. Step 16 is next.
 
 ## What the index shows
 
@@ -39,8 +39,14 @@ looked up on 21 December 2026; each is confirmed on the official page in its own
 | Index topic | Book, going by its date (pages not seen) | Now |
 |---|---|---|
 | 21, 24.12 Income tax | Income tax **Bill** 2025 | [Income-tax Act, 2025 in force since 1 April 2026](https://www.incometaxindia.gov.in/w/income-tax-act-2025-comes-into-force-from-1st-april-2026) |
+| 21.5 Minimum Alternate Tax | 15%, with a credit | [14%, a final tax, no new credit, from 1 April 2026](https://egazette.gov.in/WriteReadData/2026/271439.pdf) |
+| 21.8 Tax on buy-back of shares | Taxed as a dividend | [Taxed as capital gains, with an extra tax on promoters, from 1 April 2026](https://egazette.gov.in/WriteReadData/2026/271439.pdf) |
+| 22.18, 22.19 GST compensation cess | Collected on luxury and "sin" goods | [Nil on all goods from 1 February 2026](https://taxo.online/latest-news/01-01-2026-compensation-cess-on-all-goods-specified-in-the-schedule-had-been-withdrawn-with-effect-from-1-february-2026/) |
 | 22.13, 22.14 GST rates | 5, 12, 18, 28% | [5% and 18%, plus 40% on select goods, from 22 September 2025](https://www.gstcouncil.gov.in/sites/default/files/Minutes/minutes_56th_gstcm.pdf) |
 | 23.4, 23.5 Finance Commission | 15th FC formula | [16th FC, 2026-31: 41% kept, "contribution to GDP" added](https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31) |
+| 25.3 8th Pay Commission | Announced | [Set up on 3 November 2025, 18 months to report](https://cdnbbsr.s3waas.gov.in/s354b2b21af94108d83c2a909d5b0a6a50/uploads/2026/01/202601081237620179.pdf) |
+| 27.10 Fiscal consolidation | Yearly targets for the fiscal deficit | [Debt of about 50% of GDP by 2030-31](https://www.indiabudget.gov.in/doc/frbm1.pdf) |
+| 28.9 Release of money for schemes | Money sent to States in bulk | [SNA-SPARSH, paid when a claim is raised, for all centrally sponsored schemes from 1 November 2025](https://doe.gov.in/files/circulars_document/OM_dated_10062025_to_all_secys.pdf) |
 | 43.5 to 43.9 Labour laws | Codes passed, not in force | [All four Codes in force since 21 November 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2192463) |
 | 64.7 MGNREGA | 100 days | [Repealed; VB-G RAM G Act, 125 days, from 1 July 2026](https://www.newsonair.gov.in/centre-notifies-implementation-of-viksit-bharat-g-ram-g-act-from-1st-of-july/) |
 | 17.13 Insurance FDI | 74% | [100%, rules notified on 2 May 2026; LIC stays at 20%](https://theprint.in/economy/finance-ministry-notifies-100-pc-fdi-in-insurance-sector-amends-fema-rules/2920380/) |
@@ -124,11 +130,11 @@ Each question step is 25 questions and takes me about 15 to 20 minutes, writing 
 
 | Step | What | Topics |
 |---|---|---|
-| 11 | Budget process; direct taxes | 20.1-20.9, 21.2-21.15 |
-| 12 | Indirect taxes and GST | 22.1-22.24 |
-| 13 | Finance Commission; black money | 23.1-23.8, 24.1-24.17 |
-| 14 | Subsidies, pay, disinvestment, capex; deficits | 25.1-25.5, 26.2-26.4, 27.2-27.9 |
-| 15 | FRBM, State finances; types of budget | 27.10-27.18, 28.1-28.11 |
+| 11 (done) | Budget process; direct taxes. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 7 questions and the sources of 2 more | 20.1-20.9, 21.2-21.15 |
+| 12 (done) | Indirect taxes and GST. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 7 questions and the sources of 1 more | 22.1-22.24 |
+| 13 (done) | Finance Commission; black money. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 8 questions. One of them was partly rewritten because it repeated an idea from step 11 | 23.1-23.8, 24.1-24.17 |
+| 14 (done) | Subsidies, pay, disinvestment, capex; deficits. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 11 questions and the sources of 1 more | 25.1-25.5, 26.2-26.4, 27.2-27.9 |
+| 15 (done) | FRBM, State finances; types of budget. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 10 questions. One question was replaced during the check because it repeated step 14 | 27.10-27.18, 28.1-28.11 |
 
 **Pillar 3: International Trade and BoP**
 
@@ -185,6 +191,19 @@ Before Prelims 2027, about April, the dated facts need one more check, because B
 | National Social Assistance Programme: new guidelines are due | n18-12, n18-13 |
 | Futures in seven farm goods are stopped until 31 March 2027 | n16-33 |
 | Tax rates in Budget 2027 | n16-32 |
+
+**Pillar 2: likely to change first**
+
+| What to look for | Questions |
+|---|---|
+| Three Bills to amend the GST Acts, introduced on 21 December 2026 (arrest, prosecution limits) | n22-24 |
+| Foreign assets disclosure scheme: closes on 31 December 2026 | n24-4 |
+| Supreme Court, January 2027: review of the 2022 money laundering judgment | n24-3 |
+| Sale of IDBI Bank: approvals by the RBI and the Competition Commission | n26-1 |
+| Budget 2027: tax slabs, MAT, buy-back, TCS, STT, debt figures, SASCI terms, Gender Budget, Outcome Budget | n21-4, n21-7, n21-9, n21-12, n21-15, n26-5, n27-14, n28-7, n28-9 |
+| Petrol and diesel under GST; taxes on tobacco and pan masala | n22-25, n22-4 |
+| Supreme Court: Kerala's case on borrowing; the case on "freebies" | n27-21, n27-23 |
+| 8th Pay Commission: report due by May 2027 | n25-5 |
 
 ## Choices made for you (say so if you want any changed)
 

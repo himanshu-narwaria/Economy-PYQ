@@ -1,0 +1,617 @@
+[
+ {
+  "id": "n23-1",
+  "point": "23.1",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Finance Commission of India, consider the following statements:\n\n1. The President can set up a new Finance Commission before five years are over, if the President considers it necessary.\n\n2. The qualifications for becoming a member of the Commission are listed in the Constitution itself.\n\n3. Its recommendations have to be laid before each House of Parliament with a note on the action taken on them.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Constitution creates the **Finance Commission** and says what happens to its report. The details about its members are in an ordinary law.\n\n- **Statement 1: correct.** Article 280 says that a Commission is set up at the end of every fifth year \"or at such earlier time as the President considers necessary\".\n- **Statement 2: not correct.** The Constitution leaves them to Parliament. They are in the Finance Commission (Miscellaneous Provisions) Act, 1951.\n- **Statement 3: correct.** Article 281 asks for this. The note is called an explanatory memorandum.\n\nThe report of the 16th Finance Commission for 2026-31 was laid in Parliament in February 2026 with such a memorandum. In it the Government said which recommendations it had accepted and which it would still examine.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Finance Commission of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The President can set up a new Finance Commission before five years are over, if the President considers it necessary.",
+     "truth": true,
+     "why": "Article 280 says that a Commission is set up at the end of every fifth year \"or at such earlier time as the President considers necessary\"."
+    },
+    {
+     "label": "2",
+     "text": "The qualifications for becoming a member of the Commission are listed in the Constitution itself.",
+     "truth": false,
+     "why": "The Constitution leaves them to Parliament. They are in the Finance Commission (Miscellaneous Provisions) Act, 1951."
+    },
+    {
+     "label": "3",
+     "text": "Its recommendations have to be laid before each House of Parliament with a note on the action taken on them.",
+     "truth": true,
+     "why": "Article 281 asks for this. The note is called an explanatory memorandum."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 280(1): a Commission is constituted at the expiration of every fifth year or at such earlier time as the President considers necessary. Article 280(2): Parliament may by law determine the qualifications of members.",
+    "basis": "The Constitution of India, as on 1 May 2024, Ministry of Law and Justice: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "Article 281: every recommendation is laid before each House with an explanatory memorandum as to the action taken.",
+    "basis": "The Constitution of India, as on 1 May 2024, Ministry of Law and Justice: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "The 1951 Act lays down the qualifications of the Chairman and members.",
+    "basis": "The Finance Commission (Miscellaneous Provisions) Act, 1951, Finance Commission of India: https://fincomindia.nic.in/finance-commission-act"
+   },
+   {
+    "claim": "The report of the 16th Finance Commission for 2026-27 to 2030-31 was laid with the memorandum in pursuance of Article 281; some recommendations accepted, others to be examined separately.",
+    "basis": "Explanatory Memorandum as to the Action Taken on the Recommendations Made by the Sixteenth Finance Commission, February 2026: https://www.indiabudget.gov.in/doc/16fc.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n23-2",
+  "point": "23.2",
+  "asOf": "2026-12-21",
+  "stem": "The Finance Commission (Miscellaneous Provisions) Act, 1951 lays down one qualification for the Chairman and others for the members. Which one of the following is the qualification laid down for the **Chairman**?",
+  "options": {
+   "a": "Special knowledge of economics",
+   "b": "Being qualified to be a Judge of a High Court",
+   "c": "Special knowledge of the finances and accounts of the Government",
+   "d": "Experience in public affairs"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Chairman has to be a person with **experience in public affairs**. The law does not ask that he or she be an economist or a judge.\n\nThe other three options are for the four members. A member must be qualified to be a High Court Judge, or have special knowledge of the finances and accounts of the Government, or wide experience in financial matters and administration, or special knowledge of economics.\n\nMembers can be whole-time or part-time. The 16th Finance Commission had Arvind Panagariya as Chairman. It also had part-time members: Soumya Kanti Ghosh and, from June 2025, T. Rabi Sankar, a Deputy Governor of the Reserve Bank of India.",
+  "facts": [
+   {
+    "claim": "The Chairman is selected from among persons who have had experience in public affairs; the four other members from the four listed groups; members give whole-time or part-time service.",
+    "basis": "The Finance Commission (Miscellaneous Provisions) Act, 1951, Finance Commission of India: https://fincomindia.nic.in/finance-commission-act"
+   },
+   {
+    "claim": "Arvind Panagariya was Chairman of the 16th Finance Commission; Soumya Kanti Ghosh and, by a notification of 7 June 2025, T. Rabi Sankar were part-time members.",
+    "basis": "Report of the Sixteenth Finance Commission, Volume I, for 2026-31: https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n23-3",
+  "point": "23.3",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the terms of reference given to the **Sixteenth** Finance Commission, consider the following statements:\n\n1. It was told to use the population figures of the 2011 Census.\n\n2. It was asked for steps to raise the funds of a State so that the State can support its Panchayats and Municipalities.\n\n3. It was allowed to review how the work of disaster management is paid for.\n\n4. It was asked to examine whether revenue deficit grants should be given at all.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The terms of the **16th** Finance Commission were short and close to the words of the Constitution. The terms of the **15th** had many more directions.\n\n- **Statement 1: not correct.** This order was given to the 15th Finance Commission. The terms of the 16th do not name any Census. It chose the 2011 figures itself.\n- **Statement 2: correct.** The Constitution itself gives every Finance Commission this duty, and the terms repeat it.\n- **Statement 3: correct.** The terms say that it \"may review the present arrangements on financing Disaster Management initiatives\".\n- **Statement 4: not correct.** This too was in the terms of the 15th Finance Commission, not of the 16th.\n\nThe 16th Commission was not asked about revenue deficit grants, but it recommended none. It also gave no grants for single sectors or single States.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the terms of reference given to the **Sixteenth** Finance Commission, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It was told to use the population figures of the 2011 Census.",
+     "truth": false,
+     "why": "This order was given to the 15th Finance Commission. The terms of the 16th do not name any Census. It chose the 2011 figures itself."
+    },
+    {
+     "label": "2",
+     "text": "It was asked for steps to raise the funds of a State so that the State can support its Panchayats and Municipalities.",
+     "truth": true,
+     "why": "The Constitution itself gives every Finance Commission this duty, and the terms repeat it."
+    },
+    {
+     "label": "3",
+     "text": "It was allowed to review how the work of disaster management is paid for.",
+     "truth": true,
+     "why": "The terms say that it \"may review the present arrangements on financing Disaster Management initiatives\"."
+    },
+    {
+     "label": "4",
+     "text": "It was asked to examine whether revenue deficit grants should be given at all.",
+     "truth": false,
+     "why": "This too was in the terms of the 15th Finance Commission, not of the 16th."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Terms of reference of the 16th Finance Commission: sharing of net proceeds of taxes, grants-in-aid, measures to augment the Consolidated Fund of a State for Panchayats and Municipalities; it may review the arrangements on financing disaster management.",
+    "basis": "Report of the Sixteenth Finance Commission, Volume I, for 2026-31: https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+   },
+   {
+    "claim": "The terms of the 15th Finance Commission said that it shall use the population data of 2011 and that it may examine whether revenue deficit grants be provided at all.",
+    "basis": "Fifteenth Finance Commission, Report for the Year 2020-21, November 2019: https://fincomindia.nic.in/asset/pdf/commission-reports/XVFC_202021%20Report_English_Web.pdf"
+   },
+   {
+    "claim": "The 16th Finance Commission recommended no revenue deficit grants, no sector-specific and no State-specific grants.",
+    "basis": "Explanatory Memorandum as to the Action Taken on the Recommendations Made by the Sixteenth Finance Commission, February 2026: https://www.indiabudget.gov.in/doc/16fc.pdf"
+   },
+   {
+    "claim": "Article 280(3) makes these measures for Panchayats and Municipalities a duty of the Commission.",
+    "basis": "The Constitution of India, as on 1 May 2024, Ministry of Law and Justice: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n23-4",
+  "point": "23.4",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following receipts of the Union Government:\n\n1. Central Goods and Services Tax\n\n2. Corporation tax\n\n3. Dividends from public sector enterprises\n\n4. Agriculture Infrastructure and Development Cess\n\nHow many of the above are shared with the States under the recommendations of the Finance Commission on tax devolution?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Only **taxes** go into the \"divisible pool\", the money from which the States get their share. Cesses, surcharges and non-tax revenue stay outside it.\n\n- **Item 1: shared.** Clause (1A) of Article 270 adds this tax to those that are shared with the States.\n- **Item 2: shared.** It is a tax in the Union List, and Article 270 makes it shareable. The surcharge and the cess collected along with it stay with the Union.\n- **Item 3: not shared.** This is non-tax revenue. The Constitution provides only for the sharing of taxes.\n- **Item 4: not shared.** It is a cess, collected for a stated purpose. Article 270 keeps every such cess out of the sharing.\n\nThe pool counts taxes after taking away the cost of collecting them. The Comptroller and Auditor-General of India certifies this amount. **What changed after the book:** the Government has accepted the 16th Finance Commission's advice to keep the States' share at 41 per cent of this pool for 2026-31.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following receipts of the Union Government:",
+   "ask": "How many of the above are shared with the States under the recommendations of the Finance Commission on tax devolution?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Central Goods and Services Tax",
+     "truth": true,
+     "why": "Clause (1A) of Article 270 adds this tax to those that are shared with the States."
+    },
+    {
+     "label": "2",
+     "text": "Corporation tax",
+     "truth": true,
+     "why": "It is a tax in the Union List, and Article 270 makes it shareable. The surcharge and the cess collected along with it stay with the Union."
+    },
+    {
+     "label": "3",
+     "text": "Dividends from public sector enterprises",
+     "truth": false,
+     "why": "This is non-tax revenue. The Constitution provides only for the sharing of taxes."
+    },
+    {
+     "label": "4",
+     "text": "Agriculture Infrastructure and Development Cess",
+     "truth": false,
+     "why": "It is a cess, collected for a stated purpose. Article 270 keeps every such cess out of the sharing."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 270: taxes in the Union List are shared, except the listed duties, surcharges and any cess levied for specific purposes; clause (1A) adds the tax collected by the Union under Article 246A(1), which is the Central GST. Article 279: net proceeds are after the cost of collection and are certified by the Comptroller and Auditor-General.",
+    "basis": "The Constitution of India, as on 1 May 2024, Ministry of Law and Justice: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "The Constitution does not permit the sharing of non-tax revenues of the Union, nor the inclusion of cesses and surcharges in the divisible pool (para 7.47).",
+    "basis": "Report of the Sixteenth Finance Commission, Volume I, for 2026-31: https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+   },
+   {
+    "claim": "The Agriculture Infrastructure and Development Cess is levied to finance agriculture infrastructure and other development; dividends of public sector enterprises are non-tax revenue.",
+    "basis": "Receipt Budget, 2026-2027: https://www.indiabudget.gov.in/doc/rec/allrec.pdf"
+   },
+   {
+    "claim": "The States' share is kept at 41 per cent of the net proceeds; accepted by the Government.",
+    "basis": "Explanatory Memorandum as to the Action Taken on the Recommendations Made by the Sixteenth Finance Commission, February 2026: https://www.indiabudget.gov.in/doc/16fc.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n23-5",
+  "point": "23.5",
+  "asOf": "2026-12-21",
+  "stem": "The Sixteenth Finance Commission used several criteria to divide the States' share of central taxes among the States. Consider the following pairs:\n\n|  | Criterion | What gives a State a larger share under it |\n| --- | --- | --- |\n| 1. | Per capita GSDP distance | An income per person far below that of the richest large States |\n| 2. | Demographic performance | A bigger fall in its fertility rate |\n| 3. | Forest | A larger part of the country's forest and of its increase |\n| 4. | Contribution to GDP | A faster growth of its economy |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1, 2 and 3 only",
+   "c": "2 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Look at what each criterion really measures: distance in income per person, slow population growth, forest, and size of the economy.\n\n- **Pair 1: correct.** GSDP is the gross domestic product of a State. The poorer a State is per person, the more it gets. The yardstick is the average of the three highest States, leaving out Goa and Sikkim.\n- **Pair 2: not correct.** The 15th Commission used the fertility rate. The 16th uses slow **population growth** between the 1971 and 2011 Censuses.\n- **Pair 3: correct.** The two parts count in the ratio of 80:20. The increase is measured from 2015 to 2023.\n- **Pair 4: not correct.** What counts is the **size** of the State's economy, not its speed. The square root of the size is taken, which softens the gap between big and small States.\n\n**What changed after the book:** for 2026-31 the weights are income distance 42.5 per cent, population 17.5 per cent, and 10 per cent each for area, forest, demographic performance and contribution to GDP.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "The Sixteenth Finance Commission used several criteria to divide the States' share of central taxes among the States. Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Per capita GSDP distance – An income per person far below that of the richest large States",
+     "truth": true,
+     "why": "GSDP is the gross domestic product of a State. The poorer a State is per person, the more it gets. The yardstick is the average of the three highest States, leaving out Goa and Sikkim."
+    },
+    {
+     "label": "2",
+     "text": "Demographic performance – A bigger fall in its fertility rate",
+     "truth": false,
+     "why": "The 15th Commission used the fertility rate. The 16th uses slow **population growth** between the 1971 and 2011 Censuses."
+    },
+    {
+     "label": "3",
+     "text": "Forest – A larger part of the country's forest and of its increase",
+     "truth": true,
+     "why": "The two parts count in the ratio of 80:20. The increase is measured from 2015 to 2023."
+    },
+    {
+     "label": "4",
+     "text": "Contribution to GDP – A faster growth of its economy",
+     "truth": false,
+     "why": "What counts is the **size** of the State's economy, not its speed. The square root of the size is taken, which softens the gap between big and small States."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Criterion",
+    "What gives a State a larger share under it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Paras 8.86 to 8.95 and Table 8.8: total fertility rate replaced with population growth between 1971 and 2011; forest share and increase from 2015 to 2023 in the ratio 80:20; benchmark is the average of the top three States, excluding Goa and Sikkim; contribution to GDP measured by the square root of GSDP; weights 17.5, 10, 10, 10, 42.5 and 10.",
+    "basis": "Report of the Sixteenth Finance Commission, Volume I, for 2026-31: https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+   },
+   {
+    "claim": "The Government accepted the recommendations on horizontal devolution.",
+    "basis": "Explanatory Memorandum as to the Action Taken on the Recommendations Made by the Sixteenth Finance Commission, February 2026: https://www.indiabudget.gov.in/doc/16fc.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n23-6",
+  "point": "23.6",
+  "asOf": "2026-12-21",
+  "stem": "It has been suggested that the Finance Commission should be given a permanent status. In this context, consider the following statements:\n\n1. The law does not allow a member of one Finance Commission to be appointed again.\n\n2. The law does not fix the length of a member's term; the order appointing the member does.\n\n3. According to one form of the suggestion, a smaller Commission would work in the gap between two full Commissions.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Today the Finance Commission is a body that is set up afresh, normally every five years. A **permanent status** would keep it alive in between.\n\n- **Statement 1: not correct.** The 1951 Act says that a member \"shall be eligible for reappointment\". Ajay Narayan Jha was a member of the 15th and then of the 16th Commission.\n- **Statement 2: correct.** Members hold office for the period given in the President's order.\n- **Statement 3: correct.** Shaktikanta Das, then Governor of the Reserve Bank of India, described this in 2019. He said the Commission could work as a \"leaner entity\" in between and look at problems in carrying out the recommendations.\n\nThe reason given is that States need some certainty about the money they will get, so one Commission should not differ too much from the one before. This is still an idea. Article 280 continues to speak of a new Commission every fifth year, or earlier.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "It has been suggested that the Finance Commission should be given a permanent status. In this context, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The law does not allow a member of one Finance Commission to be appointed again.",
+     "truth": false,
+     "why": "The 1951 Act says that a member \"shall be eligible for reappointment\". Ajay Narayan Jha was a member of the 15th and then of the 16th Commission."
+    },
+    {
+     "label": "2",
+     "text": "The law does not fix the length of a member's term; the order appointing the member does.",
+     "truth": true,
+     "why": "Members hold office for the period given in the President's order."
+    },
+    {
+     "label": "3",
+     "text": "According to one form of the suggestion, a smaller Commission would work in the gap between two full Commissions.",
+     "truth": true,
+     "why": "Shaktikanta Das, then Governor of the Reserve Bank of India, described this in 2019. He said the Commission could work as a \"leaner entity\" in between and look at problems in carrying out the recommendations."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Every member holds office for the period specified in the order of the President and is eligible for reappointment.",
+    "basis": "The Finance Commission (Miscellaneous Provisions) Act, 1951, Finance Commission of India: https://fincomindia.nic.in/finance-commission-act"
+   },
+   {
+    "claim": "Ajay Narayan Jha, former member of the 15th Finance Commission, was appointed a member of the 16th.",
+    "basis": "Report of the Sixteenth Finance Commission, Volume I, for 2026-31: https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+   },
+   {
+    "claim": "Para 7.1: need to give permanent status; a leaner entity in the intervening period, which can address issues arising from implementation; some certainty in the flow of funds to the States.",
+    "basis": "Shaktikanta Das, Some thoughts on fiscal federalism, 19 March 2019, Bank for International Settlements: https://www.bis.org/review/r190319f.htm"
+   },
+   {
+    "claim": "Article 280(1): a Finance Commission is constituted at the expiration of every fifth year or earlier.",
+    "basis": "The Constitution of India, as on 1 May 2024, Ministry of Law and Justice: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n23-7",
+  "point": "23.7",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the Finance Commission, the Planning Commission and NITI Aayog, consider the following statements:\n\n1. The Planning Commission was created by an Act of Parliament.\n\n2. Of the three bodies, the Finance Commission is the one provided for in the Constitution.\n\n3. The Planning Commission's say in the yearly money for State plans passed to NITI Aayog in 2015.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two questions separate the three bodies: **what created it**, and **does it decide about money**.\n\n- **Statement 1: not correct.** It was set up on 15 March 1950 by a **Cabinet Resolution**, not by a law.\n- **Statement 2: correct.** Article 280 provides for it. NITI Aayog, like the Planning Commission, rests on a Cabinet Resolution.\n- **Statement 3: not correct.** It passed to the **Ministry of Finance**. NITI Aayog took over the wider work of advice, without these financial powers.\n\nThe Finance Commission recommends how taxes are shared and which grants the States get. NITI Aayog replaced the Planning Commission on 1 January 2015.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Finance Commission, the Planning Commission and NITI Aayog, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Planning Commission was created by an Act of Parliament.",
+     "truth": false,
+     "why": "It was set up on 15 March 1950 by a **Cabinet Resolution**, not by a law."
+    },
+    {
+     "label": "2",
+     "text": "Of the three bodies, the Finance Commission is the one provided for in the Constitution.",
+     "truth": true,
+     "why": "Article 280 provides for it. NITI Aayog, like the Planning Commission, rests on a Cabinet Resolution."
+    },
+    {
+     "label": "3",
+     "text": "The Planning Commission's say in the yearly money for State plans passed to NITI Aayog in 2015.",
+     "truth": false,
+     "why": "It passed to the **Ministry of Finance**. NITI Aayog took over the wider work of advice, without these financial powers."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Planning Commission was set up on 15 March 1950 through a Cabinet Resolution; NITI Aayog was set up by a Cabinet Resolution.",
+    "basis": "Government constitutes National Institution for Transforming India (NITI) Aayog, Prime Minister of India: https://www.pmindia.gov.in/en/news_updates/government-constitutes-national-institution-for-transforming-india-niti-aayog/"
+   },
+   {
+    "claim": "The financial powers, such as influencing the annual allocations, now come under the Ministry of Finance; the Planning Commission was replaced on 1 January 2015.",
+    "basis": "Planning Commission, Arthapedia, Indian Economic Service: https://ies.gov.in/arthapedia/concept/planning-commission"
+   },
+   {
+    "claim": "NITI Aayog has an expanded scope but not the financial powers, and no legal or constitutional foundation.",
+    "basis": "NITI Aayog, Arthapedia, Indian Economic Service: https://ies.gov.in/arthapedia/concept/niti-aayog-national-institution-transforming-india"
+   },
+   {
+    "claim": "Article 280 provides for the Finance Commission.",
+    "basis": "The Constitution of India, as on 1 May 2024, Ministry of Law and Justice: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n23-8",
+  "point": "23.8",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Fourteenth Finance Commission did not make a separate group of special category States when it divided the States' share of central taxes.\n\n**Statement II:**  \nThe Constitution of India lays down the conditions on which a State can be declared a special category State.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The status of a **special category State** was a matter of plan assistance. It did not come from the Constitution.\n\n- **Statement I: correct.** Its report says that it \"did not make a distinction between special and general category states\" in its norms and recommendations.\n- **Statement II: not correct.** The Constitution has no such category. In the past the **National Development Council** gave this status to some States, for help with their plans.\n\nThe Council looked at features such as hilly land, few people per square kilometre or many tribal people, a place on the border, backwardness and weak State finances. Some easier terms go on: for 2026-31 the Union pays 90 per cent of the State disaster funds in North-eastern and Hilly States, and 75 per cent in the others.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Fourteenth Finance Commission did not make a separate group of special category States when it divided the States' share of central taxes.",
+     "truth": true,
+     "why": "Its report says that it \"did not make a distinction between special and general category states\" in its norms and recommendations."
+    },
+    {
+     "label": "2",
+     "text": "The Constitution of India lays down the conditions on which a State can be declared a special category State.",
+     "truth": false,
+     "why": "The Constitution has no such category. In the past the **National Development Council** gave this status to some States, for help with their plans."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Para 2.29: \"We did not make a distinction between special and general category states in determining our norms and recommendations.\"",
+    "basis": "Report of the Fourteenth Finance Commission, 2015-20: https://fincomindia.nic.in/asset/doc/commission-reports/14th-FC/14thFCReport.pdf"
+   },
+   {
+    "claim": "The 14th Finance Commission made no distinction between general and special category States in the horizontal distribution of shareable taxes.",
+    "basis": "No distinction between general and special category states in 14th Fin Commission: Govt, PTI, 28 July 2021: https://www.devdiscourse.com/article/business/1669525-no-distinction-between-general-and-special-category-states-in-14th-fin-commission-govt"
+   },
+   {
+    "claim": "The Minister of State for Finance told the Lok Sabha that the Constitution does not provide for such a categorisation and that the National Development Council granted the status for plan assistance.",
+    "basis": "Business Today, 22 July 2024: https://businesstoday.in/india/story/setback-to-bihar-centre-rules-out-special-status-to-any-states-rjd-hits-out-at-jdu-nitish-kumar-438121-2024-07-22"
+   },
+   {
+    "claim": "The five features looked at by the National Development Council.",
+    "basis": "National Herald, Centre rules out special status for Bihar, 22 July 2024: https://www.nationalheraldindia.com/politics/centre-rules-out-special-status-for-bihar-jdu-reiterates-commitment-rjd-takes-jibe"
+   },
+   {
+    "claim": "Cost sharing of the State disaster funds: 90:10 for North-eastern and Hilly States and 75:25 for the others; accepted.",
+    "basis": "Explanatory Memorandum as to the Action Taken on the Recommendations Made by the Sixteenth Finance Commission, February 2026: https://www.indiabudget.gov.in/doc/16fc.pdf"
+   }
+  ]
+ }
+]

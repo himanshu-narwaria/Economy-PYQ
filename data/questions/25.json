@@ -1,0 +1,498 @@
+[
+ {
+  "id": "n25-1",
+  "point": "25.1",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following pairs about how subsidies of the Union Government are paid:\n\n|  | Subsidy | Paid into the account of |\n| --- | --- | --- |\n| 1. | Fertiliser subsidy | The farmer who buys the fertiliser |\n| 2. | LPG subsidy under the Ujjwala scheme | The household that buys the cylinder |\n| 3. | Interest subvention on short-term crop loans | The lending institution |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "3 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "The money of a subsidy does not always travel the same way. Ask who gets the cash: the user, or the company or bank that serves the user.\n\n- **Pair 1: not correct.** The money goes to the **fertiliser company**, as a rule after the sale has been recorded on a Point of Sale (PoS) machine in the shop. The farmer simply pays the lower price.\n- **Pair 2: correct.** The household pays the normal price for the cylinder, and the subsidy is then sent to its own bank account (₹300 a cylinder, on the first four refills of a year).\n- **Pair 3: correct.** The Government pays a part of the interest to the bank or cooperative society, which in turn lends to the farmer at a lower rate.\n\nSo the words \"Direct Benefit Transfer (DBT) in fertilisers\" can mislead. The buyer is checked with Aadhaar at the PoS machine, but the subsidy itself is not sent to the buyer.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs about how subsidies of the Union Government are paid:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Fertiliser subsidy – The farmer who buys the fertiliser",
+     "truth": false,
+     "why": "The money goes to the **fertiliser company**, as a rule after the sale has been recorded on a Point of Sale (PoS) machine in the shop. The farmer simply pays the lower price."
+    },
+    {
+     "label": "2",
+     "text": "LPG subsidy under the Ujjwala scheme – The household that buys the cylinder",
+     "truth": true,
+     "why": "The household pays the normal price for the cylinder, and the subsidy is then sent to its own bank account (₹300 a cylinder, on the first four refills of a year)."
+    },
+    {
+     "label": "3",
+     "text": "Interest subvention on short-term crop loans – The lending institution",
+     "truth": true,
+     "why": "The Government pays a part of the interest to the bank or cooperative society, which in turn lends to the farmer at a lower rate."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   },
+   "columns": [
+    "Subsidy",
+    "Paid into the account of"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Under DBT in fertilisers, 100 per cent of the subsidy is released to the fertiliser companies on actual sales to buyers, checked with Aadhaar through PoS devices at the shops; fertilisers are supplied to farmers at the subsidised price. Payment on the basis of PoS sales does not cover imported urea.",
+    "basis": "PIB, \"Under 'DBT in Fertilizers' system, 100% subsidy on various fertilizer grades is released to the fertilizer companies\", 25 July 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2148437"
+   },
+   {
+    "claim": "An Ujjwala beneficiary buys the cylinder at the general price and gets a direct benefit transfer of ₹300 a cylinder on the first four refills of a year.",
+    "basis": "PIB, \"Indian households continue to pay among the lowest cooking gas prices in the world\", 7 June 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2269944"
+   },
+   {
+    "claim": "Under the Modified Interest Subvention Scheme the interest subvention on short-term crop loans is provided to lending institutions (banks and computerised primary agriculture cooperative societies), which lend to farmers at a concessional rate.",
+    "basis": "RBI circular RBI/2025-26/193, Modified Interest Subvention Scheme for 2025-26, 13 January 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13270&Mode=0"
+   }
+  ]
+ },
+ {
+  "id": "n25-2",
+  "point": "25.1",
+  "asOf": "2026-12-21",
+  "stem": "With reference to fertiliser subsidies in India, consider the following statements:\n\n1. The subsidy on a phosphatic or potassic fertiliser depends on the amount of nutrients in it.\n\n2. The subsidy on urea is also given under the Nutrient Based Subsidy scheme.\n\n3. The companies set the retail price of phosphatic and potassic fertilisers, but the Government watches whether it is reasonable.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "There are two different methods. For urea the **price** is fixed and the subsidy fills the gap. For phosphatic and potassic (P&K) fertilisers the **subsidy** is fixed and the company sets the price.\n\n- **Statement 1: correct.** Under the Nutrient Based Subsidy (NBS) scheme the Government fixes an amount for each kilogram of nitrogen, phosphorus, potassium and sulphur.\n- **Statement 2: not correct.** Urea has a separate Urea Subsidy Scheme. The Government fixes its retail price and pays the gap between the delivered cost and what the company earns from the sale.\n- **Statement 3: correct.** This part of the market is decontrolled, so the price is not fixed by the Government. It has guidelines, however, on what a reasonable price is. For DAP, one of these fertilisers, it also pays extra support to keep the price at ₹1,350 a bag.\n\nThe NBS scheme has run since 1 April 2010, and its rates are reviewed once or twice a year.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to fertiliser subsidies in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The subsidy on a phosphatic or potassic fertiliser depends on the amount of nutrients in it.",
+     "truth": true,
+     "why": "Under the Nutrient Based Subsidy (NBS) scheme the Government fixes an amount for each kilogram of nitrogen, phosphorus, potassium and sulphur."
+    },
+    {
+     "label": "2",
+     "text": "The subsidy on urea is also given under the Nutrient Based Subsidy scheme.",
+     "truth": false,
+     "why": "Urea has a separate Urea Subsidy Scheme. The Government fixes its retail price and pays the gap between the delivered cost and what the company earns from the sale."
+    },
+    {
+     "label": "3",
+     "text": "The companies set the retail price of phosphatic and potassic fertilisers, but the Government watches whether it is reasonable.",
+     "truth": true,
+     "why": "This part of the market is decontrolled, so the price is not fixed by the Government. It has guidelines, however, on what a reasonable price is. For DAP, one of these fertilisers, it also pays extra support to keep the price at ₹1,350 a bag."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Urea: under the Urea Subsidy Scheme the maximum retail price is fixed and the difference between delivered cost and market realisation is reimbursed to manufacturers and importers. P&K fertilisers: under the NBS scheme, since 1 April 2010, the subsidy is based on nutrient content. Guidelines of 18 January 2024 deal with the reasonableness of the retail price.",
+    "basis": "PIB, \"Government Strengthens Measures to Ensure Timely Fertilizer Availability and Curb Black Marketing\", 28 July 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290436"
+   },
+   {
+    "claim": "The NBS scheme gives a fixed subsidy per kg of N, P, K and S, revised annually or biannually; the P&K sector is decontrolled and companies set the maximum retail price at reasonable levels, subject to Government oversight.",
+    "basis": "PIB backgrounder, \"Supporting Balanced Fertilization: Nutrient-Based Subsidy Rates for Rabi 2025-26\", 5 January 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202615751901.pdf"
+   },
+   {
+    "claim": "To keep DAP at ₹1,350 per bag of 50 kg in Kharif 2026, the Government gave extra support over and above the NBS subsidy.",
+    "basis": "PIB, Government Strengthens Measures to Ensure Timely Fertilizer Availability, 28 July 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290436"
+   },
+   {
+    "claim": "The retail price of DAP continues at ₹1,350 per bag of 50 kg for Rabi 2026-27.",
+    "basis": "AgroSpectrum India, 12 November 2026: https://agrospectrumindia.com/index.php/news/40/35135/cabinet-approves-rs-62370-crore-pk-fertiliser-subsidy-for-rabi-202627-keeps-dap-price-unchanged.html"
+   }
+  ]
+ },
+ {
+  "id": "n25-3",
+  "point": "25.1",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following changes, each of which takes place while everything else stays the same:\n\n1. The Minimum Support Price of wheat and rice is raised.\n\n2. The Food Corporation of India (FCI) holds larger stocks than the norms require.\n\n3. The price at which the Centre issues grain to the States is raised.\n\nWhich of the above would increase the food subsidy bill of the Union Government?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The food subsidy is the gap between what grain costs the Government (buying, storing, moving) and the price at which it is issued. Anything that raises the cost, or lowers the issue price, makes the subsidy larger.\n\n- **Change 1: increases the bill.** Buying the grain is the biggest part of the cost of supplying it, so a higher Minimum Support Price (MSP) widens the gap that the subsidy fills.\n- **Change 2: increases the bill.** The subsidy also covers the cost of buying and keeping stocks, so extra grain in the godowns adds to the bill.\n- **Change 3: does not increase the bill.** A higher Central Issue Price brings back more of the cost, so the subsidy becomes smaller, not larger.\n\nThe Central Issue Price under the food security law has been **zero** since 2023, when the grain was made free. So no part of the cost of that grain comes back through the price.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following changes, each of which takes place while everything else stays the same:",
+   "ask": "Which of the above would increase the food subsidy bill of the Union Government?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Minimum Support Price of wheat and rice is raised.",
+     "truth": true,
+     "why": "Buying the grain is the biggest part of the cost of supplying it, so a higher Minimum Support Price (MSP) widens the gap that the subsidy fills."
+    },
+    {
+     "label": "2",
+     "text": "The Food Corporation of India (FCI) holds larger stocks than the norms require.",
+     "truth": true,
+     "why": "The subsidy also covers the cost of buying and keeping stocks, so extra grain in the godowns adds to the bill."
+    },
+    {
+     "label": "3",
+     "text": "The price at which the Centre issues grain to the States is raised.",
+     "truth": false,
+     "why": "A higher Central Issue Price brings back more of the cost, so the subsidy becomes smaller, not larger."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The subsidy covers the cost of procurement, transport and storage of foodgrains, and the cost of keeping the buffer stock; it is given to the FCI and to States that buy grain themselves.",
+    "basis": "PRS Legislative Research, Demand for Grants 2026-27 Analysis: Food and Public Distribution: https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-food-and-public-distribution"
+   },
+   {
+    "claim": "About 80 per cent of the total cost of wheat and rice is the cost of the grain itself, mainly payment to farmers at MSP; the rise in cost in recent years was mainly driven by MSP.",
+    "basis": "PRS Legislative Research, Demand for Grants 2026-27 Analysis: Food and Public Distribution: https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-food-and-public-distribution"
+   },
+   {
+    "claim": "The issue price has been zero since 2023, which has raised the subsidy bill; the Economic Survey 2020-21 and the 15th Finance Commission had recommended raising it to contain the subsidy.",
+    "basis": "PRS Legislative Research, Demand for Grants 2026-27 Analysis: Food and Public Distribution: https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-food-and-public-distribution"
+   },
+   {
+    "claim": "The CAG (2023) found stocks far above the norms; as a result the FCI spends more on procurement and storage, which leads to a higher food subsidy.",
+    "basis": "PRS Legislative Research, Demand for Grants 2026-27 Analysis: Food and Public Distribution: https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-food-and-public-distribution"
+   }
+  ]
+ },
+ {
+  "id": "n25-4",
+  "point": "25.2",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the decision of the Union Government on the Seventh Central Pay Commission, consider the following statements about civilian employees:\n\n1. The revised pay took effect from July 2016, the month in which the Government notified its decision.\n\n2. A Pay Matrix took the place of the earlier system of pay bands and grade pay.\n\n3. The existing basic pay was multiplied by 2.57 to find the new pay.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two things must be kept apart: the day on which a pay decision is notified, and the day from which the new pay counts. The gap between them is paid as arrears.\n\n- **Statement 1: not correct.** The new pay was given with effect from **1 January 2016**. The decision was notified in July 2016, so arrears were paid for the months in between.\n- **Statement 2: correct.** The matrix is one table in which each employee has a Level, and moves from cell to cell inside it.\n- **Statement 3: correct.** This number is called the fitment factor. The result is then matched with the same or the next higher cell in the matrix.\n\nSalaries are revenue expenditure, so a pay revision adds to the revenue side of the Budget.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the decision of the Union Government on the Seventh Central Pay Commission, consider the following statements about civilian employees:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The revised pay took effect from July 2016, the month in which the Government notified its decision.",
+     "truth": false,
+     "why": "The new pay was given with effect from **1 January 2016**. The decision was notified in July 2016, so arrears were paid for the months in between."
+    },
+    {
+     "label": "2",
+     "text": "A Pay Matrix took the place of the earlier system of pay bands and grade pay.",
+     "truth": true,
+     "why": "The matrix is one table in which each employee has a Level, and moves from cell to cell inside it."
+    },
+    {
+     "label": "3",
+     "text": "The existing basic pay was multiplied by 2.57 to find the new pay.",
+     "truth": true,
+     "why": "This number is called the fitment factor. The result is then matched with the same or the next higher cell in the matrix."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The revised pay structure for civilian employees is effective from 1 January 2016 and the arrears were to be paid during 2016-17.",
+    "basis": "Resolution of the Ministry of Finance on the Seventh Central Pay Commission, 25 July 2016 (full text on TaxGuru): https://taxguru.in/?p=572131"
+   },
+   {
+    "claim": "The Pay Matrix replaces the Pay Bands and Grade Pays; the existing pay is multiplied by a factor of 2.57 and placed in the same or the next higher cell of the Level. Later increments move to the next cell in the Level.",
+    "basis": "Resolution of the Ministry of Finance on the Seventh Central Pay Commission, 25 July 2016 (full text on TaxGuru): https://taxguru.in/?p=572131"
+   },
+   {
+    "claim": "Payment of salaries is revenue expenditure.",
+    "basis": "PRS Legislative Research, Union Budget 2026-27 Analysis, 1 February 2026: https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n25-5",
+  "point": "25.3",
+  "asOf": "2026-12-21",
+  "stem": "With reference to the 8th Central Pay Commission, consider the following statements:\n\n1. It has to give all its recommendations together, in one final report.\n\n2. It has to keep in mind the effect of its recommendations on the finances of the State Governments.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A Central Pay Commission is a temporary body with a fixed list of tasks, called its terms of reference. That list also says what the Commission has to keep in view.\n\n- **Statement 1: not correct.** It may send **interim reports** on any matter as soon as its recommendations on that matter are ready.\n- **Statement 2: correct.** States usually adopt the recommendations with some changes, so a rise in the pay of central employees later reaches the State budgets too.\n\n**What changed after the book:** the Commission was set up by a resolution of 3 November 2025, with Justice Ranjana Prakash Desai as Chairperson. It has 18 months to report. Besides State finances, it must keep in view fiscal prudence, money for development, and the cost of pensions to which employees do not contribute.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the 8th Central Pay Commission, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It has to give all its recommendations together, in one final report.",
+     "truth": false,
+     "why": "It may send **interim reports** on any matter as soon as its recommendations on that matter are ready."
+    },
+    {
+     "label": "2",
+     "text": "It has to keep in mind the effect of its recommendations on the finances of the State Governments.",
+     "truth": true,
+     "why": "States usually adopt the recommendations with some changes, so a rise in the pay of central employees later reaches the State budgets too."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Commission will make its recommendations within 18 months of its constitution and may send interim reports on any matter as and when the recommendations are finalised.",
+    "basis": "Gazette of India, Resolution on the 8th Central Pay Commission, 3 November 2025: https://cdnbbsr.s3waas.gov.in/s354b2b21af94108d83c2a909d5b0a6a50/uploads/2026/01/202601081237620179.pdf"
+   },
+   {
+    "claim": "It keeps in view the economic conditions and fiscal prudence, resources for development and welfare, the unfunded cost of non-contributory pension schemes, the likely impact on the finances of State Governments, which usually adopt the recommendations with some modifications, and pay in public undertakings and the private sector.",
+    "basis": "Gazette of India, Resolution on the 8th Central Pay Commission, 3 November 2025: https://cdnbbsr.s3waas.gov.in/s354b2b21af94108d83c2a909d5b0a6a50/uploads/2026/01/202601081237620179.pdf"
+   },
+   {
+    "claim": "It is a temporary body with a Chairperson, one part-time Member and a Member-Secretary.",
+    "basis": "PIB, \"Cabinet approves Terms of Reference of 8th Central Pay Commission\", 28 October 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2183289"
+   },
+   {
+    "claim": "Chairperson: Justice Ranjana Prakash Desai.",
+    "basis": "Gazette of India, Resolution on the 8th Central Pay Commission, 3 November 2025: https://cdnbbsr.s3waas.gov.in/s354b2b21af94108d83c2a909d5b0a6a50/uploads/2026/01/202601081237620179.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n25-6",
+  "point": "25.4",
+  "asOf": "2026-12-21",
+  "stem": "Under the LTC Cash Voucher Scheme of October 2020, a Central Government employee could take cash in place of a Leave Travel Concession (LTC). What did the employee have to do in return?",
+  "options": {
+   "a": "Buy goods or services carrying GST of 12 per cent or more, paying digitally",
+   "b": "Buy goods made by small enterprises, from a list drawn up by the Government",
+   "c": "Put an equal amount in the National Pension System until the age of retirement",
+   "d": "Book hotels and tour packages inside India through a Government travel portal"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The scheme was announced during the pandemic to **raise demand**. So the cash came with a condition: the employee had to spend money on goods or services, and soon.\n\nThe employee had to spend three times the fare, plus one time the leave encashment, before 31 March 2021. The goods or services had to carry GST of 12 per cent or more, be paid for digitally, and be backed by a GST invoice. Money put into a pension fund would have been saved, not spent, so it would not have raised demand. The conditions did not name hotels or small enterprises. The same package had a Special Festival Advance of ₹10,000, which was an interest-free loan to the employee.",
+  "facts": [
+   {
+    "claim": "Cash was given in lieu of one LTC during 2018-21; the employee had to buy goods or services worth three times the fare and one time the leave encashment before 31 March 2021, with GST of 12 per cent or more, by digital payment and with a GST invoice.",
+    "basis": "Ministry of Finance release, \"Union Finance Minister announces Stimulus to boost Demand in the Economy: LTC Cash Voucher Scheme & Special Festival Advance Scheme\", 12 October 2020 (on the site of the Embassy of India, Prague): https://www.eoiprague.gov.in/section/press-releases/union-finance-minister-announces-stimulus-to-boost-demand-in-the-economy-ltc-cash-voucher-scheme-and-special-festival-advance-scheme/"
+   },
+   {
+    "claim": "The aim was to stimulate consumer spending and demand affected by COVID-19; the Special Festival Advance Scheme gave an interest-free advance of ₹10,000.",
+    "basis": "Ministry of Finance release, \"Union Finance Minister announces Stimulus to boost Demand in the Economy: LTC Cash Voucher Scheme & Special Festival Advance Scheme\", 12 October 2020 (on the site of the Embassy of India, Prague): https://www.eoiprague.gov.in/section/press-releases/union-finance-minister-announces-stimulus-to-boost-demand-in-the-economy-ltc-cash-voucher-scheme-and-special-festival-advance-scheme/"
+   }
+  ]
+ },
+ {
+  "id": "n25-7",
+  "point": "25.5",
+  "asOf": "2026-12-21",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA government that has a revenue deficit cannot have any capital expenditure in the same year.\n\n**Statement II:**  \nA revenue deficit means that a part of the revenue expenditure is met from capital receipts, such as borrowing.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A revenue deficit compares only revenue expenditure with revenue receipts. It shows how a part of the day-to-day spending is paid for. It does not say that nothing is being built.\n\n- **Statement I: not correct.** The two often go together. The Union Budget for 2026-27 has a revenue deficit of about ₹5.9 lakh crore and capital expenditure of about ₹12.2 lakh crore.\n- **Statement II: correct.** Revenue receipts are too small to pay for salaries, interest and subsidies in full. The rest has to come from borrowing or from other capital receipts.\n\nA useful measure is the ratio of capital expenditure to fiscal deficit, which shows how far borrowed money goes into assets. For the Union it is about 72 per cent in the Budget for 2026-27, against about 67 per cent in 2024-25.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A government that has a revenue deficit cannot have any capital expenditure in the same year.",
+     "truth": false,
+     "why": "The two often go together. The Union Budget for 2026-27 has a revenue deficit of about ₹5.9 lakh crore and capital expenditure of about ₹12.2 lakh crore."
+    },
+    {
+     "label": "2",
+     "text": "A revenue deficit means that a part of the revenue expenditure is met from capital receipts, such as borrowing.",
+     "truth": true,
+     "why": "Revenue receipts are too small to pay for salaries, interest and subsidies in full. The rest has to come from borrowing or from other capital receipts."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Budget Estimates 2026-27: revenue deficit ₹5,92,344 crore, capital expenditure ₹12,21,821 crore.",
+    "basis": "Budget at a Glance 2026-27, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf"
+   },
+   {
+    "claim": "A revenue deficit implies that the government needs to borrow to meet recurring expenses.",
+    "basis": "PRS Legislative Research, Union Budget 2026-27 Analysis, 1 February 2026: https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
+   },
+   {
+    "claim": "Capital expenditure to fiscal deficit: 72.1 per cent in BE 2026-27, 70.3 per cent in RE 2025-26, 66.8 per cent in 2024-25; it measures how far borrowed resources are used for capital expenditure.",
+    "basis": "Statements of Fiscal Policy as required under the FRBM Act, 2003, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/frbm1.pdf"
+   }
+  ]
+ }
+]
