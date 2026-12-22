@@ -1,0 +1,522 @@
+[
+ {
+  "id": "n64-1",
+  "point": "64.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the World Bank's international poverty line, which was revised in June 2025, consider the following statements:\n\n1. It is applied after converting each country's currency at purchasing power parity rates, not at market exchange rates.\n\n2. It reflects the national poverty lines of low-income countries.\n\n3. The World Bank advises each country to use it, in place of the national line, to choose the beneficiaries of welfare schemes.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The international line is a yardstick for comparing countries, not a line for running one country's schemes.\n\n- **Statement 1: correct.** Prices differ from country to country. Purchasing power parity (PPP) rates allow for this, so that spending in different countries can be compared.\n- **Statement 2: correct.** It is the typical national line of those countries, and so it measures **extreme** poverty. The Bank has two higher lines for middle-income countries.\n- **Statement 3: not correct.** For the poverty of one country, and for deciding whom to help, the Bank says that the **national** poverty line is the right one.\n\n**What changed after the book:** in June 2025 the line went up from $2.15 to **$3.00** a person a day, on the basis of newer prices (2021) and newer national lines. The World Bank estimates that about three in every hundred Indians were poor on this line in 2023, against more than one in four in 2011.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the World Bank's international poverty line, which was revised in June 2025, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is applied after converting each country's currency at purchasing power parity rates, not at market exchange rates.",
+     "truth": true,
+     "why": "Prices differ from country to country. Purchasing power parity (PPP) rates allow for this, so that spending in different countries can be compared."
+    },
+    {
+     "label": "2",
+     "text": "It reflects the national poverty lines of low-income countries.",
+     "truth": true,
+     "why": "It is the typical national line of those countries, and so it measures **extreme** poverty. The Bank has two higher lines for middle-income countries."
+    },
+    {
+     "label": "3",
+     "text": "The World Bank advises each country to use it, in place of the national line, to choose the beneficiaries of welfare schemes.",
+     "truth": false,
+     "why": "For the poverty of one country, and for deciding whom to help, the Bank says that the **national** poverty line is the right one."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "International line $3.00 a day at 2021 PPP, replaces $2.15 at 2017 PPP; PPPs convert currencies while accounting for price differences; it is the typical national line of low-income countries; lines of $4.20 and $8.30 for middle-income countries; the national line is the appropriate standard for one country and for targeting programmes",
+    "basis": "World Bank factsheet, June 2025 Update to Global Poverty Lines, 5 June 2025: https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines"
+   },
+   {
+    "claim": "About three in every hundred Indians are below the $3 line, one in four in 2011 (World Bank Poverty and Equity Brief)",
+    "basis": "PIB, Ministry of Women and Child Development celebrates lifting 50 crore citizens out of poverty, 16 December 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2350503"
+   },
+   {
+    "claim": "India on the $3.00 line: 27.1 per cent in 2011, 2.6 per cent in 2023 (World Bank report)",
+    "basis": "Al Jazeera, 3 November 2026: https://www.aljazeera.com/news/2026/11/3/how-india-pulled-500-million-people-out-of-poverty-as-inequality-deepens"
+   }
+  ]
+ },
+ {
+  "id": "n64-2",
+  "point": "64.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the measurement of income inequality, consider the following statements:\n\n1. The closer the Lorenz curve is to the line of equality, the lower the Gini coefficient.\n\n2. If the income of every person doubles, the Gini coefficient does not change.\n\n3. The Palma ratio compares the income share of the richest 10 per cent of people with that of the poorest 40 per cent.\n\n4. According to Kuznets, inequality first falls and then rises as an economy develops.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "A measure of inequality looks at how income is shared, not at how large it is.\n\n- **Statement 1: correct.** The Gini coefficient shows how far the Lorenz curve falls from the line of equality. It is 0 when all incomes are equal, and 1 when one person gets everything.\n- **Statement 2: correct.** Each person's **share** of the total stays the same, so the Lorenz curve does not move.\n- **Statement 3: correct.** A ratio of 2 means that the richest 10 per cent receive twice as much as the poorest 40 per cent.\n- **Statement 4: not correct.** Simon Kuznets described the opposite path: inequality first **rises** and then falls. A graph of this looks like an upside-down U. It has been seen in some countries, but it is not inevitable.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the measurement of income inequality, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The closer the Lorenz curve is to the line of equality, the lower the Gini coefficient.",
+     "truth": true,
+     "why": "The Gini coefficient shows how far the Lorenz curve falls from the line of equality. It is 0 when all incomes are equal, and 1 when one person gets everything."
+    },
+    {
+     "label": "2",
+     "text": "If the income of every person doubles, the Gini coefficient does not change.",
+     "truth": true,
+     "why": "Each person's **share** of the total stays the same, so the Lorenz curve does not move."
+    },
+    {
+     "label": "3",
+     "text": "The Palma ratio compares the income share of the richest 10 per cent of people with that of the poorest 40 per cent.",
+     "truth": true,
+     "why": "A ratio of 2 means that the richest 10 per cent receive twice as much as the poorest 40 per cent."
+    },
+    {
+     "label": "4",
+     "text": "According to Kuznets, inequality first falls and then rises as an economy develops.",
+     "truth": false,
+     "why": "Simon Kuznets described the opposite path: inequality first **rises** and then falls. A graph of this looks like an upside-down U. It has been seen in some countries, but it is not inevitable."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Lorenz curve, Gini = A/(A+B), 0 is perfect equality and 1 complete inequality; mean independence: if all incomes were doubled the measure would not change, the Gini satisfies this; Kuznets believed that inequality first rises and then falls, but this is by no means inevitable",
+    "basis": "World Bank, Handbook on Poverty and Inequality (Haughton and Khandker), chapter 6, 2009: https://documents1.worldbank.org/curated/en/488081468157174849/pdf/483380PUB0Pove101OFFICIAL0USE0ONLY1.pdf"
+   },
+   {
+    "claim": "The Gini shows how far the Lorenz curve falls from the line of equality",
+    "basis": "Our World in Data, What is the Gini coefficient?: https://ourworldindata.org/what-is-the-gini-coefficient"
+   },
+   {
+    "claim": "The Palma ratio divides the share of the richest 10% by that of the poorest 40%; a value of 2 means twice as much",
+    "basis": "Our World in Data (from World Bank data), Palma ratio, 2026: https://ourworldindata.org/grapher/palma-ratio-wb"
+   }
+  ]
+ },
+ {
+  "id": "n64-3",
+  "point": "64.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the expert groups on the measurement of poverty in India, consider the following statements:\n\n1. The Tendulkar group fixed its poverty line at the cost of a set number of calories a day.\n\n2. The Rangarajan group used separate baskets of goods for rural and urban areas.\n\n3. The official estimates of poverty for 2011-12 were made by the method of the Tendulkar group.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "From 1979 the official poverty lines were tied to calories. The Tendulkar group (2009) broke this link, and the Rangarajan group (2014) partly brought it back.\n\n- **Statement 1: not correct.** It decided **not** to tie its line to the calorie norms. For both rural and urban areas, it started from the basket of the all-India urban line.\n- **Statement 2: correct.** It went back to two baskets, one rural and one urban. The food part had to meet norms for calories, protein and fat.\n- **Statement 3: correct.** The Planning Commission used that method and found **21.9 per cent** of people below the line. The report of the Rangarajan group came later, in June 2014.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the expert groups on the measurement of poverty in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Tendulkar group fixed its poverty line at the cost of a set number of calories a day.",
+     "truth": false,
+     "why": "It decided **not** to tie its line to the calorie norms. For both rural and urban areas, it started from the basket of the all-India urban line."
+    },
+    {
+     "label": "2",
+     "text": "The Rangarajan group used separate baskets of goods for rural and urban areas.",
+     "truth": true,
+     "why": "It went back to two baskets, one rural and one urban. The food part had to meet norms for calories, protein and fat."
+    },
+    {
+     "label": "3",
+     "text": "The official estimates of poverty for 2011-12 were made by the method of the Tendulkar group.",
+     "truth": true,
+     "why": "The Planning Commission used that method and found **21.9 per cent** of people below the line. The report of the Rangarajan group came later, in June 2014."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Tendulkar used the all-India urban basket for rural and urban, and did not anchor the line to the calorie norms used since 1979; Rangarajan went back to separate rural and urban baskets, with food meeting calorie, protein and fat norms; report given on 30 June 2014",
+    "basis": "PIB, Rangarajan Report on Poverty, 2014: https://pib.gov.in/newsite/PrintRelease.aspx?relid=108291"
+   },
+   {
+    "claim": "Tendulkar report of December 2009; 2011-12 estimates by the Tendulkar method, 21.9 per cent",
+    "basis": "Planning Commission press note, Poverty Estimates for 2011-12, July 2013: https://www.niti.gov.in/sites/default/files/2020-05/press-note-poverty-2011-12-23-08-16.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n64-4",
+  "point": "64.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to NITI Aayog's estimates of multidimensional poverty in India, consider the following statements:\n\n1. The poverty ratio for 2022-23 comes from a household survey held in that year.\n\n2. The index can fall even if the share of poor people in the population stays the same.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Multidimensional Poverty Index (MPI) joins two things: **how many** people are poor, and **how poor** they are. The second is the average share of deprivations that a poor person suffers.\n\n- **Statement 1: not correct.** The latest survey used was the National Family Health Survey of 2019-21, which gave 14.96 per cent. The figure of **11.28 per cent** for 2022-23 is a projection, made from the earlier rate of decline.\n- **Statement 2: correct.** If poor people are deprived in fewer things than before, the average share of deprivations falls, and the index falls with it.\n\nThe index also shows what poor households lack, such as nutrition, schooling or a toilet. A poverty line based on spending does not show this.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to NITI Aayog's estimates of multidimensional poverty in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The poverty ratio for 2022-23 comes from a household survey held in that year.",
+     "truth": false,
+     "why": "The latest survey used was the National Family Health Survey of 2019-21, which gave 14.96 per cent. The figure of **11.28 per cent** for 2022-23 is a projection, made from the earlier rate of decline."
+    },
+    {
+     "label": "2",
+     "text": "The index can fall even if the share of poor people in the population stays the same.",
+     "truth": true,
+     "why": "If poor people are deprived in fewer things than before, the average share of deprivations falls, and the index falls with it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Headcount ratios for 2013-14 and 2022-23 were estimated from the compound rate of reduction between survey years, for want of data; 14.96% in 2019-21 (NFHS-5), 11.28% in 2022-23; MPI = H x A and it falls when the extent of deprivation falls; monetary measures do not capture the multiple deprivations",
+    "basis": "NITI Aayog discussion paper, Multidimensional Poverty in India since 2005-06, January 2024: https://www.niti.gov.in/sites/default/files/2024-01/MPI-22_NITI-Aayog20254.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n64-5",
+  "point": "64.6",
+  "asOf": "2026-12-22",
+  "stem": "Under the rural livelihoods programme of the Government of India, a 'Lakhpati Didi' is a member of a self-help group",
+  "options": {
+   "a": "who has saved at least ₹1 lakh with her group",
+   "b": "who has repaid a bank loan of ₹1 lakh taken by her group",
+   "c": "who has received a grant of ₹1 lakh to start a small business",
+   "d": "whose household earns at least ₹1 lakh a year"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**The test is the yearly income of the household.** The household of a Lakhpati Didi earns at least ₹1 lakh a year, after expenses. Income from farming and from other work both count. It must also last over the farm seasons or business cycles, so one good season is not enough.\n\nSavings with the group and bank loans can help a woman to reach this income, but they do not decide who is counted. The work is done under the Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM) of the Ministry of Rural Development.\n\n**What changed after the book:** the target was then 3 crore women. In February 2026 it was raised to **6 crore** by March 2029.",
+  "facts": [
+   {
+    "claim": "SHG member whose household earns at least ₹1 lakh a year; household and not individual income; farm and non-farm; after expenses; sustainable across seasons or business cycles; under DAY-NRLM; target 3 crore (February 2024), 6 crore by March 2029 (February 2026)",
+    "basis": "PIB, The Lakhpati Didi Initiative, 15 November 2026: https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160804&ModuleId=3"
+   },
+   {
+    "claim": "DAY-NRLM is a programme of the Ministry of Rural Development",
+    "basis": "PIB, Year End Review of the Ministry of Rural Development, 16 December 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2350162"
+   }
+  ]
+ },
+ {
+  "id": "n64-6",
+  "point": "64.7",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, which has replaced the Mahatma Gandhi National Rural Employment Guarantee Act, consider the following statements:\n\n1. If work is not given within 15 days of an application, the State Government has to pay an unemployment allowance.\n\n2. Works stop for 60 days in the peak farm seasons, and these days are cut from the 125 days guaranteed to a household.\n\n3. Contractors cannot be engaged to carry out the works.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The new Act keeps the **legal right to wage work** for rural households, and raises it from 100 days a year to 125.\n\n- **Statement 1: correct.** The allowance is at least one-fourth of the wage rate for the first 30 days, and at least half of it after that.\n- **Statement 2: not correct.** A State announces, in advance, a total of 60 days covering sowing and harvesting, so that farms have enough workers. The **full 125 days** must still be given in the rest of the year.\n- **Statement 3: correct.** The works are done by manual labour, and machines that take away jobs are to be avoided as far as possible.\n\n**What changed after the book:** the new Act came into force in all rural areas on 1 July 2026. The old one, known as the MGNREGA, was repealed on the same day.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, which has replaced the Mahatma Gandhi National Rural Employment Guarantee Act, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If work is not given within 15 days of an application, the State Government has to pay an unemployment allowance.",
+     "truth": true,
+     "why": "The allowance is at least one-fourth of the wage rate for the first 30 days, and at least half of it after that."
+    },
+    {
+     "label": "2",
+     "text": "Works stop for 60 days in the peak farm seasons, and these days are cut from the 125 days guaranteed to a household.",
+     "truth": false,
+     "why": "A State announces, in advance, a total of 60 days covering sowing and harvesting, so that farms have enough workers. The **full 125 days** must still be given in the rest of the year."
+    },
+    {
+     "label": "3",
+     "text": "Contractors cannot be engaged to carry out the works.",
+     "truth": true,
+     "why": "The works are done by manual labour, and machines that take away jobs are to be avoided as far as possible."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Work within 15 days of application, otherwise unemployment allowance paid by the State Government at not less than one-fourth of the wage rate for the first 30 days and one-half after that; 100 days raised to 125; no contractors; manual labour and no labour-displacing machines",
+    "basis": "PIB, Frequently Asked Questions on the VB-G RAM G Act, May 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867701.pdf"
+   },
+   {
+    "claim": "States notify a pause of 60 days in total (Section 6); the full 125-day guarantee stays, to be given in the remaining period; in force from 1 July 2026 and MGNREGA repealed",
+    "basis": "PIB, Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, May 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511867601.pdf"
+   },
+   {
+    "claim": "The Act has been working since 1 July 2026",
+    "basis": "PIB, Ministry of Rural Development, 31 July 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2292527"
+   }
+  ]
+ },
+ {
+  "id": "n64-7",
+  "point": "64.8",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY), a scheme that trains young people from poor rural families, consider the following statements:\n\n1. A woman of 40 years can be trained under it.\n\n2. Self-employment after the training can count, within a limit, as a placement.\n\n3. It is run under the National Rural Livelihoods Mission.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "DDU-GKY is skill training **linked to a job**: at least 70 per cent of those trained have to be placed.\n\n- **Statement 1: correct.** The usual age is 15 to 35 years. The upper limit is **45 years** for women, persons with disabilities and other vulnerable groups.\n- **Statement 2: correct.** Out of those trained, at least 50 per cent must get wage jobs. Self-employment and gig work can make up at most 20 per cent.\n- **Statement 3: correct.** This mission belongs to the Ministry of Rural Development. The scheme is therefore not one of the skill ministry.\n\n**What changed after the book:** new guidelines took effect on 1 April 2025. A placement now has to last at least **six months**, where three months were enough before.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY), a scheme that trains young people from poor rural families, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A woman of 40 years can be trained under it.",
+     "truth": true,
+     "why": "The usual age is 15 to 35 years. The upper limit is **45 years** for women, persons with disabilities and other vulnerable groups."
+    },
+    {
+     "label": "2",
+     "text": "Self-employment after the training can count, within a limit, as a placement.",
+     "truth": true,
+     "why": "Out of those trained, at least 50 per cent must get wage jobs. Self-employment and gig work can make up at most 20 per cent."
+    },
+    {
+     "label": "3",
+     "text": "It is run under the National Rural Livelihoods Mission.",
+     "truth": true,
+     "why": "This mission belongs to the Ministry of Rural Development. The scheme is therefore not one of the skill ministry."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Rural poor youth 15-35 years, up to 45 for women, persons with disabilities and other vulnerable groups; at least 70% placement, of which wage employment at least 50% and self or gig employment at most 20% of those trained; placement of 3 months raised to 6 months in the DDU-GKY 2.0 guidelines, in force from 1 April 2025; under DAY-NRLM of the Ministry of Rural Development",
+    "basis": "Standing Committee on Rural Development and Panchayati Raj, 40th Report (Rural Skilling and Migration), 11 August 2026: https://sansad.in/getFile/app/lsscommittee/Rural%20Development%20and%20Panchayati%20Raj/18_Rural_Development_and_Panchayati_Raj_40.pdf?source=app"
+   },
+   {
+    "claim": "The scheme is still running under the Ministry of Rural Development",
+    "basis": "PIB, Year End Review of the Ministry of Rural Development, 16 December 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2350162"
+   }
+  ]
+ },
+ {
+  "id": "n64-8",
+  "point": "64.9",
+  "asOf": "2026-12-22",
+  "stem": "Two members of the Lok Sabha represent parts of the same district. Who normally chairs the district's DISHA Committee, which reviews the working of the Union Government's programmes there?",
+  "options": {
+   "a": "The senior of the two Lok Sabha members",
+   "b": "The District Collector or District Magistrate",
+   "c": "The two Lok Sabha members, each for half of the term",
+   "d": "The elected head of the Zila Panchayat"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**The District Development Coordination and Monitoring Committee (DISHA) is chaired by a Lok Sabha member from the district.** Where there is more than one, the Ministry of Rural Development nominates the **senior-most**. If that member already chairs the committee of another district, there can be an exception.\n\nThe other Lok Sabha members of the district are co-chairpersons, so the post is not shared by turns. The District Collector is the member secretary, and the head of the Zila Panchayat is a member. The committee has to meet at least once in every quarter. Through it, elected members keep watch on programmes run by many ministries.",
+  "facts": [
+   {
+    "claim": "Chairperson is a Lok Sabha MP elected from the district, nominated by the Ministry of Rural Development; the senior-most where there is more than one, with exceptions; other Lok Sabha MPs are co-chairpersons; District Collector is member secretary; chairperson of the Zilla Panchayat is a member; meets at least once in every quarter",
+    "basis": "Standing Committee on Rural Development and Panchayati Raj, 20th Report (Effective Functioning of DISHA Committees), August 2025: https://sansad.in/getFile/app/lsscommittee/Rural%20Development%20and%20Panchayati%20Raj/18_Rural_Development_and_Panchayati_Raj_20.pdf?source=app"
+   },
+   {
+    "claim": "The next senior-most member chairs if the senior-most is chairperson in another district",
+    "basis": "National Institute of Rural Development and Panchayati Raj, study of DISHA with its guidelines, December 2021: https://www.nirdpr.org.in/nird_docs/rss/rs133-040122.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n64-9",
+  "point": "64.10",
+  "asOf": "2026-12-22",
+  "stem": "According to the Economic Survey 2016-17, which one of the following is an advantage of a Universal Basic Income over cash that is given to the poor alone?",
+  "options": {
+   "a": "It costs the Government less",
+   "b": "It makes sure that the money is spent on food and health",
+   "c": "It does not leave out poor people by mistake",
+   "d": "It removes the need for public schools and hospitals"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**A Universal Basic Income (UBI) is a basic amount of cash for every person, without conditions.** Nobody has to be picked out as poor. So the error of leaving out a poor person falls to **zero**.\n\nThe opposite error grows, because the rich are paid too. This makes it cost more, not less: the Survey's plan for 75 per cent of the people would have taken about 4.9 per cent of gross domestic product (GDP). There are no conditions, so a family can spend the money as it thinks best. The Survey also says that a UBI is **not a substitute** for the State's own work in providing public goods. It wanted a UBI to replace existing schemes, not to be added to them.",
+  "facts": [
+   {
+    "claim": "Universality, unconditionality and agency; exclusion error is zero and inclusion error grows; not a substitute for state capacity to provide public goods; quasi-universality of 75 per cent costs 4.9 per cent of GDP; principle of replacement, not additionality",
+    "basis": "Economic Survey 2016-17, chapter 9 (Universal Basic Income: A Conversation With and Within the Mahatma), January 2017: https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap09.pdf"
+   }
+  ]
+ }
+]

@@ -1,0 +1,336 @@
+[
+ {
+  "id": "n65-1",
+  "point": "65.1",
+  "asOf": "2026-12-22",
+  "stem": "With reference to religious minorities in India, consider the following statements:\n\n1. The Constitution lists the religious communities that are minorities.\n\n2. The Jain community has been notified as a minority at the national level.\n\n3. At least one State has given minority status to a community that is not on the Centre's list.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Constitution uses the word \"minority\" but does not define it. A **notification** decides which communities are covered.\n\n- **Statement 1: not correct.** Articles 29 and 30 protect minorities, but they give no list. The Centre notifies the communities under the National Commission for Minorities Act, 1992.\n- **Statement 2: correct.** Six communities have been notified: Muslims, Christians, Sikhs, Buddhists, Parsis and Jains.\n- **Statement 3: correct.** Maharashtra gave this status to **Jews** in 2016. It holds only within that State. Who should decide on minorities State by State is still before the Supreme Court.\n\nThe Ministry of Minority Affairs runs the schemes for these communities. One of them, the Pradhan Mantri Jan Vikas Karyakram (PMJVK), builds schools, hostels and health centres in areas where many of their people live.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to religious minorities in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Constitution lists the religious communities that are minorities.",
+     "truth": false,
+     "why": "Articles 29 and 30 protect minorities, but they give no list. The Centre notifies the communities under the National Commission for Minorities Act, 1992."
+    },
+    {
+     "label": "2",
+     "text": "The Jain community has been notified as a minority at the national level.",
+     "truth": true,
+     "why": "Six communities have been notified: Muslims, Christians, Sikhs, Buddhists, Parsis and Jains."
+    },
+    {
+     "label": "3",
+     "text": "At least one State has given minority status to a community that is not on the Centre's list.",
+     "truth": true,
+     "why": "Maharashtra gave this status to **Jews** in 2016. It holds only within that State. Who should decide on minorities State by State is still before the Supreme Court."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Six communities notified under Section 2(c) of the National Commission for Minorities Act, 1992; notification of a community specific to a State is for that State; Articles 29 and 30",
+    "basis": "PIB, Ministry of Minority Affairs, 9 August 2021: https://pib.gov.in/PressReleasePage.aspx?PRID=1744064"
+   },
+   {
+    "claim": "Maharashtra has notified Jews as a minority within the State (cited in the Centre's affidavit of March 2022)",
+    "basis": "The Leaflet with PTI, 28 March 2022: https://theleaflet.in/religion/states-too-can-declare-religious-or-linguistic-community-including-hindus-as-minority-centre"
+   },
+   {
+    "claim": "Maharashtra gave the status to Jews in June 2016",
+    "basis": "The Better India, 23 June 2016: https://www.thebetterindia.com/59469/jews-in-maharashtra-get-minority-status/"
+   },
+   {
+    "claim": "The case on minority status State by State is shown as pending; no judgment found up to December 2026",
+    "basis": "Supreme Court Observer, State-Wise Grant of Minority Status, opened December 2026: https://www.scobserver.in/cases/ashwini-kumar-upadhyay-union-of-india-state-wise-grant-of-minority-status-case-background/"
+   },
+   {
+    "claim": "The word minority is used in the Constitution but nowhere defined; the Act only enables the Centre to identify a community",
+    "basis": "Supreme Court of India, Bal Patil v. Union of India, 8 August 2005: https://api.sci.gov.in/jonew/judis/27098.pdf"
+   },
+   {
+    "claim": "The six notified communities, on the ministry's page today",
+    "basis": "Ministry of Minority Affairs, home page, opened December 2026: https://www.minorityaffairs.gov.in"
+   },
+   {
+    "claim": "PMJVK builds community infrastructure in minority concentration areas: school buildings, hostels, health centres",
+    "basis": "PIB, Ministry of Minority Affairs, 10 December 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2201403"
+   },
+   {
+    "claim": "The ministry is still implementing PMJVK in 2026",
+    "basis": "PIB, Ministry of Minority Affairs, 27 July 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2289849"
+   }
+  ]
+ },
+ {
+  "id": "n65-2",
+  "point": "65.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the rights recognised under the Forest Rights Act, 2006, consider the following statements:\n\n1. A right can be inherited, but it cannot be sold.\n\n2. When the holder is married, the right is registered in the names of both spouses.\n\n3. Forest dwellers who do not belong to a Scheduled Tribe are left out of the Act.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act recognises the rights of people who have lived in the forests for generations, but whose rights had not been recorded.\n\n- **Statement 1: correct.** The right passes to the heirs. It cannot be sold or transferred, so the family cannot lose it in a sale.\n- **Statement 2: correct.** In a household headed by a single person, the right is registered in that person's name.\n- **Statement 3: not correct.** \"Other traditional forest dwellers\" can also claim. They must have lived in the forest, and depended on it, for at least **three generations**, or 75 years, before 13 December 2005.\n\n**What changed after the book:** in November 2026 the Supreme Court held that a person who farms forest land, but does not mainly live in the forest, cannot claim these rights on the basis of that farming alone.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the rights recognised under the Forest Rights Act, 2006, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A right can be inherited, but it cannot be sold.",
+     "truth": true,
+     "why": "The right passes to the heirs. It cannot be sold or transferred, so the family cannot lose it in a sale."
+    },
+    {
+     "label": "2",
+     "text": "When the holder is married, the right is registered in the names of both spouses.",
+     "truth": true,
+     "why": "In a household headed by a single person, the right is registered in that person's name."
+    },
+    {
+     "label": "3",
+     "text": "Forest dwellers who do not belong to a Scheduled Tribe are left out of the Act.",
+     "truth": false,
+     "why": "\"Other traditional forest dwellers\" can also claim. They must have lived in the forest, and depended on it, for at least **three generations**, or 75 years, before 13 December 2005."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Rights heritable but not alienable or transferable, registered jointly in the name of both spouses, or of the single head; other traditional forest dweller: at least three generations of 25 years each before 13 December 2005; residing for generations but rights could not be recorded",
+    "basis": "Ministry of Tribal Affairs, Forest Rights Act, 2006: Act, Rules and Guidelines (copy on the CAG site): https://cag.gov.in/uploads/media/FRARulesBook-20200726073132.pdf"
+   },
+   {
+    "claim": "A. John Kennedy v. State of Tamil Nadu, 2026 INSC 1204, 6 November 2026: cultivation without primary residence does not make a person a forest dweller",
+    "basis": "Verdictum, 7 November 2026: https://www.verdictum.in/supreme-court/a-john-kennedy-v-state-of-tamil-nadu-2026-insc-1204-forest-rights-act-1625339"
+   },
+   {
+    "claim": "The same judgment",
+    "basis": "Down To Earth, 2 December 2026: https://www.downtoearth.org.in/forests/cant-recognise-commercial-crop-cultivation-as-forest-right-to-justify-presence-in-forests-supreme-court"
+   }
+  ]
+ },
+ {
+  "id": "n65-3",
+  "point": "65.3",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA State can divide its Scheduled Castes into sub-groups and fix a separate share of the reserved seats for some of them.\n\n**Statement II:**  \nA State can reserve all the seats meant for the Scheduled Castes for the most backward sub-group among them.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "In State of Punjab v. Davinder Singh (August 2024), the Supreme Court held that the Scheduled Castes are **not one uniform group**. Some of them are more backward than others.\n\n- **Statement I: correct.** The aim is real equality of opportunity. The State must show, with data, that a sub-group has too few posts in its services **because of** its backwardness.\n- **Statement II: not correct.** This goes too far. The other castes on the President's list would then be shut out, and a State cannot take a caste off that list.\n\n**What changed after the book:** in April 2025 Telangana brought such a law into force. It places the 59 Scheduled Castes of the State in three groups.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A State can divide its Scheduled Castes into sub-groups and fix a separate share of the reserved seats for some of them.",
+     "truth": true,
+     "why": "The aim is real equality of opportunity. The State must show, with data, that a sub-group has too few posts in its services **because of** its backwardness."
+    },
+    {
+     "label": "2",
+     "text": "A State can reserve all the seats meant for the Scheduled Castes for the most backward sub-group among them.",
+     "truth": false,
+     "why": "This goes too far. The other castes on the President's list would then be shut out, and a State cannot take a caste off that list."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Scheduled Castes are a socially heterogeneous class; the State can sub-classify on a rational basis with data on inadequate representation because of backwardness; it would violate Article 341(2) only if some castes got preference or exclusive benefit over all the reserved seats",
+    "basis": "Supreme Court of India, State of Punjab v. Davinder Singh, 2024 INSC 562, 1 August 2024, paragraph 205: https://api.sci.gov.in/supremecourt/2010/25536/25536_2010_1_1501_54462_Judgement_01-Aug-2024.pdf"
+   },
+   {
+    "claim": "Telangana Act in force from 14 April 2025: 59 castes in three groups",
+    "basis": "The News Minute, 14 April 2025: https://www.thenewsminute.com/telangana/telangana-notifies-sc-sub-categorisation-act-on-ambedkar-jayanti"
+   }
+  ]
+ },
+ {
+  "id": "n65-4",
+  "point": "65.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the reservation for the Economically Weaker Sections (EWS) and for the Other Backward Classes (OBC), consider the following statements:\n\n1. Income from farming is counted when a family is tested for the EWS quota.\n\n2. A high salary of the parents is enough by itself to place a person in the creamy layer of the OBC.\n\n3. A person from a Scheduled Caste can use the EWS quota if the family's income is below the limit.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The income limit is ₹8 lakh a year in both cases, but the two tests are quite different.\n\n- **Statement 1: correct.** Income from **all** sources counts: salary, farming, business and profession. A family with five acres of farm land or more is left out, whatever its income.\n- **Statement 2: not correct.** The rules of 1993 look first at the **post or status** of the parents. In their income test, income from salaries and from farm land is not counted.\n- **Statement 3: not correct.** The EWS quota is for persons who are **not covered** by the reservation for the Scheduled Castes, the Scheduled Tribes and the OBC.\n\n**What changed after the book:** the Supreme Court settled the point on salaries in Union of India v. Rohith Nathan (11 March 2026). In November 2026 it said that selections complete before the judgment will not be reopened; later ones must follow it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the reservation for the Economically Weaker Sections (EWS) and for the Other Backward Classes (OBC), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Income from farming is counted when a family is tested for the EWS quota.",
+     "truth": true,
+     "why": "Income from **all** sources counts: salary, farming, business and profession. A family with five acres of farm land or more is left out, whatever its income."
+    },
+    {
+     "label": "2",
+     "text": "A high salary of the parents is enough by itself to place a person in the creamy layer of the OBC.",
+     "truth": false,
+     "why": "The rules of 1993 look first at the **post or status** of the parents. In their income test, income from salaries and from farm land is not counted."
+    },
+    {
+     "label": "3",
+     "text": "A person from a Scheduled Caste can use the EWS quota if the family's income is below the limit.",
+     "truth": false,
+     "why": "The EWS quota is for persons who are **not covered** by the reservation for the Scheduled Castes, the Scheduled Tribes and the OBC."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "EWS: not covered by the scheme of reservation for SCs, STs and OBCs; family income below ₹8 lakh from all sources, i.e. salary, agriculture, business, profession; families with 5 acres of agricultural land and above excluded irrespective of income",
+    "basis": "PIB, Department of Personnel and Training, 10 March 2021: https://pib.gov.in/PressReleasePage.aspx?PRID=1703825"
+   },
+   {
+    "claim": "Creamy layer cannot be decided on salary income alone; status and category of post are essential; salaries and agricultural land excluded from the income test of the 1993 Office Memorandum",
+    "basis": "Supreme Court of India, Union of India v. Rohith Nathan, 2026 LiveLaw (SC) 232, 11 March 2026: https://www.livelaw.in/pdf_upload/2026/04/18/2026-livelaw-sc-232-union-of-india-v-rohith-nathan-11-mar-2026-668390.pdf"
+   },
+   {
+    "claim": "Selections and appointments completed before 11 March 2026 are not reopened; the judgment applies to pending allocations, such as the Civil Services Examination, 2025",
+    "basis": "Supreme Court Observer, OBC Creamy Layer Determination in Civil Services Selection, November 2026: https://www.scobserver.in/supreme-court-observer-law-reports-scolr/union-of-india-v-rohith-nathan-obc-creamy-layer-determination-in-civil-services-selection/"
+   },
+   {
+    "claim": "The limit is ₹8 lakh for both the OBC creamy layer and the EWS",
+    "basis": "Report of the Expert Committee on the EWS income criterion, December 2021: https://www.scobserver.in/wp-content/uploads/2021/10/Expert-Committee-Report-EWS-Income-Limit.pdf"
+   },
+   {
+    "claim": "The EWS limit of ₹8 lakh is still in force; the Supreme Court called it prima facie reasonable, case pending",
+    "basis": "The Siasat Daily, July 2026: https://www.siasat.com/sc-says-rs-8-lakh-ews-income-limit-prima-facie-reasonable-3515264/amp/"
+   },
+   {
+    "claim": "The OBC creamy layer limit is still ₹8 lakh",
+    "basis": "Careers360, March 2026: https://news.careers360.com/obc-creamy-layer-parental-income-alone-cant-decide-ncl-status-exams-admissions-jobs-supreme-court-of-india-aiobcsa-reaction/amp"
+   }
+  ]
+ }
+]

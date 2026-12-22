@@ -1,6 +1,6 @@
-import type { Progress, WhyWrong } from '../types'
+import type { MockSession, Progress, Question, WhyWrong } from '../types'
 import type { BankIndex } from './bank'
-import { isScorable, MARK, PENALTY_FRACTION } from './scoring'
+import { isScorable, judge, MARK, PENALTY_FRACTION, scoreMock } from './scoring'
 import { summarize } from './store'
 
 export interface FormatRow {
@@ -84,4 +84,76 @@ export function sureCalibration(bank: BankIndex, progress: Progress): { sure: nu
     if (s.firstCorrect) right++
   }
   return { sure, right }
+}
+
+// ---------------------------------------------------------------- timed tests
+
+export interface TestFormatRow {
+  format: string
+  correct: number
+  wrong: number
+  blank: number
+  net: number
+}
+
+export interface TestInsight {
+  byFormat: TestFormatRow[]
+  /** the score had every answer marked "Guess" been left blank */
+  withoutGuesses: number
+  guesses: number
+  /** pacing; null when no time was recorded */
+  timing: null | {
+    answeredAvgSec: number
+    /** questions over three minutes, slowest first; `n` is the question's number in the test */
+    slow: { q: Question; n: number; sec: number; result: 'right' | 'wrong' | 'blank' }[]
+    /** seconds per question to finish in time */
+    targetSec: number
+  }
+}
+
+const FORMAT_ORDER = ['direct', 'statements-code', 'statements-how-many', 'pairs-code', 'pairs-how-many', 'statement-reason']
+
+export function testInsight(questions: Question[], test: MockSession): TestInsight {
+  const rows = new Map<string, TestFormatRow>()
+  const resultOf = (q: Question) => {
+    const r = judge(q, test.answers[q.id])
+    return r === null ? ('blank' as const) : r ? ('right' as const) : ('wrong' as const)
+  }
+  for (const q of questions) {
+    if (!isScorable(q)) continue
+    let r = rows.get(q.format)
+    if (!r) rows.set(q.format, (r = { format: q.format, correct: 0, wrong: 0, blank: 0, net: 0 }))
+    const result = resultOf(q)
+    if (result === 'blank') r.blank++
+    else if (result === 'right') {
+      r.correct++
+      r.net += MARK
+    } else {
+      r.wrong++
+      r.net -= MARK * PENALTY_FRACTION
+    }
+  }
+  const guessed = Object.keys(test.answers).filter((id) => test.confidence[id] === 'guess')
+  const withoutGuesses = scoreMock(questions, Object.fromEntries(Object.entries(test.answers).filter(([id]) => !guessed.includes(id)))).score
+
+  let timing: TestInsight['timing'] = null
+  const t = test.timeOn ?? {}
+  if (Object.keys(t).length) {
+    const answered = questions.filter((q) => test.answers[q.id] && t[q.id])
+    timing = {
+      answeredAvgSec: answered.length ? Math.round(answered.reduce((s, q) => s + t[q.id], 0) / answered.length / 1000) : 0,
+      slow: questions
+        .map((q, i) => ({ q, n: i + 1, sec: Math.round((t[q.id] ?? 0) / 1000), result: resultOf(q) }))
+        .filter((x) => x.sec > 180)
+        .sort((a, b) => b.sec - a.sec)
+        .slice(0, 8),
+      targetSec: Math.round(test.durationMs / 1000 / Math.max(questions.length, 1)),
+    }
+  }
+  return {
+    byFormat: [...rows.values()].sort((a, b) => FORMAT_ORDER.indexOf(a.format) - FORMAT_ORDER.indexOf(b.format)),
+    withoutGuesses,
+    guesses: guessed.length,
+    timing,
+  }
 }

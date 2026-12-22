@@ -1,7 +1,15 @@
 /* What this app adds to the Prelims PYQ app's styles. Those are in the other files, copied as they are. */
 
-.quick.is-2 {
-  grid-template-columns: repeat(2, 1fr);
+/* ---- timed tests: the mixed test first and across the whole width, then one card per pillar in its colour */
+.timed-tests .test-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+}
+.test-card.is-mixed {
+  grid-column: 1 / -1;
+  background: var(--accent-soft);
+}
+.test-card.is-pillar {
+  border-left: 4px solid var(--subj-edge);
 }
 
 /* ---- colours: a dark pillar colour on a dark page is hard to see on rings, bars and card edges */
@@ -31,9 +39,6 @@ span.spark {
 .chapter-n {
   color: var(--muted);
   font-variant-numeric: tabular-nums;
-}
-.chapter-empty {
-  margin: 0;
 }
 .topic-card.is-target {
   outline: 2px solid var(--subj);
@@ -69,6 +74,14 @@ h2.h1-second {
   }
   .commit-buttons kbd {
     display: none;
+  }
+}
+
+/* ---- result tables of a test on small phones: the marks column stood 11px outside its card at 360px */
+@media (max-width: 400px) {
+  .table-wrap table.data th,
+  .table-wrap table.data td {
+    padding-inline: 4px;
   }
 }
 

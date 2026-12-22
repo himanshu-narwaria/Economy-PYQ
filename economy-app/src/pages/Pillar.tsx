@@ -132,6 +132,9 @@ export default function Pillar() {
           <button className="btn btn-quiet" disabled={!wrong.length} onClick={() => practise(wrong, `${subject.short} · my mistakes`)}>
             My mistakes ({wrong.length})
           </button>
+          <Link className="btn btn-quiet" to={`/tests?start=pillar-${id}`}>
+            Timed test
+          </Link>
         </div>
       </header>
 
@@ -159,39 +162,31 @@ export default function Pillar() {
                   <strong>
                     <span className="chapter-n">{t.id}</span> {t.name}
                   </strong>
-                  {qs.length > 0 && <span className={'level level-' + level}>{LEVEL_TEXT[level]}</span>}
+                  <span className={'level level-' + level}>{LEVEL_TEXT[level]}</span>
                 </div>
                 {upsc > 0 && <YearSpark subject={id} topic={t.id} />}
                 <HeatChip subject={id} topic={t.id} />
               </div>
-              {qs.length > 0 ? (
-                <>
-                  <div className="topic-progress">
-                    <span className="meter" aria-hidden>
-                      <i className="meter-right" style={{ width: `${(correct / qs.length) * 100}%` }} />
-                      <i className="meter-wrong" style={{ width: `${((attempted - correct) / qs.length) * 100}%` }} />
-                    </span>
-                    <span className="muted small">
-                      {attempted} of {qs.length} done
-                      {written > 0 && upsc > 0 && ` · ${upsc} from UPSC, ${written} new`}
-                      {attempted > 0 && ` · first try: ${correct} right, ${attempted - correct} wrong`}
-                      {attempted > correct && ` · now ${nowRight} of ${attempted} right`}
-                    </span>
-                  </div>
-                  <div className="row gap wrap">
-                    <button className="btn btn-small" onClick={() => practise([...untried, ...tried], `${t.id} · ${t.name}`)}>
-                      {untried.length ? `Practise (${untried.length} untried)` : 'Practise again'}
-                    </button>
-                    <Link className="btn btn-small btn-quiet" to={bankLink({ subject: id, topic: t.id })}>
-                      See all {all.length}
-                    </Link>
-                  </div>
-                </>
-              ) : (
-                <p className="muted small chapter-empty">
-                  UPSC has not asked from this chapter since {bank.yearsAsc[0]}. Its practice questions are still being written.
-                </p>
-              )}
+              <div className="topic-progress">
+                <span className="meter" aria-hidden>
+                  <i className="meter-right" style={{ width: `${(correct / qs.length) * 100}%` }} />
+                  <i className="meter-wrong" style={{ width: `${((attempted - correct) / qs.length) * 100}%` }} />
+                </span>
+                <span className="muted small">
+                  {attempted} of {qs.length} done
+                  {written > 0 && upsc > 0 && ` · ${upsc} from UPSC, ${written} new`}
+                  {attempted > 0 && ` · first try: ${correct} right, ${attempted - correct} wrong`}
+                  {attempted > correct && ` · now ${nowRight} of ${attempted} right`}
+                </span>
+              </div>
+              <div className="row gap wrap">
+                <button className="btn btn-small" onClick={() => practise([...untried, ...tried], `${t.id} · ${t.name}`)}>
+                  {untried.length ? `Practise (${untried.length} untried)` : 'Practise again'}
+                </button>
+                <Link className="btn btn-small btn-quiet" to={bankLink({ subject: id, topic: t.id })}>
+                  See all {all.length}
+                </Link>
+              </div>
               <BookPoints chapter={t} />
             </li>
           )

@@ -152,7 +152,7 @@ export interface QState {
   u?: number
 }
 
-/** A timed test. The store can already run them; the Tests screen comes in the plan's last step. */
+/** A timed test (see lib/tests.ts), running or submitted. */
 export interface MockSession {
   id: string
   paperKey: string

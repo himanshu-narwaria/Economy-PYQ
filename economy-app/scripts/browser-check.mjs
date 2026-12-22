@@ -1,6 +1,6 @@
 /**
  * Opens the built app in Chrome the way a double-click does (file://) and uses it like a student.
- *   npm run build, then:  node scripts/browser-check.mjs [only=questions|screens|study|finding|looks] [folder for screenshots]
+ *   npm run build, then:  node scripts/browser-check.mjs [only=questions|screens|study|finding|tests|looks] [folder for screenshots]
  * Each part has its own browser profile, so they run side by side. All of it takes under a minute.
  */
 import fs from 'node:fs'
@@ -142,7 +142,7 @@ async function screens(page) {
   await page.waitForSelector('.home h1')
   check(page.url().startsWith(appUrl), 'the opener file opens the app', page.url())
   check((await page.title()) === 'Today · Economy Practice', 'title', await page.title())
-  check((await page.locator('.nav-tab').allInnerTexts()).join() === 'Today,Questions,Revise,Me', 'four tabs')
+  check((await page.locator('.nav-tab').allInnerTexts()).join() === 'Today,Questions,Tests,Revise,Me', 'five tabs')
   const bars = await page.locator('.hot-row').first().locator('.spark i').evaluateAll((list) => list.map((i) => i.getBoundingClientRect()).filter((r) => r.width > 2 && r.height > 1).length)
   check(bars === 11, 'the year bars show', bars)
   const cards = await page.locator('.subject-card').allInnerTexts()
@@ -158,7 +158,6 @@ async function screens(page) {
         asked: li.querySelector('.topic-top').textContent,
         points: li.querySelectorAll('.book-points li').length,
         see: li.querySelector('a.btn')?.textContent ?? '',
-        empty: !!li.querySelector('.chapter-empty'),
       })),
     )
     check(rows.length === s.topics.length, `pillar ${s.id} shows its chapters`, rows.length)
@@ -169,7 +168,7 @@ async function screens(page) {
       check(r.name === `${t.id} ${t.name}`, 'chapter name ' + t.id, r.name)
       check(r.points === t.points.length, 'topics of chapter ' + t.id, r.points)
       check(asked ? r.asked.includes(`${asked}`) : /not asked yet/i.test(r.asked), 'asked count of ' + t.id, r.asked)
-      check(qs.length ? r.see.trim() === `See all ${qs.length}` : r.empty, 'question count of ' + t.id, r.see)
+      check(qs.length > 0 && r.see.trim() === `See all ${qs.length}`, 'question count of ' + t.id, r.see)
     }
     check((await page.locator('main h1').count()) === 1, 'one main heading on pillar ' + s.id)
     await page.getByRole('radio', { name: 'Most asked first' }).click()
@@ -178,7 +177,7 @@ async function screens(page) {
     check(first.includes(most.name), 'most asked first in pillar ' + s.id, first)
     await go(page, '/')
   }
-  for (const r of ['/bank', '/revision', '/me', '/practice']) {
+  for (const r of ['/bank', '/tests', '/revision', '/me', '/practice']) {
     await go(page, r)
     check((await page.locator('main h1').count()) === 1, 'one main heading on ' + r)
   }
@@ -353,6 +352,140 @@ async function finding(page) {
   await page.getByText('No questions match these filters.').waitFor()
 }
 
+/** Timed tests: one taken and submitted, one left until its time ran out, one abandoned. */
+async function tests(page) {
+  const dialogs = []
+  page.on('dialog', (d) => (dialogs.push(d.message()), d.accept()))
+  await page.clock.install({ time: new Date(2026, 11, 21, 9) })
+  await page.goto(appUrl)
+  await page.waitForSelector('.home h1')
+  await go(page, '/tests')
+  check((await page.locator('.test-card').count()) === 7, 'a mixed test and one for each pillar')
+  const running = async () => (await saved(page)).mocks.at(-1)
+  const at = (n) => page.getByRole('heading', { name: `Question ${n} of 25` }).waitFor()
+
+  // from a pillar page to its test
+  await go(page, '/pillar/2')
+  await page.getByRole('link', { name: 'Timed test' }).click()
+  await page.getByRole('button', { name: 'Not now' }).click()
+  check((await page.locator('dialog').count()) === 0 && page.url().endsWith('#/tests'), '"Not now" closes the start box', page.url())
+  await page.getByRole('button', { name: 'Start: Budget & Tax test' }).click()
+  await page.getByRole('button', { name: 'Start the clock' }).click()
+  await at(1)
+  const list = (await running()).ids.map((id) => byId.get(id))
+  check(list.length === 25 && list.every((q) => q.subject === '2' && q.answer), '25 questions of the pillar')
+  check((await page.locator('.timer').innerText()) === '30:00', 'the clock starts at 30 minutes', await page.locator('.timer').innerText())
+  check(!(await page.locator('.nav').isVisible()), 'no tab bar during a test on a phone')
+  check((await page.locator('.answer-panel, .is-correct').count()) === 0, 'no answers during the test')
+
+  // 12 right (the first a guess), 4 wrong, 9 blank; one marked for review; every statement of one question judged
+  let judged = null
+  for (const [i, q] of list.entries()) {
+    await at(i + 1)
+    check((await sideways(page)) <= 0, 'question of a test fits a phone', q.id)
+    if (i < 16) {
+      await page.clock.runFor(20_000)
+      if (!judged && q.statements) {
+        judged = q
+        for (const [k, item] of q.statements.items.entries()) await page.locator('.judge-row').nth(k).locator(item.truth ? '.jb-t' : '.jb-f').click()
+        if (!q.statements.disputed) check(await page.locator(`.option[data-choice="${q.answer}"]:not(.is-out)`).isVisible(), 'the right option is not struck out', q.id)
+      }
+      await page.keyboard.press(i < 12 ? q.answer : wrongOf(q))
+      if (i === 0) await page.getByRole('button', { name: 'Guess' }).click()
+      if (i === 1) await page.getByRole('button', { name: 'Mark for review' }).click()
+    }
+    if (i < 24) await page.keyboard.press('ArrowRight')
+  }
+  await page.getByRole('button', { name: 'All questions' }).click()
+  check((await page.locator('dialog .pal.is-answered').count()) === 16, 'the list of questions shows what is answered')
+  await page.getByRole('button', { name: 'Question 2, answered, marked for review' }).click()
+  await at(2)
+
+  // away and back: the answers stay and the clock has moved on
+  await go(page, '/')
+  await page.reload()
+  await page.waitForSelector('.home h1')
+  await page.clock.runFor(60_000)
+  await page.getByRole('link', { name: /Test in progress/ }).click()
+  await at(2)
+  check(Object.keys((await running()).answers).length === 16, 'answers stay after a reload')
+  const left = await page.locator('.timer').innerText()
+  check(/^2[23]:\d\d$/.test(left), 'the clock kept running', left)
+  await go(page, '/tests')
+  check(await page.getByRole('button', { name: 'Start: Mixed test' }).isDisabled(), 'one test at a time')
+  await page.locator('.continue').click()
+  await page.getByRole('button', { name: 'Submit', exact: true }).click()
+  await page.getByRole('button', { name: 'Submit and see score' }).click()
+
+  // the result: 12 × 2 − 4 × 0.67
+  await page.getByRole('heading', { name: 'Below the cut-off rate this time' }).waitFor()
+  const hero = await page.locator('.result-hero').innerText()
+  check(hero.includes('21.33') && hero.includes('86.36 of 200') && hero.includes('21.59 of 50'), 'the score and what it is held against', hero.replace(/\s+/g, ' '))
+  check((await page.locator('.stat-value').allInnerTexts()).join().startsWith('12,4,9,'), 'right, wrong and blank', (await page.locator('.stat-value').allInnerTexts()).join())
+  const said = await page.locator('.insight-list').innerText()
+  check(said.includes('Your 1 guess paid') && said.includes('19.33 instead of 21.33'), 'what the guess did', said)
+  const p = await saved(page)
+  check(p.attempts.length === 16 && p.attempts.every((a) => a.mode === 'mock'), 'the answers are saved', p.attempts.length)
+  check(Object.values(p.q).filter((x) => x.srs).length === 5, 'wrong answers and the guess come back in revision', Object.values(p.q).filter((x) => x.srs).length)
+  check((await sideways(page)) <= 0, 'the result fits a phone')
+  await page.getByRole('button', { name: 'Review 9 blank' }).click()
+  await page.waitForSelector('.answer-panel')
+  check((await currentQuestion(page)).id === list[16].id, 'the review starts at the first blank one')
+  await page.getByRole('link', { name: 'Exit' }).click()
+  await page.getByRole('button', { name: 'Start the fix set' }).click()
+  await page.waitForSelector('.practice')
+  check((await currentQuestion(page)).total === 5, 'the fix set has the four wrong ones and the guess')
+  await page.getByRole('link', { name: 'Exit' }).click()
+  await page.waitForSelector('.result-hero')
+
+  // a second one is left with nine answers; its time runs out while the app is closed
+  const start = async (name) => {
+    await go(page, '/tests')
+    await page.getByRole('button', { name: 'Start: ' + name }).click()
+    await page.getByRole('button', { name: 'Start the clock' }).click()
+    await at(1)
+  }
+  await start('Mixed test')
+  const mixed = (await running()).ids.map((id) => byId.get(id))
+  check(new Set(mixed.map((q) => q.subject)).size === 6, 'the mixed test has all six pillars')
+  check(!mixed.some((q) => list.indexOf(q) >= 0 && list.indexOf(q) < 16), 'and nothing answered before')
+  for (const q of mixed.slice(0, 15)) {
+    await page.keyboard.press(q.answer)
+    await page.keyboard.press('ArrowRight')
+  }
+  await at(16)
+  await page.goto('about:blank')
+  await page.clock.setSystemTime(new Date(2026, 11, 21, 12))
+  await page.goto(appUrl)
+  await page.getByText('Your Mixed test ran out of time').waitFor()
+  await page.getByRole('link', { name: 'See the result' }).click()
+  await page.getByRole('heading', { name: 'At the cut-off rate' }).waitFor()
+  check((await page.locator('.result-hero').innerText()).includes('30'), 'it was scored with the answers given')
+  check((await page.locator('.stat').last().innerText()).includes('30 min'), 'and closed at the end of its time')
+  await go(page, '/')
+  check((await page.locator('.timed-out-note').count()) === 0, 'the notice goes once the result is seen')
+
+  // a third runs out on screen with one answer: no verdict, and it can be thrown away
+  await start('Mixed test')
+  await page.keyboard.press('a')
+  await page.clock.runFor(31 * 60_000)
+  await page.getByRole('heading', { name: 'Too short to measure' }).waitFor()
+  await page.getByRole('button', { name: 'Discard this test' }).click()
+  await page.getByRole('heading', { name: 'Your tests so far' }).waitFor()
+  check((await page.locator('table.data tbody tr').count()) === 2, 'a discarded test leaves the list')
+
+  // a fourth is abandoned
+  await start('Infrastructure test')
+  await page.getByRole('button', { name: 'Submit', exact: true }).click()
+  await page.getByText('Abandon without scoring').click()
+  await page.getByRole('heading', { name: 'Timed tests' }).waitFor()
+  const end = await saved(page)
+  check(end.mocks.length === 2 && end.attempts.length === 31, 'nothing is left of the other two', `${end.mocks.length} tests, ${end.attempts.length} answers`)
+  check(dialogs.length === 2, 'both asked first', dialogs.join(' | '))
+  const keys = await page.evaluate(() => Object.keys(localStorage))
+  check(keys.every((k) => k.startsWith('eco-')), 'everything is saved under this app’s own names', keys.join())
+}
+
 /** Every screen at phone and laptop width, light and dark; pictures when a folder is given. */
 const look = (name, viewport, colorScheme) =>
   async function looks(page) {
@@ -406,6 +539,33 @@ const look = (name, viewport, colorScheme) =>
     await picture('revise')
     await go(page, '/me')
     await picture('me')
+    // a test: the list, the start box, a question, the list of questions, the result
+    await go(page, '/tests')
+    await picture('tests')
+    await page.getByRole('button', { name: 'Start: Mixed test' }).click()
+    await picture('test-start', false)
+    await page.getByRole('button', { name: 'Start the clock' }).click()
+    await page.waitForSelector('.mock-run')
+    const inTest = (await saved(page)).mocks.at(-1).ids.map((id) => byId.get(id))
+    for (const [i, q] of inTest.entries()) {
+      if (i % 5 !== 4) await page.keyboard.press(i % 3 === 2 ? wrongOf(q) : q.answer)
+      if (i % 5 !== 4) await page.getByRole('button', { name: ['Sure', 'Fairly sure', 'Guess'][i % 3], exact: true }).click()
+      if (i === 6) await page.getByRole('button', { name: 'Mark for review' }).click()
+      if (i === 7) await picture('test-question', false)
+      if (i < 24) await page.keyboard.press('ArrowRight')
+    }
+    if (viewport.width < 800) {
+      await page.getByRole('button', { name: 'All questions' }).click()
+      await picture('test-list', false)
+      await page.locator('.modal').getByRole('button', { name: 'Close' }).click()
+    }
+    await page.getByRole('button', { name: 'Submit', exact: true }).click()
+    await picture('test-submit', false)
+    await page.getByRole('button', { name: 'Submit and see score' }).click()
+    await page.waitForSelector('.result-hero')
+    await picture('test-result')
+    await go(page, '/tests')
+    await picture('tests-after')
     // a statement question, before and after the answer
     const st = upsc.find((q) => q.statements && q.quick && q.year === 2024)
     const show = async (q, what) => {
@@ -439,6 +599,7 @@ try {
     open({}, screens),
     open({}, study),
     open({}, finding),
+    open({ viewport: PHONE }, tests),
   ])
   await Promise.all([
     open({ viewport: PHONE }, look('phone-light', PHONE, 'light')),

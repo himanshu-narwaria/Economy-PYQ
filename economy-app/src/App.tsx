@@ -11,10 +11,14 @@ import Me from './pages/Me'
 import Pillar from './pages/Pillar'
 import Practice from './pages/Practice'
 import Revision from './pages/Revision'
+import TestResult from './pages/TestResult'
+import TestRun from './pages/TestRun'
+import Tests from './pages/Tests'
 
 const TABS: [string, string][] = [
   ['/', 'Today'],
   ['/bank', 'Questions'],
+  ['/tests', 'Tests'],
   ['/revision', 'Revise'],
   ['/me', 'Me'],
 ]
@@ -23,9 +27,12 @@ const TABS: [string, string][] = [
 function screenName(pathname: string, pillarName: (id: string) => string | undefined): string {
   const pillar = pathname.match(/^\/pillar\/([^/]+)/)
   if (pillar) return pillarName(pillar[1]) ?? 'Today'
+  if (/^\/tests\/[^/]+\/result$/.test(pathname)) return 'Test result'
+  if (/^\/tests\/[^/]+$/.test(pathname)) return 'Test in progress'
   const names: Record<string, string> = {
     '/bank': 'Questions',
     '/practice': 'Practice',
+    '/tests': 'Tests',
     '/revision': 'Revise',
     '/me': 'My numbers',
   }
@@ -54,7 +61,7 @@ function Shell() {
     toHeading()
   }, [pathname])
   // a question on screen gets the whole phone: no tab bar
-  const focused = pathname === '/practice'
+  const focused = pathname === '/practice' || /^\/tests\/[^/]+$/.test(pathname)
 
   return (
     <div className={'app' + (focused ? ' is-focused' : '') + (progress.settings?.shortcuts === false ? ' no-shortcuts' : '')}>
@@ -91,6 +98,9 @@ function Shell() {
             <Route path="/pillar/:id" element={<Pillar />} />
             <Route path="/bank" element={<Bank />} />
             <Route path="/practice" element={<Practice />} />
+            <Route path="/tests" element={<Tests />} />
+            <Route path="/tests/:id" element={<TestRun />} />
+            <Route path="/tests/:id/result" element={<TestResult />} />
             <Route path="/revision" element={<Revision />} />
             <Route path="/me" element={<Me />} />
             <Route path="*" element={<Home />} />

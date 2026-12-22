@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import StorageWarning from '../components/StorageWarning'
+import { TimedOutNote } from '../components/TestNotes'
 import { Flame, HeatChip, Ring, YearSpark } from '../components/Visuals'
 import { backupDue, exportProgress } from '../lib/backup'
 import { useBank } from '../lib/bank'
@@ -10,6 +11,7 @@ import { openSession } from '../lib/session'
 import { accuracy, pct, tallyBy } from '../lib/stats'
 import { summarize, useProgress } from '../lib/store'
 import { subjectStyle } from '../lib/subjects'
+import { TEST_SIZE, testDurationMs, testTitle } from '../lib/tests'
 import { buildMission, DEFAULT_GOAL, greeting, quickSet, streak } from '../lib/today'
 import { usePractice } from '../lib/usePractice'
 
@@ -40,6 +42,7 @@ export default function Home() {
   const missionTotal = mission.due.length + mission.fresh.length
   const session = openSession((id) => bank.byId.has(id))
   const summary = summarize(progress)
+  const running = progress.mocks.filter((m) => !m.submittedAt)
   const backup = backupDue(progress)
 
   const byPillar = tallyBy(bank.questions, progress, (q) => q.subject)
@@ -86,6 +89,19 @@ export default function Home() {
       </header>
 
       <StorageWarning />
+      <TimedOutNote />
+
+      {running.map((m) => (
+        <Link key={m.id} to={`/tests/${m.id}`} className="continue card">
+          <span>
+            <span className="eyebrow">Test in progress · the clock is running</span>
+            <strong className="truncate">{testTitle(m)}</strong>
+          </span>
+          <span className="continue-count">
+            {Object.keys(m.answers).length} / {m.ids?.length ?? 0} →
+          </span>
+        </Link>
+      ))}
 
       {session && (
         <Link to="/practice" className="continue card">
@@ -216,7 +232,7 @@ export default function Home() {
         </div>
       </section>
 
-      <div className={'quick ' + (bookmarks.length ? 'is-3' : 'is-2')}>
+      <div className={'quick' + (bookmarks.length ? '' : ' is-3')}>
         <button className="quick-tile" disabled={!mistakes.length} onClick={() => practise(mistakes, 'My mistakes', { back: '/' })}>
           {/* an empty tile says what will fill it, not a big 0 */}
           {mistakes.length ? <strong>{mistakes.length}</strong> : <strong className="is-quiet">None yet</strong>}
@@ -235,6 +251,11 @@ export default function Home() {
           <span>Quick 10</span>
           <small>any chapter, untried</small>
         </button>
+        <Link className="quick-tile" to="/tests">
+          <strong>{TEST_SIZE}</strong>
+          <span>Timed test</span>
+          <small>{testDurationMs(TEST_SIZE) / 60_000} minutes, UPSC marking</small>
+        </Link>
       </div>
 
       <section className="section-plain">

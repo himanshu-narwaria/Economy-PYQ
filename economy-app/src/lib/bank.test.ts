@@ -39,6 +39,13 @@ describe('the question bank', () => {
     expect(index.subjects.flatMap((s) => s.topics.flatMap((t) => t.points))).toHaveLength(646)
   })
 
+  it('has a new question on each of the 638 topics of the index that can have one', () => {
+    const topics = index.subjects.flatMap((s) => s.topics.flatMap((t) => t.points)).filter((p) => p.kind !== 'no-question')
+    const asked = new Set(bank.questions.map((q) => q.point))
+    expect(topics).toHaveLength(638)
+    expect(topics.filter((p) => !asked.has(p.id)).map((p) => p.id)).toEqual([])
+  })
+
   it('puts every question in a chapter of its own pillar', () => {
     const inChapters = index.subjects.flatMap((s) => s.topics.flatMap((t) => index.inTopic(s.id, t.id)))
     expect(inChapters).toHaveLength(bank.questions.length)

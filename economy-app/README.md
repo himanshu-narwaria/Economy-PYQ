@@ -6,10 +6,14 @@ folder and needs no server.
 **Open it:** double-click `Open Economy Practice.html` in the folder above this one. In a fresh copy from GitHub, build the app
 once first (`npm install`, then `npm run build`, below), because the built app is not kept there.
 
-**What is in it now:** the 222 Economy questions of UPSC Prelims GS Paper 1, 2016 to 2026, each in one chapter,
-and 727 new practice questions on chapters 10 to 63 (pillars 1 to 5, and pillar 6 up to topic 63.8). The rest is added step by step (see `../PLAN.md`).
+**What is in it:** the 222 Economy questions of UPSC Prelims GS Paper 1, 2016 to 2026, each in one chapter, and 753 new
+practice questions: at least one on each of the 638 topics of the index that can have a question. How they were made, and
+which facts will change first, is in `../PLAN.md`.
 The new questions are written by an AI and checked by a second AI, with the source under each one. They are not UPSC
 questions, and "Asked N×" counts UPSC questions only.
+
+**Timed tests:** 25 questions in 30 minutes with UPSC's marking, one test for each pillar and one mixed. A test takes
+questions you have not tried yet; afterwards it shows your score against recent cut-offs and what to fix.
 
 **Your answers** are kept in this browser only. Me → Export progress saves a copy as a file. This app and the Prelims
 PYQ app keep their progress apart.
@@ -24,7 +28,7 @@ Needs Node.js. From this folder:
 | `npm run build` | checks the data, then makes `dist/` (what the opener opens) |
 | `npm test` | tests of the logic |
 | `node scripts/check-new.mjs 10 11` | checks the new questions of those chapters: one key each, answers spread over a to d, no wording close to another question |
-| `npm run check` | opens the built app in Chrome and uses it: every question, UPSC and new, and every screen |
+| `npm run check` | opens the built app in Chrome and uses it: every question, UPSC and new, every screen, and a timed test from start to result |
 
 The data is in `../data/`:
 

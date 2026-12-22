@@ -258,11 +258,7 @@ export default function Bank() {
 
       {results.length === 0 ? (
         <div className="empty">
-          {filter.kind === 'new' && !bank.total('new') ? (
-            <p>The new practice questions are still being written. The UPSC questions are ready now.</p>
-          ) : (
-            <p>No questions match these filters.</p>
-          )}
+          <p>No questions match these filters.</p>
         </div>
       ) : (
         <ul className="q-list">

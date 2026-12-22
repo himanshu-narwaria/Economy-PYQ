@@ -4,14 +4,15 @@ UPSC-style practice questions on every topic in the book's index, arranged in Mr
 that looks and works like the UPSC app (`../UPSC/pyq-app`). Built in 32 short steps. Each step ends with
 something you can open and use.
 
-Written 21 December 2026. **Steps 1 to 30 are done** (steps 16 to 30 on 22 December 2026): pillars 1 to 5 are complete,
-and pillar 6 is done up to topic 63.8. Open `Open Economy Practice.html`. Step 31 is next.
+Written 21 December 2026. **All 32 steps are done** (steps 16 to 32 on 22 December 2026): 753 new questions, the 222 UPSC
+questions and the timed tests are in the app. Open `Open Economy Practice.html`. What is left is one more check of the
+dated facts, about April 2027.
 
 ## What the index shows
 
 The pillar is hidden in the chapter number: its first digit is the pillar.
 
-| Pillar | Chapters | Topics to cover | Topics that can change | UPSC questions 2016-2026 | New questions planned |
+| Pillar | Chapters | Topics to cover | Topics that can change | UPSC questions 2016-2026 | New questions |
 |---|---|---|---|---|---|
 | 1. Money, Banking, Finance, Insurance | 10-19 | 182 | 82 | 84 | 225 |
 | 2. Budget, Tax, Finance Commission, GST, FRBM | 20-28 | 108 | 41 | 21 | 125 |
@@ -125,7 +126,18 @@ looked up on 21 December 2026; each is confirmed on the official page in its own
 | 62.13 Exam cheating law | Act of 2024 | [Amended in 2026](https://prsindia.org/billtrack/the-public-examinations-prevention-of-unfair-means-amendment-bill-2026) |
 | 63.7 ITIs and internships | Announced in the Budget of July 2024 | [PM-SETU, October 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217881); [internships open to final-year students, April 2026](https://pib.gov.in/PressReleasePage.aspx?PRID=2254498) |
 | 63.8 Apprentices Act | Fines through a court | [Advisory, then warning, then civil penalty, from 22 June 2026](https://egazette.gov.in/WriteReadData/2026/273574.pdf) |
+| 64.2 World Bank poverty line | $2.15 a day | [$3.00 a day, June 2025](https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines) |
+| 64.6 Lakhpati Didi | Target of 3 crore | [6 crore](https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=160804&ModuleId=3) |
 | 64.7 MGNREGA | 100 days | [Repealed; VB-G RAM G Act, 125 days, from 1 July 2026](https://www.newsonair.gov.in/centre-notifies-implementation-of-viksit-bharat-g-ram-g-act-from-1st-of-july/) |
+| 64.8 DDU-GKY | Three months in a job counted as a placement | [Six months, under the guidelines of 1 April 2025](https://sansad.in/getFile/app/lsscommittee/Rural%20Development%20and%20Panchayati%20Raj/18_Rural_Development_and_Panchayati_Raj_40.pdf?source=app) |
+| 65.2 Forest Rights Act | Act and older court orders | [Farming in a forest without living there is not enough for a claim, Supreme Court, 6 November 2026](https://www.verdictum.in/supreme-court/a-john-kennedy-v-state-of-tamil-nadu-2026-insc-1204-forest-rights-act-1625339) |
+| 65.3 Groups within the Scheduled Castes | Supreme Court judgment of August 2024 | [Telangana's Act, 14 April 2025](https://www.thenewsminute.com/telangana/telangana-notifies-sc-sub-categorisation-act-on-ambedkar-jayanti) |
+| 65.4 OBC creamy layer | Parents' salary taken as the test in some cases | [Parents' salary alone cannot decide it, Supreme Court, 11 March 2026](https://www.livelaw.in/pdf_upload/2026/04/18/2026-livelaw-sc-232-union-of-india-v-rohith-nathan-11-mar-2026-668390.pdf) |
+| 66.5 Jobs for persons with disabilities | Some States set an upper limit on disability | [No upper limit allowed, Supreme Court, March 2026](https://www.livelaw.in/supreme-court/rpwd-doesnt-allow-state-to-impose-ceiling-to-exclude-persons-with-higher-disabilities-supreme-court-526829) |
+| 66.7 Transgender persons | Act of 2019: identity by own declaration | [Amended: a medical board, from 25 May 2026](https://www.scconline.com/blog/post/2026/05/28/transgender-persons-protection-of-rights-amendment-act-2026-key-changes-india/) |
+| 67.2 Human Development Index | India in the medium group | [In the high group for the first time, December 2026](https://newsonair.gov.in/india-entered-high-human-development-category-for-first-time-in-hdr-2026-undp/) |
+| 67.4 Human Capital Index | Index of 2018 and 2020 | [Human Capital Index Plus, February 2026](https://datatopics.worldbank.org/world-development-indicators/release-note/feb-2026.html) |
+| 68.3 India's SDG review at the UN | Reviews of 2017 and 2020 | [Third review, July 2025](https://niti.gov.in/sites/default/files/2025-08/india-voluntary-national-review.pdf) |
 | 17.13 Insurance FDI | 74% | [100%, rules notified on 2 May 2026; LIC stays at 20%](https://theprint.in/economy/finance-ministry-notifies-100-pc-fdi-in-insurance-sector-amends-fema-rules/2920380/) |
 | 13.11 Urban co-operative banks | No new licences since 2004 | [New licences open again, 30 November 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772) |
 | 14.6, 14.8 Insolvency law | Code before the 2026 changes | [Amendment Act, 2026](https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf) |
@@ -173,7 +185,7 @@ by double-click. Your live UPSC app is not touched, and progress is saved separa
 | Pillar | Chapters as cards: "Asked N times", progress bar, Practise button | Subject page |
 | Practice | Judge each statement, pick, lock as Sure / Fairly sure / Guess, then explanation and sources | Practice |
 | Questions | All questions, with pillar, chapter, type and status filters, and search | Questions |
-| Tests | 25-question timed test per pillar and a mixed one, with UPSC marking (last step) | Mocks, timed tests |
+| Tests | 25-question timed test per pillar and a mixed one, with UPSC marking. Questions you have not tried come first | Mocks, timed tests |
 | Revise | Wrong answers and guesses return after 1, 3, 7, 21 and 60 days | Revise |
 | Me | Accuracy by pillar, weak chapters, backup, theme | Me |
 
@@ -247,13 +259,13 @@ Each question step is 25 questions and takes me about 15 to 20 minutes, writing 
 |---|---|---|
 | 29 (done) | Population; health and nutrition. 27 written (it has 27 topics), 27 accepted, 0 dropped. The second AI got the same 27 answers; one statement that could be read two ways was reworded, and its other points and a first read-through led to fixes in the text of 7 more questions | 60.2-60.7, 61.2-61.22 |
 | 30 (done) | Education; skilling. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 10 questions and in the facts of 1 other | 62.2-62.18, 63.1-63.8 |
-| 31 | Poverty; SC, ST, women, children; HDI; SDGs (26 topics, so 26 questions) | 64.2-64.10, 65.1-65.4, 66.2-66.7, 67.2-67.5, 68.2-68.4 |
+| 31 (done) | Poverty; SC, ST, women, children; HDI; SDGs. 26 written (it has 26 topics), 26 accepted, 0 dropped. The second AI got the same 26 answers; one statement that was wrong under a later guideline (foster care, n66-3) and one on a point still before the Supreme Court (n65-1) were replaced, and its other points led to fixes in the text of 7 more questions and in the sources of 3 others | 64.2-64.10, 65.1-65.4, 66.2-66.7, 67.2-67.5, 68.2-68.4 |
 
 **Finish**
 
 | Step | What | Topics |
 |---|---|---|
-| 32 | Timed tests; a check that all 638 topics are covered; a last look for repeats across steps | - |
+| 32 (done) | Timed tests: a mixed one and one for each pillar, 25 questions in 30 minutes. All 638 topics have a question. All questions were compared with each other and with the UPSC ones: one real repeat was found (n27-15 repeated n27-8) and replaced by a new question, n27-25, which passed the same two checks | - |
 
 Before Prelims 2027, about April, the dated facts need one more check, because Budget 2027 will change some of them.
 
@@ -277,7 +289,7 @@ Before Prelims 2027, about April, the dated facts need one more check, because B
 | Foreign assets disclosure scheme: closes on 31 December 2026 | n24-4 |
 | Supreme Court, January 2027: review of the 2022 money laundering judgment | n24-3 |
 | Sale of IDBI Bank: approvals by the RBI and the Competition Commission | n26-1 |
-| Budget 2027: tax slabs, MAT, buy-back, TCS, STT, debt figures, SASCI terms, Gender Budget, Outcome Budget | n21-4, n21-7, n21-9, n21-12, n21-15, n26-5, n27-14, n28-7, n28-9 |
+| Budget 2027: tax slabs, MAT, buy-back, TCS, STT, debt and deficit figures, SASCI terms, Gender Budget, Outcome Budget | n21-4, n21-7, n21-9, n21-12, n21-15, n26-5, n27-14, n27-25, n28-7, n28-9 |
 | Petrol and diesel under GST; taxes on tobacco and pan masala | n22-25, n22-4 |
 | Supreme Court: Kerala's case on borrowing; the case on "freebies" | n27-21, n27-23 |
 | 8th Pay Commission: report due by May 2027 | n25-5 |
@@ -372,6 +384,13 @@ Before Prelims 2027, about April, the dated facts need one more check, because B
 | Limits under PM-Vidyalaxmi and the merit scholarship | n62-14, n62-9 |
 | Skill India Programme: approval after March 2026, share of the stipend | n63-5 |
 | Internship scheme: from pilot to full scheme | n63-7 |
+| New poverty figures: national index, World Bank line and India's share below it | n64-1, n64-4 |
+| Lakhpati Didi target; schemes that may be renewed or changed: DDU-GKY, PMJVK, Mission Shakti, Mission Vatsalya, schemes for senior citizens | n64-5, n64-7, n65-1, n66-2, n66-3, n66-5 |
+| Rules under the VB-G RAM G Act | n64-6 |
+| Supreme Court cases: Forest Rights Act, ₹8 lakh limit for the EWS, minority status State by State | n65-2, n65-4, n65-1 |
+| Supreme Court case on the transgender persons law of 2026: final hearing expected early in 2027 | n66-6 |
+| Abortion law: the Supreme Court asked in April 2026 for a change for minors who survive rape | n66-1 |
+| New editions: Human Development Report, World Happiness Report, SDG India Index, National Indicator Framework | n67-1, n67-2, n68-2 |
 
 ## Choices made for you (say so if you want any changed)
 

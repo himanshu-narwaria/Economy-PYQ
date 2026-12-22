@@ -1,0 +1,221 @@
+[
+ {
+  "id": "n68-1",
+  "point": "68.2",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nBy the rule of weak sustainability, a country that uses up a mineral can still be on a sustainable path if it invests the earnings in machines and buildings.\n\n**Statement II:**  \nWeak sustainability assumes that natural capital can be replaced by man-made capital.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Weak and strong sustainability differ on one question: can machines and buildings take the place of **nature**?\n\n- **Statement I: correct.** What counts here is the **total** stock of capital. It must not keep falling over time, but its make-up can change.\n- **Statement II: correct.** This is the reason for the first statement. The loss of one kind of capital can be made good by the other only if the two can take each other's place.\n\n**Strong sustainability** does not accept this. It holds that some natural capital cannot be replaced, such as the systems that give us breathable air, water and a stable climate. This part has to be kept in its natural form.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "By the rule of weak sustainability, a country that uses up a mineral can still be on a sustainable path if it invests the earnings in machines and buildings.",
+     "truth": true,
+     "why": "What counts here is the **total** stock of capital. It must not keep falling over time, but its make-up can change."
+    },
+    {
+     "label": "2",
+     "text": "Weak sustainability assumes that natural capital can be replaced by man-made capital.",
+     "truth": true,
+     "why": "This is the reason for the first statement. The loss of one kind of capital can be made good by the other only if the two can take each other's place."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Weak sustainability: total net capital must not fall persistently, rents from non-renewable resources reinvested in produced capital (Hartwick rule), natural and produced capital assumed to be substitutable; strong sustainability: natural capital, or its critical part, cannot be replaced and must be kept in physical terms; life-support systems (food, water, breathable air, stable climate)",
+    "basis": "Dietz and Neumayer, London School of Economics, Weak and strong sustainability in the SEEA: concepts and measurement (Ecological Economics, 2007): https://personal.lse.ac.uk/DIETZS/Weak%20and%20strong%20sustainability%20in%20the%20SEEA.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n68-2",
+  "point": "68.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the tracking of the Sustainable Development Goals (SDGs) in India, consider the following statements:\n\n1. NITI Aayog prepares the National Indicator Framework for the goals.\n\n2. The National Indicator Framework is the United Nations' own list of indicators, used in India without change.\n\n3. The SDG India Index compares the progress of the States and Union Territories.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two bodies share the work. The Ministry of Statistics measures the national progress. NITI Aayog leads the work on the goals and compares the States.\n\n- **Statement 1: not correct.** The **Ministry of Statistics** and Programme Implementation (MoSPI) prepares it, and brings out a progress report on 29 June every year.\n- **Statement 2: not correct.** It is India's own list. MoSPI made it with the other ministries, NITI Aayog and UN agencies, and revises it from time to time. The list of 2026 has 277 national indicators.\n- **Statement 3: correct.** **NITI Aayog** brings it out to encourage healthy competition among them. It has had four editions.\n\n**What changed after the book:** in July 2025 India presented its third Voluntary National Review on the goals at the United Nations, after those of 2017 and 2020.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the tracking of the Sustainable Development Goals (SDGs) in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "NITI Aayog prepares the National Indicator Framework for the goals.",
+     "truth": false,
+     "why": "The **Ministry of Statistics** and Programme Implementation (MoSPI) prepares it, and brings out a progress report on 29 June every year."
+    },
+    {
+     "label": "2",
+     "text": "The National Indicator Framework is the United Nations' own list of indicators, used in India without change.",
+     "truth": false,
+     "why": "It is India's own list. MoSPI made it with the other ministries, NITI Aayog and UN agencies, and revises it from time to time. The list of 2026 has 277 national indicators."
+    },
+    {
+     "label": "3",
+     "text": "The SDG India Index compares the progress of the States and Union Territories.",
+     "truth": true,
+     "why": "**NITI Aayog** brings it out to encourage healthy competition among them. It has had four editions."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "MoSPI developed the National Indicator Framework in consultation with ministries, NITI Aayog and UN agencies; progress report on 29 June every year; 277 national indicators in 2026",
+    "basis": "PIB, Release of SDG Publications on the 20th Statistics Day, 29 June 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2279014"
+   },
+   {
+    "claim": "NITI Aayog is the nodal institution for the SDGs; SDG India Index monitors all States and Union Territories; fourth edition",
+    "basis": "NITI Aayog, An Overview of SDGs, opened December 2026: https://www.niti.gov.in/competitive-federalism/overview-sustainable-development-goals"
+   },
+   {
+    "claim": "The National Indicator Framework is revised periodically",
+    "basis": "NITI Aayog, Guide on mapping SDGs in budgeting, October 2026: https://www.niti.gov.in/sites/default/files/2026-10/Guide-on-mapping-SDGs-budgeting.pdf"
+   },
+   {
+    "claim": "Third Voluntary National Review, after 2017 and 2020",
+    "basis": "NITI Aayog, India Voluntary National Review 2025: https://niti.gov.in/sites/default/files/2025-08/india-voluntary-national-review.pdf"
+   },
+   {
+    "claim": "The third review was presented at the United Nations in July 2025",
+    "basis": "NITI Aayog, July 2025: https://www.niti.gov.in/node/1784"
+   }
+  ]
+ },
+ {
+  "id": "n68-3",
+  "point": "68.4",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs of national programmes and the Sustainable Development Goals (SDGs) that they serve most directly:\n\n|  | Programme | Goal |\n| --- | --- | --- |\n| 1. | Pradhan Mantri Matsya Sampada Yojana | SDG 14 |\n| 2. | Green India Mission | SDG 11 |\n| 3. | Jal Jeevan Mission | SDG 7 |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "All three pairs",
+   "d": "None of the pairs"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "There are 17 goals. To match a programme, first recall the **subject** of the goal behind the number.\n\n- **Pair 1: correct.** Goal 14 is **life below water**. The programme supports fisheries, and also puts up artificial reefs along the coast.\n- **Pair 2: not correct.** It adds forest and tree cover, so it belongs to Goal **15**, life on land. Goal 11 is about sustainable cities.\n- **Pair 3: not correct.** It belongs to Goal **6**, clean water and sanitation. Goal 7 is about clean and affordable energy, which the Pradhan Mantri Ujjwala Yojana serves with cooking gas.\n\nOne programme can help several goals. India's national review of 2025 also counts the Jal Jeevan Mission among the efforts against poverty, which is Goal 1.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs of national programmes and the Sustainable Development Goals (SDGs) that they serve most directly:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Pradhan Mantri Matsya Sampada Yojana – SDG 14",
+     "truth": true,
+     "why": "Goal 14 is **life below water**. The programme supports fisheries, and also puts up artificial reefs along the coast."
+    },
+    {
+     "label": "2",
+     "text": "Green India Mission – SDG 11",
+     "truth": false,
+     "why": "It adds forest and tree cover, so it belongs to Goal **15**, life on land. Goal 11 is about sustainable cities."
+    },
+    {
+     "label": "3",
+     "text": "Jal Jeevan Mission – SDG 7",
+     "truth": false,
+     "why": "It belongs to Goal **6**, clean water and sanitation. Goal 7 is about clean and affordable energy, which the Pradhan Mantri Ujjwala Yojana serves with cooking gas."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Programme",
+    "Goal"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "PM Matsya Sampada Yojana and artificial reefs described under SDG 14; Green India Mission under SDG 15; Jal Jeevan Mission under SDG 6 and also in the chapter on SDG 1; Ujjwala Yojana under SDG 7",
+    "basis": "NITI Aayog, India Voluntary National Review 2025: https://niti.gov.in/sites/default/files/2025-08/india-voluntary-national-review.pdf"
+   },
+   {
+    "claim": "Wording of the 17 goals",
+    "basis": "United Nations, Department of Economic and Social Affairs, The 17 Goals: https://sdgs.un.org/goals"
+   }
+  ]
+ }
+]

@@ -899,40 +899,6 @@
   ]
  },
  {
-  "id": "n27-15",
-  "point": "27.10",
-  "asOf": "2026-12-21",
-  "stem": "The Central Government runs a fiscal deficit every year, so its debt in rupees keeps rising. Which one of the following can still bring its debt-to-GDP ratio down?",
-  "options": {
-   "a": "A rise in the interest rate on the loans of the Government",
-   "b": "A fall in the value of the rupee against foreign currencies",
-   "c": "A switch from short-term loans to long-term loans of equal value",
-   "d": "A faster growth of the nominal GDP than of the debt"
-  },
-  "answer": "d",
-  "answerStatus": "ai-checked",
-  "format": "direct",
-  "explanation": "The ratio is the debt divided by the GDP at current prices, called the nominal GDP. If the debt grows by 8 per cent in a year and the nominal GDP by 10 per cent, the ratio falls, though the debt in rupees is larger than before. In the Government's own estimates of February 2025, the debt ratio for 2030-31 comes out lower if the nominal GDP grows by 11 per cent a year than if it grows by 10 per cent.\n\nThe other three do not help. Higher interest adds to the payments of the Government, and interest payments add to the debt. When the rupee falls, a foreign loan is worth more rupees. A switch to long-term loans changes the date of repayment, not the amount that is owed.",
-  "facts": [
-   {
-    "claim": "Charts of the Central Government debt-to-GDP ratio up to 2030-31 for nominal growth of 10, 10.5 and 11 per cent show a lower ratio with higher growth (for example 52.0, 51.0 and 50.1 per cent with mild fiscal calibration).",
-    "basis": "Statements of Fiscal Policy under the FRBM Act, February 2025: https://www.indiabudget.gov.in/budget2025-26/doc/frbm1.pdf"
-   },
-   {
-    "claim": "Deficits add to the stock of debt; interest payments themselves contribute to the debt.",
-    "basis": "NCERT Class 12, Introductory Macroeconomics, chapter 5 (Reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec105.pdf"
-   },
-   {
-    "claim": "External debt is valued at current exchange rates in the debt of the Central Government.",
-    "basis": "Fiscal Responsibility and Budget Management Act, 2003 (as amended up to 2018), section 2(aa): https://mail.hridc.co.in/pdf/FRBM-ACT.pdf"
-   },
-   {
-    "claim": "Gross domestic product, for the Act, is reckoned at current market prices.",
-    "basis": "Fiscal Responsibility and Budget Management Act, 2003 (as amended up to 2018), section 2(bc): https://mail.hridc.co.in/pdf/FRBM-ACT.pdf"
-   }
-  ]
- },
- {
   "id": "n27-16",
   "point": "27.11",
   "stem": "Consider the following statements:\n\n**Statement I:**  \nAn extra ₹100 crore of government spending on goods and services raises the national income by more than a tax cut of ₹100 crore does, other things being equal.\n\n**Statement II:**  \nPeople save a part of the money that a tax cut leaves in their hands.\n\nWhich one of the following is correct in respect of the above statements?",
@@ -1575,6 +1541,83 @@
    {
     "claim": "It was released on 11 March 2026.",
     "basis": "News On Air, NITI Aayog releases second annual edition of Fiscal Health Index 2026, 11 March 2026: https://www.newsonair.gov.in/niti-aayog-releases-fiscal-health-index-2026-highlights-key-policy-priorities-for-states"
+   }
+  ]
+ },
+ {
+  "id": "n27-25",
+  "point": "27.10",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nAfter the Covid-19 year of 2020-21, the Union Government brought its fiscal deficit down, as a share of GDP, by cutting its capital expenditure.\n\n**Statement II:**  \nThe revenue expenditure of the Union Government was a smaller share of GDP in 2024-25 than in 2021-22.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Bringing down the deficit and the debt of a government is called **fiscal consolidation**. A government can do it by collecting more or by spending less. It also matters which spending grows more slowly: day-to-day spending, or spending on roads, railways and other assets.\n\n- **Statement I: not correct.** The deficit did fall, from 9.2 per cent of GDP in 2020-21 to 4.8 per cent in 2024-25. But capital expenditure went up. It was 1.7 per cent of GDP on average in the five years before the pandemic and 2.9 per cent in the four years from 2021-22.\n- **Statement II: correct.** It came down from 13.6 per cent of GDP to 10.9 per cent. Spending on the major subsidies alone came down from 1.9 per cent to 1.2 per cent.\n\nHigher tax receipts helped as well. In 2021 the Government had set the goal of a deficit below 4.5 per cent of GDP by 2025-26. The Budget of February 2026 put the deficit of that year at 4.4 per cent.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "After the Covid-19 year of 2020-21, the Union Government brought its fiscal deficit down, as a share of GDP, by cutting its capital expenditure.",
+     "truth": false,
+     "why": "The deficit did fall, from 9.2 per cent of GDP in 2020-21 to 4.8 per cent in 2024-25. But capital expenditure went up. It was 1.7 per cent of GDP on average in the five years before the pandemic and 2.9 per cent in the four years from 2021-22."
+    },
+    {
+     "label": "2",
+     "text": "The revenue expenditure of the Union Government was a smaller share of GDP in 2024-25 than in 2021-22.",
+     "truth": true,
+     "why": "It came down from 13.6 per cent of GDP to 10.9 per cent. Spending on the major subsidies alone came down from 1.9 per cent to 1.2 per cent."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The fiscal deficit declined from 9.2 per cent of GDP in FY21 to 4.8 per cent in FY25 (provisional accounts).",
+    "basis": "Economic Survey 2025-26, chapter 2, Fiscal Developments, Ministry of Finance, January 2026: https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap02.pdf"
+   },
+   {
+    "claim": "Capital expenditure was scaled up from an average of 1.7 per cent of GDP in the pre-pandemic period (FY16-FY20) to an average of 2.9 per cent in the years after the pandemic (FY22-FY25), alongside declining revenue and fiscal deficits.",
+    "basis": "Economic Survey 2025-26, chapter 2, Fiscal Developments, Ministry of Finance, January 2026: https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap02.pdf"
+   },
+   {
+    "claim": "Revenue expenditure moderated from 13.6 per cent of GDP in FY22 to 10.9 per cent in FY25; major subsidies declined from 1.9 per cent of GDP in FY22 to 1.2 per cent in FY25; higher gross tax revenue raised revenue receipts.",
+    "basis": "Economic Survey 2025-26, chapter 2, Fiscal Developments, Ministry of Finance, January 2026: https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap02.pdf"
+   },
+   {
+    "claim": "Goal of a fiscal deficit below 4.5 per cent of GDP by 2025-26.",
+    "basis": "Budget Speech 2021-22, paragraph 141: https://www.indiabudget.gov.in/budget2021-22/doc/budget_speech.pdf"
+   },
+   {
+    "claim": "The fiscal deficit in the Revised Estimates of 2025-26 is 4.4 per cent of GDP.",
+    "basis": "Budget Speech 2026-27, paragraph 94: https://www.indiabudget.gov.in/doc/budget_speech.pdf"
    }
   ]
  }

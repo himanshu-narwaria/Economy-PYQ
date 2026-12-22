@@ -465,9 +465,7 @@ export default function Me() {
         <p>
           The {bank.total('upsc')} UPSC questions are the Economy questions of GS Paper 1, {bank.yearsAsc[0]} to {bank.yearsAsc[bank.yearsAsc.length - 1]}, copied from
           the Prelims PYQ app. AI sorted them into the chapters of the book's index; a question that fits two chapters is in only one.
-          {bank.total('new') > 0
-            ? ` The ${bank.total('new')} new questions are written by AI, checked by a second AI, and never counted in “Asked”.`
-            : ' New questions for each chapter are still being written.'}
+          The {bank.total('new')} new questions are written by AI, checked by a second AI, and never counted in “Asked”.
         </p>
         <ScrollArea label="Answers by how well they are verified">
           <table className="data">

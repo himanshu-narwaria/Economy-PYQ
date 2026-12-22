@@ -1,0 +1,230 @@
+[
+ {
+  "id": "n67-1",
+  "point": "67.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Human Development Index (HDI) of the United Nations Development Programme, consider the following statements:\n\n1. It is the geometric mean of the indices for health, education and standard of living.\n\n2. Its education part uses both the schooling that adults have had and the schooling that children can expect.\n\n3. It falls if income becomes more unequal while the average income stays the same.\n\n4. Carbon dioxide emissions per person are one of its indicators.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The HDI measures the average achievement of a country in three things: a long and healthy life, knowledge, and a decent standard of living.\n\n- **Statement 1: correct.** Health is measured by life expectancy at birth, and standard of living by gross national income (GNI) per person.\n- **Statement 2: correct.** It takes the mean years of schooling of persons aged 25 and above, and the expected years for a child who is starting school.\n- **Statement 3: not correct.** It uses averages, so it does not show how income is shared. The **Inequality-adjusted HDI** does this.\n- **Statement 4: not correct.** They are used in a separate index, the **Planetary pressures-adjusted HDI**.\n\n**What changed after the book:** in the report of December 2026, India entered the group of **high** human development for the first time.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Human Development Index (HDI) of the United Nations Development Programme, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is the geometric mean of the indices for health, education and standard of living.",
+     "truth": true,
+     "why": "Health is measured by life expectancy at birth, and standard of living by gross national income (GNI) per person."
+    },
+    {
+     "label": "2",
+     "text": "Its education part uses both the schooling that adults have had and the schooling that children can expect.",
+     "truth": true,
+     "why": "It takes the mean years of schooling of persons aged 25 and above, and the expected years for a child who is starting school."
+    },
+    {
+     "label": "3",
+     "text": "It falls if income becomes more unequal while the average income stays the same.",
+     "truth": false,
+     "why": "It uses averages, so it does not show how income is shared. The **Inequality-adjusted HDI** does this."
+    },
+    {
+     "label": "4",
+     "text": "Carbon dioxide emissions per person are one of its indicators.",
+     "truth": false,
+     "why": "They are used in a separate index, the **Planetary pressures-adjusted HDI**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Geometric mean of three dimension indices; life expectancy at birth; mean years of schooling for adults of 25 and above, expected years for children; GNI per capita; does not reflect inequalities",
+    "basis": "UNDP, Human Development Index page, opened December 2026: https://hdr.undp.org/data-center/human-development-index"
+   },
+   {
+    "claim": "The Inequality-adjusted HDI discounts each dimension's average by its level of inequality",
+    "basis": "UNDP, Human Development Report 2025, Technical notes: https://hdr.undp.org/sites/default/files/2025_HDR/hdr2025_technical_notes.pdf"
+   },
+   {
+    "claim": "PHDI: HDI adjusted by carbon dioxide emissions per person and material footprint",
+    "basis": "UNDP, Planetary pressures-adjusted Human Development Index: https://hdr.undp.org/planetary-pressures-adjusted-human-development-index"
+   },
+   {
+    "claim": "India entered the high human development category for the first time in the 2026 report",
+    "basis": "Akashvani News, 1 December 2026: https://newsonair.gov.in/india-entered-high-human-development-category-for-first-time-in-hdr-2026-undp/"
+   }
+  ]
+ },
+ {
+  "id": "n67-2",
+  "point": "67.3",
+  "asOf": "2026-12-22",
+  "stem": "The ranking of countries in the World Happiness Report is based on",
+  "options": {
+   "a": "a combined score for income, health, freedom and social support",
+   "b": "the rating that people give to their own life, from 0 to 10",
+   "c": "the average of the marks that experts give to each country",
+   "d": "the progress of each country on the Sustainable Development Goals"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**People rate their own life, and the average rating decides the rank.** They are asked to picture a ladder with steps from 0, the worst possible life, to 10, the best possible life, and to say on which step they stand. The question is part of the Gallup World Poll. The report uses the answers of the last three years.\n\nIncome, health, freedom and social support are among the six factors with which the report **explains** the differences between countries. They are not added up to make the score. The report is published by the Wellbeing Research Centre of the University of Oxford, with Gallup and the UN Sustainable Development Solutions Network (SDSN). Progress on the goals is followed in another report of the SDSN, the Sustainable Development Report.",
+  "facts": [
+   {
+    "claim": "Ranking from a single life evaluation question, the Cantril ladder of 0 to 10, in the Gallup World Poll; last three years combined; not an index of several measures; six variables explain the variation: income, life expectancy, generosity, corruption, freedom, social support",
+    "basis": "World Happiness Report, Frequently asked questions, opened December 2026: https://www.worldhappiness.report/faq/"
+   },
+   {
+    "claim": "Published by the Wellbeing Research Centre, University of Oxford, with Gallup, the UN SDSN and the Editorial Board",
+    "basis": "World Happiness Report, About: https://www.worldhappiness.report/about/"
+   },
+   {
+    "claim": "The Sustainable Development Report reviews progress on the goals each year",
+    "basis": "SDSN, Sustainable Development Report 2026: https://dashboards.sdgindex.org/"
+   }
+  ]
+ },
+ {
+  "id": "n67-3",
+  "point": "67.4",
+  "asOf": "2026-12-22",
+  "stem": "In 2026 the World Bank brought out the Human Capital Index Plus (HCI+) to take the place of its Human Capital Index. What does the new index add to the older one?",
+  "options": {
+   "a": "The survival of young children",
+   "b": "The years of schooling that a child can expect",
+   "c": "The number of patents filed in the country",
+   "d": "Learning on the job during working life"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**The new index also looks at what happens after school.** The older one asked how productive a child born today would be at the age of **18**, given the country's survival, education and health. HCI+ follows the person up to the age of **65**. It adds learning at work, and whether people have work at all.\n\nSurvival and schooling were already in the older index. HCI+ is made up of health, education and employment, so patents have no place in it.\n\n**What changed after the book:** HCI+ came out in February 2026, with figures for 2010 to 2025. The Bank has said that it will be its main index of human capital.",
+  "facts": [
+   {
+    "claim": "Original HCI: productivity of a child born today by age 18, five indicators on survival, education and health; HCI+ adds on-the-job learning and economic participation and will replace the HCI as the primary index; data for 2010-2025",
+    "basis": "World Bank, World Development Indicators release note, February 2026: https://datatopics.worldbank.org/world-development-indicators/release-note/feb-2026.html"
+   },
+   {
+    "claim": "HCI+ tracks human capital from birth to age 65",
+    "basis": "World Bank press release, 12 February 2026: https://www.worldbank.org/en/news/press-release/2026/02/12/human-capital-nutrition-learning-skills-deficits-reduce-future-earnings"
+   },
+   {
+    "claim": "HCI+ is the sum of health, education and employment parts, with the indicators of each",
+    "basis": "World Bank, HCI+ slides for country teams, 2026: https://thedocs.worldbank.org/en/doc/44232cddfbf54ff0e9ecac153424f537-0140012026/original/HCI-Plus-CountryTeams.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n67-4",
+  "point": "67.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to indices that look beyond gross domestic product (GDP), consider the following statements:\n\n1. Bhutan's Gross National Happiness Index gives equal weight to its nine domains.\n\n2. The Physical Quality of Life Index includes income per person.\n\n3. The Social Progress Index leaves out GDP and other economic indicators.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "GDP shows how much an economy produces. These indices ask how well people live.\n\n- **Statement 1: correct.** The domains include health, education, time use, culture, good governance and living standards. A person counts as happy if he or she has enough in at least 66 per cent of the weighted indicators.\n- **Statement 2: not correct.** It has three parts: infant mortality, life expectancy at the age of one, and adult literacy. It was made in the 1970s partly as an answer to the stress on **national income**.\n- **Statement 3: correct.** It uses social and environmental results alone. In this way its makers can study how economic growth and social progress are related.\n\nThe Human Development Index is different from the last two, because income is one of its parts.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to indices that look beyond gross domestic product (GDP), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Bhutan's Gross National Happiness Index gives equal weight to its nine domains.",
+     "truth": true,
+     "why": "The domains include health, education, time use, culture, good governance and living standards. A person counts as happy if he or she has enough in at least 66 per cent of the weighted indicators."
+    },
+    {
+     "label": "2",
+     "text": "The Physical Quality of Life Index includes income per person.",
+     "truth": false,
+     "why": "It has three parts: infant mortality, life expectancy at the age of one, and adult literacy. It was made in the 1970s partly as an answer to the stress on **national income**."
+    },
+    {
+     "label": "3",
+     "text": "The Social Progress Index leaves out GDP and other economic indicators.",
+     "truth": true,
+     "why": "It uses social and environmental results alone. In this way its makers can study how economic growth and social progress are related."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Nine domains, equally weighted, 33 indicators; happy if sufficient in at least 66 per cent of the weighted indicators",
+    "basis": "Oxford Poverty and Human Development Initiative, Gross National Happiness: https://ophi.org.uk/node/3258"
+   },
+   {
+    "claim": "PQLI: infant mortality rate, adult literacy rate and life expectancy at age one; made by Morris D. Morris; partly an antidote to undue emphasis on GNP per capita; omits the material side of life",
+    "basis": "International Encyclopedia of the Social Sciences, Physical Quality of Life Index: https://encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/physical-quality-life-index"
+   },
+   {
+    "claim": "Social Progress Index excludes economic indicators, to study the relation between economic and social development; outcomes and not inputs",
+    "basis": "Social Progress Imperative, Methodology, opened December 2026: https://www.socialprogress.org/methodology"
+   },
+   {
+    "claim": "Only the non-economic aspects; 57 drivers of social and environmental progress",
+    "basis": "Social Progress Imperative, 2026 Global Social Progress Index: https://www.socialprogress.org/social-progress-index"
+   },
+   {
+    "claim": "The HDI uses GNI per capita",
+    "basis": "UNDP, Human Development Index page: https://hdr.undp.org/data-center/human-development-index"
+   }
+  ]
+ }
+]

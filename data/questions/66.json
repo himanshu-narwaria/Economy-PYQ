@@ -1,0 +1,480 @@
+[
+ {
+  "id": "n66-1",
+  "point": "66.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the law on the medical termination of pregnancy in India, consider the following statements:\n\n1. The opinion of two doctors is needed to end a pregnancy of 15 weeks.\n\n2. The rule that allows termination up to 24 weeks for some women covers unmarried women too.\n\n3. The limit on the length of the pregnancy does not apply when a Medical Board finds substantial abnormalities in the foetus.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Medical Termination of Pregnancy Act, 1971, as amended in 2021, asks for more medical opinion as the pregnancy goes on.\n\n- **Statement 1: not correct.** Since the change of 2021, the opinion of **one** doctor is enough up to 20 weeks. Earlier, two were needed after 12 weeks. From 20 to 24 weeks two are needed, and the law allows it for certain groups, such as survivors of rape, minors and women with disabilities.\n- **Statement 2: correct.** The Supreme Court held this in September 2022. To leave out a single woman whose circumstances have changed would break the right to equality in Article 14.\n- **Statement 3: correct.** The State's Medical Board decides after checking that the procedure would be safe for the woman.\n\nThe Act also protects privacy. A doctor who reveals the woman's name to a person not authorised by law can be punished.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the law on the medical termination of pregnancy in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The opinion of two doctors is needed to end a pregnancy of 15 weeks.",
+     "truth": false,
+     "why": "Since the change of 2021, the opinion of **one** doctor is enough up to 20 weeks. Earlier, two were needed after 12 weeks. From 20 to 24 weeks two are needed, and the law allows it for certain groups, such as survivors of rape, minors and women with disabilities."
+    },
+    {
+     "label": "2",
+     "text": "The rule that allows termination up to 24 weeks for some women covers unmarried women too.",
+     "truth": true,
+     "why": "The Supreme Court held this in September 2022. To leave out a single woman whose circumstances have changed would break the right to equality in Article 14."
+    },
+    {
+     "label": "3",
+     "text": "The limit on the length of the pregnancy does not apply when a Medical Board finds substantial abnormalities in the foetus.",
+     "truth": true,
+     "why": "The State's Medical Board decides after checking that the procedure would be safe for the woman."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "One medical practitioner up to 20 weeks, two for 20-24 weeks for prescribed categories; length limit does not apply where a Medical Board diagnoses substantial foetal abnormalities; privacy clause 5A",
+    "basis": "Gazette of India, Medical Termination of Pregnancy (Amendment) Act, 2021, 25 March 2021: https://prsindia.org/files/bills_acts/acts_parliament/2021/Medical%20Termination%20of%20Pregnancy%20Amendment%20Act%202021.pdf"
+   },
+   {
+    "claim": "Before the change: one doctor up to 12 weeks, two doctors from 12 to 20 weeks",
+    "basis": "PRS Legislative Research, Medical Termination of Pregnancy (Amendment) Bill, 2020: https://prsindia.org/billtrack/the-medical-termination-of-pregnancy-amendment-bill-2020"
+   },
+   {
+    "claim": "Rule 3B categories: survivors of sexual assault, rape or incest, minors, change of marital status, women with physical disabilities and others; Medical Board's duties under Rule 3A",
+    "basis": "SCC Online, Medical Termination of Pregnancy (Amendment) Rules, 2021, 13 October 2021: https://www.scconline.com/blog/post/2021/10/13/government-notifies-medical-termination-of-pregnancy-amendment-rules-2021/"
+   },
+   {
+    "claim": "Rule 3B covers unmarried or single women; a narrow reading would violate Article 14 (paragraph 121)",
+    "basis": "Supreme Court of India, X v. Principal Secretary, Health and Family Welfare Department, Delhi, 29 September 2022: https://api.sci.gov.in/supremecourt/2022/21815/21815_2022_2_1501_38628_Judgement_29-Sep-2022.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n66-2",
+  "point": "66.3",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Part of Mission Shakti | What it provides |\n| --- | --- | --- |\n| 1. | Sakhi Niwas | A safe place for working women to stay |\n| 2. | Shakti Sadan | Day care for small children |\n| 3. | Nari Adalat | Settlement of petty disputes in the village |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Mission Shakti is the umbrella programme of the Ministry of Women and Child Development for women. It has two parts: **Sambal** for safety, and **Samarthya** for empowerment.\n\n- **Pair 1: correct.** It is a hostel for working women, in cities and in other places where there are jobs.\n- **Pair 2: not correct.** It is a **home for women in distress**, including survivors of trafficking. They get shelter, food, clothing, counselling and training. Day care for the children of working mothers comes from another part, Palna.\n- **Pair 3: correct.** It works at the level of the Gram Panchayat. It settles small matters, such as harassment or the denial of rights, by talks and mediation, with the consent of both sides.\n\nFor urgent help, Sambal also has One Stop Centres and the Women Helpline, 181.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Sakhi Niwas – A safe place for working women to stay",
+     "truth": true,
+     "why": "It is a hostel for working women, in cities and in other places where there are jobs."
+    },
+    {
+     "label": "2",
+     "text": "Shakti Sadan – Day care for small children",
+     "truth": false,
+     "why": "It is a **home for women in distress**, including survivors of trafficking. They get shelter, food, clothing, counselling and training. Day care for the children of working mothers comes from another part, Palna."
+    },
+    {
+     "label": "3",
+     "text": "Nari Adalat – Settlement of petty disputes in the village",
+     "truth": true,
+     "why": "It works at the level of the Gram Panchayat. It settles small matters, such as harassment or the denial of rights, by talks and mediation, with the consent of both sides."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   },
+   "columns": [
+    "Part of Mission Shakti",
+    "What it provides"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Sambal and Samarthya; Sakhi Niwas for working women; Shakti Sadan is a relief and rehabilitation home for women in distress, including trafficked women; Palna is a creche; Nari Adalat settles petty cases at Gram Panchayat level by negotiation, mediation and reconciliation with mutual consent",
+    "basis": "Ministry of Women and Child Development, Annual Report 2024-25: https://wcd.gov.in/documents/uploaded/1752657934_S1PvBsDJDS.pdf"
+   },
+   {
+    "claim": "The same parts are still running: Sambal with One Stop Centres, Women Helpline, Nari Adalat; Samarthya with Shakti Sadan, Sakhi Niwas, Palna",
+    "basis": "PIB, Women at the Heart of India's Development Story, 4 December 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2345613"
+   }
+  ]
+ },
+ {
+  "id": "n66-3",
+  "point": "66.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the laws and schemes that protect children in India, consider the following statements:\n\n1. Under Mission Vatsalya, money can be given every month to support a needy child who lives with relatives.\n\n2. Under the Juvenile Justice Act, a civil court gives the final order of adoption.\n\n3. The law on sexual offences against children protects boys as well as girls.\n\n4. A person of 15 years cannot be employed in a mine.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The age line depends on the law: 18 years for protection from sexual offences, and 14 years for the general ban on employment.\n\n- **Statement 1: correct.** This is called **sponsorship**. It is ₹4,000 a month for each child, and it helps the child to grow up in a family. The same amount is given for foster care.\n- **Statement 2: not correct.** Since September 2022 the **District Magistrate** gives this order. Earlier it was given by a civil court. The change was made to save time.\n- **Statement 3: correct.** The Protection of Children from Sexual Offences (POCSO) Act, 2012 is gender-neutral. It covers every person below 18, and provides for Special Courts.\n- **Statement 4: correct.** Those aged 14 to 18 cannot be employed in mines or in other **hazardous** work. Children below 14 cannot be employed in any occupation. The law has two exceptions: safe work that helps their family after school, and work as a child artist.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the laws and schemes that protect children in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under Mission Vatsalya, money can be given every month to support a needy child who lives with relatives.",
+     "truth": true,
+     "why": "This is called **sponsorship**. It is ₹4,000 a month for each child, and it helps the child to grow up in a family. The same amount is given for foster care."
+    },
+    {
+     "label": "2",
+     "text": "Under the Juvenile Justice Act, a civil court gives the final order of adoption.",
+     "truth": false,
+     "why": "Since September 2022 the **District Magistrate** gives this order. Earlier it was given by a civil court. The change was made to save time."
+    },
+    {
+     "label": "3",
+     "text": "The law on sexual offences against children protects boys as well as girls.",
+     "truth": true,
+     "why": "The Protection of Children from Sexual Offences (POCSO) Act, 2012 is gender-neutral. It covers every person below 18, and provides for Special Courts."
+    },
+    {
+     "label": "4",
+     "text": "A person of 15 years cannot be employed in a mine.",
+     "truth": true,
+     "why": "Those aged 14 to 18 cannot be employed in mines or in other **hazardous** work. Children below 14 cannot be employed in any occupation. The law has two exceptions: safe work that helps their family after school, and work as a child artist."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Sponsorship for children living with extended families; foster care; ₹4,000 a month per child; POCSO Act covers any person below 18, gender neutral, Special Courts; amended Juvenile Justice Act in force from 1 September 2022, District Magistrate for adoption matters",
+    "basis": "Ministry of Women and Child Development, Annual Report 2024-25: https://wcd.gov.in/documents/uploaded/1752657934_S1PvBsDJDS.pdf"
+   },
+   {
+    "claim": "The District Magistrate issues the adoption order",
+    "basis": "PIB backgrounder on adoption, 16 December 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2204455"
+   },
+   {
+    "claim": "Earlier a civil court issued the order; the power was moved to speed up adoption",
+    "basis": "PRS Legislative Research, Juvenile Justice (Care and Protection of Children) Amendment Bill, 2021: https://prsindia.org/billtrack/the-juvenile-justice-care-and-protection-of-children-amendment-bill-2021"
+   },
+   {
+    "claim": "No child below 14 in any occupation, except helping the family (not in hazardous work) after school or in vacations, and work as an artist; no adolescent in hazardous occupations such as mines (sections 3 and 3A)",
+    "basis": "Child and Adolescent Labour (Prohibition and Regulation) Act, 1986, as amended, copy on FAOLEX: https://faolex.fao.org/docs/pdf/ind213442.pdf"
+   },
+   {
+    "claim": "No employment below 14 in any occupation; ages 14 to 18 barred from hazardous occupations, including mines",
+    "basis": "PIB, Ministry of Labour and Employment, 25 July 2022: https://pib.gov.in/PressReleasePage.aspx?PRID=1844654"
+   }
+  ]
+ },
+ {
+  "id": "n66-4",
+  "point": "66.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to reservation under the Rights of Persons with Disabilities Act, 2016, consider the following statements:\n\n1. It is meant for persons with at least 40 per cent of a specified disability.\n\n2. The minimum share reserved is higher in Government institutions of higher education than in Government jobs.\n\n3. A reserved vacancy in a Government job that cannot be filled in one year is carried forward to the next recruitment year.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act protects all persons with disabilities from discrimination. Reservation is an extra support for some of them.\n\n- **Statement 1: correct.** The Act calls this a \"**benchmark disability**\". It has to be certified by the authority named under the Act.\n- **Statement 2: correct.** It is at least **5 per cent** of seats in higher education, and at least **4 per cent** of vacancies in jobs.\n- **Statement 3: correct.** If no suitable person is found in the second year either, the post is first offered to another category of disability. Only after that can it go to a person without a disability.\n\n**What changed after the book:** in March 2026 the Supreme Court held that a State cannot fix an **upper** limit, such as 60 per cent, to keep out persons with a higher degree of disability who can do the job.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to reservation under the Rights of Persons with Disabilities Act, 2016, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is meant for persons with at least 40 per cent of a specified disability.",
+     "truth": true,
+     "why": "The Act calls this a \"**benchmark disability**\". It has to be certified by the authority named under the Act."
+    },
+    {
+     "label": "2",
+     "text": "The minimum share reserved is higher in Government institutions of higher education than in Government jobs.",
+     "truth": true,
+     "why": "It is at least **5 per cent** of seats in higher education, and at least **4 per cent** of vacancies in jobs."
+    },
+    {
+     "label": "3",
+     "text": "A reserved vacancy in a Government job that cannot be filled in one year is carried forward to the next recruitment year.",
+     "truth": true,
+     "why": "If no suitable person is found in the second year either, the post is first offered to another category of disability. Only after that can it go to a person without a disability."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 2(r): benchmark disability, not less than 40 per cent; section 32: not less than 5 per cent of seats in higher education; section 34: not less than 4 per cent of vacancies, carried forward, then interchange among categories; section 20 and section 3: no discrimination",
+    "basis": "Gazette of India, Rights of Persons with Disabilities Act, 2016, 28 December 2016: https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2023/10/202310161053958942.pdf"
+   },
+   {
+    "claim": "Prabhu Kumar v. State of Himachal Pradesh, 2026 INSC 253: the Act sets a floor, a State cannot set a ceiling of 60 per cent",
+    "basis": "LiveLaw, March 2026: https://www.livelaw.in/supreme-court/rpwd-doesnt-allow-state-to-impose-ceiling-to-exclude-persons-with-higher-disabilities-supreme-court-526829"
+   },
+   {
+    "claim": "The same judgment",
+    "basis": "Verdictum, 18 March 2026: https://www.verdictum.in/amp/court-updates/supreme-court/prabhu-kumar-v-state-of-himachal-pradesh-ors-2026-insc-253-rpwd-act-1610179"
+   }
+  ]
+ },
+ {
+  "id": "n66-5",
+  "point": "66.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the support given to senior citizens in India, consider the following statements:\n\n1. The Rashtriya Vayoshri Yojana gives free aids, such as hearing aids, to senior citizens with low incomes who have a disability of old age.\n\n2. Under the law, a senior citizen without children cannot claim maintenance from anyone.\n\n3. A gift of property made on the condition of care can be cancelled if the care is not given.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Maintenance and Welfare of Parents and Senior Citizens Act, 2007 makes the care of older people a **legal duty** of the family. It covers citizens of 60 years and above, and parents of any age.\n\n- **Statement 1: correct.** The income limit is ₹15,000 a month. Wheelchairs, walking sticks and spectacles are also given.\n- **Statement 2: not correct.** Such a person can claim it from a **relative** who holds, or would inherit, his or her property. Parents can claim it from their grown-up children and grandchildren.\n- **Statement 3: correct.** The Maintenance Tribunal can declare the gift void, if the senior citizen who made it so wishes.\n\nThe Rashtriya Vayoshri Yojana is a part of the Atal Vayo Abhyudaya Yojana (AVYAY) of the Ministry of Social Justice and Empowerment. The ministry also runs a national helpline for senior citizens, Elderline (14567).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the support given to senior citizens in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Rashtriya Vayoshri Yojana gives free aids, such as hearing aids, to senior citizens with low incomes who have a disability of old age.",
+     "truth": true,
+     "why": "The income limit is ₹15,000 a month. Wheelchairs, walking sticks and spectacles are also given."
+    },
+    {
+     "label": "2",
+     "text": "Under the law, a senior citizen without children cannot claim maintenance from anyone.",
+     "truth": false,
+     "why": "Such a person can claim it from a **relative** who holds, or would inherit, his or her property. Parents can claim it from their grown-up children and grandchildren."
+    },
+    {
+     "label": "3",
+     "text": "A gift of property made on the condition of care can be cancelled if the care is not given.",
+     "truth": true,
+     "why": "The Maintenance Tribunal can declare the gift void, if the senior citizen who made it so wishes."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Rashtriya Vayoshri Yojana: free physical aids for senior citizens with age-related disabilities and income up to ₹15,000 a month; under AVYAY; Elderline 14567",
+    "basis": "PIB, Ministry of Social Justice and Empowerment, 28 July 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2290718"
+   },
+   {
+    "claim": "Aids given: wheelchairs, hearing aids, walking sticks, spectacles",
+    "basis": "PIB, Ministry of Social Justice and Empowerment, 13 September 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2309671"
+   },
+   {
+    "claim": "Senior citizen: 60 years or above; childless senior citizen can claim from a relative who has or would inherit the property; children include grandchildren but not minors; section 23: transfer subject to care is void at the option of the transferor",
+    "basis": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007 (copy of the Department of Social Welfare, Delhi): https://socialwelfare.delhi.gov.in/sites/default/files/Social/generic_multiple_files/mwpsc_act2007.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n66-6",
+  "point": "66.7",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nUnder the law as amended in 2026, the District Magistrate gives a transgender person a certificate of identity on that person's own declaration.\n\n**Statement II:**  \nIn 2014, the Supreme Court directed the Centre and the States to take steps to treat transgender persons as a socially and educationally backward class.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The judgment of 2014 and the amendment of 2026 differ on how a person's gender is to be recognised.\n\n- **Statement I: not correct.** The District Magistrate now decides after examining the recommendation of a **medical board**. The amendment also removed the right to a self-perceived gender identity from the Act of 2019.\n- **Statement II: correct.** It gave this direction in the National Legal Services Authority (NALSA) case, so that they can get reservation in education and in public posts. The same judgment upheld a person's right to decide his or her own gender.\n\n**What changed after the book:** the amendment came into force on 25 May 2026. Petitions against it are pending in the Supreme Court. On 15 December 2026 the Court gave interim protection to doctors who treat transgender persons with their consent.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the law as amended in 2026, the District Magistrate gives a transgender person a certificate of identity on that person's own declaration.",
+     "truth": false,
+     "why": "The District Magistrate now decides after examining the recommendation of a **medical board**. The amendment also removed the right to a self-perceived gender identity from the Act of 2019."
+    },
+    {
+     "label": "2",
+     "text": "In 2014, the Supreme Court directed the Centre and the States to take steps to treat transgender persons as a socially and educationally backward class.",
+     "truth": true,
+     "why": "It gave this direction in the National Legal Services Authority (NALSA) case, so that they can get reservation in education and in public posts. The same judgment upheld a person's right to decide his or her own gender."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Medical board as the authority; District Magistrate acts after examining its recommendation; section 4(2) on self-perceived gender identity omitted",
+    "basis": "Gazette of India, Transgender Persons (Protection of Rights) Amendment Act, 2026, 30 March 2026: https://www.livelaw.in/pdf_upload/2026/04/04/transgender-act-665708.pdf"
+   },
+   {
+    "claim": "In force from 25 May 2026; text of the old section 4(2)",
+    "basis": "SCC Online, 28 May 2026: https://www.scconline.com/blog/post/2026/05/28/transgender-persons-protection-of-rights-amendment-act-2026-key-changes-india/"
+   },
+   {
+    "claim": "Right to decide self-identified gender upheld; direction to treat transgender persons as socially and educationally backward classes and extend reservation (paragraph 129)",
+    "basis": "Supreme Court of India, National Legal Services Authority v. Union of India, 15 April 2014: https://api.sci.gov.in/jonew/judis/41411.pdf"
+   },
+   {
+    "claim": "Petitions pending; interim protection for doctors on 15 December 2026",
+    "basis": "Supreme Court Observer, 15 December 2026: https://www.scobserver.in/reports/challenge-to-transgender-persons-amendment-act-2026-court-protects-doctors-from-coercive-action/"
+   }
+  ]
+ }
+]
