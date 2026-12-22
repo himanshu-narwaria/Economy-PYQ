@@ -4,8 +4,8 @@ UPSC-style practice questions on every topic in the book's index, arranged in Mr
 that looks and works like the UPSC app (`../UPSC/pyq-app`). Built in 32 short steps. Each step ends with
 something you can open and use.
 
-Written 21 December 2026. **Steps 1 to 24 are done** (steps 16 to 24 on 22 December 2026): pillars 1, 2 and 3 are complete,
-and pillar 4 is done up to topic 48.5. Open `Open Economy Practice.html`. Step 25 is next.
+Written 21 December 2026. **Steps 1 to 27 are done** (steps 16 to 27 on 22 December 2026): pillars 1 to 4 are complete,
+and pillar 5 is done up to topic 56.5. Open `Open Economy Practice.html`. Step 28 is next.
 
 ## What the index shows
 
@@ -84,6 +84,26 @@ looked up on 21 December 2026; each is confirmed on the official page in its own
 | 46.5 NITI Aayog | Members of 2024 | [Reconstituted on 24 April 2026](https://www.niti.gov.in/sites/default/files/2026-04/Revised-Composition-of-the-National-Institution-for-Transforming-India-NITI-Aayog-24-04-26.pdf) |
 | 46.9 NSO | CSO and NSSO as wings | [Old names dropped by a MoSPI order of 14 October 2024](https://mospi.gov.in/sites/default/files/iss-circular/Restructuring%20Order%2014-10-2024.pdf) |
 | 47.7 PLFS | Yearly results, quarterly for towns only | [From 2025: monthly all-India figures, quarterly for rural and urban areas](https://mospi.gov.in/sites/default/files/press_release/Press_note_changes_sample_design_Final.pdf) |
+| 48.17 World Bank income groups | Limits of an earlier year | [New limits from 1 July 2026](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519) |
+| 49.6 CPI for farm and rural labourers | Base year 1986-87 | [Base year 2019, from June 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2145905) |
+| 49.7 WPI | Base year 2011-12 | [Base year 2022-23, with new producer price indices, June 2026](https://pib.gov.in/PressReleasePage.aspx?PRID=2267963) |
+| 49.9 Core industries index | Eight industries, base year 2011-12 | [Nine, with iron ore added; base year 2022-23, July 2026](https://eaindustry.nic.in/uploaded_files/ici/ICI_Press_Note.pdf) |
+| 50.1, 50.3 Mining law (MMDR Act) | Act as amended in 2023 | [Amended in 2025, in force from 1 September 2025](https://egazette.gov.in/WriteReadData/2025/265865.pdf), and [again in 2026, on State taxes on minerals](https://prsindia.org/billtrack/the-mines-and-minerals-development-and-regulation-amendment-bill-2026) |
+| 50.5 Coal | No coal exchange; eight routes for coal supply to power plants | [Coal Exchange Rules, 4 June 2026](https://pib.gov.in/PressReleasePage.aspx?PRID=2289971); [Revised SHAKTI, two windows, May 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2127408) |
+| 51.10 Energy efficiency | Perform, Achieve and Trade for all large industries | [Several industries moved to carbon credit trading, December 2025](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251214730501.pdf) |
+| 51.11 Green credits | Rules of February 2024 | [New rules of 29 August 2025: credits after five years, no trading](https://pib.gov.in/PressReleasePage.aspx?PRID=2210100) |
+| 51.12 Nuclear power | Act of 1962; no private plants | [SHANTI Act, December 2025](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251219739001.pdf) |
+| 51.14, 51.17 Ethanol | E20 as the goal | [E85 on sale from June 2026](https://www.outlookbusiness.com/economy-and-policy/india-launches-high-ethanol-blended-e85-for-flex-fuel-vehicles); [no sugar to be used for ethanol in 2026-27](https://thefederal.com/category/business/india-sets-zero-sugar-diversion-ethanol-2026-27-259885) |
+| 51.18 Ujjwala | Subsidy on up to 12 refills a year | [First four refills, June 2026](https://pib.gov.in/PressReleasePage.aspx?PRID=2269944) |
+| 51.15, 52.1 GOBARdhan | Part of the Swachh Bharat Mission | [National scheme under the Petroleum Ministry, August 2026](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202686946301.pdf) |
+| 53.2 Ports and shipping | Ports Act of 1908 | [Indian Ports Act, 2025, from 1 April 2026](https://shipmin.gov.in/sites/default/files/Indian%20Ports%20Act%2C%202025%20shall%20come%20into%20force.pdf); [Coastal Shipping Act, 2025, from 15 March 2026](https://egazette.gov.in/WriteReadData/2026/270831.pdf) |
+| 54.4 BOT highway projects | Older model agreement | [Revised in August 2026, with revenue support for low traffic](https://foxmandal.in/news/morth-revises-model-concession-agreement-for-bot-toll-projects/) |
+| 54.5 Rural roads | PMGSY-III to March 2025 | [Extended to March 2028, beside PMGSY-IV](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2253247) |
+| 54.6, 54.7 Electric vehicles | PM E-DRIVE to March 2026 | [To March 2028, ₹11,900 crore](https://www.autocarpro.in/news/govt-extends-pm-e-drive-subsidy-for-e2ws-till-fy28-increases-allocation-134036); [no company applied under the electric car scheme](https://heavyindustries.gov.in/sites/default/files/2026-02/lsauq_1658_0.pdf) |
+| 54.9 Road accident victims | Cashless treatment as a pilot | [PM RAHAT, February 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2228172) |
+| 55.5 Aviation | Aircraft Act, 1934; Rules of 1937 | Act of 2024 in force since 1 January 2025; [new Rules from 1 January 2027](https://newsonair.gov.in/govt-notifies-new-set-of-rules-governing-indias-civil-aviation-sector-replacing-colonial-era-aircraft-rules-1937/) |
+| 56.2, 56.3 AMRUT, Smart Cities | Both running | [AMRUT 2.0 ends on 31 March 2027](https://www.constructionworld.in/amp/urban-infrastructure/wastewater-and-sewage-treatment/panel-urges-mohua-to-expedite-wastewater-projects/95805); the Smart Cities Mission ended on 31 March 2025 |
+| 56.5 Money for cities | UIDF | [Urban Challenge Fund too, approved in February 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227986) |
 | 64.7 MGNREGA | 100 days | [Repealed; VB-G RAM G Act, 125 days, from 1 July 2026](https://www.newsonair.gov.in/centre-notifies-implementation-of-viksit-bharat-g-ram-g-act-from-1st-of-july/) |
 | 17.13 Insurance FDI | 74% | [100%, rules notified on 2 May 2026; LIC stays at 20%](https://theprint.in/economy/finance-ministry-notifies-100-pc-fdi-in-insurance-sector-amends-fema-rules/2920380/) |
 | 13.11 Urban co-operative banks | No new licences since 2004 | [New licences open again, 30 November 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772) |
@@ -190,14 +210,14 @@ Each question step is 25 questions and takes me about 15 to 20 minutes, writing 
 | 22 (done) | Make in India, startups; patents and IPR. 25 written, 25 accepted, 0 dropped. The second AI got the same answer in 24; one statement on the 2016 IPR policy could be read two ways and was reworded. Its other points led to fixes in the text of 7 more questions and a link in 1 more | 41.5-41.11, 42.2-42.9, 43.2-43.4 |
 | 23 (done) | Labour codes; textiles, MSME, e-commerce; planning. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 8 questions, one of them a lost minus sign (GDP fell 5.2% in 1979-80) | 43.5-43.12, 44.1-44.4, 45.2-45.4, 46.2-46.4 |
 | 24 (done) | NITI Aayog, NSO; unemployment; how GDP is counted. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 11 questions | 46.5-46.10, 47.1-47.10, 48.1-48.5 |
-| 25 | GDP growth and income; inflation and indices | 48.6-48.18, 49.1-49.11 |
+| 25 (done) | GDP growth and income; inflation and indices. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 8 questions and a link in 1 more | 48.6-48.18, 49.1-49.11 |
 
 **Pillar 5: Infrastructure**
 
 | Step | What | Topics |
 |---|---|---|
-| 26 | Mining, coal; electricity, renewables, fuels; sanitation | 50.1-50.5, 51.2-51.18, 52.1 |
-| 27 | Ports, roads, EVs, railways, aviation; cities and housing | 53.2, 54.2-54.11, 55.2-55.6, 56.1-56.5 |
+| 26 (done) | Mining, coal; electricity, renewables, fuels; sanitation. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; three statements that could be read two ways were reworded, and its other points led to fixes in the text of 8 more questions and a link in 1 more | 50.1-50.5, 51.2-51.18, 52.1 |
+| 27 (done) | Ports, roads, EVs, railways, aviation; cities and housing. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 9 questions | 53.2, 54.2-54.11, 55.2-55.6, 56.1-56.5 |
 | 28 | Rural and border; telecom, IT, space; PPP and NIP | 57.2-57.7, 58.2-58.12, 59.1-59.8 |
 
 **Pillar 6: HRD and Social Sector**
@@ -283,6 +303,30 @@ Before Prelims 2027, about April, the dated facts need one more check, because B
 | E-commerce rule changes apply from 1 January 2027 | n45-1 |
 | Members of NITI Aayog and the EAC-PM; statutory status for the NSC | n46-5, n46-8, n46-11 |
 | New PLFS, ASUSE and GDP figures | n47-6, n48-2 |
+| GDP: figures for earlier years on the new base, and the estimates due from January 2027 | n48-9, n48-10 |
+| Economic Survey 2026-27, due early in 2027 | n48-14 |
+| World Bank income limits change on 1 July each year | n48-18 |
+| Price and output indices with old base years, such as the CPI for industrial workers | n49-6, n49-7, n49-9, n49-10 |
+
+**Pillar 5: likely to change first**
+
+| What to look for | Questions |
+|---|---|
+| Mining law of 2026: the Centre's conditions for State taxes, and court cases by some States | n50-1 |
+| Next offer of offshore mineral blocks | n50-4 |
+| Draft Electricity (Amendment) Bill, 2025: still a proposal | n51-6 |
+| End dates: PM Surya Ghar (31 March 2027), RDSS (31 March 2028) | n51-13, n51-4 |
+| Rules under the SHANTI Act: only a draft so far | n51-12 |
+| Which crops may be used for ethanol, set each year | n51-14 |
+| National policy on sustainable aviation fuel: still a draft | n51-16 |
+| Ujjwala: number of refills with a subsidy; new cooking gas connections reported on hold in 2026 | n51-18 |
+| Star label list; industries still under Perform, Achieve and Trade | n51-9 |
+| Bharatmala figures; the BOT agreement | n54-3, n54-4 |
+| End dates: PMGSY-III and PM E-DRIVE (March 2028), AMRUT 2.0 (31 March 2027) | n54-5, n54-6, n56-2 |
+| Opening of the Zojila tunnel; India's role at Chabahar port | n54-10, n54-11 |
+| Start date of the Railways (Amendment) Act, 2025 | n55-1 |
+| New aircraft rules from 1 January 2027 | n55-4 |
+| Swadesh Darshan 2.0 after March 2026 | n55-6 |
 
 ## Choices made for you (say so if you want any changed)
 

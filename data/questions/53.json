@@ -1,0 +1,123 @@
+[
+ {
+  "id": "n53-1",
+  "point": "53.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Indian Ports Act, 2025, consider the following statements:\n\n1. A State Maritime Board manages the ports of its State other than the major ports.\n\n2. The Maritime State Development Council set up under the Act fixes the tariff of every port in the country.\n\n3. An appeal against an order of a State's Dispute Resolution Committee lies to the High Court.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act replaced the **Indian Ports Act, 1908**. It leaves the non-major ports with the States, and provides for a council where the Centre and the coastal States sit together.\n\n- **Statement 1: correct.** The Act makes each **State Maritime Board** responsible for the administration, control and management of the **non-major ports** in its State.\n- **Statement 2: not correct.** The Council, chaired by the **Union Minister for Ports, Shipping and Waterways**, makes recommendations and may issue guidelines on the **transparency** of tariff. For a major port the tariff is fixed by its own Board, and for other ports by the State Maritime Board or an operator that it authorises.\n- **Statement 3: correct.** This Committee decides disputes about non-major ports, unless the parties have agreed to arbitration or another method. An appeal goes to the **High Court** within 60 days, and civil courts have no jurisdiction in these matters.\n\n**What changed after the book:** the Act came into force on 1 April 2026, and the Council was set up under it in May 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Indian Ports Act, 2025, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A State Maritime Board manages the ports of its State other than the major ports.",
+     "truth": true,
+     "why": "The Act makes each **State Maritime Board** responsible for the administration, control and management of the **non-major ports** in its State."
+    },
+    {
+     "label": "2",
+     "text": "The Maritime State Development Council set up under the Act fixes the tariff of every port in the country.",
+     "truth": false,
+     "why": "The Council, chaired by the **Union Minister for Ports, Shipping and Waterways**, makes recommendations and may issue guidelines on the **transparency** of tariff. For a major port the tariff is fixed by its own Board, and for other ports by the State Maritime Board or an operator that it authorises."
+    },
+    {
+     "label": "3",
+     "text": "An appeal against an order of a State's Dispute Resolution Committee lies to the High Court.",
+     "truth": true,
+     "why": "This Committee decides disputes about non-major ports, unless the parties have agreed to arbitration or another method. An appeal goes to the **High Court** within 60 days, and civil courts have no jurisdiction in these matters."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 15(1): \"Every State Maritime Board shall be responsible for the effective administration, control and management of ports other than major ports within the territory of the respective State\".",
+    "basis": "The Indian Ports Act, 2025 (No. 27 of 2025), Gazette of India, 21 August 2025: https://egazette.gov.in/WriteReadData/2025/265616.pdf"
+   },
+   {
+    "claim": "Sections 3 and 6: the Maritime State Development Council is chaired by the Union Minister for Ports, Shipping and Waterways and has the Ministers in charge of ports of each State; it makes recommendations and issues guidelines, including for ensuring transparency of port tariff. Section 47: tariff of a major port is fixed by the Board of Major Port Authority (or the board of directors of a port company), and of other ports by the State Maritime Board or an authorised concessionaire.",
+    "basis": "The Indian Ports Act, 2025 (No. 27 of 2025), Gazette of India, 21 August 2025: https://egazette.gov.in/WriteReadData/2025/265616.pdf"
+   },
+   {
+    "claim": "Sections 16 and 17: Dispute Resolution Committee for disputes of ports other than major ports, unless the parties have agreed to arbitration or another mechanism; appeal to the High Court within sixty days; no civil court has jurisdiction. Section 85 repeals the Indian Ports Act, 1908.",
+    "basis": "The Indian Ports Act, 2025 (No. 27 of 2025), Gazette of India, 21 August 2025: https://egazette.gov.in/WriteReadData/2025/265616.pdf"
+   },
+   {
+    "claim": "The Indian Ports Act, 2025 came into force on 1 April 2026.",
+    "basis": "Ministry of Ports, Shipping and Waterways, S.O. 1499(E), 23 March 2026, commencement of the Indian Ports Act, 2025: https://shipmin.gov.in/sites/default/files/Indian%20Ports%20Act%2C%202025%20shall%20come%20into%20force.pdf"
+   },
+   {
+    "claim": "The Maritime State Development Council was established by a notification of 15 May 2026.",
+    "basis": "Ministry of Ports, Shipping and Waterways, S.O. 2524(E), 15 May 2026, establishing the Maritime State Development Council: https://egazette.gov.in/WriteReadData/2026/272681.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n53-2",
+  "point": "53.2",
+  "asOf": "2026-12-22",
+  "stem": "Under the Coastal Shipping Act, 2025, a ship that is not registered in India can ordinarily carry goods from one Indian port to another",
+  "options": {
+   "a": "freely, once customs duty on the goods has been paid",
+   "b": "in no case, because this trade is closed to all foreign ships",
+   "c": "after the State Maritime Boards of both the States agree",
+   "d": "only under a licence from the Director-General of Shipping"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Carrying goods or passengers by sea between Indian ports is called **coasting trade**. The Act says that no vessel other than an **Indian vessel** may engage in it, **except under a licence** granted by the Director-General. So the trade is protected for Indian ships, but the door is not fully shut.\n\n- **Not customs duty (a):** the test is the ship's registration and licence, not a tax on the goods.\n- **Not a full ban (b):** the licence is the way in for a foreign ship. Before giving it, the Director-General looks at matters such as the crew's citizenship, where the ship was built, and whether other vessels are available on the route.\n- **Not the State Boards (c):** the Act gives the licensing power to the Director-General.\n\n**What changed after the book:** the Act came into force on 15 March 2026, and rules on licences for foreign-flag vessels followed in October 2026.",
+  "facts": [
+   {
+    "claim": "Section 3(1): \"No vessel, other than an Indian vessel, shall engage in coasting trade in the coastal waters, except under a licence granted by the Director-General under section 4\". Section 2: \"coasting trade\" means carriage of goods or passengers by sea from any port or place in India to any other port or place in India, or performing any service within coastal waters, but not fishing; \"Indian vessel\" means any vessel registered in India.",
+    "basis": "The Coastal Shipping Act, 2025 (No. 20 of 2025) (copy of the Ministry of Ports, Shipping and Waterways): https://shipmin.gov.in/sites/default/files/Coastal%20Shipping%20Act%202025.pdf"
+   },
+   {
+    "claim": "Section 4(2): before issuing a licence the Director-General considers, among others, citizenship of the crew, build requirements of the vessel and availability of vessels on the route.",
+    "basis": "The Coastal Shipping Act, 2025 (No. 20 of 2025) (copy of the Ministry of Ports, Shipping and Waterways): https://shipmin.gov.in/sites/default/files/Coastal%20Shipping%20Act%202025.pdf"
+   },
+   {
+    "claim": "The Coastal Shipping Act, 2025 came into force on 15 March 2026.",
+    "basis": "Ministry of Ports, Shipping and Waterways, S.O. 1243(E), 10 March 2026, commencement of the Coastal Shipping Act, 2025: https://egazette.gov.in/WriteReadData/2026/270831.pdf"
+   },
+   {
+    "claim": "On 14 October 2026 the Ministry notified the Coastal Shipping (Licencing of Foreign Flag Vessels) Rules, 2026.",
+    "basis": "SCC Times, \"Coastal Shipping (Licencing of Foreign Flag Vessels) Rules, 2026: Overview, Key Provisions and Implications\", 26 October 2026: https://www.scconline.com/blog/post/2026/10/26/coastal-shipping-licencing-of-foreign-flag-vessels-rules-2026-notified/"
+   }
+  ]
+ }
+]

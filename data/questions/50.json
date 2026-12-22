@@ -1,0 +1,431 @@
+[
+ {
+  "id": "n50-1",
+  "point": "50.1",
+  "asOf": "2026-12-22",
+  "stem": "With reference to royalty and taxes on minerals in India, consider the following statements:\n\n1. The Centre fixes the royalty rates on major minerals, but the money is collected by the States.\n\n2. In 2024, the Supreme Court held that royalty is a kind of tax.\n\n3. Under a law passed by Parliament in 2026, a State can tax mineral rights only in line with conditions laid down by the Centre.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Royalty and a mineral tax are two different things. Royalty is what a miner pays for the right to take out the mineral. A tax is a separate levy on top of it.\n\n- **Statement 1: correct.** The mine operator pays royalty to the State that gave the lease. Minor minerals, such as sand and building stone, are regulated by the States.\n- **Statement 2: not correct.** The nine-judge bench held that royalty is **not a tax**. It is a payment that comes out of the contract, for the right to enjoy the mineral.\n- **Statement 3: correct.** The Constitution gives this tax to the States (Entry 50, State List), but lets Parliament put limits on it. The 2026 law does so.\n\n**What changed after the book:** the Mines and Minerals (Development and Regulation) Amendment Act, 2026 got assent on 17 August 2026 and was brought into force later that month. It also covers levies on land that holds minerals. Such State levies left unpaid when the Act started are treated as invalid; those already paid are not given back.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to royalty and taxes on minerals in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Centre fixes the royalty rates on major minerals, but the money is collected by the States.",
+     "truth": true,
+     "why": "The mine operator pays royalty to the State that gave the lease. Minor minerals, such as sand and building stone, are regulated by the States."
+    },
+    {
+     "label": "2",
+     "text": "In 2024, the Supreme Court held that royalty is a kind of tax.",
+     "truth": false,
+     "why": "The nine-judge bench held that royalty is **not a tax**. It is a payment that comes out of the contract, for the right to enjoy the mineral."
+    },
+    {
+     "label": "3",
+     "text": "Under a law passed by Parliament in 2026, a State can tax mineral rights only in line with conditions laid down by the Centre.",
+     "truth": true,
+     "why": "The Constitution gives this tax to the States (Entry 50, State List), but lets Parliament put limits on it. The 2026 law does so."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Major minerals are regulated by the central government and minor minerals by the States; the central government fixes royalty rates, which the States collect from the lessees.",
+    "basis": "PRS Legislative Research, \"The Mines and Minerals (Development and Regulation) Amendment Bill, 2026\": https://prsindia.org/billtrack/the-mines-and-minerals-development-and-regulation-amendment-bill-2026"
+   },
+   {
+    "claim": "A nine-judge bench held on 25 July 2024 (Mineral Area Development Authority v. SAIL) that royalty is not a tax, and that Entry 50 of the State List lets States tax mineral rights subject to limits set by Parliament.",
+    "basis": "SCC Times, \"Mineral Taxation and Fiscal Federalism: MADA and the MMDR Amendment Act, 2026\", 18 December 2026: https://www.scconline.com/blog/post/2026/12/18/mineral-taxation-fiscal-federalism-mada-mmdr-amendment-act-2026/"
+   },
+   {
+    "claim": "The Court held that royalty is a payment that arises out of the contractual obligation to enjoy mineral rights.",
+    "basis": "PRS Legislative Research, \"The Mines and Minerals (Development and Regulation) Amendment Bill, 2026\": https://prsindia.org/billtrack/the-mines-and-minerals-development-and-regulation-amendment-bill-2026"
+   },
+   {
+    "claim": "New section 9D: no tax, cess or other levy on mineral rights or mineral bearing lands by a State except under conditions or restrictions prescribed by the Central Government; levies not deposited or recovered before commencement are invalid; those already deposited are not refunded; the Act starts on a date to be notified.",
+    "basis": "The Mines and Minerals (Development and Regulation) Amendment Act, 2026 (No. 20 of 2026), Gazette of India, 17 August 2026 (Ministry of Mines copy): https://mines.gov.in/admin/download/6a895cd56e61e1787387093.pdf"
+   },
+   {
+    "claim": "The Centre brought the Amendment Act into force; it was notified on 22 August 2026.",
+    "basis": "The Jharkhand Story, \"MMDR Act notified, Jharkhand braces for legal and political fight\", 23 August 2026: https://thejharkhandstory.co.in/mmdr-act-notified-jharkhand-braces-for-legal-and-political-fight/"
+   }
+  ]
+ },
+ {
+  "id": "n50-2",
+  "point": "50.2",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn 2023 the Centre fixed separate royalty rates for lithium, niobium and rare earth elements before offering their blocks for auction.\n\n**Statement II:**  \nUnder the mining law, a mineral with no rate of its own attracts a royalty of 12 per cent of its average sale price, which the Centre considered high for minerals such as lithium.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A bidder looks at the royalty before bidding. With no rate of their own, these minerals would have fallen under the **default rate** of 12 per cent. So Statement II gives the reason for Statement I.\n\n- **Statement I: correct.** The rates are 3 per cent for lithium and niobium and 1 per cent for rare earth elements, worked out on prices named in the mining law.\n- **Statement II: correct.** This is Item 55 in the list of rates (Second Schedule). The Government said that 12 per cent was quite high for these minerals and not comparable with other producing countries.\n\n**What changed after the book:** in November 2025 the Union Cabinet approved separate rates for caesium and rubidium (2 per cent) and zirconium (1 per cent). It also moved graphite from a rate in rupees a tonne to a share of its price.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In 2023 the Centre fixed separate royalty rates for lithium, niobium and rare earth elements before offering their blocks for auction.",
+     "truth": true,
+     "why": "The rates are 3 per cent for lithium and niobium and 1 per cent for rare earth elements, worked out on prices named in the mining law."
+    },
+    {
+     "label": "2",
+     "text": "Under the mining law, a mineral with no rate of its own attracts a royalty of 12 per cent of its average sale price, which the Centre considered high for minerals such as lithium.",
+     "truth": true,
+     "why": "This is Item 55 in the list of rates (Second Schedule). The Government said that 12 per cent was quite high for these minerals and not comparable with other producing countries."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Item 55 of the Second Schedule: 12 per cent of average sale price where no rate is given; considered high and not comparable with other mineral producing countries; royalty is an important consideration for bidders; the approval lets the Centre auction the blocks.",
+    "basis": "PIB, Ministry of Mines, \"Cabinet approves royalty rates for mining of three critical and strategic minerals- Lithium, Niobium and Rare Earth Elements (REEs)\", 11 October 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1966596"
+   },
+   {
+    "claim": "Rates: lithium 3 per cent of London Metal Exchange price, niobium 3 per cent of average sale price, rare earth elements 1 per cent of average sale price of rare earth oxide.",
+    "basis": "PIB, Ministry of Mines, 11 October 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1966596"
+   },
+   {
+    "claim": "Caesium 2 per cent, rubidium 2 per cent, zirconium 1 per cent of the average sale price of the metal; graphite moved from rupees per tonne to an ad valorem rate.",
+    "basis": "PMIndia, \"Cabinet approves rationalization of royalty rates of Graphite, Caesium, Rubidium and Zirconium minerals critical for Green Energy\", 12 November 2025: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-rationalization-of-royalty-rates-of-graphite-caesium-rubidium-and-zirconium-minerals-critical-for-green-energy/"
+   }
+  ]
+ },
+ {
+  "id": "n50-3",
+  "point": "50.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the changes made in 2025 to the Mines and Minerals (Development and Regulation) Act, 1957, consider the following statements:\n\n1. Money in the national trust funded by mining companies can be used for exploration outside India.\n\n2. A mine run for a company's own plant can sell its extra mineral without the earlier cap of half the yearly output.\n\n3. A leaseholder who finds a critical mineral in the leased area has to bid in a new auction before mining it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The changes of 2025 made it easier to get more out of mines and leases that already exist, and gave more money, with a wider use, to the search for new minerals.\n\n- **Statement 1: correct.** It is now called the **National Mineral Exploration and Development Trust**. Leaseholders pay into it an amount equal to 3 per cent of their royalty, up from 2 per cent.\n- **Statement 2: correct.** Such mines are called **captive mines**. The need of the linked plant still comes first; what is left over can be sold.\n- **Statement 3: not correct.** The leaseholder can ask the State to add the mineral to the same lease. For critical and strategic minerals no additional amount is charged for this.\n\n**What changed after the book:** all of this. The Amendment Act, 2025 came into force on 1 September 2025.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the changes made in 2025 to the Mines and Minerals (Development and Regulation) Act, 1957, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Money in the national trust funded by mining companies can be used for exploration outside India.",
+     "truth": true,
+     "why": "It is now called the **National Mineral Exploration and Development Trust**. Leaseholders pay into it an amount equal to 3 per cent of their royalty, up from 2 per cent."
+    },
+    {
+     "label": "2",
+     "text": "A mine run for a company's own plant can sell its extra mineral without the earlier cap of half the yearly output.",
+     "truth": true,
+     "why": "Such mines are called **captive mines**. The need of the linked plant still comes first; what is left over can be sold."
+    },
+    {
+     "label": "3",
+     "text": "A leaseholder who finds a critical mineral in the leased area has to bid in a new auction before mining it.",
+     "truth": false,
+     "why": "The leaseholder can ask the State to add the mineral to the same lease. For critical and strategic minerals no additional amount is charged for this."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Trust renamed; contribution raised from 2 to 3 per cent of royalty; funds can be used in offshore areas and outside India.",
+    "basis": "PRS Legislative Research, \"The Mines and Minerals (Development and Regulation) Amendment Bill, 2025\": https://prsindia.org/billtrack/the-mines-and-minerals-development-and-regulation-amendment-bill-2025"
+   },
+   {
+    "claim": "Captive mines could sell up to 50 per cent of the yearly output after meeting end-use requirements; the limit is removed.",
+    "basis": "PRS Legislative Research, \"The Mines and Minerals (Development and Regulation) Amendment Bill, 2025\": https://prsindia.org/billtrack/the-mines-and-minerals-development-and-regulation-amendment-bill-2025"
+   },
+   {
+    "claim": "Leaseholders may apply to the State to add other minerals to a lease; no additional amount for critical and strategic minerals.",
+    "basis": "PRS Legislative Research, \"The Mines and Minerals (Development and Regulation) Amendment Bill, 2025\": https://prsindia.org/billtrack/the-mines-and-minerals-development-and-regulation-amendment-bill-2025"
+   },
+   {
+    "claim": "The cap on mineral sales from captive mines has been removed, along with extra payment for adding critical, strategic or deep-seated minerals to a lease.",
+    "basis": "PIB, \"MMDR Amendment Act, 2026: A Stronger Push for Mining-Led Development\", 18 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026818962501.pdf"
+   },
+   {
+    "claim": "The Amendment Act, 2025 came into force on 1 September 2025.",
+    "basis": "Ministry of Mines notification S.O. 3994(E), Gazette of India, 1 September 2025: https://egazette.gov.in/WriteReadData/2025/265865.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n50-4",
+  "point": "50.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to mining in the offshore areas of India, consider the following statements:\n\n1. The royalty on minerals taken from the seabed goes to the Central Government.\n\n2. The Government can give a production lease to a private company only through an auction.\n\n3. The law covers the territorial waters but not the exclusive economic zone.\n\n4. Mining of atomic minerals above a notified grade is kept for the Government and its companies.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "A separate law of 2002 governs minerals under the sea, and here the **Centre**, not a State, is in charge.\n\n- **Statement 1: correct.** On land it goes to the State. In offshore areas the law asks the leaseholder to pay the Centre.\n- **Statement 2: correct.** This rule came with the changes of 2023. Government companies can still get areas reserved for them without an auction.\n- **Statement 3: not correct.** It covers both, and also the continental shelf and the other maritime zones of India.\n- **Statement 4: correct.** So a private company cannot get such a block, even through an auction.\n\nSo three statements are correct. **What changed after the book:** the first offer of 13 offshore blocks, made in November 2024, was cancelled in December 2025 for lack of interest from bidders. The Government tried again on 1 October 2026, with two blocks in the Andaman Sea.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to mining in the offshore areas of India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The royalty on minerals taken from the seabed goes to the Central Government.",
+     "truth": true,
+     "why": "On land it goes to the State. In offshore areas the law asks the leaseholder to pay the Centre."
+    },
+    {
+     "label": "2",
+     "text": "The Government can give a production lease to a private company only through an auction.",
+     "truth": true,
+     "why": "This rule came with the changes of 2023. Government companies can still get areas reserved for them without an auction."
+    },
+    {
+     "label": "3",
+     "text": "The law covers the territorial waters but not the exclusive economic zone.",
+     "truth": false,
+     "why": "It covers both, and also the continental shelf and the other maritime zones of India."
+    },
+    {
+     "label": "4",
+     "text": "Mining of atomic minerals above a notified grade is kept for the Government and its companies.",
+     "truth": true,
+     "why": "So a private company cannot get such a block, even through an auction."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 16: a lessee shall pay royalty to the Central Government. \"Offshore area\" means the territorial waters, continental shelf, exclusive economic zone and other maritime zones of India.",
+    "basis": "The Offshore Areas Mineral (Development and Regulation) Act, 2002 (Indian Bureau of Mines): https://ibm.gov.in/writereaddata/files/17367454986784a21a9fba3offshore__area_development_act_2002.pdf"
+   },
+   {
+    "claim": "Competitive bidding is mandatory for a production lease to private entities; reserved areas can go to the government or a government company; atomic minerals only to the government or government companies.",
+    "basis": "PRS Legislative Research, \"The Offshore Areas Mineral (Development and Regulation) Amendment Bill, 2023\": https://prsindia.org/billtrack/the-offshore-areas-mineral-development-and-regulation-amendment-bill-2023"
+   },
+   {
+    "claim": "The rule on atomic minerals applies where the grade is equal to or above the notified threshold; auction is the method of selection for private applicants.",
+    "basis": "The Offshore Areas Mineral (Development and Regulation) Amendment Act, 2023: https://prsindia.org/files/bills_acts/bills_parliament/2023/Offshore_Areas_Mineral_(Development_and_Regulation)_Amendment_Act,_2023.pdf"
+   },
+   {
+    "claim": "Maiden auction of 13 offshore blocks announced in November 2024; annulled in December 2025 due to lack of interest.",
+    "basis": "Reuters on Kitco News, \"India does not plan to revive offshore mining auction in near term\", 1 April 2026: https://www.kitco.com/news/off-the-wire/2026-04-01/india-does-not-plan-revive-offshore-mining-auction-near-term"
+   },
+   {
+    "claim": "Second attempt: the tender of 1 October 2026 covers two blocks in the Andaman Sea, Sewell Rise-01 and West Sewell Ridge-01; bids are due on 28 December 2026.",
+    "basis": "PSU Watch, \"Mines Ministry pitches larger Andaman Sea seabed blocks to bidders in second offshore auction attempt\", 2026: https://psuwatch.com/newsupdates/mines-ministry-pitches-larger-andaman-sea-seabed-blocks-to-bidders-in-second-offshore-auction-attempt"
+   },
+   {
+    "claim": "On land, the States collect the royalty.",
+    "basis": "PRS Legislative Research, \"The Mines and Minerals (Development and Regulation) Amendment Bill, 2026\": https://prsindia.org/billtrack/the-mines-and-minerals-development-and-regulation-amendment-bill-2026"
+   }
+  ]
+ },
+ {
+  "id": "n50-5",
+  "point": "50.5",
+  "asOf": "2026-12-22",
+  "stem": "The Coal Exchange Rules, 2026 provide for electronic exchanges on which coal can be bought and sold. Which one of the following bodies registers and regulates these exchanges?",
+  "options": {
+   "a": "Securities and Exchange Board of India",
+   "b": "Central Electricity Regulatory Commission",
+   "c": "Coal India Limited",
+   "d": "Coal Controller Organisation"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A coal exchange is a market place where the price comes out of bids. The Ministry of Coal named the **Coal Controller Organisation** as the authority that registers and regulates such exchanges, and it also approves the way bids are held.\n\nPrivate miners can trade on an exchange, whether they mine for their own plants or for the market. Coal companies of the public sector may use it too, so Coal India Limited could be a user of the exchange, not its regulator.\n\n**What changed after the book:** the mining law got a new section for such exchanges in 2025. The Coal Controller Organisation was named in December 2025, and the Rules were notified on 4 June 2026.",
+  "facts": [
+   {
+    "claim": "Coal Exchange Rules, 2026 notified on 4 June 2026 under section 18B of the MMDR Act, inserted by the Amendment Act of 2025; the Coal Controller Organisation was appointed on 10 December 2025 as the authority to register and regulate coal exchanges; it approves the bidding procedure; captive and commercial miners can trade, and public sector coal companies may use the platform.",
+    "basis": "PIB, Ministry of Coal, \"Operation of the Coal Exchange and Structured Price Discovery\", 27 July 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2289971"
+   }
+  ]
+ },
+ {
+  "id": "n50-6",
+  "point": "50.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Revised SHAKTI Policy for the supply of coal to power plants, consider the following statements:\n\n1. Power plants of the Central and State governments have to bid in an auction to get a coal linkage.\n\n2. A private plant can get coal even without a long-term contract to sell its power.\n\n3. Plants built to run on imported coal can also seek Indian coal.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "3 only",
+   "c": "1 and 2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A **coal linkage** is an assured supply of coal from companies such as Coal India Limited. The policy has two windows: one at the notified price, for Central Government plants and the States, and one at a premium, for all power producers.\n\n- **Statement 1: not correct.** They get it by nomination, on the recommendation of the Ministry of Power, and pay the **notified price**. This is Window I.\n- **Statement 2: correct.** It can bid under Window II and pay a **premium** over the notified price. It is then free to sell its power as it likes.\n- **Statement 3: correct.** They too can use Window II, as far as their machines can burn such coal. The aim is to cut coal imports.\n\n**What changed after the book:** the Cabinet Committee on Economic Affairs approved this version in May 2025. It brought eight earlier routes down to two windows.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Revised SHAKTI Policy for the supply of coal to power plants, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Power plants of the Central and State governments have to bid in an auction to get a coal linkage.",
+     "truth": false,
+     "why": "They get it by nomination, on the recommendation of the Ministry of Power, and pay the **notified price**. This is Window I."
+    },
+    {
+     "label": "2",
+     "text": "A private plant can get coal even without a long-term contract to sell its power.",
+     "truth": true,
+     "why": "It can bid under Window II and pay a **premium** over the notified price. It is then free to sell its power as it likes."
+    },
+    {
+     "label": "3",
+     "text": "Plants built to run on imported coal can also seek Indian coal.",
+     "truth": true,
+     "why": "They too can use Window II, as far as their machines can burn such coal. The aim is to cut coal imports."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Window I: coal linkage to central and State generating companies at notified price, on nomination basis, on the recommendation of the Ministry of Power. Window II: auction at a premium above notified price, up to 25 years, no need of a power purchase agreement, open also to imported coal-based plants subject to technical constraints.",
+    "basis": "PIB, Cabinet Committee on Economic Affairs, \"Cabinet approves Revised SHAKTI (Scheme for Harnessing and Allocating Koyala Transparently in India) Policy for Coal Allocation to Power Sector\", 7 May 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2127408"
+   },
+   {
+    "claim": "The eight existing paras for coal allocation have been mapped to two windows; Coal India Limited and Singareni Collieries carry out the decisions.",
+    "basis": "PIB, Cabinet Committee on Economic Affairs, 7 May 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2127408"
+   }
+  ]
+ }
+]

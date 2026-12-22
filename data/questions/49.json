@@ -1,0 +1,835 @@
+[
+ {
+  "id": "n49-1",
+  "point": "49.1",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen an economy has an inflationary gap, its output can grow enough to meet the extra demand, so prices need not rise.\n\n**Statement II:**  \nAn inflationary gap is the extra spending beyond what is needed to buy the output that an economy can produce at full employment.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Extra demand raises output only as long as there are **idle workers and machines**. An inflationary gap begins where they run out.\n\n- **Statement I: not correct.** At full employment there are no idle workers and machines to call on. Output cannot meet the extra spending, so the spending pushes prices up instead.\n- **Statement II: correct.** It measures how far demand has run ahead of what the economy is able to supply.\n\nThe opposite case is a recessionary gap: spending is too low to keep everyone at work. A government can close an inflationary gap by raising taxes or by spending less, and a recessionary gap by doing the reverse.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When an economy has an inflationary gap, its output can grow enough to meet the extra demand, so prices need not rise.",
+     "truth": false,
+     "why": "At full employment there are no idle workers and machines to call on. Output cannot meet the extra spending, so the spending pushes prices up instead."
+    },
+    {
+     "label": "2",
+     "text": "An inflationary gap is the extra spending beyond what is needed to buy the output that an economy can produce at full employment.",
+     "truth": true,
+     "why": "It measures how far demand has run ahead of what the economy is able to supply."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An inflationary gap is a statement of how much extra aggregate expenditure is in the economy beyond what is needed to reach potential GDP; because the economy cannot produce enough goods and services to absorb it, the spending causes an inflationary increase in the price level. The response is to increase taxes or reduce government expenditure; for a recessionary gap it is to reduce taxes or increase spending.",
+    "basis": "Lumen Learning, Macroeconomics, Recessionary and Inflationary Gaps in the Income-Expenditure Model: https://courses.lumenlearning.com/wm-macroeconomics/chapter/equilibrium-and-the-multiplier-effect/"
+   },
+   {
+    "claim": "When demand is more than the output at full employment there is excess demand, and prices rise in the long run.",
+    "basis": "NCERT, Introductory Macroeconomics (Class XII), chapter 4, Determination of Income and Employment: https://ncert.nic.in/textbook/pdf/leec104.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n49-2",
+  "point": "49.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the ways of dealing with inflation and deflation, consider the following statements:\n\n1. To fight deflation, a central bank would sell government securities in the open market.\n\n2. When prices are falling, the real rate of interest is above zero even if the nominal rate has been cut to zero.\n\n3. A cut in the import duty on edible oils can ease inflation without cutting demand.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 3 only",
+   "c": "2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Deflation is a fall in the general level of prices. It is hard to cure because **the nominal interest rate has a floor near zero**, while falling prices keep the real cost of a loan high.\n\n- **Statement 1: not correct.** A sale takes money out of the market, which is a step against inflation. Against deflation the central bank would buy securities and so put money in.\n- **Statement 2: correct.** The real rate is the nominal rate less inflation. With a nominal rate of zero and prices falling by 2 per cent, it is about 2 per cent.\n- **Statement 3: correct.** It works on the side of supply: imported oil becomes cheaper. For example, the basic customs duty on crude palm and soybean oil was cut from 10 to 5 per cent from 24 September 2026.\n\nFalling prices also add to the real burden of old debts, so borrowers spend less and prices can fall further.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the ways of dealing with inflation and deflation, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "To fight deflation, a central bank would sell government securities in the open market.",
+     "truth": false,
+     "why": "A sale takes money out of the market, which is a step against inflation. Against deflation the central bank would buy securities and so put money in."
+    },
+    {
+     "label": "2",
+     "text": "When prices are falling, the real rate of interest is above zero even if the nominal rate has been cut to zero.",
+     "truth": true,
+     "why": "The real rate is the nominal rate less inflation. With a nominal rate of zero and prices falling by 2 per cent, it is about 2 per cent."
+    },
+    {
+     "label": "3",
+     "text": "A cut in the import duty on edible oils can ease inflation without cutting demand.",
+     "truth": true,
+     "why": "It works on the side of supply: imported oil becomes cheaper. For example, the basic customs duty on crude palm and soybean oil was cut from 10 to 5 per cent from 24 September 2026."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "When the RBI feels there is excess liquidity it sells securities, thereby sucking out the rupee liquidity; when liquidity is tight it may buy securities, thereby releasing liquidity.",
+    "basis": "RBI, FAQs on Government Securities Market, question 5: https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=711"
+   },
+   {
+    "claim": "In a deflation, the floor of zero under the nominal interest rate limits conventional monetary policy; deflation raises the real burden of debt and moves wealth from debtors to creditors.",
+    "basis": "IMF, Transcript of an IMF Economic Forum: Should We Be Worried About \"Deflation\"?, 29 May 2003: https://www.imf.org/en/News/Articles/2015/09/28/04/54/tr030529"
+   },
+   {
+    "claim": "The basic customs duty on crude palm oil and crude soybean oil was reduced from 10 to 5 per cent from 24 September 2026, a move aimed at easing domestic prices.",
+    "basis": "Business Today, Govt cuts customs duty on edible oil ahead of festive season, 24 September 2026: https://www.businesstoday.in/latest/economy/story/govt-cuts-customs-duty-on-edible-oil-ahead-of-festive-season-557539-2026-09-24"
+   },
+   {
+    "claim": "The duty on crude edible oils was reduced to 10 per cent in June 2025 to ease upward price pressures (chapter 5).",
+    "basis": "Economic Survey 2025-26, January 2026: https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n49-3",
+  "point": "49.3",
+  "stem": "Consider the following events in an economy:\n\n1. A rise in the world price of the crude oil that the country imports\n\n2. A large cut in the income tax that households pay\n\n3. A fall in the value of its currency that makes imported parts dearer\n\n4. The loss of a large part of the crops in a flood\n\nWhich of the above are likely to cause cost-push inflation?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Cost-push inflation starts on the side of **supply**: goods become dearer to produce, or there are fewer of them. Demand-pull inflation starts with **more spending**.\n\n- **Event 1: cost-push.** Fuel and transport cost more, so a great many goods cost more to make and move.\n- **Event 2: not cost-push.** People have more to spend, so demand rises. If output cannot keep up, the result is demand-pull inflation.\n- **Event 3: cost-push.** Firms pay more for what they bring in from abroad and pass the cost on.\n- **Event 4: cost-push.** The supply of food and of farm inputs for industry falls while demand is the same as before.\n\nA weaker currency can also add some demand-pull inflation, because exports become cheaper for foreign buyers and sell more.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following events in an economy:",
+   "ask": "Which of the above are likely to cause cost-push inflation?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A rise in the world price of the crude oil that the country imports",
+     "truth": true,
+     "why": "Fuel and transport cost more, so a great many goods cost more to make and move."
+    },
+    {
+     "label": "2",
+     "text": "A large cut in the income tax that households pay",
+     "truth": false,
+     "why": "People have more to spend, so demand rises. If output cannot keep up, the result is demand-pull inflation."
+    },
+    {
+     "label": "3",
+     "text": "A fall in the value of its currency that makes imported parts dearer",
+     "truth": true,
+     "why": "Firms pay more for what they bring in from abroad and pass the cost on."
+    },
+    {
+     "label": "4",
+     "text": "The loss of a large part of the crops in a flood",
+     "truth": true,
+     "why": "The supply of food and of farm inputs for industry falls while demand is the same as before."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Cost-push inflation occurs when the total supply of goods and services falls, often because of a rise in the cost of production, such as a rise in the price of domestic or imported inputs (oil, raw materials), or because of supply disruptions, such as natural disasters. Demand-pull inflation arises when total demand exceeds supply. A depreciation raises the prices of imported inputs (cost-push channel) and also stimulates exports and aggregate demand (demand-pull channel).",
+    "basis": "Reserve Bank of Australia, Causes of Inflation (Explainer): https://www.rba.gov.au/education/resources/explainers/causes-of-inflation.html"
+   }
+  ]
+ },
+ {
+  "id": "n49-4",
+  "point": "49.4",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Term | What it describes |\n| --- | --- | --- |\n| 1. | Disinflation | A fall in the general level of prices |\n| 2. | Stagflation | High inflation together with weak growth |\n| 3. | Skewflation | A steep rise in the prices of some goods while the others change little |\n| 4. | Hyperinflation | An extremely fast rise in prices, such as 50 per cent or more in a month |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Keep the **level** of prices apart from the **rate** at which it rises. \"Dis-\" slows the rate; \"de-\" brings down the level itself.\n\n- **Pair 1: not correct.** That is deflation. In a disinflation prices still rise, but more slowly than before.\n- **Pair 2: correct.** It is a hard case for policy, because steps against inflation can slow growth further.\n- **Pair 3: correct.** India had such a time in 2009-10: in April to November 2009, wholesale food prices were up by 12.6 per cent, while other prices were down by 0.4 per cent.\n- **Pair 4: correct.** This is the mark set by the economist Phillip Cagan in 1956. At that speed, prices double in less than two months.\n\nThe Economic Survey 2025-26 speaks of a disinflation in India that began in October 2024. Consumer price inflation came down from 6.2 per cent in that month to 0.3 per cent in October 2025 (series with base year 2012), but it stayed above zero.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Disinflation – A fall in the general level of prices",
+     "truth": false,
+     "why": "That is deflation. In a disinflation prices still rise, but more slowly than before."
+    },
+    {
+     "label": "2",
+     "text": "Stagflation – High inflation together with weak growth",
+     "truth": true,
+     "why": "It is a hard case for policy, because steps against inflation can slow growth further."
+    },
+    {
+     "label": "3",
+     "text": "Skewflation – A steep rise in the prices of some goods while the others change little",
+     "truth": true,
+     "why": "India had such a time in 2009-10: in April to November 2009, wholesale food prices were up by 12.6 per cent, while other prices were down by 0.4 per cent."
+    },
+    {
+     "label": "4",
+     "text": "Hyperinflation – An extremely fast rise in prices, such as 50 per cent or more in a month",
+     "truth": true,
+     "why": "This is the mark set by the economist Phillip Cagan in 1956. At that speed, prices double in less than two months."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Term",
+    "What it describes"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Disinflation is a decrease in the rate of inflation.",
+    "basis": "CORE Econ, The sky's the limit: The economics of inflation and hyperinflation, Glossary: https://books.core-econ.org/insights/economics-of-inflation-and-hyperinflation/glossary.html"
+   },
+   {
+    "claim": "Stagflation: global growth slows and inflation rises.",
+    "basis": "World Bank, What Does Stagflation Mean for the Global Economy? (The Development Podcast), 10 June 2022: https://www.worldbank.org/en/news/podcast/2022/06/10/stagflation-global-economy-development-podcast"
+   },
+   {
+    "claim": "The Survey uses \"skewflation\" for a highly skewed inflation; in April to November 2009, food inflation in the WPI was 12.6 per cent and non-food inflation minus 0.4 per cent (paras 2.31 and 2.32).",
+    "basis": "Economic Survey 2009-10, chapter 2: https://www.indiabudget.gov.in/budget_archive/es2009-10/chapt2010/chapter02.pdf"
+   },
+   {
+    "claim": "Phillip Cagan (1956) defined hyperinflation as inflation of more than 50 per cent on a monthly basis, at which the price level doubles in around 50 days or less.",
+    "basis": "Banque de France, The fiscal roots of hyperinflation: a historical perspective: https://banque-france.fr/en/publications-and-statistics/publications/fiscal-roots-hyperinflation-historical-perspective"
+   },
+   {
+    "claim": "The disinflationary phase commenced in October 2024, when retail inflation stood at 6.2 per cent; inflation eased to 0.3 per cent in October 2025 (para 5.9).",
+    "basis": "Economic Survey 2025-26, January 2026: https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n49-5",
+  "point": "49.5",
+  "stem": "In a country, inflation rises much more than anyone had expected. Consider the following:\n\n1. A person who is repaying a home loan at a fixed rate of interest\n\n2. A retired person whose pension is a fixed sum in rupees\n\n3. A depositor whose fixed deposit pays less interest than the rate of inflation\n\n4. The Government, as the issuer of long-term rupee bonds with a fixed rate of interest\n\nHow many of the above are likely to gain from it?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Unexpected inflation moves wealth **from those who are owed fixed sums of money to those who owe them**. Ask who pays a fixed sum and who receives it.\n\n- **Item 1: gains.** The instalment stays the same in rupees, while each rupee is worth less.\n- **Item 2: loses.** The same pension buys less with every rise in prices.\n- **Item 3: loses.** The real return is below zero: the money grows, but it buys less at the end than at the start.\n- **Item 4: gains.** It pays back its old debt in rupees that are worth less. The loss falls on those who hold the bonds.\n\nThe word \"unexpected\" matters. When inflation is foreseen, lenders ask for a higher rate of interest from the start, and the gain for borrowers is lost. Pensions that are linked to a price index are protected as well.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In a country, inflation rises much more than anyone had expected. Consider the following:",
+   "ask": "How many of the above are likely to gain from it?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A person who is repaying a home loan at a fixed rate of interest",
+     "truth": true,
+     "why": "The instalment stays the same in rupees, while each rupee is worth less."
+    },
+    {
+     "label": "2",
+     "text": "A retired person whose pension is a fixed sum in rupees",
+     "truth": false,
+     "why": "The same pension buys less with every rise in prices."
+    },
+    {
+     "label": "3",
+     "text": "A depositor whose fixed deposit pays less interest than the rate of inflation",
+     "truth": false,
+     "why": "The real return is below zero: the money grows, but it buys less at the end than at the start."
+    },
+    {
+     "label": "4",
+     "text": "The Government, as the issuer of long-term rupee bonds with a fixed rate of interest",
+     "truth": true,
+     "why": "It pays back its old debt in rupees that are worth less. The loss falls on those who hold the bonds."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A pensioner with a fixed yearly increase loses purchasing power if inflation is higher than it; a borrower with a fixed-rate mortgage benefits from inflation; lenders' real income suffers when inflation is not factored into nominal interest rates.",
+    "basis": "IMF, Finance & Development, Back to Basics, Inflation: Prices on the Rise, 30 July 2019: https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Inflation"
+   },
+   {
+    "claim": "Unexpected inflation erodes the real value of government debt, and bondholders bear the brunt; when inflation is expected, it is not associated with a decline in debt ratios.",
+    "basis": "IMF, Fiscal Monitor, April 2023, Chapter 2: Inflation and Disinflation: What Role for Fiscal Policy?, Executive Summary: https://www.imf.org/-/media/files/publications/fiscal-monitor/2023/april/english/ch2execsum.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n49-6",
+  "point": "49.6",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Price index | One of its uses in India |\n| --- | --- | --- |\n| 1. | Consumer Price Index for Industrial Workers (CPI-IW) | Working out the dearness allowance of Central Government employees |\n| 2. | Consumer Price Index for Agricultural Labourers (CPI-AL) | Fixing the Cost Inflation Index under the income-tax law |\n| 3. | Wholesale Price Index (WPI) | Price escalation clauses in contracts |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Each index follows the prices of a **different group of buyers** or a **different stage of trade**, so each has its own use.\n\n- **Pair 1: correct.** The Labour Bureau says that this is the main use of the index, for government employees and pensioners and for workers in the organised sector.\n- **Pair 2: not correct.** The Income-tax Act, 2025 looks to another index for this: the CPI (Urban). The Government may fix the Cost Inflation Index with regard to 75 per cent of its average rise in the tax year before.\n- **Pair 3: correct.** Many long contracts let the price go up when the WPI goes up.\n\n**What changed after the book:** the CPI for agricultural and rural labourers has had the base year 2019 since the index for June 2025; the base before was 1986-87. A new WPI with base 2022-23 came in June 2026. Because so many contracts use the WPI, it will be brought out for five more years, next to the Producer Price Index that is to replace it.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Consumer Price Index for Industrial Workers (CPI-IW) – Working out the dearness allowance of Central Government employees",
+     "truth": true,
+     "why": "The Labour Bureau says that this is the main use of the index, for government employees and pensioners and for workers in the organised sector."
+    },
+    {
+     "label": "2",
+     "text": "Consumer Price Index for Agricultural Labourers (CPI-AL) – Fixing the Cost Inflation Index under the income-tax law",
+     "truth": false,
+     "why": "The Income-tax Act, 2025 looks to another index for this: the CPI (Urban). The Government may fix the Cost Inflation Index with regard to 75 per cent of its average rise in the tax year before."
+    },
+    {
+     "label": "3",
+     "text": "Wholesale Price Index (WPI) – Price escalation clauses in contracts",
+     "truth": true,
+     "why": "Many long contracts let the price go up when the WPI goes up."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   },
+   "columns": [
+    "Price index",
+    "One of its uses in India"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The CPI-IW is primarily used for measuring dearness allowance payable to government employees and pensioners and workers in the organised sector.",
+    "basis": "PIB, Ministry of Labour & Employment, Consumer Price Index for Industrial Workers (2016=100) – March, 2021, 30 April 2021: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1715062"
+   },
+   {
+    "claim": "Section 72 of the Income-tax Act, 2025: the Cost Inflation Index is notified by the Central Government having regard to 75 per cent of the average rise in the Consumer Price Index (urban) for the immediately preceding tax year.",
+    "basis": "Income-tax Act, 2025, section 72, Mode of computation of capital gains (text on eztax.in): https://eztax.in/income-tax-act-2025/section-72"
+   },
+   {
+    "claim": "The CPI-AL and CPI-RL were revised to base 2019 = 100 with the index for June 2025; the older base was 1986-87.",
+    "basis": "PIB, Ministry of Labour & Employment, Consumer Price Index for Agricultural Labourers & Rural Labourers for the month of June, 2025, 18 July 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2145905"
+   },
+   {
+    "claim": "Considering the wide usage of the WPI in price escalation clauses, the index will be released for five years along with the PPI and discontinued thereafter.",
+    "basis": "PIB, Ministry of Commerce & Industry, press release on the new WPI and PPI series, 2 June 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2267963"
+   }
+  ]
+ },
+ {
+  "id": "n49-7",
+  "point": "49.7",
+  "asOf": "2026-12-22",
+  "stem": "With reference to India's Wholesale Price Index (WPI) with base year 2022-23, consider the following statements:\n\n1. Manufactured products make up more than half of its weight.\n\n2. Crude petroleum and natural gas now stand in the group for fuel and power.\n\n3. The prices that it uses leave out the goods and services tax (GST).\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The WPI follows the prices of **goods** in bulk, close to the producer. It does not show what the shopper finally pays, tax included.\n\n- **Statement 1: correct.** Their weight is about 63 per cent. Primary articles have about 23 per cent and fuel and power about 14 per cent.\n- **Statement 2: correct.** They were among the primary articles in the older series. Now they stand next to coal, electricity and petroleum products.\n- **Statement 3: correct.** It uses the basic price, which is without net taxes and without the margins of trade and transport. So a change in the rate of GST does not directly move the index.\n\n**What changed after the book:** this series took the place of the one with base year 2011-12 in June 2026. The Department for Promotion of Industry and Internal Trade, whose Office of the Economic Adviser compiles it, has also published Producer Price Indices since then.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to India's Wholesale Price Index (WPI) with base year 2022-23, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Manufactured products make up more than half of its weight.",
+     "truth": true,
+     "why": "Their weight is about 63 per cent. Primary articles have about 23 per cent and fuel and power about 14 per cent."
+    },
+    {
+     "label": "2",
+     "text": "Crude petroleum and natural gas now stand in the group for fuel and power.",
+     "truth": true,
+     "why": "They were among the primary articles in the older series. Now they stand next to coal, electricity and petroleum products."
+    },
+    {
+     "label": "3",
+     "text": "The prices that it uses leave out the goods and services tax (GST).",
+     "truth": true,
+     "why": "It uses the basic price, which is without net taxes and without the margins of trade and transport. So a change in the rate of GST does not directly move the index."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Crude petroleum and natural gas has been shifted from primary articles to fuel and power; the WPI is compiled on the basis of the basic price, which excludes net tax and trade and transport margin; the base year was revised from 2011-12 to 2022-23.",
+    "basis": "PIB, Ministry of Commerce & Industry, press release on the new WPI and PPI series, 2 June 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2267963"
+   },
+   {
+    "claim": "Weights: primary articles 22.75730, fuel and power 14.11433, manufactured products 63.12837.",
+    "basis": "Office of the Economic Adviser, Provisional Wholesale Price Index, Output Producer Price Index and Trial Input Producer Price Index for November 2026, 14 December 2026: https://eaindustry.nic.in/press_release/press_release_202611.pdf"
+   },
+   {
+    "claim": "The Working Group recommended the shift of crude petroleum and natural gas and the use of basic prices.",
+    "basis": "Office of the Economic Adviser, Report of the Working Group on Base Revision of Wholesale Price Index (WPI) from 2011-12 to 2022-23, April 2026: https://www.eaindustry.nic.in/uploaded_files/wpi/Working_Group_Report.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n49-8",
+  "point": "49.7",
+  "asOf": "2026-12-22",
+  "stem": "In a certain month, headline inflation by the Consumer Price Index (CPI) is above zero but lower than core inflation, which leaves out food and fuel. Which one of the following can be concluded from this alone?",
+  "options": {
+   "a": "Inflation in food and fuel, taken together, was lower than core inflation.",
+   "b": "The prices of food and fuel, taken together, were lower than a year before.",
+   "c": "The general level of prices was lower than it had been in the same month a year before.",
+   "d": "The weight of food and fuel in the index had been cut during the year."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Headline inflation is an **average** of two parts: the core, and food and fuel. If the average is below one part, the other part must be below the average. So food and fuel together had a lower inflation than the core.\n\nWhether their prices really fell cannot be said from this alone; they may only have risen more slowly. The general level of prices went up, because headline inflation is above zero. And nothing here points to a change in weights.\n\nIndia had such a month in December 2025: headline inflation was 1.3 per cent and core inflation 4.6 per cent (series with base year 2012).",
+  "facts": [
+   {
+    "claim": "Core inflation excludes volatile components such as food and fuel; in December 2025 it was 4.62 per cent, while headline inflation was 1.3 per cent (para 5.9 and Chart V.7).",
+    "basis": "Economic Survey 2025-26, January 2026: https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n49-9",
+  "point": "49.8",
+  "asOf": "2026-12-22",
+  "stem": "With reference to India's Index of Industrial Production (IIP), consider the following statements:\n\n1. It measures changes in the volume of production and not in its value at current prices.\n\n2. In its use-based grouping, electricity is counted among infrastructure goods.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The IIP shows the same output in two ways: by the **sector** that makes the goods and by the **use** to which they are put. The six groups by use are primary, capital, intermediate, infrastructure and construction, consumer durable and consumer non-durable goods.\n\n- **Statement 1: correct.** It follows how much of a basket of goods is made, compared with the base year, so a rise in prices alone does not push it up. Value added comes in through the weights: a sector with a larger share in it counts for more.\n- **Statement 2: not correct.** Electricity is among the primary goods, together with ores, minerals and fuels. Infrastructure and construction goods are finished goods such as cement, cables, bricks and rail materials.\n\nThe grouping by use helps to read the economy. Capital goods tell about spending on new machinery, and consumer durables about the confidence of buyers.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to India's Index of Industrial Production (IIP), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It measures changes in the volume of production and not in its value at current prices.",
+     "truth": true,
+     "why": "It follows how much of a basket of goods is made, compared with the base year, so a rise in prices alone does not push it up. Value added comes in through the weights: a sector with a larger share in it counts for more."
+    },
+    {
+     "label": "2",
+     "text": "In its use-based grouping, electricity is counted among infrastructure goods.",
+     "truth": false,
+     "why": "Electricity is among the primary goods, together with ores, minerals and fuels. Infrastructure and construction goods are finished goods such as cement, cables, bricks and rail materials."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The sectoral level weights in the IIP are derived based on the share of each sector in the total Gross Value Added (question 16).",
+    "basis": "Ministry of Statistics and Programme Implementation, Frequently Asked Questions (FAQs): Index of Industrial Production - New Series with Base year 2022-23, May 2026: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1779857844835_f8e09093-f2ef-4fb3-9890-6149d4162032_FAQ_for_new_IIP_series_with_base_year_2022-23.pdf"
+   },
+   {
+    "claim": "The IIP is an index of the change in the volume of production of a basket of items over a period with respect to the base period (question 1). The six use-based categories of the 2011-12 series continue; primary goods include ores, minerals, fuels and electricity; infrastructure/construction goods include paints, cement, cables, bricks and tiles and rail materials; capital goods help to understand the capital expenditure cycles; consumer durables are an indicator of consumer and business confidence (question 24).",
+    "basis": "MoSPI, Frequently Asked Questions (FAQs), Index of Industrial Production - New Series with Base year 2022-23, May 2026: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1779857844835_f8e09093-f2ef-4fb3-9890-6149d4162032_FAQ_for_new_IIP_series_with_base_year_2022-23.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n49-10",
+  "point": "49.9",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Index of Core Industries (ICI) with base year 2022-23, consider the following statements:\n\n1. Iron ore has been added to it, which takes the number of its industries to nine.\n\n2. Electricity has the largest weight in it.\n\n3. Its industries make up more than half of the weight of the Index of Industrial Production (IIP).\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The ICI follows the output of a few **basic industries on which the others depend**. Their goods are also in the IIP, so the ICI, which comes out earlier, is an early sign of it, but only for a part of industry.\n\n- **Statement 1: correct.** It was added because it is used so heavily in making other goods. The older index had eight industries.\n- **Statement 2: correct.** Its weight is about 31 per cent. Refinery products, which led in the older index with 28 per cent, now have about 23 per cent.\n- **Statement 3: not correct.** They make up 32.88 per cent, or about a third. In the series before, it was 40.27 per cent.\n\n**What changed after the book:** this series came out in July 2026 in place of the one with base year 2011-12. The nine industries are coal, crude oil, natural gas, refinery products, fertilisers, steel, cement, electricity and iron ore.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Index of Core Industries (ICI) with base year 2022-23, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Iron ore has been added to it, which takes the number of its industries to nine.",
+     "truth": true,
+     "why": "It was added because it is used so heavily in making other goods. The older index had eight industries."
+    },
+    {
+     "label": "2",
+     "text": "Electricity has the largest weight in it.",
+     "truth": true,
+     "why": "Its weight is about 31 per cent. Refinery products, which led in the older index with 28 per cent, now have about 23 per cent."
+    },
+    {
+     "label": "3",
+     "text": "Its industries make up more than half of the weight of the Index of Industrial Production (IIP).",
+     "truth": false,
+     "why": "They make up 32.88 per cent, or about a third. In the series before, it was 40.27 per cent."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The number of core industries has increased from eight to nine with iron ore. Weights in the 2022-23 series: electricity 30.932, refinery products 22.572, steel 17.584; in the 2011-12 series refinery products had 28.037 and electricity 19.853.",
+    "basis": "Office of the Economic Adviser, Frequently Asked Questions (FAQs) on New Series of Index of Core Industries (Base Year 2022-23): https://eaindustry.nic.in/uploaded_files/ici/ICI_FAQS.pdf"
+   },
+   {
+    "claim": "The industries comprise 32.88 per cent of the weight of items in the IIP.",
+    "basis": "Office of the Economic Adviser, Metadata for the Index of Eight Core Industries (ICI), July 2026: https://www.eaindustry.nic.in/uploaded_files/ici/ICI_Metadata_20260722.pdf"
+   },
+   {
+    "claim": "In the older series the eight core industries comprised 40.27 per cent of the weight of items in the IIP.",
+    "basis": "PIB, Ministry of Commerce & Industry, Index of Eight Core Industries (ICI) increases by 7.8% (provisional) in Nov 2023, 29 December 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1991530"
+   },
+   {
+    "claim": "The new series of the ICI with base year 2022-23 replaces the series with base year 2011-12.",
+    "basis": "Office of the Economic Adviser, Base Year of Index of Core Industries revised from 2011-12 to 2022-23 (press note), July 2026: https://eaindustry.nic.in/uploaded_files/ici/ICI_Press_Note.pdf"
+   },
+   {
+    "claim": "The ICI is released before the IIP and gives an early signal of industrial activity; its sectors supply essential inputs to manufacturing, construction, transport and energy.",
+    "basis": "Office of the Economic Adviser, Report of the Committee on Revision of Base Year of Index of Core Industries (ICI) from 2011-12 to 2022-23, June 2026: https://eaindustry.nic.in/uploaded_files/ici/ICI_Report_of_Committee.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n49-11",
+  "point": "49.10",
+  "asOf": "2026-12-22",
+  "stem": "The Purchasing Managers' Index (PMI) for manufacturing in a country is 58 in one month and 54 in the next. What does the second reading show?",
+  "options": {
+   "a": "The output of factories was 4 per cent lower than in the month before.",
+   "b": "Manufacturing had begun to shrink, because the reading had come down.",
+   "c": "Manufacturing went on growing, but at a slower pace than before.",
+   "d": "Manufacturing was 54 per cent larger than in the base year of the index."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The PMI is not an amount of output. It comes from a survey of firms and compares each month with the month before, and **50 means no change**. Any reading above 50 shows growth over the month before, so 54 still stands for growth, only slower than at 58.\n\nA drop of 4 points is not a drop of 4 per cent in output. Manufacturing would shrink only at a reading below 50. And the PMI has no base year.\n\nThe manufacturing PMI joins five answers, with these weights: new orders 30 per cent, output 25, employment 20, delivery times of suppliers 15 and stocks of purchases 10. India's index carries the name of HSBC.",
+  "facts": [
+   {
+    "claim": "The index is derived from a survey of manufacturing companies and based on five indexes with the weights new orders 30, output 25, employment 20, suppliers' delivery times 15 and stock of items purchased 10 per cent; a reading above 50 indicates an expansion of the manufacturing sector compared with the previous month, below 50 a contraction, and 50 no change.",
+    "basis": "Trading Economics, India Manufacturing PMI (HSBC, S&P Global), opened 22 December 2026: https://tradingeconomics.com/india/manufacturing-pmi"
+   },
+   {
+    "claim": "The manufacturing PMI has an expansion threshold of 50 (para 8.10).",
+    "basis": "Economic Survey 2025-26, January 2026: https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n49-12",
+  "point": "49.11",
+  "asOf": "2026-12-22",
+  "stem": "With reference to high-frequency indicators, such as collections of the goods and services tax (GST) and the Purchasing Managers' Index, consider the following statements:\n\n1. They are useful because they come out more often and earlier than the official estimates of GDP.\n\n2. Nowcasting means using them to forecast the growth of the economy five to ten years ahead.\n\n3. The GST on domestic sales collected in a month mainly reflects the sales of the month before.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "High-frequency indicators are **quick, partial signs** of how the economy is doing. They fill the months before the full accounts arrive; they do not replace them.\n\n- **Statement 1: correct.** Many of them are monthly, while India's quarterly GDP comes out two months after the quarter has ended.\n- **Statement 2: not correct.** Nowcasting is about the present, the very near future and the very recent past. The Finance Ministry has such a model for the growth of the running quarter and the ones that follow it.\n- **Statement 3: correct.** A business that files every month pays its tax with a return that is due by the 20th of the next month. So the figure for November largely shows the sales of October.\n\nOther examples are the Index of Industrial Production, sales of vehicles, electricity use and rail freight.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to high-frequency indicators, such as collections of the goods and services tax (GST) and the Purchasing Managers' Index, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "They are useful because they come out more often and earlier than the official estimates of GDP.",
+     "truth": true,
+     "why": "Many of them are monthly, while India's quarterly GDP comes out two months after the quarter has ended."
+    },
+    {
+     "label": "2",
+     "text": "Nowcasting means using them to forecast the growth of the economy five to ten years ahead.",
+     "truth": false,
+     "why": "Nowcasting is about the present, the very near future and the very recent past. The Finance Ministry has such a model for the growth of the running quarter and the ones that follow it."
+    },
+    {
+     "label": "3",
+     "text": "The GST on domestic sales collected in a month mainly reflects the sales of the month before.",
+     "truth": true,
+     "why": "A business that files every month pays its tax with a return that is due by the 20th of the next month. So the figure for November largely shows the sales of October."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Box I.2: official estimates of quarterly GDP growth are released two months after the end of the quarter; nowcasting is the prediction of the present, the very near future and the very recent past; it uses high-frequency indicators published monthly. The preface says that the model assesses growth in the ongoing and subsequent quarters.",
+    "basis": "Economic Survey 2025-26, January 2026: https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf"
+   },
+   {
+    "claim": "For monthly filers, the due date of Form GSTR-3B is the 20th day of the month following the tax period.",
+    "basis": "GST portal, user guide, Form GSTR-3B: https://tutorial.gst.gov.in/userguide/returns/GSTR3B.htm"
+   },
+   {
+    "claim": "A tax expert on the GST collections of November 2026: the numbers largely reflect transactions undertaken during October 2026.",
+    "basis": "PTI in Deccan Chronicle, GST Collections Surge 27.2% To Over Rs 2.16 Lakh Crore In November, 1 December 2026: https://www.deccanchronicle.com/amp/nation/gst-collections-surge-272-to-over-rs-216-lakh-crore-in-november-2009645"
+   }
+  ]
+ }
+]

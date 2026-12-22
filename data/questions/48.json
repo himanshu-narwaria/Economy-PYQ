@@ -356,5 +356,820 @@
     "basis": "MoSPI, National Statistics Office, \"Sources and Methods for Compilation of National Accounts Statistics\", September 2026: https://www.mospi.gov.in/uploads/documents/pressRelease/1789976245319-Sources%20and%20Methods%20for%20Compilation%20of%20National%20Accounts%20Statistics.pdf"
    }
   ]
+ },
+ {
+  "id": "n48-7",
+  "point": "48.6",
+  "asOf": "2026-12-22",
+  "stem": "Other things remaining the same, which one of the following would directly push up the Consumer Price Index (CPI) of a country but not its GDP deflator?",
+  "options": {
+   "a": "A rise in the price of locomotives made at home and sold to the railways",
+   "b": "A rise in the price of imported mobile phones that households buy",
+   "c": "A rise in the fees that private schools in the country charge families",
+   "d": "A rise in the price of rice grown at home and eaten by households"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The CPI follows the prices of a fixed basket that households buy, **imported goods included**. The GDP deflator (GDP at current prices divided by GDP at constant prices) covers **everything produced in the country**, so it leaves imported goods out. An imported phone is in the first and not in the second.\n\nA locomotive made at home is part of GDP, but no household buys it, so its price moves only the deflator. School fees and home-grown rice are both produced in the country and paid for by households, so they push up both measures.\n\nThe weights differ too: they are fixed in the CPI, while in the deflator they change with what is produced. In July–September 2026, India's GDP grew by 12.5 per cent at current prices and by 7.9 per cent at constant prices, so its deflator rose by a little over 4 per cent.",
+  "facts": [
+   {
+    "claim": "The GDP deflator is the ratio of nominal to real GDP; it covers all goods and services produced in the country but not imported goods, while the CPI covers the goods bought by the representative consumer and includes imported goods. The weights are constant in the CPI and change with production in the deflator.",
+    "basis": "NCERT, Introductory Macroeconomics (Class XII), chapter 2, National Income Accounting: https://ncert.nic.in/textbook/pdf/leec102.pdf"
+   },
+   {
+    "claim": "The GDP deflator has broader coverage than the CPI and includes items that consumers do not buy.",
+    "basis": "IMF, Finance & Development, Back to Basics, Inflation: Prices on the Rise, 30 July 2019: https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Inflation"
+   },
+   {
+    "claim": "In the second quarter of 2026-27 real GDP grew by 7.9 per cent and nominal GDP by 12.5 per cent.",
+    "basis": "MoSPI, Press Note on Quarterly Estimates of GDP for the Second Quarter (July-September) of 2026-27, 30 November 2026: https://www.mospi.gov.in/uploads/release_calendar/1796035887893_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n48-8",
+  "point": "48.7",
+  "asOf": "2026-12-22",
+  "stem": "With reference to a recession, consider the following statements:\n\n1. An economy whose real GDP growth falls from 8 per cent in one year to 5 per cent in the next is in a recession.\n\n2. By a common rule of thumb, a recession means that real GDP has fallen for two quarters in a row.\n\n3. The body that dates the recessions of the United States of America goes by GDP alone.\n\n4. By the dating method of that body, a recession ends only when output is back at its earlier peak.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "A recession is a period in which **economic activity falls**. Growth that is lower but still above zero is not a recession.\n\n- **Statement 1: not correct.** Its output is still rising, only more slowly. That is a slowdown; in a recession, output itself falls.\n- **Statement 2: correct.** Most commentators use this as a practical definition, though no definition is official.\n- **Statement 3: not correct.** The National Bureau of Economic Research (NBER) looks at a number of measures, among them employment, income, sales and industrial production.\n- **Statement 4: not correct.** In the NBER's method a recession begins at a peak of activity and ends at the lowest point, the trough. Output is still below the old peak then.\n\nA depression has no formal definition either; most analysts mean by it an extremely severe recession in which GDP falls by more than 10 per cent. In 2020-21, India's real GDP fell by 5.8 per cent (series with base year 2011-12).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a recession, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An economy whose real GDP growth falls from 8 per cent in one year to 5 per cent in the next is in a recession.",
+     "truth": false,
+     "why": "Its output is still rising, only more slowly. That is a slowdown; in a recession, output itself falls."
+    },
+    {
+     "label": "2",
+     "text": "By a common rule of thumb, a recession means that real GDP has fallen for two quarters in a row.",
+     "truth": true,
+     "why": "Most commentators use this as a practical definition, though no definition is official."
+    },
+    {
+     "label": "3",
+     "text": "The body that dates the recessions of the United States of America goes by GDP alone.",
+     "truth": false,
+     "why": "The National Bureau of Economic Research (NBER) looks at a number of measures, among them employment, income, sales and industrial production."
+    },
+    {
+     "label": "4",
+     "text": "By the dating method of that body, a recession ends only when output is back at its earlier peak.",
+     "truth": false,
+     "why": "In the NBER's method a recession begins at a peak of activity and ends at the lowest point, the trough. Output is still below the old peak then."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "There is no official definition of recession; most commentators use two consecutive quarters of decline in real GDP. The NBER considers a number of measures (real GDP, income, employment, industrial production, sales); a recession begins when the economy reaches a peak of activity and ends when it reaches its trough. Most analysts consider a depression to be an extremely severe recession with a decline in GDP of more than 10 per cent.",
+    "basis": "IMF, Finance & Development, Back to Basics, Recession: When Bad Times Prevail (Stijn Claessens and M. Ayhan Kose): https://www.imf.org/external/pubs/ft/fandd/basics/recess.htm"
+   },
+   {
+    "claim": "GDP at constant (2011-12) prices was ₹1,45,34,641 crore in 2019-20 and ₹1,36,94,869 crore in 2020-21, a fall of 5.8 per cent (Table 1.7).",
+    "basis": "Economic Survey 2025-26, Statistical Appendix: https://www.indiabudget.gov.in/economicsurvey/doc/Statistical-Appendix-in-English.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n48-9",
+  "point": "48.8",
+  "asOf": "2026-12-22",
+  "stem": "The Economic Survey 2018-19 set out how India could become an economy of US$5 trillion. With reference to this goal, consider the following statements:\n\n1. It is measured at purchasing power parity (PPP).\n\n2. It was reached in 2024-25, the year that the Survey had named.\n\n3. A fall in the value of the rupee can delay it even while output is growing fast.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "3 only",
+   "c": "1 and 2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A GDP goal set in dollars depends on three things: **real growth, the rise in prices and the exchange rate**.\n\n- **Statement 1: not correct.** It is India's GDP at current prices, turned into dollars at the market exchange rate: the Survey assumed ₹75 to the dollar, which made the goal ₹375 lakh crore. At PPP, India's GDP was already above US$17 trillion in 2025-26, by the figures of the International Monetary Fund (IMF).\n- **Statement 2: not correct.** The IMF puts India's GDP at about US$3.8 trillion for 2024-25 (its year 2024) and US$3.9 trillion for 2025-26. In its projections, it is above US$5 trillion from 2029-30.\n- **Statement 3: correct.** The same GDP in rupees is worth fewer dollars when the rupee is weaker.\n\nThe Survey estimated that India had to grow by 8 per cent a year in real terms to get there by 2024-25.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Economic Survey 2018-19 set out how India could become an economy of US$5 trillion. With reference to this goal, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is measured at purchasing power parity (PPP).",
+     "truth": false,
+     "why": "It is India's GDP at current prices, turned into dollars at the market exchange rate: the Survey assumed ₹75 to the dollar, which made the goal ₹375 lakh crore. At PPP, India's GDP was already above US$17 trillion in 2025-26, by the figures of the International Monetary Fund (IMF)."
+    },
+    {
+     "label": "2",
+     "text": "It was reached in 2024-25, the year that the Survey had named.",
+     "truth": false,
+     "why": "The IMF puts India's GDP at about US$3.8 trillion for 2024-25 (its year 2024) and US$3.9 trillion for 2025-26. In its projections, it is above US$5 trillion from 2029-30."
+    },
+    {
+     "label": "3",
+     "text": "A fall in the value of the rupee can delay it even while output is growing fast.",
+     "truth": true,
+     "why": "The same GDP in rupees is worth fewer dollars when the rupee is weaker."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Survey gives the goal as an economy of US$5 trillion by 2024-25 and says that India needs a real GDP growth rate of 8 per cent; its footnote assumes ₹75 to the dollar in March 2025, which makes the goal ₹375 lakh crore of nominal GDP.",
+    "basis": "Economic Survey 2018-19, Volume 1, chapter 1, July 2019: https://www.indiabudget.gov.in/budget2019-20/economicsurvey/doc/vol1chapter/echap01_vol1.pdf"
+   },
+   {
+    "claim": "India's GDP at current prices in US$ billion: 3,759.8 (2024), 3,909.0 (2025), 4,060.2 (2026), 4,995.6 (2028), 5,542.0 (2029).",
+    "basis": "IMF DataMapper, GDP at current prices, India (opened 22 December 2026): https://www.imf.org/external/datamapper/api/v1/NGDPD/IND"
+   },
+   {
+    "claim": "India's GDP at purchasing power parity was 17,351 billion international dollars in 2025.",
+    "basis": "IMF DataMapper, GDP at current prices, purchasing power parity, India (opened 22 December 2026): https://www.imf.org/external/datamapper/api/v1/PPPGDP/IND"
+   }
+  ]
+ },
+ {
+  "id": "n48-10",
+  "point": "48.9",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nBy the GDP series with base year 2011-12, India's growth slowed year after year from 2017-18 to 2019-20, although the fall in the rate of fixed investment had nearly stopped by 2016-17.\n\n**Statement II:**  \nThe Economic Survey 2019-20 found that, in India, a change in the rate of fixed investment affects GDP growth with a lag of three to four years.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Investment and growth do not move in the same year. When projects are not started today, the **missing output shows up some years later**.\n\n- **Statement I: correct.** Growth came down from 8.3 per cent in 2016-17 to 6.8, 6.5 and 3.9 per cent in the next three years. Fixed investment had dropped from 34.3 per cent of GDP in 2011-12 to 28.2 per cent in 2016-17, and then stayed at about 28 to 30 per cent.\n- **Statement II: correct.** So the sharp fall in investment before 2016-17 pulled growth down in the years after it. This is how the Survey itself accounts for the slowdown since 2017-18, and why Statement II explains Statement I.\n\nThe Survey called this a slowing cycle of growth, with the financial sector acting as a drag on the real sector.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "By the GDP series with base year 2011-12, India's growth slowed year after year from 2017-18 to 2019-20, although the fall in the rate of fixed investment had nearly stopped by 2016-17.",
+     "truth": true,
+     "why": "Growth came down from 8.3 per cent in 2016-17 to 6.8, 6.5 and 3.9 per cent in the next three years. Fixed investment had dropped from 34.3 per cent of GDP in 2011-12 to 28.2 per cent in 2016-17, and then stayed at about 28 to 30 per cent."
+    },
+    {
+     "label": "2",
+     "text": "The Economic Survey 2019-20 found that, in India, a change in the rate of fixed investment affects GDP growth with a lag of three to four years.",
+     "truth": true,
+     "why": "So the sharp fall in investment before 2016-17 pulled growth down in the years after it. This is how the Survey itself accounts for the slowdown since 2017-18, and why Statement II explains Statement I."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Paras 1.41 to 1.45: the lag between the rate of fixed investment and its impact on GDP growth is three to four years; the rate declined sharply from 2011-12 and plateaued from 2016-17 onwards; the deceleration in growth since 2017-18 is consistent with this. The Survey speaks of a slowing cycle of growth with the financial sector acting as a drag on the real sector.",
+    "basis": "Economic Survey 2019-20, Volume 2, chapter 1, January 2020: https://www.indiabudget.gov.in/budget2020-21/economicsurvey/doc/vol2chapter/echap01_vol2.pdf"
+   },
+   {
+    "claim": "GDP at constant (2011-12) prices, Table 1.7: growth of 8.3 (2016-17), 6.8 (2017-18), 6.5 (2018-19) and 3.9 per cent (2019-20). Gross fixed capital formation as a share of GDP: 34.3 (2011-12), 28.2 (2016-17), 28.2 (2017-18), 29.5 (2018-19), 28.5 per cent (2019-20).",
+    "basis": "Economic Survey 2025-26, Statistical Appendix: https://www.indiabudget.gov.in/economicsurvey/doc/Statistical-Appendix-in-English.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n48-11",
+  "point": "48.10",
+  "asOf": "2026-12-22",
+  "stem": "The Economic Survey 2018-19 proposed a \"virtuous cycle\" of savings, investment and exports for fast growth. Why, according to the Survey, do exports have to be a part of this cycle?",
+  "options": {
+   "a": "Higher savings leave less room for home consumption to drive final demand.",
+   "b": "Export earnings are needed to repay the foreign loans that pay for most of the investment.",
+   "c": "A steady fall in the rupee would make exports grow faster than investment.",
+   "d": "Exports, unlike investment, create jobs without any new technology."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "What is saved is not spent. A country that saves and invests more also builds more capacity, but its own people buy a smaller share of the output. **Buyers abroad then have to supply the final demand**, so the Survey called for an aggressive export strategy.\n\nThe Survey wanted the high investment to be backed by savings at home, not by foreign loans. It put its weight on exports that grow through higher productivity, not through a cheaper rupee. And it saw jobs as coming from the whole cycle, with private investment as its \"key driver\".\n\nThe Survey also held that an economy is either in a virtuous or in a vicious cycle, and so never in equilibrium.",
+  "facts": [
+   {
+    "claim": "As higher savings preclude domestic consumption as the driver of final demand, exports must form an integral part of the growth model. Investment, especially private investment, is the \"key driver\". The economy is seen as being either in a virtuous or a vicious cycle, and thus never in equilibrium. High investment has to be backed by domestic savings. The export growth stressed is the one that stems from productivity rather than currency depreciation.",
+    "basis": "Economic Survey 2018-19, Volume 1, chapter 1, July 2019: https://www.indiabudget.gov.in/budget2019-20/economicsurvey/doc/vol1chapter/echap01_vol1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n48-12",
+  "point": "48.11",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIf all the people of an economy try to save a larger share of their income, the total savings of the economy may still not rise.\n\n**Statement II:**  \nThe paradox of thrift rests on the assumption that firms at once turn the extra savings into new investment.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "This is the **paradox of thrift**. What is wise for one family can hurt all when everybody does it, because one person's spending is another person's income.\n\n- **Statement I: correct.** Less spending means less demand, so output and incomes fall. A larger share of a smaller income can come to the same total. In the NCERT example, the part saved out of each extra rupee goes up from 20 to 50 paise, income falls from 250 to 100, and total savings stay at 10.\n- **Statement II: not correct.** It rests on the opposite: investment stays where it was. If firms did invest the extra savings at once, demand would not fall and there would be no paradox.\n\nThe result belongs to an economy whose output is held back by weak demand, where prices and the rate of interest are taken as given.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If all the people of an economy try to save a larger share of their income, the total savings of the economy may still not rise.",
+     "truth": true,
+     "why": "Less spending means less demand, so output and incomes fall. A larger share of a smaller income can come to the same total. In the NCERT example, the part saved out of each extra rupee goes up from 20 to 50 paise, income falls from 250 to 100, and total savings stay at 10."
+    },
+    {
+     "label": "2",
+     "text": "The paradox of thrift rests on the assumption that firms at once turn the extra savings into new investment.",
+     "truth": false,
+     "why": "It rests on the opposite: investment stays where it was. If firms did invest the extra savings at once, demand would not fall and there would be no paradox."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "If all the people of the economy increase the proportion of income they save, the total value of savings in the economy will not increase; it will either decline or remain unchanged. This is known as the paradox of thrift. In the example, autonomous expenditure (which includes investment) stays the same, the marginal propensity to save goes up from 0.2 to 0.5 and income falls from 250 to 100.",
+    "basis": "NCERT, Introductory Macroeconomics (Class XII), chapter 4, Determination of Income and Employment: https://ncert.nic.in/textbook/pdf/leec104.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n48-13",
+  "point": "48.12",
+  "asOf": "2026-12-22",
+  "stem": "On 12 May 2020, the Prime Minister named five pillars on which a self-reliant India (Atmanirbhar Bharat) would stand. Consider the following:\n\n1. Vibrant demography\n\n2. A system based on technology-driven arrangements\n\n3. Liquidity\n\n4. Demand\n\nWhich of the above were among the five pillars?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2, 3 and 4 only",
+   "c": "1, 2 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The five pillars were **Economy, Infrastructure, System, Vibrant Demography and Demand**. The list of what the relief package dealt with is a different one.\n\n- **Item 1: a pillar.** India's people were called the source of energy for a self-reliant India.\n- **Item 2: a pillar.** This was the pillar named \"System\", based on the technology of the 21st century.\n- **Item 3: not a pillar.** It came up in the same speech, but as one of the four things on which the economic package would focus: land, labour, liquidity and laws.\n- **Item 4: a pillar.** The aim was to use the strength of India's demand and supply chain to full capacity.\n\nEconomy was to bring a quantum jump and not incremental change, and Infrastructure was to become the identity of India. Together with earlier steps of the Government and the RBI, the package announced that day was put at about ₹20 lakh crore, or almost 10 per cent of GDP.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "On 12 May 2020, the Prime Minister named five pillars on which a self-reliant India (Atmanirbhar Bharat) would stand. Consider the following:",
+   "ask": "Which of the above were among the five pillars?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Vibrant demography",
+     "truth": true,
+     "why": "India's people were called the source of energy for a self-reliant India."
+    },
+    {
+     "label": "2",
+     "text": "A system based on technology-driven arrangements",
+     "truth": true,
+     "why": "This was the pillar named \"System\", based on the technology of the 21st century."
+    },
+    {
+     "label": "3",
+     "text": "Liquidity",
+     "truth": false,
+     "why": "It came up in the same speech, but as one of the four things on which the economic package would focus: land, labour, liquidity and laws."
+    },
+    {
+     "label": "4",
+     "text": "Demand",
+     "truth": true,
+     "why": "The aim was to use the strength of India's demand and supply chain to full capacity."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The five pillars are Economy, Infrastructure, System, Vibrant Demography and Demand; the package will also focus on land, labour, liquidity and laws; it comes to around ₹20 lakh crore, which is equivalent to almost 10 per cent of India's GDP.",
+    "basis": "PIB, Prime Minister's Office, PM gives a call for self-reliant India; lays down five pillars of Atmanirbhar Bharat, 12 May 2020: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1623391"
+   }
+  ]
+ },
+ {
+  "id": "n48-14",
+  "point": "48.13",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Economic Survey 2025-26, consider the following statements:\n\n1. It presents import substitution as the final stage of its strategy of Swadeshi.\n\n2. It raised its estimate of India's potential growth above the 6.5 per cent of three years earlier.\n\n3. By strategic indispensability it means making the economy so important to the world that other countries have an interest in its running well.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Survey does not ask India to shut itself off. It calls Swadeshi \"a disciplined strategy rather than a blanket doctrine\": replace **some** imports, protect the makers only for a **limited** time, and end up as a supplier that the world cannot do without.\n\n- **Statement 1: not correct.** Import substitution is the first step. The next stage is strategic resilience, the strength to withstand shocks from outside, and the final stage is strategic indispensability.\n- **Statement 2: correct.** It put the potential growth rate at 7 per cent, and named domestic reforms and public investment among the reasons.\n- **Statement 3: correct.** India would matter so much to the global system that others become \"interested and invested in its continued functioning\".\n\n**What changed after the book:** this is the Survey tabled in January 2026. It adds that, where imports of a good do not make India vulnerable, making it at home may not be worth the cost.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Economic Survey 2025-26, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It presents import substitution as the final stage of its strategy of Swadeshi.",
+     "truth": false,
+     "why": "Import substitution is the first step. The next stage is strategic resilience, the strength to withstand shocks from outside, and the final stage is strategic indispensability."
+    },
+    {
+     "label": "2",
+     "text": "It raised its estimate of India's potential growth above the 6.5 per cent of three years earlier.",
+     "truth": true,
+     "why": "It put the potential growth rate at 7 per cent, and named domestic reforms and public investment among the reasons."
+    },
+    {
+     "label": "3",
+     "text": "By strategic indispensability it means making the economy so important to the world that other countries have an interest in its running well.",
+     "truth": true,
+     "why": "India would matter so much to the global system that others become \"interested and invested in its continued functioning\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Chapter 16: Swadeshi is a disciplined strategy rather than a blanket doctrine (para 16.28); protection should be temporary and time-bound (para 16.29); for goods whose import does not create systemic risk, indigenisation may be unwarranted (paras 16.38 and 16.39); intelligent import substitution is the first step, then strategic resilience and the final stage of strategic indispensability (Table XVI.1). Preface: the potential growth rate is revised to 7.0 per cent, up from 6.5 per cent three years ago.",
+    "basis": "Economic Survey 2025-26, January 2026: https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf"
+   },
+   {
+    "claim": "The Economic Survey 2025-26 was tabled in Parliament on 29 January 2026.",
+    "basis": "PIB, Ministry of Finance, Economic Survey 2025-26, 29 January 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219912"
+   }
+  ]
+ },
+ {
+  "id": "n48-15",
+  "point": "48.14",
+  "asOf": "2026-12-22",
+  "stem": "In January 2024 the Union Ministry of Finance brought out \"The Indian Economy: A Review\". Its first chapter has a section on the challenges before the Indian economy. Consider the following:\n\n1. A breaking up of the world economy into blocs and a slowdown of hyper-globalisation\n\n2. The trade-off between energy security and growth on one side and energy transition on the other\n\n3. The effect of artificial intelligence on jobs, above all in services\n\n4. The burden of India's external debt\n\nHow many of the above are named as challenges in that section?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Review named **four challenges: three that come from the world and one at home**, which is about skills, schooling and health.\n\n- **Item 1: named.** The Review says that this can push countries to trade with friends or to produce at home, which slows trade and growth in the world.\n- **Item 2: named.** The Review sees several sides to it: political, technological, fiscal, economic and social.\n- **Item 3: named.** It quotes an IMF paper by which 40 per cent of the jobs in the world are exposed to artificial intelligence.\n- **Item 4: not named.** External debt is not in this section. The fourth challenge that it names lies at home: skilled workers for industry, learning outcomes in schools that suit the age of the child, and a healthy population.\n\nThe Review was not an Economic Survey. Its preface says so, and adds that the Survey would come before the full Budget, after the general election.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In January 2024 the Union Ministry of Finance brought out \"The Indian Economy: A Review\". Its first chapter has a section on the challenges before the Indian economy. Consider the following:",
+   "ask": "How many of the above are named as challenges in that section?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A breaking up of the world economy into blocs and a slowdown of hyper-globalisation",
+     "truth": true,
+     "why": "The Review says that this can push countries to trade with friends or to produce at home, which slows trade and growth in the world."
+    },
+    {
+     "label": "2",
+     "text": "The trade-off between energy security and growth on one side and energy transition on the other",
+     "truth": true,
+     "why": "The Review sees several sides to it: political, technological, fiscal, economic and social."
+    },
+    {
+     "label": "3",
+     "text": "The effect of artificial intelligence on jobs, above all in services",
+     "truth": true,
+     "why": "It quotes an IMF paper by which 40 per cent of the jobs in the world are exposed to artificial intelligence."
+    },
+    {
+     "label": "4",
+     "text": "The burden of India's external debt",
+     "truth": false,
+     "why": "External debt is not in this section. The fourth challenge that it names lies at home: skilled workers for industry, learning outcomes in schools that suit the age of the child, and a healthy population."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Paras 1.26 to 1.30: the four challenges are geoeconomic fragmentation and the slowdown of hyper-globalisation; the trade-off between energy security and economic growth versus energy transition; artificial intelligence and employment, particularly in services; and a talented and skilled workforce, age-appropriate learning outcomes and a healthy population. The preface says that this is not the Economic Survey of India, which will come after the general elections.",
+    "basis": "Ministry of Finance, Economic Division, The Indian Economy: A Review, January 2024 (copy of the official document): https://currentaffairs.adda247.com/wp-content/uploads/multisite/sites/5/2024/01/30221817/The-Indian-Economy-A-Review_Jan-2024.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n48-16",
+  "point": "48.15",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the measures of India's national income, consider the following statements:\n\n1. The money that Indians settled abroad send to their families is added to GDP to get the gross national income (GNI).\n\n2. India's GNI is at present lower than its GDP.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "GNI = GDP + **income from work, property and investment** that comes in from abroad − the same kind of income that goes out. Gifts are no part of it.\n\n- **Statement 1: not correct.** Such money is a gift, or current transfer, and not a payment for work or capital. It is added only later, to get the gross national disposable income.\n- **Statement 2: correct.** Foreign investors and lenders earn more interest and profit in India than Indians earn abroad. For 2025-26, GDP at current prices was ₹346.4 lakh crore and GNI ₹342.0 lakh crore (provisional estimates).\n\nGNI less depreciation gives the net national income. Divided by the population, it is the \"per capita income\" of the news: ₹2,08,090 at current prices for 2025-26 (provisional).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the measures of India's national income, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The money that Indians settled abroad send to their families is added to GDP to get the gross national income (GNI).",
+     "truth": false,
+     "why": "Such money is a gift, or current transfer, and not a payment for work or capital. It is added only later, to get the gross national disposable income."
+    },
+    {
+     "label": "2",
+     "text": "India's GNI is at present lower than its GDP.",
+     "truth": true,
+     "why": "Foreign investors and lenders earn more interest and profit in India than Indians earn abroad. For 2025-26, GDP at current prices was ₹346.4 lakh crore and GNI ₹342.0 lakh crore (provisional estimates)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Gross national product = GDP + net factor income from abroad; net national product = GNP less depreciation; national disposable income includes other current transfers from the rest of the world, such as gifts and aid.",
+    "basis": "NCERT, Introductory Macroeconomics (Class XII), chapter 2, National Income Accounting: https://ncert.nic.in/textbook/pdf/leec102.pdf"
+   },
+   {
+    "claim": "Provisional estimates for 2025-26 at current prices (base 2022-23): GNI ₹3,42,04,634 crore, GDP ₹346.36 lakh crore, per capita net national income ₹2,08,090.",
+    "basis": "MoSPI, Press Note on Provisional Estimates of Annual GDP for 2025-26 and Quarterly Estimates for the Fourth Quarter, 5 June 2026: https://mospi.gov.in/uploads/latestReleases/latest_release_1780655857536_5ac01869-ca4a-422d-b7a7-57b81da60932_Press_Note_on_GDP_Estimates_for_Q4_2025-26_and_PE_FY_2025-26_F.pdf"
+   },
+   {
+    "claim": "The primary income account shows a net outgo, mainly payments of investment income; personal transfer receipts, mainly remittances by Indians employed overseas, stand under the secondary income account.",
+    "basis": "RBI press release, Developments in India's Balance of Payments during the Fourth Quarter (January-March) of 2025-26: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62890"
+   }
+  ]
+ },
+ {
+  "id": "n48-17",
+  "point": "48.16",
+  "asOf": "2026-12-22",
+  "stem": "With reference to depreciation (consumption of fixed capital) in the national accounts, consider the following statements:\n\n1. It is worked out at the current prices of the capital goods and not at the prices first paid for them.\n\n2. If the gross investment of an economy is only equal to its depreciation, its stock of capital does not grow.\n\n3. It includes the value of the bridges and houses that a major earthquake destroys.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Depreciation is the part of the capital stock that is **used up in the normal course of production**. It is the step from every \"gross\" figure, such as GDP, to the \"net\" one.\n\n- **Statement 1: correct.** The accounts want the cost of capital in the prices of the year in which the output is made. Many firms keep their books at the old price, so the two figures can differ widely when prices rise.\n- **Statement 2: correct.** Net investment is gross investment less depreciation. Here it is zero: the new machines only replace the worn-out ones.\n- **Statement 3: not correct.** Depreciation covers wear and tear, assets going out of date at the normal pace, and the normal, expected amount of accidental damage. Sudden, unexpected losses, as from wars and major natural disasters, are left out of it.\n\n**What changed after the book:** the new world standard, the System of National Accounts (SNA) 2025, also counts the using up of natural resources as a cost of production. India still follows the SNA 2008; the Ministry of Statistics plans to shift in its next change of base year.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to depreciation (consumption of fixed capital) in the national accounts, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is worked out at the current prices of the capital goods and not at the prices first paid for them.",
+     "truth": true,
+     "why": "The accounts want the cost of capital in the prices of the year in which the output is made. Many firms keep their books at the old price, so the two figures can differ widely when prices rise."
+    },
+    {
+     "label": "2",
+     "text": "If the gross investment of an economy is only equal to its depreciation, its stock of capital does not grow.",
+     "truth": true,
+     "why": "Net investment is gross investment less depreciation. Here it is zero: the new machines only replace the worn-out ones."
+    },
+    {
+     "label": "3",
+     "text": "It includes the value of the bridges and houses that a major earthquake destroys.",
+     "truth": false,
+     "why": "Depreciation covers wear and tear, assets going out of date at the normal pace, and the normal, expected amount of accidental damage. Sudden, unexpected losses, as from wars and major natural disasters, are left out of it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Paras 7.264 to 7.273: depreciation is the decline in the value of fixed assets as a result of physical deterioration, normal obsolescence or normal accidental damage; losses due to war or major natural disasters are excluded; it is valued at the prices of the period of production and not at historic costs.",
+    "basis": "2025 SNA, chapter 7 (United Nations Statistics Division, draft V5): https://unstats.un.org/unsd/nationalaccount/SNAUpdate/2025/2025SNA_CH07_V5.pdf"
+   },
+   {
+    "claim": "Net investment = gross investment less depreciation; depreciation does not take into account sudden destruction by accidents or natural calamities.",
+    "basis": "NCERT, Introductory Macroeconomics (Class XII), chapter 2, National Income Accounting: https://ncert.nic.in/textbook/pdf/leec102.pdf"
+   },
+   {
+    "claim": "The 2025 SNA records depletion as a cost of production.",
+    "basis": "United Nations Statistics Division, Preparing for the implementation of the System of National Accounts, 2025 (2025 SNA), 4 March 2026: https://unstats.un.org/UNSDWebsite/statcom/session_57/side-events/UN57SC-Preparing-2025-SNA-implementation-4Mar2026.pdf"
+   },
+   {
+    "claim": "India prepares its GDP estimates according to the SNA 2008 and plans to shift to the SNA 2025 in its next base year revision.",
+    "basis": "MoSPI, Understanding the New Series of GDP, Frequently Asked Questions, 26 February 2026: https://www.mospi.gov.in/uploads/announcements/announcements_1772117257791_84ae898f-7be2-4b7d-a135-565e1a809513_FAQ_GDP_26022026_1902.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n48-18",
+  "point": "48.17",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the World Bank's grouping of countries by income, consider the following statements:\n\n1. It is based on the gross national income (GNI) per person in US dollars, worked out by the Atlas method.\n\n2. The dividing lines between the groups are changed every year for inflation.\n\n3. In the grouping that took effect in July 2026, India is a lower-middle-income country.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The World Bank puts countries in four groups, low, lower-middle, upper-middle and high income, by **income per person**. The size of the economy plays no part, so a very large economy can still be in a low group.\n\n- **Statement 1: correct.** The Atlas method turns the income into dollars at an average of three years' exchange rates, corrected for inflation, so that a sudden move in a currency has less effect on the result.\n- **Statement 2: correct.** The World Bank updates them each year on 1 July.\n- **Statement 3: correct.** This group covers a GNI per person of US$1,176 to US$4,635 in 2025.\n\nAbove this group, upper-middle income runs up to US$14,375, and high income starts beyond that.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the World Bank's grouping of countries by income, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is based on the gross national income (GNI) per person in US dollars, worked out by the Atlas method.",
+     "truth": true,
+     "why": "The Atlas method turns the income into dollars at an average of three years' exchange rates, corrected for inflation, so that a sudden move in a currency has less effect on the result."
+    },
+    {
+     "label": "2",
+     "text": "The dividing lines between the groups are changed every year for inflation.",
+     "truth": true,
+     "why": "The World Bank updates them each year on 1 July."
+    },
+    {
+     "label": "3",
+     "text": "In the grouping that took effect in July 2026, India is a lower-middle-income country.",
+     "truth": true,
+     "why": "This group covers a GNI per person of US$1,176 to US$4,635 in 2025."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "For the 2027 fiscal year, low-income economies are those with a GNI per capita, by the World Bank Atlas method, of $1,175 or less in 2025; lower-middle $1,176 to $4,635; upper-middle $4,636 to $14,375; high more than $14,375. India is in the lower-middle-income list.",
+    "basis": "World Bank Country and Lending Groups, World Bank Data Help Desk (opened 22 December 2026): https://datahelpdesk.worldbank.org/knowledgebase/articles/906519"
+   },
+   {
+    "claim": "The Atlas conversion factor is the average of the exchange rate for a year and the two preceding years, adjusted for the difference in inflation; its aim is to reduce the impact of exchange rate fluctuations.",
+    "basis": "What is the World Bank Atlas method?, World Bank Data Help Desk: https://datahelpdesk.worldbank.org/knowledgebase/articles/378832-what-is-the-world-bank-atlas-method"
+   },
+   {
+    "claim": "The thresholds are updated annually on 1 July with an adjustment for inflation.",
+    "basis": "How are the income group thresholds determined?, World Bank Data Help Desk: https://datahelpdesk.worldbank.org/knowledgebase/articles/378833-how-are-the-income-group-thresholds-determined"
+   }
+  ]
+ },
+ {
+  "id": "n48-19",
+  "point": "48.18",
+  "asOf": "2026-12-22",
+  "stem": "In which one of the following cases does the measured GDP of a country go up although its people get no more goods and services than before?",
+  "options": {
+   "a": "The price of the company shares that a household already owns doubles.",
+   "b": "Untreated waste from a factory makes a nearby river unfit for fishing and bathing.",
+   "c": "A worker gets a gift of money from a relative who lives in another town.",
+   "d": "A family hires a cook to make the meals that it used to cook for itself."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "GDP counts work that is **paid for**. The unpaid cooking of a family member was left out of GDP. The cook's wages are counted, though the family eats the same meals as before. India's GDP includes the work of hired cooks, drivers and cleaners; it is estimated from the number of such workers and their wages.\n\nA rise in the price of shares is a gain in value, not production. A gift only moves money from one person to another. The harm to the river is a cost that nobody pays for (a negative externality), and GDP takes no notice of it.\n\nThis is one reason why GDP is not a full measure of well-being. It also does not show how evenly income is shared.",
+  "facts": [
+   {
+    "claim": "Limits of GDP as an index of welfare: its distribution, non-monetary exchanges (domestic services performed at home are not paid for and are not counted) and externalities, which GDP does not take into account.",
+    "basis": "NCERT, Introductory Macroeconomics (Class XII), chapter 2, National Income Accounting: https://ncert.nic.in/textbook/pdf/leec102.pdf"
+   },
+   {
+    "claim": "Question 12: the contribution of domestic workers hired by households (cooks, drivers, persons cleaning households) is included in GDP; the estimation is based on the number of such workers and their wages.",
+    "basis": "MoSPI, Understanding the New Series of GDP, Frequently Asked Questions, 26 February 2026: https://www.mospi.gov.in/uploads/announcements/announcements_1772117257791_84ae898f-7be2-4b7d-a135-565e1a809513_FAQ_GDP_26022026_1902.pdf"
+   },
+   {
+    "claim": "Holding gains and losses are excluded from the measurement of output.",
+    "basis": "2025 SNA, chapter 7 (United Nations Statistics Division, draft V5): https://unstats.un.org/unsd/nationalaccount/SNAUpdate/2025/2025SNA_CH07_V5.pdf"
+   }
+  ]
  }
 ]

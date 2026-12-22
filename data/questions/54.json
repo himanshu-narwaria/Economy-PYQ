@@ -1,0 +1,840 @@
+[
+ {
+  "id": "n54-1",
+  "point": "54.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to roads in India, consider the following statements:\n\n1. National highways make up the largest share of the total length of roads.\n\n2. The Central Government can declare a highway to be a national highway by a notification.\n\n3. The Central Government can let a State Government carry out the maintenance of a national highway that lies in the State.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A road becomes a national highway by a **legal declaration**, not by its width or its length.\n\n- **Statement 1: not correct.** **Rural roads** are by far the largest group, about 71 per cent of the length in the official table for March 2020. National highways were about **2 per cent**, but they carry about 40 per cent of the traffic.\n- **Statement 2: correct.** Under the **National Highways Act, 1956**, the Centre can add any highway to the list of national highways, or take one out, by a notification in the Gazette.\n- **Statement 3: correct.** Developing and maintaining national highways is the Centre's responsibility, but the Act lets it direct that the State may also exercise these functions, with or without conditions.\n\nAll national highways **vest in the Union**, along with the land, bridges and tunnels that belong to them.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to roads in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "National highways make up the largest share of the total length of roads.",
+     "truth": false,
+     "why": "**Rural roads** are by far the largest group, about 71 per cent of the length in the official table for March 2020. National highways were about **2 per cent**, but they carry about 40 per cent of the traffic."
+    },
+    {
+     "label": "2",
+     "text": "The Central Government can declare a highway to be a national highway by a notification.",
+     "truth": true,
+     "why": "Under the **National Highways Act, 1956**, the Centre can add any highway to the list of national highways, or take one out, by a notification in the Gazette."
+    },
+    {
+     "label": "3",
+     "text": "The Central Government can let a State Government carry out the maintenance of a national highway that lies in the State.",
+     "truth": true,
+     "why": "Developing and maintaining national highways is the Centre's responsibility, but the Act lets it direct that the State may also exercise these functions, with or without conditions."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Road network as of 31 March 2020: national highways 2.1 per cent, State highways 2.8 per cent, district roads 9.7 per cent, rural roads 70.7 per cent of the length. National highways are 2 per cent of the network but cater to 40 per cent of traffic.",
+    "basis": "PRS Legislative Research, \"Demand for Grants 2026-27 Analysis: Road Transport and Highways\": https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-road-transport-and-highways"
+   },
+   {
+    "claim": "Section 2(2) and (3): the Central Government may, by notification in the Official Gazette, declare any other highway to be a national highway, or omit any highway from the Schedule.",
+    "basis": "The National Highways Act, 1956, sections 2, 4 and 5 (Legitquest copy): https://www.legitquest.com/act/national-highways-act-1956/27F4"
+   },
+   {
+    "claim": "Section 5: it is the responsibility of the Central Government to develop and maintain all national highways, but it may direct by notification that any such function shall, subject to such conditions, if any, also be exercisable by the Government of the State within which the national highway is situated. Section 4: all national highways vest in the Union, including appurtenant land, bridges and tunnels.",
+    "basis": "The National Highways Act, 1956, sections 2, 4 and 5 (Legitquest copy): https://www.legitquest.com/act/national-highways-act-1956/27F4"
+   }
+  ]
+ },
+ {
+  "id": "n54-2",
+  "point": "54.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the National Highways Authority of India (NHAI), consider the following statements:\n\n1. By law, every national highway in the country is in its charge from the day it is declared.\n\n2. The law allows it to borrow money by issuing bonds, with the consent of the Central Government.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "NHAI is a **statutory body** that works for the Centre. It gets its highways, its grants and its permission to borrow from the Central Government.\n\n- **Statement 1: not correct.** The **NHAI Act, 1988** covers only those national highways, or stretches of them, that the Central Government **vests in or entrusts to** the Authority by notification. Other bodies also work on national highways, such as the National Highways and Infrastructure Development Corporation Limited (NHIDCL).\n- **Statement 2: correct.** The Act lets the Authority borrow through **bonds, debentures** or other instruments, with the **Centre's consent** or under an authority given by it. The Centre may also guarantee the repayment.\n\nThe power to borrow is not the same as borrowing today. As its debt had grown, the Centre **stopped NHAI's market borrowing from 2022-23** and gave it more support from the Budget instead.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Highways Authority of India (NHAI), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "By law, every national highway in the country is in its charge from the day it is declared.",
+     "truth": false,
+     "why": "The **NHAI Act, 1988** covers only those national highways, or stretches of them, that the Central Government **vests in or entrusts to** the Authority by notification. Other bodies also work on national highways, such as the National Highways and Infrastructure Development Corporation Limited (NHIDCL)."
+    },
+    {
+     "label": "2",
+     "text": "The law allows it to borrow money by issuing bonds, with the consent of the Central Government.",
+     "truth": true,
+     "why": "The Act lets the Authority borrow through **bonds, debentures** or other instruments, with the **Centre's consent** or under an authority given by it. The Centre may also guarantee the repayment."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 11: \"The Central Government may, from time to time, by notification in the Official Gazette, vest in, or entrust to, the Authority, such national highway or any stretch thereof as may be specified in such notification.\"",
+    "basis": "The National Highways Authority of India Act, 1988 (copy of NHAI): https://nhai.gov.in/nhai/sites/default/files/about_nhai/NHAI_Act_1988.pdf"
+   },
+   {
+    "claim": "Section 21: the Authority may, with the consent of the Central Government or in accordance with the terms of any general or special authority given to it, borrow money by the issue of bonds, debentures or such other instruments; the Central Government may guarantee repayment. Section 17: grants and loans by the Central Government.",
+    "basis": "The National Highways Authority of India Act, 1988 (copy of NHAI): https://nhai.gov.in/nhai/sites/default/files/about_nhai/NHAI_Act_1988.pdf"
+   },
+   {
+    "claim": "The Ministry is involved in the construction and maintenance of national highways through NHAI and NHIDCL. Due to rising debt obligations, the central government halted NHAI's market borrowing since 2022-23, and increased budgetary support.",
+    "basis": "PRS Legislative Research, \"Demand for Grants 2026-27 Analysis: Road Transport and Highways\": https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-road-transport-and-highways"
+   }
+  ]
+ },
+ {
+  "id": "n54-3",
+  "point": "54.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Bharatmala Pariyojana, consider the following statements:\n\n1. Work left over from the National Highways Development Project (NHDP) was made a part of it.\n\n2. Along with economic corridors, it covers border roads, coastal roads and roads to ports.\n\n3. State agencies, and not only Central agencies, carry out its projects.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Bharatmala, approved in **October 2017**, is an umbrella programme that plans **corridors** for freight and passengers across the country. The older NHDP has been merged into it.\n\n- **Statement 1: correct.** Its Phase-I of 34,800 km included about **10,000 km of the remaining NHDP** length.\n- **Statement 2: correct.** Its parts are economic corridors, inter-corridors and feeder routes, efficiency works on national corridors, **border roads, coastal roads, port connectivity roads** and expressways.\n- **Statement 3: correct.** The implementing agencies are NHAI, NHIDCL (another Central company for highways) and the **Public Works Departments of the States**.\n\nIt has run far past its first deadline of 2022. By March 2026, about 26,425 km had been awarded and about 22,590 km built.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Bharatmala Pariyojana, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Work left over from the National Highways Development Project (NHDP) was made a part of it.",
+     "truth": true,
+     "why": "Its Phase-I of 34,800 km included about **10,000 km of the remaining NHDP** length."
+    },
+    {
+     "label": "2",
+     "text": "Along with economic corridors, it covers border roads, coastal roads and roads to ports.",
+     "truth": true,
+     "why": "Its parts are economic corridors, inter-corridors and feeder routes, efficiency works on national corridors, **border roads, coastal roads, port connectivity roads** and expressways."
+    },
+    {
+     "label": "3",
+     "text": "State agencies, and not only Central agencies, carry out its projects.",
+     "truth": true,
+     "why": "The implementing agencies are NHAI, NHIDCL (another Central company for highways) and the **Public Works Departments of the States**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "National highways length of 34,800 km, including the residual National Highways Development Program (NHDP) length of 10,000 km, was approved under Bharatmala Pariyojana Phase-I.",
+    "basis": "Comptroller and Auditor General of India, press release on Audit Report No. 19 of 2023, \"Implementation of Phase-I of Bharatmala Pariyojana\": https://cag.gov.in/uploads/PressRelease/PR-PR-PRESS-RELEASE-ON-AUDIT-REPORT-NO-19-ENGLISH-064d5b601ef3ed6-18810489-064e83c8ccceda2-92720020.pdf"
+   },
+   {
+    "claim": "Approved in October 2017, 34,800 km; it focuses on Economic Corridors, Inter-Corridors and Feeder Routes, National Corridor Efficiency Improvement projects, Border Roads, Coastal Roads, Port Connectivity Roads and Expressways. As of March 2026, projects covering 26,425 km had been awarded and 22,590 km had been constructed.",
+    "basis": "PIB (Ministry of Road Transport and Highways), \"Highways Transformation: Powering India's Journey Towards Viksit Bharat\", 14 June 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2272639"
+   },
+   {
+    "claim": "Implementing agencies include NHAI, NHIDCL and State Public Works Departments.",
+    "basis": "PRS Legislative Research, CAG report summary, \"Implementation of Phase-1 of Bharatmala Pariyojana\": https://prsindia.org/policy/report-summaries/implementation-of-phase-1-of-bharatmala-pariyojana"
+   },
+   {
+    "claim": "Bharatmala is an umbrella programme; its deadline moved from 2022 to 2027-28.",
+    "basis": "PRS Legislative Research, \"Demand for Grants 2026-27 Analysis: Road Transport and Highways\": https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-road-transport-and-highways"
+   },
+   {
+    "claim": "\"Bharatmala Pariyojana (including the subsumed NHDP)\".",
+    "basis": "PIB (Ministry of Road Transport and Highways), \"Year End Review 2025 - Ministry of Road Transport & Highways\", 30 December 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2209837"
+   }
+  ]
+ },
+ {
+  "id": "n54-4",
+  "point": "54.4",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Way of doing highway projects | Main feature |\n| --- | --- | --- |\n| 1. | Engineering, Procurement and Construction (EPC) | The government pays for the work and a contractor does it |\n| 2. | Build-Operate-Transfer (Toll) | A private firm finances the road and gets its money back from the toll |\n| 3. | Hybrid Annuity Model (HAM) | A private firm collects the toll and bears the risk of low traffic |\n| 4. | Toll-Operate-Transfer (TOT) | A private firm builds a new road and then runs it |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 4 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 4 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "For each model ask two things: **who pays** for the road, and **who loses** if fewer vehicles come.\n\n- **Pair 1: correct.** Projects paid for by the government use **EPC** contracts, so the government carries the financing and the traffic risk.\n- **Pair 2: correct.** The private firm builds, runs and maintains the road and **collects the toll** for a fixed period. If traffic is low, the loss falls mainly on the firm.\n- **Pair 3: not correct.** In **HAM** the government pays 40 per cent of the project cost during construction and the rest as half-yearly **annuities**. The government collects the toll and bears the traffic risk.\n- **Pair 4: not correct.** **TOT** is for highways that are **already built with public money and running**. The firm pays a lump sum to the government and then collects the toll for a fixed period.\n\n**What changed after the book:** the model agreement for BOT was revised in August 2026. If traffic in the early years is more than 10 per cent below the target, the government now gives **revenue support**. Older agreements only gave a longer toll period.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Engineering, Procurement and Construction (EPC) – The government pays for the work and a contractor does it",
+     "truth": true,
+     "why": "Projects paid for by the government use **EPC** contracts, so the government carries the financing and the traffic risk."
+    },
+    {
+     "label": "2",
+     "text": "Build-Operate-Transfer (Toll) – A private firm finances the road and gets its money back from the toll",
+     "truth": true,
+     "why": "The private firm builds, runs and maintains the road and **collects the toll** for a fixed period. If traffic is low, the loss falls mainly on the firm."
+    },
+    {
+     "label": "3",
+     "text": "Hybrid Annuity Model (HAM) – A private firm collects the toll and bears the risk of low traffic",
+     "truth": false,
+     "why": "In **HAM** the government pays 40 per cent of the project cost during construction and the rest as half-yearly **annuities**. The government collects the toll and bears the traffic risk."
+    },
+    {
+     "label": "4",
+     "text": "Toll-Operate-Transfer (TOT) – A private firm builds a new road and then runs it",
+     "truth": false,
+     "why": "**TOT** is for highways that are **already built with public money and running**. The firm pays a lump sum to the government and then collects the toll for a fixed period."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   },
+   "columns": [
+    "Way of doing highway projects",
+    "Main feature"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Government funded road projects are undertaken through EPC contracts; in EPC the government bears financing and traffic risk. BOT (Toll): developer designs, develops, operates and maintains the project and has the right to collect toll during the specified period; financing and traffic risk are private.",
+    "basis": "PRS Legislative Research, \"Demand for Grants 2026-27 Analysis: Road Transport and Highways\": https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-road-transport-and-highways"
+   },
+   {
+    "claim": "HAM: the government pays 40 per cent of the project cost as a grant; the remaining 60 per cent is paid back as half-yearly annuities, interest and O&M payments over 15 years; traffic risk is taken by the government and toll collection is carried out by the government.",
+    "basis": "PRS Legislative Research, \"Demand for Grants 2026-27 Analysis: Road Transport and Highways\": https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-road-transport-and-highways"
+   },
+   {
+    "claim": "TOT: operational public funded highways are offered to a private concessionaire for operation and maintenance; the concessionaire pays a lump sum amount to the government, recovered through a right to collect toll for a pre-determined period.",
+    "basis": "PRS Legislative Research, \"Demand for Grants 2026-27 Analysis: Road Transport and Highways\": https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-road-transport-and-highways"
+   },
+   {
+    "claim": "HAM: 40 per cent of the bid project cost is payable in instalments linked to physical progress of the project; toll collection is the responsibility and revenue of the authority.",
+    "basis": "CARE Ratings, \"Hybrid annuity projects - Risk mitigation for stakeholders?\" (2016): https://www.careratings.com/uploads/newsfiles/Hybrid%20Annuity.pdf"
+   },
+   {
+    "claim": "Revised model concession agreement for BOT projects with traffic-risk sharing: if traffic underperforms, the concession period can be extended.",
+    "basis": "Indian Infrastructure, \"Centre revamps BOT highway MCA to boost private investment\", 14 August 2026: https://indianinfrastructure.com/2026/08/14/centre-revamps-bot-highway-mca-to-boost-private-investment/"
+   },
+   {
+    "claim": "Office Memorandum of 10 August 2026: during the first 7 target dates, where traffic falls short of target traffic by more than 10%, the concessionaire becomes eligible for revenue support; after the 7th target date the concession period may be extended by 1% for every 1% shortfall, up to 10%.",
+    "basis": "Fox Mandal, \"MoRTH Revises Model Concession Agreement for BOT (Toll) Projects\", 7 September 2026: https://foxmandal.in/news/morth-revises-model-concession-agreement-for-bot-toll-projects/"
+   },
+   {
+    "claim": "Clause 29.2.1 of the model agreement as updated till 23 May 2022: if traffic falls short of the target by more than 5%, the remaining concession period is increased by 1% for every 1% shortfall, up to 20%.",
+    "basis": "NHAI, Model Concession Agreement for BOT (Toll), updated till 23.05.2022, clause 29.2.1: https://nirman-store.s3.ap-south-1.amazonaws.com/Document/nhai/Bidding%20Document/2022-05-23-MCA%20BOT%20(Toll)%20for%20Capacity%20Augmentation%20updated%20till%2023.05.2022.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n54-5",
+  "point": "54.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to Phase IV of the Pradhan Mantri Gram Sadak Yojana (PMGSY-IV), approved in 2024, consider the following statements:\n\n1. Whether a habitation qualifies depends on its population in the Census of 2011.\n\n2. The minimum population is the same in the plains and in hill States.\n\n3. Its main purpose is to widen rural roads that already link large villages to markets.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Remember the two phases by purpose: Phase III **strengthens** old routes, and Phase IV **connects** places still left out.\n\n- **Statement 1: correct.** The Cabinet fixed the population limits **as per Census 2011**, so later growth does not count.\n- **Statement 2: not correct.** The limit is **500** in the plains, but **250** in the North-East, hill States and Union Territories, and special areas such as desert and Schedule V areas. In districts affected by left-wing extremism it is **100**.\n- **Statement 3: not correct.** Phase IV gives **new all-weather roads** to habitations that have none: 25,000 habitations and 62,500 km. Improving the main rural routes to markets, schools and hospitals is the work of **Phase III**.\n\n**What changed after the book:** in April 2026 the Cabinet extended Phase III, which should have ended in March 2025, up to March 2028. So the two phases run side by side.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Phase IV of the Pradhan Mantri Gram Sadak Yojana (PMGSY-IV), approved in 2024, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Whether a habitation qualifies depends on its population in the Census of 2011.",
+     "truth": true,
+     "why": "The Cabinet fixed the population limits **as per Census 2011**, so later growth does not count."
+    },
+    {
+     "label": "2",
+     "text": "The minimum population is the same in the plains and in hill States.",
+     "truth": false,
+     "why": "The limit is **500** in the plains, but **250** in the North-East, hill States and Union Territories, and special areas such as desert and Schedule V areas. In districts affected by left-wing extremism it is **100**."
+    },
+    {
+     "label": "3",
+     "text": "Its main purpose is to widen rural roads that already link large villages to markets.",
+     "truth": false,
+     "why": "Phase IV gives **new all-weather roads** to habitations that have none: 25,000 habitations and 62,500 km. Improving the main rural routes to markets, schools and hospitals is the work of **Phase III**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "PMGSY-IV, FY 2024-25 to 2028-29: 25,000 unconnected habitations of population 500+ in plains, 250+ in NE and Hill States/UTs, special category areas (Tribal Schedule V, Aspirational Districts/Blocks, Desert areas) and 100+ in LWE affected districts, as per Census 2011; 62,500 km of all-weather roads.",
+    "basis": "PIB (Cabinet), \"Cabinet approves implementation of the Pradhan Mantri Gram Sadak Yojana - IV (PMGSY-IV) during FY 2024-25 to 2028-29\", 11 September 2024: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2053894"
+   },
+   {
+    "claim": "The Cabinet approved continuation of PMGSY-III beyond March 2025 up to March 2028 (bridges in hilly areas: March 2029). It involves consolidation of Through Routes and Major Rural Links connecting habitations to Gramin Agricultural Markets, Higher Secondary Schools and Hospitals.",
+    "basis": "PIB (Cabinet), \"Cabinet approves Continuation of Pradhan Mantri Gram Sadak Yojana-III (PMGSY-III) beyond March 2025 upto March 2028\", 18 April 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2253247"
+   }
+  ]
+ },
+ {
+  "id": "n54-6",
+  "point": "54.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the PM E-DRIVE scheme for electric vehicles, consider the following statements:\n\n1. It gives a subsidy to people who buy electric cars for private use.\n\n2. It supports electric trucks and electric ambulances.\n\n3. Its support for a type of vehicle can stop before the scheme ends if the money set aside is used up.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "PM E-DRIVE, notified in September 2024, puts its money on **two- and three-wheelers, public transport and goods vehicles**, not on private cars.\n\n- **Statement 1: not correct.** The scheme covers electric two-wheelers, three-wheelers, trucks, buses and ambulances. **Cars are not on its list.** The earlier scheme, FAME-II, which ended in March 2024, did give an incentive for electric four-wheelers, but mainly for those in public transport or commercial use.\n- **Statement 2: correct.** Both are named in the scheme, along with **public charging stations** and better vehicle testing agencies.\n- **Statement 3: correct.** It is a **fund-limited** scheme. If the money for the scheme or for one part of it is finished early, that part is closed and no more claims are taken.\n\n**What changed after the book:** in August 2026 the scheme's outlay was raised from ₹10,900 crore to ₹11,900 crore. Its period, first planned to end in March 2026, now runs to March 2028.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the PM E-DRIVE scheme for electric vehicles, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It gives a subsidy to people who buy electric cars for private use.",
+     "truth": false,
+     "why": "The scheme covers electric two-wheelers, three-wheelers, trucks, buses and ambulances. **Cars are not on its list.** The earlier scheme, FAME-II, which ended in March 2024, did give an incentive for electric four-wheelers, but mainly for those in public transport or commercial use."
+    },
+    {
+     "label": "2",
+     "text": "It supports electric trucks and electric ambulances.",
+     "truth": true,
+     "why": "Both are named in the scheme, along with **public charging stations** and better vehicle testing agencies."
+    },
+    {
+     "label": "3",
+     "text": "Its support for a type of vehicle can stop before the scheme ends if the money set aside is used up.",
+     "truth": true,
+     "why": "It is a **fund-limited** scheme. If the money for the scheme or for one part of it is finished early, that part is closed and no more claims are taken."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "PM E-DRIVE, notified on 29.09.2024, supports e-2W, e-3W, e-Trucks, e-buses and e-Ambulances, with grants for EV public charging stations and upgradation of testing agencies. FAME-II (01.04.2019 to 31.03.2024) provided demand incentive for e-2Ws, e-3Ws, e-4Ws and grants for e-buses and charging stations.",
+    "basis": "PIB (Ministry of Heavy Industries), \"Delayed Implementation and Utilisation Gaps under the FAME-II Electric Mobility Scheme\", 21 July 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287131"
+   },
+   {
+    "claim": "Under FAME-II, incentives in the e-3W, e-4W and e-bus segments were applicable mainly to vehicles used for public transport or registered for commercial purposes.",
+    "basis": "PIB, note on the FAME India scheme, July 2022: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jul/doc202271169601.pdf"
+   },
+   {
+    "claim": "Overall outlay increased to Rs 11,900 crore from Rs 10,900 crore; implemented from April 1, 2024 to March 31, 2028; the initial end date was March 31, 2026. The scheme is fund-limited: if funds allocated to the scheme or any of its components are exhausted before March 31, 2028, the relevant component can be closed and no further claims will be entertained.",
+    "basis": "Autocar Professional, \"Govt Extends PM E-Drive Subsidy for E2Ws Till FY28, Increases Allocation\", August 2026: https://www.autocarpro.in/news/govt-extends-pm-e-drive-subsidy-for-e2ws-till-fy28-increases-allocation-134036"
+   }
+  ]
+ },
+ {
+  "id": "n54-7",
+  "point": "54.7",
+  "asOf": "2026-12-22",
+  "stem": "What did the Centre offer under the Scheme to Promote Manufacturing of Electric Passenger Cars in India, notified in March 2024?",
+  "options": {
+   "a": "A subsidy to every buyer of an electric car, shared equally with the State",
+   "b": "A payment to battery makers for each unit of storage that they sell in India",
+   "c": "A lower customs duty on some imported electric cars for firms that invest here",
+   "d": "A capital grant for car plants that export most of the electric cars they make"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The scheme is a **bargain with global carmakers**. An approved firm could import finished electric cars, each worth at least 35,000 US dollars, at a customs duty of only **15 per cent for five years**. In return, it had to invest at least **₹4,150 crore** in India and raise the **domestic value addition** in its cars to 25 per cent by the end of the third year and 50 per cent by the end of the fifth year.\n\n- **Not a subsidy to buyers (a):** the benefit is a duty cut for the maker.\n- **Not a payment for batteries (b):** support for making battery cells comes from a separate Production Linked Incentive (PLI) scheme.\n- **Not a grant for export plants (d):** the condition is investment and value addition in India, not exports.\n\n**What changed after the book:** applications were open from June to October 2025, but the Government told Parliament in February 2026 that **no application was received**.",
+  "facts": [
+   {
+    "claim": "Approved applicants will be allowed to import completely built-in units of e-4W with a minimum CIF value of USD 35,000 at reduced customs duty of 15 per cent for a period of 5 years from the application approval date; minimum investment of Rs. 4,150 crore; scheme notified on 15 March 2024; portal open from 24 June 2025 to 21 October 2025.",
+    "basis": "PIB (Ministry of Heavy Industries), \"India Opens Doors to Global EV Giants with Portal Launch under SPMEPCI\", 24 June 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2139145"
+   },
+   {
+    "claim": "Domestic value addition of minimum 25 per cent by end of 3rd year and minimum 50 per cent by end of 5th year; \"application window was open till 21.10.2025, however no applications were received\".",
+    "basis": "Ministry of Heavy Industries, Lok Sabha Unstarred Question No. 1658, answered on 10 February 2026: https://heavyindustries.gov.in/sites/default/files/2026-02/lsauq_1658_0.pdf"
+   },
+   {
+    "claim": "The PLI Scheme for Advanced Chemistry Cell battery storage, notified on 09.06.2021, supports the manufacturing of cells in the country.",
+    "basis": "PIB (Ministry of Heavy Industries), \"Delayed Implementation and Utilisation Gaps under the FAME-II Electric Mobility Scheme\", 21 July 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287131"
+   }
+  ]
+ },
+ {
+  "id": "n54-8",
+  "point": "54.8",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nUnder the PM-eBus Sewa-Payment Security Mechanism, an operator of electric buses can be paid even if the public transport authority does not pay on time.\n\n**Statement II:**  \nUnder the PM E-DRIVE scheme, the Centre gives money for putting more electric buses on the road.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both are schemes for electric buses, but they solve **different problems**. PM E-DRIVE helps to put the buses on the road. The payment security scheme protects operators, year after year, from delayed payments.\n\n- **Statement I: correct.** If the authority defaults, the agency that runs the scheme, **Convergence Energy Services Limited (CESL)**, may pay the approved amount to the operator from a special fund. It then recovers the money from the State or the authority.\n- **Statement II: correct.** As of July 2026, **PM E-DRIVE** had set aside ₹4,391 crore for about 14,000 electric buses, most of them for seven large cities.\n\nSo Statement II does not explain Statement I. The real reason is the **security fund**, backed by the States: if a State's authority does not repay within 90 days, the Reserve Bank can be asked to debit the State's account.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the PM-eBus Sewa-Payment Security Mechanism, an operator of electric buses can be paid even if the public transport authority does not pay on time.",
+     "truth": true,
+     "why": "If the authority defaults, the agency that runs the scheme, **Convergence Energy Services Limited (CESL)**, may pay the approved amount to the operator from a special fund. It then recovers the money from the State or the authority."
+    },
+    {
+     "label": "2",
+     "text": "Under the PM E-DRIVE scheme, the Centre gives money for putting more electric buses on the road.",
+     "truth": true,
+     "why": "As of July 2026, **PM E-DRIVE** had set aside ₹4,391 crore for about 14,000 electric buses, most of them for seven large cities."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In case of payment default by Public Transport Authorities, CESL may disburse the approved amount from the Payment Security Fund to the operator's escrow account and subsequently recoup it from the State or authority, with surcharge. If it is not repaid within 90 days, MHI will request RBI to invoke the Direct Debit Mandate and RBI shall debit the State Government/UT account. Cover is for up to 12 years for each bus.",
+    "basis": "Ministry of Heavy Industries, Lok Sabha Unstarred Question No. 3972, answered on 17 March 2026 (PM-eBus Sewa-Payment Security Mechanism): https://www.heavyindustries.gov.in/sites/default/files/2026-03/lsauq_3972.pdf"
+   },
+   {
+    "claim": "Under PM E-DRIVE ₹4,391 crore has been allocated for deployment of 14,028 e-buses, of which 13,800 have been allocated to seven cities with four million plus population. The objective of the PSM scheme is to provide payment security to e-bus operators in case of default by Public Transport Authorities.",
+    "basis": "PIB (Ministry of Heavy Industries), \"Delayed Implementation and Utilisation Gaps under the FAME-II Electric Mobility Scheme\", 21 July 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287131"
+   }
+  ]
+ },
+ {
+  "id": "n54-9",
+  "point": "54.9",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the changes made by the Motor Vehicles (Amendment) Act, 2019, consider the following statements:\n\n1. It protects a Good Samaritan from civil and criminal action for harm that comes to the victim from the Good Samaritan's negligence while giving emergency help.\n\n2. It provides for a Motor Vehicle Accident Fund that can also pay compensation in hit-and-run cases.\n\n3. It allows the Central Government to order a manufacturer to recall vehicles with a harmful defect.\n\n4. It defines the \"golden hour\" as the one hour after a serious injury in which prompt medical care is most likely to prevent death.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Act raised the penalties for many offences, but it also added rules on **help to accident victims** and on the duties of vehicle makers.\n\n- **Statement 1: correct.** A **Good Samaritan** is a person who helps an accident victim in good faith, voluntarily and without expecting a reward.\n- **Statement 2: correct.** The Fund can pay for the **treatment** of the injured and for compensation when a person is killed or badly hurt in a **hit-and-run** accident.\n- **Statement 3: correct.** A **recall** can be ordered if a defect may harm the environment, the people in the vehicle or other road users.\n- **Statement 4: correct.** The Act told the Centre to make a scheme for **cashless treatment** of victims during this hour.\n\n**What changed after the book:** the cashless treatment scheme, first notified in May 2025, was launched as **PM RAHAT** in February 2026. It gives up to ₹1.5 lakh of treatment per victim, for seven days from the accident, on any category of road.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the changes made by the Motor Vehicles (Amendment) Act, 2019, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It protects a Good Samaritan from civil and criminal action for harm that comes to the victim from the Good Samaritan's negligence while giving emergency help.",
+     "truth": true,
+     "why": "A **Good Samaritan** is a person who helps an accident victim in good faith, voluntarily and without expecting a reward."
+    },
+    {
+     "label": "2",
+     "text": "It provides for a Motor Vehicle Accident Fund that can also pay compensation in hit-and-run cases.",
+     "truth": true,
+     "why": "The Fund can pay for the **treatment** of the injured and for compensation when a person is killed or badly hurt in a **hit-and-run** accident."
+    },
+    {
+     "label": "3",
+     "text": "It allows the Central Government to order a manufacturer to recall vehicles with a harmful defect.",
+     "truth": true,
+     "why": "A **recall** can be ordered if a defect may harm the environment, the people in the vehicle or other road users."
+    },
+    {
+     "label": "4",
+     "text": "It defines the \"golden hour\" as the one hour after a serious injury in which prompt medical care is most likely to prevent death.",
+     "truth": true,
+     "why": "The Act told the Centre to make a scheme for **cashless treatment** of victims during this hour."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 134A: a Good Samaritan shall not be liable for any civil or criminal action for any injury to or death of the victim resulting from the Good Samaritan's negligence in acting or failing to act while rendering emergency medical or non-medical care or assistance; defined as a person who acts in good faith, voluntarily and without expectation of any reward or compensation.",
+    "basis": "The Motor Vehicles (Amendment) Act, 2019 (No. 32 of 2019) (PRS copy): https://prsindia.org/files/bills_acts/bills_parliament/2019/Motor%20Vehicles%20(Amendment)%20Act,%202019.pdf"
+   },
+   {
+    "claim": "Section 164B: Motor Vehicle Accident Fund, utilised for treatment of persons injured in road accidents, and compensation for death or grievous hurt in hit and run motor accidents. Section 110A: the Central Government may direct a manufacturer to recall motor vehicles if a defect may cause harm to the environment or to the driver or occupants or other road users.",
+    "basis": "The Motor Vehicles (Amendment) Act, 2019 (No. 32 of 2019) (PRS copy): https://prsindia.org/files/bills_acts/bills_parliament/2019/Motor%20Vehicles%20(Amendment)%20Act,%202019.pdf"
+   },
+   {
+    "claim": "Section 2(12A): \"golden hour\" means the time period lasting one hour following a traumatic injury during which there is highest likelihood of preventing death by providing prompt medical care. Section 162(2): the Central Government shall make a scheme for the cashless treatment of victims during the golden hour.",
+    "basis": "The Motor Vehicles (Amendment) Act, 2019 (No. 32 of 2019) (PRS copy): https://prsindia.org/files/bills_acts/bills_parliament/2019/Motor%20Vehicles%20(Amendment)%20Act,%202019.pdf"
+   },
+   {
+    "claim": "PM RAHAT: every eligible road accident victim on any category of road is entitled to cashless treatment up to ₹1.5 lakh per victim, for 7 days from the date of accident.",
+    "basis": "PIB (Ministry of Road Transport and Highways), \"Government Launches 'PM RAHAT' - Cashless Treatment of Road Accident Victims\", 14 February 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2228172"
+   },
+   {
+    "claim": "The scheme for cashless treatment of road accident victims was first notified by S.O. 2015(E) of 5 May 2025 and amended on 19 February 2026.",
+    "basis": "Ministry of Road Transport and Highways, S.O. 952(E), 19 February 2026, Cashless Treatment of Road Accident Victims (Amendment) Scheme, 2026: https://egazette.gov.in/WriteReadData/2026/270414.pdf"
+   },
+   {
+    "claim": "The Bill increases penalties for several offences under the Act.",
+    "basis": "PRS Legislative Research, bill page, \"The Motor Vehicles (Amendment) Bill, 2019\": https://prsindia.org/billtrack/the-motor-vehicles-amendment-bill-2019"
+   }
+  ]
+ },
+ {
+  "id": "n54-10",
+  "point": "54.10",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Bridge or tunnel | Where it is |\n| --- | --- | --- |\n| 1. | Chenab Bridge | On the rail link to the Kashmir Valley |\n| 2. | Bogibeel Bridge | Over the Brahmaputra in Assam |\n| 3. | Sela Tunnel | On the road from Srinagar to Leh |\n| 4. | New Pamban Bridge | Between Rameswaram island and the mainland |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Place each structure by the place it opens up: Kashmir, upper Assam, Tawang and Rameswaram.\n\n- **Pair 1: correct.** This railway arch bridge stands 359 metres above the river Chenab, on the **Udhampur-Srinagar-Baramulla** rail link in Jammu and Kashmir.\n- **Pair 2: correct.** It carries **both rail and road** between Dibrugarh and Dhemaji districts, and shortens the way from Assam to Arunachal Pradesh.\n- **Pair 3: not correct.** The Sela Tunnel is in **Arunachal Pradesh**, on the Tezpur-Tawang route. The tunnels on the Srinagar-Leh side are Sonamarg and Zojila.\n- **Pair 4: correct.** It is a railway sea bridge in **Tamil Nadu**. One part of it can be **lifted straight up** so that ships can pass.\n\n**What changed after the book:** the main Zojila tunnel, between the Kashmir Valley and Ladakh, had its final breakthrough in June 2026.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Chenab Bridge – On the rail link to the Kashmir Valley",
+     "truth": true,
+     "why": "This railway arch bridge stands 359 metres above the river Chenab, on the **Udhampur-Srinagar-Baramulla** rail link in Jammu and Kashmir."
+    },
+    {
+     "label": "2",
+     "text": "Bogibeel Bridge – Over the Brahmaputra in Assam",
+     "truth": true,
+     "why": "It carries **both rail and road** between Dibrugarh and Dhemaji districts, and shortens the way from Assam to Arunachal Pradesh."
+    },
+    {
+     "label": "3",
+     "text": "Sela Tunnel – On the road from Srinagar to Leh",
+     "truth": false,
+     "why": "The Sela Tunnel is in **Arunachal Pradesh**, on the Tezpur-Tawang route. The tunnels on the Srinagar-Leh side are Sonamarg and Zojila."
+    },
+    {
+     "label": "4",
+     "text": "New Pamban Bridge – Between Rameswaram island and the mainland",
+     "truth": true,
+     "why": "It is a railway sea bridge in **Tamil Nadu**. One part of it can be **lifted straight up** so that ships can pass."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Bridge or tunnel",
+    "Where it is"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The Chenab Bridge is 359 metres above the Chenab River and forms a crucial segment of the Udhampur-Srinagar-Baramulla Rail Link. The New Pamban Bridge connects Rameswaram Island in Tamil Nadu to the mainland and is a vertical lift railway sea bridge.",
+    "basis": "PIB, \"Bridges of India: Architecture Against the Odds\", 20 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251220739201.pdf"
+   },
+   {
+    "claim": "The Bogibeel bridge spans the Brahmaputra between Dibrugarh and Dhemaji districts of Assam; it is a rail-cum-road bridge and reduces distances between Assam and Arunachal Pradesh.",
+    "basis": "Prime Minister's Office, \"PM dedicates Bogibeel bridge to the nation; flags off first passenger train\": https://www.pmindia.gov.in/en/news_updates/pm-dedicates-bogibeel-bridge-to-the-nation-flags-off-first-passenger-train/"
+   },
+   {
+    "claim": "The Sela Tunnel is in Arunachal Pradesh, on the Tezpur-Tawang route. The Sonamarg Tunnel lies between Srinagar and Sonamarg and further towards Ladakh.",
+    "basis": "PIB Backgrounder, \"India's Tunnels: Engineering Marvels Beneath the Surface\", 14 January 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2214471"
+   },
+   {
+    "claim": "Final breakthrough of the main Zojila tunnel, 9 June 2026, for connectivity between the Kashmir Valley and Ladakh.",
+    "basis": "Akashvani News, \"Zoji-La Tunnel achieves final breakthrough, bringing all-weather Kashmir-Ladakh connectivity closer\", 9 June 2026: https://newsonair.gov.in/zoji-la-tunnel-achieves-final-breakthrough-bringing-all-weather-kashmir-ladakh-connectivity-closer/"
+   }
+  ]
+ },
+ {
+  "id": "n54-11",
+  "point": "54.11",
+  "asOf": "2026-12-22",
+  "stem": "With reference to India's transport links with other countries, consider the following statements:\n\n1. The planned Kokrajhar-Gelephu and Banarhat-Samtse railway lines will join India with Nepal.\n\n2. The BBIN Motor Vehicles Agreement deals with goods vehicles as well as passenger vehicles.\n\n3. The Chabahar port in Iran lies on a route from India to Afghanistan that does not pass through Pakistan.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Look at the map first: Gelephu and Samtse lie across the border from **Assam and West Bengal**.\n\n- **Statement 1: not correct.** Gelephu and Samtse are in **Bhutan**. The two lines will start from Assam and West Bengal, and India is to bear their whole cost.\n- **Statement 2: correct.** **Bangladesh, Bhutan, India and Nepal** signed it in 2015 for passenger, personal and cargo vehicles. Bhutan let it go ahead among the other three while its own approval was pending.\n- **Statement 3: correct.** Goods can go by sea to **Chabahar**, on Iran's south-eastern coast, and then by land to Afghanistan and Central Asia.\n\n**What changed after the book:** India Ports Global Limited has a long-term contract of 2024 to run a terminal at Chabahar, but the Government told Parliament that the conditional waiver from United States sanctions ended in April 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to India's transport links with other countries, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The planned Kokrajhar-Gelephu and Banarhat-Samtse railway lines will join India with Nepal.",
+     "truth": false,
+     "why": "Gelephu and Samtse are in **Bhutan**. The two lines will start from Assam and West Bengal, and India is to bear their whole cost."
+    },
+    {
+     "label": "2",
+     "text": "The BBIN Motor Vehicles Agreement deals with goods vehicles as well as passenger vehicles.",
+     "truth": true,
+     "why": "**Bangladesh, Bhutan, India and Nepal** signed it in 2015 for passenger, personal and cargo vehicles. Bhutan let it go ahead among the other three while its own approval was pending."
+    },
+    {
+     "label": "3",
+     "text": "The Chabahar port in Iran lies on a route from India to Afghanistan that does not pass through Pakistan.",
+     "truth": true,
+     "why": "Goods can go by sea to **Chabahar**, on Iran's south-eastern coast, and then by land to Afghanistan and Central Asia."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Two cross-border rail links, Kokrajhar-Gelephu and Banarhat-Samtse, will connect the Bhutanese cities of Gelephu and Samtse with Kokrajhar in Assam and Banarhat in West Bengal; the entire investment will be made by India.",
+    "basis": "Akashvani News, \"India and Bhutan to set up two cross border rail links to connect two important cities of Bhutan with Assam and West Bengal\", 29 September 2025: https://www.newsonair.gov.in/india-bhutan-to-establish-two-cross-border-rail-links"
+   },
+   {
+    "claim": "The Motor Vehicles Agreement for Regulation of Passenger, Personal and Cargo Vehicular Traffic between Bangladesh, Bhutan, India and Nepal was signed on 15 June 2015; Bhutan gave its consent for entry into force among the other three, without any obligation to Bhutan, until its own ratification is completed.",
+    "basis": "Ministry of Foreign Affairs, Royal Government of Bhutan, statement on the BBIN Motor Vehicles Agreement: https://mfa.gov.bt/?p=4686"
+   },
+   {
+    "claim": "Chabahar gives Indian cargo a route by sea to Iran and onwards by land to Afghanistan and Central Asia without crossing Pakistan; India Ports Global Limited signed a long-term contract on 13 May 2024 for the Shahid Beheshti terminal; India told Parliament that the conditional US sanctions waiver ended on 26 April 2026.",
+    "basis": "Maritime Gateway, report on the Tehran Declaration, Chabahar Port and the INSTC, December 2026: https://www.maritimegateway.com/tehran-declaration-chabahar-port-instc/"
+   }
+  ]
+ }
+]

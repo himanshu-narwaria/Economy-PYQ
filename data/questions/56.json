@@ -1,0 +1,395 @@
+[
+ {
+  "id": "n56-1",
+  "point": "56.1",
+  "asOf": "2026-12-22",
+  "stem": "With reference to a \"census town\" in India, consider the following statements:\n\n1. A place becomes a census town when the State Government notifies it as urban.\n\n2. It must have a density of at least 400 persons per square kilometre.\n\n3. At least 75 per cent of all its main workers, men and women together, must be in non-agricultural work.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "3 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 2 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A census town is **urban in the statistics but not in its government**. Census towns do not come under an urban local body.\n\n- **Statement 1: not correct.** A place notified by the State is a **statutory town**. A census town is a village that the **Census** counts as urban because it meets three tests.\n- **Statement 2: correct.** The three tests are a population of **5,000 or more**, a density of **400 or more** per square kilometre, and the test on work given below.\n- **Statement 3: not correct.** The 75 per cent is counted on **male main workers only**. A Parliamentary committee called this test male-centric in 2026, as it leaves out women's work.\n\nIndia had 3,892 census towns in 2011. **Census 2027 keeps the same three tests**, so that the results can be compared with earlier ones.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a \"census town\" in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A place becomes a census town when the State Government notifies it as urban.",
+     "truth": false,
+     "why": "A place notified by the State is a **statutory town**. A census town is a village that the **Census** counts as urban because it meets three tests."
+    },
+    {
+     "label": "2",
+     "text": "It must have a density of at least 400 persons per square kilometre.",
+     "truth": true,
+     "why": "The three tests are a population of **5,000 or more**, a density of **400 or more** per square kilometre, and the test on work given below."
+    },
+    {
+     "label": "3",
+     "text": "At least 75 per cent of all its main workers, men and women together, must be in non-agricultural work.",
+     "truth": false,
+     "why": "The 75 per cent is counted on **male main workers only**. A Parliamentary committee called this test male-centric in 2026, as it leaves out women's work."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Census towns are villages with population of 5,000 or more, density of 400 or more persons per sq km, and 75 per cent or more of male main workers in non-agricultural work; statutory towns are notified by the State. In 2011 there were 3,892 census towns. In Census 2027 the criteria are being retained for comparability. Census towns are not governed by Urban Local Bodies. The Committee observed that the criterion of male main workers is male-centric and does not capture women's work.",
+    "basis": "PRS Legislative Research, report summary, \"Census Criteria for Defining Urban Areas\" (Standing Committee on Housing and Urban Affairs, 2026): https://prsindia.org/policy/report-summaries/census-criteria-for-defining-urban-areas"
+   },
+   {
+    "claim": "More than 3,000 census towns are still governed by rural local bodies; the same criteria are used for Census 2027.",
+    "basis": "The Policy Edge, \"Parliamentary Panel Urges Urban Planning for 3,000-plus Census Towns Still Governed as Rural Areas\", 4 December 2026: https://www.policyedge.in/p/parliamentary-panel-urges-urban-planning-for-3000-plus-census-towns-still-governed-as-rural-areas"
+   }
+  ]
+ },
+ {
+  "id": "n56-2",
+  "point": "56.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to AMRUT 2.0, launched in October 2021, consider the following statements:\n\n1. It covers towns of every size that have an urban local body, and not only the 500 cities of the first AMRUT.\n\n2. It promised full coverage of sewerage and septage management in all these towns.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Keep the two goals apart: **water for all towns, sewerage for the first 500 cities**. AMRUT stands for Atal Mission for Rejuvenation and Urban Transformation.\n\n- **Statement 1: correct.** The first mission, of 2015, was for **500 cities**. AMRUT 2.0 covers **all urban local bodies** and aims to make cities water secure.\n- **Statement 2: not correct.** The goal of universal **sewerage and septage** coverage is only for the **500 cities of the first AMRUT**, not for every town.\n\nThe mission also supports the **reuse of treated water**, the revival of water bodies and new ideas from startups. **What changed after the book:** it was planned for five years from 2021, and a Parliamentary committee has noted that it now ends on 31 March 2027.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to AMRUT 2.0, launched in October 2021, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It covers towns of every size that have an urban local body, and not only the 500 cities of the first AMRUT.",
+     "truth": true,
+     "why": "The first mission, of 2015, was for **500 cities**. AMRUT 2.0 covers **all urban local bodies** and aims to make cities water secure."
+    },
+    {
+     "label": "2",
+     "text": "It promised full coverage of sewerage and septage management in all these towns.",
+     "truth": false,
+     "why": "The goal of universal **sewerage and septage** coverage is only for the **500 cities of the first AMRUT**, not for every town."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "AMRUT 2.0 was launched on 1 October 2021. It covers all Urban Local Bodies (ULBs) and aims to make cities water secure and self-reliant. One key goal is to provide universal coverage of sewerage and septage management in the original 500 AMRUT cities. The outlay is for five years. It includes treated water reuse, rejuvenation of water bodies and a Technology Sub-Mission for start-ups.",
+    "basis": "PIB, \"10 Years of AMRUT: Transforming Cities, Improving Lives\", 25 June 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc2025624576101.pdf"
+   },
+   {
+    "claim": "The Parliamentary Standing Committee recommended milestone based monitoring \"given the mission now ends on 31 March 2027\".",
+    "basis": "Construction World, \"Panel Urges MoHUA To Expedite Wastewater Projects\", 2026: https://www.constructionworld.in/amp/urban-infrastructure/wastewater-and-sewage-treatment/panel-urges-mohua-to-expedite-wastewater-projects/95805"
+   }
+  ]
+ },
+ {
+  "id": "n56-3",
+  "point": "56.3",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Centre told the States to close down the Special Purpose Vehicles (SPVs) of the Smart Cities Mission once the Mission ended in March 2025.\n\n**Statement II:**  \nEach of these SPVs was set up as a company promoted by the State or Union Territory and the urban local body, with equal shares.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The Mission was a scheme with an end date. An SPV is a **company owned by the State and the city**, so it does not end on its own when the scheme does.\n\n- **Statement I: not correct.** The Centre took the opposite view. Its advisory of June 2025 said that these companies **should continue to operate** after the Mission, for example by giving advice, managing data systems and carrying out other projects.\n- **Statement II: correct.** Each city had to form a **limited company** under the Companies Act, 2013, with **50:50** equity of the State or Union Territory and the urban local body. Private firms could also take shares, if these two together kept the majority and the control.\n\nThe Centre's note is only an advisory. By then Chandigarh had already closed the operations of its company in March 2025 and given the projects to its departments.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Centre told the States to close down the Special Purpose Vehicles (SPVs) of the Smart Cities Mission once the Mission ended in March 2025.",
+     "truth": false,
+     "why": "The Centre took the opposite view. Its advisory of June 2025 said that these companies **should continue to operate** after the Mission, for example by giving advice, managing data systems and carrying out other projects."
+    },
+    {
+     "label": "2",
+     "text": "Each of these SPVs was set up as a company promoted by the State or Union Territory and the urban local body, with equal shares.",
+     "truth": true,
+     "why": "Each city had to form a **limited company** under the Companies Act, 2013, with **50:50** equity of the State or Union Territory and the urban local body. Private firms could also take shares, if these two together kept the majority and the control."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Government of India is of the view that these entities should continue to operate beyond the completion of the Smart Cities Mission on 31.03.2025; the Ministry issued an advisory outlining five domains for their future role. SPVs were established in all 100 cities under the Companies Act, 2013, with a 50:50 equity share holding between State/UT governments and Urban Local Bodies as promoters.",
+    "basis": "Odisha TV, \"Smart Cities Mission: Centre issues advisory for special purpose vehicle in 5 broad domains\", June 2025: https://odishatv.in/news/national/smart-cities-mission-centre-issues-advisory-for-special-purpose-vehicle-in-5-broad-domains-265329"
+   },
+   {
+    "claim": "The SPV will be a limited company promoted by the State/UT and the ULB jointly, both having 50:50 equity shareholding; the private sector or financial institutions could be considered for taking equity stake, provided the State/UT and ULB together have majority shareholding and control of the SPV.",
+    "basis": "Ministry of Urban Development, \"Smart Cities: Mission Statement and Guidelines\" (copy of the High Commission of India, Kuala Lumpur): https://www.hcikl.gov.in/pdf/press/Smart-Cities-Mission-Brief-and-Guidelines-1.pdf"
+   },
+   {
+    "claim": "The Board of Directors of Chandigarh Smart City Limited decided to transfer all projects to the respective departments and close down operations by March 20.",
+    "basis": "The Tribune, \"Smart City firm set to shut operations by March 20\", 2025: https://www.tribuneindia.com/news/chandigarh/smart-city-firm-set-to-shut-operations-by-march-20"
+   },
+   {
+    "claim": "The operations of Chandigarh Smart City Limited were closed down and all projects were handed over to the respective departments.",
+    "basis": "The Tribune, \"Curtains down on Smart City Mission, projects handed over to Chandigarh depts\", 21 March 2025: https://www.tribuneindia.com/news/chandigarh/curtains-down-on-smart-city-mission-projects-handed-over-to-chandigarh-depts"
+   }
+  ]
+ },
+ {
+  "id": "n56-4",
+  "point": "56.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Pradhan Mantri Awas Yojana (PMAY), consider the following statements:\n\n1. PMAY-Urban 2.0 has a separate part for affordable rental housing.\n\n2. The urban and the rural schemes are run by different Union ministries.\n\n3. Under PMAY-Gramin, the lists of beneficiaries drawn from survey data are checked by the Gram Sabhas.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The aim of **\"Housing for All\"** is carried by two schemes, one for cities and one for villages, and both have entered a new phase.\n\n- **Statement 1: correct.** Its four parts are houses built by the beneficiary, affordable housing in partnership, **affordable rental housing** and an interest subsidy.\n- **Statement 2: correct.** PMAY-Urban is with the **Ministry of Housing and Urban Affairs**, and PMAY-Gramin is with the **Ministry of Rural Development**.\n- **Statement 3: correct.** The names come from the housing data of the **Socio-Economic and Caste Census (SECC) 2011** and from the later **Awaas+** surveys, and the Gram Sabhas verify them.\n\n**PMAY-Urban 2.0** began on 1 September 2024 to help 1 crore more families. **PMAY-Gramin** was continued up to 2028-29 for 2 crore more houses. The urban scheme is demand-driven: States and cities send the proposals.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Pradhan Mantri Awas Yojana (PMAY), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "PMAY-Urban 2.0 has a separate part for affordable rental housing.",
+     "truth": true,
+     "why": "Its four parts are houses built by the beneficiary, affordable housing in partnership, **affordable rental housing** and an interest subsidy."
+    },
+    {
+     "label": "2",
+     "text": "The urban and the rural schemes are run by different Union ministries.",
+     "truth": true,
+     "why": "PMAY-Urban is with the **Ministry of Housing and Urban Affairs**, and PMAY-Gramin is with the **Ministry of Rural Development**."
+    },
+    {
+     "label": "3",
+     "text": "Under PMAY-Gramin, the lists of beneficiaries drawn from survey data are checked by the Gram Sabhas.",
+     "truth": true,
+     "why": "The names come from the housing data of the **Socio-Economic and Caste Census (SECC) 2011** and from the later **Awaas+** surveys, and the Gram Sabhas verify them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "PMAY-U 2.0, with effect from 01.09.2024, supports 1 crore additional eligible beneficiaries through four verticals: Beneficiary Led Construction, Affordable Housing in Partnership, Affordable Rental Housing and Interest Subsidy Scheme. Implemented by the Ministry of Housing and Urban Affairs; demand driven approach; project proposals are submitted by States/UTs.",
+    "basis": "PIB (Ministry of Housing and Urban Affairs), \"Enhancing Urban Housing through PMAY-U 2.0 Implementation\", 27 July 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289996"
+   },
+   {
+    "claim": "PMAY-G beneficiaries are identified on housing deprivation parameters under SECC 2011; the lists are verified by the respective Gram Sabhas; Awaas+ surveys include eligible families left out. The scheme continues for FY 2024-25 to FY 2028-29 with an additional target of 2 crore houses.",
+    "basis": "PIB Backgrounder, \"Sapno Ka Ghar: Realizing the Dream of Housing for All in Rural India\", 24 September 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2170447"
+   },
+   {
+    "claim": "PMAY-G is implemented by the Ministry of Rural Development; beneficiaries are identified from SECC 2011 and Awaas+ surveys, verified by Gram Sabhas.",
+    "basis": "PIB (Ministry of Rural Development), reply on the Pradhan Mantri Awaas Yojana-Gramin, 11 February 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2101866"
+   }
+  ]
+ },
+ {
+  "id": "n56-5",
+  "point": "56.5",
+  "asOf": "2026-12-22",
+  "stem": "The Urban Infrastructure Development Fund (UIDF), announced in the Union Budget 2023-24, gets its money from",
+  "options": {
+   "a": "a cess on the sale of property in large cities",
+   "b": "banks that fall short of their priority sector lending targets",
+   "c": "bonds that the municipal corporations sell to the public",
+   "d": "a fixed share of the Goods and Services Tax set aside for city governments"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Banks must lend a fixed part of their credit to the **priority sector**. A bank that falls short has to put money into special funds instead, as decided by the Reserve Bank. The UIDF is one such fund, managed by the **National Housing Bank (NHB)**.\n\n- It gives **loans, not grants**, for city works such as water supply, sewerage, roads and parks. State agencies and city bodies use them.\n- It is meant for **Tier 2 and Tier 3 cities**: towns with a population between 50,000 and just under 10 lakh. The metropolitan and mega cities are kept outside.\n- The other three options are wrong because the fund does not rest on a cess, on municipal bonds or on a share of the Goods and Services Tax.\n\nThe rate on these loans is linked to the **Bank Rate**: it is the Bank Rate minus 1.5 per cent.",
+  "facts": [
+   {
+    "claim": "UIDF, following the budget speech for 2023-24, is established through Priority Sector Lending Shortfall, to be used by public agencies to create urban infrastructure in Tier 2 and Tier 3 cities; it is managed by the National Housing Bank, with an initial corpus of Rs. 10,000 crore; focuses on ULBs in the population group of 50,000 to 9,99,999 and keeps metropolitan and mega cities outside its scope; loans repaid in five equal annual instalments; interest: Bank Rate (as on the date of deposit of funds by banks) minus 1.5 per cent; eligible activities include sewerage, water supply, roads and parks.",
+    "basis": "National Housing Bank, \"Urban Infrastructure Development Fund (UIDF)\": https://nhb.org.in/urban-infrastructure-development-fund-uidf/"
+   },
+   {
+    "claim": "The Finance Minister announced that an Urban Infrastructure Development Fund (UIDF) will be established through use of priority sector lending shortfall, managed by the National Housing Bank, and used by public agencies to create urban infrastructure in Tier 2 and Tier 3 cities.",
+    "basis": "PIB, compilation of releases on the Union Budget 2023-24, 1 February 2023: https://static.pib.gov.in/WriteReadData/userfiles/file/ALLRELEASEENGLISH9GCJ.pdf"
+   },
+   {
+    "claim": "Banks reporting shortfall in priority sector lending shall be allocated amounts for contribution to the Rural Infrastructure Development Fund and other funds with NABARD/NHB/SIDBI/MUDRA Ltd., as decided by the Reserve Bank from time to time.",
+    "basis": "Reserve Bank of India, Master Directions on Priority Sector Lending (Targets and Classification), 2025, para 29: https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12799"
+   }
+  ]
+ },
+ {
+  "id": "n56-6",
+  "point": "56.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Urban Challenge Fund, consider the following statements:\n\n1. The Centre pays the full cost of the projects chosen under it.\n\n2. At least half of the cost of a project must be raised from the market.\n\n3. The Central assistance for a project is released in full as soon as the project is approved.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Fund uses public money to bring in more **market money**, so that cities become worthy of credit. Each State has a share based broadly on its population, but every project has to win its place in a **challenge**, that is, by competition.\n\n- **Statement 1: not correct.** Central assistance covers **25 per cent** of the cost of a project.\n- **Statement 2: correct.** A minimum of **50 per cent** must come from sources such as **municipal bonds, bank loans and public-private partnerships**. States, city bodies or others can give the rest.\n- **Statement 3: not correct.** It comes in **three instalments of 30, 50 and 20 per cent**. The second needs at least 40 per cent of the work to be finished, and the third at least 75 per cent.\n\n**What changed after the book:** the Fund was announced in Budget 2025-26, and the Cabinet approved it in February 2026 with ₹1 lakh crore of Central assistance. The guidelines came in April 2026. ₹5,000 crore of the money is for a **guarantee scheme** that backs loans of small cities, and of all cities in the north-eastern and hilly States.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Urban Challenge Fund, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Centre pays the full cost of the projects chosen under it.",
+     "truth": false,
+     "why": "Central assistance covers **25 per cent** of the cost of a project."
+    },
+    {
+     "label": "2",
+     "text": "At least half of the cost of a project must be raised from the market.",
+     "truth": true,
+     "why": "A minimum of **50 per cent** must come from sources such as **municipal bonds, bank loans and public-private partnerships**. States, city bodies or others can give the rest."
+    },
+    {
+     "label": "3",
+     "text": "The Central assistance for a project is released in full as soon as the project is approved.",
+     "truth": false,
+     "why": "It comes in **three instalments of 30, 50 and 20 per cent**. The second needs at least 40 per cent of the work to be finished, and the third at least 75 per cent."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Total Central Assistance of Rs. One lakh crore; CA will cover 25% of the project cost, subject to raising minimum 50% of the project cost from market, including municipal bonds, bank loans and PPPs; the remaining share may be contributed by States, UTs, ULBs or other sources; projects selected through a transparent and competitive challenge mode; funding linked to reforms, milestones and outcomes; Credit Repayment Guarantee Scheme of ₹5,000 crore for first-time loans of cities in Northeastern and Hilly States and smaller ULBs; gives effect to the vision announced in Budget 2025-26.",
+    "basis": "PIB (Cabinet), \"Cabinet approves Rs. One Lakh Crore Urban Challenge Fund to Drive Market-Led Urban Transformation\", 14 February 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227986"
+   },
+   {
+    "claim": "Operational Guidelines for the Urban Challenge Fund were launched on 15 April 2026.",
+    "basis": "PIB (Ministry of Housing and Urban Affairs), \"Guidelines for Urban Challenge Fund\", 23 July 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2288504"
+   },
+   {
+    "claim": "The inter-se allocation of funds among States/UTs shall be broadly based on their respective population. Central Assistance will be released in three instalments in the ratio of 30:50:20; the second on at least 40% physical progress and the third on at least 75% physical progress. Credit Repayment Guarantee Sub-Scheme: ₹5,000 crore, for all urban local bodies in Northeastern and Hilly States/UTs and for small ones elsewhere.",
+    "basis": "Ministry of Housing and Urban Affairs, Operational Guidelines of the Urban Challenge Fund, April 2026, sections 6.1 and 9: https://mohua.gov.in/static/uploads/2026/04/7950afb9b2d5cb773ba3d6c64bde9726.pdf"
+   }
+  ]
+ }
+]

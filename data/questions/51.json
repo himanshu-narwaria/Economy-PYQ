@@ -1,0 +1,1250 @@
+[
+ {
+  "id": "n51-1",
+  "point": "51.2",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Body | Function under the Electricity Act, 2003 |\n| --- | --- | --- |\n| 1. | Central Electricity Regulatory Commission | Fixes the tariff for sending power from one State to another |\n| 2. | State Electricity Regulatory Commission | Sets the technical standards for building power plants and lines |\n| 3. | Appellate Tribunal for Electricity | Hears appeals against the orders of electricity regulatory commissions |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Commissions fix tariffs, the Authority sets technical standards, and the Tribunal hears appeals. The Central commission deals mainly with matters that cross State borders, and a State commission with those inside its State.\n\n- **Pair 1: correct.** It also regulates the tariff of generating companies owned by the Central Government.\n- **Pair 2: not correct.** That is the work of the **Central Electricity Authority**. The State commission fixes tariffs within the State, including the one a home pays.\n- **Pair 3: correct.** It hears appeals against both the Central and the State commissions.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Central Electricity Regulatory Commission – Fixes the tariff for sending power from one State to another",
+     "truth": true,
+     "why": "It also regulates the tariff of generating companies owned by the Central Government."
+    },
+    {
+     "label": "2",
+     "text": "State Electricity Regulatory Commission – Sets the technical standards for building power plants and lines",
+     "truth": false,
+     "why": "That is the work of the **Central Electricity Authority**. The State commission fixes tariffs within the State, including the one a home pays."
+    },
+    {
+     "label": "3",
+     "text": "Appellate Tribunal for Electricity – Hears appeals against the orders of electricity regulatory commissions",
+     "truth": true,
+     "why": "It hears appeals against both the Central and the State commissions."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   },
+   "columns": [
+    "Body",
+    "Function under the Electricity Act, 2003"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Section 79: the Central Commission regulates the tariff of generating companies owned or controlled by the Central Government and determines the tariff for inter-State transmission. Section 86: the State Commission determines the tariff for generation, supply, transmission and wheeling, wholesale, bulk or retail, within the State.",
+    "basis": "Electricity Department, Puducherry, \"Chapter-X - Indian electricity act 2003\": https://electricity.py.gov.in/chapter-x-indian-electricity-act-2003"
+   },
+   {
+    "claim": "Section 73: the Authority specifies the technical standards for construction of electrical plants and electric lines.",
+    "basis": "Electricity Department, Puducherry, \"Chapter-IX - Indian electricity act 2003\": https://electricity.py.gov.in/chapter-ix-indian-electricity-act-2003"
+   },
+   {
+    "claim": "The Tribunal hears appeals against orders of the Central and State electricity regulatory commissions.",
+    "basis": "Appellate Tribunal for Electricity, \"About Aptel\": https://aptel.gov.in/en/about-aptel"
+   }
+  ]
+ },
+ {
+  "id": "n51-2",
+  "point": "51.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the national electricity grid of India, consider the following statements:\n\n1. The southern region was the last of the five regional grids to be joined at a common frequency.\n\n2. The National Load Despatch Centre can carry on the business of trading in electricity.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "When all the regions run at the **same frequency**, the country works as one grid, and power can move in bulk from one region to another. The body that directs this flow is kept out of the business of trading.\n\n- **Statement 1: correct.** This happened on 31 December 2013, through the Raichur-Solapur line. The other four were already joined with one another.\n- **Statement 2: not correct.** The Electricity Act, 2003 bars it from this business. Its job is to plan and direct the flow of power among the regions.\n\nTill then the south was linked with the rest only through high voltage direct current (HVDC) links, so it did not share their frequency. The national centre and the five regional centres are run by Grid Controller of India Limited, known until November 2022 as Power System Operation Corporation Limited (POSOCO).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the national electricity grid of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The southern region was the last of the five regional grids to be joined at a common frequency.",
+     "truth": true,
+     "why": "This happened on 31 December 2013, through the Raichur-Solapur line. The other four were already joined with one another."
+    },
+    {
+     "label": "2",
+     "text": "The National Load Despatch Centre can carry on the business of trading in electricity.",
+     "truth": false,
+     "why": "The Electricity Act, 2003 bars it from this business. Its job is to plan and direct the flow of power among the regions."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The southern grid was connected synchronously on 31 December 2013 by the Raichur-Solapur 765 kV line; the other four regional grids were already connected synchronously; the southern region was linked with them through HVDC links.",
+    "basis": "Energetica India, \"Indian power system - Largest operating synchronous grids in the world\", 2 January 2014: https://energetica-india.net/news/indian-power-system---largest-operating-synchronous-grids-in-the-world-"
+   },
+   {
+    "claim": "With the Raichur-Sholapur link the southern grid was synchronised with the N-E-W grid, forming the national grid.",
+    "basis": "Bharat Heavy Electricals Limited, \"BHEL achieves major landmark; Commissions 765/400 kV Raichur-Sholapur Transmission Link\": https://bhel.com/bhel-achieves-major-landmark-commissions-765400-kv-raichur-sholapur-transmission-link-synchronously"
+   },
+   {
+    "claim": "Section 26: the National Load Despatch Centre is for optimum scheduling and despatch of electricity among the regional centres and shall not engage in the business of trading in electricity.",
+    "basis": "Electricity Department, Puducherry, \"Chapter-V - Indian electricity act 2003\": https://electricity.py.gov.in/chapter-v-indian-electricity-act-2003"
+   },
+   {
+    "claim": "POSOCO changed its name to Grid Controller of India Limited; it operates the national and the five regional load despatch centres.",
+    "basis": "Power Line, \"POSOCO is now Grid Controller of India Limited\", 15 November 2022: https://powerline.net.in/2022/11/15/posoco-is-now-grid-controller-of-india-limited/"
+   }
+  ]
+ },
+ {
+  "id": "n51-3",
+  "point": "51.4",
+  "asOf": "2026-12-22",
+  "stem": "Which one of the following portals shows the payments that electricity distribution companies owe to power generators?",
+  "options": {
+   "a": "PRAAPTI",
+   "b": "MERIT",
+   "c": "DEEP",
+   "d": "Vidyut PRAVAH"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**PRAAPTI** stands for Payment Ratification and Analysis in Power Procurement for bringing Transparency in Invoicing of Generators. It records bills and payments, so that late payers can be seen by all.\n\nMERIT shows how States pick power plants so that the cost of running them stays lowest. DEEP is an electronic bidding portal through which distribution companies buy power. Vidyut PRAVAH shows the price and availability of power.\n\nPRAAPTI was also used to carry out the late payment rules of 2022, under which old dues were to be paid in monthly instalments. **What changed after the book:** in July 2026 the Government told Parliament that those old dues, around ₹1.4 lakh crore in June 2022, had been fully cleared.",
+  "facts": [
+   {
+    "claim": "Full form of PRAAPTI; it captures the invoicing and payment data of generators and the outstanding dues of distribution utilities.",
+    "basis": "Power Line, \"New Payment App\", 8 June 2018: https://powerline.net.in/2018/06/08/new-payment-app/"
+   },
+   {
+    "claim": "The PRAAPTI portal was used for implementation of the late payment surcharge rules of 2022; old dues were to be paid in equated monthly instalments.",
+    "basis": "Outlook Business, \"Discoms' Legacy Dues Reduce To ₹3,300 Cr From ₹1.39 Lakh Cr In 4 Years: Power Min\", 2 April 2026: https://www.outlookbusiness.com/economy-and-policy/discoms-legacy-dues-reduce-to-3300-cr-from-139-lakh-cr-in-4-years-power-min"
+   },
+   {
+    "claim": "Legacy dues of around ₹1.4 lakh crore outstanding as on June 2022 have since been fully cleared.",
+    "basis": "Ministry of Power, replies in the Rajya Sabha, 20 July 2026 (unstarred question no. 144): https://powermin.gov.in/static/uploads/2026/07/b4e769475cde9f2be08c79d0e830c780.pdf"
+   },
+   {
+    "claim": "MERIT tracks merit order despatch, which minimises the sum of generators' operating costs.",
+    "basis": "Energetica India, \"MERIT App and e-Bidding Portal for Utilization of Domestic Coal in IPP Power Stations\", July 2017: https://www.energetica-india.net/news/merit-app-and-e-bidding-portal-for-utilization-of-domestic-coal-in-ipp-power-stations"
+   },
+   {
+    "claim": "DEEP (Discovery of Efficient Electricity Price) is an e-bidding and e-reverse auction portal for short term power procurement by distribution companies.",
+    "basis": "Energetica India, \"Piyush Goyal Launches Deep E-Bidding & E-Reverse Auction Portal\", April 2016: https://www.energetica-india.net/news/piyush-goyal-launches-deep-e-bidding--e-reverse-auction-portal"
+   },
+   {
+    "claim": "Vidyut PRAVAH: electricity price and availability highlights.",
+    "basis": "Ministry of Power, Vidyut PRAVAH, seen on 22 December 2026: https://vidyutpravah.in/"
+   }
+  ]
+ },
+ {
+  "id": "n51-4",
+  "point": "51.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to schemes for electricity distribution in India, consider the following statements:\n\n1. The Integrated Power Development Scheme was meant for villages, while the Deen Dayal Upadhyaya Gram Jyoti Yojana was meant for towns.\n\n2. The Revamped Distribution Sector Scheme gives money to private distribution companies as well.\n\n3. Release of money under the Revamped Distribution Sector Scheme depends on how well the distribution company performs.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Older schemes paid mainly for poles, wires and meters. The Revamped Distribution Sector Scheme (RDSS), launched in July 2021, also asks for reform before it pays.\n\n- **Statement 1: not correct.** It was the other way round. The word \"Gram\" (village) in the second name is a help. Both schemes were closed on 31 March 2022.\n- **Statement 2: not correct.** Only State-owned companies and State power departments can get it. So no smart meters were sanctioned under it for Odisha, whose four companies are private.\n- **Statement 3: correct.** Money is tied to **results**, such as lower losses. Smart meters are a main part of the scheme.\n\nRDSS aims to bring technical and commercial losses down to 12 to 15 per cent for the country as a whole. It also aims to close the gap between what it costs to supply power and what is earned from it. As stated in Parliament in July 2026, the scheme runs up to 31 March 2028.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to schemes for electricity distribution in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Integrated Power Development Scheme was meant for villages, while the Deen Dayal Upadhyaya Gram Jyoti Yojana was meant for towns.",
+     "truth": false,
+     "why": "It was the other way round. The word \"Gram\" (village) in the second name is a help. Both schemes were closed on 31 March 2022."
+    },
+    {
+     "label": "2",
+     "text": "The Revamped Distribution Sector Scheme gives money to private distribution companies as well.",
+     "truth": false,
+     "why": "Only State-owned companies and State power departments can get it. So no smart meters were sanctioned under it for Odisha, whose four companies are private."
+    },
+    {
+     "label": "3",
+     "text": "Release of money under the Revamped Distribution Sector Scheme depends on how well the distribution company performs.",
+     "truth": true,
+     "why": "Money is tied to **results**, such as lower losses. Smart meters are a main part of the scheme."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "IPDS paid for strengthening of sub-transmission and distribution networks and metering in urban areas; under RDSS the release of funds is linked to reforms and results.",
+    "basis": "PIB, Ministry of Power, \"Salient features, implementation and current status of Integrated Power Development Scheme in the country\", 31 March 2022: https://pib.gov.in/PressReleasePage.aspx?PRID=1811898"
+   },
+   {
+    "claim": "DDUGJY: separation of feeders and strengthening of distribution infrastructure in rural areas.",
+    "basis": "Comptroller and Auditor General of India, Report No. 17 of 2025 (on DDUGJY and SAUBHAGYA), paragraph 1.3: https://cag.gov.in/webroot/uploads/download_audit_report/2025/REPORT-NO-17--of-2025-_English-06944e9f0974b28.79742615.pdf"
+   },
+   {
+    "claim": "DDUGJY, IPDS and SAUBHAGYA stand closed as on 31 March 2022; RDSS was launched in July 2021 and aims at losses of 12-15 per cent and a zero gap between cost of supply and revenue.",
+    "basis": "Ministry of Power, replies in the Rajya Sabha, 20 July 2026 (unstarred question no. 144): https://powermin.gov.in/static/uploads/2026/07/b4e769475cde9f2be08c79d0e830c780.pdf"
+   },
+   {
+    "claim": "State-owned distribution companies and State/UT power departments are eligible under RDSS; all four companies of Odisha are private, so no smart metering works were sanctioned.",
+    "basis": "Ministry of Power, replies in the Rajya Sabha, 20 July 2026 (unstarred question no. 146): https://powermin.gov.in/static/uploads/2026/07/b4e769475cde9f2be08c79d0e830c780.pdf"
+   },
+   {
+    "claim": "The sunset date of the scheme is 31 March 2028.",
+    "basis": "Ministry of Power, replies in the Rajya Sabha, 27 July 2026 (unstarred question no. 943): https://www.powermin.gov.in/static/uploads/2026/07/f59419a881df9acc24bed8753f6d9fda.pdf"
+   },
+   {
+    "claim": "Smart meters are a key intervention; release of funds under the scheme is contingent on performance.",
+    "basis": "PIB, Ministry of Power, \"Power Distribution Reforms and Financial Sustainability of DISCOMs\", 30 March 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2246897"
+   }
+  ]
+ },
+ {
+  "id": "n51-5",
+  "point": "51.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Ujwal DISCOM Assurance Yojana (UDAY), launched in 2015, consider the following statements:\n\n1. The scheme asked States to take over 75 per cent of the debt of their distribution companies.\n\n2. The debt so taken over was left out of the States' fiscal deficit for 2015-16 and 2016-17.\n\n3. A State was free to stay out of the scheme.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "UDAY moved old loans from the companies to the States, which could borrow more cheaply: about 8 to 9 per cent, against as much as 14 to 15 per cent. In return the companies had to cut their losses.\n\n- **Statement 1: correct.** This was the debt as on 30 September 2015: 50 per cent of it in 2015-16 and 25 per cent in 2016-17. The States were to raise the money by issuing bonds. A few, such as Gujarat and Uttarakhand, joined only for the reforms and took over no debt.\n- **Statement 2: correct.** The Centre agreed to this, so taking over the debt did not push up the deficit shown for those two years.\n- **Statement 3: correct.** Joining was optional. A State joined through an agreement between the Ministry of Power, the State and its company.\n\nThe States were also to take over any future losses of their companies in a graded manner.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Ujwal DISCOM Assurance Yojana (UDAY), launched in 2015, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The scheme asked States to take over 75 per cent of the debt of their distribution companies.",
+     "truth": true,
+     "why": "This was the debt as on 30 September 2015: 50 per cent of it in 2015-16 and 25 per cent in 2016-17. The States were to raise the money by issuing bonds. A few, such as Gujarat and Uttarakhand, joined only for the reforms and took over no debt."
+    },
+    {
+     "label": "2",
+     "text": "The debt so taken over was left out of the States' fiscal deficit for 2015-16 and 2016-17.",
+     "truth": true,
+     "why": "The Centre agreed to this, so taking over the debt did not push up the deficit shown for those two years."
+    },
+    {
+     "label": "3",
+     "text": "A State was free to stay out of the scheme.",
+     "truth": true,
+     "why": "Joining was optional. A State joined through an agreement between the Ministry of Power, the State and its company."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "States take over 75 per cent of the debt as on 30 September 2015, 50 per cent in 2015-16 and 25 per cent in 2016-17, by issuing bonds; it is not counted in the fiscal deficit of 2015-16 and 2016-17; adopting UDAY is optional; tripartite agreement between the Ministry of Power, the State and the company; interest cost falls to around 8-9 per cent from as high as 14-15 per cent; States take over future losses in a graded manner.",
+    "basis": "PMIndia, \"UDAY (Ujwal DISCOM Assurance Yojana) for financial turnaround of Power Distribution Companies\", 5 November 2015: https://www.pmindia.gov.in/en/news_updates/uday-ujwal-discom-assurance-yojana-for-financial-turnaround-of-power-distribution-companies/"
+   },
+   {
+    "claim": "States such as Karnataka, Gujarat, Uttarakhand, Manipur and Puducherry joined without taking over any debt, but agreed on the commitments to operational changes.",
+    "basis": "CARE Ratings, \"The UDAY Scheme\": https://www.careratings.com/uploads/newsfiles/The%20UDAY%20Scheme.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n51-6",
+  "point": "51.7",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Electricity Act, 2003 does not allow more than one distribution company to serve the same area.\n\n**Statement II:**  \nThe Draft Electricity (Amendment) Bill, 2025 proposed that a distribution company could supply power through another company's network.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The difference between the law and the proposal is about the **wires**, not about the number of companies. The idea is that buyers can choose a supplier without a second set of wires being built.\n\n- **Statement I: not correct.** It allows two or more, but each has to supply power through **its own network**. A second network adds to the cost, and in most States a single company serves an area.\n- **Statement II: correct.** The company that uses the wires would pay charges set by the State commission.\n\n**What changed after the book:** the Ministry of Power released this draft in October 2025. A Bill of 2022 with the same idea lapsed when the 17th Lok Sabha ended. When this was checked in December 2026, the draft of 2025 was still a proposal and not a law.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Electricity Act, 2003 does not allow more than one distribution company to serve the same area.",
+     "truth": false,
+     "why": "It allows two or more, but each has to supply power through **its own network**. A second network adds to the cost, and in most States a single company serves an area."
+    },
+    {
+     "label": "2",
+     "text": "The Draft Electricity (Amendment) Bill, 2025 proposed that a distribution company could supply power through another company's network.",
+     "truth": true,
+     "why": "The company that uses the wires would pay charges set by the State commission."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 14: a licence may be granted to two or more persons for distribution through their own distribution system within the same area.",
+    "basis": "Electricity Department, Puducherry, \"Chapter-IV - Indian electricity act 2003\": https://electricity.py.gov.in/chapter-iv-indian-electricity-act-2003"
+   },
+   {
+    "claim": "The draft was released in October 2025; a company may supply using the network of another on payment of charges set by the State commission; own networks lead to duplication and raise costs; in most States one company serves all consumers in an area; the 2022 Bill lapsed with the dissolution of the 17th Lok Sabha.",
+    "basis": "PRS Legislative Research, \"The Draft Electricity (Amendment) Bill, 2025\": https://prsindia.org/billtrack/the-draft-electricity-amendment-bill-2025"
+   },
+   {
+    "claim": "The 2022 Bill would have removed the need for each company to use its own network.",
+    "basis": "PRS Legislative Research, \"The Electricity (Amendment) Bill, 2022\": https://prsindia.org/billtrack/the-electricity-amendment-bill-2022"
+   },
+   {
+    "claim": "No electricity Bill is among those listed for introduction or passing in the Winter Session of 2026.",
+    "basis": "PRS Legislative Research, \"Parliament Session Alert, Winter Session 2026\", 18 December 2026: https://prsindia.org/files/parliament/session_track/2026/session_alert/Session_Alert-WS_2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n51-7",
+  "point": "51.8",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Deen Dayal Upadhyaya Gram Jyoti Yojana paid for separate power lines (feeders) for farms and for other users in villages.\n\n**Statement II:**  \nUnder the definition used at the time, a village could be counted as electrified even if only 10 per cent of its homes had power.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both statements are facts about rural electrification, but they are about different problems. Separate feeders were about the **quality and timing** of supply. The 10 per cent rule was about how villages were counted.\n\n- **Statement I: correct.** With separate feeders, farms can be given power at fixed hours while homes and shops get it all the time.\n- **Statement II: correct.** So an \"electrified\" village could still have many dark homes.\n\nIn October 2017 about 4 crore of nearly 18 crore rural homes still had no power. That is why the next scheme, Saubhagya, looked at homes and not at villages.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Deen Dayal Upadhyaya Gram Jyoti Yojana paid for separate power lines (feeders) for farms and for other users in villages.",
+     "truth": true,
+     "why": "With separate feeders, farms can be given power at fixed hours while homes and shops get it all the time."
+    },
+    {
+     "label": "2",
+     "text": "Under the definition used at the time, a village could be counted as electrified even if only 10 per cent of its homes had power.",
+     "truth": true,
+     "why": "So an \"electrified\" village could still have many dark homes."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "DDUGJY: separation of agriculture and non-agriculture feeders.",
+    "basis": "Comptroller and Auditor General of India, Report No. 17 of 2025 (on DDUGJY and SAUBHAGYA), paragraph 1.3: https://cag.gov.in/webroot/uploads/download_audit_report/2025/REPORT-NO-17--of-2025-_English-06944e9f0974b28.79742615.pdf"
+   },
+   {
+    "claim": "The core objective of separate feeders is regulated supply to agricultural consumers and continuous supply to non-agricultural consumers in rural areas.",
+    "basis": "Comptroller and Auditor General of India, Report No. 17 of 2025 (on DDUGJY and SAUBHAGYA), footnote 23: https://cag.gov.in/webroot/uploads/download_audit_report/2025/REPORT-NO-17--of-2025-_English-06944e9f0974b28.79742615.pdf"
+   },
+   {
+    "claim": "A village was considered electrified even with electrification of 10 per cent of households as per the then adopted definition; as on 10 October 2017, 4.04 crore of 17.94 crore rural households were un-electrified; SAUBHAGYA was launched accordingly.",
+    "basis": "Comptroller and Auditor General of India, Report No. 17 of 2025 (on DDUGJY and SAUBHAGYA), paragraph 1.4: https://cag.gov.in/webroot/uploads/download_audit_report/2025/REPORT-NO-17--of-2025-_English-06944e9f0974b28.79742615.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n51-8",
+  "point": "51.9",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Pradhan Mantri Sahaj Bijli Har Ghar Yojana (Saubhagya), consider the following statements:\n\n1. In rural areas, it covered all households without electricity that were willing to take a connection.\n\n2. In urban areas, it covered all households without electricity, rich or poor.\n\n3. For homes in remote places, it provided stand-alone solar systems.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The aim of Saubhagya was a connection in every home, so its unit was the **household**. But it did not treat villages and towns alike.\n\n- **Statement 1: correct.** In villages there was no test of income.\n- **Statement 2: not correct.** In towns it was only for **poor** households.\n- **Statement 3: correct.** This was done where taking the grid there was not possible or cost too much.\n\nSo two statements are correct. The scheme was launched in October 2017 and closed on 31 March 2022. Homes that had been missed could later get a connection under the Revamped Distribution Sector Scheme.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Pradhan Mantri Sahaj Bijli Har Ghar Yojana (Saubhagya), consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In rural areas, it covered all households without electricity that were willing to take a connection.",
+     "truth": true,
+     "why": "In villages there was no test of income."
+    },
+    {
+     "label": "2",
+     "text": "In urban areas, it covered all households without electricity, rich or poor.",
+     "truth": false,
+     "why": "In towns it was only for **poor** households."
+    },
+    {
+     "label": "3",
+     "text": "For homes in remote places, it provided stand-alone solar systems.",
+     "truth": true,
+     "why": "This was done where taking the grid there was not possible or cost too much."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Launched in October 2017; connections to all willing un-electrified households in rural areas and all willing poor un-electrified households in urban areas; closed on 31 March 2022; left-out households are supported under RDSS.",
+    "basis": "PIB, Ministry of Power, \"Steps taken to achieve 100 per cent electrification of all households in the country\", 6 December 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1983087"
+   },
+   {
+    "claim": "Solar based standalone systems for un-electrified households in remote and inaccessible villages where grid extension was not feasible or cost effective.",
+    "basis": "Comptroller and Auditor General of India, Report No. 17 of 2025 (on DDUGJY and SAUBHAGYA), paragraph 1.4: https://cag.gov.in/webroot/uploads/download_audit_report/2025/REPORT-NO-17--of-2025-_English-06944e9f0974b28.79742615.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n51-9",
+  "point": "51.10",
+  "asOf": "2026-12-22",
+  "stem": "With reference to energy efficiency programmes in India, consider the following statements:\n\n1. Under the Perform, Achieve and Trade scheme, a plant that saved more energy than its target could sell certificates for the extra saving.\n\n2. The UJALA programme gave LED bulbs to homes with a subsidy from the Union Budget.\n\n3. Colour televisions sold in India have to carry a star label showing how efficiently they use energy.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 3 only",
+   "c": "1 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The three programmes use three different tools: a market for large plants, bulk buying for homes, and information for buyers.\n\n- **Statement 1: correct.** These are Energy Saving Certificates. A plant that missed its target had to buy them.\n- **Statement 2: not correct.** It was a **zero-subsidy** programme. A public sector company, Energy Efficiency Services Limited, added up the demand and bought in bulk, which brought the price down.\n- **Statement 3: correct.** They have been on the compulsory list for some years, along with goods such as air conditioners and refrigerators. For some other goods, such as washing machines, the label was still voluntary in 2023.\n\n**What changed after the book:** from 1 January 2026 the star label is compulsory for LPG gas stoves too. In December 2025 several large industries, such as cement and aluminium, were moved from Perform, Achieve and Trade to the Carbon Credit Trading Scheme.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to energy efficiency programmes in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the Perform, Achieve and Trade scheme, a plant that saved more energy than its target could sell certificates for the extra saving.",
+     "truth": true,
+     "why": "These are Energy Saving Certificates. A plant that missed its target had to buy them."
+    },
+    {
+     "label": "2",
+     "text": "The UJALA programme gave LED bulbs to homes with a subsidy from the Union Budget.",
+     "truth": false,
+     "why": "It was a **zero-subsidy** programme. A public sector company, Energy Efficiency Services Limited, added up the demand and bought in bulk, which brought the price down."
+    },
+    {
+     "label": "3",
+     "text": "Colour televisions sold in India have to carry a star label showing how efficiently they use energy.",
+     "truth": true,
+     "why": "They have been on the compulsory list for some years, along with goods such as air conditioners and refrigerators. For some other goods, such as washing machines, the label was still voluntary in 2023."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Targets for reducing energy use per unit of production; certificates are issued or have to be purchased after verification.",
+    "basis": "PIB, Ministry of Power, \"Status of Implementation of National Mission for Enhanced Energy Efficiency (NMEEE)\", 29 March 2022: https://pib.gov.in/Pressreleaseshare.aspx?PRID=1811051"
+   },
+   {
+    "claim": "Industries that exceeded the targets earned Energy Saving Certificates for trading; in December 2025 aluminium, cement and other sectors were moved to the Carbon Credit Trading Scheme.",
+    "basis": "PIB, \"National Energy Conservation Day: Saving Energy, Securing Future\", 14 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251214730501.pdf"
+   },
+   {
+    "claim": "UJALA is a zero-subsidy domestic lighting programme.",
+    "basis": "PIB, \"UJALA: 10 Years of Energy-Efficient Lighting\", 6 January 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jan/doc202516481801.pdf"
+   },
+   {
+    "claim": "Energy Efficiency Services Limited aggregated demand and procured in bulk; aggregation, bulk procurement and scale brought a dramatic fall in price.",
+    "basis": "PIB, \"From Darkness to Light\" (booklet on UJALA): https://static.pib.gov.in/WriteReadData/userfiles/UJALA%20.pdf"
+   },
+   {
+    "claim": "Colour televisions were among the products with mandatory star rating as of August 2018, along with room air conditioners and frost free refrigerators.",
+    "basis": "Comptroller and Auditor General of India, Report No. 3 of 2020, Chapter 5, footnote 3: https://cag.gov.in/uploads/download_audit_report/2020/9)%20Chapter%205-of-3-2020-union-05f808dc1340004.78195812.pdf"
+   },
+   {
+    "claim": "Mandatory list: colour television, deep freezers, room air conditioners and others; voluntary list: domestic gas stove, washing machine and others.",
+    "basis": "Bureau of Energy Efficiency slides on PIB, 20 October 2023: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/oct/doc20231020263201.pdf"
+   },
+   {
+    "claim": "Star labelling of domestic LPG stoves is mandatory from 1 January 2026.",
+    "basis": "The Tribune, \"AC-type efficiency star ratings now for LPG stoves\", 2025: https://www.tribuneindia.com/news/india/ac-type-efficiency-star-ratings-now-for-lpg-stoves"
+   }
+  ]
+ },
+ {
+  "id": "n51-10",
+  "point": "51.11",
+  "asOf": "2026-12-22",
+  "stem": "With reference to green credits for tree planting under the Green Credit Programme, consider the following statements:\n\n1. Credits are issued as soon as the saplings are planted.\n\n2. A company can use the credits towards its duty to plant trees in place of forest land it has taken.\n\n3. Credits can be freely bought and sold in a market.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The rules for tree planting reward trees that have **survived**, not trees that were merely planted.\n\n- **Statement 1: not correct.** They come only after **five years** of care, and only if the tree cover (canopy density) has reached at least 40 per cent. Each tree more than five years old then earns one credit.\n- **Statement 2: correct.** This duty is called **compensatory afforestation**. The credits can also count towards corporate social responsibility or planting that a law asks for, but each credit can be used only once.\n- **Statement 3: not correct.** They cannot be traded. They can be passed on only between a holding company and its subsidiaries.\n\n**What changed after the book:** these rules are of 29 August 2025. The earlier ones, of February 2024, asked for 1,100 trees on each hectare, gave credits after two years and let them be traded.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to green credits for tree planting under the Green Credit Programme, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Credits are issued as soon as the saplings are planted.",
+     "truth": false,
+     "why": "They come only after **five years** of care, and only if the tree cover (canopy density) has reached at least 40 per cent. Each tree more than five years old then earns one credit."
+    },
+    {
+     "label": "2",
+     "text": "A company can use the credits towards its duty to plant trees in place of forest land it has taken.",
+     "truth": true,
+     "why": "This duty is called **compensatory afforestation**. The credits can also count towards corporate social responsibility or planting that a law asks for, but each credit can be used only once."
+    },
+    {
+     "label": "3",
+     "text": "Credits can be freely bought and sold in a market.",
+     "truth": false,
+     "why": "They cannot be traded. They can be passed on only between a holding company and its subsidiaries."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Credits issued after 5 years of restoration on achieving at least 40 per cent canopy density, one credit per tree older than 5 years; used once for compensatory afforestation, CSR obligations or statutory plantation requirements.",
+    "basis": "PIB, Ministry of Environment, Forest and Climate Change, \"Year-end Review 2025\", paragraph 12.1, 31 December 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2210100"
+   },
+   {
+    "claim": "Methodology of 29 August 2025: credits non-tradable and non-transferable except between a holding company and its subsidiaries; the methodology of February 2024 asked for 1,100 trees per hectare and gave credits after two years, which could be traded.",
+    "basis": "Mongabay India, \"Green credit rules tweaked to favour canopy cover, remove trade provision\", 4 September 2025: https://india.mongabay.com/2025/09/green-credit-rules-tweaked-to-favour-canopy-cover-remove-trade-provision/"
+   }
+  ]
+ },
+ {
+  "id": "n51-11",
+  "point": "51.12",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Renewable Consumption Obligation in India, consider the following statements:\n\n1. A distribution company that falls short can make up by buying renewable energy certificates.\n\n2. It can apply to a large factory that runs on power from its own captive plant.\n\n3. Power from nuclear plants counts as renewable power for meeting the obligation.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The obligation says that a fixed share of the electricity used must come from **renewable** sources. It falls on companies that supply power to buyers, and on some large users.\n\n- **Statement 1: correct.** It can also pay a **buyout price** instead.\n- **Statement 2: correct.** It covers distribution companies, and also large users named under the Energy Conservation Act, 2001 that run on captive power or buy power directly from a producer (open access).\n- **Statement 3: not correct.** Nuclear power is left out of the total on which the obligation is worked out, and it cannot be used to meet the obligation either.\n\n**What changed after the book:** a notification of 27 September 2025 took the place of the one of October 2023. The share to be met rises every year up to 2029-30.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Renewable Consumption Obligation in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A distribution company that falls short can make up by buying renewable energy certificates.",
+     "truth": true,
+     "why": "It can also pay a **buyout price** instead."
+    },
+    {
+     "label": "2",
+     "text": "It can apply to a large factory that runs on power from its own captive plant.",
+     "truth": true,
+     "why": "It covers distribution companies, and also large users named under the Energy Conservation Act, 2001 that run on captive power or buy power directly from a producer (open access)."
+    },
+    {
+     "label": "3",
+     "text": "Power from nuclear plants counts as renewable power for meeting the obligation.",
+     "truth": false,
+     "why": "Nuclear power is left out of the total on which the obligation is worked out, and it cannot be used to meet the obligation either."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Applies to all distribution licensees and to designated consumers who use captive power or open access; shortfall can be met by renewable energy certificates or payment of the buyout price; electricity from nuclear sources is excluded from the consumption counted, and is not eligible towards compliance.",
+    "basis": "Bureau of Energy Efficiency, \"Operational Procedures for Renewable Consumption Obligation Compliance Mechanism\" (draft, 2026): https://jmkresearch.com/wp-content/uploads/2026/02/Draft-Operational-Procedures-for-RCO-Compliance-Mechanism_BEE.pdf"
+   },
+   {
+    "claim": "Notification dated 27 September 2025 under the Energy Conservation Act, 2001 supersedes the one dated 20 October 2023; the total share rises each year from 2024-25 to 2029-30; certificates or buyout can make good a shortfall.",
+    "basis": "King Stubb & Kasiva, \"Revised Renewable Consumption Obligation (RCO) Guidelines, 2025\", 14 October 2025: https://ksandk.com/newsletter/revised-renewable-consumption-obligation-rco-guidelines-2025/"
+   }
+  ]
+ },
+ {
+  "id": "n51-12",
+  "point": "51.12",
+  "asOf": "2026-12-22",
+  "stem": "With reference to nuclear power in India under the law passed in December 2025, consider the following statements:\n\n1. An Indian private company can own and run a nuclear power plant if it gets a licence.\n\n2. Reprocessing of spent nuclear fuel is kept for the Central Government and its institutions.\n\n3. Appeals under this law can go to the Appellate Tribunal for Electricity.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The law opened power plants to private companies, but kept the **sensitive** parts of the nuclear fuel cycle with the Centre. Its short name is SHANTI: Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India.\n\n- **Statement 1: correct.** The licence comes from the Central Government. A company set up outside India cannot apply for one.\n- **Statement 2: correct.** Handling of highly radioactive waste and the making of heavy water are kept for them too.\n- **Statement 3: correct.** So the tribunal set up under the Electricity Act, 2003 has got a new area of work.\n\n**What changed after the book:** all of this. The Act repeals the Atomic Energy Act, 1962 and the Civil Liability for Nuclear Damage Act, 2010. In July 2026 the Government said that it would take up private applications after the rules under the Act are notified. Draft rules were put out for comment in August 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to nuclear power in India under the law passed in December 2025, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An Indian private company can own and run a nuclear power plant if it gets a licence.",
+     "truth": true,
+     "why": "The licence comes from the Central Government. A company set up outside India cannot apply for one."
+    },
+    {
+     "label": "2",
+     "text": "Reprocessing of spent nuclear fuel is kept for the Central Government and its institutions.",
+     "truth": true,
+     "why": "Handling of highly radioactive waste and the making of heavy water are kept for them too."
+    },
+    {
+     "label": "3",
+     "text": "Appeals under this law can go to the Appellate Tribunal for Electricity.",
+     "truth": true,
+     "why": "So the tribunal set up under the Electricity Act, 2003 has got a new area of work."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Privately owned companies and joint ventures, but not companies incorporated outside India, can apply to the central government for a licence to build, own and operate a nuclear power plant.",
+    "basis": "Norton Rose Fulbright, \"SHANTI Act 2025: Rewiring India's Nuclear Liability and Regulatory Architecture\": https://www.nortonrosefulbright.com/en/knowledge/publications/dbff80e4/shanti-act-2025-rewiring-india-s-nuclear-liability-and-regulatory-architecture"
+   },
+   {
+    "claim": "Reserved for the Central Government or its wholly owned institutions: management of spent fuel such as reprocessing, high-level waste handling, and production and upgradation of heavy water. The Appellate Tribunal for Electricity hears appeals.",
+    "basis": "PIB, \"The Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India (SHANTI) Bill, 2025\", 19 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251219739001.pdf"
+   },
+   {
+    "claim": "Rules are in the drafting stage and applications from private parties will be considered after they are notified.",
+    "basis": "PIB, Department of Atomic Energy, \"Parliament Question: Private Sector Participation in Nuclear Energy\", 23 July 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2288299"
+   },
+   {
+    "claim": "The Act repeals the Atomic Energy Act, 1962 and the Civil Liability for Nuclear Damage Act, 2010; public consultation on the draft rules began in August 2026.",
+    "basis": "World Nuclear News, \"India begins public consultation on SHANTI Bill rules\", 17 August 2026: https://www.world-nuclear-news.org/articles/india-begins-public-consultation-on-shanti-bill-rules"
+   }
+  ]
+ },
+ {
+  "id": "n51-13",
+  "point": "51.13",
+  "asOf": "2026-12-22",
+  "stem": "With reference to central financial support under the PM Surya Ghar: Muft Bijli Yojana, consider the following statements:\n\n1. A rooftop solar plant with no link to the electricity grid also qualifies for it.\n\n2. A household can take part without paying for the plant, if a service company installs and owns it.\n\n3. Housing societies can also get it, for plants that serve their common facilities.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The support is for homes, and for solar plants that are tied to the grid. The household itself can pay for the plant at the start, or a company can do so on its behalf.\n\n- **Statement 1: not correct.** The plant has to be **connected to the grid**. One that is connected but does not send power into the grid can qualify if the electricity regulator approves.\n- **Statement 2: correct.** Such a firm is a Renewable Energy Service Company (RESCO). The household pays this firm for the power used. After at least five years it may become the owner, if the agreement says so.\n- **Statement 3: correct.** The support is ₹18,000 a kilowatt, a little more in special category States, for plants up to 500 kilowatts.\n\nThe scheme was approved in February 2024. Its guidelines set the period up to 31 March 2027.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to central financial support under the PM Surya Ghar: Muft Bijli Yojana, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A rooftop solar plant with no link to the electricity grid also qualifies for it.",
+     "truth": false,
+     "why": "The plant has to be **connected to the grid**. One that is connected but does not send power into the grid can qualify if the electricity regulator approves."
+    },
+    {
+     "label": "2",
+     "text": "A household can take part without paying for the plant, if a service company installs and owns it.",
+     "truth": true,
+     "why": "Such a firm is a Renewable Energy Service Company (RESCO). The household pays this firm for the power used. After at least five years it may become the owner, if the agreement says so."
+    },
+    {
+     "label": "3",
+     "text": "Housing societies can also get it, for plants that serve their common facilities.",
+     "truth": true,
+     "why": "The support is ₹18,000 a kilowatt, a little more in special category States, for plants up to 500 kilowatts."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Central financial assistance is for grid connected plants; systems connected but not feeding into the grid are eligible if the regulatory commission approves; off-grid installations are not eligible; group housing societies and residential welfare associations get ₹18,000 a kilowatt (₹19,800 in special category States) for common facilities up to 500 kilowatts.",
+    "basis": "Ministry of New and Renewable Energy, \"Guidelines for PM-Surya Ghar: Muft Bijli Yojana, Central Financial Assistance to Residential Consumers\", 7 June 2024: https://jbvnl.co.in/SOLAR/Operational%20Guidelines%20to%20PM%20Suryaghar%207%20June%2024.pdf"
+   },
+   {
+    "claim": "RESCO mode: the consumer does not fund the initial investment and is not the owner for at least 5 years; pays only for the electricity consumed; ownership may be transferred after the project period; scheme approved on 29 February 2024, period till 31 March 2027.",
+    "basis": "Ministry of New and Renewable Energy, \"Guidelines for PM Surya Ghar: Muft Bijli Yojana, RESCO, Utility Led Aggregation Models and Payment Security Mechanism\", December 2024: https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2024/12/20241230101814137.pdf"
+   },
+   {
+    "claim": "The rates and the 500 kilowatt limit were the same in September 2026.",
+    "basis": "SolarQuarter, \"PM-Surya Ghar Scheme: MNRE Details Rooftop Solar Subsidy Guidelines For Residential Consumers\", 1 September 2026: https://solarquarter.com/2026/09/01/pm-surya-ghar-scheme-mnre-details-rooftop-solar-subsidy-guidelines-for-residential-consumers/"
+   }
+  ]
+ },
+ {
+  "id": "n51-14",
+  "point": "51.14",
+  "asOf": "2026-12-22",
+  "stem": "For the ethanol supply year 2026-27, the tender of the oil marketing companies allowed ethanol made from C-heavy molasses but not from B-heavy molasses or sugarcane juice. Which one of the following best explains this difference?",
+  "options": {
+   "a": "C-heavy molasses gives more litres of ethanol from each tonne than B-heavy molasses.",
+   "b": "C-heavy molasses comes from the milling of maize and rice, not of sugarcane.",
+   "c": "C-heavy molasses is what is left when no more sugar can be profitably crystallised.",
+   "d": "Ethanol from C-heavy molasses is not counted in the target for blending with petrol."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "C-heavy (final) molasses is the **end by-product** of a sugar mill, so making ethanol from it does not take sugar away from the market. B-heavy molasses and cane juice are still rich in sugar. Using them for ethanol means less sugar.\n\nC-heavy molasses in fact gives less ethanol: about 225 litres a tonne, against about 300 from B-heavy molasses.\n\n**What changed after the book:** with worries about the supply and price of sugar, the Government set the diversion of sugar for ethanol at zero for November 2026 to October 2027. In that tender, ethanol can still come from grains such as maize and rice.",
+  "facts": [
+   {
+    "claim": "Tender dated 16 October 2026 for November 2026 to October 2027; sugar diversion at zero amid concerns over sugar availability and prices; C-heavy molasses, maize, damaged food grains and surplus rice allowed; sugarcane juice, sugar syrup and B-heavy molasses barred.",
+    "basis": "The Federal, \"India sets zero sugar diversion for ethanol in 2026-27, floats 1,100 crore-litre tender\", 17 October 2026: https://thefederal.com/category/business/india-sets-zero-sugar-diversion-ethanol-2026-27-259885"
+   },
+   {
+    "claim": "C molasses (final molasses) is the end by-product of the processing in the sugar factory; it does not crystallize.",
+    "basis": "Feedipedia, \"Sugarcane molasses\": https://www.feedipedia.org/node/561"
+   },
+   {
+    "claim": "Final molasses is the residual syrup from which no crystalline sucrose can be obtained by simple means.",
+    "basis": "Food and Agriculture Organization, J.M. Paturau, \"Alternative uses of sugarcane and its byproducts in agroindustries\": https://www.fao.org/3/s8850e/S8850E03.htm"
+   },
+   {
+    "claim": "B-heavy molasses, sugarcane juice and syrup are sugar rich feedstocks; Table 4.1: ethanol per tonne is 300 litres from B molasses and 225 litres from C molasses.",
+    "basis": "NITI Aayog and Ministry of Petroleum and Natural Gas, \"Roadmap for Ethanol Blending in India 2020-25\", June 2021: https://www.niti.gov.in/sites/default/files/2021-06/EthanolBlendingInIndia_compressed.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n51-15",
+  "point": "51.15",
+  "asOf": "2026-12-22",
+  "stem": "The compressed biogas obligation asks for a fixed share of compressed biogas to be blended with natural gas. Which one of the following has to meet this obligation?",
+  "options": {
+   "a": "Fertiliser companies that use natural gas",
+   "b": "Power stations that run on natural gas",
+   "c": "Companies that import liquefied natural gas",
+   "d": "City gas distribution companies"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The obligation is worked out on two kinds of gas: compressed natural gas (CNG) for vehicles and piped natural gas for homes. Both are sold by **city gas distribution companies**.\n\nIt was voluntary till 2024-25 and became compulsory from 2025-26. The share is 3 per cent in 2026-27, 4 per cent in 2027-28 and 5 per cent from 2028-29. Compressed biogas is made from waste such as cattle dung, crop residue and food waste. One aim is to import less gas.\n\n**What changed after the book:** in August 2026 the Union Cabinet approved GOBARdhan as a national scheme for compressed biogas, under the Ministry of Petroleum and Natural Gas. It offers producers an assured buyer and a price fixed by the Government.",
+  "facts": [
+   {
+    "claim": "Mandatory blending in the CNG (transport) and PNG (domestic) segments of the city gas distribution sector; voluntary till 2024-25, mandatory from 2025-26; 1, 3 and 4 per cent for 2025-26, 2026-27 and 2027-28, and 5 per cent from 2028-29; one aim is to replace imported liquefied natural gas.",
+    "basis": "PIB, Ministry of Petroleum and Natural Gas, \"Government announces mandatory blending of Compressed Bio-Gas in CNG (Transport) & PNG (Domestic) segments of CGD Sector\", 25 November 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1979705"
+   },
+   {
+    "claim": "The share of compressed biogas that city gas distribution entities must supply is 3 per cent of CNG and domestic piped gas sold in 2026-27.",
+    "basis": "Petroleum and Natural Gas Regulatory Board, CBG Cell, \"CBG sales, Plant Pipeline Connectivity Performance, H1: FY 2026-27\", November 2026: https://pngrb.gov.in/pdf/CBG/20261104_CBG_pipeline.pdf"
+   },
+   {
+    "claim": "GOBARdhan approved on 6 August 2026 under the Ministry of Petroleum and Natural Gas, with assured offtake and an administered price.",
+    "basis": "PIB, \"GOBARdhan: Fuelling Clean Energy and Rural Growth\", 6 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202686946301.pdf"
+   },
+   {
+    "claim": "Feedstock: cattle dung, crop residue, food waste and other biomass; assured offtake and administered price.",
+    "basis": "KNN India, \"GOBARdhan Scheme: Govt Offers Assured CBG Offtake, Administered Price And Capital Support\", 22 September 2026: https://knnindia.co.in/news/newsdetails/economy//gobardhan-scheme-govt-offers-assured-cbg-offtake-administered-price-and-capital-support"
+   }
+  ]
+ },
+ {
+  "id": "n51-16",
+  "point": "51.16",
+  "asOf": "2026-12-22",
+  "stem": "India's targets for blending sustainable aviation fuel start with international flights, in 2027. This choice is most closely linked to which one of the following?",
+  "options": {
+   "a": "The mandatory phase of the global scheme to offset aviation emissions",
+   "b": "The cap on aviation emissions fixed for each country by the Paris Agreement",
+   "c": "The European Union's carbon border levy on goods such as steel and cement",
+   "d": "The phase-down of climate-warming gases agreed under the Montreal Protocol"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The scheme is **CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation. It belongs to the International Civil Aviation Organization and deals with carbon dioxide from international flights. Its mandatory phase begins in 2027, and Indian airlines have to offset from then on.\n\nThe use of sustainable aviation fuel can bring down what an airline has to offset. The targets are 1 per cent in 2027, 2 per cent in 2028 and 5 per cent in 2030.\n\n**What changed after the book:** in April 2026 the order that regulates the sale of aviation fuel was widened to cover fuel blended with sustainable aviation fuel. A draft national policy reported in November 2026 proposes to make blending compulsory. It was still a draft when this was checked in December 2026.",
+  "facts": [
+   {
+    "claim": "CORSIA is a scheme of the International Civil Aviation Organization for CO2 emissions from international civil aviation; for Indian operators the offsetting requirements apply from 2027, the mandatory (second) phase.",
+    "basis": "PIB, Ministry of Civil Aviation, \"Measures taken to address CO2 emissions from Civil Aviation\", 13 December 2021: https://pib.gov.in/PressReleasePage.aspx?PRID=1780858"
+   },
+   {
+    "claim": "The Government links preparedness for sustainable aviation fuel with compliance with CORSIA; demand is expected from 2027 onwards.",
+    "basis": "PIB, Ministry of Civil Aviation, \"Minister Ram Mohan Naidu reviews India's preparedness for SAF and CORSIA implementation\", 29 July 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2291473"
+   },
+   {
+    "claim": "Use of the fuel can reduce offsetting requirements; indicative targets for international flights of 1 per cent in 2027, 2 per cent in 2028 and 5 per cent in 2030; the ATF control order was amended to cover blended fuel.",
+    "basis": "Akashvani News, \"Government Brings SAF-Blended Aviation Fuel Under ATF Control Order\", 24 April 2026: https://newsonair.gov.in/government-brings-saf-blended-aviation-fuel-under-atf-control-order/"
+   },
+   {
+    "claim": "The indicative targets start with international flights.",
+    "basis": "PIB, Ministry of Petroleum and Natural Gas, \"Government announces mandatory blending of Compressed Bio-Gas in CNG (Transport) & PNG (Domestic) segments of CGD Sector\", 25 November 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1979705"
+   },
+   {
+    "claim": "The draft National Policy on Sustainable Aviation Fuels proposes mandatory blending from 2027.",
+    "basis": "Business Today, \"Aircraft to run on 40% green fuel by 2040? India proposes mandatory SAF blending from 2027\", 5 November 2026: https://businesstoday.in/latest/economy/story/aircraft-to-run-on-40-green-fuel-by-2040-india-proposes-mandatory-saf-blending-from-2027-565820-2026-11-05"
+   }
+  ]
+ },
+ {
+  "id": "n51-17",
+  "point": "51.17",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Fuel | What it is |\n| --- | --- | --- |\n| 1. | LNG | Natural gas kept as a liquid, suited to heavy vehicles that travel far |\n| 2. | HCNG | Compressed natural gas with hydrogen blended in it |\n| 3. | E85 | Petrol with 15 per cent ethanol blended in it |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "All three pairs",
+   "d": "None of the pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "In names such as E20 and E85, the number tells the share of **ethanol**, not of petrol.\n\n- **Pair 1: correct.** LNG is liquefied natural gas. Compressed gas suits cars and city buses better, as a heavy truck running on it has to stop often to refill.\n- **Pair 2: correct.** It can be sold from CNG pumps with small changes. A trial on Delhi buses began in October 2020.\n- **Pair 3: not correct.** It is the reverse: 80 to 85 per cent is **ethanol**, and only the rest is petrol. It is meant only for flex-fuel vehicles.\n\nSo two pairs are correctly matched. **What changed after the book:** E85 went on sale in June 2026, at 48 petrol pumps to start with. A flex-fuel vehicle can run on blends from E20 to E100.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "LNG – Natural gas kept as a liquid, suited to heavy vehicles that travel far",
+     "truth": true,
+     "why": "LNG is liquefied natural gas. Compressed gas suits cars and city buses better, as a heavy truck running on it has to stop often to refill."
+    },
+    {
+     "label": "2",
+     "text": "HCNG – Compressed natural gas with hydrogen blended in it",
+     "truth": true,
+     "why": "It can be sold from CNG pumps with small changes. A trial on Delhi buses began in October 2020."
+    },
+    {
+     "label": "3",
+     "text": "E85 – Petrol with 15 per cent ethanol blended in it",
+     "truth": false,
+     "why": "It is the reverse: 80 to 85 per cent is **ethanol**, and only the rest is petrol. It is meant only for flex-fuel vehicles."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Fuel",
+    "What it is"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Compressed natural gas is a challenge for heavy vehicles because of heavy payloads and long travel without frequent refuelling; LNG can replace diesel there.",
+    "basis": "NITI Aayog, \"LNG as a Transportation Fuel in Medium & Heavy Commercial Vehicle Segment\", February 2024: https://niti.gov.in/sites/default/files/2024-02/LNG%20in%20M%26HCV%20segment_07022024_updated_0.pdf"
+   },
+   {
+    "claim": "Trial of hydrogen-blended CNG on Delhi buses launched on 20 October 2020; it needs minimum changes in the infrastructure for dispensing CNG.",
+    "basis": "PIB, Ministry of Petroleum and Natural Gas, 20 October 2020: https://pib.gov.in/PressReleasePage.aspx?PRID=1666180"
+   },
+   {
+    "claim": "E85 contains 80-85 per cent ethanol and 14-19 per cent petrol, can be used only in flex-fuel vehicles that run on E20 to E100; launched at 48 outlets.",
+    "basis": "Outlook Business, \"India Launches High Ethanol-Blended E85 for Flex-Fuel Vehicles\", 6 June 2026: https://www.outlookbusiness.com/economy-and-policy/india-launches-high-ethanol-blended-e85-for-flex-fuel-vehicles"
+   },
+   {
+    "claim": "Sale of E85 began at 48 outlets of public sector oil companies.",
+    "basis": "Autocar Professional, \"Government Commences High Ethanol Blend Rollout Across 48 Petrol Pumps Throughout India\", 5 June 2026: https://www.autocarpro.in/news/union-government-initiates-e85-flex-fuel-rollout-across-public-sector-outlets-132963"
+   }
+  ]
+ },
+ {
+  "id": "n51-18",
+  "point": "51.18",
+  "asOf": "2026-12-22",
+  "stem": "With reference to Ujjwala 2.0, the phase of the Pradhan Mantri Ujjwala Yojana launched in 2021, consider the following statements:\n\n1. The connection is given to an adult woman of the household.\n\n2. A household that already has a cooking gas connection can take a second one under the scheme.\n\n3. The cost of the stove and the first refill is recovered later from the subsidy on refills.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The scheme is for poor homes that have no cooking gas. It takes away the cost of starting: the deposit, the stove and the first cylinder.\n\n- **Statement 1: correct.** She has to be from a poor household, and signs a declaration of deprivation when she applies.\n- **Statement 2: not correct.** The family must **not** have a connection already. Applications are checked for duplicates.\n- **Statement 3: not correct.** Both are **free**, and there is no security deposit either. In the first phase, from 2016, a woman could take the two on a loan, which was recovered from her subsidy.\n\nSo only one statement is correct. By the terms of 2025, the family could choose a 14.2 kg cylinder, or one or two cylinders of 5 kg. **What changed after the book:** in 2025-26 a subsidy of ₹300 a cylinder was given on up to nine refills. In June 2026 the Government said it would be for the first four refills of a year.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Ujjwala 2.0, the phase of the Pradhan Mantri Ujjwala Yojana launched in 2021, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The connection is given to an adult woman of the household.",
+     "truth": true,
+     "why": "She has to be from a poor household, and signs a declaration of deprivation when she applies."
+    },
+    {
+     "label": "2",
+     "text": "A household that already has a cooking gas connection can take a second one under the scheme.",
+     "truth": false,
+     "why": "The family must **not** have a connection already. Applications are checked for duplicates."
+    },
+    {
+     "label": "3",
+     "text": "The cost of the stove and the first refill is recovered later from the subsidy on refills.",
+     "truth": false,
+     "why": "Both are **free**, and there is no security deposit either. In the first phase, from 2016, a woman could take the two on a loan, which was recovered from her subsidy."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Adult women from poor households with no existing LPG connection in the family can apply with a deprivation declaration; applications go through de-duplication checks; the deposit, first refill and stove are free, borne by the Government and the oil marketing companies; choice of one 14.2 kg, one 5 kg or two 5 kg cylinders; ₹300 subsidy for up to nine refills in 2025-26.",
+    "basis": "PIB, Ministry of Petroleum and Natural Gas, \"Government approves release of 25 lakh additional LPG connections under Ujjwala\", 22 September 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2169676"
+   },
+   {
+    "claim": "First phase: the stove or first refill could be bought on loan from the oil marketing company, which recovered the loan from the subsidy on refills.",
+    "basis": "Pradhan Mantri Ujjwala Yojana, \"Undertaking for Availing Loan on Refill/ LPG Stove\": https://www.pmuy.gov.in/documents/Loan%20Undertaking.pdf"
+   },
+   {
+    "claim": "The first phase was launched on 1 May 2016; 78 per cent of the households took the loan for the stove and first refill.",
+    "basis": "PIB, \"Pradhan Mantri Ujjwala Yojana: Universal Access to Clean Fuel\", October 2021: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/oct/doc202110101.pdf"
+   },
+   {
+    "claim": "Ujjwala 2.0 was launched in August 2021; under its modalities the first refill and stove are also provided free of cost to all beneficiaries.",
+    "basis": "PIB, Ministry of Petroleum and Natural Gas, \"Government approves release of 25 lakh additional LPG connections under Ujjwala\", 22 September 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2169676"
+   },
+   {
+    "claim": "₹300 a cylinder on the first four refills each year.",
+    "basis": "PIB, Ministry of Petroleum and Natural Gas, \"Indian households continue to pay among the lowest cooking gas prices in the world\", 7 June 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2269944"
+   },
+   {
+    "claim": "The number of subsidised refills was cut from nine to four.",
+    "basis": "Business Today, \"Ujjwala LPG subsidy change: Will you get ₹300 off? Check rules, eligibility and more\", 9 June 2026: https://www.businesstoday.in/latest/trends/story/ujjwala-lpg-subsidy-will-you-get-rs300-off-check-rules-eligibility-and-more-535694-2026-06-09"
+   }
+  ]
+ }
+]

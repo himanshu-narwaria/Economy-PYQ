@@ -1,0 +1,374 @@
+[
+ {
+  "id": "n55-1",
+  "point": "55.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the organisation of Indian Railways, consider the following statements:\n\n1. The Railways (Amendment) Act, 2025 places the Railway Board under the Railways Act, 1989 and repeals the separate law of 1905 on the Board.\n\n2. The same Act sets up an independent regulator to fix passenger fares.\n\n3. In 2019 the Union Cabinet approved the merger of eight Group A services of the Railways into one service.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Changing **which law** the Board stands on is not the same as changing **how the Railways are run**.\n\n- **Statement 1: correct.** The Act adds a chapter on the **Railway Board** to the Railways Act, 1989 and repeals the **Indian Railway Board Act, 1905**, so that one law is enough.\n- **Statement 2: not correct.** The Act creates **no regulator**. It keeps the present structure, although several expert committees had asked for an independent one.\n- **Statement 3: correct.** The new **Indian Railway Management Service (IRMS)** was meant to end \"departmentalism\", the pull between separate departments. The same decision gave the Board's Chairman the role of **Chief Executive Officer**.\n\n**A later change:** the IRMS rules were amended, and from the examinations of 2025 its officers are chosen for **eight sub-cadres** through the Civil Services and the Engineering Services Examinations.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the organisation of Indian Railways, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Railways (Amendment) Act, 2025 places the Railway Board under the Railways Act, 1989 and repeals the separate law of 1905 on the Board.",
+     "truth": true,
+     "why": "The Act adds a chapter on the **Railway Board** to the Railways Act, 1989 and repeals the **Indian Railway Board Act, 1905**, so that one law is enough."
+    },
+    {
+     "label": "2",
+     "text": "The same Act sets up an independent regulator to fix passenger fares.",
+     "truth": false,
+     "why": "The Act creates **no regulator**. It keeps the present structure, although several expert committees had asked for an independent one."
+    },
+    {
+     "label": "3",
+     "text": "In 2019 the Union Cabinet approved the merger of eight Group A services of the Railways into one service.",
+     "truth": true,
+     "why": "The new **Indian Railway Management Service (IRMS)** was meant to end \"departmentalism\", the pull between separate departments. The same decision gave the Board's Chairman the role of **Chief Executive Officer**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Act inserts Chapter IA (Railway Board) in the Railways Act, 1989; the Railway Board constituted under the Resolution of 18 February 1905 is deemed to be the Railway Board constituted under this Act; the Indian Railway Board Act, 1905 is repealed.",
+    "basis": "The Railways (Amendment) Act, 2025 (PRS copy): https://prsindia.org/files/bills_acts/acts_parliament/2025/The_Railways_(Amendment)_Act,_2025.pdf"
+   },
+   {
+    "claim": "The Bill repeals the 1905 Act and incorporates its provisions into the Railways Act, 1989, which will reduce the need to refer to two laws; it retains the current organisational structure of the Indian Railways; experts have proposed setting up an independent regulator.",
+    "basis": "PRS Legislative Research, Legislative Brief, \"The Railways (Amendment) Bill, 2024\", 26 November 2024: https://prsindia.org/files/bills_acts/bills_parliament/2024/Legislative_Brief-Railways_(Amendment)_Bill_2024.pdf"
+   },
+   {
+    "claim": "The Union Cabinet approved unification of the existing eight Group A services of the Railways into the Indian Railway Management Service (IRMS), to end 'departmentalism'; the Railway Board is headed by the Chairman, who is the Chief Executive Officer. 24 December 2019.",
+    "basis": "PIB (Ministry of Railways), \"Cabinet approves transformational Organisational Restructuring of Indian Railways\", 24 December 2019: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1597353"
+   },
+   {
+    "claim": "An amendment to the IRMS Rules, 2022 has been made, whereby IRMS officers will be recruited to 08 sub-cadres of IRMS through the Civil Services Examination and Engineering Services Examination from 2025 onwards.",
+    "basis": "Railway Board, letter No. 2022/E(Trg)/31/2, 3 December 2026, \"Probationary Training of IRMS officers selected through CSE-2025 and ESE-2025 Onwards\": https://www.staffnews.in/wp-content/uploads/2026/12/IRMS-Probationers-policy-letter-dated-03-12-2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n55-2",
+  "point": "55.3",
+  "asOf": "2026-12-22",
+  "stem": "Which one of the following best describes the role of private firms in running trains on the Indian Railways network?",
+  "options": {
+   "a": "They run container trains, but regular passenger trains stay with the Railways",
+   "b": "They run the regular passenger trains on all the route clusters offered to them in 2020",
+   "c": "They may own neither wagons nor cargo terminals, and only supply catering and cleaning",
+   "d": "They run passenger trains at fares that an independent railway regulator fixes"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Private firms have been let into **freight** far more than into passenger services. Since **2006** the Railways has allowed private operators to run **container trains**, while regular passenger trains stay with Indian Railways.\n\n- **(b)** In July 2020 the Railways invited private firms to run 151 passenger trains in 12 clusters, but **no bids came for nine** of them. In July 2022 the Railway Minister told the Lok Sabha that there was no plan \"at present\" for regular passenger trains by private operators. The two Tejas trains he spoke of were run by **IRCTC**, which is a public sector company of the Railways and not a private firm.\n- **(c)** Private firms can also buy and run special wagons for carrying automobiles, and build **Gati Shakti cargo terminals**. In passenger services, they can run tourist trains on a theme (**Bharat Gaurav** trains), and they set the fares of these themselves.\n- **(d)** No independent regulator fixes railway fares. The **Debroy Committee (2015)** said that one key reason why private firms stayed away was that the Ministry makes the policy, regulates and also runs the trains.",
+  "facts": [
+   {
+    "claim": "Operations of passenger train services continue to remain with Indian Railways. In 2006, Railways began allowing private players to run container trains. Automobile Freight Train Operator Scheme (2010) permits private players to procure and operate special purpose wagons for automobiles; the Gati Shakti Cargo Terminals scheme (2021) encourages private investment in terminals. The 2015 Committee observed that private participation has been limited because policy formulation, regulation and operations are all vested in the Ministry of Railways.",
+    "basis": "PRS Legislative Research, \"Demand for Grants 2026-27 Analysis: Railways\", 4 February 2026: https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Railways.pdf"
+   },
+   {
+    "claim": "In July 2020, Railways had invited private participation in the operation of 151 passenger trains across 12 clusters. However, no bids were received for nine clusters. The Rail Development Authority approved in 2017 is yet to be set up; experts have proposed an independent regulator.",
+    "basis": "PRS Legislative Research, Legislative Brief, \"The Railways (Amendment) Bill, 2024\", 26 November 2024: https://prsindia.org/files/bills_acts/bills_parliament/2024/Legislative_Brief-Railways_(Amendment)_Bill_2024.pdf"
+   },
+   {
+    "claim": "Bharat Gaurav Trains are theme-based tourist circuit trains; the registered service provider has the flexibility to decide the business model, including themes, routes, itinerary and tariff.",
+    "basis": "Indian Railways, Bharat Gaurav Trains, brief of the policy: https://bharatgauravtrains.indianrailways.gov.in/rakebooking/briefpolicy.jsp"
+   },
+   {
+    "claim": "On 20 July 2022 the Railway Minister told the Lok Sabha that \"at present\" there is no plan to run regular passenger trains by private operators; IRCTC runs two Tejas trains, on the Delhi-Lucknow and Ahmedabad-Mumbai routes.",
+    "basis": "Business Standard (Capital Market), \"No plan to run regular passenger trains by private operators: Railway Minister\", July 2022: https://bsppd.business-standard.com/article/news-cm/no-plan-to-run-regular-passenger-trains-by-private-operators-railway-minister-122072100597_1.html"
+   }
+  ]
+ },
+ {
+  "id": "n55-3",
+  "point": "55.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Bibek Debroy Committee on restructuring the Railways, which gave its final report in 2015, consider the following statements:\n\n1. It wanted policy making, regulation and the running of trains to be kept in separate hands.\n\n2. It wanted the Railways to change over to a commercial system of accounts.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Committee wanted the Railways to work more like a **business**: clear roles, clear accounts and a focus on running trains.\n\n- **Statement 1: correct.** The Committee said that one key reason why private firms stayed away was that **one body, the Ministry of Railways**, did all three jobs. It asked for a separate, statutory **Railways Regulatory Authority**.\n- **Statement 2: correct.** It asked for **accrual-based, double-entry** accounts. The old accounts did not show what a new train or a new stop really costs, or whether a train is worth running.\n\nThe regulator was to be independent of the Ministry, with its own budget. The Committee also said that side activities, such as running **schools and hospitals**, could be outsourced to private bodies.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Bibek Debroy Committee on restructuring the Railways, which gave its final report in 2015, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It wanted policy making, regulation and the running of trains to be kept in separate hands.",
+     "truth": true,
+     "why": "The Committee said that one key reason why private firms stayed away was that **one body, the Ministry of Railways**, did all three jobs. It asked for a separate, statutory **Railways Regulatory Authority**."
+    },
+    {
+     "label": "2",
+     "text": "It wanted the Railways to change over to a commercial system of accounts.",
+     "truth": true,
+     "why": "It asked for **accrual-based, double-entry** accounts. The old accounts did not show what a new train or a new stop really costs, or whether a train is worth running."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Committee, constituted on September 22, 2014, submitted its final report in June 2015. Policy making, the regulatory function and operations are all vested within the Ministry of Railways; the three roles must be separated. It recommends an independent regulator, the Railways Regulatory Authority: a statutory body, with an independent budget and independent of the Ministry.",
+    "basis": "PRS Legislative Research, Report Summary, \"Report of the Committee for Restructuring of Railway Ministry and Railway Board\" (Chair: Mr. Bibek Debroy), 19 November 2015: https://prsindia.org/files/policy/policy_committee_reports/1449128662_Report%20Summary%20-%20Debroy%20Committee.pdf"
+   },
+   {
+    "claim": "The current accounting system does not provide details of the cost of various activities and services, such as introduction of new trains and scheduling of stops; the Committee recommends switching to a commercial accrual-based double entry accounting system. Non-core activities such as running schools and hospitals can be outsourced to private entities.",
+    "basis": "PRS Legislative Research, Report Summary, \"Report of the Committee for Restructuring of Railway Ministry and Railway Board\" (Chair: Mr. Bibek Debroy), 19 November 2015: https://prsindia.org/files/policy/policy_committee_reports/1449128662_Report%20Summary%20-%20Debroy%20Committee.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n55-4",
+  "point": "55.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Bharatiya Vayuyan Adhiniyam, 2024, consider the following statements:\n\n1. It covers the design and manufacture of aircraft, and not only their use.\n\n2. Safety oversight and aviation security are given to two different bodies.\n\n3. The Central Government cannot issue directions to the Directorate General of Civil Aviation.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act replaced the **Aircraft Act, 1934** from 1 January 2025. It carried over the three existing bodies, but did not make them independent of the Government.\n\n- **Statement 1: correct.** The Act regulates the **design, manufacture**, maintenance, possession, use, operation, sale, export and import of aircraft.\n- **Statement 2: correct.** The **Directorate General of Civil Aviation (DGCA)** looks after safety, and the **Bureau of Civil Aviation Security** looks after security. A third body investigates accidents.\n- **Statement 3: not correct.** All three bodies work under the **superintendence of the Central Government**. It can give them directions in the public interest, and it can review orders of the first two.\n\n**What changed after the book:** new rules under the Act, the **Bharatiya Vayuyan Niyam, 2026**, replace the Aircraft Rules of 1937 with effect from 1 January 2027.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Bharatiya Vayuyan Adhiniyam, 2024, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It covers the design and manufacture of aircraft, and not only their use.",
+     "truth": true,
+     "why": "The Act regulates the **design, manufacture**, maintenance, possession, use, operation, sale, export and import of aircraft."
+    },
+    {
+     "label": "2",
+     "text": "Safety oversight and aviation security are given to two different bodies.",
+     "truth": true,
+     "why": "The **Directorate General of Civil Aviation (DGCA)** looks after safety, and the **Bureau of Civil Aviation Security** looks after security. A third body investigates accidents."
+    },
+    {
+     "label": "3",
+     "text": "The Central Government cannot issue directions to the Directorate General of Civil Aviation.",
+     "truth": false,
+     "why": "All three bodies work under the **superintendence of the Central Government**. It can give them directions in the public interest, and it can review orders of the first two."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An Act to provide for regulation and control of the design, manufacture, maintenance, possession, use, operation, sale, export and import of aircraft. Section 3: DGCA is responsible for safety oversight and regulatory functions. Section 5: the Bureau of Civil Aviation Security is responsible for matters relating to civil aviation security. Section 7: the Aircraft Accidents Investigation Bureau. Section 43 repeals the Aircraft Act, 1934.",
+    "basis": "The Bharatiya Vayuyan Adhiniyam, 2024 (No. 16 of 2024), Gazette of India: https://egazette.gov.in/WriteReadData/2024/259352.pdf"
+   },
+   {
+    "claim": "Section 8: the superintendence of the three bodies shall vest in the Central Government, which shall have the power to issue directions to each of them if it considers it necessary or expedient in the public interest. Section 9: the Central Government may review orders passed by the Director General of Civil Aviation under section 4 or by the Director General of Bureau of Civil Aviation Security under section 6.",
+    "basis": "The Bharatiya Vayuyan Adhiniyam, 2024 (No. 16 of 2024), Gazette of India: https://egazette.gov.in/WriteReadData/2024/259352.pdf"
+   },
+   {
+    "claim": "The Act will come into force from January 1, 2025 and replace the Aircraft Act, 1934.",
+    "basis": "Business Standard (PTI), \"New aviation law 'Bharatiya Vayuyan Adhiniyam' to take effect from Jan 1\", 31 December 2024: https://business-standard.com/amp/industry/news/new-aviation-law-bharatiya-vayuyan-adhiniyam-to-take-effect-from-jan-1-124123100949_1.html"
+   },
+   {
+    "claim": "The Bharatiya Vayuyan Niyam, 2026, replacing the Aircraft Rules, 1937, will come into effect on 1 January 2027.",
+    "basis": "Akashvani News, \"Govt notifies new set of rules governing India's civil aviation sector, replacing colonial-era Aircraft Rules, 1937\", 3 November 2026: https://newsonair.gov.in/govt-notifies-new-set-of-rules-governing-indias-civil-aviation-sector-replacing-colonial-era-aircraft-rules-1937/"
+   }
+  ]
+ },
+ {
+  "id": "n55-5",
+  "point": "55.5",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIf an Indian airline becomes insolvent, a lessor with an internationally registered interest must ordinarily get its aircraft back within two months, unless the airline's defaults are made good and it agrees to keep to the contract.\n\n**Statement II:**  \nA law of 2025 gives the Cape Town Convention and its protocol on aircraft the force of law in India, and this law prevails over any other law that is inconsistent with it.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The two-month limit comes from the **protocol on aircraft**, as chosen by India. It binds airlines and insolvency professionals only because the Act turns it into Indian law and puts it above other laws, so Statement II explains Statement I.\n\n- **Statement I: correct.** The rule is **give back the aircraft within two calendar months, or clear the dues** and agree to keep to the lease. In the **Go First** case of 2023, some lessors had to wait for over a year, as the insolvency case had frozen the return of aircraft.\n- **Statement II: correct.** This is the **Protection of Interests in Aircraft Objects Act, 2025**. India had joined the Convention in 2008, but no separate law gave it full effect. A notification of October 2023 had only taken aircraft out of the insolvency freeze.\n\nWhy it matters: when a lessor is sure of getting its aircraft back, leasing to Indian airlines is **less risky**. The DGCA keeps the records of dues and must be told about a default before a lessor acts.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If an Indian airline becomes insolvent, a lessor with an internationally registered interest must ordinarily get its aircraft back within two months, unless the airline's defaults are made good and it agrees to keep to the contract.",
+     "truth": true,
+     "why": "The rule is **give back the aircraft within two calendar months, or clear the dues** and agree to keep to the lease. In the **Go First** case of 2023, some lessors had to wait for over a year, as the insolvency case had frozen the return of aircraft."
+    },
+    {
+     "label": "2",
+     "text": "A law of 2025 gives the Cape Town Convention and its protocol on aircraft the force of law in India, and this law prevails over any other law that is inconsistent with it.",
+     "truth": true,
+     "why": "This is the **Protection of Interests in Aircraft Objects Act, 2025**. India had joined the Convention in 2008, but no separate law gave it full effect. A notification of October 2023 had only taken aircraft out of the insolvency freeze."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 3: the Convention and Protocol have the force of law in India. Section 6: Article XI of the Protocol applies to remedies on insolvency where the debtor is an Indian body or person, the international interest has been registered and the parties have not excluded it in writing. Section 9: in case of inconsistency with any other law, the provisions of this Act prevail. Second Schedule: India applies Alternative A of Article XI to all types of insolvency proceedings, with a waiting period of two calendar months. Third Schedule, Article XI: possession must be given to the creditor by the end of the waiting period, unless all defaults are cured and future obligations are agreed to.",
+    "basis": "The Protection of Interests in Aircraft Objects Act, 2025 (No. 17 of 2025), sections 3, 6 and 9, First to Third Schedules: https://thc.nic.in/Central%20Governmental%20Acts%5CProtection%20of%20Interests%20in%20Aircraft%20Objects%20Act,2025.pdf"
+   },
+   {
+    "claim": "India had acceded to the Convention and Protocol in 2008. Debtors must submit records of dues to DGCA; before exercising any remedy, the creditor must notify DGCA about the default.",
+    "basis": "PRS Legislative Research, Bill Summary, \"The Protection of Interests in Aircraft Objects Bill, 2025\": https://prsindia.org/billtrack/prs-products/prs-bill-summary-1739784106"
+   },
+   {
+    "claim": "Earlier, the moratorium under the Insolvency and Bankruptcy Code froze aircraft repossession; in the Go First insolvency some lessors waited over a year. The uncertainty made leasing to Indian airlines a higher-risk activity.",
+    "basis": "SCC Times, \"India's Aviation Sector Takes a Global Stage with the Notification of Protection of Interests in Aircraft Objects Rules, 2026\", 30 May 2026: https://www.scconline.com/blog/post/2026/05/30/protection-of-interests-in-aircraft-objects-rules-2026-analysis/"
+   },
+   {
+    "claim": "S.O. 4321(E) of 3 October 2023: section 14(1) of the Insolvency and Bankruptcy Code shall not apply to transactions, arrangements or agreements under the Convention and the Protocol relating to aircraft, aircraft engines, airframes and helicopters.",
+    "basis": "Ministry of Corporate Affairs, S.O. 4321(E), 3 October 2023, Gazette of India: https://egazette.gov.in/WriteReadData/2023/249132.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n55-6",
+  "point": "55.6",
+  "asOf": "2026-12-22",
+  "stem": "What was the main change when the Swadesh Darshan scheme of the Ministry of Tourism was revamped as Swadesh Darshan 2.0?",
+  "options": {
+   "a": "Its projects were handed over to a company owned by the Central Government",
+   "b": "It was limited to pilgrimage towns, and other places were left to the States",
+   "c": "Grants to the States were replaced by loans to private hotel builders",
+   "d": "Its focus moved from theme-based circuits to sustainable destinations"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**Swadesh Darshan**, launched in 2014-15, built **circuits on a theme**, such as the Buddhist, coastal, tribal and Himalayan circuits. The revamped scheme of 2023 is **destination-centric**: it develops chosen places as sustainable and responsible destinations.\n\n- **(a) and (c)** The money still goes as **financial assistance** to State Governments and Union Territory Administrations, not to a Central company or as loans to hotels.\n- **(b)** It is not limited to pilgrimage towns. These also have a scheme of their own, **PRASHAD** (Pilgrimage Rejuvenation and Spiritual Heritage Augmentation Drive).\n\n**One more point:** under a related part, Challenge Based Destination Development, 38 projects had been approved by February 2026.",
+  "facts": [
+   {
+    "claim": "Ministry has revamped Swadesh Darshan Scheme as Swadesh Darshan 2.0 (SD2.0) with the objective to develop sustainable and responsible destinations following a destination centric approach.",
+    "basis": "PIB (Ministry of Tourism), \"Initiatives taken by the Government to position India as a Premier Global Tourist Destination\", 13 February 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2102824"
+   },
+   {
+    "claim": "In 2014-15 the Ministry launched the Swadesh Darshan Scheme to develop thematic tourism circuits; revamped as SD2.0 in 2023. Circuits include Coastal, Buddhist, Tribal and Himalayan.",
+    "basis": "PIB Backgrounder, \"World Tourism Day: Tourism and Sustainable Transformation\", 26 September 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2171731"
+   },
+   {
+    "claim": "The Ministry provides Central Financial Assistance to State Governments and Union Territory Administrations under Swadesh Darshan 2.0, Challenge Based Destination Development and the Pilgrimage Rejuvenation and Spiritual Heritage Augmentation Drive (PRASHAD).",
+    "basis": "PIB (Ministry of Tourism), \"Tourism Ministry Sanctions 117 Projects Worth ₹5,756.62 Crore to Develop Tourism Infrastructure\", 21 July 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286914"
+   },
+   {
+    "claim": "Under Challenge Based Destination Development, an initiative under the Swadesh Darshan scheme, 38 projects for Rs. 697.94 crore had been sanctioned till 5 February 2026.",
+    "basis": "PIB (Ministry of Tourism), \"Swadesh Darshan Scheme\", 5 February 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223768"
+   }
+  ]
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "id": "n52-1",
+  "point": "52.1",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Swachh Bharat Mission, consider the following statements:\n\n1. Its rural and urban parts are run by different Union ministries.\n\n2. A village becomes ODF Plus as soon as every home in it has a toilet.\n\n3. For a town, ODF++ status also requires safe management of faecal sludge.\n\n4. GOBARdhan, begun under the rural mission, was later placed under the Ministry of Petroleum and Natural Gas.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The mission began with toilets. The plus signs show what came next: waste, sludge and used water.\n\n- **Statement 1: correct.** The Ministry of Jal Shakti runs the rural part, and the Ministry of Housing and Urban Affairs the urban part.\n- **Statement 2: not correct.** ODF means open defecation free. For ODF Plus a village has to stay so and also have arrangements for its **solid or liquid waste**. The top stage, ODF Plus Model, asks for both, and for a clean look.\n- **Statement 3: correct.** ODF+ looks at whether public toilets are clean and working. Water+ goes further and asks for treatment and reuse of used water.\n- **Statement 4: correct.** It was started in 2018 to turn animal waste, crop residue and other waste into biogas.\n\n**What changed after the book:** in August 2026 the Union Cabinet approved GOBARdhan as a national scheme for compressed biogas under the petroleum ministry. Earlier this work was spread over four ministries.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Swachh Bharat Mission, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its rural and urban parts are run by different Union ministries.",
+     "truth": true,
+     "why": "The Ministry of Jal Shakti runs the rural part, and the Ministry of Housing and Urban Affairs the urban part."
+    },
+    {
+     "label": "2",
+     "text": "A village becomes ODF Plus as soon as every home in it has a toilet.",
+     "truth": false,
+     "why": "ODF means open defecation free. For ODF Plus a village has to stay so and also have arrangements for its **solid or liquid waste**. The top stage, ODF Plus Model, asks for both, and for a clean look."
+    },
+    {
+     "label": "3",
+     "text": "For a town, ODF++ status also requires safe management of faecal sludge.",
+     "truth": true,
+     "why": "ODF+ looks at whether public toilets are clean and working. Water+ goes further and asks for treatment and reuse of used water."
+    },
+    {
+     "label": "4",
+     "text": "GOBARdhan, begun under the rural mission, was later placed under the Ministry of Petroleum and Natural Gas.",
+     "truth": true,
+     "why": "It was started in 2018 to turn animal waste, crop residue and other waste into biogas."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Phase II of the rural mission aims to turn villages from ODF to ODF Plus (Model): lasting ODF status, solid and liquid waste management and visual cleanliness; reply by the Minister of State for Jal Shakti.",
+    "basis": "PIB, Ministry of Jal Shakti, \"Swachh Bharat Mission (Grameen) - Phase II\", 12 February 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2226999"
+   },
+   {
+    "claim": "ODF Plus stages: Aspiring villages have arrangements for solid waste or liquid waste management, Rising villages for both, and Model villages also have visual cleanliness.",
+    "basis": "PIB, Ministry of Jal Shakti, \"India Achieves Major Sanitation Milestone As 75% Villages Are Now ODF Plus under Swachh Bharat Mission - Grameen\", 23 September 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1959918"
+   },
+   {
+    "claim": "ODF+: cleanliness and functionality of community and public toilets; ODF++: complete faecal sludge and septage management; Water+: wastewater treatment and its optimum reuse; Ministry of Housing and Urban Affairs.",
+    "basis": "PIB, Ministry of Housing and Urban Affairs, \"Cabinet approves the continuation of Swachh Bharat Mission (Urban) (SBM U) till 2025-26 for sustainable outcomes\", 12 October 2021: https://pib.gov.in/PressReleasePage.aspx?PRID=1763355"
+   },
+   {
+    "claim": "The Ministry of Jal Shakti still runs the rural mission.",
+    "basis": "PIB, Ministry of Jal Shakti, \"Department of Drinking Water & Sanitation launches Swachh Seva Aankalan for Swachh Bharat Mission (Grameen)\", 16 September 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2310773"
+   },
+   {
+    "claim": "GOBARdhan was launched under the rural mission in 2018 to convert bio-waste into biogas and bio-slurry; compressed biogas work was spread across four ministries; the entire scheme has been consolidated under the Ministry of Petroleum and Natural Gas.",
+    "basis": "PIB, \"GOBARdhan: Fuelling Clean Energy and Rural Growth\", 6 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202686946301.pdf"
+   }
+  ]
+ }
+]
