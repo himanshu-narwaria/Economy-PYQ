@@ -911,7 +911,7 @@
   "answer": "c",
   "answerStatus": "ai-checked",
   "format": "statements-code",
-  "explanation": "The scheme has three separate benefits, and each has its own limit: a loan without security, a guarantee for the bank, and help with interest.\n\n- **Statement 1: not correct.** Students of all income groups can apply. The limit of ₹8 lakh matters only for the **3 per cent interest subvention**, which means that the Government pays a part of the interest.\n- **Statement 2: correct.** The student must have got admission on merit in one of the listed quality institutions. Seats under the management quota are left out.\n- **Statement 3: correct.** It covers 75 per cent, so that banks lend more freely. A student may still borrow more than this amount.\n\nThe help with interest runs during the course and one year after it, on up to ₹10 lakh of the loan.",
+  "explanation": "The scheme has three separate benefits: a loan without security, a guarantee for the bank, and help with interest. The loan itself has **no upper limit**. The limits in rupees belong to the other two.\n\n- **Statement 1: not correct.** Students of all income groups can apply. The limit of ₹8 lakh matters only for the **3 per cent interest subvention**, which means that the Government pays a part of the interest.\n- **Statement 2: correct.** The student must have got admission on merit in one of the listed quality institutions. Seats under the management quota are left out.\n- **Statement 3: correct.** It covers 75 per cent, so that banks lend more freely. A student may still borrow more than this amount.\n\nThe help with interest runs during the course and one year after it, on up to ₹10 lakh of the loan. If the family earns up to **₹4.5 lakh** a year and the course is technical or professional, the Government pays **all** the interest for this period. That comes from an older scheme, the Central Sector Interest Subsidy Scheme (CSIS).",
   "statements": {
    "kind": "statements",
    "polarity": "positive",
@@ -968,6 +968,10 @@
    },
    {
     "claim": "75 per cent credit guarantee for loans up to ₹7.5 lakh; 3 per cent interest subvention on loans up to ₹10 lakh for family income up to ₹8 lakh, during the moratorium period (course period plus one year).",
+    "basis": "PIB, Promoting Educational Inclusion in India (PM Vidyalaxmi), July 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729936401.pdf"
+   },
+   {
+    "claim": "100 per cent interest subvention during the moratorium period, on loans up to ₹10 lakh, for students with family income up to ₹4.5 lakh in technical or professional courses at NAAC-accredited institutions or in NBA-accredited courses: under PM-USP CSIS, which PM-Vidyalaxmi supplements.",
     "basis": "PIB, Promoting Educational Inclusion in India (PM Vidyalaxmi), July 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729936401.pdf"
    },
    {

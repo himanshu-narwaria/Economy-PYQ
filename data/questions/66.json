@@ -175,7 +175,7 @@
   "answer": "c",
   "answerStatus": "ai-checked",
   "format": "statements-how-many",
-  "explanation": "The age line depends on the law: 18 years for protection from sexual offences, and 14 years for the general ban on employment.\n\n- **Statement 1: correct.** This is called **sponsorship**. It is ₹4,000 a month for each child, and it helps the child to grow up in a family. The same amount is given for foster care.\n- **Statement 2: not correct.** Since September 2022 the **District Magistrate** gives this order. Earlier it was given by a civil court. The change was made to save time.\n- **Statement 3: correct.** The Protection of Children from Sexual Offences (POCSO) Act, 2012 is gender-neutral. It covers every person below 18, and provides for Special Courts.\n- **Statement 4: correct.** Those aged 14 to 18 cannot be employed in mines or in other **hazardous** work. Children below 14 cannot be employed in any occupation. The law has two exceptions: safe work that helps their family after school, and work as a child artist.",
+  "explanation": "The age line depends on the law: 18 years for protection from sexual offences, and 14 years for the general ban on employment.\n\n- **Statement 1: correct.** This is called **sponsorship**. It is ₹4,000 a month for each child, and it helps the child to grow up in a family. The same amount is given for foster care.\n- **Statement 2: not correct.** Since September 2022 the **District Magistrate** gives this order. Earlier it was given by a civil court. The change was made to save time.\n- **Statement 3: correct.** The Protection of Children from Sexual Offences (POCSO) Act, 2012 is gender-neutral. It covers every person below 18, and provides for Special Courts.\n- **Statement 4: correct.** Those aged 14 to 18 cannot be employed in **hazardous** work, such as mining. Only apprentices and other trainees of **16 years or above** may work in a mine, under supervision. Children below 14 cannot be employed in any occupation. The law has two exceptions: safe work that helps their family after school, and work as a child artist.",
   "statements": {
    "kind": "statements",
    "polarity": "positive",
@@ -204,7 +204,7 @@
      "label": "4",
      "text": "A person of 15 years cannot be employed in a mine.",
      "truth": true,
-     "why": "Those aged 14 to 18 cannot be employed in mines or in other **hazardous** work. Children below 14 cannot be employed in any occupation. The law has two exceptions: safe work that helps their family after school, and work as a child artist."
+     "why": "Those aged 14 to 18 cannot be employed in **hazardous** work, such as mining. Only apprentices and other trainees of **16 years or above** may work in a mine, under supervision. Children below 14 cannot be employed in any occupation. The law has two exceptions: safe work that helps their family after school, and work as a child artist."
     }
    ],
    "source": "ai",
@@ -243,6 +243,14 @@
    {
     "claim": "No employment below 14 in any occupation; ages 14 to 18 barred from hazardous occupations, including mines",
     "basis": "PIB, Ministry of Labour and Employment, 25 July 2022: https://pib.gov.in/PressReleasePage.aspx?PRID=1844654"
+   },
+   {
+    "claim": "No person below 18 may work in a mine; apprentices and other trainees not below 16 may be allowed to work there under proper supervision, trainees other than apprentices only with prior approval (section 70); the Mines Act, 1952 is repealed (section 143)",
+    "basis": "Occupational Safety, Health and Working Conditions Code, 2020, copy of the Directorate General of Mines Safety: https://dgms.gov.in/writereaddata/UploadFile/OSH_11052026.pdf"
+   },
+   {
+    "claim": "The four Labour Codes, this one included, are in force from 21 November 2025",
+    "basis": "LiveLaw, \"Centre Brings Four Labour Codes Into Operation With Effect From November 21\", 21 November 2025: https://www.livelaw.in/top-stories/centre-brings-four-labour-codes-into-operation-with-effect-from-november-21-310772"
    }
   ]
  },
