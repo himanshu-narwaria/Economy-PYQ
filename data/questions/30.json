@@ -1,0 +1,2614 @@
+[
+ {
+  "id": "n30-1",
+  "point": "30.2",
+  "stem": "In one day of work, Country P can produce either 6 tonnes of wheat or 3 bales of cloth. In the same time, Country Q can produce either 2 tonnes of wheat or 2 bales of cloth. If the two countries trade freely, which one of the following is most likely?",
+  "options": {
+   "a": "P exports wheat and imports cloth, though it is better at making both",
+   "b": "P exports cloth, because it makes more cloth in a day than Q does",
+   "c": "Neither country gains, since P is more productive in both goods and need not trade",
+   "d": "Trade helps Q, but only at the cost of the workers and consumers of P"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Trade follows **comparative** advantage, not absolute advantage. P makes three times as much wheat as Q, but only one and a half times as much cloth. So P's lead is greatest in wheat. In P a bale of cloth costs 2 tonnes of wheat given up; in Q it costs only 1 tonne. Q is the cheaper maker of cloth, P of wheat.\n\n**b** and **c** look only at absolute advantage. As an IMF article on why countries trade explains, a country that is more productive in everything still gains by exporting the goods in which its lead is greatest and importing the others. **d** is wrong because, by the same logic, trade raises living standards in **both** countries.",
+  "facts": [
+   {
+    "claim": "Ricardo: a country more productive in all goods would still benefit by exporting products for which its absolute advantage was greatest and importing those for which it was comparatively less; example of Country A (3 kg steel or 2 shirts an hour) and Country B (1 kg steel or 1 shirt).",
+    "basis": "Back to Basics: Why Countries Trade, by Brad McDonald, Finance & Development (IMF), December 2009: https://www.imf.org/external/pubs/ft/fandd/2009/12/basics.htm"
+   },
+   {
+    "claim": "Because of comparative advantage, trade raises the living standards of both countries.",
+    "basis": "Back to Basics: Why Countries Trade, by Brad McDonald, Finance & Development (IMF), December 2009: https://www.imf.org/external/pubs/ft/fandd/2009/12/basics.htm"
+   }
+  ]
+ },
+ {
+  "id": "n30-2",
+  "point": "30.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the balance of payments (BoP) of a country, consider the following statements:\n\n1. It records the economic transactions between its residents and non-residents during a period of time.\n\n2. It shows the value of the country's external financial assets and liabilities on a given date.\n\n3. Gifts and other transfers for which nothing is received in return are also recorded in it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The BoP is a **flow** account: it adds up transactions over a period, such as a month, a quarter or a year.\n\n- **Statement 1: correct.** This is the definition in the IMF's sixth Balance of Payments Manual (BPM6). Residence turns on a unit's centre of economic interest, not on its nationality.\n- **Statement 2: not correct.** That is the **International Investment Position** (IIP), a stock at a point in time. The BoP is a flow over a period.\n- **Statement 3: correct.** The BoP includes such unrequited transfers. Money sent by people working abroad to their families at home is one kind of them.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the balance of payments (BoP) of a country, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It records the economic transactions between its residents and non-residents during a period of time.",
+     "truth": true,
+     "why": "This is the definition in the IMF's sixth Balance of Payments Manual (BPM6). Residence turns on a unit's centre of economic interest, not on its nationality."
+    },
+    {
+     "label": "2",
+     "text": "It shows the value of the country's external financial assets and liabilities on a given date.",
+     "truth": false,
+     "why": "That is the **International Investment Position** (IIP), a stock at a point in time. The BoP is a flow over a period."
+    },
+    {
+     "label": "3",
+     "text": "Gifts and other transfers for which nothing is received in return are also recorded in it.",
+     "truth": true,
+     "why": "The BoP includes such unrequited transfers. Money sent by people working abroad to their families at home is one kind of them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Para 1.1: BPM6 defines the BoP as a statistical statement that summarises economic transactions between residents and non-residents during a specific time period; it includes unrequited transfers.",
+    "basis": "RBI, Report of the Working Group on Balance of Payments Manual for India, 23 November 2010: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=596"
+   },
+   {
+    "claim": "Para 1.3: residence is not based on nationality or legal status but on the transactor's centre of economic interest.",
+    "basis": "RBI, Report of the Working Group on Balance of Payments Manual for India, 23 November 2010: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=596"
+   },
+   {
+    "claim": "The IIP presents at a point in time (stock) the value of the financial assets of residents that are claims on non-residents, and the liabilities of residents to non-residents.",
+    "basis": "RBI, Report of the Working Group on Balance of Payments Manual for India, 23 November 2010: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=596"
+   },
+   {
+    "claim": "Para 4.6: personal transfers are current transfers in cash or in kind made or received by resident households to or from non-resident households; workers' remittances are current transfers made by employees to residents of another economy.",
+    "basis": "RBI, Report of the Working Group on Balance of Payments Manual for India, 23 November 2010: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=596"
+   }
+  ]
+ },
+ {
+  "id": "n30-3",
+  "point": "30.3",
+  "asOf": "2026-12-22",
+  "stem": "For compiling India's balance of payments statistics (as distinct from residence under FEMA), consider the following persons:\n\n1. An Indian student on a three-year full-time course at a university in Canada\n\n2. An Indian diplomat posted at the Embassy of India in Paris\n\n3. A Nepali citizen living in New Delhi for many years who is hired locally by the Japanese Embassy there\n\n4. An Indian engineer who has moved to Dubai with the whole family for a five-year job\n\nHow many of the above persons are treated as residents of India?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "In the BoP, residence depends on a person's **centre of economic interest**. As a working rule, staying or intending to stay for one year or more decides it, with a few set exceptions.\n\n- **Person 1: resident of India.** Students abroad for full-time study, even for more than a year, generally stay residents of their home country.\n- **Person 2: resident of India.** Diplomats and other civil servants working abroad in government enclaves are residents of the territory of the government that employs them.\n- **Person 3: resident of India.** Locally recruited staff of foreign embassies are treated as residents of the compiling economy, here India. Citizenship does not decide it.\n- **Person 4: not a resident of India.** This person has taken the household abroad and means to stay for more than a year, so the centre of economic interest is now in Dubai.\n\nSo three of the four are residents of India.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "For compiling India's balance of payments statistics (as distinct from residence under FEMA), consider the following persons:",
+   "ask": "How many of the above persons are treated as residents of India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An Indian student on a three-year full-time course at a university in Canada",
+     "truth": true,
+     "why": "Students abroad for full-time study, even for more than a year, generally stay residents of their home country."
+    },
+    {
+     "label": "2",
+     "text": "An Indian diplomat posted at the Embassy of India in Paris",
+     "truth": true,
+     "why": "Diplomats and other civil servants working abroad in government enclaves are residents of the territory of the government that employs them."
+    },
+    {
+     "label": "3",
+     "text": "A Nepali citizen living in New Delhi for many years who is hired locally by the Japanese Embassy there",
+     "truth": true,
+     "why": "Locally recruited staff of foreign embassies are treated as residents of the compiling economy, here India. Citizenship does not decide it."
+    },
+    {
+     "label": "4",
+     "text": "An Indian engineer who has moved to Dubai with the whole family for a five-year job",
+     "truth": false,
+     "why": "This person has taken the household abroad and means to stay for more than a year, so the centre of economic interest is now in Dubai."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Para 1.4: actual or intended location for one year or more is used as an operational criterion for determining residence.",
+    "basis": "RBI, Report of the Working Group on Balance of Payments Manual for India, 23 November 2010: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=596"
+   },
+   {
+    "claim": "Para 1.5: residence of an individual is determined by that of his household; students going abroad for full-time study (even for more than one year) generally continue to be residents of their home country; national diplomats and civil servants employed abroad in government enclaves are residents of the employing government's territory; locally recruited staff of foreign embassies are residents of the compiling economy.",
+    "basis": "RBI, Report of the Working Group on Balance of Payments Manual for India, 23 November 2010: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=596"
+   }
+  ]
+ },
+ {
+  "id": "n30-4",
+  "point": "30.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the way the Reserve Bank of India (RBI) presents India's balance of payments, consider the following statements:\n\n1. Net invisibles cover services, primary income and secondary income.\n\n2. Besides the quarterly data, the RBI now releases balance of payments data for each month.\n\n3. Gold that the RBI buys from another central bank for its reserves is recorded as an import of goods.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "India's current account has a 'visible' part (goods) and an 'invisibles' part, while reserve dealings stay outside trade.\n\n- **Statement 1: correct.** A footnote to the RBI's quarterly release says so. Goods, the 'visible' part, are shown apart as merchandise.\n- **Statement 2: correct.** Starting with the data for April 2026, released on 15 June 2026, each month's data come out by the 15th day of the second month after it.\n- **Statement 3: not correct.** Dealings in **monetary gold** between monetary authorities, for reserve purposes, go to the financial account. Non-monetary gold, such as gold bars brought in for the market, is part of goods.\n\n**What changed after the book:** the monthly BoP release, which began in 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the way the Reserve Bank of India (RBI) presents India's balance of payments, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Net invisibles cover services, primary income and secondary income.",
+     "truth": true,
+     "why": "A footnote to the RBI's quarterly release says so. Goods, the 'visible' part, are shown apart as merchandise."
+    },
+    {
+     "label": "2",
+     "text": "Besides the quarterly data, the RBI now releases balance of payments data for each month.",
+     "truth": true,
+     "why": "Starting with the data for April 2026, released on 15 June 2026, each month's data come out by the 15th day of the second month after it."
+    },
+    {
+     "label": "3",
+     "text": "Gold that the RBI buys from another central bank for its reserves is recorded as an import of goods.",
+     "truth": false,
+     "why": "Dealings in **monetary gold** between monetary authorities, for reserve purposes, go to the financial account. Non-monetary gold, such as gold bars brought in for the market, is part of goods."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Net invisibles receipts comprise services, primary income and secondary income accounts.",
+    "basis": "RBI press release, Developments in India's Balance of Payments during the Second Quarter (July-September) of 2026-27, 1 December 2026: https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2759&prid=64095"
+   },
+   {
+    "claim": "Henceforth, India's BoP data for the reference month will be released by the 15th day or earlier of the second subsequent month.",
+    "basis": "RBI press release, Developments in India's Balance of Payments for the Month of April 2026, 15 June 2026: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62935"
+   },
+   {
+    "claim": "Para 4.1: the current account in India's BoP comprises a \"visible\" (merchandise) account and an \"invisibles\" account of services, transfers and income.",
+    "basis": "RBI, Report of the Working Group on Balance of Payments Manual for India, 23 November 2010: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=596"
+   },
+   {
+    "claim": "Paras 3.10 and 5.51: monetary gold is gold owned by monetary authorities and held as a reserve asset; its transactions are recorded in the financial account when they take place for reserve purposes between two monetary authorities; non-monetary gold, such as bullion, is shown within the goods account.",
+    "basis": "RBI, Report of the Working Group on Balance of Payments Manual for India, 23 November 2010: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=596"
+   }
+  ]
+ },
+ {
+  "id": "n30-5",
+  "point": "30.4",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn the RBI's monthly data on India's balance of payments, foreign direct investment is shown under the 'capital account'.\n\n**Statement II:**  \nUnder the IMF's sixth Balance of Payments Manual, the capital account records capital transfers and dealings in non-produced, non-financial assets.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "India's BoP uses its own naming. What the RBI calls the 'capital account' is what the IMF's manual calls the **financial account**.\n\n- **Statement I: correct.** The monthly table has 'B. Capital Account', with foreign direct investment, portfolio investment and banking capital among its parts.\n- **Statement II: correct.** Land sold to an embassy, and the sale of leases and licences, are examples.\n\nSo Statement II is true but describes a different account. It does not explain Statement I, which comes from the RBI's naming. The RBI's quarterly release uses a joint head, 'Capital Account and Financial Account'.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In the RBI's monthly data on India's balance of payments, foreign direct investment is shown under the 'capital account'.",
+     "truth": true,
+     "why": "The monthly table has 'B. Capital Account', with foreign direct investment, portfolio investment and banking capital among its parts."
+    },
+    {
+     "label": "2",
+     "text": "Under the IMF's sixth Balance of Payments Manual, the capital account records capital transfers and dealings in non-produced, non-financial assets.",
+     "truth": true,
+     "why": "Land sold to an embassy, and the sale of leases and licences, are examples."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Monthly table: B. Capital Account (Net), with B.1 Foreign Direct Investment, B.2 Foreign Portfolio Investment, B.3 External Commercial Borrowings, B.4 Short-term Credit, B.5 Banking Capital, B.6 Other Capital.",
+    "basis": "RBI press release, Developments in India's Balance of Payments for the Month of September 2026, 13 November 2026: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63974"
+   },
+   {
+    "claim": "Para 5.53: the financial account is termed \"capital account\" in India's BoP.",
+    "basis": "RBI, Report of the Working Group on Balance of Payments Manual for India, 23 November 2010: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=596"
+   },
+   {
+    "claim": "Para 2.8: the capital account comprises non-produced non-financial assets and capital transfers, such as land sold to embassies and sales of leases and licences.",
+    "basis": "RBI, Report of the Working Group on Balance of Payments Manual for India, 23 November 2010: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=596"
+   },
+   {
+    "claim": "Table 1 head: B. Capital Account and Financial Account.",
+    "basis": "RBI press release, Developments in India's Balance of Payments during the Second Quarter (July-September) of 2026-27, 1 December 2026: https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2759&prid=64095"
+   }
+  ]
+ },
+ {
+  "id": "n30-6",
+  "point": "30.5",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs about the current account of India's balance of payments:\n\n|  | Transaction | Recorded under |\n| --- | --- | --- |\n| 1. | Wages of Indian seasonal workers employed abroad for a few months | Primary income |\n| 2. | Money sent home to their families by Indians working abroad | Secondary income |\n| 3. | Dividends paid by Indian companies to their foreign shareholders | Secondary income |\n| 4. | Fees paid by Indian students to universities abroad | Primary income |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "**Primary income** is the return for taking part in production: wages and investment income. **Secondary income** is made up of transfers, given without anything in return.\n\n- **Pair 1: correct.** The pay of border, seasonal and other short-term workers, staying less than a year, is compensation of employees, a part of primary income.\n- **Pair 2: correct.** These are personal transfers. The RBI shows them under the secondary income account.\n- **Pair 3: not correct.** Dividends are investment income, a return on capital, so they are part of primary income.\n- **Pair 4: not correct.** What students buy abroad, education included, is personal travel, which is part of **services**.\n\nSo two pairs are correctly matched.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs about the current account of India's balance of payments:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Wages of Indian seasonal workers employed abroad for a few months – Primary income",
+     "truth": true,
+     "why": "The pay of border, seasonal and other short-term workers, staying less than a year, is compensation of employees, a part of primary income."
+    },
+    {
+     "label": "2",
+     "text": "Money sent home to their families by Indians working abroad – Secondary income",
+     "truth": true,
+     "why": "These are personal transfers. The RBI shows them under the secondary income account."
+    },
+    {
+     "label": "3",
+     "text": "Dividends paid by Indian companies to their foreign shareholders – Secondary income",
+     "truth": false,
+     "why": "Dividends are investment income, a return on capital, so they are part of primary income."
+    },
+    {
+     "label": "4",
+     "text": "Fees paid by Indian students to universities abroad – Primary income",
+     "truth": false,
+     "why": "What students buy abroad, education included, is personal travel, which is part of **services**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Transaction",
+    "Recorded under"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Para 4.47: compensation of employees (e.g. border, seasonal and other short-term workers of less than one year) and investment income are regrouped as the primary income account.",
+    "basis": "RBI, Report of the Working Group on Balance of Payments Manual for India, 23 November 2010: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=596"
+   },
+   {
+    "claim": "Personal transfer receipts under secondary income account, mainly representing remittances by Indians employed overseas; net outgo on the primary income account mainly reflects payments of investment income.",
+    "basis": "RBI press release, Developments in India's Balance of Payments during the Second Quarter (July-September) of 2026-27, 1 December 2026: https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2759&prid=64095"
+   },
+   {
+    "claim": "Para 4.20: personal travel covers goods and services acquired by persons going abroad for purposes such as education and health.",
+    "basis": "RBI, Report of the Working Group on Balance of Payments Manual for India, 23 November 2010: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=596"
+   }
+  ]
+ },
+ {
+  "id": "n30-7",
+  "point": "30.5",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn India's balance of payments for April-September 2026, the current account deficit was larger than the merchandise trade deficit.\n\n**Statement II:**  \nIn the same period India had a large surplus on invisibles, led by services and personal transfers.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Current account balance = balance of trade + net invisibles. When invisibles are in surplus, the current account deficit is **smaller** than the trade deficit.\n\n- **Statement I: not correct.** The merchandise trade deficit was US$176.7 billion, while the current account deficit was US$25.4 billion.\n- **Statement II: correct.** Net invisibles receipts were US$151.3 billion, mainly from net services receipts and net personal transfers.\n\nStatement II is in fact the reason why Statement I is wrong. The figures are the RBI's preliminary data, released on 1 December 2026.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In India's balance of payments for April-September 2026, the current account deficit was larger than the merchandise trade deficit.",
+     "truth": false,
+     "why": "The merchandise trade deficit was US$176.7 billion, while the current account deficit was US$25.4 billion."
+    },
+    {
+     "label": "2",
+     "text": "In the same period India had a large surplus on invisibles, led by services and personal transfers.",
+     "truth": true,
+     "why": "Net invisibles receipts were US$151.3 billion, mainly from net services receipts and net personal transfers."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "H1:2026-27: goods net -176.7, current account net -25.4 (US$ billion); net invisibles receipts of US$151.3 billion, primarily on account of net services receipts and net personal transfers.",
+    "basis": "RBI press release, Developments in India's Balance of Payments during the Second Quarter (July-September) of 2026-27, 1 December 2026: https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2759&prid=64095"
+   },
+   {
+    "claim": "Balance on current account has two components: balance of trade and balance on invisibles.",
+    "basis": "NCERT, Introductory Macroeconomics, Class 12, Chapter 6, Open Economy Macroeconomics (Reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec106.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-8",
+  "point": "30.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to India's balance of trade and the data behind it, consider the following statements:\n\n1. Merchandise trade data on a customs basis are compiled by the Directorate General of Commercial Intelligence and Statistics (DGCI&S).\n\n2. As a principle of balance of payments accounting, goods are recorded when their ownership passes between a resident and a non-resident.\n\n3. In the Department of Commerce's monthly trade release, the services figure for the latest month is an estimate.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The balance of trade (BoT) is the value of exports of goods minus the value of imports of goods in a period.\n\n- **Statement 1: correct.** DGCI&S works under the Ministry of Commerce and Industry. The Commerce Department's tables of exports and imports by commodity group give it as their source.\n- **Statement 2: correct.** The RBI working group's report on India's BoP manual defines goods in this way: movable goods that involve a change in ownership.\n- **Statement 3: correct.** The note to the release for April 2026 says that the latest RBI services data were for March 2026, so the April figure was an estimate.\n\nNCERT's balance of trade counts goods, while the monthly 'total trade' of the Commerce Department adds services to them.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to India's balance of trade and the data behind it, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Merchandise trade data on a customs basis are compiled by the Directorate General of Commercial Intelligence and Statistics (DGCI&S).",
+     "truth": true,
+     "why": "DGCI&S works under the Ministry of Commerce and Industry. The Commerce Department's tables of exports and imports by commodity group give it as their source."
+    },
+    {
+     "label": "2",
+     "text": "As a principle of balance of payments accounting, goods are recorded when their ownership passes between a resident and a non-resident.",
+     "truth": true,
+     "why": "The RBI working group's report on India's BoP manual defines goods in this way: movable goods that involve a change in ownership."
+    },
+    {
+     "label": "3",
+     "text": "In the Department of Commerce's monthly trade release, the services figure for the latest month is an estimate.",
+     "truth": true,
+     "why": "The note to the release for April 2026 says that the latest RBI services data were for March 2026, so the April figure was an estimate."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Balance of Trade (BOT) is the difference between the value of exports and value of imports of goods of a country in a given period of time.",
+    "basis": "NCERT, Introductory Macroeconomics, Class 12, Chapter 6, Open Economy Macroeconomics (Reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec106.pdf"
+   },
+   {
+    "claim": "Merchandise trade data on customs basis released by the Directorate General of Commercial Intelligence and Statistics (DGCI&S), Ministry of Commerce and Industry.",
+    "basis": "RBI, Report of the Working Group on Balance of Payments Manual for India, 23 November 2010: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=596"
+   },
+   {
+    "claim": "Source of the commodity tables: DGCIS, based on Quick Estimate July 2026.",
+    "basis": "Department of Commerce (Statistics Division, DGFT), Tables 1 and 2: India's Merchandise Export and Import of QE Groups, with data to July 2026 (PIB, August 2026): https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026813954801.pdf"
+   },
+   {
+    "claim": "Para 3.2: goods cover movable goods that residents export to, or import from, non-residents, which involve changes in ownership.",
+    "basis": "RBI, Report of the Working Group on Balance of Payments Manual for India, 23 November 2010: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=596"
+   },
+   {
+    "claim": "Note: the latest data for services sector released by RBI is for March 2026; the data for April 2026 is an estimation; table of Total Trade (Merchandise + Services).",
+    "basis": "Department of Commerce, PIB Release on trade for April 2026, 15 May 2026: https://www.commerce.gov.in/files/2026-05/PIB%20Release%20April%202026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-9",
+  "point": "30.7",
+  "asOf": "2026-12-22",
+  "stem": "With reference to India's merchandise trade in 2025-26, consider the following statements:\n\n1. Engineering goods were the largest group of exports.\n\n2. Imports of electronic goods were larger in value than exports of electronic goods.\n\n3. Gold was the largest group of imports.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Department of Commerce sorts trade into principal commodity groups, called QE (quick estimate) groups. In 2024-25 too, engineering goods led exports and petroleum led imports.\n\n- **Statement 1: correct.** They were worth about US$122 billion, more than twice the next group, petroleum products.\n- **Statement 2: correct.** Imports were about US$116 billion, against exports of about US$48 billion.\n- **Statement 3: not correct.** Crude oil and petroleum products came first (about US$174 billion), followed by electronic goods. Gold, at about US$72 billion, was third.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to India's merchandise trade in 2025-26, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Engineering goods were the largest group of exports.",
+     "truth": true,
+     "why": "They were worth about US$122 billion, more than twice the next group, petroleum products."
+    },
+    {
+     "label": "2",
+     "text": "Imports of electronic goods were larger in value than exports of electronic goods.",
+     "truth": true,
+     "why": "Imports were about US$116 billion, against exports of about US$48 billion."
+    },
+    {
+     "label": "3",
+     "text": "Gold was the largest group of imports.",
+     "truth": false,
+     "why": "Crude oil and petroleum products came first (about US$174 billion), followed by electronic goods. Gold, at about US$72 billion, was third."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Exports 2025-26 (US$ million): Engineering Goods 122,141; Petroleum Products 53,828; Electronic Goods 47,961. In 2024-25: Engineering Goods 116,754; Petroleum Products 63,383.",
+    "basis": "Department of Commerce (Statistics Division, DGFT), Tables 1 and 2: India's Merchandise Export and Import of QE Groups, with data to July 2026 (PIB, August 2026): https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026813954801.pdf"
+   },
+   {
+    "claim": "Imports 2025-26 (US$ million): Petroleum, Crude & products 173,942; Electronic goods 116,147; Gold 71,977; Machinery 61,714. In 2024-25: Petroleum, Crude & products 185,779.",
+    "basis": "Department of Commerce (Statistics Division, DGFT), Tables 1 and 2: India's Merchandise Export and Import of QE Groups, with data to July 2026 (PIB, August 2026): https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026813954801.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-10",
+  "point": "30.7",
+  "asOf": "2026-12-22",
+  "stem": "India imports close to nine-tenths of the crude oil it needs. Yet petroleum products are one of its largest groups of merchandise exports. Which one of the following best explains this?",
+  "options": {
+   "a": "India re-exports much of the crude oil it imports, without refining it",
+   "b": "India's own oil fields produce more crude than its refineries can use",
+   "c": "India's refineries make more petroleum products than the country uses",
+   "d": "India buys refined products cheaply abroad and sells them on at a profit"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "India is a large **refiner**. In 2025-26 India produced 284.8 million tonnes of petroleum products, while the country consumed 241.6 million tonnes. So India exports more petroleum products (61.5 million tonnes) than it imports (46.8 million tonnes).\n\n**a**: the export line in the data of the Petroleum Planning and Analysis Cell (PPAC) is for petroleum products, which India's refineries make from the crude. **b**: India produced only 28.0 million tonnes of crude oil, against crude imports of 246.6 million tonnes. **d**: India does import some products, but it exports more, and the surplus comes from its refineries. Import dependency for crude oil was 88.6 per cent.",
+  "facts": [
+   {
+    "claim": "2025-26: production of petroleum products 284.8 MMT; consumption 241.6 MMT; crude oil production 28.0 MMT; crude oil imports 246.6 MMT; POL imports 46.8 MMT; POL exports 61.5 MMT; import dependency of crude oil 88.6 per cent (consumption basis).",
+    "basis": "PPAC, Snapshot of India's Oil & Gas data, November 2026 (data to October 2026): https://ppac.gov.in/download.php?file=rep_studies/1795591196_1795087072_Final_Snapshot_of_Indias_Oil_Gas_data_Oct_2026_V2_A5%20(1).pdf"
+   },
+   {
+    "claim": "Petroleum Products were the second-largest export group in 2025-26 (US$53,828 million).",
+    "basis": "Department of Commerce (Statistics Division, DGFT), Tables 1 and 2: India's Merchandise Export and Import of QE Groups, with data to July 2026 (PIB, August 2026): https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026813954801.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-11",
+  "point": "30.8",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Report or database | Prepared by |\n| --- | --- | --- |\n| 1. | Export Preparedness Index | NITI Aayog |\n| 2. | Logistics Performance Indicators (LPI 2.0) | World Bank |\n| 3. | Remittance Prices Worldwide | International Monetary Fund |\n| 4. | Logistics Ease Across Different States (LEADS) | Reserve Bank of India |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2 and 4 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Rankings of Indian States come from Indian bodies; the cross-country databases here are both made by the World Bank.\n\n- **Pair 1: correct.** It ranks States on four pillars: export infrastructure, business ecosystem, policy and governance, and export performance. The 2024 edition came out in January 2026.\n- **Pair 2: correct.** Its 2025 edition replaced the old survey-based Logistics Performance Index with data from the tracking of real shipments.\n- **Pair 3: not correct.** This database of the cost of sending money abroad is published every quarter by the **World Bank**.\n- **Pair 4: not correct.** LEADS comes from the Department for Promotion of Industry and Internal Trade (DPIIT). It was started in 2018 on the lines of the World Bank index.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Export Preparedness Index – NITI Aayog",
+     "truth": true,
+     "why": "It ranks States on four pillars: export infrastructure, business ecosystem, policy and governance, and export performance. The 2024 edition came out in January 2026."
+    },
+    {
+     "label": "2",
+     "text": "Logistics Performance Indicators (LPI 2.0) – World Bank",
+     "truth": true,
+     "why": "Its 2025 edition replaced the old survey-based Logistics Performance Index with data from the tracking of real shipments."
+    },
+    {
+     "label": "3",
+     "text": "Remittance Prices Worldwide – International Monetary Fund",
+     "truth": false,
+     "why": "This database of the cost of sending money abroad is published every quarter by the **World Bank**."
+    },
+    {
+     "label": "4",
+     "text": "Logistics Ease Across Different States (LEADS) – Reserve Bank of India",
+     "truth": false,
+     "why": "LEADS comes from the Department for Promotion of Industry and Internal Trade (DPIIT). It was started in 2018 on the lines of the World Bank index."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   },
+   "columns": [
+    "Report or database",
+    "Prepared by"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "NITI Aayog released the Export Preparedness Index 2024 on 14 January 2026; four pillars and 13 sub-pillars.",
+    "basis": "Akashvani News, NITI Aayog releases Export Preparedness Index 2024 presenting state and UT export readiness, 14 January 2026: https://www.newsonair.gov.in/niti-aayog-releases-export-preparedness-index-2024-presenting-state-and-ut-export-readiness"
+   },
+   {
+    "claim": "Pillars: Export Infrastructure, Business Ecosystem, Policy & Governance and Export Performance, divided into 13 sub-pillars and 70 parameters.",
+    "basis": "NITI Aayog, Export Preparedness Index 2024, published January 2026: https://niti.gov.in/sites/default/files/2026-01/Export_Preparedness_Index_2024.pdf"
+   },
+   {
+    "claim": "The 2025 edition of the Logistics Performance Indicators (LPI 2.0) redesigns the World Bank's former survey-based Logistics Performance Index toward shipment-level, operational data.",
+    "basis": "World Bank, Logistics Performance Indicators 2.0 (LPI 2.0): https://lpi.worldbank.org/"
+   },
+   {
+    "claim": "The cost of sending $200 is published on a quarterly basis by the World Bank in the Remittance Prices Worldwide (RPW) database; the World Bank is the custodian agency.",
+    "basis": "UN Statistics Division, SDG indicator metadata, indicator 10.c.1, last updated 27 March 2026: https://unstats.un.org/sdgs/metadata/files/Metadata-10-0c-01.pdf"
+   },
+   {
+    "claim": "LEADS 2023 released by the Commerce Minister with the Special Secretary (Logistics), DPIIT; LEADS was conceived on the lines of the Logistics Performance Index of the World Bank in 2018.",
+    "basis": "PIB, Shri Piyush Goyal releases the Logistics Ease Across Different State (LEADS) 2023, 16 December 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1987132"
+   }
+  ]
+ },
+ {
+  "id": "n30-12",
+  "point": "30.9",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the international data on remittances, consider the following statements:\n\n1. According to the World Bank's data, India received more personal remittances in 2025 than any other country.\n\n2. In the World Bank's measure of personal remittances, the pay of seasonal and other short-term workers employed abroad is counted along with personal transfers.\n\n3. Under the Sustainable Development Goals, the target is to bring the average cost of sending remittances below 5 per cent by 2030.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "1 and 2 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The World Bank tracks both the amount of remittances and their cost.\n\n- **Statement 1: correct.** Its data, updated in December 2026, show about US$151 billion for India in 2025, far ahead of the next country, Mexico (about US$65 billion).\n- **Statement 2: correct.** Personal remittances are the sum of two items of the IMF's sixth manual: personal transfers and compensation of employees.\n- **Statement 3: not correct.** Target 10.c is to bring the cost **below 3 per cent** and to remove corridors that cost more than 5 per cent. The World Bank measures the cost of sending US$200.\n\nIn India's own BoP, personal transfers are part of secondary income, while compensation of employees is part of primary income.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the international data on remittances, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "According to the World Bank's data, India received more personal remittances in 2025 than any other country.",
+     "truth": true,
+     "why": "Its data, updated in December 2026, show about US$151 billion for India in 2025, far ahead of the next country, Mexico (about US$65 billion)."
+    },
+    {
+     "label": "2",
+     "text": "In the World Bank's measure of personal remittances, the pay of seasonal and other short-term workers employed abroad is counted along with personal transfers.",
+     "truth": true,
+     "why": "Personal remittances are the sum of two items of the IMF's sixth manual: personal transfers and compensation of employees."
+    },
+    {
+     "label": "3",
+     "text": "Under the Sustainable Development Goals, the target is to bring the average cost of sending remittances below 5 per cent by 2030.",
+     "truth": false,
+     "why": "Target 10.c is to bring the cost **below 3 per cent** and to remove corridors that cost more than 5 per cent. The World Bank measures the cost of sending US$200."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "India 2025: US$150.7 billion, the highest of any country; Mexico US$65.1 billion (data last updated 16 December 2026).",
+    "basis": "World Bank, World Development Indicators, Personal remittances, received, all countries, 2025 (last updated 16 December 2026): https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.CD.DT?format=json&date=2025&per_page=400"
+   },
+   {
+    "claim": "Personal remittances comprise personal transfers and compensation of employees (income of border, seasonal and other short-term workers employed where they are not resident), the sum of two items defined in BPM6.",
+    "basis": "World Bank, World Development Indicators, indicator BX.TRF.PWKR.CD.DT, Personal remittances, received (current US$): https://api.worldbank.org/v2/indicator/BX.TRF.PWKR.CD.DT?format=json"
+   },
+   {
+    "claim": "Target 10.c: by 2030, reduce to less than 3 per cent the transaction costs of migrant remittances and eliminate remittance corridors with costs higher than 5 per cent; cost of sending $200; custodian: World Bank.",
+    "basis": "UN Statistics Division, SDG indicator metadata, indicator 10.c.1, last updated 27 March 2026: https://unstats.un.org/sdgs/metadata/files/Metadata-10-0c-01.pdf"
+   },
+   {
+    "claim": "Para 4.47: compensation of employees is part of the primary income account.",
+    "basis": "RBI, Report of the Working Group on Balance of Payments Manual for India, 23 November 2010: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=596"
+   },
+   {
+    "claim": "Personal transfer receipts under secondary income account.",
+    "basis": "RBI press release, Developments in India's Balance of Payments during the Second Quarter (July-September) of 2026-27, 1 December 2026: https://rbi.org.in/scripts/FS_PressRelease.aspx?fn=2759&prid=64095"
+   }
+  ]
+ },
+ {
+  "id": "n30-13",
+  "point": "30.10",
+  "asOf": "2026-12-22",
+  "stem": "The 'Indian Basket' of crude oil, whose price is published by the Petroleum Planning and Analysis Cell (PPAC), is best described as",
+  "options": {
+   "a": "the average price that Indian refiners actually paid for their crude imports, after discounts and premiums",
+   "b": "a weighted average of the benchmark prices of Dated Brent and of Dubai and Oman crude",
+   "c": "the price at which ONGC and Oil India sell the crude oil that they produce in India",
+   "d": "the official price at which OPEC sells its crude oil to buyers in India"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The basket mixes a **sweet** crude benchmark, Dated Brent, with **sour** benchmarks, Dubai and Oman. PPAC notifies the weights: for December 2026 they were 65.11 per cent Dated Brent and 34.89 per cent Dubai/Oman, under an office memorandum of the Ministry of Petroleum and Natural Gas of 26 March 2026.\n\n**a**: the formula uses benchmark prices and leaves out the discounts and premiums actually paid. **c** and **d**: the formula is built from the two benchmarks only, so neither the price of Indian crude nor an OPEC price is part of it. **What changed after the book:** in March 2026 the weight of Dated Brent was raised sharply; for three years before that, Dubai/Oman had about 79 per cent.",
+  "facts": [
+   {
+    "claim": "In accordance with MoPNG's OM dated 26th March 2026, the ratio for computation of the Indian Crude Basket for December 2026: Dated Brent 65.11, Dubai/Oman 34.89.",
+    "basis": "PPAC notification, Indian Crude Basket Ratio for the period 1st December 2026 to 31st December 2026, 30 November 2026: https://ppac.gov.in/download.php?file=whatsnew/1796032533_ICB_Notification_30_11_2026.pdf"
+   },
+   {
+    "claim": "The Indian Basket represents the average of Oman and Dubai for sour grades and Brent (Dated) for sweet grade.",
+    "basis": "Arthapedia (Indian Economic Service), Indian Basket Price of Crude Oil: https://ies.gov.in/arthapedia/concept/indian-basket-price-crude-oil"
+   },
+   {
+    "claim": "The new pricing formula does not take into account discounts and premiums on the stated price; for three years prices were tilted towards Gulf oils in a 79 to 21 ratio.",
+    "basis": "Business Today, Govt rejigs crude basket prices, but gaps remain, 13 April 2026: https://www.businesstoday.in/latest/story/govt-rejigs-crude-basket-prices-but-gaps-remain-525404-2026-04-13"
+   },
+   {
+    "claim": "PPAC revised the formula in March 2026; the earlier 79:21 split in favour of Dubai/Oman remained in place until February 2026.",
+    "basis": "Angel One, India Raises Brent Weight in Crude Basket to Fix 3-Year Distortion, 2026: https://www.angelone.in/news/commodities/india-raises-brent-weight-in-crude-basket-to-fix-3-year-distortion"
+   }
+  ]
+ },
+ {
+  "id": "n30-14",
+  "point": "30.11",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Gold Monetisation Scheme, consider the following statements:\n\n1. New deposits are no longer accepted under its medium-term and long-term government deposit options.\n\n2. Under its short-term bank deposit, gold can be deposited for up to 15 years.\n\n3. The depositor chooses, at the time of deposit, whether the principal will be repaid in gold or in rupees.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The scheme pays interest on gold deposited with banks. The RBI's answers to frequently asked questions set out what remains of it.\n\n- **Statement 1: correct.** The Government stopped them, renewals included, from 26 March 2025. The short-term bank deposit was left unchanged.\n- **Statement 2: not correct.** The short-term bank deposit is for **1 to 3 years**, and can be renewed on maturity.\n- **Statement 3: correct.** This choice is taken for every type of deposit when the deposit is made.\n\n**What changed after the book:** the two government deposit options closed in March 2025. In May 2026 the import duty on gold was also raised from 6 to 15 per cent, reversing the cut of July 2024, as the World Gold Council reported.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Gold Monetisation Scheme, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "New deposits are no longer accepted under its medium-term and long-term government deposit options.",
+     "truth": true,
+     "why": "The Government stopped them, renewals included, from 26 March 2025. The short-term bank deposit was left unchanged."
+    },
+    {
+     "label": "2",
+     "text": "Under its short-term bank deposit, gold can be deposited for up to 15 years.",
+     "truth": false,
+     "why": "The short-term bank deposit is for **1 to 3 years**, and can be renewed on maturity."
+    },
+    {
+     "label": "3",
+     "text": "The depositor chooses, at the time of deposit, whether the principal will be repaid in gold or in rupees.",
+     "truth": true,
+     "why": "This choice is taken for every type of deposit when the deposit is made."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "By a press release dated 25 March 2025 the Government discontinued the Medium and Long Term Government Deposit components; mobilisation, including renewal, discontinued from 26 March 2025; no change in the provisions for STBD.",
+    "basis": "RBI, Frequently Asked Questions, Gold Monetisation Scheme, 2015 (updated as on 25 March 2025): https://rbi.org.in/scripts/FAQView.aspx?Id=110"
+   },
+   {
+    "claim": "Short Term Bank Deposit (STBD): 1-3 years; it can be renewed upon maturity; interest on deposits accrues from the conversion of the gold into tradable bars or 30 days after its receipt, whichever is earlier.",
+    "basis": "RBI, Frequently Asked Questions, Gold Monetisation Scheme, 2015 (updated as on 25 March 2025): https://rbi.org.in/scripts/FAQView.aspx?Id=110"
+   },
+   {
+    "claim": "In case of all types of deposit, the option of redemption of principal in gold or INR equivalent will be obtained at the time of making the deposit.",
+    "basis": "RBI, Frequently Asked Questions, Gold Monetisation Scheme, 2015 (updated as on 25 March 2025): https://rbi.org.in/scripts/FAQView.aspx?Id=110"
+   },
+   {
+    "claim": "The gold import duty was raised from 6% to 15%, fully reversing the duty cut of July 2024.",
+    "basis": "World Gold Council, India gold market update: Import tightening, 22 May 2026: https://www.gold.org/goldhub/gold-focus/2026/05/india-gold-market-update-import-tightening"
+   }
+  ]
+ },
+ {
+  "id": "n30-15",
+  "point": "30.12",
+  "asOf": "2026-12-22",
+  "stem": "With reference to lab-grown diamonds in India, consider the following statements:\n\n1. They are produced using High Pressure High Temperature (HPHT) or Chemical Vapour Deposition (CVD) technology.\n\n2. The Diamond Imprest Authorisation, in force from April 2025, lets eligible exporters import lab-grown diamonds duty-free.\n\n3. Under the Indian Standard IS 19469:2025, a lab-grown diamond may be sold under the word 'diamond' alone.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "A lab-grown diamond has to be told apart from a natural one, in trade schemes and on the label.\n\n- **Statement 1: correct.** These are the two technologies. The Commerce Ministry says India is one of the leading producers using CVD.\n- **Statement 2: not correct.** It covers only **natural** cut and polished diamonds of up to a quarter carat each. It does not apply to lab-grown diamonds.\n- **Statement 3: not correct.** The word 'diamond' used without any qualification may refer only to a **natural** diamond. Terms such as 'lab diamond' are also barred.\n\nSo only one statement is correct. **What changed after the book:** the Bureau of Indian Standards (BIS) introduced this standard on 1 January 2026, as a voluntary standard.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to lab-grown diamonds in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "They are produced using High Pressure High Temperature (HPHT) or Chemical Vapour Deposition (CVD) technology.",
+     "truth": true,
+     "why": "These are the two technologies. The Commerce Ministry says India is one of the leading producers using CVD."
+    },
+    {
+     "label": "2",
+     "text": "The Diamond Imprest Authorisation, in force from April 2025, lets eligible exporters import lab-grown diamonds duty-free.",
+     "truth": false,
+     "why": "It covers only **natural** cut and polished diamonds of up to a quarter carat each. It does not apply to lab-grown diamonds."
+    },
+    {
+     "label": "3",
+     "text": "Under the Indian Standard IS 19469:2025, a lab-grown diamond may be sold under the word 'diamond' alone.",
+     "truth": false,
+     "why": "The word 'diamond' used without any qualification may refer only to a **natural** diamond. Terms such as 'lab diamond' are also barred."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Lab grown diamonds are produced through 2 technologies, HPHT and CVD; India is one of the leading producers of lab grown diamonds using CVD technology.",
+    "basis": "PIB, Five-year research grant to encourage indigenous production of lab-grown diamonds (LGD) machinery, seeds and recipe given to IIT-Madras, 23 February 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1901713"
+   },
+   {
+    "claim": "Para 4.60: Diamond Imprest Authorisation may be granted for the import of Natural Cut and Polished Diamonds each weighing no more than 1/4 carat; implemented with effect from 01.04.2025.",
+    "basis": "DGFT Notification No. 53/2024-25, Introduction of new Scheme as 'Diamond Imprest Authorisation' under Chapter 4 of Foreign Trade Policy 2023, 21 January 2025 (text on TaxGuru): https://taxguru.in/?p=945812"
+   },
+   {
+    "claim": "The Diamond Imprest Authorization does not apply to lab-grown diamonds (LGDs).",
+    "basis": "Taxscan, DGFT Introduces Diamond Imprest Authorisation Scheme under Foreign Trade Policy 2023, 22 January 2025: https://www.taxscan.in/dgft-introduces-diamond-imprest-authorisation-scheme-under-foreign-trade-policy-2023/481566"
+   },
+   {
+    "claim": "The word \"diamond\", when used without any qualification, may refer only to a natural diamond; the standard prohibits words such as \"lab diamond\" and \"fake diamond\".",
+    "basis": "BIS, Standard of the Month, February 2026: IS 19469:2025, Jewellery - Consumer Confidence in the Diamond Industry: https://www.bis.gov.in/wp-content/uploads/2026/02/sow_feb_2026.pdf"
+   },
+   {
+    "claim": "BIS notified the new diamond standards, reported on 1 January 2026; IS 19469:2025 is based on ISO 18323:2015.",
+    "basis": "DeshGujarat, BIS issues new norms for lab-grown diamonds, mandates clear labelling, 1 January 2026: https://deshgujarat.com/2026/01/01/bis-issues-new-norms-for-lab-grown-diamonds-mandates-clear-labelling/"
+   },
+   {
+    "claim": "The Indian government has, from 1 January 2026, introduced a voluntary standard concerning suitable terms to describe lab grown diamonds.",
+    "basis": "IDEX Online, India's Voluntary New Code on Lab Grown Terms, 1 January 2026: https://www.idexonline.com/FullArticle?Id=51015"
+   }
+  ]
+ },
+ {
+  "id": "n30-16",
+  "point": "30.13",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following:\n\n1. A handicraft made in a particular region\n\n2. A food item made in a particular region\n\n3. A stone, such as a marble, quarried in a particular region\n\n4. A traditional healing service offered in a particular region\n\nHow many of the above can be registered as a geographical indication (GI) under the Geographical Indications of Goods (Registration and Protection) Act, 1999?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Act defines 'goods' as agricultural, natural or manufactured goods, or goods of handicraft or of industry, including food stuff.\n\n- **Item 1: can be registered.** Goods of handicraft are named in the definition of goods. Handicrafts form the biggest group of India's registered GIs.\n- **Item 2: can be registered.** The definition of goods includes food stuff.\n- **Item 3: can be registered.** Natural goods are covered. Makrana Marble of Rajasthan is one of India's registered GIs.\n- **Item 4: cannot be registered.** The Act protects **goods** only, and a service is not goods.\n\nSo three of the four can be registered.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "How many of the above can be registered as a geographical indication (GI) under the Geographical Indications of Goods (Registration and Protection) Act, 1999?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A handicraft made in a particular region",
+     "truth": true,
+     "why": "Goods of handicraft are named in the definition of goods. Handicrafts form the biggest group of India's registered GIs."
+    },
+    {
+     "label": "2",
+     "text": "A food item made in a particular region",
+     "truth": true,
+     "why": "The definition of goods includes food stuff."
+    },
+    {
+     "label": "3",
+     "text": "A stone, such as a marble, quarried in a particular region",
+     "truth": true,
+     "why": "Natural goods are covered. Makrana Marble of Rajasthan is one of India's registered GIs."
+    },
+    {
+     "label": "4",
+     "text": "A traditional healing service offered in a particular region",
+     "truth": false,
+     "why": "The Act protects **goods** only, and a service is not goods."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 2: \"goods\" means any agricultural, natural or manufactured goods or any goods of handicraft or of industry and includes food stuff.",
+    "basis": "Geographical Indications of Goods (Registration and Protection) Act, 1999 (text on WIPO Lex): https://www.wipo.int/wipolex/en/text/128105"
+   },
+   {
+    "claim": "445 handicraft products, 251 agricultural, 64 manufactured, 66 food and 5 natural products (including Makrana Marble, Rajasthan) are registered.",
+    "basis": "PIB, GI Tags: Scaling Traditional Wealth into Global Brands, 4 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202684942501.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-17",
+  "point": "30.13",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Geographical Indications of Goods (Registration and Protection) Act, 1999, consider the following statements:\n\n1. The registration of a geographical indication lasts for ten years and can be renewed.\n\n2. The right to a registered geographical indication can be licensed or mortgaged.\n\n3. An authorised user's registration can continue after the registration of the geographical indication itself has expired.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A geographical indication (GI) is a shared right of the producers of a region, and the Act keeps it tied to them.\n\n- **Statement 1: correct.** It can be renewed again and again, each time for ten years.\n- **Statement 2: not correct.** The Act bars any assignment, transmission, licensing, pledge or mortgage of it. On the death of an authorised user, the right passes to the user's successor in title.\n- **Statement 3: not correct.** An authorised user is registered for ten years or until the GI's own registration expires, **whichever is earlier**.\n\n**What changed after the book:** the GI Rules were amended in 2025: filing fees fell by 80 per cent and the renewal fee from ₹3,000 to ₹500. India had over 800 registered GIs by August 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Geographical Indications of Goods (Registration and Protection) Act, 1999, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The registration of a geographical indication lasts for ten years and can be renewed.",
+     "truth": true,
+     "why": "It can be renewed again and again, each time for ten years."
+    },
+    {
+     "label": "2",
+     "text": "The right to a registered geographical indication can be licensed or mortgaged.",
+     "truth": false,
+     "why": "The Act bars any assignment, transmission, licensing, pledge or mortgage of it. On the death of an authorised user, the right passes to the user's successor in title."
+    },
+    {
+     "label": "3",
+     "text": "An authorised user's registration can continue after the registration of the geographical indication itself has expired.",
+     "truth": false,
+     "why": "An authorised user is registered for ten years or until the GI's own registration expires, **whichever is earlier**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 18(1): registration of a GI is for ten years and may be renewed from time to time; 18(3): renewal for ten years at a time.",
+    "basis": "Geographical Indications of Goods (Registration and Protection) Act, 1999 (text on WIPO Lex): https://www.wipo.int/wipolex/en/text/128105"
+   },
+   {
+    "claim": "Section 18(2): registration of an authorised user is for ten years or till the registration of the GI expires, whichever is earlier.",
+    "basis": "Geographical Indications of Goods (Registration and Protection) Act, 1999 (text on WIPO Lex): https://www.wipo.int/wipolex/en/text/128105"
+   },
+   {
+    "claim": "Section 24: any right to a registered GI shall not be the subject matter of assignment, transmission, licensing, pledge, mortgage or any such other agreement; on the death of an authorised user his right devolves on his successor in title.",
+    "basis": "Geographical Indications of Goods (Registration and Protection) Act, 1999 (text on WIPO Lex): https://www.wipo.int/wipolex/en/text/128105"
+   },
+   {
+    "claim": "Any association of producers, organisation or authority can apply for GI registration; the applicant must represent the interests of the producers.",
+    "basis": "PIB, GI Tags: Scaling Traditional Wealth into Global Brands, 4 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202684942501.pdf"
+   },
+   {
+    "claim": "GI Rules, 2002 amended in 2025; filing fees reduced by 80 per cent; renewal fee cut from ₹3,000 to ₹500; India is home to over 800 registered GI products.",
+    "basis": "PIB, GI Tags: Scaling Traditional Wealth into Global Brands, 4 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202684942501.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-18",
+  "point": "30.14",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Special Economic Zones Act, 2005, consider the following statements:\n\n1. A Special Economic Zone (SEZ) is deemed to be a territory outside the customs territory of India for its authorised operations.\n\n2. Supplying goods from the Domestic Tariff Area to a unit in an SEZ counts as an export.\n\n3. Goods cleared from an SEZ into the Domestic Tariff Area are free of customs duty.\n\n4. Supplies to SEZ units are zero-rated under the Integrated Goods and Services Tax Act, 2017.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "For trade purposes an SEZ is treated almost like a **foreign territory** inside India. The rest of the country is called the Domestic Tariff Area (DTA).\n\n- **Statement 1: correct.** Section 53 of the Act says so. An SEZ is also a duty-free enclave: goods for its development and operations come in free of duty.\n- **Statement 2: correct.** Section 2(m) includes such supplies in the meaning of export, so they get the export benefits.\n- **Statement 3: not correct.** Under Section 30 they are charged customs duties as if they were **imported**.\n- **Statement 4: correct.** The old exemptions from sales tax and service tax have been carried into GST in this way.\n\nIndia had 368 notified SEZs at the end of February 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Special Economic Zones Act, 2005, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Special Economic Zone (SEZ) is deemed to be a territory outside the customs territory of India for its authorised operations.",
+     "truth": true,
+     "why": "Section 53 of the Act says so. An SEZ is also a duty-free enclave: goods for its development and operations come in free of duty."
+    },
+    {
+     "label": "2",
+     "text": "Supplying goods from the Domestic Tariff Area to a unit in an SEZ counts as an export.",
+     "truth": true,
+     "why": "Section 2(m) includes such supplies in the meaning of export, so they get the export benefits."
+    },
+    {
+     "label": "3",
+     "text": "Goods cleared from an SEZ into the Domestic Tariff Area are free of customs duty.",
+     "truth": false,
+     "why": "Under Section 30 they are charged customs duties as if they were **imported**."
+    },
+    {
+     "label": "4",
+     "text": "Supplies to SEZ units are zero-rated under the Integrated Goods and Services Tax Act, 2017.",
+     "truth": true,
+     "why": "The old exemptions from sales tax and service tax have been carried into GST in this way."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 53: every SEZ shall be deemed to be a territory outside the customs territory of India for the purposes of undertaking the authorised operations.",
+    "basis": "Special Economic Zones Act, 2005 (text on PRS): https://PRSINDIA.org/files/bills_acts/acts_parliament/2005/the-special-economic-zones-act-2005.pdf"
+   },
+   {
+    "claim": "Section 2(m)(ii): \"export\" includes supplying goods, or providing services, from the Domestic Tariff Area to a Unit or Developer.",
+    "basis": "Special Economic Zones Act, 2005 (text on PRS): https://PRSINDIA.org/files/bills_acts/acts_parliament/2005/the-special-economic-zones-act-2005.pdf"
+   },
+   {
+    "claim": "Section 30: goods removed from an SEZ to the Domestic Tariff Area shall be chargeable to duties of customs as leviable on such goods when imported.",
+    "basis": "Special Economic Zones Act, 2005 (text on PRS): https://PRSINDIA.org/files/bills_acts/acts_parliament/2005/the-special-economic-zones-act-2005.pdf"
+   },
+   {
+    "claim": "SEZ is a duty-free enclave deemed outside the customs territory; duty free import and domestic procurement of goods for development, operation and maintenance of SEZ units; DTA means the whole of India excluding SEZs; exemption from central sales tax, service tax and state sales tax, now subsumed into GST, with supplies to SEZs zero rated under the IGST Act, 2017; 368 notified SEZs as of 28 February 2026.",
+    "basis": "PIB, Union Budget 2026-27: Strengthening SEZs for Global Competitiveness & Growth, 28 March 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026328835301.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-19",
+  "point": "30.14",
+  "asOf": "2026-12-22",
+  "stem": "With reference to recent changes in the rules for Special Economic Zones (SEZs), consider the following statements:\n\n1. An SEZ set up exclusively for making semiconductors or electronic components needs at least ten hectares of contiguous land.\n\n2. The one-time measure of the Union Budget 2026-27 lets eligible SEZ manufacturing units sell any quantity in the Domestic Tariff Area at concessional rates of duty.\n\n3. For SEZ units providing manufacturing services in the semiconductor sector, goods supplied free of cost are counted in the net foreign exchange calculation.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The 2025 rules try to draw chip and electronics plants into SEZs. The 2026 measure helps SEZ units hit by global trade disruptions, while keeping a level playing field for units in the rest of India.\n\n- **Statement 1: correct.** The SEZ Rules were amended in June 2025 to bring this down from 50 hectares.\n- **Statement 2: not correct.** The quantity is limited to a **proportion of the unit's exports**: 30 per cent of its highest yearly export value in the three years before.\n- **Statement 3: correct.** The 2025 amendment added this. The value of such goods is to be worked out under the customs valuation rules.\n\n**What changed after the book:** all of this. The concessional sales run from 1 April 2026 to 31 March 2027. A new law to replace the SEZ Act, for 'Development of Enterprise and Service Hubs', was announced in the Budget 2022-23, but the SEZ Act, 2005 is still the law in force.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to recent changes in the rules for Special Economic Zones (SEZs), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An SEZ set up exclusively for making semiconductors or electronic components needs at least ten hectares of contiguous land.",
+     "truth": true,
+     "why": "The SEZ Rules were amended in June 2025 to bring this down from 50 hectares."
+    },
+    {
+     "label": "2",
+     "text": "The one-time measure of the Union Budget 2026-27 lets eligible SEZ manufacturing units sell any quantity in the Domestic Tariff Area at concessional rates of duty.",
+     "truth": false,
+     "why": "The quantity is limited to a **proportion of the unit's exports**: 30 per cent of its highest yearly export value in the three years before."
+    },
+    {
+     "label": "3",
+     "text": "For SEZ units providing manufacturing services in the semiconductor sector, goods supplied free of cost are counted in the net foreign exchange calculation.",
+     "truth": true,
+     "why": "The 2025 amendment added this. The value of such goods is to be worked out under the customs valuation rules."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Rule 5 proviso: where an SEZ is exclusively set up for manufacturing of semiconductors or electronic components, the contiguous land area shall be ten hectares or more; Rule 53(E): for units providing manufacturing services in the semiconductor sector, value of goods supplied on free of cost basis shall be included in NFE calculations.",
+    "basis": "Department of Commerce, G.S.R. 364(E), Special Economic Zones (Amendment) Rules, 2025, 3 June 2025: https://sezindia.gov.in/sites/default/files/sez_rules_amendments/Amendment%20rule%202006%20%20dt%2003.06.2025.pdf"
+   },
+   {
+    "claim": "The minimum land requirement was reduced from 50 hectares to 10 hectares; amendments notified on 3 June 2025.",
+    "basis": "PIB, Govt Notifies SEZ Reforms to Boost Semiconductor and Electronics Component Manufacturing, 9 June 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2135116"
+   },
+   {
+    "claim": "Para 158: a special one-time measure to facilitate sales by eligible SEZ manufacturing units to the DTA at concessional rates of duty, with quantity limited to a prescribed proportion of their exports, to address capacity utilisation hit by global trade disruptions, while ensuring a level playing field for the units working in the DTA.",
+    "basis": "Budget Speech 2026-27: https://www.indiabudget.gov.in/doc/budget_speech.pdf"
+   },
+   {
+    "claim": "Title: Govt Notifies SEZ Reforms to Boost Semiconductor and Electronics Component Manufacturing.",
+    "basis": "PIB, Govt Notifies SEZ Reforms to Boost Semiconductor and Electronics Component Manufacturing, 9 June 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2135116"
+   },
+   {
+    "claim": "Relief effective from 1 April 2026 to 31 March 2027; DTA sales capped at 30 per cent of the highest annual FOB value of exports in any of the preceding three financial years.",
+    "basis": "The Tribune, CBIC introduces one-time relief for SEZ manufacturing units to sell at concessional duty amid disruptions, April 2026: https://www.tribuneindia.com/news/business/cbic-introduces-one-time-relief-for-sez-manufacturing-units-to-sell-at-concessional-duty-amid-disruptions/"
+   },
+   {
+    "claim": "Section 30 of the SEZ Act, 2005 is described as the law in force in March 2026.",
+    "basis": "PIB, Union Budget 2026-27: Strengthening SEZs for Global Competitiveness & Growth, 28 March 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026328835301.pdf"
+   },
+   {
+    "claim": "Para 86: the SEZ Act will be replaced with a new legislation, Development of Enterprise and Service Hubs.",
+    "basis": "Budget Speech 2022-23: https://www.indiabudget.gov.in/budget2022-23/doc/Budget_Speech.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-20",
+  "point": "30.15",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Foreign Trade Policy (FTP) 2023, consider the following statements:\n\n1. It came into force on 1 April 2023 and has no fixed end date.\n\n2. It allows an Indian intermediary to carry on merchanting trade, in which goods move from one foreign country to another without touching Indian ports.\n\n3. At its launch it offered a one-time amnesty to exporters who had failed to meet export obligations under the Advance Authorisation and Export Promotion Capital Goods (EPCG) schemes.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "FTP 2023 is revised 'as and when required' instead of being issued afresh for a fixed term.\n\n- **Statement 1: correct.** It continues in operation unless otherwise specified or amended. The Commerce Minister called it dynamic and open ended.\n- **Statement 2: correct.** This is allowed subject to RBI guidelines. Goods covered by CITES, and those under SCOMET (special chemicals, organisms, materials, equipment and technologies), are left out.\n- **Statement 3: correct.** Such defaults could be settled by paying the exempted customs duties in proportion to the unmet obligation, with interest capped at 100 per cent of those duties.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Foreign Trade Policy (FTP) 2023, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It came into force on 1 April 2023 and has no fixed end date.",
+     "truth": true,
+     "why": "It continues in operation unless otherwise specified or amended. The Commerce Minister called it dynamic and open ended."
+    },
+    {
+     "label": "2",
+     "text": "It allows an Indian intermediary to carry on merchanting trade, in which goods move from one foreign country to another without touching Indian ports.",
+     "truth": true,
+     "why": "This is allowed subject to RBI guidelines. Goods covered by CITES, and those under SCOMET (special chemicals, organisms, materials, equipment and technologies), are left out."
+    },
+    {
+     "label": "3",
+     "text": "At its launch it offered a one-time amnesty to exporters who had failed to meet export obligations under the Advance Authorisation and Export Promotion Capital Goods (EPCG) schemes.",
+     "truth": true,
+     "why": "Such defaults could be settled by paying the exempted customs duties in proportion to the unmet obligation, with interest capped at 100 per cent of those duties."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Para 1.01: FTP 2023 shall come into force with effect from 1st April 2023 and shall continue to be in operation unless otherwise specified or amended.",
+    "basis": "Foreign Trade Policy 2023, Chapter 1 (DGFT): https://content.dgft.gov.in/Website/Chapter_1_Revised_FTP_v1.2.2.pdf"
+   },
+   {
+    "claim": "SCOMET stands for Special Chemicals, Organisms, Materials, Equipment and Technologies.",
+    "basis": "PIB, FTP 2023 is a dynamic and open ended Policy that will accommodate the emerging needs: Sh. Piyush Goyal, 31 March 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1912572"
+   },
+   {
+    "claim": "FTP 2023 is dynamic and open ended; hereafter the revisions of the FTP shall be done as and when required; one-time Amnesty Scheme for default in export obligations under EPCG and Advance Authorisations, regularised on payment of exempted customs duties in proportion to unfulfilled obligation, with interest capped at 100 per cent of these duties.",
+    "basis": "PIB, FTP 2023 is a dynamic and open ended Policy that will accommodate the emerging needs: Sh. Piyush Goyal, 31 March 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1912572"
+   },
+   {
+    "claim": "Para 2.39: merchanting trade involving shipment of goods from one foreign country to another without touching Indian ports, involving an Indian intermediary, is allowed subject to RBI guidelines, except for goods in the CITES or under SCOMET.",
+    "basis": "Foreign Trade Policy 2023, Chapter 2, para 2.39 (DGFT): https://content.dgft.gov.in/Website/Chapter_2_Revised_FTP_v1.2.2.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-21",
+  "point": "30.17",
+  "asOf": "2026-12-22",
+  "stem": "The Remission of Duties and Taxes on Exported Products (RoDTEP) scheme is meant to give exporters back",
+  "options": {
+   "a": "the GST that they paid on the inputs used to make the exported goods",
+   "b": "a reward set as a share of export value, for selling in new markets",
+   "c": "a part of the interest that they pay on their export credit from banks",
+   "d": "duties and levies borne on the exported goods that are not refunded otherwise"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "RoDTEP refunds taxes hidden in the cost of an export: Central, State and local duties and levies borne on the product, including earlier-stage indirect taxes, that are **not refunded** in any other way. The rebate is usually a notified percentage of the export's value, given as a transferable duty credit e-scrip.\n\n**a**: no rebate is given for duties and taxes already exempted, remitted or credited. **b**: RoDTEP returns taxes actually borne; it is not a reward. **c**: interest support for exporters comes under the Export Promotion Mission. Exports of apparel, garments and made-ups have their own rebate scheme, RoSCTL (Rebate of State and Central Taxes and Levies). Both schemes had been extended to 31 December 2026 when this question was checked.",
+  "facts": [
+   {
+    "claim": "Para 4.54: the objective is to refund currently un-refunded duties/taxes/levies at the Central, State and local level borne on the exported product, including prior stage cumulative indirect taxes; no rebate for duties and taxes already exempted or remitted or credited; rebate at a notified rate as a percentage of FOB value (for certain items a fixed amount per unit); issued as a transferable duty credit/electronic scrip in an electronic ledger of CBIC.",
+    "basis": "Foreign Trade Policy 2023, Chapter 4 (revised 2026), paras 4.54 to 4.59 (DGFT): https://content.dgft.gov.in/Website/Chapter_4_Revised_FTP_2026.pdf"
+   },
+   {
+    "claim": "RoDTEP continued up to 31 December 2026 for exports by DTA, AA, SEZ and EOU units, with rates and value caps unchanged.",
+    "basis": "DGFT Notification No. 41/2026-27, Continuation of RoDTEP Scheme till December 31st, 2026, 30 September 2026 (text on TaxGuru): https://taxguru.in/dgft/rodtep-scheme-extended-december-31-2026-dta-aa-sez-eou-exports.html"
+   },
+   {
+    "claim": "RoSCTL, operational since 7 March 2019, rebates embedded State and Central taxes on exports of apparel/garments and made-ups; RoDTEP covers textile products outside Chapters 61, 62 and 63.",
+    "basis": "TaxGuru, Govt Notifies Extension of RoSCTL Scheme for Apparel and Made-ups Exports, 6 April 2026: https://taxguru.in/dgft/government-notifies-extension-rosctl-scheme-apparel-made-ups-exports.html"
+   },
+   {
+    "claim": "RoSCTL extended for three months to 31 December 2026.",
+    "basis": "UNI, Centre extends RoSCTL scheme for garment, made-up exports till December 31, 2 October 2026: https://www.uniindia.com/business-economy/trade-rosctl-scheme-extended/200292"
+   },
+   {
+    "claim": "Niryat Protsahan of the Export Promotion Mission gives interest subvention on pre- and post-shipment credit.",
+    "basis": "PIB, Export Promotion Mission: A Unified Framework for Strengthening India's Export Competitiveness, 6 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025126720201.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-22",
+  "point": "30.16",
+  "asOf": "2026-12-22",
+  "stem": "Which one of the following is NOT one of the four pillars of the approach of the Foreign Trade Policy 2023?",
+  "options": {
+   "a": "Export promotion through Special Economic Zones",
+   "b": "Ease of doing business, reduction in transaction cost and e-initiatives",
+   "c": "Export promotion through collaboration with exporters, States, Districts and Indian Missions",
+   "d": "Emerging areas such as e-commerce and Districts as Export Hubs"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The four pillars, as the Commerce Ministry listed them at the launch on 31 March 2023, are: (i) incentive to remission; (ii) export promotion through collaboration with exporters, States, Districts and Indian Missions; (iii) ease of doing business, lower transaction costs and e-initiatives; and (iv) emerging areas: e-commerce, Districts as Export Hubs and streamlining SCOMET policy.\n\n**a** is not among them. SEZs are governed by a law of their own, the Special Economic Zones Act, 2005. The first pillar means that the policy moves from incentives to the **remission** of taxes and duties actually borne by exports. The Ministry also set the aim of US$2 trillion of exports by 2030.",
+  "facts": [
+   {
+    "claim": "The Special Economic Zones Act, 2005 governs SEZs.",
+    "basis": "Special Economic Zones Act, 2005 (text on PRS): https://PRSINDIA.org/files/bills_acts/acts_parliament/2005/the-special-economic-zones-act-2005.pdf"
+   },
+   {
+    "claim": "The Key Approach to the policy is based on 4 pillars: (i) Incentive to Remission, (ii) Export promotion through collaboration - Exporters, States, Districts, Indian Missions, (iii) Ease of doing business, reduction in transaction cost and e-initiatives and (iv) Emerging Areas - E-Commerce, Developing Districts as Export Hubs and streamlining SCOMET policy; FTP seeks to take exports to 2 trillion dollars by 2030.",
+    "basis": "PIB, FTP 2023 is a dynamic and open ended Policy that will accommodate the emerging needs: Sh. Piyush Goyal, 31 March 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1912572"
+   },
+   {
+    "claim": "RoDTEP refunds un-refunded duties, taxes and levies borne on the exported product.",
+    "basis": "Foreign Trade Policy 2023, Chapter 4 (revised 2026), paras 4.54 to 4.59 (DGFT): https://content.dgft.gov.in/Website/Chapter_4_Revised_FTP_2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-23",
+  "point": "30.17",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Export Promotion Mission, consider the following statements:\n\n1. It is implemented by the Department of Financial Services.\n\n2. Its sub-scheme Niryat Protsahan deals with trade finance, while Niryat Disha deals with non-financial support such as quality certification and trade fairs.\n\n3. It gives MSME exporters interest subvention on export credit, in place of the earlier Interest Equalisation Scheme.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Mission, announced in the Union Budget 2025-26, brings several export-support schemes into one framework, with an outlay of ₹25,060 crore for 2025-26 to 2030-31.\n\n- **Statement 1: not correct.** The **Directorate General of Foreign Trade (DGFT)** is the implementing agency. It runs a digital platform for the whole process, from application to disbursal.\n- **Statement 2: correct.** Niryat Protsahan covers tools such as interest subvention, export factoring and collateral support. Niryat Disha covers market readiness, branding, trade fairs and logistics.\n- **Statement 3: correct.** The subvention is 2.75 per cent a year on pre- and post-shipment rupee export credit, up to ₹50 lakh per exporter a year. The Government calls the Interest Equalisation Scheme 'erstwhile' and says the Mission replaces several earlier schemes.\n\n**What changed after the book:** the Mission itself. By February 2026 ten of its interventions were working.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Export Promotion Mission, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is implemented by the Department of Financial Services.",
+     "truth": false,
+     "why": "The **Directorate General of Foreign Trade (DGFT)** is the implementing agency. It runs a digital platform for the whole process, from application to disbursal."
+    },
+    {
+     "label": "2",
+     "text": "Its sub-scheme Niryat Protsahan deals with trade finance, while Niryat Disha deals with non-financial support such as quality certification and trade fairs.",
+     "truth": true,
+     "why": "Niryat Protsahan covers tools such as interest subvention, export factoring and collateral support. Niryat Disha covers market readiness, branding, trade fairs and logistics."
+    },
+    {
+     "label": "3",
+     "text": "It gives MSME exporters interest subvention on export credit, in place of the earlier Interest Equalisation Scheme.",
+     "truth": true,
+     "why": "The subvention is 2.75 per cent a year on pre- and post-shipment rupee export credit, up to ₹50 lakh per exporter a year. The Government calls the Interest Equalisation Scheme 'erstwhile' and says the Mission replaces several earlier schemes."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Announced in the Union Budget 2025-26; outlay of ₹25,060 crore for FY 2025-26 to FY 2030-31; the unified framework through DGFT replaces multiple export-support schemes; DGFT will act as the implementing agency with a dedicated digital platform from application to disbursal; Niryat Protsahan (financial enablers: interest subvention, export factoring, collateral support) and Niryat Disha (non-financial enablers: quality and compliance, branding, trade fairs, warehousing and logistics).",
+    "basis": "PIB, Export Promotion Mission: A Unified Framework for Strengthening India's Export Competitiveness, 6 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025126720201.pdf"
+   },
+   {
+    "claim": "The rate of interest subvention @ 2.75% per annum will be available on Pre Shipment Rupee Export Credit and Post Shipment Rupee Export Credit for MSMEs; maximum benefit Rs 50 lakh per financial year per exporter.",
+    "basis": "DGFT Trade Notice on interest subvention under the Export Promotion Mission (text on TaxGuru): https://taxguru.in/dgft/interest-subvention-scheme-boosts-msme-export-credit.html"
+   },
+   {
+    "claim": "Interest subvention of 2.75% on the interest cost, up to ₹50 lakh per exporter, on pre- and post-shipment export credit of MSME exporters; arrears under the erstwhile Interest Equalisation Scheme cleared; three interventions were operational before the launch of seven more.",
+    "basis": "PIB, Export Promotion Mission: Building an Integrated Pathway for MSMEs in Global Trade, 24 February 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026224799801.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-24",
+  "point": "30.15",
+  "asOf": "2026-12-22",
+  "stem": "With reference to export promotion measures in India, consider the following statements:\n\n1. Under the 'Districts as Export Hubs' initiative of the Foreign Trade Policy 2023, a district's export promotion committee is chaired by its Collector or District Magistrate.\n\n2. The value cap of ₹10 lakh per consignment on exports through courier has been removed.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Both measures try to help small producers across the country to export.\n\n- **Statement 1: correct.** The District Export Promotion Committee (DEPC) is chaired by the Collector, DM or DC and co-chaired by a regional officer of the DGFT. Its main task is to prepare and carry out a District Export Action Plan.\n- **Statement 2: correct.** The Union Budget 2026-27 announced it, and the Central Board of Indirect Taxes and Customs (CBIC) removed the cap from 1 April 2026 by amending the courier regulations.\n\n**What changed after the book:** the FTP 2023 had raised the courier cap from ₹5 lakh to ₹10 lakh; now the cap is gone.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to export promotion measures in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the 'Districts as Export Hubs' initiative of the Foreign Trade Policy 2023, a district's export promotion committee is chaired by its Collector or District Magistrate.",
+     "truth": true,
+     "why": "The District Export Promotion Committee (DEPC) is chaired by the Collector, DM or DC and co-chaired by a regional officer of the DGFT. Its main task is to prepare and carry out a District Export Action Plan."
+    },
+    {
+     "label": "2",
+     "text": "The value cap of ₹10 lakh per consignment on exports through courier has been removed.",
+     "truth": true,
+     "why": "The Union Budget 2026-27 announced it, and the Central Board of Indirect Taxes and Customs (CBIC) removed the cap from 1 April 2026 by amending the courier regulations."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Each district to have a District Export Promotion Committee chaired by the Collector/DM/DC and co-chaired by the designated DGFT Regional Authority, to prepare and implement District Export Action Plans; the aim includes helping farmers and small scale industries benefit from export opportunities.",
+    "basis": "Foreign Trade Policy 2023, Chapter 3, Developing Districts as Export Hubs (DGFT): https://content.dgft.gov.in/Website/Chapter_3_Revised_FTP_v1.2.2.pdf"
+   },
+   {
+    "claim": "Para 175: to support India's small businesses, artisans and start-ups, complete removal of the current value cap of ₹10 lakh per consignment on courier exports.",
+    "basis": "Budget Speech 2026-27: https://www.indiabudget.gov.in/doc/budget_speech.pdf"
+   },
+   {
+    "claim": "CBIC reforms effective from 1 April 2026 remove the ₹10 lakh cap per consignment for courier exports, supported by amendments to the courier regulations.",
+    "basis": "KNN India, CBIC Unveils SEZ Duty Relief & Simplifies E-Commerce Export Norms Effective April 1, 1 April 2026: https://knnindia.co.in/news/newsdetails/sectors/exportimports/cbic-unveils-sez-duty-relief-simplifies-e-commerce-export-norms-effective-april-1"
+   },
+   {
+    "claim": "The consignment-wise cap on e-commerce exports through courier was raised from ₹5 lakh to ₹10 lakh in FTP 2023.",
+    "basis": "PIB, FTP 2023 is a dynamic and open ended Policy that will accommodate the emerging needs: Sh. Piyush Goyal, 31 March 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1912572"
+   }
+  ]
+ },
+ {
+  "id": "n30-25",
+  "point": "30.18",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nDuring the drought of 2023-24, the Panama Canal had to cut the number of ships allowed through it each day.\n\n**Statement II:**  \nThe canal's locks are filled with sea water pumped in from the Atlantic and the Pacific.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The canal's locks raise and lower ships with water from lakes fed by rain. In a drought the canal has to save water by letting fewer ships through.\n\n- **Statement I: correct.** El Niño and a late rainy season lowered its reservoirs, so the Panama Canal Authority reduced daily transits. Daily crossings fell as low as 22.\n- **Statement II: not correct.** The locks run on **fresh water**, which comes mainly from the artificial Gatun and Alajuela lakes, filled by rain.\n\nIn September 2026, with a new drought, the Authority cut the daily limit again, to 34 ships on 4 September and to 32 from 15 September. The limit was back at 34 by November, but after very low November rainfall the Authority cut the maximum draft at the largest (Neopanamax) locks from 50 to 49 feet from 27 December 2026.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "During the drought of 2023-24, the Panama Canal had to cut the number of ships allowed through it each day.",
+     "truth": true,
+     "why": "El Niño and a late rainy season lowered its reservoirs, so the Panama Canal Authority reduced daily transits. Daily crossings fell as low as 22."
+    },
+    {
+     "label": "2",
+     "text": "The canal's locks are filled with sea water pumped in from the Atlantic and the Pacific.",
+     "truth": false,
+     "why": "The locks run on **fresh water**, which comes mainly from the artificial Gatun and Alajuela lakes, filled by rain."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "El Nino and the delayed rainy season impacted the levels of freshwater in the Canal's reservoirs; the lack of rainfall made it necessary to reduce the number of daily transits while keeping Gatun Lake at a workable level.",
+    "basis": "Panama Canal Authority, From Cross-fillings to Long-Term Solutions: How the Panama Canal is addressing the issue of water head on, 24 November 2023: https://pancanal.com/en/how-the-panama-canal-is-addressing-the-issue-of-water-head-on/"
+   },
+   {
+    "claim": "The canal depends on freshwater to operate the locks; water comes mainly from the artificial Gatun and Alajuela lakes, replenished by rainfall; in the 2023-24 drought daily crossings fell as low as 22; the maximum was reduced from 36 to 34 from 4 September 2026; a further reduction to 32 ships from 15 September.",
+    "basis": "Al Jazeera, Panama Canal may cut ship traffic further as El Nino strengthens, 8 September 2026: https://www.aljazeera.com/news/2026/9/8/panama-canal-may-cut-ship-traffic-further-as-el-nio-strengthens"
+   },
+   {
+    "claim": "In November 2026 the Panama Canal increased daily transit capacity from 33 to 34 slots and restored the maximum Neopanamax draft to 50 feet.",
+    "basis": "Marine Insight, Panama Canal Raises Daily Transits To 34 And Restores 50-Foot Neopanamax Draft As Water Levels Recover, 12 November 2026: https://www.marineinsight.com/panama-canal-raises-daily-transits-to-34-and-restores-50-foot-neopanamax-draft-as-water-levels-recover/"
+   },
+   {
+    "claim": "An advisory of 2 December 2026 reduces the maximum authorized draft at the Neopanamax locks from 50 feet to 49 feet from 27 December; it announces no reduction in daily transit capacity.",
+    "basis": "gCaptain, Panama Canal cuts draft limit after record-low November rainfall, 3 December 2026: https://gcaptain.com/panama-canal-cuts-draft-limit-after-record-low-november-rainfall/"
+   }
+  ]
+ },
+ {
+  "id": "n30-26",
+  "point": "30.19",
+  "asOf": "2026-12-22",
+  "stem": "Foreign investment in the shares of Indian companies is classified, under the Foreign Exchange Management (Non-debt Instruments) Rules, 2019, as either foreign direct investment (FDI) or foreign portfolio investment (FPI). With reference to this, consider the following statements:\n\n1. As a rule, an investment of less than 10 per cent of the paid-up equity capital of a listed Indian company, on a fully diluted basis, is FPI.\n\n2. If an FPI's holding in a listed company rises to 10 per cent or more, its total holding there is reclassified as FDI, subject to conditions.\n\n3. An FDI holding in a listed company turns back into FPI if it later falls below 10 per cent.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The dividing line is 10 per cent of the paid-up equity capital of a listed company, on a fully diluted basis (counting all the shares there would be if every convertible were converted). A new investment below it is portfolio investment; one at or above it is direct investment.\n\n- **Statement 1: correct.** FPI is an investment of less than 10 per cent of the post-issue paid-up equity capital of a listed company, on a fully diluted basis. The exception is an FDI holding that later falls below 10 per cent (statement 3). In an unlisted company, any such investment is FDI.\n- **Statement 2: correct.** The whole holding is then re-classified as FDI, subject to conditions set by the Securities and Exchange Board of India (SEBI) and to reporting, under a framework the RBI issued in November 2024.\n- **Statement 3: not correct.** Once an investment in a listed company is FDI, it continues to be treated as FDI even if it falls below 10 per cent.\n\nIn any particular Indian company, a foreign investor holds its investment either as FDI or as FPI.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Foreign investment in the shares of Indian companies is classified, under the Foreign Exchange Management (Non-debt Instruments) Rules, 2019, as either foreign direct investment (FDI) or foreign portfolio investment (FPI). With reference to this, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "As a rule, an investment of less than 10 per cent of the paid-up equity capital of a listed Indian company, on a fully diluted basis, is FPI.",
+     "truth": true,
+     "why": "FPI is an investment of less than 10 per cent of the post-issue paid-up equity capital of a listed company, on a fully diluted basis. The exception is an FDI holding that later falls below 10 per cent (statement 3). In an unlisted company, any such investment is FDI."
+    },
+    {
+     "label": "2",
+     "text": "If an FPI's holding in a listed company rises to 10 per cent or more, its total holding there is reclassified as FDI, subject to conditions.",
+     "truth": true,
+     "why": "The whole holding is then re-classified as FDI, subject to conditions set by the Securities and Exchange Board of India (SEBI) and to reporting, under a framework the RBI issued in November 2024."
+    },
+    {
+     "label": "3",
+     "text": "An FDI holding in a listed company turns back into FPI if it later falls below 10 per cent.",
+     "truth": false,
+     "why": "Once an investment in a listed company is FDI, it continues to be treated as FDI even if it falls below 10 per cent."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "FDI is investment through equity instruments by a person resident outside India in an unlisted Indian company, or in 10 percent or more of the post issue paid-up equity capital on a fully diluted basis of a listed Indian company; if it falls below 10 percent it continues to be treated as FDI; fully diluted basis means the total shares outstanding if all possible sources of conversion are exercised (paras 2.8 to 2.8.2).",
+    "basis": "RBI, Master Direction – Foreign Investment in India (updated up to June 15, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11200"
+   },
+   {
+    "claim": "FPI is investment of less than 10 percent of the post issue paid-up equity capital on a fully diluted basis of a listed Indian company (para 2.9).",
+    "basis": "RBI, Master Direction – Foreign Investment in India (updated up to June 15, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11200"
+   },
+   {
+    "claim": "If the total holding of an FPI rises to 10 percent or more, the total investment is re-classified as FDI subject to SEBI conditions and reporting, in accordance with A.P. (DIR Series) Circular No. 19 dated November 11, 2024 (Annex 2, para 1.4).",
+    "basis": "RBI, Master Direction – Foreign Investment in India (updated up to June 15, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11200"
+   },
+   {
+    "claim": "A person resident outside India may hold foreign investment either as FDI or as FPI in any particular Indian company (para 2.11.3).",
+    "basis": "RBI, Master Direction – Foreign Investment in India (updated up to June 15, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11200"
+   }
+  ]
+ },
+ {
+  "id": "n30-27",
+  "point": "30.19",
+  "asOf": "2026-12-22",
+  "stem": "In the data of the Reserve Bank of India (RBI), India's net foreign direct investment (FDI) in a year can fall even while gross FDI inflows into India rise. Which one of the following, by itself, could cause this?",
+  "options": {
+   "a": "Foreign-owned companies in India reinvest a larger share of their profits here",
+   "b": "Foreign parent companies lend more to their subsidiaries in India",
+   "c": "Foreign portfolio investors sell more Indian shares than they buy",
+   "d": "Indian companies make more direct investment in businesses abroad"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "In the RBI's data, net FDI is direct investment into India (gross inflows minus repatriation and disinvestment) minus FDI made by India abroad. So more FDI by Indian companies abroad lowers net FDI even when gross inflows rise.\n\nReinvested earnings (a) and loans from a parent company to its Indian subsidiary (b), counted as 'other capital', are parts of gross FDI inflows, so they raise them. Sales of shares by portfolio investors (c) fall under portfolio investment, not FDI.",
+  "facts": [
+   {
+    "claim": "Net Foreign Direct Investment = Direct Investment to India minus Foreign Direct Investment by India; Direct Investment to India = Gross Inflows minus Repatriation/Disinvestment; Gross Inflows comprise equity, reinvested earnings and other capital; Net Portfolio Investment is a separate item.",
+    "basis": "RBI Bulletin, Table 35: Foreign Investment Inflows, 25 August 2026: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24416"
+   },
+   {
+    "claim": "'Other capital' pertains to debt transactions between parent and subsidiaries/branches of FDI enterprises.",
+    "basis": "RBI Bulletin, Table 35: Foreign Investment Inflows, 25 August 2026: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24416"
+   }
+  ]
+ },
+ {
+  "id": "n30-28",
+  "point": "30.20",
+  "asOf": "2026-12-22",
+  "stem": "A company incorporated in a country that does not share a land border with India wants to own 100 per cent of an Indian company engaged in each of the following:\n\n1. Telecom services\n\n2. Single-brand product retail trading\n\n3. Pharmaceuticals, by buying an existing (brownfield) company\n\n4. A scheduled domestic passenger airline\n\nHow many of the above allow it to do so through the automatic route?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Under the automatic route, no prior approval of the RBI or the Central Government is needed. Some sectors allow 100 per cent foreign ownership but put the part above a certain level under the Government route.\n\n- **Item 1: 100 per cent automatic.** Telecom services are open to 100 per cent foreign investment under the automatic route.\n- **Item 2: 100 per cent automatic.** 100 per cent is allowed under the automatic route; beyond 51 per cent, 30 per cent of the value of goods bought must be sourced from India.\n- **Item 3: not fully automatic.** 100 per cent is allowed, but only up to 74 per cent under the automatic route; beyond that the Government must approve. Greenfield (new) pharmaceutical projects are 100 per cent automatic.\n- **Item 4: not fully automatic.** The automatic route goes up to 49 per cent, and Government approval is needed beyond it. Non-Resident Indians (NRIs) may go up to 100 per cent automatically, but a foreign company may not.\n\nAn investor from a country sharing a land border with India may invest only under the Government route.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A company incorporated in a country that does not share a land border with India wants to own 100 per cent of an Indian company engaged in each of the following:",
+   "ask": "How many of the above allow it to do so through the automatic route?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Telecom services",
+     "truth": true,
+     "why": "Telecom services are open to 100 per cent foreign investment under the automatic route."
+    },
+    {
+     "label": "2",
+     "text": "Single-brand product retail trading",
+     "truth": true,
+     "why": "100 per cent is allowed under the automatic route; beyond 51 per cent, 30 per cent of the value of goods bought must be sourced from India."
+    },
+    {
+     "label": "3",
+     "text": "Pharmaceuticals, by buying an existing (brownfield) company",
+     "truth": false,
+     "why": "100 per cent is allowed, but only up to 74 per cent under the automatic route; beyond that the Government must approve. Greenfield (new) pharmaceutical projects are 100 per cent automatic."
+    },
+    {
+     "label": "4",
+     "text": "A scheduled domestic passenger airline",
+     "truth": false,
+     "why": "The automatic route goes up to 49 per cent, and Government approval is needed beyond it. Non-Resident Indians (NRIs) may go up to 100 per cent automatically, but a foreign company may not."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Telecom services: 100%, automatic; Single Brand Product Retail Trading: 100%, automatic, with 30 per cent sourcing from India for proposals beyond 51 per cent; Pharmaceuticals: greenfield 100% automatic, brownfield 100% with automatic up to 74% and Government route beyond 74% (Schedule I, entries 14, 15.3 and 16).",
+    "basis": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019 (updated up to September 02, 2026), RBI: https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=5083"
+   },
+   {
+    "claim": "Scheduled Air Transport Service/Domestic Scheduled Passenger Airline: 100%, automatic up to 49% (automatic up to 100% for NRIs), Government route beyond 49% (Schedule I, entry 9.3).",
+    "basis": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019 (updated up to September 02, 2026), RBI: https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=5083"
+   },
+   {
+    "claim": "An entity or citizen of a country which shares land border with India, or where the beneficial owner is a citizen of such a country, shall invest only under the Government route (rule 6(a)(i)); \"automatic route\" means the entry route through which investment by a person resident outside India does not require the prior approval of the Reserve Bank or the Central Government (Schedule I, paragraph 3(a)(i)).",
+    "basis": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019 (updated up to September 02, 2026), RBI: https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=5083"
+   }
+  ]
+ },
+ {
+  "id": "n30-29",
+  "point": "30.21",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs of activities in India and the foreign investment allowed in them:\n\n|  | Activity | Foreign investment allowed |\n| --- | --- | --- |\n| 1. | Multi-brand retail trading | Up to 51 per cent, Government route |\n| 2. | Publishing of newspapers dealing with news and current affairs | Up to 26 per cent, Government route |\n| 3. | Up-linking of TV channels other than news and current affairs | Up to 49 per cent, Government route |\n| 4. | Existing airport projects | Up to 100 per cent, automatic route |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "News content gets low caps and needs Government approval, while up-linking of non-news channels and airports are fully open under the automatic route.\n\n- **Pair 1: correct.** Foreign investment in multi-brand retail is capped at 51 per cent and needs Government approval.\n- **Pair 2: correct.** The cap is 26 per cent, under the Government route.\n- **Pair 3: not correct.** Up-linking of non-news channels, and down-linking of channels, are open to 100 per cent under the automatic route. Up-linking of news and current affairs channels is the one capped at 49 per cent under the Government route.\n- **Pair 4: correct.** Both greenfield and existing airport projects are open to 100 per cent under the automatic route.\n\nUploading or streaming of news and current affairs through digital media is capped at 26 per cent, under the Government route.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs of activities in India and the foreign investment allowed in them:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Multi-brand retail trading – Up to 51 per cent, Government route",
+     "truth": true,
+     "why": "Foreign investment in multi-brand retail is capped at 51 per cent and needs Government approval."
+    },
+    {
+     "label": "2",
+     "text": "Publishing of newspapers dealing with news and current affairs – Up to 26 per cent, Government route",
+     "truth": true,
+     "why": "The cap is 26 per cent, under the Government route."
+    },
+    {
+     "label": "3",
+     "text": "Up-linking of TV channels other than news and current affairs – Up to 49 per cent, Government route",
+     "truth": false,
+     "why": "Up-linking of non-news channels, and down-linking of channels, are open to 100 per cent under the automatic route. Up-linking of news and current affairs channels is the one capped at 49 per cent under the Government route."
+    },
+    {
+     "label": "4",
+     "text": "Existing airport projects – Up to 100 per cent, automatic route",
+     "truth": true,
+     "why": "Both greenfield and existing airport projects are open to 100 per cent under the automatic route."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Activity",
+    "Foreign investment allowed"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Multi Brand Retail Trading: 51%, Government (Schedule I, entry 15.4).",
+    "basis": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019 (updated up to September 02, 2026), RBI: https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=5083"
+   },
+   {
+    "claim": "Publishing of newspaper and periodicals dealing with news and current affairs: 26%, Government (entry 8.1).",
+    "basis": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019 (updated up to September 02, 2026), RBI: https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=5083"
+   },
+   {
+    "claim": "Up-linking of 'News & Current Affairs' TV Channels: 49%, Government; Uploading/Streaming of News and Current Affairs through Digital Media: 26%, Government; Up-linking of Non-'News & Current Affairs' TV Channels/Down-linking of TV Channels: 100%, Automatic (entries 7.2.2 to 7.2.4).",
+    "basis": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019 (updated up to September 02, 2026), RBI: https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=5083"
+   },
+   {
+    "claim": "Airports: greenfield projects 100% automatic; existing projects 100% automatic (entry 9.2).",
+    "basis": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019 (updated up to September 02, 2026), RBI: https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=5083"
+   }
+  ]
+ },
+ {
+  "id": "n30-30",
+  "point": "30.22",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the rules for foreign investment in e-commerce in India, consider the following statements:\n\n1. A marketplace e-commerce company with foreign investment may require a seller to sell a product only on its platform.\n\n2. An e-commerce company with foreign investment may own stock and sell it directly, if it does so only to export goods made or produced in India.\n\n3. A single-brand retailer with foreign investment may start selling online before it opens a physical store, if it opens one within two years.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Foreign investment is allowed in the marketplace model, where the platform only links buyers and sellers. It is not allowed in the inventory-based model, where the company owns the goods and sells them to consumers, except for exports.\n\n- **Statement 1: not correct.** No marketplace may require any seller to sell any product exclusively on its platform. Nor may it influence, directly or indirectly, the sale price of goods.\n- **Statement 2: correct.** Since 3 September 2026, the inventory-based model has been allowed exclusively for the export of goods manufactured or produced in India, under the Foreign Trade Policy 2023. For sales in India, foreign investment in the inventory model is not allowed.\n- **Statement 3: correct.** Online retail may come first, on the condition that brick-and-mortar stores open within two years from the start of online sales.\n\n**What changed after the book:** the Department for Promotion of Industry and Internal Trade (DPIIT) opened the inventory model for exports by Press Note 3 of 2026; the change entered the Non-debt Instruments Rules with effect from 3 September 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the rules for foreign investment in e-commerce in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A marketplace e-commerce company with foreign investment may require a seller to sell a product only on its platform.",
+     "truth": false,
+     "why": "No marketplace may require any seller to sell any product exclusively on its platform. Nor may it influence, directly or indirectly, the sale price of goods."
+    },
+    {
+     "label": "2",
+     "text": "An e-commerce company with foreign investment may own stock and sell it directly, if it does so only to export goods made or produced in India.",
+     "truth": true,
+     "why": "Since 3 September 2026, the inventory-based model has been allowed exclusively for the export of goods manufactured or produced in India, under the Foreign Trade Policy 2023. For sales in India, foreign investment in the inventory model is not allowed."
+    },
+    {
+     "label": "3",
+     "text": "A single-brand retailer with foreign investment may start selling online before it opens a physical store, if it opens one within two years.",
+     "truth": true,
+     "why": "Online retail may come first, on the condition that brick-and-mortar stores open within two years from the start of online sales."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "E-commerce marketplace entities shall not directly or indirectly influence the sale price; no marketplace entity shall mandate any seller to sell any of their product exclusively on its platform; 'inventory based model' means inventory owned by the e-commerce entity and sold to consumers directly; 'marketplace model' means a platform acting as facilitator between buyer and seller; foreign investment is not permitted in inventory based model of e-commerce (Schedule I, entry 15.2.3 and note).",
+    "basis": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019 (updated up to September 02, 2026), RBI: https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=5083"
+   },
+   {
+    "claim": "An e-commerce entity is permitted to engage in inventory-based model of e-commerce exclusively for the export of goods or products manufactured or produced in India in accordance with the Foreign Trade Policy 2023; B2C and inventory restrictions do not apply to such exports (entry 15.2.5).",
+    "basis": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019 (updated up to September 02, 2026), RBI: https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=5083"
+   },
+   {
+    "claim": "A SBRT entity may undertake retail trading through e-commerce prior to opening of brick and mortar stores, subject to the condition that it opens brick and mortar stores within two years from date of start of online retail (entry 15.3.1(g)).",
+    "basis": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019 (updated up to September 02, 2026), RBI: https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=5083"
+   },
+   {
+    "claim": "Press Note 3 (2026 Series): restrictions on the inventory-based model shall not apply to exports of domestically manufactured and/or produced goods; effective from the date of FEMA notification.",
+    "basis": "DPIIT, Press Note No. 3 (2026 Series), Review of Foreign Direct Investment (FDI) policy on E-commerce Sector: https://www.dpiit.gov.in/static/uploads/2026/07/ceb0cae74fd4e83094dc6b50c3d53f92.pdf"
+   },
+   {
+    "claim": "The change was incorporated in the NDI Rules effective 3 September 2026, the date of publication of Notification S.O. 4870(E) dated 2 September 2026; Press Note 3 is dated 23 July 2026.",
+    "basis": "EY India tax alert, DPIIT permits foreign investment in export-oriented inventory-based e-commerce model, September 2026: https://www.ey.com/en_in/technical/alerts-hub/2026/09/dpiit-permits-foreign-investment-in-export-oriented"
+   }
+  ]
+ },
+ {
+  "id": "n30-31",
+  "point": "30.23",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nOther things being equal, a rise in interest rates in India relative to those abroad tends to make the rupee appreciate.\n\n**Statement II:**  \nLarge funds held by banks, multinational companies and wealthy individuals move across countries in search of the highest interest rates.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "In the short run, the interest rate differential between countries is an important driver of exchange rates. Money moves to where it earns more, and in doing so changes the demand for currencies.\n\n- **Statement I: correct.** Higher returns on Indian bonds draw foreign investors, who must buy rupees to invest. The higher demand for rupees raises their value.\n- **Statement II: correct.** This movement of funds is why the gap between interest rates in two countries matters for the exchange rate in the short run.\n\nBy the same logic, the currency of the country with the lower interest rate tends to depreciate. NCERT assumes here that there are no restrictions on buying bonds issued by foreign governments.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Other things being equal, a rise in interest rates in India relative to those abroad tends to make the rupee appreciate.",
+     "truth": true,
+     "why": "Higher returns on Indian bonds draw foreign investors, who must buy rupees to invest. The higher demand for rupees raises their value."
+    },
+    {
+     "label": "2",
+     "text": "Large funds held by banks, multinational companies and wealthy individuals move across countries in search of the highest interest rates.",
+     "truth": true,
+     "why": "This movement of funds is why the gap between interest rates in two countries matters for the exchange rate in the short run."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In the short run the interest rate differential is important; huge funds owned by banks, multinational corporations and wealthy individuals move around the world in search of the highest interest rates; investors buy the currency of the high-interest country, which appreciates while the other depreciates; a rise in interest rates at home often leads to an appreciation of the domestic currency, assuming no restrictions on buying foreign government bonds.",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, chapter 6, Open Economy Macroeconomics (Reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec106.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-32",
+  "point": "30.24",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs of terms used in India's foreign investment rules (the Non-debt Instruments Rules, 2019) and their meanings:\n\n|  | Term | Meaning |\n| --- | --- | --- |\n| 1. | Downstream investment | Investment by an Indian entity that has received foreign investment, in another Indian entity |\n| 2. | Convertible note | An instrument by which a startup receives money first as debt, to be repaid or converted into its equity shares within ten years |\n| 3. | Sectoral cap | The most that persons resident outside India may invest in an Indian entity on a repatriation basis, counted together with indirect foreign investment |\n| 4. | Investment by a Non-Resident Indian (NRI) on a non-repatriation basis | Counted as foreign investment towards the sectoral cap |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "These terms decide how much of an Indian entity counts as foreign-owned. Money that comes in through another Indian company can count as foreign, while NRI money that is not meant to be taken back abroad does not.\n\n- **Pair 1: correct.** If the investing entity is not owned and controlled by resident Indian citizens, or is owned or controlled by persons outside India, such investment counts as indirect foreign investment for the entity receiving it.\n- **Pair 2: correct.** It is repayable at the holder's option or convertible into equity shares within ten years of issue. Startups have been allowed to issue it since 10 January 2017.\n- **Pair 3: correct.** It is a composite limit for the investee entity, covering both foreign investment on a repatriation basis and indirect foreign investment.\n- **Pair 4: not correct.** Such investment is deemed to be domestic investment, at par with investment made by residents.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs of terms used in India's foreign investment rules (the Non-debt Instruments Rules, 2019) and their meanings:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Downstream investment – Investment by an Indian entity that has received foreign investment, in another Indian entity",
+     "truth": true,
+     "why": "If the investing entity is not owned and controlled by resident Indian citizens, or is owned or controlled by persons outside India, such investment counts as indirect foreign investment for the entity receiving it."
+    },
+    {
+     "label": "2",
+     "text": "Convertible note – An instrument by which a startup receives money first as debt, to be repaid or converted into its equity shares within ten years",
+     "truth": true,
+     "why": "It is repayable at the holder's option or convertible into equity shares within ten years of issue. Startups have been allowed to issue it since 10 January 2017."
+    },
+    {
+     "label": "3",
+     "text": "Sectoral cap – The most that persons resident outside India may invest in an Indian entity on a repatriation basis, counted together with indirect foreign investment",
+     "truth": true,
+     "why": "It is a composite limit for the investee entity, covering both foreign investment on a repatriation basis and indirect foreign investment."
+    },
+    {
+     "label": "4",
+     "text": "Investment by a Non-Resident Indian (NRI) on a non-repatriation basis – Counted as foreign investment towards the sectoral cap",
+     "truth": false,
+     "why": "Such investment is deemed to be domestic investment, at par with investment made by residents."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Term",
+    "Meaning"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "'Downstream Investment' is investment made by an Indian entity which has received foreign investment or an Investment Vehicle in the equity instruments or capital of another Indian entity; 'Indirect Foreign Investment' is downstream investment received from an Indian entity which has received foreign investment and is not owned and not controlled by resident Indian citizens or is owned or controlled by persons resident outside India (paras 9.1.13 and 9.1.15).",
+    "basis": "RBI, Master Direction – Foreign Investment in India (updated up to June 15, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11200"
+   },
+   {
+    "claim": "'Convertible Note' is an instrument issued by a start-up company evidencing receipt of money initially as debt, repayable at the option of the holder or convertible into equity shares within a period not exceeding ten years; permitted for startups with effect from January 10, 2017 (paras 2.5 and 6.14.7).",
+    "basis": "RBI, Master Direction – Foreign Investment in India (updated up to June 15, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11200"
+   },
+   {
+    "claim": "'Sectoral cap' is the maximum investment including both foreign investment on a repatriation basis by persons resident outside India and indirect foreign investment; it is the composite limit for the investee Indian entity (para 2.27).",
+    "basis": "RBI, Master Direction – Foreign Investment in India (updated up to June 15, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11200"
+   },
+   {
+    "claim": "Investment by NRIs/OCIs on a non-repatriation basis is deemed to be domestic investment at par with the investment made by residents (Schedule IV).",
+    "basis": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019 (updated up to September 02, 2026), RBI: https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=5083"
+   }
+  ]
+ },
+ {
+  "id": "n30-33",
+  "point": "30.25",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the handling of foreign direct investment (FDI) proposals that need Government approval in India, consider the following statements:\n\n1. The Department for Promotion of Industry and Internal Trade (DPIIT) assigns each proposal, filed online, to the administrative ministry or department concerned, which processes it as the competent authority.\n\n2. Each ministry places such proposals before an inter-ministerial board of its own, on the lines of the former Foreign Investment Promotion Board (FIPB).\n\n3. Where investors from a country sharing a land border with India will hold up to 49 per cent of an Indian company in certain specified sectors, and resident Indians keep majority ownership and control, the decision is due within 60 days.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An FDI proposal that needs approval is decided by the ministry or department in charge of the sector. DPIIT, in the Ministry of Commerce and Industry, routes the proposal to it.\n\n- **Statement 1: correct.** Proposals are filed on the Foreign Investment Facilitation (FIF)/National Single Window System (NSWS) portal. DPIIT identifies the administrative ministry or department, which processes and disposes of the proposal as the competent authority. The largest proposals go to the Cabinet Committee on Economic Affairs.\n- **Statement 2: not correct.** DPIIT's Standard Operating Procedure (SOP) tells competent authorities not to replicate an inter-ministerial body to grant approval. The RBI's Master Direction on foreign investment calls it the 'erstwhile' FIPB.\n- **Statement 3: correct.** The SOP sets a 60-day limit, from the date of filing, for such cases in the sectors listed in its Schedule II, such as capital goods and electronic components manufacturing.\n\n**What changed after the book:** Press Note 2 of 2026 (15 March 2026) and the Non-debt Instruments (Amendment) Rules of 1 May 2026 amended the guidelines on investment from countries sharing a land border with India; the SOP of 18 December 2026 includes them.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the handling of foreign direct investment (FDI) proposals that need Government approval in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Department for Promotion of Industry and Internal Trade (DPIIT) assigns each proposal, filed online, to the administrative ministry or department concerned, which processes it as the competent authority.",
+     "truth": true,
+     "why": "Proposals are filed on the Foreign Investment Facilitation (FIF)/National Single Window System (NSWS) portal. DPIIT identifies the administrative ministry or department, which processes and disposes of the proposal as the competent authority. The largest proposals go to the Cabinet Committee on Economic Affairs."
+    },
+    {
+     "label": "2",
+     "text": "Each ministry places such proposals before an inter-ministerial board of its own, on the lines of the former Foreign Investment Promotion Board (FIPB).",
+     "truth": false,
+     "why": "DPIIT's Standard Operating Procedure (SOP) tells competent authorities not to replicate an inter-ministerial body to grant approval. The RBI's Master Direction on foreign investment calls it the 'erstwhile' FIPB."
+    },
+    {
+     "label": "3",
+     "text": "Where investors from a country sharing a land border with India will hold up to 49 per cent of an Indian company in certain specified sectors, and resident Indians keep majority ownership and control, the decision is due within 60 days.",
+     "truth": true,
+     "why": "The SOP sets a 60-day limit, from the date of filing, for such cases in the sectors listed in its Schedule II, such as capital goods and electronic components manufacturing."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Proposals for foreign investment requiring Government approval are filed online through the FIF/NSWS Portal; DPIIT, Ministry of Commerce & Industry, identifies the concerned Administrative Ministry/Department and assigns the proposal to it (Competent Authority) for processing and disposal; Competent Authorities shall not replicate an Inter-Ministerial body to grant approval (paras I.1, I.4, II.1).",
+    "basis": "DPIIT, Standard Operating Procedure (SOP) for Processing Foreign Direct Investment (FDI) Proposals, dated 18.12.2026: https://fifp.gov.in/Forms/SOP.pdf"
+   },
+   {
+    "claim": "Proposals involving total foreign equity inflow above the limit in Para 4.1.5 of Chapter 4 of the FDI Policy are placed by the Competent Authority before the Cabinet Committee on Economic Affairs (CCEA) (para II.8).",
+    "basis": "DPIIT, Standard Operating Procedure (SOP) for Processing Foreign Direct Investment (FDI) Proposals, dated 18.12.2026: https://fifp.gov.in/Forms/SOP.pdf"
+   },
+   {
+    "claim": "For LBC investors holding up to 49% of an Indian investee engaged in sectors specified in Schedule II (which include capital goods and electronic capital goods and component manufacturing), where majority shareholding and control stay with resident Indian citizens, the decision shall be conveyed within 60 days from the date of filing; the LBC guidelines are as amended by Press Note 2 of 2026 dated 15.03.2026 read with the NDI (Amendment) Rules, 2026 dated 01.05.2026 (Section IV, Annexure VII, Schedule II).",
+    "basis": "DPIIT, Standard Operating Procedure (SOP) for Processing Foreign Direct Investment (FDI) Proposals, dated 18.12.2026: https://fifp.gov.in/Forms/SOP.pdf"
+   },
+   {
+    "claim": "'Government approval' means approval from the erstwhile SIA/DIPP and/or the erstwhile Foreign Investment Promotion Board (FIPB) and/or any ministry/department of the Government of India (para 5.1.3).",
+    "basis": "RBI, Master Direction – Foreign Investment in India (updated up to June 15, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11200"
+   }
+  ]
+ },
+ {
+  "id": "n30-34",
+  "point": "30.26",
+  "asOf": "2026-12-22",
+  "stem": "With reference to International Financial Services Centres (IFSCs) in India, such as the one at GIFT City in Gujarat, consider the following statements:\n\n1. Inside an IFSC, the International Financial Services Centres Authority (IFSCA) exercises the powers that the RBI, SEBI, IRDAI and PFRDA have under their laws, for the financial products, services and institutions permitted there.\n\n2. A financial institution set up in an IFSC, and recognised as such, is treated as a person resident outside India under the foreign exchange rules.\n\n3. Such an institution does business in the foreign currencies its regulator allows, though the RBI may permit some business in rupees.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An IFSC has one unified regulator, and for foreign exchange purposes its financial institutions are treated as if they were abroad.\n\n- **Statement 1: correct.** Under section 13 of the IFSCA Act, 2019, the powers of the regulators in its First Schedule, under the Acts listed there, are exercised in IFSCs by the IFSCA. As passed, the Schedule names the RBI, the Securities and Exchange Board of India, the Insurance Regulatory and Development Authority of India and the Pension Fund Regulatory and Development Authority.\n- **Statement 2: correct.** The Foreign Exchange Management (IFSC) Regulations, 2015 say so.\n- **Statement 3: correct.** It deals in such foreign currency, and with such persons, as its regulator decides. A 2020 amendment lets the RBI allow business in rupees.\n\nThe IFSCA was set up on 27 April 2020 and has its headquarters at GIFT City, Gandhinagar. Before it, the RBI, SEBI, PFRDA and IRDAI regulated business in the IFSC.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to International Financial Services Centres (IFSCs) in India, such as the one at GIFT City in Gujarat, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Inside an IFSC, the International Financial Services Centres Authority (IFSCA) exercises the powers that the RBI, SEBI, IRDAI and PFRDA have under their laws, for the financial products, services and institutions permitted there.",
+     "truth": true,
+     "why": "Under section 13 of the IFSCA Act, 2019, the powers of the regulators in its First Schedule, under the Acts listed there, are exercised in IFSCs by the IFSCA. As passed, the Schedule names the RBI, the Securities and Exchange Board of India, the Insurance Regulatory and Development Authority of India and the Pension Fund Regulatory and Development Authority."
+    },
+    {
+     "label": "2",
+     "text": "A financial institution set up in an IFSC, and recognised as such, is treated as a person resident outside India under the foreign exchange rules.",
+     "truth": true,
+     "why": "The Foreign Exchange Management (IFSC) Regulations, 2015 say so."
+    },
+    {
+     "label": "3",
+     "text": "Such an institution does business in the foreign currencies its regulator allows, though the RBI may permit some business in rupees.",
+     "truth": true,
+     "why": "It deals in such foreign currency, and with such persons, as its regulator decides. A 2020 amendment lets the RBI allow business in rupees."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "All powers exercisable by an appropriate regulator in the First Schedule, under the Acts specified there, shall in the IFSCs be exercised by the Authority (section 13(1)); the First Schedule lists the RBI, SEBI, IRDAI and PFRDA with their Acts.",
+    "basis": "International Financial Services Centres Authority Act, 2019 (No. 50 of 2019), Gazette of India, 20 December 2019: https://prsindia.org/files/bills_acts/acts_parliament/2019/The%20International%20Financial%20Services%20Centres%20Authority%20Act,%202019.pdf"
+   },
+   {
+    "claim": "A financial institution or branch set up in the IFSC and permitted/recognised by the Government or a Regulatory Authority shall be treated as a person resident outside India (reg. 3); it shall conduct business in such foreign currency and with such persons as the Regulatory Authority may determine (reg. 4); proviso inserted w.e.f. 16.01.2020: the Reserve Bank may allow it to conduct such business in Indian Rupee.",
+    "basis": "Foreign Exchange Management (International Financial Services Centre) Regulations, 2015 (FEMA 339/2015-RB, includes amendments up to 7 January 2020), RBI: https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12098"
+   },
+   {
+    "claim": "IFSCA was established on April 27, 2020 under the IFSCA Act, 2019, headquartered at GIFT City, Gandhinagar; it is a unified authority; before it, RBI, SEBI, PFRDA and IRDAI regulated business in IFSC.",
+    "basis": "IFSCA home page (About IFSCA): https://ifsca.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "n30-35",
+  "point": "30.27",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the way the Reserve Bank of India measures India's external debt, consider the following statements:\n\n1. The special drawing rights (SDRs) allocated to India by the International Monetary Fund (IMF) are counted in it.\n\n2. Indian government securities held by foreign portfolio investors are counted in it.\n\n3. Short-term debt by residual maturity is smaller than short-term debt by original maturity.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The RBI counts in external debt not only loans in foreign currency but also debt securities and debt in rupees. Rupee debt was 29.8 per cent of the total at end-June 2026, after US dollar debt at 54.8 per cent.\n\n- **Statement 1: correct.** SDR allocations by the IMF are counted under the Government's external debt.\n- **Statement 2: correct.** Investment by foreign portfolio investors in treasury bills and government securities is also part of the Government's external debt.\n- **Statement 3: not correct.** By residual maturity, short-term debt adds to the debt of original maturity of up to one year the long-term debt falling due in the next twelve months. So it is larger: 43.4 per cent of the total at end-June 2026, against 19.7 per cent by original maturity.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the way the Reserve Bank of India measures India's external debt, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The special drawing rights (SDRs) allocated to India by the International Monetary Fund (IMF) are counted in it.",
+     "truth": true,
+     "why": "SDR allocations by the IMF are counted under the Government's external debt."
+    },
+    {
+     "label": "2",
+     "text": "Indian government securities held by foreign portfolio investors are counted in it.",
+     "truth": true,
+     "why": "Investment by foreign portfolio investors in treasury bills and government securities is also part of the Government's external debt."
+    },
+    {
+     "label": "3",
+     "text": "Short-term debt by residual maturity is smaller than short-term debt by original maturity.",
+     "truth": false,
+     "why": "By residual maturity, short-term debt adds to the debt of original maturity of up to one year the long-term debt falling due in the next twelve months. So it is larger: 43.4 per cent of the total at end-June 2026, against 19.7 per cent by original maturity."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Other government external debt includes defence debt, investment in treasury bills/government securities by foreign portfolio investors, foreign central banks and international institutions, and SDR allocations by the IMF.",
+    "basis": "RBI press release, India's External Debt as at the end of June 2026, 30 September 2026: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63700"
+   },
+   {
+    "claim": "Short-term debt on residual maturity basis includes long-term debt by original maturity falling due over the next twelve months and short-term debt by original maturity; it was 43.4 per cent of total external debt at end-June 2026; short-term debt by original maturity (up to one year) was 19.7 per cent.",
+    "basis": "RBI press release, India's External Debt as at the end of June 2026, 30 September 2026: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63700"
+   },
+   {
+    "claim": "US dollar-denominated debt was 54.8 per cent and Indian rupee-denominated debt 29.8 per cent at end-June 2026; debt securities are a component of external debt.",
+    "basis": "RBI press release, India's External Debt as at the end of June 2026, 30 September 2026: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63700"
+   }
+  ]
+ },
+ {
+  "id": "n30-36",
+  "point": "30.27",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nUnder the rules on external commercial borrowing (ECB) revised in 2026, a limited liability partnership (LLP) registered in India is among the eligible borrowers.\n\n**Statement II:**  \nThe revised rules set a standard minimum average maturity of three years for an ECB, with a shorter period allowed to manufacturing companies within a cap.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both statements describe the revised framework, but they are about different things. LLPs qualify because of the new, wider definition of an eligible borrower, not because of any rule on maturity.\n\n- **Statement I: correct.** Any person resident in India other than an individual, incorporated, established or registered under a Central or State Act, is an eligible borrower if its law permits ECB. An LLP is registered under a Central Act, the Limited Liability Partnership Act, 2008.\n- **Statement II: correct.** Manufacturers may also borrow for one to three years, up to USD 150 million outstanding. Under the earlier rules the minimum was three years, longer for some end-uses (up to ten years), and manufacturers could borrow up to USD 50 million a year for one year.\n\n**What changed after the book:** the RBI notified the revised framework on 9 February 2026 and it came into force on 16 February 2026. It replaced the earlier automatic-route limit of USD 750 million a financial year with a limit of the higher of USD 1 billion outstanding or total borrowing of 300 per cent of net worth.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the rules on external commercial borrowing (ECB) revised in 2026, a limited liability partnership (LLP) registered in India is among the eligible borrowers.",
+     "truth": true,
+     "why": "Any person resident in India other than an individual, incorporated, established or registered under a Central or State Act, is an eligible borrower if its law permits ECB. An LLP is registered under a Central Act, the Limited Liability Partnership Act, 2008."
+    },
+    {
+     "label": "2",
+     "text": "The revised rules set a standard minimum average maturity of three years for an ECB, with a shorter period allowed to manufacturing companies within a cap.",
+     "truth": true,
+     "why": "Manufacturers may also borrow for one to three years, up to USD 150 million outstanding. Under the earlier rules the minimum was three years, longer for some end-uses (up to ten years), and manufacturers could borrow up to USD 50 million a year for one year."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Any person resident in India (other than an individual) incorporated, established or registered under a Central or State Act is an eligible borrower, subject to being permitted for ECB under the applicable Act(s); 'Indian Entity' includes a Limited Liability Partnership registered under the LLP Act, 2008; minimum average maturity period of three years; manufacturing borrowers may raise ECB of one to three years up to USD 150 million outstanding; limit: higher of outstanding ECB up to USD 1 billion or total outstanding borrowing up to 300 per cent of net worth.",
+    "basis": "RBI Notification No. FEMA 3(R)(5)/2026-RB, Foreign Exchange Management (Borrowing and Lending) (First Amendment) Regulations, 2026, 9 February 2026: https://www.rbi.org.in/Scripts/BS_FemaNotifications.aspx?Id=13306"
+   },
+   {
+    "claim": "Under the 2019 framework, ECB up to USD 750 million or equivalent per financial year was permitted under the automatic route; the minimum average maturity was 3 years, but manufacturing sector companies could raise ECB up to USD 50 million or equivalent per financial year with a minimum average maturity of 1 year.",
+    "basis": "RBI, A.P. (DIR Series) Circular No. 17, External Commercial Borrowings (ECB) Policy - New ECB Framework, 16 January 2019: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11456"
+   },
+   {
+    "claim": "The regulations dated February 9, 2026 were published in the Official Gazette on February 16, 2026.",
+    "basis": "RBI, A.P. (DIR Series) Circular No. 23, 18 February 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13308"
+   },
+   {
+    "claim": "LLPs are now eligible to raise ECB; MAMP standardised at 3 years, replacing the earlier end-use linked MAMP of 3 to 10 years; ECB limit increased from USD 750 million.",
+    "basis": "EY India tax alert, Reserve Bank of India (RBI) has revised the borrowing and lending framework, March 2026: https://www.ey.com/en_in/technical/alerts-hub/2026/03/rbi-has-revised-the-borrowing-and-lending-framework"
+   }
+  ]
+ }
+]

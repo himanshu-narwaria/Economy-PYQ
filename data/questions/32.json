@@ -1,0 +1,1504 @@
+[
+ {
+  "id": "n32-1",
+  "point": "32.1",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about exchange rates:\n\n1. If the rate moves from ₹88 to ₹92 per US dollar, the rupee has depreciated against the dollar.\n\n2. The rupee can depreciate against the US dollar in a month in which its nominal effective exchange rate (NEER) rises.\n\n3. Under a managed float, the central bank does not buy or sell foreign currency, so official reserve transactions are zero.\n\n4. The purchasing power parity theory is mainly used to predict exchange rate movements in the short run.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "When the rate is quoted as rupees per dollar, a higher number means a weaker rupee. A single rate against one currency, however, does not show the rupee's value against all its trading partners.\n\n- **Statement 1: correct.** More rupees are now needed to buy one dollar, so the rupee has lost value against it.\n- **Statement 2: correct.** The NEER is a weighted average of the rupee's rates against the currencies of many trading partners. A gain against other currencies can outweigh a fall against the dollar.\n- **Statement 3: not correct.** Under a managed ('dirty') float, central banks buy and sell foreign currencies to moderate exchange rate movements, so official reserve transactions are not zero.\n- **Statement 4: not correct.** It is used for long-run predictions: over time, exchange rates adjust to differences in price levels. For the short run, NCERT points to other factors, such as the interest rate differential.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about exchange rates:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If the rate moves from ₹88 to ₹92 per US dollar, the rupee has depreciated against the dollar.",
+     "truth": true,
+     "why": "More rupees are now needed to buy one dollar, so the rupee has lost value against it."
+    },
+    {
+     "label": "2",
+     "text": "The rupee can depreciate against the US dollar in a month in which its nominal effective exchange rate (NEER) rises.",
+     "truth": true,
+     "why": "The NEER is a weighted average of the rupee's rates against the currencies of many trading partners. A gain against other currencies can outweigh a fall against the dollar."
+    },
+    {
+     "label": "3",
+     "text": "Under a managed float, the central bank does not buy or sell foreign currency, so official reserve transactions are zero.",
+     "truth": false,
+     "why": "Under a managed ('dirty') float, central banks buy and sell foreign currencies to moderate exchange rate movements, so official reserve transactions are not zero."
+    },
+    {
+     "label": "4",
+     "text": "The purchasing power parity theory is mainly used to predict exchange rate movements in the short run.",
+     "truth": false,
+     "why": "It is used for long-run predictions: over time, exchange rates adjust to differences in price levels. For the short run, NCERT points to other factors, such as the interest rate differential."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A rise in the price of foreign currency in terms of rupees is depreciation of the rupee; under managed floating (dirty floating) central banks intervene to buy and sell foreign currencies to moderate exchange rate movements, so official reserve transactions are not equal to zero; the PPP theory is used to make long-run predictions about exchange rates; in the short run the interest rate differential is another important factor.",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, chapter 6, Open Economy Macroeconomics (Reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec106.pdf"
+   },
+   {
+    "claim": "The NEER is an index of the weighted average of bilateral exchange rates of the home currency vis-a-vis currencies of trading partners, with weights from their shares in trade.",
+    "basis": "RBI Bulletin article, Effective Exchange Rate Indices of the Indian Rupee, 21 January 2021: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=20020"
+   }
+  ]
+ },
+ {
+  "id": "n32-2",
+  "point": "32.1",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the indices of the nominal and real effective exchange rates (NEER and REER) of the rupee compiled by the Reserve Bank of India, consider the following statements:\n\n1. The base year 2015-16 was chosen because the rupee was at its strongest in that year.\n\n2. The RBI compiles both trade-weighted and export-weighted versions of these indices.\n\n3. Trading partners with extremely high and volatile inflation are left out of the basket of currencies.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The broad indices use a basket of 40 currencies with 2015-16 as the base year (= 100). The REER is the NEER adjusted for relative prices.\n\n- **Statement 1: not correct.** It was chosen as a 'normal' year, close to internal and external balance: real GDP growth of 8.0 per cent, CPI inflation of 4.9 per cent and a current account deficit of 1.1 per cent of GDP.\n- **Statement 2: correct.** Both versions are published for the 40-currency basket.\n- **Statement 3: correct.** Their currencies tend to fall fast in nominal terms, which would make the indices unstable. Venezuela and Argentina were left out for this reason.\n\nThe trade weights change over time: they are based on India's trade with each partner in the preceding three years.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the indices of the nominal and real effective exchange rates (NEER and REER) of the rupee compiled by the Reserve Bank of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The base year 2015-16 was chosen because the rupee was at its strongest in that year.",
+     "truth": false,
+     "why": "It was chosen as a 'normal' year, close to internal and external balance: real GDP growth of 8.0 per cent, CPI inflation of 4.9 per cent and a current account deficit of 1.1 per cent of GDP."
+    },
+    {
+     "label": "2",
+     "text": "The RBI compiles both trade-weighted and export-weighted versions of these indices.",
+     "truth": true,
+     "why": "Both versions are published for the 40-currency basket."
+    },
+    {
+     "label": "3",
+     "text": "Trading partners with extremely high and volatile inflation are left out of the basket of currencies.",
+     "truth": true,
+     "why": "Their currencies tend to fall fast in nominal terms, which would make the indices unstable. Venezuela and Argentina were left out for this reason."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "2015-16 was chosen as the new base year based on India's macroeconomic and external sector performance in a 'normal' year (internal and external balance), with real GDP growth at 8.0 per cent, CPI inflation at 4.9 per cent and CAD at 1.1 per cent of GDP; the RBI compiles NEER and REER (both trade- and export-weighted); trading partners with extremely high and volatile inflation are excluded, so Venezuela and Argentina are not included; the REER is the NEER adjusted by relative prices; weights are based on geometric means of trade during the preceding three years.",
+    "basis": "RBI Bulletin article, Effective Exchange Rate Indices of the Indian Rupee, 21 January 2021: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=20020"
+   },
+   {
+    "claim": "The 40-currency basket (Base: 2015-16=100) is published as trade-weighted and export-weighted NEER and REER.",
+    "basis": "RBI Bulletin, Table 37: Indices of Nominal Effective Exchange Rate (NEER) and Real Effective Exchange Rate (REER) of the Indian Rupee, 25 August 2026: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24418"
+   }
+  ]
+ },
+ {
+  "id": "n32-3",
+  "point": "32.1",
+  "stem": "A basket of goods costs $10 in the United States and ₹900 in India, and the exchange rate is at purchasing power parity. Later, prices double in India and rise by 50 per cent in the United States. If the exchange rate again settles at purchasing power parity, how many rupees will one dollar be worth?",
+  "options": {
+   "a": "₹67.50",
+   "b": "₹90",
+   "c": "₹120",
+   "d": "₹180"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Under purchasing power parity, the same basket should cost the same in both countries. It now costs ₹1,800 in India and $15 in the United States, so one dollar should be worth ₹1,800 ÷ 15 = ₹120.\n\n₹180 counts only the rise in Indian prices, and ₹67.50 turns the ratio upside down. ₹90 would hold only if prices rose by the same percentage in both countries. NCERT's example works the same way: with a shirt at $8 and ₹400 the rate is ₹50, and after prices rise 20 per cent in India and 50 per cent in the US it becomes ₹40.",
+  "facts": [
+   {
+    "claim": "According to PPP, exchange rates should eventually adjust so that the same product costs the same in both countries; example: a shirt at $8 and Rs 400 gives Rs 50; after Indian prices rise 20 per cent and US prices 50 per cent, Rs 480 = $12, so one dollar is worth Rs 40.",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, chapter 6, Open Economy Macroeconomics (Reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec106.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n32-4",
+  "point": "32.2",
+  "asOf": "2026-12-22",
+  "stem": "The IMF's Articles of Agreement use the term 'freely usable currency'. It refers to a currency that the IMF determines",
+  "options": {
+   "a": "is widely used to pay for international transactions and widely traded in the main exchange markets",
+   "b": "can be converted into other currencies without limit, for both current and capital transactions",
+   "c": "has a floating exchange rate set by the market, without intervention by its central bank",
+   "d": "is issued by one of the five IMF members or currency unions with the largest exports of goods and services"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article XXX(f) of the Articles defines a freely usable currency by its actual use: it is widely used to make payments for international transactions and widely traded in the principal exchange markets.\n\nThe IMF says this is different from being freely floating (c) or fully convertible (b): a currency can qualify despite some capital account restrictions, as the pound sterling and the yen did in the past. Large exports (d) are a separate test for the SDR basket, which needs both. The five currencies of the basket, the US dollar, euro, Chinese renminbi, Japanese yen and pound sterling, are freely usable.",
+  "facts": [
+   {
+    "claim": "A freely usable currency means a member's currency that the Fund determines is widely used to make payments for international transactions and is widely traded in the principal exchange markets (Article XXX(f)).",
+    "basis": "IMF, Articles of Agreement of the International Monetary Fund: https://www.imf.org/external/pubs/ft/aa/pdf/aa.pdf"
+   },
+   {
+    "claim": "The concept of a freely usable currency is different from whether a currency is freely floating or fully convertible; a currency can be widely used and traded even with some capital account restrictions (the pound sterling and yen were determined freely usable when such restrictions were in place); the two criteria for the SDR basket are exports and freely usable.",
+    "basis": "IMF, Q and A on 2015 SDR Review: https://www.imf.org/external/np/exr/faq/sdrfaq.htm"
+   },
+   {
+    "claim": "The SDR basket consists of five freely usable currencies: the U.S. dollar, euro, Chinese renminbi, Japanese yen and pound sterling.",
+    "basis": "IMF Financial Operations 2016, chapter 4, Special Drawing Rights: https://www.imf.org/external/pubs/ft/finop/2016/pdf/chapter4.pdf"
+   },
+   {
+    "claim": "The SDR value is based on a basket of the U.S. dollar, euro, Japanese yen, pound sterling and Chinese renminbi.",
+    "basis": "IMF, SDR Valuation (data page): https://www.imf.org/external/np/fin/data/rms_sdrv.aspx"
+   }
+  ]
+ },
+ {
+  "id": "n32-5",
+  "point": "32.3",
+  "stem": "With reference to the idea that 'bad money drives out good money', consider the following statements:\n\n1. When coins of low and high metal content must pass at the same face value, people spend the low-content coins and hoard the others.\n\n2. It mainly holds where the two kinds of money are fixed in value against each other, or are hard to tell apart.\n\n3. It was first stated by Sir Thomas Gresham, after whom it is named.\n\n4. Muhammad bin Tughlaq's token currency of brass and copper failed largely because of mass forgery.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 3 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "'Bad' money here means money of lower intrinsic value, such as debased coins. The idea is known as Gresham's law.\n\n- **Statement 1: correct.** An early statement of 1696 put it this way: of two coins equal in name but not in metal, the one of least value circulates and the other is hoarded.\n- **Statement 2: correct.** Without such a fixed rate or such confusion, good and bad money both circulate, each priced by its quality.\n- **Statement 3: not correct.** Gresham did not invent the law. Henry Macleod named it after him in 1858, and the idea is far older; Aristophanes' play The Frogs had already anticipated it.\n- **Statement 4: correct.** His tokens of 1329 to 1332 were forged on a large scale. To his credit, he redeemed all the tokens, forged or genuine, in metal coin.\n\nIn modern fiat money systems, the law has lost most of its grip, as the Federal Reserve Bank of Cleveland notes.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the idea that 'bad money drives out good money', consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When coins of low and high metal content must pass at the same face value, people spend the low-content coins and hoard the others.",
+     "truth": true,
+     "why": "An early statement of 1696 put it this way: of two coins equal in name but not in metal, the one of least value circulates and the other is hoarded."
+    },
+    {
+     "label": "2",
+     "text": "It mainly holds where the two kinds of money are fixed in value against each other, or are hard to tell apart.",
+     "truth": true,
+     "why": "Without such a fixed rate or such confusion, good and bad money both circulate, each priced by its quality."
+    },
+    {
+     "label": "3",
+     "text": "It was first stated by Sir Thomas Gresham, after whom it is named.",
+     "truth": false,
+     "why": "Gresham did not invent the law. Henry Macleod named it after him in 1858, and the idea is far older; Aristophanes' play The Frogs had already anticipated it."
+    },
+    {
+     "label": "4",
+     "text": "Muhammad bin Tughlaq's token currency of brass and copper failed largely because of mass forgery.",
+     "truth": true,
+     "why": "His tokens of 1329 to 1332 were forged on a large scale. To his credit, he redeemed all the tokens, forged or genuine, in metal coin."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The phrase 'Gresham's law' appeared in Henry D. Macleod's 1858 book, about 'a bad and debased currency [that is, a currency with a lower intrinsic value]' causing the disappearance of good money; Thomas Gresham did not invent the law; Aristophanes' The Frogs anticipated the mechanism; a 1696 pamphlet: when two sorts of coins of like value by denomination but not intrinsically are current, that which has the least value will be current and the other hoarded; bad money drives out good money when there is a fixed exchange rate between them or when it is difficult to distinguish between them; otherwise both circulate priced according to quality; in modern fiat systems Gresham's law has lost most of its grip.",
+    "basis": "Federal Reserve Bank of Cleveland, Economic Commentary, The Tale of Gresham's Law, 1 October 2005: https://fraser.stlouisfed.org/files/docs/historical/frbclev/econcomm/econcomm_20051001.pdf"
+   },
+   {
+    "claim": "Muhammad bin Tughlaq attempted a fiduciary coinage between 1329 and 1332 AD with tokens of brass and copper; mass forgeries rendered the experiment a total disaster, and Tughlaq redeemed all tokens, forged or genuine, in specie.",
+    "basis": "RBI Monetary Museum, Medieval Coinage: https://rbi.org.in/Scripts/mc_medieval.aspx"
+   }
+  ]
+ },
+ {
+  "id": "n32-6",
+  "point": "32.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the history of the rupee's exchange rate arrangements, consider the following statements:\n\n1. After Independence, the rupee was pegged to the pound sterling, in line with the Bretton Woods system of the time.\n\n2. Between 1975 and 1992, the RBI set the rupee's rate within a band around a weighted basket of the currencies of India's major trading partners.\n\n3. In its 2025 Article IV report on India, the IMF classified India's exchange rate arrangement as floating in law (de jure) and as a crawl-like arrangement in practice (de facto).\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "1 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "India moved from a fixed peg to a basket peg with a band and then, after dual rates in 1992-93, to a market-determined rate in which the RBI intervenes to curb excessive volatility.\n\n- **Statement 1: correct.** This reflected historic links with Britain. The rupee was devalued by 36.5 per cent on 6 June 1966 and delinked from sterling from September 1975.\n- **Statement 2: correct.** The band was plus or minus 5 per cent around the basket.\n- **Statement 3: correct.** This is in the IMF's 2025 Article IV report on India, of November 2025. The de facto class comes from a backward-looking statistical method and is not a view on future policy.\n\nThe dual rates of the Liberalised Exchange Rate Management System (LERMS), begun in March 1992, were unified from 1 March 1993.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the history of the rupee's exchange rate arrangements, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "After Independence, the rupee was pegged to the pound sterling, in line with the Bretton Woods system of the time.",
+     "truth": true,
+     "why": "This reflected historic links with Britain. The rupee was devalued by 36.5 per cent on 6 June 1966 and delinked from sterling from September 1975."
+    },
+    {
+     "label": "2",
+     "text": "Between 1975 and 1992, the RBI set the rupee's rate within a band around a weighted basket of the currencies of India's major trading partners.",
+     "truth": true,
+     "why": "The band was plus or minus 5 per cent around the basket."
+    },
+    {
+     "label": "3",
+     "text": "In its 2025 Article IV report on India, the IMF classified India's exchange rate arrangement as floating in law (de jure) and as a crawl-like arrangement in practice (de facto).",
+     "truth": true,
+     "why": "This is in the IMF's 2025 Article IV report on India, of November 2025. The de facto class comes from a backward-looking statistical method and is not a view on future policy."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "After Independence the rupee was pegged to the pound sterling on account of historic links with Britain, in line with the Bretton Woods System; devaluation by 36.5 per cent on June 6, 1966; delinked from sterling effective September 1975; during 1975 to 1992 the rate was officially determined by the RBI within a band of +/- 5 per cent of a weighted basket of currencies of major trading partners; LERMS (dual rates) from March 1992; convergence from March 1, 1993; on unification the rate became market determined (paras 7.71 and 7.73).",
+    "basis": "RBI report, VII Foreign Exchange Reserves (Part 2 of 2), 28 January 2004: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=363"
+   },
+   {
+    "claim": "The rupee's rate is determined in the interbank market, where the RBI intervenes frequently to curb excessive volatility; India's de jure arrangement is floating and its de facto arrangement is classified as crawl-like; the classification uses a backward-looking statistical approach and does not imply views on future policies.",
+    "basis": "IMF Country Report No. 25/314, India: 2025 Article IV Consultation, November 2025 (Informational Annex): https://www.imf.org/-/media/files/publications/cr/2025/english/1indea2025003-source-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n32-7",
+  "point": "32.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the IMF's Special Drawing Right (SDR), consider the following statements:\n\n1. It is neither a currency nor a claim on the IMF, but a potential claim on the freely usable currencies of IMF members.\n\n2. General allocations of SDRs are made to members in proportion to their IMF quotas.\n\n3. The SDR interest rate is fixed at each five-yearly review of the SDR basket.\n\n4. A member that holds fewer SDRs than its cumulative allocation pays interest on the difference.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1, 2 and 4 only",
+   "b": "1 and 3 only",
+   "c": "2, 3 and 4 only",
+   "d": "1 and 2 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The SDR is an interest-bearing reserve asset created by the IMF in 1969. Its value rests on a basket of five currencies: the US dollar, euro, Chinese renminbi, Japanese yen and pound sterling.\n\n- **Statement 1: correct.** Holders get these currencies through voluntary exchanges, or by the IMF designating members with strong external positions to buy SDRs.\n- **Statement 2: correct.** Under the Articles, allocation rates are expressed as percentages of quotas, the same for all participants. A general allocation needs 85 per cent of the voting power.\n- **Statement 3: not correct.** The rate is market-based and set every week from short-term interest rates in the basket currencies. The five-yearly review looks at the instruments used to compute it, not at the rate itself.\n- **Statement 4: correct.** Members earn interest on their holdings and pay it on their allocations at the same rate, so the two cancel out when holdings equal allocations.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the IMF's Special Drawing Right (SDR), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is neither a currency nor a claim on the IMF, but a potential claim on the freely usable currencies of IMF members.",
+     "truth": true,
+     "why": "Holders get these currencies through voluntary exchanges, or by the IMF designating members with strong external positions to buy SDRs."
+    },
+    {
+     "label": "2",
+     "text": "General allocations of SDRs are made to members in proportion to their IMF quotas.",
+     "truth": true,
+     "why": "Under the Articles, allocation rates are expressed as percentages of quotas, the same for all participants. A general allocation needs 85 per cent of the voting power."
+    },
+    {
+     "label": "3",
+     "text": "The SDR interest rate is fixed at each five-yearly review of the SDR basket.",
+     "truth": false,
+     "why": "The rate is market-based and set every week from short-term interest rates in the basket currencies. The five-yearly review looks at the instruments used to compute it, not at the rate itself."
+    },
+    {
+     "label": "4",
+     "text": "A member that holds fewer SDRs than its cumulative allocation pays interest on the difference.",
+     "truth": true,
+     "why": "Members earn interest on their holdings and pay it on their allocations at the same rate, so the two cancel out when holdings equal allocations."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The SDR, created by the IMF in 1969, is neither a currency nor a claim on the IMF but a potential claim on the freely usable currencies of IMF members, obtained through voluntary exchanges or by the IMF designating members with strong external positions to purchase SDRs.",
+    "basis": "IMF, Q and A on 2015 SDR Review: https://www.imf.org/external/np/exr/faq/sdrfaq.htm"
+   },
+   {
+    "claim": "The SDR is an interest-bearing international reserve asset; a general allocation is made in proportion to IMF quotas, subject to 85 percent of the voting power; members earn interest on holdings and pay interest on cumulative allocations at the same rate; those holding fewer SDRs than allocations pay interest on the difference; the SDR interest rate is market based and determined weekly; quinquennial reviews assess the instruments used to calculate it; the basket consists of the U.S. dollar, euro, renminbi, yen and pound sterling.",
+    "basis": "IMF Financial Operations 2016, chapter 4, Special Drawing Rights: https://www.imf.org/external/pubs/ft/finop/2016/pdf/chapter4.pdf"
+   },
+   {
+    "claim": "Allocation rates are expressed as percentages of quotas and are the same for all participants (Article XVIII, Section 2(b)); interest at the same rate for all holders on holdings, charges on net cumulative allocation, rate of charges equal to rate of interest (Article XX).",
+    "basis": "IMF, Articles of Agreement of the International Monetary Fund: https://www.imf.org/external/pubs/ft/aa/pdf/aa.pdf"
+   },
+   {
+    "claim": "The SDR valuation basket is reviewed and adjusted every five years.",
+    "basis": "IMF, SDR Valuation (data page): https://www.imf.org/external/np/fin/data/rms_sdrv.aspx"
+   }
+  ]
+ },
+ {
+  "id": "n32-8",
+  "point": "32.6",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIndia places no restriction of any kind on payments and transfers for current international transactions.\n\n**Statement II:**  \nIndia accepted the obligations of Article VIII, Sections 2, 3 and 4 of the IMF's Articles of Agreement in August 1994.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Accepting Article VIII made the rupee convertible on the current account. It is a commitment not to impose restrictions without IMF approval; it has not meant that every restriction disappeared.\n\n- **Statement I: not correct.** The IMF's 2025 report lists exchange restrictions on current payments that India maintains; they need IMF approval, which the IMF Board has not given. Examples are restrictions on transferring balances under the India-Russia debt agreement and on transferring amortization payments on loans by non-resident relatives.\n- **Statement II: correct.** It did so on 20 August 1994. Section 2 asks members not to restrict payments and transfers for current international transactions without the IMF's approval.\n\nOn the capital account, the IMF describes India's approach to liberalisation as incremental.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "India places no restriction of any kind on payments and transfers for current international transactions.",
+     "truth": false,
+     "why": "The IMF's 2025 report lists exchange restrictions on current payments that India maintains; they need IMF approval, which the IMF Board has not given. Examples are restrictions on transferring balances under the India-Russia debt agreement and on transferring amortization payments on loans by non-resident relatives."
+    },
+    {
+     "label": "2",
+     "text": "India accepted the obligations of Article VIII, Sections 2, 3 and 4 of the IMF's Articles of Agreement in August 1994.",
+     "truth": true,
+     "why": "It did so on 20 August 1994. Section 2 asks members not to restrict payments and transfers for current international transactions without the IMF's approval."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "On August 20, 1994, India accepted the obligations of Article VIII, Sections 2, 3, and 4; India maintains exchange restrictions on payments and transfers for current international transactions subject to Fund approval; the Executive Board has not approved these restrictions; they include non-transferability of balances under the India-Russia debt agreement and a restriction on the transfer of amortization payments on loans by nonresident relatives; the Executive Board has not approved these restrictions; the moderate level of foreign liabilities reflects India's incremental approach to capital account liberalization.",
+    "basis": "IMF Country Report No. 25/314, India: 2025 Article IV Consultation, November 2025 (Informational Annex): https://www.imf.org/-/media/files/publications/cr/2025/english/1indea2025003-source-pdf.pdf"
+   },
+   {
+    "claim": "No member shall, without the approval of the Fund, impose restrictions on the making of payments and transfers for current international transactions (Article VIII, Section 2(a)).",
+    "basis": "IMF, Articles of Agreement of the International Monetary Fund: https://www.imf.org/external/pubs/ft/aa/pdf/aa.pdf"
+   },
+   {
+    "claim": "Current account convertibility was achieved in August 1994 by accepting Article VIII of the IMF Articles of Agreement.",
+    "basis": "RBI report, VII Foreign Exchange Reserves (Part 2 of 2), 28 January 2004: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=363"
+   },
+   {
+    "claim": "August 1994: Rupee made convertible on the Current Account; acceptance of Article VIII.",
+    "basis": "RBI History, Chronology of Events 1991 to 2000: https://rbi.org.in/scripts/his_Chro1991to2000.aspx"
+   }
+  ]
+ },
+ {
+  "id": "n32-9",
+  "point": "32.7",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following payments made by residents of one country to residents of another:\n\n1. Money sent to buy a controlling stake in a foreign company\n\n2. Interest on a loan\n\n3. A moderate payment towards repaying a loan's principal\n\n4. A moderate remittance for the living expenses of family members\n\nWhich of the above count as payments for current transactions under the IMF's Articles of Agreement?",
+  "options": {
+   "a": "2 and 4 only",
+   "b": "1, 2 and 3 only",
+   "c": "1, 3 and 4 only",
+   "d": "2, 3 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Article XXX(d) defines payments for current transactions as payments not made to transfer capital. It includes payments for trade, other current business, services and normal short-term credit; interest and net income from investments; moderate amortization of loans; and moderate family remittances.\n\n- **Payment 1: not current.** This is made to transfer capital, so it is not a payment for a current transaction.\n- **Payment 2: current.** Payments due as interest on loans, and as net income from other investments, are named in the definition.\n- **Payment 3: current.** Payments of moderate amount for the amortization of loans are included in the definition.\n- **Payment 4: current.** Moderate remittances for family living expenses are included in the definition.\n\nThese are the payments that a country accepting Article VIII, as India did in 1994, undertakes not to restrict without the IMF's approval.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following payments made by residents of one country to residents of another:",
+   "ask": "Which of the above count as payments for current transactions under the IMF's Articles of Agreement?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Money sent to buy a controlling stake in a foreign company",
+     "truth": false,
+     "why": "This is made to transfer capital, so it is not a payment for a current transaction."
+    },
+    {
+     "label": "2",
+     "text": "Interest on a loan",
+     "truth": true,
+     "why": "Payments due as interest on loans, and as net income from other investments, are named in the definition."
+    },
+    {
+     "label": "3",
+     "text": "A moderate payment towards repaying a loan's principal",
+     "truth": true,
+     "why": "Payments of moderate amount for the amortization of loans are included in the definition."
+    },
+    {
+     "label": "4",
+     "text": "A moderate remittance for the living expenses of family members",
+     "truth": true,
+     "why": "Moderate remittances for family living expenses are included in the definition."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Payments for current transactions means payments which are not for the purpose of transferring capital, and includes, without limitation: payments due in connection with foreign trade, other current business, including services, and normal short-term banking and credit facilities; payments due as interest on loans and as net income from other investments; payments of moderate amount for amortization of loans or for depreciation of direct investments; and moderate remittances for family living expenses (Article XXX(d)); Article VIII, Section 2(a) on restrictions on current payments.",
+    "basis": "IMF, Articles of Agreement of the International Monetary Fund: https://www.imf.org/external/pubs/ft/aa/pdf/aa.pdf"
+   },
+   {
+    "claim": "On August 20, 1994, India accepted the obligations of Article VIII, Sections 2, 3, and 4.",
+    "basis": "IMF Country Report No. 25/314, India: 2025 Article IV Consultation, November 2025 (Informational Annex): https://www.imf.org/-/media/files/publications/cr/2025/english/1indea2025003-source-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n32-10",
+  "point": "32.8",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about the Liberalised Remittance Scheme (LRS) of the Reserve Bank of India:\n\n1. A resident minor can use the scheme, with the form countersigned by the minor's natural guardian.\n\n2. A partnership firm can use the scheme to remit money abroad.\n\n3. A resident individual can use the scheme to send margin money to an overseas exchange.\n\n4. A resident individual can use the scheme to buy immovable property abroad.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Under the LRS, banks may freely allow a **resident individual** to remit up to **USD 2,50,000 in a financial year** for permitted current or capital account transactions, or both.\n\n- **Statement 1: correct.** The scheme is open to **all resident individuals, including minors**; for a minor, Form A2 must be countersigned by the natural guardian.\n- **Statement 2: not correct.** The scheme is **not available to corporates, partnership firms, HUFs or trusts**.\n- **Statement 3: not correct.** Remittances for **margins or margin calls** to overseas exchanges or counterparties are not allowed.\n- **Statement 4: correct.** Buying **immovable property abroad** is a permitted capital account use, under the overseas investment rules of 2022.\n\nBanks should not give individuals credit to fund capital account remittances under the scheme, and the PAN must be given. The limit has been USD 2,50,000 since 26 May 2015.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about the Liberalised Remittance Scheme (LRS) of the Reserve Bank of India:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A resident minor can use the scheme, with the form countersigned by the minor's natural guardian.",
+     "truth": true,
+     "why": "The scheme is open to **all resident individuals, including minors**; for a minor, Form A2 must be countersigned by the natural guardian."
+    },
+    {
+     "label": "2",
+     "text": "A partnership firm can use the scheme to remit money abroad.",
+     "truth": false,
+     "why": "The scheme is **not available to corporates, partnership firms, HUFs or trusts**."
+    },
+    {
+     "label": "3",
+     "text": "A resident individual can use the scheme to send margin money to an overseas exchange.",
+     "truth": false,
+     "why": "Remittances for **margins or margin calls** to overseas exchanges or counterparties are not allowed."
+    },
+    {
+     "label": "4",
+     "text": "A resident individual can use the scheme to buy immovable property abroad.",
+     "truth": true,
+     "why": "Buying **immovable property abroad** is a permitted capital account use, under the overseas investment rules of 2022."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Para 1: AD banks may freely allow remittances by resident individuals up to USD 2,50,000 per financial year for any permitted current or capital account transaction or a combination of both. The Scheme is not available to corporates, partnership firms, HUF, Trusts, etc.",
+    "basis": "RBI, Master Direction - Liberalised Remittance Scheme (LRS), FED Master Direction No. 7/2015-16, updated as on 6 September 2024: https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=10192"
+   },
+   {
+    "claim": "Para 3: the Scheme is available to all resident individuals including minors; for a minor, Form A2 must be countersigned by the minor's natural guardian.",
+    "basis": "RBI, Master Direction - Liberalised Remittance Scheme (LRS), FED Master Direction No. 7/2015-16, updated as on 6 September 2024: https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=10192"
+   },
+   {
+    "claim": "Para 5: remittances in the nature of margins or margin calls to overseas exchanges or overseas counterparties are not allowed under the Scheme.",
+    "basis": "RBI, Master Direction - Liberalised Remittance Scheme (LRS), FED Master Direction No. 7/2015-16, updated as on 6 September 2024: https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=10192"
+   },
+   {
+    "claim": "Permitted capital account transactions include acquisition of immovable property abroad, ODI and OPI, under the Foreign Exchange Management (Overseas Investment) Rules, Regulations and Directions, 2022.",
+    "basis": "RBI, Master Direction - Liberalised Remittance Scheme (LRS), FED Master Direction No. 7/2015-16, updated as on 6 September 2024: https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=10192"
+   },
+   {
+    "claim": "Para 12: banks should not extend any kind of credit facilities to resident individuals to facilitate capital account remittances under the Scheme. Para 16: providing PAN is mandatory.",
+    "basis": "RBI, Master Direction - Liberalised Remittance Scheme (LRS), FED Master Direction No. 7/2015-16, updated as on 6 September 2024: https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=10192"
+   },
+   {
+    "claim": "Limit history: USD 25,000 (4 February 2004), 50,000, 1,00,000, 2,00,000 (26 September 2007), 75,000 (14 August 2013), 1,25,000 (3 June 2014), 2,50,000 (26 May 2015).",
+    "basis": "RBI, Master Direction - Liberalised Remittance Scheme (LRS), FED Master Direction No. 7/2015-16, updated as on 6 September 2024: https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=10192"
+   }
+  ]
+ },
+ {
+  "id": "n32-11",
+  "point": "32.9",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Foreign Contribution (Regulation) Act, 2010, as amended in 2020, consider the following statements:\n\n1. Foreign contribution must be received only in an \"FCRA account\" at a branch of the State Bank of India, New Delhi, notified by the central government.\n\n2. A registered association may pass on its foreign contribution to another association that is also registered under the Act.\n\n3. Without the prior approval of the central government, not more than 20 per cent of the foreign contribution received in a financial year may be spent on administrative expenses.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act regulates the **acceptance and use of foreign contribution** by individuals, associations and companies. The 2020 amendment tightened it.\n\n- **Statement 1: correct.** Since 2020, foreign contribution must first be received in an **\"FCRA account\" at the notified SBI branch in New Delhi**; other FCRA accounts may then be opened for keeping or using it.\n- **Statement 2: not correct.** This was allowed before 2020; the amendment **prohibits the transfer of foreign contribution to any other person**.\n- **Statement 3: correct.** The amendment **cut the limit for administrative expenses from 50 per cent to 20 per cent**; spending more needs the central government's prior approval.\n\nThe same amendment added public servants to the persons barred from accepting foreign contribution, and let the government require the Aadhaar numbers of all office bearers, directors or other key functionaries for registration, renewal or prior permission (a foreigner may give a passport or OCI card).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Foreign Contribution (Regulation) Act, 2010, as amended in 2020, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Foreign contribution must be received only in an \"FCRA account\" at a branch of the State Bank of India, New Delhi, notified by the central government.",
+     "truth": true,
+     "why": "Since 2020, foreign contribution must first be received in an **\"FCRA account\" at the notified SBI branch in New Delhi**; other FCRA accounts may then be opened for keeping or using it."
+    },
+    {
+     "label": "2",
+     "text": "A registered association may pass on its foreign contribution to another association that is also registered under the Act.",
+     "truth": false,
+     "why": "This was allowed before 2020; the amendment **prohibits the transfer of foreign contribution to any other person**."
+    },
+    {
+     "label": "3",
+     "text": "Without the prior approval of the central government, not more than 20 per cent of the foreign contribution received in a financial year may be spent on administrative expenses.",
+     "truth": true,
+     "why": "The amendment **cut the limit for administrative expenses from 50 per cent to 20 per cent**; spending more needs the central government's prior approval."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Act regulates the acceptance and utilisation of foreign contribution by individuals, associations and companies.",
+    "basis": "PRS Legislative Research, The Foreign Contribution (Regulation) Amendment Bill, 2020 (passed by Lok Sabha on 21 September and Rajya Sabha on 23 September 2020): https://prsindia.org/billtrack/the-foreign-contribution-regulation-amendment-bill-2020"
+   },
+   {
+    "claim": "The Bill requires foreign contribution to be received only in an account designated as \"FCRA account\" in such branch of the State Bank of India, New Delhi, as notified by the central government; another FCRA account may be opened in any scheduled bank for keeping or utilising it.",
+    "basis": "PRS Legislative Research, The Foreign Contribution (Regulation) Amendment Bill, 2020 (passed by Lok Sabha on 21 September and Rajya Sabha on 23 September 2020): https://prsindia.org/billtrack/the-foreign-contribution-regulation-amendment-bill-2020"
+   },
+   {
+    "claim": "Under the Act, foreign contribution could be transferred to a person also registered (or with prior permission); the Bill prohibits the transfer of foreign contribution to any other person.",
+    "basis": "PRS Legislative Research, The Foreign Contribution (Regulation) Amendment Bill, 2020 (passed by Lok Sabha on 21 September and Rajya Sabha on 23 September 2020): https://prsindia.org/billtrack/the-foreign-contribution-regulation-amendment-bill-2020"
+   },
+   {
+    "claim": "Under the Act, not more than 50% of the contribution could be used for administrative expenses; the Bill reduces this limit to 20%.",
+    "basis": "PRS Legislative Research, The Foreign Contribution (Regulation) Amendment Bill, 2020 (passed by Lok Sabha on 21 September and Rajya Sabha on 23 September 2020): https://prsindia.org/billtrack/the-foreign-contribution-regulation-amendment-bill-2020"
+   },
+   {
+    "claim": "Section 8(1)(b): a recipient shall not defray as far as possible more than the set share of the contribution received in a financial year to meet administrative expenses; administrative expenses above it may be defrayed with prior approval of the Central Government (this copy still shows the pre-2020 figure in the proviso).",
+    "basis": "Foreign Contribution (Regulation) Act, 2010, section 8 (text on Indian Kanoon): https://indiankanoon.org/doc/1717332/"
+   },
+   {
+    "claim": "Section 4: in section 8 of the principal Act, in sub-section (1), for the words \"fifty per cent.\", at both the places where they occur, the words \"twenty per cent.\" shall be substituted; section 12A lets the Central Government require the Aadhaar number of all office bearers or Directors or other key functionaries, or a copy of the Passport or OCI Card in case of a foreigner.",
+    "basis": "Foreign Contribution (Regulation) Amendment Act, 2020 (text on PRS): https://prsindia.org/files/bills_acts/acts_parliament/2020/Foreign%20Contribution%20(Regulation)%20Amendment%20Act,%202020.pdf"
+   },
+   {
+    "claim": "The Bill adds public servants to the persons prohibited from accepting foreign contribution, and requires the Aadhaar number for prior permission, registration or renewal.",
+    "basis": "PRS Legislative Research, The Foreign Contribution (Regulation) Amendment Bill, 2020 (passed by Lok Sabha on 21 September and Rajya Sabha on 23 September 2020): https://prsindia.org/billtrack/the-foreign-contribution-regulation-amendment-bill-2020"
+   }
+  ]
+ },
+ {
+  "id": "n32-12",
+  "point": "32.9",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements regarding the regulation of foreign contribution in India:\n\n1. Under the FCRA Amendment Rules, 2026, \"reasonable activity\" requires an organisation to have used at least ₹10 lakh of foreign contribution in the last two financial years.\n\n2. The FCRA Amendment Bill, 2026, as introduced, treats a registration certificate as having ceased if its renewal is denied or not obtained before it expires.\n\n3. The FCRA Amendment Bill, 2026, as introduced, raises the maximum prison term for contravening the Act.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The **Rules** of 2026 are in force. The **Bill** of 2026 is only a proposal: it was introduced in the Lok Sabha on 25 March 2026, and both Houses referred it to a Joint Parliamentary Committee in August 2026.\n\n- **Statement 1: correct.** The Rules, notified by the Ministry of Home Affairs on 22 June 2026, set this test; an organisation that cannot show reasonable activity may lose its certificate or renewal.\n- **Statement 2: correct.** The Bill adds this **deemed cessation**, also where no renewal is sought; the foreign contribution and assets would then vest provisionally in a **Designated Authority**.\n- **Statement 3: not correct.** The Bill **cuts** the maximum prison term **from five years to one year**, and needs prior approval of the central government to start an investigation.\n\n**What changed after the book:** both the amendment Rules and the Bill are from 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements regarding the regulation of foreign contribution in India:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the FCRA Amendment Rules, 2026, \"reasonable activity\" requires an organisation to have used at least ₹10 lakh of foreign contribution in the last two financial years.",
+     "truth": true,
+     "why": "The Rules, notified by the Ministry of Home Affairs on 22 June 2026, set this test; an organisation that cannot show reasonable activity may lose its certificate or renewal."
+    },
+    {
+     "label": "2",
+     "text": "The FCRA Amendment Bill, 2026, as introduced, treats a registration certificate as having ceased if its renewal is denied or not obtained before it expires.",
+     "truth": true,
+     "why": "The Bill adds this **deemed cessation**, also where no renewal is sought; the foreign contribution and assets would then vest provisionally in a **Designated Authority**."
+    },
+    {
+     "label": "3",
+     "text": "The FCRA Amendment Bill, 2026, as introduced, raises the maximum prison term for contravening the Act.",
+     "truth": false,
+     "why": "The Bill **cuts** the maximum prison term **from five years to one year**, and needs prior approval of the central government to start an investigation."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The amendment Rules were notified by the Ministry of Home Affairs on June 22, 2026; reasonable activity requires the utilisation of at least Rs 10 lakh of foreign contribution in the last two financial years; an organisation unable to show reasonable activity may have its certificate or renewal application cancelled.",
+    "basis": "PRS Legislative Research, Rules and Regulations Review: Foreign Contribution (Regulation) Amendment Rules, 2026 (S.O. 3272(E)), 19 August 2026: https://prsindia.org/files/bills_acts/bills_parliament/2026/FCRA_2026_Rules_and_Regulations_Review.pdf"
+   },
+   {
+    "claim": "The Bill adds that a registration certificate will be deemed to have ceased if no application for renewal was made, renewal has been denied, or renewal is not obtained before expiry; foreign contribution and assets will vest provisionally in the Designated Authority.",
+    "basis": "PRS Legislative Research, Bill Summary: The Foreign Contribution (Regulation) Amendment Bill, 2026, 27 March 2026: https://prsindia.org/files/bills_acts/bills_parliament/2026/Summary-Foreign_Contribution_Bill_2026.pdf"
+   },
+   {
+    "claim": "Contravening the Act is punishable with imprisonment up to five years; the Bill reduces this to up to one year and requires prior approval of the central government to initiate an investigation.",
+    "basis": "PRS Legislative Research, Bill Summary: The Foreign Contribution (Regulation) Amendment Bill, 2026, 27 March 2026: https://prsindia.org/files/bills_acts/bills_parliament/2026/Summary-Foreign_Contribution_Bill_2026.pdf"
+   },
+   {
+    "claim": "The Bill was introduced in Lok Sabha on March 25, 2026; status: In Committee, Joint Parliamentary Committee, August 12, 2026.",
+    "basis": "PRS Legislative Research, The Foreign Contribution (Regulation) Amendment Bill, 2026 (bill page: introduced in Lok Sabha 25 March 2026; In Committee, Joint Parliamentary Committee, 12 August 2026): https://prsindia.org/billtrack/the-foreign-contribution-regulation-amendment-bill-2026"
+   },
+   {
+    "claim": "Both Houses of Parliament approved referring the Bill to a Joint Parliamentary Committee.",
+    "basis": "News On AIR, \"Foreign Contribution (Regulation) Amendment Bill referred to Joint Parliamentary Committee for further scrutiny\", 13 August 2026: https://newsonair.gov.in/lok-sabha-referred-fcra-to-jpc-for-further-scrutiny/"
+   }
+  ]
+ },
+ {
+  "id": "n32-13",
+  "point": "32.10",
+  "asOf": "2026-12-22",
+  "stem": "In July 2022, with emerging market currencies under pressure, the Reserve Bank of India announced steps to increase foreign exchange inflows. Consider the following:\n\n1. Exempting incremental FCNR(B) and NRE deposits from the CRR and SLR for a limited period\n\n2. Allowing banks, for a limited period, to raise fresh FCNR(B) and NRE deposits without the usual interest-rate rules\n\n3. Raising, for a limited period, the limit for external commercial borrowings under the automatic route\n\n4. Lowering the annual limit under the Liberalised Remittance Scheme\n\nHow many of the above were among those steps?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The RBI said safe-haven demand for the US dollar was putting persistent downward pressure on emerging market currencies, so it chose steps that **bring more foreign currency in**.\n\n- **Item 1: one of the steps.** Incremental FCNR(B) and NRE deposits raised up to 4 November 2022 were **exempted from CRR and SLR**.\n- **Item 2: one of the steps.** Banks could **raise fresh FCNR(B) and NRE deposits without reference to the interest-rate regulations**, up to 31 October 2022.\n- **Item 3: one of the steps.** The automatic-route ECB limit was **raised from US$ 750 million to US$ 1.5 billion** a year, temporarily.\n- **Item 4: not one of the steps.** The **LRS limit was not touched**; it has been USD 2,50,000 since 26 May 2015.\n\nOther steps eased foreign portfolio investment in debt and let banks use overseas borrowings for wider foreign currency lending. In an earlier squeeze on the rupee, the LRS limit was cut from USD 2,00,000 to USD 75,000 on 14 August 2013.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In July 2022, with emerging market currencies under pressure, the Reserve Bank of India announced steps to increase foreign exchange inflows. Consider the following:",
+   "ask": "How many of the above were among those steps?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Exempting incremental FCNR(B) and NRE deposits from the CRR and SLR for a limited period",
+     "truth": true,
+     "why": "Incremental FCNR(B) and NRE deposits raised up to 4 November 2022 were **exempted from CRR and SLR**."
+    },
+    {
+     "label": "2",
+     "text": "Allowing banks, for a limited period, to raise fresh FCNR(B) and NRE deposits without the usual interest-rate rules",
+     "truth": true,
+     "why": "Banks could **raise fresh FCNR(B) and NRE deposits without reference to the interest-rate regulations**, up to 31 October 2022."
+    },
+    {
+     "label": "3",
+     "text": "Raising, for a limited period, the limit for external commercial borrowings under the automatic route",
+     "truth": true,
+     "why": "The automatic-route ECB limit was **raised from US$ 750 million to US$ 1.5 billion** a year, temporarily."
+    },
+    {
+     "label": "4",
+     "text": "Lowering the annual limit under the Liberalised Remittance Scheme",
+     "truth": false,
+     "why": "The **LRS limit was not touched**; it has been USD 2,50,000 since 26 May 2015."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Flights to safety and safe haven demand for the US dollar; EMEs facing retrenchment of portfolio flows and persistent downward pressures on their currencies; measures taken to enhance forex inflows.",
+    "basis": "RBI Press Release 2022-2023/481, \"Liberalisation of Forex Flows (Revised)\", 6 July 2022: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53979"
+   },
+   {
+    "claim": "Incremental FCNR(B) and NRE deposits exempt from CRR and SLR, for deposits mobilised up to November 4, 2022.",
+    "basis": "RBI Press Release 2022-2023/481, \"Liberalisation of Forex Flows (Revised)\", 6 July 2022: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53979"
+   },
+   {
+    "claim": "Banks temporarily permitted to raise fresh FCNR(B) and NRE deposits without reference to the extant regulations on interest rates, up to October 31, 2022.",
+    "basis": "RBI Press Release 2022-2023/481, \"Liberalisation of Forex Flows (Revised)\", 6 July 2022: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53979"
+   },
+   {
+    "claim": "Automatic route ECB limit temporarily increased from US$ 750 million per financial year to US$ 1.5 billion; changes for FPI investment in debt; AD banks may use overseas foreign currency borrowings for lending in foreign currency for a wider set of end-uses.",
+    "basis": "RBI Press Release 2022-2023/481, \"Liberalisation of Forex Flows (Revised)\", 6 July 2022: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53979"
+   },
+   {
+    "claim": "LRS limit history: 2,00,000 (26 September 2007), 75,000 (14 August 2013), 1,25,000 (3 June 2014), 2,50,000 (26 May 2015).",
+    "basis": "RBI, Master Direction - Liberalised Remittance Scheme (LRS), FED Master Direction No. 7/2015-16, updated as on 6 September 2024: https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=10192"
+   }
+  ]
+ },
+ {
+  "id": "n32-14",
+  "point": "32.11",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about the SAARC Currency Swap Framework of the Reserve Bank of India:\n\n1. The framework for 2024-27 has a separate window for swaps in Indian rupees, besides a window for US dollars and euros.\n\n2. Under the framework for 2024-27, the facility is available to all SAARC member countries, subject to their signing bilateral swap agreements.\n\n3. It is meant to fund long-term infrastructure projects in member countries.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The framework has been in operation since **15 November 2012**. The swap commitment is **borne entirely by India**: the RBI provides the swaps and the other members request them.\n\n- **Statement 1: correct.** The 2024-27 framework **introduced a separate INR Swap Window** (₹250 billion), alongside the US Dollar/Euro window (US$ 2 billion).\n- **Statement 2: correct.** The facility is **open to all SAARC members, subject to signing bilateral agreements** with the RBI.\n- **Statement 3: not correct.** It is a **backstop for short-term foreign exchange liquidity needs or balance of payments crises**, until longer-term arrangements are made.\n\nBhutan, Sri Lanka and the Maldives have drawn on it. In October 2024 the RBI signed an agreement with the Maldives Monetary Authority under the 2024-27 framework.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about the SAARC Currency Swap Framework of the Reserve Bank of India:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The framework for 2024-27 has a separate window for swaps in Indian rupees, besides a window for US dollars and euros.",
+     "truth": true,
+     "why": "The 2024-27 framework **introduced a separate INR Swap Window** (₹250 billion), alongside the US Dollar/Euro window (US$ 2 billion)."
+    },
+    {
+     "label": "2",
+     "text": "Under the framework for 2024-27, the facility is available to all SAARC member countries, subject to their signing bilateral swap agreements.",
+     "truth": true,
+     "why": "The facility is **open to all SAARC members, subject to signing bilateral agreements** with the RBI."
+    },
+    {
+     "label": "3",
+     "text": "It is meant to fund long-term infrastructure projects in member countries.",
+     "truth": false,
+     "why": "It is a **backstop for short-term foreign exchange liquidity needs or balance of payments crises**, until longer-term arrangements are made."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Under the Framework for 2024-27, a separate INR Swap Window has been introduced, with a total corpus of ₹250 billion; swaps in US$ and Euro continue under a separate window with an overall corpus of US$ 2 billion; the facility will be available to all SAARC member countries, subject to their signing the bilateral swap agreements.",
+    "basis": "RBI Press Release 2024-2025/573, \"RBI announces the SAARC Currency Swap Framework for the period 2024 to 2027\", 27 June 2024: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=58170"
+   },
+   {
+    "claim": "The SAARC Currency Swap Facility came into operation on November 15, 2012 to provide a backstop line of funding for short term foreign exchange liquidity requirements or balance of payment crises till longer term arrangements are made.",
+    "basis": "RBI Press Release 2024-2025/573, \"RBI announces the SAARC Currency Swap Framework for the period 2024 to 2027\", 27 June 2024: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=58170"
+   },
+   {
+    "claim": "The SAARC framework is a bilateral swap mechanism with a common framework, and the swap commitment is entirely borne by India; India is the only providing party. Bhutan, Sri Lanka and Maldives availed the facility multiple times.",
+    "basis": "RBI Bulletin, \"Currency Swaps of the Reserve Bank of India: Role in the GFSN and Fostering International Financial Cooperation\", 21 May 2024: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22589"
+   },
+   {
+    "claim": "The RBI entered into a Currency Swap Agreement with the Maldives Monetary Authority under the SAARC Currency Swap Framework 2024-27 on 7 October 2024.",
+    "basis": "RBI Press Release, \"RBI enters into Currency Swap Agreement with Maldives Monetary Authority\", 7 October 2024: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=58839"
+   }
+  ]
+ },
+ {
+  "id": "n32-15",
+  "point": "32.11",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Arrangement | Feature |\n| --- | --- | --- |\n| 1. | Bilateral Swap Arrangement between India and Japan | Each side can swap its own currency for US dollars |\n| 2. | BRICS Contingent Reserve Arrangement | India can be a providing as well as a requesting party |\n| 3. | SAARC Currency Swap Framework | Swap commitment shared by all SAARC members |\n| 4. | Standing US dollar swap lines of the US Federal Reserve | Include the Reserve Bank of India |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Central bank swap lines give a **backstop of foreign currency** in times of stress. They differ in who provides the money.\n\n- **Pair 1: correct.** It is a **two-way** arrangement of up to US$ 75 billion; it was renewed from 28 February 2026 with its size unchanged.\n- **Pair 2: correct.** It is a **multilateral** swap mechanism with commitments of US$ 100 billion; **India can both provide and request** support.\n- **Pair 3: not correct.** It is bilateral under a common framework, and the **swap commitment is borne entirely by India**.\n- **Pair 4: not correct.** The standing lines link the **Fed with the Bank of Canada, Bank of England, Bank of Japan, ECB and Swiss National Bank**; the RBI is not one of them.\n\n**What changed after the book:** the India-Japan arrangement was renewed in 2026.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Bilateral Swap Arrangement between India and Japan – Each side can swap its own currency for US dollars",
+     "truth": true,
+     "why": "It is a **two-way** arrangement of up to US$ 75 billion; it was renewed from 28 February 2026 with its size unchanged."
+    },
+    {
+     "label": "2",
+     "text": "BRICS Contingent Reserve Arrangement – India can be a providing as well as a requesting party",
+     "truth": true,
+     "why": "It is a **multilateral** swap mechanism with commitments of US$ 100 billion; **India can both provide and request** support."
+    },
+    {
+     "label": "3",
+     "text": "SAARC Currency Swap Framework – Swap commitment shared by all SAARC members",
+     "truth": false,
+     "why": "It is bilateral under a common framework, and the **swap commitment is borne entirely by India**."
+    },
+    {
+     "label": "4",
+     "text": "Standing US dollar swap lines of the US Federal Reserve – Include the Reserve Bank of India",
+     "truth": false,
+     "why": "The standing lines link the **Fed with the Bank of Canada, Bank of England, Bank of Japan, ECB and Swiss National Bank**; the RBI is not one of them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Arrangement",
+    "Feature"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Central bank swap lines help to address foreign currency funding issues, particularly during liquidity stress and BoP crisis.",
+    "basis": "RBI Bulletin, \"Currency Swaps of the Reserve Bank of India: Role in the GFSN and Fostering International Financial Cooperation\", 21 May 2024: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22589"
+   },
+   {
+    "claim": "Japan and India renewed the BSA effective from February 28, 2026; it is a two-way arrangement where both authorities can swap their local currencies in exchange for the US Dollar; the size remains unchanged, up to 75 billion US Dollars.",
+    "basis": "RBI Press Release 2025-2026/2195, \"Renewal of the Bilateral Swap Arrangement between Japan and India\", 2 March 2026: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62311"
+   },
+   {
+    "claim": "The BRICS CRA is a multilateral currency swap mechanism in which swap commitment is shared by all BRICS countries; India could be both the providing party and the requesting party; total resources committed US$ 100 billion.",
+    "basis": "RBI Bulletin, \"Currency Swaps of the Reserve Bank of India: Role in the GFSN and Fostering International Financial Cooperation\", 21 May 2024: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22589"
+   },
+   {
+    "claim": "The SAARC Swap Framework is a bilateral swap mechanism with a common framework, and swap commitment is entirely borne by India.",
+    "basis": "RBI Bulletin, \"Currency Swaps of the Reserve Bank of India: Role in the GFSN and Fostering International Financial Cooperation\", 21 May 2024: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22589"
+   },
+   {
+    "claim": "The Bank of Canada, the Bank of England, the Bank of Japan, the European Central Bank, the Federal Reserve, and the Swiss National Bank maintain standing U.S. dollar liquidity swap line arrangements, as a liquidity backstop to ease strains in global funding markets.",
+    "basis": "Board of Governors of the Federal Reserve System, \"Central Bank Liquidity Swaps\" (last update 19 March 2023): https://www.federalreserve.gov/monetarypolicy/central-bank-liquidity-swaps.htm"
+   }
+  ]
+ },
+ {
+  "id": "n32-16",
+  "point": "32.12",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about Special Rupee Vostro Accounts (SRVAs), used to settle India's trade in rupees:\n\n1. A bank in India can open an SRVA for an overseas correspondent bank without referring to the RBI for approval.\n\n2. The surplus rupee balance in an SRVA may be invested in Central Government securities, including Treasury Bills.\n\n3. Permissible capital account transactions, and not just trade payments, may be settled through an SRVA.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An SRVA is a **rupee account that a bank in India opens for a bank abroad** (a vostro account). Allowed since **July 2022**, it is an additional route to invoice, pay and settle exports and imports in rupees.\n\n- **Statement 1: correct.** Since **5 August 2025**, banks may open SRVAs of overseas correspondent banks **without referring to the RBI for approval**.\n- **Statement 2: correct.** The July 2022 framework already listed **Treasury Bills and government securities** among the uses of the **surplus balance**; an RBI circular of 12 August 2025 spelt it out again.\n- **Statement 3: correct.** The consolidated circular of **17 July 2026** says **all permissible current and capital account transactions** under FEMA may be settled through an SRVA.\n\n**What changed after the book:** no RBI approval is needed to open an SRVA (August 2025), surpluses may also go into corporate bonds and commercial paper (October 2025), and the rules were brought together in one circular in July 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about Special Rupee Vostro Accounts (SRVAs), used to settle India's trade in rupees:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A bank in India can open an SRVA for an overseas correspondent bank without referring to the RBI for approval.",
+     "truth": true,
+     "why": "Since **5 August 2025**, banks may open SRVAs of overseas correspondent banks **without referring to the RBI for approval**."
+    },
+    {
+     "label": "2",
+     "text": "The surplus rupee balance in an SRVA may be invested in Central Government securities, including Treasury Bills.",
+     "truth": true,
+     "why": "The July 2022 framework already listed **Treasury Bills and government securities** among the uses of the **surplus balance**; an RBI circular of 12 August 2025 spelt it out again."
+    },
+    {
+     "label": "3",
+     "text": "Permissible capital account transactions, and not just trade payments, may be settled through an SRVA.",
+     "truth": true,
+     "why": "The consolidated circular of **17 July 2026** says **all permissible current and capital account transactions** under FEMA may be settled through an SRVA."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "AD banks in India may open SRVAs of their branch outside India or a bank resident outside India; settlement through SRVA is an additional arrangement for invoicing, payment and settlement of exports and imports in INR; additionally, all permissible capital and current account transactions under FEMA may be settled through the SRVA.",
+    "basis": "RBI, A.P. (DIR Series) Circular No. 19, \"Special Rupee Vostro Accounts (SRVAs)\", RBI/2026-27/203, 17 July 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13581"
+   },
+   {
+    "claim": "The Rupee surplus balance held may be used for permissible capital and current account transactions; the balance can be used for, among others, investment in Government Treasury Bills, Government securities, etc. in terms of extant guidelines and prescribed limits (para 8).",
+    "basis": "RBI, A.P. (DIR Series) Circular No. 10, International Trade Settlement in Indian Rupees (INR), 11 July 2022: https://rbi.org.in/scripts/NotificationUser.aspx?Id=12358&Mode=0"
+   },
+   {
+    "claim": "It has been decided to allow AD banks to open Special Rupee Vostro Accounts of overseas correspondent banks without referring to the Reserve Bank for approval.",
+    "basis": "RBI, A.P. (DIR Series) Circular No. 08, RBI/2025-2026/71, 5 August 2025: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12887&Mode=0"
+   },
+   {
+    "claim": "Persons resident outside India that maintain an SRVA may invest their rupee surplus balance in Central Government Securities (including Treasury Bills).",
+    "basis": "RBI, \"Investment in Government Securities by Persons Resident Outside India through Special Rupee Vostro account\", RBI/2025-26/72, 12 August 2025: https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=12890"
+   },
+   {
+    "claim": "RBI had permitted SRVAs in July 2022; it was decided to permit SRVA balances to be invested in corporate bonds and commercial papers.",
+    "basis": "RBI Press Release 2025-2026/1218, Statement on Developmental and Regulatory Policies, 1 October 2025, item 21: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=61334"
+   },
+   {
+    "claim": "The July 2026 circular subsumes Circular No. 14 of 3 October 2025 on investment of surplus in NCDs, bonds and CPs.",
+    "basis": "RBI, A.P. (DIR Series) Circular No. 19, \"Special Rupee Vostro Accounts (SRVAs)\", RBI/2026-27/203, 17 July 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13581"
+   }
+  ]
+ },
+ {
+  "id": "n32-17",
+  "point": "32.13",
+  "stem": "A country officially gives up its own currency and adopts the US dollar as legal tender. Which one of the following is a cost of this step for the country?",
+  "options": {
+   "a": "It removes the risk of a sudden, sharp devaluation of its currency",
+   "b": "It may lower the interest it pays on borrowing from abroad",
+   "c": "It loses the seigniorage from issuing its own money",
+   "d": "It may raise the confidence of foreign investors"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Under **full dollarisation**, the government loses **seigniorage**, the revenue from issuing its own currency. It also gives up an independent monetary and exchange-rate policy, including central bank liquidity support to banks in an emergency (the **lender of last resort** role).\n\nThe other three are **attractions** listed in an IMF paper on dollarisation: no risk of a sudden, sharp devaluation, so a lower risk premium and interest-rate spreads on foreign borrowing, and more confidence among foreign investors.\n\nEcuador adopted the US dollar as legal tender in January 2000. **Unofficial dollarisation** is different: residents simply hold foreign currency and foreign currency deposits alongside the local currency.",
+  "facts": [
+   {
+    "claim": "Full dollarization: a country officially abandons its own currency and adopts a more stable currency of another country, most commonly the U.S. dollar, as its legal tender. The main attraction is the elimination of the risk of a sudden, sharp devaluation; this may reduce the risk premium, giving lower interest rate spreads, a higher level of confidence among international investors, and more investment.",
+    "basis": "IMF, Economic Issues No. 24, \"Full Dollarization: The Pros and Cons\" (Andrew Berg and Eduardo Borensztein), December 2000: https://www.imf.org/external/pubs/ft/issues/issues24/index.htm"
+   },
+   {
+    "claim": "Seigniorage is the government's profit from issuing currency; it would be lost to dollarizing countries. A dollarizing country would relinquish an autonomous monetary and exchange rate policy, including the use of central bank credit to provide liquidity support to its banking system in emergencies; a reduced national role in providing lender of last resort facilities.",
+    "basis": "IMF, Economic Issues No. 24, \"Full Dollarization: The Pros and Cons\" (Andrew Berg and Eduardo Borensztein), December 2000: https://www.imf.org/external/pubs/ft/issues/issues24/index.htm"
+   },
+   {
+    "claim": "In January 2000, Ecuador, in the context of a deep economic and political crisis, adopted the U.S. dollar as its legal tender. Most developing countries already have a limited, unofficial form of dollarization: residents hold foreign currency and foreign currency-denominated deposits.",
+    "basis": "IMF, Economic Issues No. 24, \"Full Dollarization: The Pros and Cons\" (Andrew Berg and Eduardo Borensztein), December 2000: https://www.imf.org/external/pubs/ft/issues/issues24/index.htm"
+   }
+  ]
+ },
+ {
+  "id": "n32-18",
+  "point": "32.14",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn 2025, the US dollar's share of global foreign exchange reserves was far larger than the euro's.\n\n**Statement II:**  \nThe stablecoin market, which grew in 2025, is overwhelmingly pegged to the US dollar.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both statements are correct, but the second is **not the reason** for the first.\n\n- **Statement I: correct.** The ECB reports that in 2025 the dollar's share **stayed at about 57 per cent**, while the euro, the second most important currency, **hovered around 20 per cent**.\n- **Statement II: correct.** The ECB notes that the stablecoin market kept expanding in 2025 and **remained overwhelmingly dollar-pegged**.\n\nForeign exchange reserves are held by central banks, whose reserve managers change their currency mix only rarely; stablecoins are crypto-assets used mainly to trade other crypto-assets.\n\nOn **de-dollarisation**, BRICS leaders, in their New Delhi Declaration of September 2026, noted talks on settling trade and investment in local currencies, while saying there is \"no one-size-fits-all approach\".",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In 2025, the US dollar's share of global foreign exchange reserves was far larger than the euro's.",
+     "truth": true,
+     "why": "The ECB reports that in 2025 the dollar's share **stayed at about 57 per cent**, while the euro, the second most important currency, **hovered around 20 per cent**."
+    },
+    {
+     "label": "2",
+     "text": "The stablecoin market, which grew in 2025, is overwhelmingly pegged to the US dollar.",
+     "truth": true,
+     "why": "The ECB notes that the stablecoin market kept expanding in 2025 and **remained overwhelmingly dollar-pegged**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In 2025 the share of the euro in global official foreign exchange reserves hovered around 20%; the US dollar's share remained stable at about 57%; the euro remains the second most important currency.",
+    "basis": "European Central Bank, \"The international role of the euro\", June 2026: https://www.ecb.europa.eu/press/other-publications/ire/html/ecb.ire202606.en.html"
+   },
+   {
+    "claim": "The stablecoin market continued to expand in 2025, remaining overwhelmingly dollar-pegged; stablecoins are to date mainly used to facilitate trading in more volatile crypto-assets.",
+    "basis": "European Central Bank, \"The international role of the euro\", June 2026: https://www.ecb.europa.eu/press/other-publications/ire/html/ecb.ire202606.en.html"
+   },
+   {
+    "claim": "Official reserve managers tend to adjust their strategic asset allocation benchmarks infrequently.",
+    "basis": "European Central Bank, \"The international role of the euro\", June 2026: https://www.ecb.europa.eu/press/other-publications/ire/html/ecb.ire202606.en.html"
+   },
+   {
+    "claim": "BRICS leaders acknowledged discussions on promoting trade settlements and investments using BRICS local currencies, while respecting national priorities and acknowledging that there is no one-size-fits-all approach.",
+    "basis": "BRICS New Delhi Declaration, 12 September 2026, para 90: https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability-september-12-2026/"
+   }
+  ]
+ },
+ {
+  "id": "n32-19",
+  "point": "32.15",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen the US Federal Reserve began tapering its asset purchases in January 2014, its holdings of securities still kept rising.\n\n**Statement II:**  \nTapering reduces the pace of new asset purchases; it does not sell the securities already bought.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "**Quantitative easing (QE)** is buying securities, such as longer-term Treasury bonds, on a large scale. **Tapering** slows this buying, so the balance sheet grows more slowly but does not shrink.\n\n- **Statement I: correct.** From January 2014 the Fed still **added** US$ 35 billion of mortgage-backed securities and US$ 40 billion of longer-term Treasuries a month, instead of US$ 40 billion and US$ 45 billion.\n- **Statement II: correct.** The Fed decided to **\"modestly reduce the pace of its asset purchases\"**, and kept reinvesting principal payments from its holdings.\n\nShrinking came later, as **quantitative tightening (QT)**: first from October 2017, and again from June 2022, when the Fed reinvested principal payments only beyond monthly caps. It ended this runoff on 1 December 2025, and from December 2025 began buying shorter-term Treasury securities as needed to keep reserves ample. **What changed after the book:** QT ended in December 2025.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When the US Federal Reserve began tapering its asset purchases in January 2014, its holdings of securities still kept rising.",
+     "truth": true,
+     "why": "From January 2014 the Fed still **added** US$ 35 billion of mortgage-backed securities and US$ 40 billion of longer-term Treasuries a month, instead of US$ 40 billion and US$ 45 billion."
+    },
+    {
+     "label": "2",
+     "text": "Tapering reduces the pace of new asset purchases; it does not sell the securities already bought.",
+     "truth": true,
+     "why": "The Fed decided to **\"modestly reduce the pace of its asset purchases\"**, and kept reinvesting principal payments from its holdings."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Committee decided to modestly reduce the pace of its asset purchases. Beginning in January, it will add to its holdings of agency MBS at $35 billion per month rather than $40 billion, and of longer-term Treasury securities at $40 billion per month rather than $45 billion; it is maintaining its policy of reinvesting principal payments.",
+    "basis": "Federal Reserve, FOMC statement, 18 December 2013: https://www.federalreserve.gov/newsevents/pressreleases/monetary20131218a.htm"
+   },
+   {
+    "claim": "At its September 2017 meeting, the FOMC agreed to start the program for gradually reducing the Federal Reserve's securities holdings in October 2017.",
+    "basis": "Board of Governors of the Federal Reserve System, Policy Normalization: History of the FOMC's policy normalization discussions and communications: https://www.federalreserve.gov/monetarypolicy/policy-normalization-discussions-communications-history.htm"
+   },
+   {
+    "claim": "Beginning on June 1 (2022), principal payments from securities held in the SOMA will be reinvested to the extent that they exceed monthly caps; on October 29, 2025, the FOMC announced it would cease the runoff of its securities holdings starting on December 1, 2025.",
+    "basis": "Board of Governors of the Federal Reserve System, \"Policy Normalization\" (last update 26 November 2025): https://www.federalreserve.gov/monetarypolicy/policy-normalization.htm"
+   },
+   {
+    "claim": "The Committee judges that reserve balances have declined to ample levels and will initiate purchases of shorter-term Treasury securities as needed to maintain an ample supply of reserves.",
+    "basis": "Federal Reserve, FOMC statement, 10 December 2025: https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm"
+   }
+  ]
+ },
+ {
+  "id": "n32-20",
+  "point": "32.16",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about non-deliverable forward (NDF) contracts in the Indian rupee:\n\n1. They are traded mainly at offshore centres such as Singapore, Hong Kong and London.\n\n2. At maturity, the full amounts of both currencies are exchanged, as in an ordinary forward contract.\n\n3. NDF markets arise mainly for currencies that have partial or no capital account convertibility.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An NDF lets a non-resident **hedge or bet on the rupee** without dealing in rupees, outside the influence of the domestic authorities.\n\n- **Statement 1: correct.** Rupee NDFs are traded over the counter at **offshore financial centres** such as Singapore, Hong Kong, London, Dubai and New York.\n- **Statement 2: not correct.** No rupees change hands: only the **difference between the agreed forward rate and the spot rate at maturity** is paid, usually in US dollars.\n- **Statement 3: correct.** NDFs trade in currencies not readily available outside their home country, mainly of countries with **partial or no capital account convertibility**.\n\nThe RBI's Task Force on Offshore Rupee Markets (2019) noted that offshore volumes had grown large, raising concerns about what determines the rupee's value and about the authorities' ability to keep it stable.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about non-deliverable forward (NDF) contracts in the Indian rupee:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "They are traded mainly at offshore centres such as Singapore, Hong Kong and London.",
+     "truth": true,
+     "why": "Rupee NDFs are traded over the counter at **offshore financial centres** such as Singapore, Hong Kong, London, Dubai and New York."
+    },
+    {
+     "label": "2",
+     "text": "At maturity, the full amounts of both currencies are exchanged, as in an ordinary forward contract.",
+     "truth": false,
+     "why": "No rupees change hands: only the **difference between the agreed forward rate and the spot rate at maturity** is paid, usually in US dollars."
+    },
+    {
+     "label": "3",
+     "text": "NDF markets arise mainly for currencies that have partial or no capital account convertibility.",
+     "truth": true,
+     "why": "NDFs trade in currencies not readily available outside their home country, mainly of countries with **partial or no capital account convertibility**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Offshore markets in a non-convertible currency, usually referred to as NDF markets, enable trading of the non-convertible currency outside the influence of the domestic authorities; contracts are settled in a convertible currency, usually US Dollars.",
+    "basis": "RBI, Report of the Task Force on Offshore Rupee Markets, 8 August 2019: https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=937"
+   },
+   {
+    "claim": "NDF contracts are traded in the OTC market at offshore locations, generally IFCs like Singapore, Hong Kong, London, Dubai and New York; they do not involve a physical exchange of Rupees; they are mainly currencies from countries with partial or no capital account convertibility.",
+    "basis": "RBI, Report of the Task Force on Offshore Rupee Markets, 8 August 2019: https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=937"
+   },
+   {
+    "claim": "Unlike the standard forward contract, the NDF is settled by a net payment in a convertible currency equal to the difference between the agreed forward rate and the subsequent spot rate; used for hedging and speculation.",
+    "basis": "RBI, Report of the Task Force on Offshore Rupee Markets, 8 August 2019: https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=937"
+   },
+   {
+    "claim": "The growth in offshore Rupee NDF volumes raised concerns around the forces determining the value of the rupee and the ability of authorities to ensure currency stability.",
+    "basis": "RBI, Report of the Task Force on Offshore Rupee Markets, 8 August 2019: https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=937"
+   }
+  ]
+ }
+]

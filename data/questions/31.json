@@ -1,0 +1,283 @@
+[
+ {
+  "id": "n31-1",
+  "point": "31.1",
+  "stem": "In a year, a country runs a current account deficit of $30 billion and has a net inflow of $45 billion on its capital account. Errors and omissions are nil. Leaving out changes in valuation, its foreign exchange reserves in that year would",
+  "options": {
+   "a": "rise by $15 billion",
+   "b": "fall by $15 billion",
+   "c": "rise by $75 billion",
+   "d": "stay the same, because the balance of payments always balances"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The capital inflow more than pays for the current account deficit. The overall balance is a surplus of $45 billion minus $30 billion, that is $15 billion, and an overall surplus appears as an equal increase in the official reserves.\n\nOption (b) gets the sign wrong, and (c) adds the deficit to the inflow instead of setting one against the other. The balance of payments does balance (d), but only once the change in reserves is counted: official reserve transactions are the item that bridges the gap.",
+  "facts": [
+   {
+    "claim": "A current account deficit is financed by a capital account surplus or by reserves; the decrease (increase) in official reserves is called the overall balance of payments deficit (surplus); official reserve transactions are made to bridge the gap in the BoP (accommodating items).",
+    "basis": "NCERT Class 12, Introductory Macroeconomics, chapter 6, Open Economy Macroeconomics (Reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec106.pdf"
+   },
+   {
+    "claim": "Change in reserves = current account balance + capital account (including errors and omissions) + valuation change; reserves on a balance of payments basis exclude valuation effects (Table 2).",
+    "basis": "RBI, Half Yearly Report on Management of Foreign Exchange Reserves: April - September 2026, 25 November 2026: https://www.rbi.org.in/Scripts/PublicationsView.aspx?Id=24125"
+   }
+  ]
+ },
+ {
+  "id": "n31-2",
+  "point": "31.2",
+  "stem": "With reference to India's balance of payments crisis of 1991, consider the following statements:\n\n1. India's foreign currency assets fell below US$ 1 billion in July 1991.\n\n2. India sought a rescheduling of its external debt from its creditors.\n\n3. Funds were raised from non-resident Indians through India Development Bonds.\n\n4. A part of India's gold reserves was sent abroad to raise money quickly.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Gulf crisis raised oil prices and stopped remittances from the Gulf, while access to commercial bank and short-term credit dried up. With reserves nearly gone, India chose to keep paying its debts and took emergency steps.\n\n- **Statement 1: correct.** They fell from US$ 3.1 billion in August 1990 to US$ 975 million on 12 July 1991.\n- **Statement 2: not correct.** A conscious decision was taken to honour all debt without seeking rescheduling.\n- **Statement 3: correct.** India Development Bonds, floated in October 1991, raised US$ 1.6 billion of medium-term funds.\n- **Statement 4: correct.** Part of the gold reserves was sent abroad to get some immediate liquidity.\n\nThe rupee was also adjusted downward by 18 to 19 per cent, in two steps on 1 and 3 July 1991.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to India's balance of payments crisis of 1991, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "India's foreign currency assets fell below US$ 1 billion in July 1991.",
+     "truth": true,
+     "why": "They fell from US$ 3.1 billion in August 1990 to US$ 975 million on 12 July 1991."
+    },
+    {
+     "label": "2",
+     "text": "India sought a rescheduling of its external debt from its creditors.",
+     "truth": false,
+     "why": "A conscious decision was taken to honour all debt without seeking rescheduling."
+    },
+    {
+     "label": "3",
+     "text": "Funds were raised from non-resident Indians through India Development Bonds.",
+     "truth": true,
+     "why": "India Development Bonds, floated in October 1991, raised US$ 1.6 billion of medium-term funds."
+    },
+    {
+     "label": "4",
+     "text": "A part of India's gold reserves was sent abroad to raise money quickly.",
+     "truth": true,
+     "why": "Part of the gold reserves was sent abroad to get some immediate liquidity."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Rise in oil prices and suspension of remittances from the Gulf region led to severe BoP problems; access to commercial banks and short-term credit dried up; foreign currency assets fell from US $ 3.1 billion in August 1990 to US $ 975 million on July 12, 1991; a conscious decision was taken to honour all debt without seeking rescheduling; a part of gold reserves was sent abroad to get some immediate liquidity; India Development Bonds were floated in October 1991 to mobilise medium-term funds from non-resident Indians, yielding US $ 1.6 billion; a two-step downward adjustment of 18-19 per cent was made on July 1 and 3, 1991 (paras 7.72 and 7.73).",
+    "basis": "RBI report, VII Foreign Exchange Reserves (Part 2 of 2), 28 January 2004: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=363"
+   }
+  ]
+ },
+ {
+  "id": "n31-3",
+  "point": "31.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to India's foreign exchange reserves, consider the following statements:\n\n1. They can fall in value even when the RBI sells no foreign currency, for example when the price of gold falls.\n\n2. Most of the gold held by the RBI is kept outside India.\n\n3. Their foreign currency assets are held in several currencies, though the reserves are expressed in US dollars.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "3 only",
+   "c": "1 and 2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The reserves consist of foreign currency assets, gold, special drawing rights (SDRs) and the reserve tranche position in the IMF, and they are reported in US dollars. So their dollar value moves with prices and exchange rates, not only with the RBI's buying and selling.\n\n- **Statement 1: correct.** Changes in gold prices, bond yields and exchange rates against the US dollar revalue the reserves. In April-June 2026, valuation losses of US$ 14.4 billion made up most of the fall of US$ 22.5 billion.\n- **Statement 2: not correct.** At end-September 2026, 740.13 of the RBI's 880.52 tonnes of gold were held in India; the rest was in safe custody with the Bank of England and the Bank for International Settlements.\n- **Statement 3: correct.** The foreign currency assets are a multi-currency portfolio, with the US dollar, euro, pound sterling, yen and others, valued in US dollars.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to India's foreign exchange reserves, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "They can fall in value even when the RBI sells no foreign currency, for example when the price of gold falls.",
+     "truth": true,
+     "why": "Changes in gold prices, bond yields and exchange rates against the US dollar revalue the reserves. In April-June 2026, valuation losses of US$ 14.4 billion made up most of the fall of US$ 22.5 billion."
+    },
+    {
+     "label": "2",
+     "text": "Most of the gold held by the RBI is kept outside India.",
+     "truth": false,
+     "why": "At end-September 2026, 740.13 of the RBI's 880.52 tonnes of gold were held in India; the rest was in safe custody with the Bank of England and the Bank for International Settlements."
+    },
+    {
+     "label": "3",
+     "text": "Their foreign currency assets are held in several currencies, though the reserves are expressed in US dollars.",
+     "truth": true,
+     "why": "The foreign currency assets are a multi-currency portfolio, with the US dollar, euro, pound sterling, yen and others, valued in US dollars."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Reserves comprise Foreign Currency Assets, Gold, SDR and the Reserve Tranche Position in the IMF; FCA are maintained as a multi-currency portfolio of US dollar, euro, pound sterling, Japanese yen etc. and are valued in US dollars; reserves are denominated and expressed in US dollar terms; revaluation can be due to changes in bond yields, exchange rates vis-a-vis the US dollar and prices of gold (Table 1 and para 7).",
+    "basis": "RBI, Half Yearly Report on Management of Foreign Exchange Reserves: April - September 2026, 25 November 2026: https://www.rbi.org.in/Scripts/PublicationsView.aspx?Id=24125"
+   },
+   {
+    "claim": "On a BoP basis reserves fell by US$ 8.1 billion in April-June 2026; including valuation effects they fell by US$ 22.5 billion; the valuation loss was US$ 14.4 billion (paras 8 and 9).",
+    "basis": "RBI, Half Yearly Report on Management of Foreign Exchange Reserves: April - September 2026, 25 November 2026: https://www.rbi.org.in/Scripts/PublicationsView.aspx?Id=24125"
+   },
+   {
+    "claim": "At end-September 2026 the RBI held 880.52 tonnes of gold, of which 740.13 tonnes were held domestically and 140.39 tonnes with the Bank of England and the BIS (para 14).",
+    "basis": "RBI, Half Yearly Report on Management of Foreign Exchange Reserves: April - September 2026, 25 November 2026: https://www.rbi.org.in/Scripts/PublicationsView.aspx?Id=24125"
+   }
+  ]
+ },
+ {
+  "id": "n31-4",
+  "point": "31.3",
+  "asOf": "2026-12-22",
+  "stem": "The Reserve Bank of India uses several ratios to judge whether India's foreign exchange reserves are adequate. A rise in which one of the following, taken alone, means that the reserves have become more adequate?",
+  "options": {
+   "a": "Short-term external debt by original maturity, as a share of the reserves",
+   "b": "Volatile capital flows, as a share of the reserves",
+   "c": "The number of months of imports that the reserves can pay for",
+   "d": "Short-term external debt by residual maturity, as a share of the reserves"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "In the import cover, the reserves are on top: the more months of imports they can pay for, the bigger the cushion. In the other three ratios the reserves are at the bottom, so a rise means that debt falling due soon, or flows that can reverse, has grown faster than the reserves.\n\nAt end-June 2026 the import cover was 9.8 months. Short-term debt by original maturity was 23.0 per cent of the reserves, and by residual maturity 50.5 per cent; volatile capital flows (including cumulative portfolio inflows and short-term debt) were 68.0 per cent.",
+  "facts": [
+   {
+    "claim": "At end-June 2026, reserves cover of imports stood at 9.8 months; the ratio of short-term debt (original maturity) to reserves was 23.0 per cent; the ratio of volatile capital flows (including cumulative portfolio inflows and outstanding short-term debt) to reserves was 68.0 per cent (para 13, Adequacy of Reserves).",
+    "basis": "RBI, Half Yearly Report on Management of Foreign Exchange Reserves: April - September 2026, 25 November 2026: https://www.rbi.org.in/Scripts/PublicationsView.aspx?Id=24125"
+   },
+   {
+    "claim": "Short-term debt on residual maturity basis stood at 50.5 per cent of foreign exchange reserves at end-June 2026.",
+    "basis": "RBI press release, India's External Debt as at the end of June 2026, 30 September 2026: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63700"
+   }
+  ]
+ },
+ {
+  "id": "n31-5",
+  "point": "31.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the observations of the Economic Survey 2023-24 on remittances and India's balance of payments, consider the following statements:\n\n1. It calls remittances the second largest source of external financing for India, after exports of services.\n\n2. It describes foreign direct investment (FDI), rather than remittances, as the steadier source of foreign money in a downturn.\n\n3. It finds that periods of rupee depreciation tend to go with higher remittances.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Survey treats remittances as permanent foreign currency inflows that partly offset India's merchandise trade deficit and so steady the current account.\n\n- **Statement 1: correct.** It adds that remittances help narrow the current account deficit and have always been a stable part of the balance of payments.\n- **Statement 2: not correct.** It says that FDI, which companies disinvest in uncertain times, is pro-cyclical and destabilising in a downturn, while remittances are a stable source of finance.\n- **Statement 3: correct.** A weaker rupee gives remitters more rupees for each unit of foreign currency; the Survey reports a positive correlation of 91 per cent in quarterly data.\n\nIt also found remittances rising with crude oil prices, as oil-exporting countries are India's primary source of remittances.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the observations of the Economic Survey 2023-24 on remittances and India's balance of payments, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It calls remittances the second largest source of external financing for India, after exports of services.",
+     "truth": true,
+     "why": "It adds that remittances help narrow the current account deficit and have always been a stable part of the balance of payments."
+    },
+    {
+     "label": "2",
+     "text": "It describes foreign direct investment (FDI), rather than remittances, as the steadier source of foreign money in a downturn.",
+     "truth": false,
+     "why": "It says that FDI, which companies disinvest in uncertain times, is pro-cyclical and destabilising in a downturn, while remittances are a stable source of finance."
+    },
+    {
+     "label": "3",
+     "text": "It finds that periods of rupee depreciation tend to go with higher remittances.",
+     "truth": true,
+     "why": "A weaker rupee gives remitters more rupees for each unit of foreign currency; the Survey reports a positive correlation of 91 per cent in quarterly data."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Remittances are the second largest source of external financing after service exports, contribute to narrowing the CAD and have always been a stable constituent of the BoP (para 4.55).",
+    "basis": "Economic Survey 2023-24, chapter 4, External Sector: Stability Amid Plenty: https://www.indiabudget.gov.in/budget2024-25/economicsurvey/doc/eschapter/echap04.pdf"
+   },
+   {
+    "claim": "Remittances differ from FDI, which companies disinvest during financial uncertainties; in a downturn FDI is considered pro-cyclical and destabilising; remittances are a stable source of finance; from a BoP perspective remittances are permanent foreign currency inflows that help finance merchandise trade deficits and stabilise the CAD (para 4.57).",
+    "basis": "Economic Survey 2023-24, chapter 4, External Sector: Stability Amid Plenty: https://www.indiabudget.gov.in/budget2024-25/economicsurvey/doc/eschapter/echap04.pdf"
+   },
+   {
+    "claim": "Remitters get better value in rupee terms when the rupee depreciates; quarterly data show a positive correlation of 91 per cent between remittances and the exchange rate; India's primary source of remittances is oil-exporting countries, and remittances show a positive correlation of 75.4 per cent with oil prices (Box IV.5).",
+    "basis": "Economic Survey 2023-24, chapter 4, External Sector: Stability Amid Plenty: https://www.indiabudget.gov.in/budget2024-25/economicsurvey/doc/eschapter/echap04.pdf"
+   }
+  ]
+ }
+]

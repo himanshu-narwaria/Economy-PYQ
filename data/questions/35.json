@@ -1,0 +1,531 @@
+[
+ {
+  "id": "n35-1",
+  "point": "35.2",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about the World Trade Organization (WTO):\n\n1. The WTO has no definition of \"developed\" and \"developing\" countries; members announce for themselves which group they belong to.\n\n2. The General Council also meets as the Dispute Settlement Body and as the Trade Policy Review Body.\n\n3. Decisions in the WTO are normally taken by a vote weighted by each member's share of world trade.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1 and 2 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The WTO is **member-driven**. Its top body, the Ministerial Conference, has to meet at least once every two years.\n\n- **Statement 1: correct.** Members **announce their own status**, though other members can challenge a member's use of provisions meant for developing countries.\n- **Statement 2: correct.** The General Council acts for the Ministerial Conference on all WTO affairs and **meets as the Dispute Settlement Body and the Trade Policy Review Body**.\n- **Statement 3: not correct.** Decisions are normally taken by **consensus**; where voting is allowed, it is on the basis of **\"one country, one vote\"**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about the World Trade Organization (WTO):",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The WTO has no definition of \"developed\" and \"developing\" countries; members announce for themselves which group they belong to.",
+     "truth": true,
+     "why": "Members **announce their own status**, though other members can challenge a member's use of provisions meant for developing countries."
+    },
+    {
+     "label": "2",
+     "text": "The General Council also meets as the Dispute Settlement Body and as the Trade Policy Review Body.",
+     "truth": true,
+     "why": "The General Council acts for the Ministerial Conference on all WTO affairs and **meets as the Dispute Settlement Body and the Trade Policy Review Body**."
+    },
+    {
+     "label": "3",
+     "text": "Decisions in the WTO are normally taken by a vote weighted by each member's share of world trade.",
+     "truth": false,
+     "why": "Decisions are normally taken by **consensus**; where voting is allowed, it is on the basis of **\"one country, one vote\"**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "There are no WTO definitions of \"developed\" and \"developing\" countries. Members announce for themselves whether they are \"developed\" or \"developing\" countries; other members can challenge the decision of a member to make use of provisions available to developing countries.",
+    "basis": "WTO, \"Who are the developing countries in the WTO?\": https://www.wto.org/english/tratop_e/devel_e/d1who_e.htm"
+   },
+   {
+    "claim": "The WTO is member-driven, with decisions taken by consensus; the ministerial conference has to meet at least once every two years; the General Council acts on behalf of the Ministerial Conference on all WTO affairs and meets as the Dispute Settlement Body and the Trade Policy Review Body.",
+    "basis": "WTO, Understanding the WTO, \"Whose WTO is it anyway?\": https://www.wto.org/english/thewto_e/whatis_e/tif_e/org1_e.htm"
+   },
+   {
+    "claim": "Where consensus is not possible, the WTO agreement allows for voting, a vote being won with a majority of the votes cast and on the basis of \"one country, one vote\".",
+    "basis": "WTO, Understanding the WTO, \"Whose WTO is it anyway?\": https://www.wto.org/english/thewto_e/whatis_e/tif_e/org1_e.htm"
+   }
+  ]
+ },
+ {
+  "id": "n35-2",
+  "point": "35.3",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about domestic support under the WTO Agreement on Agriculture:\n\n1. Amber box support is limited, but a \"de minimis\" level, generally 10 per cent of the value of production for most developing countries, is allowed.\n\n2. At present there is no limit on spending on blue box subsidies, which are tied to programmes that limit production.\n\n3. Green box subsidies are capped at a fixed share of the value of agricultural production.\n\n4. Input subsidies generally available to low-income or resource-poor farmers in developing countries fall in a separate \"development\" category.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The WTO sorts farm subsidies into **boxes** by how much they distort trade.\n\n- **Statement 1: correct.** Amber box support is **subject to limits**; the de minimis level is generally **5 per cent for developed and 10 per cent for most developing countries**.\n- **Statement 2: correct.** Blue box subsidies are **tied to production-limiting programmes**, and at present **no limits** apply to spending on them.\n- **Statement 3: not correct.** Green box subsidies cause **no or minimal trade distortion** and are **allowed without limits**, if they meet the criteria of Annex 2.\n- **Statement 4: correct.** **Article 6.2** gives developing countries this extra room, also for investment subsidies and support for moving away from illicit narcotic crops.\n\nThe Agreement has no red box, but amber box support above a member's reduction commitment level is prohibited.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about domestic support under the WTO Agreement on Agriculture:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Amber box support is limited, but a \"de minimis\" level, generally 10 per cent of the value of production for most developing countries, is allowed.",
+     "truth": true,
+     "why": "Amber box support is **subject to limits**; the de minimis level is generally **5 per cent for developed and 10 per cent for most developing countries**."
+    },
+    {
+     "label": "2",
+     "text": "At present there is no limit on spending on blue box subsidies, which are tied to programmes that limit production.",
+     "truth": true,
+     "why": "Blue box subsidies are **tied to production-limiting programmes**, and at present **no limits** apply to spending on them."
+    },
+    {
+     "label": "3",
+     "text": "Green box subsidies are capped at a fixed share of the value of agricultural production.",
+     "truth": false,
+     "why": "Green box subsidies cause **no or minimal trade distortion** and are **allowed without limits**, if they meet the criteria of Annex 2."
+    },
+    {
+     "label": "4",
+     "text": "Input subsidies generally available to low-income or resource-poor farmers in developing countries fall in a separate \"development\" category.",
+     "truth": true,
+     "why": "**Article 6.2** gives developing countries this extra room, also for investment subsidies and support for moving away from illicit narcotic crops."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Amber box supports are subject to limits; de minimis is generally 5% of the value of agricultural production for developed countries, 10% for most developing countries. The Agriculture Agreement has no red box, although domestic support exceeding the reduction commitment levels in the amber box is prohibited.",
+    "basis": "WTO, \"Domestic support in agriculture: The boxes\": https://www.wto.org/english/tratop_e/agric_e/agboxes_e.htm"
+   },
+   {
+    "claim": "The blue box is for subsidies tied to programmes that limit production; at present there are no limits on spending on blue box subsidies.",
+    "basis": "WTO, \"Domestic support in agriculture: The boxes\": https://www.wto.org/english/tratop_e/agric_e/agboxes_e.htm"
+   },
+   {
+    "claim": "Green box subsidies must not distort trade, or at most cause minimal distortion; they are allowed without limits, provided they comply with the criteria in Annex 2.",
+    "basis": "WTO, \"Domestic support in agriculture: The boxes\": https://www.wto.org/english/tratop_e/agric_e/agboxes_e.htm"
+   },
+   {
+    "claim": "Article 6.2 allows developing countries additional flexibilities: investment subsidies generally available to agriculture, agricultural input subsidies generally available to low-income or resource-poor producers, and support to encourage diversification from illicit narcotic crops.",
+    "basis": "WTO, \"Domestic support in agriculture: The boxes\": https://www.wto.org/english/tratop_e/agric_e/agboxes_e.htm"
+   }
+  ]
+ },
+ {
+  "id": "n35-3",
+  "point": "35.3",
+  "asOf": "2026-12-22",
+  "stem": "Which one of the following measures would be inconsistent with the WTO Agreement on Trade-Related Investment Measures (TRIMs)?",
+  "options": {
+   "a": "A cap on foreign shareholding in a domestic car company",
+   "b": "A rule that a foreign firm must transfer its technology to an Indian partner",
+   "c": "A local content rule applied equally to domestic and foreign firms",
+   "d": "A rule that a foreign-owned firm must export a fixed share of its output"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "TRIMs bars investment measures that break GATT rules on **national treatment** (Article III) or **quantitative restrictions** (Article XI), such as local content requirements. A local content rule is inconsistent **even if it applies equally** to domestic and foreign firms, because it favours domestic products over imported ones.\n\nTRIMs is **not concerned with regulating foreign investment** as such, so a cap on foreign shareholding falls outside it. It also does not cover **export performance** or **technology transfer** requirements, which were discussed in the Uruguay Round. It applies to trade in goods only.",
+  "facts": [
+   {
+    "claim": "The TRIMs disciplines focus on investment measures that infringe GATT Articles III and XI; a list of prohibited TRIMs, such as local content requirements, is part of the Agreement. A local content requirement imposed in a non-discriminatory manner on domestic and foreign enterprises is inconsistent with the TRIMs Agreement because it involves discriminatory treatment of imported products in favour of domestic products.",
+    "basis": "WTO, \"Trade and investment\" (TRIMs Agreement information): https://www.wto.org/english/tratop_e/invest_e/invest_info_e.htm"
+   },
+   {
+    "claim": "The Agreement is not concerned with the regulation of foreign investment; it does not cover many measures discussed in the Uruguay Round, such as export performance and transfer of technology requirements; it applies to investment measures related to trade in goods only.",
+    "basis": "WTO, \"Trade and investment\" (TRIMs Agreement information): https://www.wto.org/english/tratop_e/invest_e/invest_info_e.htm"
+   }
+  ]
+ },
+ {
+  "id": "n35-4",
+  "point": "35.4",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about WTO disputes involving India:\n\n1. In the sugar dispute raised by Brazil, the panel held that India's mandatory minimum prices for sugarcane are market price support, even though sugar mills pay them.\n\n2. India appealed the sugar panel report, and the appeal remains unheard because the Appellate Body has no members.\n\n3. India and the United States ended the dispute over India's export subsidy schemes, such as MEIS, through a mutually agreed solution in 2023.\n\n4. China's 2025 complaint about India's production-linked incentive schemes for batteries and vehicles ended at the consultation stage.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1, 2 and 3 only",
+   "b": "1 and 2 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "India's recent disputes show three states a case can be in today: **appealed and waiting**, **settled**, or **before a panel**.\n\n- **Statement 1: correct.** The panel found that market price support **does not require the government to buy** the product, so the **FRP and SAPs** count.\n- **Statement 2: correct.** India appealed on **24 December 2021**; the last Appellate Body member's term ended on **30 November 2020**, and it cannot review appeals.\n- **Statement 3: correct.** On **13 July 2023** they notified a **mutually agreed solution**; India withdrew its appeal and the panel report was not adopted.\n- **Statement 4: not correct.** A **panel was established on 24 February 2026**; it does not expect to issue its final report before July 2027.\n\n**What changed after the book:** China asked for consultations in October 2025, and the panel was set up in 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about WTO disputes involving India:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In the sugar dispute raised by Brazil, the panel held that India's mandatory minimum prices for sugarcane are market price support, even though sugar mills pay them.",
+     "truth": true,
+     "why": "The panel found that market price support **does not require the government to buy** the product, so the **FRP and SAPs** count."
+    },
+    {
+     "label": "2",
+     "text": "India appealed the sugar panel report, and the appeal remains unheard because the Appellate Body has no members.",
+     "truth": true,
+     "why": "India appealed on **24 December 2021**; the last Appellate Body member's term ended on **30 November 2020**, and it cannot review appeals."
+    },
+    {
+     "label": "3",
+     "text": "India and the United States ended the dispute over India's export subsidy schemes, such as MEIS, through a mutually agreed solution in 2023.",
+     "truth": true,
+     "why": "On **13 July 2023** they notified a **mutually agreed solution**; India withdrew its appeal and the panel report was not adopted."
+    },
+    {
+     "label": "4",
+     "text": "China's 2025 complaint about India's production-linked incentive schemes for batteries and vehicles ended at the consultation stage.",
+     "truth": false,
+     "why": "A **panel was established on 24 February 2026**; it does not expect to issue its final report before July 2027."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "India argued that its mandatory minimum prices (FRP and SAPs) are paid by sugar mills, not governments; the Panel found that market price support does not require governments to purchase or procure the product. On 24 December 2021, India notified its decision to appeal.",
+    "basis": "WTO, DS579: India - Measures Concerning Sugar and Sugarcane (complainant Brazil): https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds579_e.htm"
+   },
+   {
+    "claim": "The Appellate Body is unable to review appeals given its ongoing vacancies; the term of the last sitting member expired on 30 November 2020.",
+    "basis": "WTO, \"Dispute settlement - Appellate Body\": https://www.wto.org/english/tratop_e/dispu_e/appellate_body_e.htm"
+   },
+   {
+    "claim": "On 13 July 2023, India and the United States notified a mutually agreed solution; India withdrew its appeal, and the parties agreed the panel report may not be adopted. The dispute concerned export subsidies including MEIS.",
+    "basis": "WTO, DS541: India - Export Related Measures (complainant United States): https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds541_e.htm"
+   },
+   {
+    "claim": "On 15 October 2025, China requested consultations, including on Production Linked Incentive schemes in the automotive and renewable energy technology sectors; the DSB established a panel on 24 February 2026; the panel did not expect to issue its final report before July 2027.",
+    "basis": "WTO, DS642 (complainant China): https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds642_e.htm"
+   }
+  ]
+ },
+ {
+  "id": "n35-5",
+  "point": "35.5",
+  "asOf": "2026-12-22",
+  "stem": "Which one of the following was agreed at the WTO Ministerial Conference held in Nairobi in 2015?",
+  "options": {
+   "a": "The Trade Facilitation Agreement",
+   "b": "Ending export subsidies on farm goods",
+   "c": "The Agreement on Fisheries Subsidies",
+   "d": "Exempting World Food Programme food purchases from export bans"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "At **Nairobi in 2015**, members agreed to **eliminate agricultural export subsidies** and to put disciplines on other measures with comparable effects. They agreed there was no consensus on whether to reaffirm the Doha negotiating mandates.\n\nThe **Trade Facilitation Agreement** was concluded at Bali in 2013 and came into force on 22 February 2017. The **Agreement on Fisheries Subsidies** and the decision exempting **World Food Programme** purchases from export bans were adopted at MC12 in Geneva in June 2022.",
+  "facts": [
+   {
+    "claim": "At the Nairobi Ministerial Conference in 2015, WTO members agreed there was no consensus on whether to reaffirm the Doha negotiating mandates; they did agree to eliminate agricultural export subsidies and put in place disciplines on other measures considered to have comparable effects.",
+    "basis": "WTO, Post-MC14 Briefing note, \"Agriculture\": https://www.wto.org/english/thewto_e/minist_e/mc14_e/briefing_notes_e/agriculture_e.htm"
+   },
+   {
+    "claim": "WTO members concluded negotiations at the 2013 Bali Ministerial Conference on the Trade Facilitation Agreement, which entered into force on 22 February 2017.",
+    "basis": "WTO, \"Trade facilitation\": https://www.wto.org/english/tratop_e/tradfa_e/tradfa_e.htm"
+   },
+   {
+    "claim": "MC12 took place from 12 to 17 June 2022 in Geneva; outcomes included a Ministerial Decision on WFP Food Purchases Exemptions from Export Prohibitions or Restrictions and the Agreement on Fisheries Subsidies.",
+    "basis": "WTO, \"Twelfth WTO Ministerial Conference - Geneva\": https://www.wto.org/english/thewto_e/minist_e/mc12_e/mc12_e.htm"
+   }
+  ]
+ },
+ {
+  "id": "n35-6",
+  "point": "35.6",
+  "asOf": "2026-12-22",
+  "stem": "Which one of the following happened at the WTO's 14th Ministerial Conference (MC14), held at Yaoundé, Cameroon, in March 2026?",
+  "options": {
+   "a": "Members adopted a ministerial declaration on agriculture, including on public stockholding for food security",
+   "b": "The moratorium on customs duties on electronic transmissions was not renewed",
+   "c": "Members restored a working Appellate Body with newly appointed members",
+   "d": "The moratorium on TRIPS non-violation complaints was made permanent"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Ministers had extended the moratorium on customs duties on electronic transmissions regularly since 1998. At MC14 they **could not reach consensus**, so the moratorium and the Work Programme on Electronic Commerce **lapsed on 30 March 2026**.\n\nThe moratorium on TRIPS non-violation and situation complaints was not extended either. There was no consensus on the draft declaration on agriculture, and the Appellate Body still has no members. From 8 May 2026, a group of members committed not to impose such duties among themselves.\n\n**What changed after the book:** all of this happened in 2026.",
+  "facts": [
+   {
+    "claim": "Since 1998, ministers have regularly extended the Work Programme on Electronic Commerce and the moratorium; as members were unable to reach consensus at MC14, the Work Programme and the moratorium lapsed on 30 March 2026.",
+    "basis": "WTO, \"Work Programme on E-Commerce, Moratorium\": https://www.wto.org/english/tratop_e/ecom_e/ecom_work_programme_e.htm"
+   },
+   {
+    "claim": "Beginning on 8 May 2026, a group of WTO members committed in a communication to not impose customs duties on electronic transmissions among themselves.",
+    "basis": "WTO, \"Electronic commerce\": https://www.wto.org/english/tratop_e/ecom_e/ecom_e.htm"
+   },
+   {
+    "claim": "At MC14, held in Yaoundé, Cameroon, in March 2026, no agreement on a further extension of the moratorium on TRIPS non-violation and situation complaints was reached.",
+    "basis": "WTO, Post-MC14 Briefing note, \"Intellectual Property\": https://www.wto.org/english/thewto_e/minist_e/mc14_e/briefing_notes_e/intellectualproperty_e.htm"
+   },
+   {
+    "claim": "WTO members were unable to reach consensus on the draft Ministerial Declaration on Agriculture, Trade and Global Food Security.",
+    "basis": "WTO, Post-MC14 Briefing note, \"Agriculture\": https://www.wto.org/english/thewto_e/minist_e/mc14_e/briefing_notes_e/agriculture_e.htm"
+   },
+   {
+    "claim": "There are currently no Members on the Appellate Body; the term of the last sitting member expired on 30 November 2020.",
+    "basis": "WTO, \"Dispute settlement - Appellate Body\": https://www.wto.org/english/tratop_e/dispu_e/appellate_body_e.htm"
+   }
+  ]
+ },
+ {
+  "id": "n35-7",
+  "point": "35.7",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about the WTO Agreement on Fisheries Subsidies:\n\n1. It entered into force in September 2025, after two-thirds of WTO members had accepted it.\n\n2. Its rules cover subsidies to aquaculture and inland fisheries, besides marine wild capture fishing.\n\n3. India has deposited its instrument of acceptance of the Agreement.\n\n4. Its rules on subsidies that contribute to overcapacity and overfishing were completed at the 14th Ministerial Conference in 2026.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 4 only",
+   "c": "3 and 4 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Adopted at **MC12 in June 2022**, the Agreement **prohibits subsidies** for illegal, unreported and unregulated (IUU) fishing, for fishing overfished stocks and for fishing on the unregulated high seas.\n\n- **Statement 1: correct.** It entered into force on **15 September 2025**, once acceptances crossed **two-thirds of the membership**.\n- **Statement 2: not correct.** It covers **marine wild capture fishing** and related activities at sea; **aquaculture and inland fisheries are outside its scope**.\n- **Statement 3: correct.** India deposited it on **20 July 2026**, the 123rd member to do so.\n- **Statement 4: not correct.** At MC14 ministers agreed to **keep negotiating**, aiming at recommendations to the **15th Ministerial Conference** on the comprehensive disciplines of Article 12.\n\nIf comprehensive disciplines are not adopted within four years of entry into force, the Agreement stands terminated, unless the General Council decides otherwise. **What changed after the book:** it came into force in 2025 and India accepted it in 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about the WTO Agreement on Fisheries Subsidies:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It entered into force in September 2025, after two-thirds of WTO members had accepted it.",
+     "truth": true,
+     "why": "It entered into force on **15 September 2025**, once acceptances crossed **two-thirds of the membership**."
+    },
+    {
+     "label": "2",
+     "text": "Its rules cover subsidies to aquaculture and inland fisheries, besides marine wild capture fishing.",
+     "truth": false,
+     "why": "It covers **marine wild capture fishing** and related activities at sea; **aquaculture and inland fisheries are outside its scope**."
+    },
+    {
+     "label": "3",
+     "text": "India has deposited its instrument of acceptance of the Agreement.",
+     "truth": true,
+     "why": "India deposited it on **20 July 2026**, the 123rd member to do so."
+    },
+    {
+     "label": "4",
+     "text": "Its rules on subsidies that contribute to overcapacity and overfishing were completed at the 14th Ministerial Conference in 2026.",
+     "truth": false,
+     "why": "At MC14 ministers agreed to **keep negotiating**, aiming at recommendations to the **15th Ministerial Conference** on the comprehensive disciplines of Article 12."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Adopted by consensus at MC12 in June 2022, the Agreement's disciplines prohibit subsidies for IUU fishing, for fishing overfished stocks, and for fishing on the unregulated high seas; acceptances crossed the two-thirds threshold needed for entry into force.",
+    "basis": "WTO news, \"WTO Agreement on Fisheries Subsidies enters into force\", 15 September 2025: https://www.wto.org/english/news_e/news25_e/fish_15sep25_e.htm"
+   },
+   {
+    "claim": "India deposited its Instrument of Acceptance on 20 July 2026, the 123rd Member to do so; the Agreement entered into force on 15 September 2025 after acceptance by two-thirds of WTO Members; it focuses on marine wild capture fishing and fishing-related activities at sea; aquaculture and inland fisheries remain outside its scope.",
+    "basis": "PIB, Ministry of Commerce and Industry, \"India Becomes a Party to the WTO Agreement on Fisheries Subsidies by Depositing its Instrument of Acceptance\", 20 July 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2286763"
+   },
+   {
+    "claim": "At MC14, ministers agreed to continue to engage in negotiations on fisheries subsidies, with the aim of making recommendations to the 15th Ministerial Conference to achieve the comprehensive disciplines referred to in Article 12.",
+    "basis": "WTO, Post-MC14 Briefing note, \"Fisheries Subsidies\": https://www.wto.org/english/thewto_e/minist_e/mc14_e/briefing_notes_e/fisheriessubsidies_e.htm"
+   },
+   {
+    "claim": "The second wave of negotiations covers subsidies that contribute to overcapacity and overfishing. Article 12: if comprehensive disciplines are not adopted within four years of entry into force, and unless otherwise decided by the General Council, the Agreement shall stand immediately terminated.",
+    "basis": "WTO, \"The WTO Agreement on Fisheries Subsidies\", information session, 22 May 2025: https://www.wto.org/english/tratop_e/rulesneg_e/fish_e/agreement_on_fisheries_subsidies_information_session_22_may_2025_final.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n35-8",
+  "point": "35.8",
+  "asOf": "2026-12-22",
+  "stem": "The WTO's 13th Ministerial Conference (MC13) was held in Abu Dhabi in 2024. Consider the following:\n\n1. Approval of the membership terms of Comoros and Timor-Leste\n\n2. Extension of the moratorium on customs duties on electronic transmissions until MC14 or 31 March 2026, whichever came earlier\n\n3. Incorporation of the Investment Facilitation for Development Agreement into the WTO rulebook\n\n4. A permanent solution on public stockholding for food security purposes\n\nHow many of the above were outcomes of MC13?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "MC13 (26 February to 2 March 2024) ended with decisions on dispute settlement reform and on development, but **no agreement on agriculture**.\n\n- **Item 1: an outcome.** Ministers **approved the membership terms of Comoros and Timor-Leste**, the first new members in almost eight years.\n- **Item 2: an outcome.** Members agreed to keep **not imposing customs duties on electronic transmissions** until then.\n- **Item 3: not an outcome.** Ministers of 123 members marked the **finalisation** of the Agreement, but it was **not added** to the rulebook; there was still no consensus at MC14.\n- **Item 4: not an outcome.** Members **found no convergence** on agriculture; differences remained on public stockholding.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The WTO's 13th Ministerial Conference (MC13) was held in Abu Dhabi in 2024. Consider the following:",
+   "ask": "How many of the above were outcomes of MC13?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Approval of the membership terms of Comoros and Timor-Leste",
+     "truth": true,
+     "why": "Ministers **approved the membership terms of Comoros and Timor-Leste**, the first new members in almost eight years."
+    },
+    {
+     "label": "2",
+     "text": "Extension of the moratorium on customs duties on electronic transmissions until MC14 or 31 March 2026, whichever came earlier",
+     "truth": true,
+     "why": "Members agreed to keep **not imposing customs duties on electronic transmissions** until then."
+    },
+    {
+     "label": "3",
+     "text": "Incorporation of the Investment Facilitation for Development Agreement into the WTO rulebook",
+     "truth": false,
+     "why": "Ministers of 123 members marked the **finalisation** of the Agreement, but it was **not added** to the rulebook; there was still no consensus at MC14."
+    },
+    {
+     "label": "4",
+     "text": "A permanent solution on public stockholding for food security purposes",
+     "truth": false,
+     "why": "Members **found no convergence** on agriculture; differences remained on public stockholding."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "MC13 took place from 26 February to 2 March 2024 in Abu Dhabi, United Arab Emirates.",
+    "basis": "WTO, \"Thirteenth WTO Ministerial Conference\": https://www.wto.org/english/thewto_e/minist_e/mc13_e/mc13_e.htm"
+   },
+   {
+    "claim": "Ministers formally approved the WTO membership terms of Comoros and Timor-Leste, the first new members in almost eight years; members agreed not to impose customs duties on electronic transmissions until MC14 or 31 March 2026, whichever is earlier; on agriculture, members were not able to find convergence, with divergences on public stockholding; ministers of 123 members issued a Joint Ministerial Declaration marking the finalization of the IFD Agreement; decisions on dispute settlement reform and development.",
+    "basis": "WTO 2024 news item, \"MC13 ends with decisions on dispute reform, development; commitment to continue ongoing talks\":https://www.wto.org/english/news_e/news24_e/mc13_01mar24_e.htm"
+   },
+   {
+    "claim": "At MC14, consensus could not be reached on adding the IFDA to Annex 4 of the WTO Agreement, with one member (India) expressing reservations; since MC13, 11 requests to secure its incorporation have not achieved consensus.",
+    "basis": "WTO, Post-MC14 Briefing note, \"Investment Facilitation\": https://www.wto.org/english/thewto_e/minist_e/mc14_e/briefing_notes_e/investmentfacilitation_e.htm"
+   }
+  ]
+ }
+]

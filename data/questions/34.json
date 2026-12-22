@@ -1,0 +1,466 @@
+[
+ {
+  "id": "n34-1",
+  "point": "34.1",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about the International Development Association (IDA) of the World Bank:\n\n1. It was set up before the International Bank for Reconstruction and Development (IBRD).\n\n2. Besides donor contributions renewed every three years, it also borrows in capital markets.\n\n3. India continues to borrow from it.\n\n4. A \"blend\" country is eligible for it on income grounds and is also creditworthy for some IBRD borrowing.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2 and 4 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "IDA was created to give the **poorest countries** finance on softer terms than IBRD loans: grants and concessional loans.\n\n- **Statement 1: not correct.** The IBRD was set up in **1944**; IDA was launched on **24 September 1960**, with India among its 15 signatories.\n- **Statement 2: correct.** IDA is **replenished every three years**, and also uses World Bank Group contributions, loan repayments and **capital market borrowing**.\n- **Statement 3: not correct.** India is an **IDA graduate**; its last IDA credit was in **FY14**.\n- **Statement 4: correct.** Countries such as **Nigeria and Pakistan** fit this description and are called **\"blend\" countries**.\n\nIn December 2024 the World Bank Group announced a record US$ 23.7 billion replenishment for **IDA21**, which covers July 2025 to June 2028; these contributions support a package of about US$ 100 billion.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about the International Development Association (IDA) of the World Bank:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It was set up before the International Bank for Reconstruction and Development (IBRD).",
+     "truth": false,
+     "why": "The IBRD was set up in **1944**; IDA was launched on **24 September 1960**, with India among its 15 signatories."
+    },
+    {
+     "label": "2",
+     "text": "Besides donor contributions renewed every three years, it also borrows in capital markets.",
+     "truth": true,
+     "why": "IDA is **replenished every three years**, and also uses World Bank Group contributions, loan repayments and **capital market borrowing**."
+    },
+    {
+     "label": "3",
+     "text": "India continues to borrow from it.",
+     "truth": false,
+     "why": "India is an **IDA graduate**; its last IDA credit was in **FY14**."
+    },
+    {
+     "label": "4",
+     "text": "A \"blend\" country is eligible for it on income grounds and is also creditworthy for some IBRD borrowing.",
+     "truth": true,
+     "why": "Countries such as **Nigeria and Pakistan** fit this description and are called **\"blend\" countries**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The IBRD was established in 1944; IDA was launched on September 24, 1960, with 15 signatory countries including India, to provide financing to low-income countries on more flexible terms than IBRD loans.",
+    "basis": "World Bank, IDA, \"History\": https://ida.worldbank.org/en/about/history"
+   },
+   {
+    "claim": "Every three years, representatives of IDA donor and borrower countries convene to replenish IDA's resources; IDA funds its operations through replenishments, contributions from the World Bank Group, loan repayments and capital market borrowing.",
+    "basis": "World Bank, IDA, \"How IDA Works\": https://ida.worldbank.org/en/about/how-does-ida-work"
+   },
+   {
+    "claim": "India: fiscal year of last IDA credit on initial graduation, FY14.",
+    "basis": "World Bank, IDA, \"IDA Graduates\": https://ida.worldbank.org/en/about/borrowing-countries/ida-graduates"
+   },
+   {
+    "claim": "IDA provides grants and concessional loans; thirty-five countries no longer borrow from IDA, including China, India, South Korea and Vietnam.",
+    "basis": "World Bank, IDA, \"What Is IDA\": https://ida.worldbank.org/en/what-is-ida"
+   },
+   {
+    "claim": "Some countries, such as Nigeria and Pakistan, are IDA-eligible based on per capita income levels and are also creditworthy for some IBRD borrowing; they are referred to as \"blend\" countries.",
+    "basis": "World Bank, IDA, \"IDA Borrowing Countries\": https://ida.worldbank.org/en/about/borrowing-countries"
+   },
+   {
+    "claim": "December 6, 2024: the World Bank Group announced a record $23.7 billion replenishment of IDA; IDA21 runs July 2025 to June 2028; IDA's hybrid model leveraged donor and market funds, multiplying contributions fourfold and mobilizing $100 billion in grants and low-interest loans.",
+    "basis": "World Bank, IDA, \"IDA Contributors\": https://ida.worldbank.org/en/about/contributor-countries"
+   }
+  ]
+ },
+ {
+  "id": "n34-2",
+  "point": "34.2",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n1. The New Development Bank (NDB) has admitted members that are not BRICS countries, such as Bangladesh.\n\n2. The NDB has a regional office in India, at GIFT City in Gujarat.\n\n3. Dilma Rousseff was the first President of the NDB.\n\n4. In the Asian Infrastructure Investment Bank (AIIB), India has the second-largest voting power, after China.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The **NDB** was set up under an agreement signed by the BRICS leaders at Fortaleza in 2014, and has its headquarters in Shanghai. The **AIIB** began operations in Beijing in 2016.\n\n- **Statement 1: correct.** NDB membership is **open to members of the United Nations**; Bangladesh joined on 16 September 2021.\n- **Statement 2: correct.** Its **India Regional Office** at Gujarat International Finance Tec-City was set up in 2022.\n- **Statement 3: not correct.** The first President was **K.V. Kamath**, appointed in 2015, followed by Marcos Troyjo; Dilma Rousseff was elected in 2023 and re-elected in 2025.\n- **Statement 4: correct.** AIIB data of December 2026 show **China at about 26.4 per cent and India next at about 7.5 per cent**.\n\n**What changed after the book:** AIIB voting shares move a little as members join; these are December 2026 figures.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The New Development Bank (NDB) has admitted members that are not BRICS countries, such as Bangladesh.",
+     "truth": true,
+     "why": "NDB membership is **open to members of the United Nations**; Bangladesh joined on 16 September 2021."
+    },
+    {
+     "label": "2",
+     "text": "The NDB has a regional office in India, at GIFT City in Gujarat.",
+     "truth": true,
+     "why": "Its **India Regional Office** at Gujarat International Finance Tec-City was set up in 2022."
+    },
+    {
+     "label": "3",
+     "text": "Dilma Rousseff was the first President of the NDB.",
+     "truth": false,
+     "why": "The first President was **K.V. Kamath**, appointed in 2015, followed by Marcos Troyjo; Dilma Rousseff was elected in 2023 and re-elected in 2025."
+    },
+    {
+     "label": "4",
+     "text": "In the Asian Infrastructure Investment Bank (AIIB), India has the second-largest voting power, after China.",
+     "truth": true,
+     "why": "AIIB data of December 2026 show **China at about 26.4 per cent and India next at about 7.5 per cent**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "\"The membership shall be open to members of the United Nations\" (Agreement on the NDB, Article 2). Bangladesh: Sept. 16, 2021.",
+    "basis": "New Development Bank, \"Members\": https://www.ndb.int/about-ndb/members/"
+   },
+   {
+    "claim": "Agreement signed at the sixth BRICS Summit in Fortaleza (2014); K.V. Kamath appointed as the first President (2015); Marcos Prado Troyjo later elected President; permanent HQ in Shanghai (2021); India Regional Office in Gujarat International Finance Tec-City established (2022); Dilma Rousseff elected President (2023) and re-elected (2025).",
+    "basis": "New Development Bank, \"History\": https://www.ndb.int/about-ndb/history/"
+   },
+   {
+    "claim": "Voting power: China 26.3656%, India 7.5272%, the next largest share (updated December 3, 2026).",
+    "basis": "AIIB, \"Members of the Bank\" (voting power table, updated 3 December 2026): https://www.aiib.org/en/about-aiib/governance/members-of-bank/index.html"
+   },
+   {
+    "claim": "AIIB began operations in Beijing in 2016.",
+    "basis": "AIIB, \"About AIIB\": https://www.aiib.org/en/about-aiib/index.html"
+   }
+  ]
+ },
+ {
+  "id": "n34-3",
+  "point": "34.3",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about the International Monetary Fund (IMF):\n\n1. A member's quota helps decide its voting power, its normal access to IMF financing and its share in a general allocation of SDRs.\n\n2. A purchase in the reserve tranche is not treated as use of IMF credit and is not subject to conditionality.\n\n3. Approval of a change in quotas by the Board of Governors needs a majority of 85 per cent of the total voting power.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Each of the IMF's **191 members** has a **quota**, based broadly on its relative position in the world economy.\n\n- **Statement 1: correct.** Quota subscriptions, **together with basic votes, determine voting power**; normal **access to financing** is based on quota; and quotas set a member's **share in a general SDR allocation**.\n- **Statement 2: correct.** The reserve tranche is part of the member's **own foreign exchange reserves**, so such purchases **are not use of IMF credit** and carry **no conditionality, charges or repurchase obligation**.\n- **Statement 3: correct.** Any change in quotas needs **approval by 85 per cent of total voting power** in the Board of Governors.\n\nThe Board of Governors reviews quotas at least every five years. The 16th review, approved in December 2023, provides for a 50 per cent increase that can take effect only after members with at least 85 per cent of quotas consent. UPSC (2020) called the gold tranche \"a credit system granted by IMF to its members\", the best of the options it gave; strictly, the IMF counts only purchases outside the reserve tranche as use of its credit.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about the International Monetary Fund (IMF):",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A member's quota helps decide its voting power, its normal access to IMF financing and its share in a general allocation of SDRs.",
+     "truth": true,
+     "why": "Quota subscriptions, **together with basic votes, determine voting power**; normal **access to financing** is based on quota; and quotas set a member's **share in a general SDR allocation**."
+    },
+    {
+     "label": "2",
+     "text": "A purchase in the reserve tranche is not treated as use of IMF credit and is not subject to conditionality.",
+     "truth": true,
+     "why": "The reserve tranche is part of the member's **own foreign exchange reserves**, so such purchases **are not use of IMF credit** and carry **no conditionality, charges or repurchase obligation**."
+    },
+    {
+     "label": "3",
+     "text": "Approval of a change in quotas by the Board of Governors needs a majority of 85 per cent of the total voting power.",
+     "truth": true,
+     "why": "Any change in quotas needs **approval by 85 per cent of total voting power** in the Board of Governors."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Quotas determine resource contributions, voting power, access to financing, and share in SDR allocations.",
+    "basis": "IMF Annual Report 2026, \"Resources\": https://www.imf.org/annual-report/2026/who-we-are/resources/"
+   },
+   {
+    "claim": "An individual member country's quota broadly reflects its relative position in the world economy; quotas determine members' voting power and access to IMF resources; any changes in quotas require approval by 85% of the total voting power; the Board of Governors conducts general quota reviews at least every five years; the IMF has 191 member countries.",
+    "basis": "IMF Factsheet, \"IMF Quotas\": https://www.imf.org/en/About/Factsheets/Sheets/2022/IMF-Quotas"
+   },
+   {
+    "claim": "The total votes of each member shall be equal to the sum of its basic votes and its quota-based votes (Article XII, Section 5).",
+    "basis": "IMF, Articles of Agreement of the International Monetary Fund: https://www.imf.org/external/pubs/ft/aa/pdf/aa.pdf"
+   },
+   {
+    "claim": "On December 15, 2023, the Board of Governors concluded the 16th GRQ and approved a 50 percent increase; no increase can take effect unless members with at least 85 percent of total quotas consent in writing.",
+    "basis": "IMF Annual Report 2026, \"Resources\": https://www.imf.org/annual-report/2026/who-we-are/resources/"
+   },
+   {
+    "claim": "A member's reserve tranche position is part of its own foreign exchange reserves; purchases in the reserve tranche do not constitute use of IMF credit; they are not subject to conditionality, charges, or repurchase expectations and obligations.",
+    "basis": "IMF Pamphlet Series No. 45, \"Financial Organization and Operations of the IMF\", sixth edition, 2001, Box II.8: https://www.imf.org/external/pubs/ft/pam/pam45/pdf/pam45.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n34-4",
+  "point": "34.3",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | IMF lending facility | Account or trust that funds it |\n| --- | --- | --- |\n| 1. | Rapid Credit Facility | Poverty Reduction and Growth Trust |\n| 2. | Rapid Financing Instrument | Poverty Reduction and Growth Trust |\n| 3. | Extended Credit Facility | General Resources Account |\n| 4. | Flexible Credit Line | General Resources Account |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 4 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "IMF loans come mainly from two sources: the **GRA**, at interest based on major currencies' rates plus a markup, and the **PRGT**, on concessional terms for low-income countries.\n\n- **Pair 1: correct.** The RCF is a **PRGT** facility, so its loans are **concessional**.\n- **Pair 2: not correct.** The RFI is funded from the **General Resources Account (GRA)**.\n- **Pair 3: not correct.** The ECF is a **PRGT** facility, along with the RCF and the Standby Credit Facility.\n- **Pair 4: correct.** The FCL is a **GRA** facility, like the Stand-By Arrangement and the Extended Fund Facility.\n\nA third source, the Resilience and Sustainability Trust, has one lending facility, the Resilience and Sustainability Facility.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Rapid Credit Facility – Poverty Reduction and Growth Trust",
+     "truth": true,
+     "why": "The RCF is a **PRGT** facility, so its loans are **concessional**."
+    },
+    {
+     "label": "2",
+     "text": "Rapid Financing Instrument – Poverty Reduction and Growth Trust",
+     "truth": false,
+     "why": "The RFI is funded from the **General Resources Account (GRA)**."
+    },
+    {
+     "label": "3",
+     "text": "Extended Credit Facility – General Resources Account",
+     "truth": false,
+     "why": "The ECF is a **PRGT** facility, along with the RCF and the Standby Credit Facility."
+    },
+    {
+     "label": "4",
+     "text": "Flexible Credit Line – General Resources Account",
+     "truth": true,
+     "why": "The FCL is a **GRA** facility, like the Stand-By Arrangement and the Extended Fund Facility."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "IMF lending facility",
+    "Account or trust that funds it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "IMF lending is provided primarily from the GRA, at interest rates based on an average of rates among the world's main currencies plus a markup, and from PRGT loans to low-income countries on concessional terms.",
+    "basis": "IMF Annual Report 2026, \"Lending\": https://www.imf.org/annual-report/2026/what-we-do/lending/"
+   },
+   {
+    "claim": "GRA credit includes the Stand-By Arrangements, Extended Fund Facilities and other facilities: the Rapid Financing Instrument, Flexible Credit Line, Precautionary and Liquidity Line. PRG Trust credit includes the Extended Credit Facility, Standby Credit Facility and Rapid Credit Facility.",
+    "basis": "IMF Annual Report 2026, Appendices, Appendix II.6 (Outstanding IMF credit by facility) and notes: https://www.imf.org/annual-report/2026/pdfs/imf-annual-report-2026-appendices.pdf"
+   },
+   {
+    "claim": "The RST has one lending facility, the Resilience and Sustainability Facility.",
+    "basis": "IMF Annual Report 2026, Appendices, Appendix II.6 (Outstanding IMF credit by facility) and notes: https://www.imf.org/annual-report/2026/pdfs/imf-annual-report-2026-appendices.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n34-5",
+  "point": "34.4",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA country can have a comparative disadvantage in every good it produces.\n\n**Statement II:**  \nComparative advantage compares the relative cost of a good in a country with its relative cost in other countries, before trade begins.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A country may be less productive than another in **every** good (an absolute disadvantage) and still gain from trade.\n\n- **Statement I: not correct.** Since the comparison runs across both goods and countries, it is **impossible by definition** to have a comparative disadvantage in every good; every country has a comparative advantage in something.\n- **Statement II: correct.** The WTO cites the definition of comparative advantage as the **\"low relative cost of a good compared to other countries in autarky\"**, that is, without trade.\n\nRicardo showed that even when one country has an absolute advantage in both goods, both can gain by specialising according to comparative advantage. The **Heckscher-Ohlin** theorem adds that a country tends to export the good that uses intensively the factor it is relatively well endowed with.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A country can have a comparative disadvantage in every good it produces.",
+     "truth": false,
+     "why": "Since the comparison runs across both goods and countries, it is **impossible by definition** to have a comparative disadvantage in every good; every country has a comparative advantage in something."
+    },
+    {
+     "label": "2",
+     "text": "Comparative advantage compares the relative cost of a good in a country with its relative cost in other countries, before trade begins.",
+     "truth": true,
+     "why": "The WTO cites the definition of comparative advantage as the **\"low relative cost of a good compared to other countries in autarky\"**, that is, without trade."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Comparative advantage can be defined as the \"low relative cost of a good compared to other countries in autarky\". The double comparison across both goods and countries is the critical element; it is impossible by definition for a country to have a comparative disadvantage in every good. Every country will have a comparative advantage in something.",
+    "basis": "WTO, World Trade Report 2008, Section II.C, \"The causes of trade\": https://www.wto.org/english/res_e/booksp_e/anrep_e/wtr08-2c_e.pdf"
+   },
+   {
+    "claim": "Ricardo showed that even when one of two countries has an absolute advantage in both lines of production, there is scope for mutually beneficial trade if both specialize according to comparative advantage.",
+    "basis": "WTO, World Trade Report 2008, Section II.C, \"The causes of trade\": https://www.wto.org/english/res_e/booksp_e/anrep_e/wtr08-2c_e.pdf"
+   },
+   {
+    "claim": "The Heckscher-Ohlin theorem states that a country tends to export the good which uses intensively the factor with which it is relatively well endowed.",
+    "basis": "WTO, World Trade Report 2008, Section II.C, \"The causes of trade\": https://www.wto.org/english/res_e/booksp_e/anrep_e/wtr08-2c_e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n34-6",
+  "point": "34.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the General Agreement on Tariffs and Trade (GATT), which one of the following statements is correct?",
+  "options": {
+   "a": "It was signed in 1947 and remained a provisional agreement until the WTO was set up in 1995",
+   "b": "It came into force as part of the International Trade Organization, which later became the WTO",
+   "c": "It covered trade in goods as well as trade in services from the very beginning",
+   "d": "India became a contracting party to it only after the economic reforms of 1991"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "GATT was signed on **30 October 1947** by 23 countries, and its tariff concessions took effect by 30 June 1948 through a **Protocol of Provisional Application**. From 1948 to 1994 it remained a **provisional** agreement, until the WTO was established in 1995.\n\nThe **International Trade Organization** was not set up: its charter, agreed at Havana in March 1948, was not ratified, and in 1950 the United States said it would not seek Congressional ratification. Services and intellectual property came in only with the Uruguay Round (1986-94). India has been a member of GATT since 8 July 1948 and of the WTO since 1 January 1995.",
+  "facts": [
+   {
+    "claim": "The group had expanded to 23 by the time the deal was signed on 30 October 1947; the tariff concessions came into effect by 30 June 1948 through a Protocol of Provisional Application; from 1948 to 1994, GATT was a provisional agreement and organization; GATT was the only multilateral instrument until the WTO was established in 1995.",
+    "basis": "WTO, Understanding the WTO, \"The GATT years: from Havana to Marrakesh\": https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact4_e.htm"
+   },
+   {
+    "claim": "The ITO Charter was agreed in Havana in March 1948, but ratification proved impossible; in 1950 the US government announced it would not seek Congressional ratification, and the ITO was effectively dead.",
+    "basis": "WTO, Understanding the WTO, \"The GATT years: from Havana to Marrakesh\": https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact4_e.htm"
+   },
+   {
+    "claim": "The Uruguay Round, launched in September 1986, was going to extend the trading system into new areas, notably trade in services and intellectual property; the deal was signed on 15 April 1994.",
+    "basis": "WTO, Understanding the WTO, \"The Uruguay Round\": https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact5_e.htm"
+   },
+   {
+    "claim": "India has been a WTO member since 1 January 1995 and a member of GATT since 8 July 1948.",
+    "basis": "WTO, \"India - Member information\": https://www.wto.org/english/thewto_e/countries_e/india_e.htm"
+   }
+  ]
+ }
+]

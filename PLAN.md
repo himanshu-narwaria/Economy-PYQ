@@ -4,8 +4,8 @@ UPSC-style practice questions on every topic in the book's index, arranged in Mr
 that looks and works like the UPSC app (`../UPSC/pyq-app`). Built in 32 short steps. Each step ends with
 something you can open and use.
 
-Written 21 December 2026. **Steps 1 to 15 are done** (21 December 2026), so pillars 1 and 2 are complete: open
-`Open Economy Practice.html`. Step 16 is next.
+Written 21 December 2026. **Steps 1 to 18 are done** (steps 16 to 18 on 22 December 2026): pillars 1 and 2 are complete,
+and pillar 3 is done up to topic 35.8. Open `Open Economy Practice.html`. Step 19 is next.
 
 ## What the index shows
 
@@ -47,6 +47,18 @@ looked up on 21 December 2026; each is confirmed on the official page in its own
 | 25.3 8th Pay Commission | Announced | [Set up on 3 November 2025, 18 months to report](https://cdnbbsr.s3waas.gov.in/s354b2b21af94108d83c2a909d5b0a6a50/uploads/2026/01/202601081237620179.pdf) |
 | 27.10 Fiscal consolidation | Yearly targets for the fiscal deficit | [Debt of about 50% of GDP by 2030-31](https://www.indiabudget.gov.in/doc/frbm1.pdf) |
 | 28.9 Release of money for schemes | Money sent to States in bulk | [SNA-SPARSH, paid when a claim is raised, for all centrally sponsored schemes from 1 November 2025](https://doe.gov.in/files/circulars_document/OM_dated_10062025_to_all_secys.pdf) |
+| 30.4 BoP data | Quarterly | [Also monthly, from June 2026](https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62935) |
+| 30.10 Indian crude basket | About 79% Dubai/Oman | [New weights since March 2026: Dated Brent 65%, Dubai/Oman 35% in December 2026](https://ppac.gov.in/download.php?file=whatsnew/1796032533_ICB_Notification_30_11_2026.pdf) |
+| 30.11 Gold Monetisation Scheme | Short, medium and long-term deposits | [Medium and long-term deposits closed from 26 March 2025](https://rbi.org.in/scripts/FAQView.aspx?Id=110) |
+| 30.14 SEZ | Rules before 2025 | [10 ha is enough for chip and electronics SEZs, 3 June 2025](https://sezindia.gov.in/sites/default/files/sez_rules_amendments/Amendment%20rule%202006%20%20dt%2003.06.2025.pdf); one-time sales into India at lower duty, to 31 March 2027 |
+| 30.17 Export schemes | Separate schemes, such as interest equalisation | [Export Promotion Mission, run by DGFT](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026224799801.pdf) |
+| 30.22 FDI in e-commerce | Inventory model barred | [Allowed for exports of goods made in India, Press Note 3 of 2026](https://www.dpiit.gov.in/static/uploads/2026/07/ceb0cae74fd4e83094dc6b50c3d53f92.pdf) |
+| 30.27 ECB | Framework of 2019 | [New rules in force from 16 February 2026](https://www.rbi.org.in/Scripts/BS_FemaNotifications.aspx?Id=13306) |
+| 32.9 FCRA | Act as amended in 2020 | [Rules amended on 22 June 2026; an amending Bill is with a Joint Committee](https://prsindia.org/billtrack/the-foreign-contribution-regulation-amendment-bill-2026) |
+| 32.12 Rupee vostro accounts (SRVA) | RBI approval needed | [No approval needed, and wider uses, August 2025 to July 2026](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13581) |
+| 32.15 US Fed balance sheet | Shrinking (QT) | [QT ended on 1 December 2025](https://www.federalreserve.gov/monetarypolicy/policy-normalization.htm) |
+| 35.6 WTO e-commerce duty moratorium | Extended at MC13 | [Lapsed on 30 March 2026, at MC14](https://www.wto.org/english/tratop_e/ecom_e/ecom_work_programme_e.htm) |
+| 35.7 WTO fisheries subsidies | Agreement waiting for acceptances | [In force 15 September 2025; India accepted on 20 July 2026](https://www.wto.org/english/news_e/news25_e/fish_15sep25_e.htm) |
 | 43.5 to 43.9 Labour laws | Codes passed, not in force | [All four Codes in force since 21 November 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2192463) |
 | 64.7 MGNREGA | 100 days | [Repealed; VB-G RAM G Act, 125 days, from 1 July 2026](https://www.newsonair.gov.in/centre-notifies-implementation-of-viksit-bharat-g-ram-g-act-from-1st-of-july/) |
 | 17.13 Insurance FDI | 74% | [100%, rules notified on 2 May 2026; LIC stays at 20%](https://theprint.in/economy/finance-ministry-notifies-100-pc-fdi-in-insurance-sector-amends-fema-rules/2920380/) |
@@ -140,9 +152,9 @@ Each question step is 25 questions and takes me about 15 to 20 minutes, writing 
 
 | Step | What | Topics |
 |---|---|---|
-| 16 | BoP, exports and imports, SEZ, trade policy | 30.2-30.18 |
-| 17 | FDI, FPI, GIFT City; forex reserves; exchange rate | 30.19-30.27, 31.1-31.4, 32.1-32.7 |
-| 18 | LRS, FCRA, currency terms; World Bank, IMF, WTO | 32.8-32.16, 34.1-34.5, 35.2-35.8 |
+| 16 (done) | BoP, exports and imports, SEZ, trade policy. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 8 questions and the sources of 2 more | 30.2-30.18 |
+| 17 (done) | FDI, FPI, GIFT City; forex reserves; exchange rate. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 7 questions and the sources of 2 more | 30.19-30.27, 31.1-31.4, 32.1-32.7 |
+| 18 (done) | LRS, FCRA, currency terms; World Bank, IMF, WTO. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 8 questions and the sources of 2 more | 32.8-32.16, 34.1-34.5, 35.2-35.8 |
 | 19 | Trade agreements; world groupings | 35.9-35.14, 36.1-36.15 |
 
 **Pillar 4: Sectors, GDP, Inflation, Microeconomics**
@@ -204,6 +216,23 @@ Before Prelims 2027, about April, the dated facts need one more check, because B
 | Petrol and diesel under GST; taxes on tobacco and pan masala | n22-25, n22-4 |
 | Supreme Court: Kerala's case on borrowing; the case on "freebies" | n27-21, n27-23 |
 | 8th Pay Commission: report due by May 2027 | n25-5 |
+
+**Pillar 3: likely to change first**
+
+| What to look for | Questions |
+|---|---|
+| RoDTEP and RoSCTL end on 31 December 2026 unless extended | n30-21 |
+| SEZ one-time sales at lower duty end on 31 March 2027 | n30-19 |
+| Panama Canal limits (draft cut from 27 December 2026) | n30-25 |
+| Gold import duty (15% since May 2026); crude basket weights, set each month | n30-14, n30-13 |
+| Draft Foreign Investment Rules, 2026 would replace the NDI Rules, 2019 | n30-26, n30-32 |
+| RBI gold kept in India keeps rising | n31-3 |
+| The IMF's next Article IV report on India (exchange rate class) | n32-6 |
+| FCRA Amendment Bill, 2026, with a Joint Committee | n32-12 |
+| LRS limit and purposes, under review by the RBI | n32-10, n32-13 |
+| SAARC swap framework runs to 2027; BRICS CRA Treaty changes | n32-14, n32-15 |
+| IMF 16th quota review; AIIB votes; NDB members | n34-2, n34-3 |
+| WTO: e-commerce moratorium talks, the DS642 panel (report not before July 2027), fisheries talks for MC15 | n35-4, n35-6, n35-7, n35-8 |
 
 ## Choices made for you (say so if you want any changed)
 
