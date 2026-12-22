@@ -1,0 +1,399 @@
+[
+ {
+  "id": "n60-1",
+  "point": "60.2",
+  "asOf": "2026-12-22",
+  "stem": "Which one of the following is a \"preventive check\" on population in the theory of Thomas Malthus?",
+  "options": {
+   "a": "Late marriage, in view of the cost of a family",
+   "b": "A famine that follows the failure of a harvest",
+   "c": "The spread of disease in crowded towns",
+   "d": "Loss of life in a long war"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Malthus said that population, if nothing stops it, grows in a **geometric** ratio (1, 2, 4, 8), while food grows in an **arithmetic** ratio (1, 2, 3, 4). So something must hold population back. A **preventive check** works before birth and lowers the number of births. In his words, it is \"a foresight of the difficulties attending the rearing of a family\". People then marry late or do not marry.\n\n- **Famine, disease and war (b, c and d):** these cut a population that has already grown, by raising deaths. Malthus called them **positive checks**. The group takes in every cause that shortens human life.\n\nA simple test: fewer births means a preventive check, more deaths means a positive check.",
+  "facts": [
+   {
+    "claim": "\"Population, when unchecked, increases in a geometrical ratio. Subsistence increases only in an arithmetical ratio.\"",
+    "basis": "Thomas Malthus, \"An Essay on the Principle of Population\" (1798), chapters 1, 4 and 5 (Project Gutenberg text): https://www.gutenberg.org/files/4239/4239-h/4239-h.htm"
+   },
+   {
+    "claim": "\"... a foresight of the difficulties attending the rearing of a family acts as a preventive check, and the actual distresses of some of the lower classes ... act as a positive check to the natural increase of population.\" The positive check is \"the check that represses an increase which is already begun\".",
+    "basis": "Thomas Malthus, \"An Essay on the Principle of Population\" (1798), chapters 1, 4 and 5 (Project Gutenberg text): https://www.gutenberg.org/files/4239/4239-h/4239-h.htm"
+   },
+   {
+    "claim": "\"The positive checks to population ... include every cause, whether arising from vice or misery, which in any degree contributes to shorten the natural duration of human life\", among them \"the whole train of common diseases and epidemics, wars, plague, and famine\". Restraint from marriage is a preventive check.",
+    "basis": "Thomas Malthus, \"An Essay on the Principle of Population\", 6th edition (1826), Book I, chapter 2 (Library of Economics and Liberty text): https://www.econlib.org/library/Malthus/malPlong.html?chapter_num=3"
+   }
+  ]
+ },
+ {
+  "id": "n60-2",
+  "point": "60.3",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Indicator | What it measures |\n| --- | --- | --- |\n| 1. | General fertility rate | Live births in a year per 1,000 women aged 15 to 49 years |\n| 2. | Infant mortality rate | Deaths of children under five years per 1,000 live births |\n| 3. | Maternal mortality ratio | Maternal deaths per 1,00,000 live births |\n| 4. | Neonatal mortality rate | Deaths before the first birthday per 1,000 live births |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "For each rate ask two things: whose deaths or births are counted, and out of how many. The wrong pairs here mix up the **age limits** of three child death rates: first four weeks (neonatal), first year (infant) and first five years (under-five).\n\n- **Pair 1: correct.** The base is women of the reproductive ages and not the whole population. With the whole population as the base, it would be the crude birth rate.\n- **Pair 2: not correct.** An infant is a child who has **not yet completed one year**. Deaths before the age of five are measured by the under-five mortality rate.\n- **Pair 3: correct.** Here the base is **one lakh** live births, while the child death rates use 1,000. India's ratio was 87 in 2022-24.\n- **Pair 4: not correct.** This rate looks at the first weeks of life. The Sample Registration System counts deaths at an age of **less than 29 days**.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "General fertility rate – Live births in a year per 1,000 women aged 15 to 49 years",
+     "truth": true,
+     "why": "The base is women of the reproductive ages and not the whole population. With the whole population as the base, it would be the crude birth rate."
+    },
+    {
+     "label": "2",
+     "text": "Infant mortality rate – Deaths of children under five years per 1,000 live births",
+     "truth": false,
+     "why": "An infant is a child who has **not yet completed one year**. Deaths before the age of five are measured by the under-five mortality rate."
+    },
+    {
+     "label": "3",
+     "text": "Maternal mortality ratio – Maternal deaths per 1,00,000 live births",
+     "truth": true,
+     "why": "Here the base is **one lakh** live births, while the child death rates use 1,000. India's ratio was 87 in 2022-24."
+    },
+    {
+     "label": "4",
+     "text": "Neonatal mortality rate – Deaths before the first birthday per 1,000 live births",
+     "truth": false,
+     "why": "This rate looks at the first weeks of life. The Sample Registration System counts deaths at an age of **less than 29 days**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Indicator",
+    "What it measures"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Definitions: general fertility rate = live births in a year / mid-year female population aged 15-49 x 1,000; infant mortality rate = infant deaths / live births x 1,000; neonatal mortality rate = infant deaths of less than 29 days / live births x 1,000; under-five mortality is about dying before the age of five, per 1,000 live births.",
+    "basis": "Office of the Registrar General, India, \"Sample Registration System Statistical Report 2022\": https://censusindia.gov.in/nada/index.php/catalog/45570/download/49767/SRS_STAT_2022.pdf"
+   },
+   {
+    "claim": "India's maternal mortality ratio was 87 per one lakh live births in 2022-24 (Sample Registration System).",
+    "basis": "PIB (Ministry of Health and Family Welfare), \"Update on Pradhan Mantri Surakshit Matritva Abhiyan\", 31 July 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2292344"
+   }
+  ]
+ },
+ {
+  "id": "n60-3",
+  "point": "60.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the sources of population data in India, consider the following statements:\n\n1. The Sample Registration System of the Registrar General of India gives estimates of birth and death rates every year.\n\n2. The National Family Health Survey is conducted by the National Statistics Office.\n\n3. In Census 2027, caste is recorded in the second phase, called population enumeration.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A **census** counts everybody, but comes after long gaps. **Sample surveys** fill the gap in between. Keep in mind which office runs which one: the Registrar General (under the Home Ministry) runs the census and the Sample Registration System, and the Health Ministry runs the family health survey.\n\n- **Statement 1: correct.** It records births and deaths in **sample units** all the time, and so gives yearly estimates for the country and the States between two censuses.\n- **Statement 2: not correct.** It is conducted by the **Ministry of Health and Family Welfare**, with the International Institute for Population Sciences, Mumbai, as the nodal agency.\n- **Statement 3: correct.** The first phase, houselisting, asked about the condition of houses, amenities and assets. Details of each person, including caste, belong to the second phase.\n\n**What changed after the book:** Census 2027 is being held digitally for the first time, and people may also fill in their own details online. The fact sheets of the sixth family health survey came out in May 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the sources of population data in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Sample Registration System of the Registrar General of India gives estimates of birth and death rates every year.",
+     "truth": true,
+     "why": "It records births and deaths in **sample units** all the time, and so gives yearly estimates for the country and the States between two censuses."
+    },
+    {
+     "label": "2",
+     "text": "The National Family Health Survey is conducted by the National Statistics Office.",
+     "truth": false,
+     "why": "It is conducted by the **Ministry of Health and Family Welfare**, with the International Institute for Population Sciences, Mumbai, as the nodal agency."
+    },
+    {
+     "label": "3",
+     "text": "In Census 2027, caste is recorded in the second phase, called population enumeration.",
+     "truth": true,
+     "why": "The first phase, houselisting, asked about the condition of houses, amenities and assets. Details of each person, including caste, belong to the second phase."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Sample Registration System gives annual estimates of fertility and mortality indicators at the State and national level; the Office of the Registrar General, India, started it in 1964-65 on a pilot basis and on full scale from 1969-70.",
+    "basis": "Office of the Registrar General, India, \"Sample Registration System Statistical Report 2022\": https://censusindia.gov.in/nada/index.php/catalog/45570/download/49767/SRS_STAT_2022.pdf"
+   },
+   {
+    "claim": "NFHS-6 was conducted during 2023-24 by the Ministry of Health and Family Welfare with the International Institute for Population Sciences, Mumbai, as the nodal agency; released on 29 May 2026.",
+    "basis": "PIB (Ministry of Health and Family Welfare), \"Union Health Ministry Releases National Family Health Survey - 6\", 29 May 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600"
+   },
+   {
+    "claim": "Census 2027 has two phases. Phase I collects information on the condition of houses, amenities and assets; \"enumeration of Castes will also be done during second phase\"; for the first time the census is digital and has the option of self-enumeration.",
+    "basis": "PIB (Ministry of Home Affairs), \"Registrar General and Census Commissioner of India addresses Press Conference on Census-2027, in New Delhi today\", 30 March 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246847"
+   }
+  ]
+ },
+ {
+  "id": "n60-4",
+  "point": "60.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the National Population Policy, 2000, consider the following statements:\n\n1. It affirmed voluntary and informed choice in the use of family planning services.\n\n2. Its immediate objective was to reach a stable population by 2010.\n\n3. Its goals for 2010 included the registration of all births, deaths, marriages and pregnancies.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The policy had three layers. **Immediate:** meet unmet needs. **Medium term:** bring the total fertility rate to the replacement level by 2010. **Long term:** a stable population by 2045. A population goes on growing for years after fertility falls, so the last date is much later than the second.\n\n- **Statement 1: correct.** The policy speaks of the **consent** of citizens and of continuing the **target-free approach**, in which workers are not given a number of cases to complete.\n- **Statement 2: not correct.** A stable population was the **long-term** objective, for **2045**. The immediate objective was to meet the unmet need for contraception, health infrastructure and health personnel.\n- **Statement 3: correct.** Full registration was one of the national socio-demographic goals set for 2010.\n\n**What changed after the book:** in May 2026 the Centre set up a High-Level Committee to study demographic changes arising from illegal immigration and other abnormal reasons.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Population Policy, 2000, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It affirmed voluntary and informed choice in the use of family planning services.",
+     "truth": true,
+     "why": "The policy speaks of the **consent** of citizens and of continuing the **target-free approach**, in which workers are not given a number of cases to complete."
+    },
+    {
+     "label": "2",
+     "text": "Its immediate objective was to reach a stable population by 2010.",
+     "truth": false,
+     "why": "A stable population was the **long-term** objective, for **2045**. The immediate objective was to meet the unmet need for contraception, health infrastructure and health personnel."
+    },
+    {
+     "label": "3",
+     "text": "Its goals for 2010 included the registration of all births, deaths, marriages and pregnancies.",
+     "truth": true,
+     "why": "Full registration was one of the national socio-demographic goals set for 2010."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Para 6: the policy \"affirms the commitment of government towards voluntary and informed choice and consent of citizens\" and \"continuation of the target free approach in administering family planning services\".",
+    "basis": "National Population Policy, 2000, paras 6 and 7 and Box 2 (copy of the National Health Mission): https://nhm.gov.in/images/pdf/guidelines/nrhm-guidelines/national_population_policy_2000.pdf"
+   },
+   {
+    "claim": "Para 7: immediate objective is to address the unmet needs for contraception, health care infrastructure and health personnel; medium-term objective is to bring the TFR to replacement levels by 2010; long-term objective is a stable population by 2045. Box 2, goal 9: \"Achieve 100 per cent registration of births, deaths, marriage and pregnancy.\"",
+    "basis": "National Population Policy, 2000, paras 6 and 7 and Box 2 (copy of the National Health Mission): https://nhm.gov.in/images/pdf/guidelines/nrhm-guidelines/national_population_policy_2000.pdf"
+   },
+   {
+    "claim": "A High-Level Committee chaired by Justice Prakash Prabhakar Navlekar (Retired) was constituted to study demographic changes arising from illegal immigration and other abnormal reasons.",
+    "basis": "PIB (Ministry of Home Affairs), \"The Government of India constitutes the 'High-Level Committee on Demographic Change'\", 26 May 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2265494"
+   }
+  ]
+ },
+ {
+  "id": "n60-5",
+  "point": "60.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to reports on world population, consider the following statements:\n\n1. The \"State of World Population\" report is published by the United Nations Population Fund.\n\n2. \"World Population Prospects\" is prepared by the World Bank.\n\n3. The 2024 edition of \"World Population Prospects\" projected that India's population would keep growing till the end of the century.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Two UN reports have similar names. \"Prospects\" gives the **estimates and projections** of numbers, and \"State\" is a report on a **theme**. A projection of India's size also has two separate ideas: being the largest, and still growing. The UN expects India to stay the most populous country through the century, even though its numbers will start to fall after the peak.\n\n- **Statement 1: correct.** The Fund, known as **UNFPA**, brings out this report on a chosen theme. The 2026 report is about young people.\n- **Statement 2: not correct.** It comes from the **Population Division** of the UN Department of Economic and Social Affairs.\n- **Statement 3: not correct.** It expects the population to reach a **peak in the early 2060s**, at about 1.7 billion, and then to fall by about 12 per cent by 2100.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to reports on world population, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The \"State of World Population\" report is published by the United Nations Population Fund.",
+     "truth": true,
+     "why": "The Fund, known as **UNFPA**, brings out this report on a chosen theme. The 2026 report is about young people."
+    },
+    {
+     "label": "2",
+     "text": "\"World Population Prospects\" is prepared by the World Bank.",
+     "truth": false,
+     "why": "It comes from the **Population Division** of the UN Department of Economic and Social Affairs."
+    },
+    {
+     "label": "3",
+     "text": "The 2024 edition of \"World Population Prospects\" projected that India's population would keep growing till the end of the century.",
+     "truth": false,
+     "why": "It expects the population to reach a **peak in the early 2060s**, at about 1.7 billion, and then to fall by about 12 per cent by 2100."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "State of World Population 2026, \"Succeeding Generations\", is a report of the United Nations Population Fund on youth.",
+    "basis": "United Nations Population Fund, \"State of World Population 2026\": https://www.unfpa.org/swp"
+   },
+   {
+    "claim": "World Population Prospects 2024 is prepared by the Population Division of the UN Department of Economic and Social Affairs. India's population \"is expected to remain the world's largest throughout the century\" and \"will likely decline by 12 per cent after reaching its peak in the early 2060s at about 1.7 billion\".",
+    "basis": "United Nations, Department of Economic and Social Affairs, Population Division, \"World Population Prospects 2024: Summary of Results\": https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n60-6",
+  "point": "60.7",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Economic Survey 2018-19 projected that India's population would go on growing for about two decades, although fertility was expected to fall below the replacement level by 2021.\n\n**Statement II:**  \nWhen high fertility in the past has left a country with a large share of young people, births can stay above deaths for many years after fertility falls.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "This is **population momentum**. Replacement-level fertility means that each generation just replaces itself. It does not stop growth at once, because yesterday's large generation of children is today's large generation of parents. The Survey named this momentum, along with rising life expectancy, as the cause of growth in those two decades. So Statement II explains Statement I.\n\n- **Statement I: correct.** The Survey put growth at under 1 per cent a year in 2021-31 and under 0.5 per cent in 2031-41. The growth was slower, but still above zero.\n- **Statement II: correct.** Each couple has fewer children, but the number of **couples** in the childbearing ages is still large.\n\nThe Survey drew policy lessons from this: fewer children of school age, more people of working age up to about 2041, and then more older people who need health care.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Economic Survey 2018-19 projected that India's population would go on growing for about two decades, although fertility was expected to fall below the replacement level by 2021.",
+     "truth": true,
+     "why": "The Survey put growth at under 1 per cent a year in 2021-31 and under 0.5 per cent in 2031-41. The growth was slower, but still above zero."
+    },
+    {
+     "label": "2",
+     "text": "When high fertility in the past has left a country with a large share of young people, births can stay above deaths for many years after fertility falls.",
+     "truth": true,
+     "why": "Each couple has fewer children, but the number of **couples** in the childbearing ages is still large."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Population projected to grow by less than 1 per cent during 2021-31 and under 0.5 per cent during 2031-41; \"with TFR projected to fall well below replacement level fertility by 2021, positive population growth in the next two decades will be due to population momentum and the continued rise in life expectancy\".",
+    "basis": "Economic Survey 2018-19, volume 1, chapter 7, \"India's Demography at 2040: Planning Public Good Provision for the 21st Century\", para 7.13: https://www.indiabudget.gov.in/budget2019-20/economicsurvey/doc/vol1chapter/echap07_vol1.pdf"
+   },
+   {
+    "claim": "Even if fertility were to drop at once to the replacement level, the momentum generated by past growth, reflected in the youthful age distribution, ensures that the population would keep growing for a few decades (said of the world population).",
+    "basis": "United Nations, Department of Economic and Social Affairs, Population Division, \"World Population Prospects 2024: Summary of Results\": https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf"
+   }
+  ]
+ }
+]

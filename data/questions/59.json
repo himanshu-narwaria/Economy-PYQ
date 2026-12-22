@@ -1,0 +1,439 @@
+[
+ {
+  "id": "n59-1",
+  "point": "59.1",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn a sound public-private partnership (PPP), as much of the risk as possible is passed on to the private partner.\n\n**Statement II:**  \nIn a PPP, the earnings of the private partner are linked to performance standards fixed in advance.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "In a PPP, a private company invests in and manages a public asset or service for a **fixed period**, under a contract that divides the risks clearly.\n\n- **Statement I: not correct.** The accepted rule is that each risk goes to **the side that can manage it best**. The delay in getting land, for example, is better borne by the public side.\n- **Statement II: correct.** This is part of the **definition of a PPP** used in India. The public body can measure whether the standards are met.\n\nThese points come from the **Kelkar Committee** report of 2015 on PPPs. It also said that governments should not use PPPs just to keep spending **off their own books**.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In a sound public-private partnership (PPP), as much of the risk as possible is passed on to the private partner.",
+     "truth": false,
+     "why": "The accepted rule is that each risk goes to **the side that can manage it best**. The delay in getting land, for example, is better borne by the public side."
+    },
+    {
+     "label": "2",
+     "text": "In a PPP, the earnings of the private partner are linked to performance standards fixed in advance.",
+     "truth": true,
+     "why": "This is part of the **definition of a PPP** used in India. The public body can measure whether the standards are met."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "\"the entity that is best suited to manage the risk is allotted that risk\" (Executive Summary; Chapter 4); acquiring land is a normal course of business for public entities (para 4.1.6)",
+    "basis": "Report of the Committee on Revisiting and Revitalising the PPP Model of Infrastructure (Kelkar Committee), November 2015: https://www.pppinindia.gov.in/report/Report%20of%20the%20Committee%20on%20Revisiting%20%26%20Revitalizing%20the%20Public%20Private%20Partnership%20Model%20of%20Infrastructure%20(Kelkar%20Committee%20Report).pdf_1685171086.pdf"
+   },
+   {
+    "claim": "Definition of PPP: specified period, defined allocation of risk, performance linked revenues (para 2.1.7)",
+    "basis": "Report of the Committee on Revisiting and Revitalising the PPP Model of Infrastructure (Kelkar Committee), November 2015: https://www.pppinindia.gov.in/report/Report%20of%20the%20Committee%20on%20Revisiting%20%26%20Revitalizing%20the%20Public%20Private%20Partnership%20Model%20of%20Infrastructure%20(Kelkar%20Committee%20Report).pdf_1685171086.pdf"
+   },
+   {
+    "claim": "PPPs should not be treated as off-balance sheet funding (para 6.2.8)",
+    "basis": "Report of the Committee on Revisiting and Revitalising the PPP Model of Infrastructure (Kelkar Committee), November 2015: https://www.pppinindia.gov.in/report/Report%20of%20the%20Committee%20on%20Revisiting%20%26%20Revitalizing%20the%20Public%20Private%20Partnership%20Model%20of%20Infrastructure%20(Kelkar%20Committee%20Report).pdf_1685171086.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n59-2",
+  "point": "59.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to institutions that support infrastructure finance in India, consider the following statements:\n\n1. The Central Government holds less than half of the shares in the National Investment and Infrastructure Fund (NIIF).\n\n2. The Infrastructure Risk Guarantee Fund proposed in the Budget for 2026-27 is meant to give long-term loans to developers.\n\n3. NIIF also invests through funds that are run by other managers.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Public money can support infrastructure in different ways: as **equity** (NIIF), as a **guarantee**, or as a grant or loan.\n\n- **Statement 1: correct.** It holds **49 per cent**. The other investors include foreign pension and sovereign wealth funds, and Indian banks.\n- **Statement 2: not correct.** It is meant to give **partial credit guarantees to lenders**, so that risks during the building stage do not stop them from lending.\n- **Statement 3: correct.** Its **Private Markets Fund** puts money into other funds, which then invest in areas such as climate, affordable housing and health care.\n\n**What changed after the book:** in June 2026 the Cabinet approved ₹30,000 crore more for NIIF, which raised the Centre's total commitment to **₹60,000 crore**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to institutions that support infrastructure finance in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Central Government holds less than half of the shares in the National Investment and Infrastructure Fund (NIIF).",
+     "truth": true,
+     "why": "It holds **49 per cent**. The other investors include foreign pension and sovereign wealth funds, and Indian banks."
+    },
+    {
+     "label": "2",
+     "text": "The Infrastructure Risk Guarantee Fund proposed in the Budget for 2026-27 is meant to give long-term loans to developers.",
+     "truth": false,
+     "why": "It is meant to give **partial credit guarantees to lenders**, so that risks during the building stage do not stop them from lending."
+    },
+    {
+     "label": "3",
+     "text": "NIIF also invests through funds that are run by other managers.",
+     "truth": true,
+     "why": "Its **Private Markets Fund** puts money into other funds, which then invest in areas such as climate, affordable housing and health care."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Government of India is 49% shareholder; investors; Private Markets Fund invests in other AIFs; additional Rs 30,000 crore, total Rs 60,000 crore",
+    "basis": "PIB, Cabinet approves additional investment commitment of Rs. 30,000 crore in National Investment and Infrastructure Fund (NIIF), 29 June 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2279107"
+   },
+   {
+    "claim": "Infrastructure Risk Guarantee Fund to provide partial credit guarantees to lenders",
+    "basis": "Budget Speech 2026-27, paragraph 34: https://www.indiabudget.gov.in/doc/budget_speech.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n59-3",
+  "point": "59.3",
+  "asOf": "2026-12-22",
+  "stem": "Which one of the following best describes the National Infrastructure Pipeline (NIP), prepared for 2019-20 to 2024-25?",
+  "options": {
+   "a": "A list of finished public assets to be leased to private companies to raise money",
+   "b": "A digital map on which the ministries plan their infrastructure projects together",
+   "c": "A list of infrastructure projects of the Centre, the States and private companies",
+   "d": "A fund that gives grants to public-private projects that cannot pay for themselves"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The NIP put together projects that cost **more than ₹100 crore each**, both new ones and the expansion of old ones, whether already being built or still at the idea stage. Its final report of April 2020 added up to about **₹111 lakh crore**. It was a plan of projects, **not a budget** of the Centre: the Centre was to carry out 39 per cent, the States 40 per cent and the private sector 21 per cent.\n\n- **Option a** describes the National Monetisation Pipeline.\n- **Option b** describes PM GatiShakti.\n- **Option d** describes Viability Gap Funding.\n\n**What changed after the book:** in January 2026 a separate three-year pipeline of **public-private projects** was announced, with 852 projects worth over ₹17 lakh crore.",
+  "facts": [
+   {
+    "claim": "Final report: Rs 111 lakh crore, projects above Rs 100 crore each, greenfield or brownfield, information from ministries, States and private sector; shares 39%, 40% and 21%",
+    "basis": "PIB, Task Force on National Infrastructure Pipeline presents its Final Report, 29 April 2020: https://pib.gov.in/PressReleasePage.aspx?PRID=1619236"
+   },
+   {
+    "claim": "Three-year PPP pipeline: 852 projects, over Rs 17 lakh crore",
+    "basis": "Akashvani News, Centre creates three-year PPP project pipeline worth Rs 17 lakh crore, January 2026: https://www.newsonair.gov.in/centre-creates-three-year-ppp-project-pipeline-worth-rs-17-lakh-crore-rupees-as-announced-in-budget-2025-26"
+   }
+  ]
+ },
+ {
+  "id": "n59-4",
+  "point": "59.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the National Monetisation Pipeline 2.0 (2025-26 to 2029-30), consider the following statements:\n\n1. It leaves out the outright sale of land when the money earned is not used to develop a similar asset.\n\n2. Money that a private partner is to invest in a project counts towards its total.\n\n3. A part of the proceeds is expected to go to State Governments.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Monetisation here means using the value of **assets that already exist** to pay for **new infrastructure**, for example by giving them to a private partner for a limited period.\n\n- **Statement 1: correct.** Its focus is **core assets**, those that give a service to the public. Land and buildings are included where the project **develops them further**.\n- **Statement 2: correct.** So the total is not the same as the **cash the Government receives**. A large part is the private partner's own spending on the asset.\n- **Statement 3: correct.** This comes mainly from **royalties on mines and coal**. Other parts go to the Centre, to public sector companies and port authorities, and to private investment.\n\n**What changed after the book:** NITI Aayog published this second pipeline in **February 2026**. The Budget for 2025-26 had spoken of ₹10 lakh crore. The published target is about **₹16.72 lakh crore**, with private investment counted in.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Monetisation Pipeline 2.0 (2025-26 to 2029-30), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It leaves out the outright sale of land when the money earned is not used to develop a similar asset.",
+     "truth": true,
+     "why": "Its focus is **core assets**, those that give a service to the public. Land and buildings are included where the project **develops them further**."
+    },
+    {
+     "label": "2",
+     "text": "Money that a private partner is to invest in a project counts towards its total.",
+     "truth": true,
+     "why": "So the total is not the same as the **cash the Government receives**. A large part is the private partner's own spending on the asset."
+    },
+    {
+     "label": "3",
+     "text": "A part of the proceeds is expected to go to State Governments.",
+     "truth": true,
+     "why": "This comes mainly from **royalties on mines and coal**. Other parts go to the Centre, to public sector companies and port authorities, and to private investment."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Pure commercial sale whose proceeds are not used to develop an equivalent asset is outside NMP 2.0; land and buildings included where further development is envisaged; core assets",
+    "basis": "NITI Aayog, National Monetisation Pipeline 2.0, February 2026: https://www.niti.gov.in/sites/default/files/2026-02/National-Monetisation-Pipeline.pdf"
+   },
+   {
+    "claim": "Capital investment by the private sector in PPP projects is counted; four heads of allocation, State Consolidated Fund from mines and coal royalty",
+    "basis": "NITI Aayog, National Monetisation Pipeline 2.0, February 2026: https://www.niti.gov.in/sites/default/files/2026-02/National-Monetisation-Pipeline.pdf"
+   },
+   {
+    "claim": "Main objective is to reinvest the proceeds in new infrastructure; Budget 2025-26 estimate of Rs 10 lakh crore; target of Rs 16.72 lakh crore from 12 ministries",
+    "basis": "NITI Aayog, National Monetisation Pipeline 2.0, February 2026: https://www.niti.gov.in/sites/default/files/2026-02/National-Monetisation-Pipeline.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n59-5",
+  "point": "59.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the PM GatiShakti National Master Plan, consider the following statements:\n\n1. It has its own budget, from which it pays for the projects planned on its platform.\n\n2. Private companies are not allowed to use any of the data on its platform.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "PM GatiShakti, launched in October 2021, puts the data of ministries and States on **one digital map**, so that roads, railways, ports and waterways are planned together.\n\n- **Statement 1: not correct.** It is a **planning framework** without separate money. Each project is approved and paid for by the ministry or State concerned.\n- **Statement 2: not correct.** In **October 2025** the platform was opened to them for selected **non-sensitive** data, through questions put to the system.\n\nTwo bodies guide it. The **Empowered Group of Secretaries**, chaired by the Cabinet Secretary, oversees the plan. The **Network Planning Group**, made up of the planning heads of the infrastructure ministries, examines project proposals.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the PM GatiShakti National Master Plan, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It has its own budget, from which it pays for the projects planned on its platform.",
+     "truth": false,
+     "why": "It is a **planning framework** without separate money. Each project is approved and paid for by the ministry or State concerned."
+    },
+    {
+     "label": "2",
+     "text": "Private companies are not allowed to use any of the data on its platform.",
+     "truth": false,
+     "why": "In **October 2025** the platform was opened to them for selected **non-sensitive** data, through questions put to the system."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Approval and implementation by the ministries and States under their own budgets; no separate budgetary provision",
+    "basis": "PIB, PM GatiShakti National Master Plan Enables Integrated and Coordinated Infrastructure Planning, 11 August 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297818"
+   },
+   {
+    "claim": "Launched on 13 October 2021; opened to the private sector in October 2025 through a query-based mechanism, selected non-sensitive datasets; EGoS chaired by the Cabinet Secretary; NPG",
+    "basis": "PIB, Five Years of PM GatiShakti: Transforming India's Infrastructure Planning, 12 October 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2322164"
+   }
+  ]
+ },
+ {
+  "id": "n59-6",
+  "point": "59.6",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Body | Main work |\n| --- | --- | --- |\n| 1. | NICDC Logistics Data Services | Tracking the movement of export and import containers |\n| 2. | National Land Monetization Corporation | Earning money from surplus land and buildings of central public sector enterprises |\n| 3. | Public Private Partnership Appraisal Committee | Settling disputes between the government and the private partner during a project |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "All three pairs",
+   "d": "None of the pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The names are close, but the stages of work differ: **appraisal** before a project, **data** while goods move, and **monetisation** of assets that lie unused.\n\n- **Pair 1: correct.** It runs the **Logistics Data Bank**, which gives information on containers across the country. It is an equal joint venture of a Government trust and the Japanese company NEC.\n- **Pair 2: correct.** It is fully owned by the Government and works under the **Department of Public Enterprises**.\n- **Pair 3: not correct.** It **appraises** public-private projects of the Centre, that is, examines them **before** they are approved.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "NICDC Logistics Data Services – Tracking the movement of export and import containers",
+     "truth": true,
+     "why": "It runs the **Logistics Data Bank**, which gives information on containers across the country. It is an equal joint venture of a Government trust and the Japanese company NEC."
+    },
+    {
+     "label": "2",
+     "text": "National Land Monetization Corporation – Earning money from surplus land and buildings of central public sector enterprises",
+     "truth": true,
+     "why": "It is fully owned by the Government and works under the **Department of Public Enterprises**."
+    },
+    {
+     "label": "3",
+     "text": "Public Private Partnership Appraisal Committee – Settling disputes between the government and the private partner during a project",
+     "truth": false,
+     "why": "It **appraises** public-private projects of the Centre, that is, examines them **before** they are approved."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Body",
+    "Main work"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Joint venture of NICDIT and NEC Corporation, 50:50; Logistics Data Bank; export-import container visibility",
+    "basis": "NICDC Logistics Data Services, home page: https://nldsl.in/"
+   },
+   {
+    "claim": "Wholly owned Government enterprise under the Department of Public Enterprises for monetisation of surplus land and building assets",
+    "basis": "PIB, NLMC holds 22nd Board Meeting, 26 November 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2341730"
+   },
+   {
+    "claim": "PPPAC set up for the appraisal of PPP projects in the Central Sector",
+    "basis": "Public Private Partnerships in India, Public Private Partnership Appraisal Committee (PPPAC): https://www.pppinindia.gov.in/pppac"
+   }
+  ]
+ },
+ {
+  "id": "n59-7",
+  "point": "59.7",
+  "asOf": "2026-12-22",
+  "stem": "In the award of public projects, what does the \"Swiss challenge\" method mean?",
+  "options": {
+   "a": "The project goes to the bidder who asks for the smallest grant from the government.",
+   "b": "A company proposes a project on its own, others may make a better offer, and the first company may then match it.",
+   "c": "Bidders first show their technical ability, and the price offers of only those who qualify are opened after that.",
+   "d": "The government and a private company share the cost of the project equally."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The method begins with an **unsolicited proposal**, one that a private company makes without being asked. The authority publishes it and invites others to do better. The first company then gets the **right to match** the best offer and win the contract.\n\n- **Option a** is bidding for the lowest grant.\n- **Option c** is bidding in two steps, ability first and price later.\n- **Option d** describes cost sharing, not a way of choosing a partner.\n\nThe method rewards new ideas, but the first company knows far more about the project than its rivals. For this reason the **Kelkar Committee** (2015) said that such proposals may be **actively discouraged**.",
+  "facts": [
+   {
+    "claim": "Authority publishes the unsolicited bid and invites others to match or exceed it; the original proponent may counter-match",
+    "basis": "Gowling WLG, The Swiss Auction Challenge system, 2017: https://gowlingwlg.com/en/insights-resources/articles/2017/the-swiss-auction-challenge-system"
+   },
+   {
+    "claim": "Unsolicited proposals (\"Swiss Challenge\") may be actively discouraged as they bring information asymmetries (para 6.2.7)",
+    "basis": "Report of the Committee on Revisiting and Revitalising the PPP Model of Infrastructure (Kelkar Committee), November 2015: https://www.pppinindia.gov.in/report/Report%20of%20the%20Committee%20on%20Revisiting%20%26%20Revitalizing%20the%20Public%20Private%20Partnership%20Model%20of%20Infrastructure%20(Kelkar%20Committee%20Report).pdf_1685171086.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n59-8",
+  "point": "59.8",
+  "asOf": "2026-12-22",
+  "stem": "In October 2026, the Cabinet approved the setting up of an Integrated Transport & Logistics Authority (ITLA). Which one of the following is among its planned functions?",
+  "options": {
+   "a": "To give financial approval to transport projects of ₹500 crore or more",
+   "b": "To build and run the logistics parks and ports for which the Centre pays",
+   "c": "To fix the freight rates and passenger fares of road, rail and air transport",
+   "d": "To prepare a national transport master plan for ten years or more"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "ITLA is planned as the **top body for planning** transport and logistics together. Its master plan is to cover roads, railways, ports, aviation, waterways, city transport and logistics.\n\n- **Option a** is wrong because ITLA is to do only the **technical appraisal** of central projects of ₹500 crore or more. The financial appraisal stays with the present system.\n- **Options b and c** are wrong because its approved work is planning, research, appraisal, monitoring and data. Building projects and fixing fares are not on the list.\n\nIt is also to build a **National Transport Data Repository** from sources such as e-way bills, FASTag and the Vahan vehicle register.",
+  "facts": [
+   {
+    "claim": "Apex body; National Transport Master Plan of ten years or more; technical appraisal of projects of Rs 500 crore or more, financial appraisal through existing mechanisms; National Transport Data Repository",
+    "basis": "Prime Minister of India, Cabinet approves setting up of Integrated Transport & Logistics Authority, 6 October 2026: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-setting-up-of-integrated-transport-logistics-authority/"
+   }
+  ]
+ }
+]

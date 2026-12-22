@@ -1,0 +1,1437 @@
+[
+ {
+  "id": "n61-1",
+  "point": "61.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Ayush sector in India, consider the following statements:\n\n1. Homoeopathy has a national commission of its own, separate from the one for systems such as Ayurveda, Siddha and Unani.\n\n2. The National Ayush Mission is a centrally sponsored scheme carried out through the State and Union Territory governments.\n\n3. The Global Traditional Medicine Centre of the World Health Organization is located in Gujarat.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Ayush stands for a family of systems and not for one. Homoeopathy has a law and a commission of its own. Ayurveda, Siddha, Unani and Sowa-Rigpa share the other one.\n\n- **Statement 1: correct.** Two Acts of 2020 set up two bodies: the National Commission for **Indian System of Medicine** and the National Commission for **Homoeopathy**.\n- **Statement 2: correct.** The Centre gives money on the basis of the annual action plan of each State. The other schemes of the Ministry of Ayush are central sector schemes.\n- **Statement 3: correct.** It was set up in **Jamnagar** in 2022 with support from the Government of India.\n\n**What changed after the book:** the Union Budget 2026-27 announced three new All India Institutes of Ayurveda and an upgrade of the Jamnagar centre.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Ayush sector in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Homoeopathy has a national commission of its own, separate from the one for systems such as Ayurveda, Siddha and Unani.",
+     "truth": true,
+     "why": "Two Acts of 2020 set up two bodies: the National Commission for **Indian System of Medicine** and the National Commission for **Homoeopathy**."
+    },
+    {
+     "label": "2",
+     "text": "The National Ayush Mission is a centrally sponsored scheme carried out through the State and Union Territory governments.",
+     "truth": true,
+     "why": "The Centre gives money on the basis of the annual action plan of each State. The other schemes of the Ministry of Ayush are central sector schemes."
+    },
+    {
+     "label": "3",
+     "text": "The Global Traditional Medicine Centre of the World Health Organization is located in Gujarat.",
+     "truth": true,
+     "why": "It was set up in **Jamnagar** in 2022 with support from the Government of India."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The National Commission for Indian System of Medicine and the National Commission for Homoeopathy were established under separate Acts of 2020; the first frames rules for Ayurveda, Siddha and Unani education, the second for homoeopathy.",
+    "basis": "PIB (Ministry of Ayush), \"Steps Taken to Promote Ayush Medicine\", 4 August 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294220"
+   },
+   {
+    "claim": "The Ministry of Ayush implements one Centrally Sponsored Scheme, the National Ayush Mission, through State and UT governments on the basis of their State Annual Action Plans, and six Central Sector schemes. Budget 2026-27 focus areas: three new All India Institutes of Ayurveda and upgrading of the WHO Global Traditional Medicine Centre in Jamnagar.",
+    "basis": "PIB (Ministry of Ayush), \"Focus Areas for Strengthening Ayush Sector\", 11 August 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297703"
+   },
+   {
+    "claim": "WHO established the Global Traditional Medicine Centre in 2022 with foundational support from the Government of India; it is outposted to Jamnagar, Gujarat.",
+    "basis": "World Health Organization, \"WHO Global Traditional Medicine Centre\": https://www.who.int/initiatives/who-global-traditional-medicine-centre"
+   }
+  ]
+ },
+ {
+  "id": "n61-2",
+  "point": "61.3",
+  "asOf": "2026-12-22",
+  "stem": "According to the National Health Policy, 2017, what was to remain the main source of money for health care?",
+  "options": {
+   "a": "Premiums paid by families to private insurers",
+   "b": "Fees paid by patients at public hospitals",
+   "c": "Loans and grants from foreign agencies",
+   "d": "General taxation by the government"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The policy says that **general taxation** will remain the \"predominant means for financing care\". One reason in its favour is fairness: people pay tax according to their means when they are well, and do not face a large bill when they fall ill. The policy wanted public health expenditure to rise to **2.5 per cent of GDP** by 2025, and up to two-thirds or more of the resources to go to **primary care**.\n\n- **Premiums, patient fees and foreign money (a, b and c):** the policy does not make any of these the main source. It adds that the government could consider taxes on goods that harm health, such as tobacco and alcohol, and use funds of corporate social responsibility.\n\nIn July 2026, when asked in Parliament about the 2.5 per cent target, the Health Ministry's answer still referred to this policy.",
+  "facts": [
+   {
+    "claim": "Para 3.1: raising public health expenditure to 2.5% of GDP in a time bound manner; \"General taxation will remain the predominant means for financing care\"; possible taxes on tobacco, alcohol and foods having a negative impact on health; CSR funds. Para 12: major proportion (up to two-thirds or more) of resources to primary care.",
+    "basis": "Ministry of Health and Family Welfare, National Health Policy 2017, paras 3.1 and 12: https://nhsrcindia.org/sites/default/files/2021-07/National%20Health%20Policy%202017%20%28English%29%20.pdf"
+   },
+   {
+    "claim": "The reply of 31 July 2026 on the 2.5 per cent target describes the National Health Policy formulated in 2017.",
+    "basis": "Ministry of Health and Family Welfare, Lok Sabha Unstarred Question No. 2255, answered on 31 July 2026: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2255_IXyPO7.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n61-3",
+  "point": "61.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the price control of medicines under the Drugs (Prices Control) Order, 2013, consider the following statements:\n\n1. The ceiling price of an essential medicine is fixed on the basis of its cost of production.\n\n2. In the public interest, a price can also be fixed for a medicine that is not on the list of essential medicines.\n\n3. A company may not raise the maximum retail price of a medicine outside the list by more than 10 per cent in twelve months.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "There are two groups. **Scheduled** medicines, taken from the National List of Essential Medicines, have a ceiling price. For the **rest**, companies set the price, but the yearly increase is limited.\n\n- **Statement 1: not correct.** It is based on **market prices**. The simple average is taken of the prices to retailers of all brands and generic versions with a market share of at least 1 per cent, and 16 per cent is added as the retailer's margin.\n- **Statement 2: correct.** The Order allows this for **any drug** in extraordinary circumstances. The Centre has passed this power on to the National Pharmaceutical Pricing Authority (NPPA).\n- **Statement 3: correct.** Prices of these non-scheduled medicines are not fixed as a rule, but their rise is **watched** against this limit.\n\n**What changed after the book:** in October 2026 the NPPA used the public interest power to cap the trade margin on 137 cancer medicines outside the list at 30 per cent of the retail price. New prices applied from 9 November 2026. A trial in 2019 had capped the margin on 42 cancer medicines in the same way.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the price control of medicines under the Drugs (Prices Control) Order, 2013, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The ceiling price of an essential medicine is fixed on the basis of its cost of production.",
+     "truth": false,
+     "why": "It is based on **market prices**. The simple average is taken of the prices to retailers of all brands and generic versions with a market share of at least 1 per cent, and 16 per cent is added as the retailer's margin."
+    },
+    {
+     "label": "2",
+     "text": "In the public interest, a price can also be fixed for a medicine that is not on the list of essential medicines.",
+     "truth": true,
+     "why": "The Order allows this for **any drug** in extraordinary circumstances. The Centre has passed this power on to the National Pharmaceutical Pricing Authority (NPPA)."
+    },
+    {
+     "label": "3",
+     "text": "A company may not raise the maximum retail price of a medicine outside the list by more than 10 per cent in twelve months.",
+     "truth": true,
+     "why": "Prices of these non-scheduled medicines are not fixed as a rule, but their rise is **watched** against this limit."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Para 4: ceiling price = average price to retailer of all brands and generic versions with a market share of 1 per cent or more, plus a 16 per cent margin to the retailer. Para 19: in extraordinary circumstances and in public interest, the Government may fix the ceiling or retail price of any drug. Para 20: no manufacturer may increase the MRP by more than 10 per cent during the preceding twelve months.",
+    "basis": "Drugs (Prices Control) Order, 2013, paras 2, 4, 19 and 20 (copy of the Department of Pharmaceuticals): https://pharma-dept.gov.in/sites/default/files/DPCO2013_0.pdf"
+   },
+   {
+    "claim": "Powers under several paragraphs, including para 19, are delegated to the NPPA; the order of 17 October 2026 invokes para 19 for 137 non-scheduled anti-cancer drugs and caps the trade margin at 30 per cent.",
+    "basis": "National Pharmaceutical Pricing Authority, S.O. 5690(E), 17 October 2026, Gazette of India (copy on astellas.com): https://www.astellas.com/content/dam/astellas-com/global/en/documents/gazette-copy-india.pdf"
+   },
+   {
+    "claim": "The 2019 pilot capped trade margins for 42 anti-cancer drugs at 30 per cent.",
+    "basis": "Akashvani News, \"NPPA undertakes Trade Margin Rationalisation for 137 non-scheduled anti-cancer drugs in public interest\", October 2026: https://newsonair.gov.in/nppa-undertakes-trade-margin-rationalisation-for-137-non-scheduled-anti-cancer-drugs-in-public-interest/"
+   },
+   {
+    "claim": "The NPPA capped the trade margin at 30% of the Maximum Retail Price under paragraph 19; revised prices effective from 9 November 2026.",
+    "basis": "PIB (Department of Pharmaceuticals), \"Trade Margin Rationalisation on 137 Anti-Cancer Drugs\", 17 October 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2324743"
+   }
+  ]
+ },
+ {
+  "id": "n61-4",
+  "point": "61.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Pradhan Mantri Bhartiya Janaushadhi Pariyojana, consider the following statements:\n\n1. It is a scheme of the Department of Pharmaceuticals and not of the Health Ministry.\n\n2. A person with a degree or diploma in pharmacy can apply to open a Jan Aushadhi Kendra.\n\n3. Each batch of medicine is tested in an accredited laboratory before it goes to the Kendras.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The scheme sells **generic** medicines, that is, medicines under their chemical name and without the cost of a brand. They are about 50 to 80 per cent cheaper than the leading brands. Low price often raises a doubt about quality, which is why testing of every batch is a part of the scheme.\n\n- **Statement 1: correct.** The department is part of the **Ministry of Chemicals and Fertilizers**. Its agency, the Pharmaceuticals and Medical Devices Bureau of India, buys the medicines and supplies them.\n- **Statement 2: correct.** The scheme works like a **franchise**. Someone without this qualification can also apply after employing a qualified pharmacist.\n- **Statement 3: correct.** Medicines are bought from suppliers certified for WHO good manufacturing practices, and every batch is then tested in laboratories accredited by NABL, the national body for laboratories.\n\nThe Kendras also sell medical devices and consumables, including sanitary pads at ₹1 each.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Pradhan Mantri Bhartiya Janaushadhi Pariyojana, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is a scheme of the Department of Pharmaceuticals and not of the Health Ministry.",
+     "truth": true,
+     "why": "The department is part of the **Ministry of Chemicals and Fertilizers**. Its agency, the Pharmaceuticals and Medical Devices Bureau of India, buys the medicines and supplies them."
+    },
+    {
+     "label": "2",
+     "text": "A person with a degree or diploma in pharmacy can apply to open a Jan Aushadhi Kendra.",
+     "truth": true,
+     "why": "The scheme works like a **franchise**. Someone without this qualification can also apply after employing a qualified pharmacist."
+    },
+    {
+     "label": "3",
+     "text": "Each batch of medicine is tested in an accredited laboratory before it goes to the Kendras.",
+     "truth": true,
+     "why": "Medicines are bought from suppliers certified for WHO good manufacturing practices, and every batch is then tested in laboratories accredited by NABL, the national body for laboratories."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The scheme is implemented by the Pharmaceuticals and Medical Devices Bureau of India (PMBI) under the Department of Pharmaceuticals; franchisee-like model open to an individual with a D. Pharma or B. Pharma, or a person or organisation employing a qualified pharmacist; prices about 50% to 80% lower than leading branded products; sanitary pads at ₹1 per pad.",
+    "basis": "Department of Pharmaceuticals, Annual Report 2025-26, chapter 4, sections 4.1.1 to 4.1.3: https://pharma-dept.gov.in/sites/default/files/Annual%20Report%202025-26.pdf"
+   },
+   {
+    "claim": "Medicines are procured from WHO-GMP certified suppliers, and each batch is tested at laboratories accredited by NABL before being sent to the Kendras.",
+    "basis": "Department of Pharmaceuticals, Annual Report 2025-26, chapter 4, section 4.1.7: https://pharma-dept.gov.in/sites/default/files/Annual%20Report%202025-26.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n61-5",
+  "point": "61.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the National Health Mission, consider the following statements:\n\n1. Its rural and urban sub-missions were both launched in 2005.\n\n2. The Centre supports a State under it on the basis of a Programme Implementation Plan sent by that State.\n\n3. Programmes against tuberculosis and leprosy are carried out under it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Public health is mainly the work of the States, so the Mission gives them money and technical help and lets them **plan** according to their needs. It is an umbrella: many programmes that are known by their own names, such as those for safe motherhood, vaccination and disease control, run under it.\n\n- **Statement 1: not correct.** The **rural** mission began in 2005. The **urban** mission was approved in May 2013, with a special focus on people in slums.\n- **Statement 2: correct.** Each State puts its needs in this plan, and the Centre records its approval in a document called the **Record of Proceedings**.\n- **Statement 3: correct.** Disease control is one of its parts, along with stronger health systems and the health of mothers, children and adolescents.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Health Mission, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its rural and urban sub-missions were both launched in 2005.",
+     "truth": false,
+     "why": "The **rural** mission began in 2005. The **urban** mission was approved in May 2013, with a special focus on people in slums."
+    },
+    {
+     "label": "2",
+     "text": "The Centre supports a State under it on the basis of a Programme Implementation Plan sent by that State.",
+     "truth": true,
+     "why": "Each State puts its needs in this plan, and the Centre records its approval in a document called the **Record of Proceedings**."
+    },
+    {
+     "label": "3",
+     "text": "Programmes against tuberculosis and leprosy are carried out under it.",
+     "truth": true,
+     "why": "Disease control is one of its parts, along with stronger health systems and the health of mothers, children and adolescents."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The National Rural Health Mission was launched in 2005 for the rural population; under the Mission's National Tuberculosis Elimination Programme, TB incidence has come down.",
+    "basis": "PIB (Ministry of Health and Family Welfare), \"Achievements under National Health Mission (2021-24): A Milestone in Improving India's Public Health Outcomes\", 22 January 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2095062"
+   },
+   {
+    "claim": "The National Urban Health Mission was approved on 1 May 2013 as a sub-mission under the overarching National Health Mission, with special focus on the slum and vulnerable population.",
+    "basis": "Ministry of Health and Family Welfare, \"Initiatives & Achievements-2025\", January 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611749801.pdf"
+   },
+   {
+    "claim": "States get technical and financial support on the basis of proposals in their Programme Implementation Plans; approval is given in the form of Record of Proceedings.",
+    "basis": "Ministry of Health and Family Welfare, Lok Sabha Unstarred Question No. 2255, answered on 31 July 2026: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2255_IXyPO7.pdf"
+   },
+   {
+    "claim": "The National Leprosy Eradication Programme is a centrally sponsored scheme under the umbrella of the National Health Mission.",
+    "basis": "PIB (Ministry of Health and Family Welfare), \"Update on NLEP\", 10 March 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2237746"
+   }
+  ]
+ },
+ {
+  "id": "n61-6",
+  "point": "61.7",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Initiative | What it is about |\n| --- | --- | --- |\n| 1. | LaQshya | Quality of care in labour rooms and maternity operation theatres |\n| 2. | Pradhan Mantri Surakshit Matritva Abhiyan | Cash help to mothers for giving birth in a hospital |\n| 3. | MusQan | Child-friendly services in public health facilities |\n| 4. | Mothers' Absolute Affection (MAA) | Promotion of breastfeeding |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 3 and 4 only",
+   "c": "3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Place each programme on the path from pregnancy to childhood: **check-up** in pregnancy, **safe birth**, then **feeding and care** of the child.\n\n- **Pair 1: correct.** It is a **quality** programme for the place of birth, so that women get safe and respectful care during delivery.\n- **Pair 2: not correct.** This drive offers a **free check-up during pregnancy** on the 9th of every month at government health facilities. Cash help linked to birth in a health facility comes from Janani Suraksha Yojana.\n- **Pair 3: correct.** It does for the care of newborns and children what LaQshya does for the labour room.\n- **Pair 4: correct.** It promotes an early start, and breast milk alone for the first six months.\n\n**What changed after the book:** in June 2026 the programmes of home visits for newborns and for young children were joined into one, the Samagra Shishu Bal Swasthya Karyakram, for children from birth to 36 months.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "LaQshya – Quality of care in labour rooms and maternity operation theatres",
+     "truth": true,
+     "why": "It is a **quality** programme for the place of birth, so that women get safe and respectful care during delivery."
+    },
+    {
+     "label": "2",
+     "text": "Pradhan Mantri Surakshit Matritva Abhiyan – Cash help to mothers for giving birth in a hospital",
+     "truth": false,
+     "why": "This drive offers a **free check-up during pregnancy** on the 9th of every month at government health facilities. Cash help linked to birth in a health facility comes from Janani Suraksha Yojana."
+    },
+    {
+     "label": "3",
+     "text": "MusQan – Child-friendly services in public health facilities",
+     "truth": true,
+     "why": "It does for the care of newborns and children what LaQshya does for the labour room."
+    },
+    {
+     "label": "4",
+     "text": "Mothers' Absolute Affection (MAA) – Promotion of breastfeeding",
+     "truth": true,
+     "why": "It promotes an early start, and breast milk alone for the first six months."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Initiative",
+    "What it is about"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "LaQshya improves the quality of care in labour rooms and maternity operation theatres so that pregnant women receive respectful and quality care. Janani Suraksha Yojana drives institutional deliveries with cash incentives.",
+    "basis": "PIB (Ministry of Health and Family Welfare), \"Steps taken for Reducing Maternal Mortality\", 13 March 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2239637"
+   },
+   {
+    "claim": "Pradhan Mantri Surakshit Matritva Abhiyan provides fixed day, free of cost, assured and quality antenatal care on the 9th day of every month.",
+    "basis": "PIB (Ministry of Health and Family Welfare), \"Update on Pradhan Mantri Surakshit Matritva Abhiyan\", 31 July 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2292344"
+   },
+   {
+    "claim": "MusQan, launched on 17 September 2021, is for child friendly services in public health facilities. Mothers' Absolute Affection (MAA) is to improve breastfeeding, with exclusive breastfeeding for the first six months.",
+    "basis": "Ministry of Health and Family Welfare, \"Initiatives & Achievements-2024\", January 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jan/doc202513480101.pdf"
+   },
+   {
+    "claim": "SSBSK, launched on 29 June 2026, integrates Home-Based Newborn Care and Home-Based Care for Young Child, from birth to 36 months of age.",
+    "basis": "PIB (Ministry of Health and Family Welfare), \"Union Health Minister Shri Jagat Prakash Nadda Launches Samagra Shishu Bal Swasthya Karyakram (SSBSK) at the 16th CCHFW Meeting\", 29 June 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2279075"
+   }
+  ]
+ },
+ {
+  "id": "n61-7",
+  "point": "61.8",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Pradhan Mantri Matru Vandana Yojana, consider the following statements:\n\n1. The money is meant to make up in part for the wages that a woman loses, so that she can rest before and after the birth of her first child.\n\n2. For a second child, the benefit is given if that child is a girl.\n\n3. It is run by the Ministry of Health and Family Welfare.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Many women in informal work get no paid leave. This scheme is a **cash transfer** that supports rest and nutrition around childbirth. The money goes directly to a bank or post office account linked with Aadhaar. The extra condition for the second child is meant to promote a positive attitude towards daughters.\n\n- **Statement 1: correct.** It is called a **partial compensation for wage loss**. It also encourages check-ups and better food.\n- **Statement 2: correct.** A mother gets **₹6,000 in one instalment** after the birth of a second child who is a girl. For the first child, boy or girl, it is ₹5,000 in two instalments.\n- **Statement 3: not correct.** It belongs to the **Ministry of Women and Child Development**, as a part of Mission Shakti.\n\nDo not mix it up with Janani Suraksha Yojana of the Health Ministry, which promotes birth in a health facility.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Pradhan Mantri Matru Vandana Yojana, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The money is meant to make up in part for the wages that a woman loses, so that she can rest before and after the birth of her first child.",
+     "truth": true,
+     "why": "It is called a **partial compensation for wage loss**. It also encourages check-ups and better food."
+    },
+    {
+     "label": "2",
+     "text": "For a second child, the benefit is given if that child is a girl.",
+     "truth": true,
+     "why": "A mother gets **₹6,000 in one instalment** after the birth of a second child who is a girl. For the first child, boy or girl, it is ₹5,000 in two instalments."
+    },
+    {
+     "label": "3",
+     "text": "It is run by the Ministry of Health and Family Welfare.",
+     "truth": false,
+     "why": "It belongs to the **Ministry of Women and Child Development**, as a part of Mission Shakti."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Cash incentives as partial compensation for wage loss to enable mothers to rest before and after delivery of the first child; centrally sponsored, under Mission Shakti's sub-scheme 'Samarthya'; ₹5,000 in two instalments for the first child and ₹6,000 in one instalment after birth for the second girl child; paid to Aadhaar-seeded bank or post office accounts.",
+    "basis": "PIB (Ministry of Women and Child Development), \"Special Registration Drive for Pradhan Mantri Matru Vandana Yojana Extended Till August 15, 2025\", 4 August 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2152087"
+   },
+   {
+    "claim": "The scheme was running in August 2026 under the Ministry of Women and Child Development.",
+    "basis": "Ministry of Women and Child Development, Lok Sabha Unstarred Question No. 3264, answered on 7 August 2026: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3264_1SXWpO.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n61-8",
+  "point": "61.9",
+  "asOf": "2026-12-22",
+  "stem": "With reference to vaccination in India, consider the following statements:\n\n1. Under the Universal Immunisation Programme, the vaccine against Japanese encephalitis is given in endemic districts and not in the whole country.\n\n2. The HPV vaccination campaign launched in February 2026 gave two doses each to girls and boys.\n\n3. Parents use the eVIN platform to book a vaccination slot for their child.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Vaccines lose their strength outside a fixed temperature range, so a programme needs two kinds of digital tools: one for the **cold chain** and one for the **people**.\n\n- **Statement 1: correct.** The disease is spread by mosquitoes and is found in certain areas. The other vaccines of the programme are given **nationally**.\n- **Statement 2: not correct.** The campaign was for **girls aged 14**, with a **single dose**, free at government facilities. The vaccine protects against the virus types that cause most cervical cancer.\n- **Statement 3: not correct.** eVIN is for the **supply side**: it tracks the stock of vaccines and the temperature at which they are stored. Booking and digital records for a child are on **U-WIN**.\n\n**What changed after the book:** the free HPV campaign against cervical cancer began on 28 February 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to vaccination in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the Universal Immunisation Programme, the vaccine against Japanese encephalitis is given in endemic districts and not in the whole country.",
+     "truth": true,
+     "why": "The disease is spread by mosquitoes and is found in certain areas. The other vaccines of the programme are given **nationally**."
+    },
+    {
+     "label": "2",
+     "text": "The HPV vaccination campaign launched in February 2026 gave two doses each to girls and boys.",
+     "truth": false,
+     "why": "The campaign was for **girls aged 14**, with a **single dose**, free at government facilities. The vaccine protects against the virus types that cause most cervical cancer."
+    },
+    {
+     "label": "3",
+     "text": "Parents use the eVIN platform to book a vaccination slot for their child.",
+     "truth": false,
+     "why": "eVIN is for the **supply side**: it tracks the stock of vaccines and the temperature at which they are stored. Booking and digital records for a child are on **U-WIN**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Universal Immunisation Programme protects against 12 diseases; the Japanese encephalitis vaccine is provided in endemic districts and the rest nationally. eVIN tracks vaccine stock levels and storage temperatures in real time. U-WIN is used to find centres, manage appointments and keep vaccination records.",
+    "basis": "PIB, \"Celebrating the Power of Vaccines\", 17 March 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026320830601.pdf"
+   },
+   {
+    "claim": "HPV campaign launched on 28 February 2026: girls aged 14 years, single dose, free of charge at government facilities; the vaccine covers types 16 and 18, which cause cervical cancer, and types 6 and 11.",
+    "basis": "PIB, \"Cervical Cancer Vaccination Campaign Launched\", 28 February 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026228807201.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n61-9",
+  "point": "61.10",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the health of adolescents in India, consider the following statements:\n\n1. Rashtriya Kishor Swasthya Karyakram covers boys as well as girls aged 10 to 19 years.\n\n2. In January 2026, the Supreme Court held that the right to menstrual health is a part of the right to life under Article 21.\n\n3. Mission Poshan 2.0 provides supplementary nutrition to adolescent girls in every district of the country.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Adolescence has health needs of its own, so the national programme looks at six areas: nutrition, sexual and reproductive health, mental health, injuries and violence, substance misuse, and non-communicable diseases. It depends on prevention and on work in the community, not on clinics alone.\n\n- **Statement 1: correct.** It is for all adolescents, in villages and towns, **in school or out of school**, married or unmarried.\n- **Statement 2: correct.** The Court also told the States to make sure that every school, government or private, has working toilets that are separate for girls and boys, and gives free sanitary napkins.\n- **Statement 3: not correct.** For adolescent girls this is limited to the **Aspirational Districts** and the **North Eastern region**.\n\n**What changed after the book:** the judgment of 30 January 2026 on menstrual health.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the health of adolescents in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Rashtriya Kishor Swasthya Karyakram covers boys as well as girls aged 10 to 19 years.",
+     "truth": true,
+     "why": "It is for all adolescents, in villages and towns, **in school or out of school**, married or unmarried."
+    },
+    {
+     "label": "2",
+     "text": "In January 2026, the Supreme Court held that the right to menstrual health is a part of the right to life under Article 21.",
+     "truth": true,
+     "why": "The Court also told the States to make sure that every school, government or private, has working toilets that are separate for girls and boys, and gives free sanitary napkins."
+    },
+    {
+     "label": "3",
+     "text": "Mission Poshan 2.0 provides supplementary nutrition to adolescent girls in every district of the country.",
+     "truth": false,
+     "why": "For adolescent girls this is limited to the **Aspirational Districts** and the **North Eastern region**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "RKSK, launched on 7 January 2014, is for adolescents aged 10-19 years, rural and urban, in-school and out-of-school, married and unmarried; six thematic domains: nutrition, sexual and reproductive health, mental health, injuries and violence, substance misuse, non-communicable diseases.",
+    "basis": "PIB Backgrounder, \"National Youth Day 2026\", 11 January 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2213415"
+   },
+   {
+    "claim": "The objectives of the programme speak of adolescent girls and boys; it moves from clinic-based curative care to community-based health promotion and prevention.",
+    "basis": "Ministry of Health and Family Welfare, \"Operational Framework: Translating Strategy into Programmes\" (Rashtriya Kishor Swasthya Karyakram), January 2014: https://nhm.gov.in/images/pdf/programmes/RKSK/RKSK_Operational_Framework.pdf"
+   },
+   {
+    "claim": "On 30 January 2026 the Supreme Court held that the right to menstrual health is part of the right to life under Article 21, and directed gender-segregated toilets and free sanitary napkins in schools, government or private.",
+    "basis": "SCC Times, \"Right to Menstrual Health part of Right to Life: SC issues directions on Free Sanitary Pads, Menstrual Hygiene Management corners in schools\", 30 January 2026: https://www.scconline.com/blog/post/2026/01/30/right-to-menstrual-health-part-of-art-21-of-constitution/"
+   },
+   {
+    "claim": "Supplementary nutrition is provided to adolescent girls in Aspirational Districts and the North Eastern Region.",
+    "basis": "Ministry of Women and Child Development, Lok Sabha Unstarred Question No. 1114, answered on 24 July 2026: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1114_RTTMMR.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n61-10",
+  "point": "61.11",
+  "asOf": "2026-12-22",
+  "stem": "With reference to Ayushman Bharat, consider the following statements:\n\n1. Its components include a mission for health infrastructure and a digital health mission.\n\n2. When a State runs PM-JAY in the insurance mode, the State government bears the financial risk of the claims.\n\n3. The services of Ayushman Arogya Mandirs are open to all, and not just to the families covered by PM-JAY.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Think of two levels. The **Mandirs** give care close to home and prevent illness. **PM-JAY** pays for a stay in hospital. A State may run PM-JAY through an insurance company, through a trust, or through a mix of the two.\n\n- **Statement 1: correct.** Its four parts are the Ayushman Arogya Mandirs, the health cover PM-JAY, the infrastructure mission **PM-ABHIM** and the **Ayushman Bharat Digital Mission**.\n- **Statement 2: not correct.** In this mode the State pays a premium for each family and the **insurance company** settles the claims, so the risk lies with the company. In the **trust mode** the State agency pays the hospitals itself, and the government bears the risk.\n- **Statement 3: correct.** Primary care at these centres is **universal and free**. PM-JAY, on the other hand, is for families on its list and for people aged 70 and above.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Ayushman Bharat, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its components include a mission for health infrastructure and a digital health mission.",
+     "truth": true,
+     "why": "Its four parts are the Ayushman Arogya Mandirs, the health cover PM-JAY, the infrastructure mission **PM-ABHIM** and the **Ayushman Bharat Digital Mission**."
+    },
+    {
+     "label": "2",
+     "text": "When a State runs PM-JAY in the insurance mode, the State government bears the financial risk of the claims.",
+     "truth": false,
+     "why": "In this mode the State pays a premium for each family and the **insurance company** settles the claims, so the risk lies with the company. In the **trust mode** the State agency pays the hospitals itself, and the government bears the risk."
+    },
+    {
+     "label": "3",
+     "text": "The services of Ayushman Arogya Mandirs are open to all, and not just to the families covered by PM-JAY.",
+     "truth": true,
+     "why": "Primary care at these centres is **universal and free**. PM-JAY, on the other hand, is for families on its list and for people aged 70 and above."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "\"Ayushman Bharat comprises of four components\": Ayushman Arogya Mandir, PM-JAY, PM-ABHIM and the Ayushman Bharat Digital Mission; PM-JAY gives cover for secondary and tertiary care hospitalisation, and covers people of age 70 and above irrespective of socio-economic status.",
+    "basis": "Ministry of Health and Family Welfare, \"Initiatives & Achievements-2025\", January 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611749801.pdf"
+   },
+   {
+    "claim": "Insurance mode: the State Health Agency pays a premium per family to an insurance company, which settles the claims and bears the financial risk. Trust mode: the financial risk is borne by the Government. States may choose insurance, trust or mixed mode.",
+    "basis": "Comptroller and Auditor General of India, Report No. 11 of 2023, chapter I, section 1.5, \"Implementation modes\": https://cag.gov.in/uploads/download_audit_report/2023/05_Chapter-I-064d22bab3c48e1.32160901.pdf"
+   },
+   {
+    "claim": "Services of Ayushman Arogya Mandirs \"are universal, free, and closer to the community\".",
+    "basis": "PIB (Ministry of Health and Family Welfare), \"Steps taken to strengthen the public healthcare system\", 8 August 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2154166"
+   }
+  ]
+ },
+ {
+  "id": "n61-11",
+  "point": "61.12",
+  "asOf": "2026-12-22",
+  "stem": "With reference to health programmes against diseases in India, consider the following statements:\n\n1. The elimination of leprosy as a public health problem, which India reached in 2005, meant that new cases had stopped.\n\n2. Under Ni-kshay Poshan Yojana, people with tuberculosis get money for their nutrition during treatment.\n\n3. The National Sickle Cell Anaemia Elimination Mission, launched in 2023, set out to screen people up to the age of 40.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Do not read \"eliminated\" as \"gone\". For many diseases it means that cases are **below a fixed level**. The work must then go on, with early detection, treatment and an end to the stigma that keeps people away from care.\n\n- **Statement 1: not correct.** \"Elimination\" here has a technical meaning: **less than one case per 10,000 people** at the national level. New cases are still found every year, and some States and districts are above the limit.\n- **Statement 2: correct.** Good food helps recovery. The money goes directly to the bank account of the person under treatment.\n- **Statement 3: correct.** Sickle cell disease is **inherited** and does not spread by contact. Screening tells people whether they carry the gene, so that they can take informed decisions. The aim is to eliminate it by 2047.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to health programmes against diseases in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The elimination of leprosy as a public health problem, which India reached in 2005, meant that new cases had stopped.",
+     "truth": false,
+     "why": "\"Elimination\" here has a technical meaning: **less than one case per 10,000 people** at the national level. New cases are still found every year, and some States and districts are above the limit."
+    },
+    {
+     "label": "2",
+     "text": "Under Ni-kshay Poshan Yojana, people with tuberculosis get money for their nutrition during treatment.",
+     "truth": true,
+     "why": "Good food helps recovery. The money goes directly to the bank account of the person under treatment."
+    },
+    {
+     "label": "3",
+     "text": "The National Sickle Cell Anaemia Elimination Mission, launched in 2023, set out to screen people up to the age of 40.",
+     "truth": true,
+     "why": "Sickle cell disease is **inherited** and does not spread by contact. Screening tells people whether they carry the gene, so that they can take informed decisions. The aim is to eliminate it by 2047."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "India attained elimination of leprosy as a public health problem at the national level in 2005; 91,783 new cases were detected in 2025-26; Chhattisgarh, Jharkhand, Odisha, Maharashtra and Chandigarh are yet to reach the elimination target.",
+    "basis": "PIB (Ministry of Health and Family Welfare), \"Nava Raipur Hosts Critical Regional Workshop as Union Health Ministry Strengthens Field Strategies for a Leprosy-Free India\", 12 June 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2272269"
+   },
+   {
+    "claim": "Elimination of leprosy means less than 1 case per 10,000 population.",
+    "basis": "PIB, \"India's Health Transformation\", 6 June 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc202666885701.pdf"
+   },
+   {
+    "claim": "Through the Ni-kshay Poshan Yojana, eligible patients receive financial assistance towards nutritional requirements during treatment.",
+    "basis": "PIB (Ministry of Health and Family Welfare), \"India Makes Major Strides Towards TB Elimination: 38% Decline in TB Mortality, 94% Treatment Success Rate\", 12 November 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335615"
+   },
+   {
+    "claim": "Ni-kshay Poshan Yojana money is paid by direct benefit transfer.",
+    "basis": "Central TB Division, Ministry of Health and Family Welfare, \"TB Mukt Bharat Abhiyaan\" (guidance for the 100 Days Campaign of 2026): https://tbcindia.mohfw.gov.in/wp-content/uploads/2026/03/TB-Mukt-Bharat-Abhiyan-Campaign-2026-v6.pdf"
+   },
+   {
+    "claim": "The National Sickle Cell Anaemia Elimination Mission was launched on 1 July 2023; it targets the screening of about 7 crore people under 40 years of age and elimination by 2047; the disease is genetic.",
+    "basis": "PIB (Ministry of Health and Family Welfare), \"Prime Minister launches National Sickle Cell Anaemia Elimination Mission from Shahdol, Madhya Pradesh\", 1 July 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1936735"
+   }
+  ]
+ },
+ {
+  "id": "n61-12",
+  "point": "61.13",
+  "asOf": "2026-12-22",
+  "stem": "The Government of India set up INSACOG, a group of laboratories, in December 2020 mainly to",
+  "options": {
+   "a": "track changes in the genome of the coronavirus",
+   "b": "buy Covid-19 vaccines from companies in other countries",
+   "c": "arrange the supply of medical oxygen to hospitals",
+   "d": "approve private hospitals for treating Covid-19 patients"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "INSACOG is the **Indian SARS-CoV-2 Genomics Consortium**. A virus changes as it spreads, and some changes make it spread faster. Reading its genome in samples from many places shows early which **variant** is growing. The Department of Biotechnology coordinated the group, along with the Health Ministry, the Indian Council of Medical Research (ICMR) and the Council of Scientific and Industrial Research (CSIR). It began with ten laboratories, soon after a new variant had been found in the United Kingdom.\n\n- **Vaccines, oxygen and hospitals (b, c and d):** these were also a part of the response to Covid-19, but they are not the work of a chain of genome laboratories.",
+  "facts": [
+   {
+    "claim": "The overall aim of the consortium is \"to monitor the genomic variations in the SARS-CoV-2 on a regular basis through a multi-laboratory network\"; 10 laboratories; coordinated by the Department of Biotechnology along with the Health Ministry, ICMR and CSIR; launched against the backdrop of a new variant in the UK.",
+    "basis": "PIB (Ministry of Science and Technology), \"Indian SARS-CoV-2 Genomic Consortia (INSACOG) launched, coordinated by Department of Biotechnology (DBT) along with MoH&FW, ICMR, and CSIR\", 30 December 2020: https://pib.gov.in/PressReleasePage.aspx?PRID=1684782"
+   }
+  ]
+ },
+ {
+  "id": "n61-13",
+  "point": "61.14",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn the Economic Survey 2021-22, the \"Agile\" approach to policy means making a detailed plan at the start and keeping to it.\n\n**Statement II:**  \nThe \"Barbell strategy\" described in that Survey joined safety nets for vulnerable groups with a flexible policy response that was changed as new information came in.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "When the future is very uncertain, as in a pandemic, nobody can write a full plan in advance. **Agile** policy takes short steps, looks at the results and adjusts. The Survey said that quick data, such as tax collections, power use and mobility, made this work much better.\n\n- **Statement I: not correct.** That is the **Waterfall** approach. It assumes that everything can be known at the beginning. The Survey gives five-year plans and rigid urban master plans as examples.\n- **Statement II: correct.** One end of the bar protects people against the worst outcome. The other end moves step by step.\n\nAgile makes a government quick to respond, but it does not predict what will happen. This is why the Survey said that the other end of the barbell, the safety nets, was also needed.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In the Economic Survey 2021-22, the \"Agile\" approach to policy means making a detailed plan at the start and keeping to it.",
+     "truth": false,
+     "why": "That is the **Waterfall** approach. It assumes that everything can be known at the beginning. The Survey gives five-year plans and rigid urban master plans as examples."
+    },
+    {
+     "label": "2",
+     "text": "The \"Barbell strategy\" described in that Survey joined safety nets for vulnerable groups with a flexible policy response that was changed as new information came in.",
+     "truth": true,
+     "why": "One end of the bar protects people against the worst outcome. The other end moves step by step."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Para 1.17: \"Barbell Strategy\" that combined a bouquet of safety-nets for vulnerable sections with a flexible policy response based on a Bayesian updating of information. Para 1.18: Agile assesses outcomes in short iterations and constantly adjusts; Waterfall entails a detailed initial assessment followed by a rigid upfront plan, as in five-year plans and urban master-plans.",
+    "basis": "Economic Survey 2021-22, chapter 1, \"State of the Economy\", paras 1.17 to 1.20: https://www.indiabudget.gov.in/budget2022-23/economicsurvey/doc/eschapter/echap01.pdf"
+   },
+   {
+    "claim": "Paras 1.19 and 1.20: high frequency indicators such as GST collections, power consumption and mobility indicators; Agile \"does not attempt to predict future outcomes. This is why the other leg of the Barbell strategy is also needed.\"",
+    "basis": "Economic Survey 2021-22, chapter 1, \"State of the Economy\", paras 1.17 to 1.20: https://www.indiabudget.gov.in/budget2022-23/economicsurvey/doc/eschapter/echap01.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n61-14",
+  "point": "61.15",
+  "asOf": "2026-12-22",
+  "stem": "With reference to government support for medicine making in India, consider the following statements:\n\n1. \"Bulk drugs\" are finished medicines that are sold in large packs to hospitals.\n\n2. Under the scheme for bulk drug parks, the Centre bears a part of the cost of common facilities in the park.\n\n3. The scheme for research and innovation in pharma and medical technology (PRIP) pays companies an incentive on the increase in their sales.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "India makes many finished medicines but has depended on imports for their ingredients. So support comes in three forms: **shared facilities** (parks), **a reward for output** (PLI) and **money for research** (PRIP).\n\n- **Statement 1: not correct.** A bulk drug is the **active ingredient** (API) that makes a medicine work. A tablet or syrup made from it is called a **formulation**.\n- **Statement 2: correct.** Common facilities are those that many units share, such as treatment of waste water, steam and testing laboratories. The Centre gives 70 per cent of their cost, or 90 per cent in hilly and north-eastern States, up to ₹1,000 crore for a park.\n- **Statement 3: not correct.** An incentive linked to sales is the idea of the **production linked incentive** (PLI) schemes. PRIP pays for **research**, through Centres of Excellence and support to projects of companies and start-ups.\n\nParks in Andhra Pradesh, Gujarat and Himachal Pradesh were chosen under the scheme.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to government support for medicine making in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "\"Bulk drugs\" are finished medicines that are sold in large packs to hospitals.",
+     "truth": false,
+     "why": "A bulk drug is the **active ingredient** (API) that makes a medicine work. A tablet or syrup made from it is called a **formulation**."
+    },
+    {
+     "label": "2",
+     "text": "Under the scheme for bulk drug parks, the Centre bears a part of the cost of common facilities in the park.",
+     "truth": true,
+     "why": "Common facilities are those that many units share, such as treatment of waste water, steam and testing laboratories. The Centre gives 70 per cent of their cost, or 90 per cent in hilly and north-eastern States, up to ₹1,000 crore for a park."
+    },
+    {
+     "label": "3",
+     "text": "The scheme for research and innovation in pharma and medical technology (PRIP) pays companies an incentive on the increase in their sales.",
+     "truth": false,
+     "why": "An incentive linked to sales is the idea of the **production linked incentive** (PLI) schemes. PRIP pays for **research**, through Centres of Excellence and support to projects of companies and start-ups."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Para 2(b): \"active pharmaceutical ingredients or bulk drug\" is a substance used as such or as an ingredient in any formulation.",
+    "basis": "Drugs (Prices Control) Order, 2013, paras 2, 4, 19 and 20 (copy of the Department of Pharmaceuticals): https://pharma-dept.gov.in/sites/default/files/DPCO2013_0.pdf"
+   },
+   {
+    "claim": "Promotion of Bulk Drug Parks: assistance for common infrastructure facilities at 70% of project cost, 90% for North-Eastern and hilly States, up to ₹1,000 crore for a park; proposals of Andhra Pradesh, Gujarat and Himachal Pradesh selected.",
+    "basis": "Department of Pharmaceuticals, Annual Report 2025-26, section 3.2.1: https://pharma-dept.gov.in/sites/default/files/Annual%20Report%202025-26.pdf"
+   },
+   {
+    "claim": "PRIP: Component A sets up Centres of Excellence at seven National Institutes of Pharmaceutical Education and Research; Component B gives financial assistance to industry, MSMEs and start-ups for research.",
+    "basis": "Department of Pharmaceuticals, Annual Report 2025-26, section 3.4: https://pharma-dept.gov.in/sites/default/files/Annual%20Report%202025-26.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n61-15",
+  "point": "61.16",
+  "asOf": "2026-12-22",
+  "stem": "In which order did these groups become eligible for Covid-19 vaccination in India?",
+  "options": {
+   "a": "Health workers; all aged 18 and above; all aged 45 and above; those aged 15 to 18",
+   "b": "Health workers; all aged 45 and above; all aged 18 and above; those aged 15 to 18",
+   "c": "All aged 45 and above; health workers; those aged 15 to 18; all aged 18 and above",
+   "d": "All aged 45 and above; health workers; all aged 18 and above; those aged 15 to 18"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Vaccines were scarce at first, so the order followed **risk**. Those who faced the virus at work came first, then older people, who were more likely to fall seriously ill, then all adults, and adolescents after them.\n\n- **16 January 2021:** health workers, with frontline workers added from 2 February.\n- **1 April 2021:** everyone aged 45 and above. From 1 March, older people and those with other illnesses had already become eligible.\n- **1 May 2021:** everyone aged 18 and above.\n- **3 January 2022:** those aged 15 to 18.\n\n- **Options (a), (c) and (d):** (a) puts all adults before the older group, while (c) and (d) put the older group before health workers.\n\nA precaution dose for health and frontline workers began on 10 January 2022.",
+  "facts": [
+   {
+    "claim": "First phase from 16 January 2021 for healthcare workers; frontline workers from 2 February 2021; older people and those with comorbidities from 1 March 2021; everyone above 45 from 1 April 2021; everyone above 18 from 1 May 2021; ages 15-18 from 3 January 2022; booster dose for frontline and healthcare workers from 10 January 2022.",
+    "basis": "PIB Backgrounder, \"One Year of the World's Largest Vaccination Drive: Marking the first year\", 16 January 2022: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jan/doc20221165001.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n61-16",
+  "point": "61.17",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nFrom 21 June 2021, the Government of India bought 75 per cent of the Covid-19 vaccines made by the producers in the country and gave them free to the States.\n\n**Statement II:**  \nFrom that date, no share of the vaccines was left for private hospitals.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The policy moved in steps. Before May 2021 the Centre handled the purchase. From **1 May 2021** the makers gave half of their supply to the Centre, while the other half was open to the States and private buyers. Many States then asked for a return to the earlier system, and from **21 June 2021** the split became 75 per cent for the Centre and 25 per cent for private hospitals.\n\n- **Statement I: correct.** This took back into the Centre's hands the **25 per cent** that the States had been buying since May.\n- **Statement II: not correct.** They could still get up to **25 per cent** of the output, with a service charge of not more than ₹150 over the price. From 1 July 2021 they had to order through the CoWIN portal and not directly from the makers.\n\nOne large buyer can often bargain better than many States that compete for the same limited supply.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "From 21 June 2021, the Government of India bought 75 per cent of the Covid-19 vaccines made by the producers in the country and gave them free to the States.",
+     "truth": true,
+     "why": "This took back into the Centre's hands the **25 per cent** that the States had been buying since May."
+    },
+    {
+     "label": "2",
+     "text": "From that date, no share of the vaccines was left for private hospitals.",
+     "truth": false,
+     "why": "They could still get up to **25 per cent** of the output, with a service charge of not more than ₹150 over the price. From 1 July 2021 they had to order through the CoWIN portal and not directly from the makers."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "From 1 May 2021 manufacturers were to supply 50 per cent of their monthly released doses to the Government of India and were free to supply the rest to State governments and in the open market.",
+    "basis": "PIB (Ministry of Health and Family Welfare), \"Government of India announces a Liberalised and Accelerated Phase 3 Strategy of Covid-19 Vaccination from 1st May\", 19 April 2021: https://pib.gov.in/PressReleasePage.aspx?PRID=1712710"
+   },
+   {
+    "claim": "On 7 June 2021 the Prime Minister announced that the Government of India would buy 75 per cent of the total production of the vaccine producers and give it free to the States; the States' 25 per cent would be taken over by the Centre, as many States had asked for reconsideration; free vaccine from 21 June for all above 18; private hospitals would go on buying 25 per cent directly, with a service charge of up to ₹150.",
+    "basis": "PIB (Prime Minister's Office), \"PM addresses the Nation\", 7 June 2021: https://pib.gov.in/PressReleasePage.aspx?PRID=1725113"
+   },
+   {
+    "claim": "From 1 July 2021 private hospitals were no longer allowed to buy directly from the manufacturers and had to place their orders on the CoWIN portal.",
+    "basis": "The Tribune, \"Private hospitals can't directly procure Covid vaccine, need to place orders on CoWIN\", 30 June 2021: https://www.tribuneindia.com/news/nation/private-hospitals-cant-directly-procure-covid-vaccines-need-to-place-orders-on-cowin-from-july-1-276243"
+   }
+  ]
+ },
+ {
+  "id": "n61-17",
+  "point": "61.18",
+  "asOf": "2026-12-22",
+  "stem": "COVAX, which was run from 2020 to 2023 by Gavi, CEPI, the World Health Organization and UNICEF, was meant to",
+  "options": {
+   "a": "suspend patents on vaccines under the rules of the WTO",
+   "b": "lend money to poor countries for building new hospitals",
+   "c": "trace the origin of the coronavirus through field studies",
+   "d": "give all countries fair access to Covid-19 vaccines"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "When a new vaccine is scarce, richer countries can buy up the early supply. **COVAX** joined the demand of many countries and bought vaccines for them together, so that access would not depend on a country's wealth. It was the **vaccines part** of a wider global effort on Covid-19 tests, medicines and vaccines, and closed on 31 December 2023.\n\n- **Patents (a):** this is a matter for the World Trade Organization and not for COVAX.\n- **Loans (b):** COVAX bought and shared out vaccines. It was not a lender.\n- **Origin of the virus (c):** this was not its task.\n\nDo not mix it up with **CoWIN**, India's own digital platform for booking a Covid-19 vaccination and getting a certificate.",
+  "facts": [
+   {
+    "claim": "COVAX was co-led by Gavi, CEPI, WHO and UNICEF from 2020 through 2023; it aimed to speed up the development and manufacture of Covid-19 vaccines and to guarantee fair and equitable access for every country; it was the vaccines pillar of the Access to COVID-19 Tools Accelerator and closed on 31 December 2023.",
+    "basis": "World Health Organization, \"COVAX\": https://www.who.int/initiatives/act-accelerator/covax"
+   },
+   {
+    "claim": "The COVAX Facility was the global pooled procurement and distribution mechanism of COVAX.",
+    "basis": "Gavi, the Vaccine Alliance, \"COVAX Facility\": https://www.gavi.org/covax-facility"
+   },
+   {
+    "claim": "CoWIN is a digital platform for Covid-19 vaccination registration, appointments and records, launched on 16 January 2021.",
+    "basis": "PIB, \"Celebrating the Power of Vaccines\", 17 March 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026320830601.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n61-18",
+  "point": "61.19",
+  "asOf": "2026-12-22",
+  "stem": "With reference to schemes for health infrastructure in India, consider the following statements:\n\n1. The Pradhan Mantri Ayushman Bharat Health Infrastructure Mission (PM-ABHIM) provides for a public health laboratory in each district.\n\n2. One part of PM-ABHIM is centrally sponsored and another part is a central sector scheme.\n\n3. The Pradhan Mantri Swasthya Suraksha Yojana covers new AIIMS as well as the upgrading of government medical colleges.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Match the scheme with its level. **PM-ABHIM** was launched in October 2021, after Covid-19 had exposed gaps from the village to the district. It prepares the system for the next outbreak. The older scheme brings **large hospitals** to regions that lack them.\n\n- **Statement 1: correct.** Tests for many diseases then come under one roof, and an **outbreak** can be noticed early.\n- **Statement 2: correct.** Work done through the States, such as district laboratories and critical care blocks in the districts, is centrally sponsored. Work such as new branches of the **National Centre for Disease Control** is done by the Centre.\n- **Statement 3: correct.** It was announced in 2003 and is about **tertiary care**, that is, advanced care by specialists.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to schemes for health infrastructure in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Pradhan Mantri Ayushman Bharat Health Infrastructure Mission (PM-ABHIM) provides for a public health laboratory in each district.",
+     "truth": true,
+     "why": "Tests for many diseases then come under one roof, and an **outbreak** can be noticed early."
+    },
+    {
+     "label": "2",
+     "text": "One part of PM-ABHIM is centrally sponsored and another part is a central sector scheme.",
+     "truth": true,
+     "why": "Work done through the States, such as district laboratories and critical care blocks in the districts, is centrally sponsored. Work such as new branches of the **National Centre for Disease Control** is done by the Centre."
+    },
+    {
+     "label": "3",
+     "text": "The Pradhan Mantri Swasthya Suraksha Yojana covers new AIIMS as well as the upgrading of government medical colleges.",
+     "truth": true,
+     "why": "It was announced in 2003 and is about **tertiary care**, that is, advanced care by specialists."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "PM-ABHIM, launched on 25 October 2021: integrated public health laboratories \"wherein each district will have one such lab\"; critical care blocks; support to detect and respond to outbreaks; money is in addition to the National Health Mission.",
+    "basis": "Ministry of Health and Family Welfare, \"Initiatives & Achievements-2025\", January 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc202611749801.pdf"
+   },
+   {
+    "claim": "PM-ABHIM is listed both under Central Sector schemes and under Centrally Sponsored Schemes for 2025-26.",
+    "basis": "Ministry of Health and Family Welfare, Lok Sabha Unstarred Question No. 2255, answered on 31 July 2026: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2255_IXyPO7.pdf"
+   },
+   {
+    "claim": "Central sector interventions under PM-ABHIM include branches of the National Centre for Disease Control (November 2026).",
+    "basis": "PIB (Ministry of Health and Family Welfare), \"Union Health Secretary Smt. Punya Salila Srivastava highlights Prime Minister Shri Narendra Modi's emphasis on greater investment and public-private partnerships in the health sector\", 26 November 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2341965"
+   },
+   {
+    "claim": "The PMSSY is a central sector scheme that dates from 2003; it aims at setting up new AIIMS and upgrading government medical colleges to build tertiary care facilities.",
+    "basis": "PRS Legislative Research, \"Demand for Grants Analysis 2026-27: Health and Family Welfare\", 4 February 2026: https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Health.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n61-19",
+  "point": "61.20",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Global Hunger Index, consider the following statements:\n\n1. It is published by the Food and Agriculture Organization of the United Nations.\n\n2. Child wasting, one of its indicators, means low height for age.\n\n3. Three of its four indicators are about children.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A score of 0 is the best and 100 the worst. The Government of India has objected to the method. It said in 2022 that three indicators on the health of children cannot represent the entire population, and that the fourth rested on a very small sample.\n\n- **Statement 1: not correct.** It is the work of **non-government and academic bodies**. The 2026 edition names Welthungerhilfe, Helvetas and a research institute of Ruhr University Bochum. The index uses the FAO's data on undernourishment.\n- **Statement 2: not correct.** Low height for age is **stunting**, a sign of poor nutrition over a long time. Wasting is **low weight for height**, a sign of a recent and sharp shortage.\n- **Statement 3: correct.** They are child stunting, child wasting and child mortality. The fourth, undernourishment, covers the whole population.\n\nThe publishers also say that scores and ranks in reports of different years should not be compared with one another, because the data are revised.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Global Hunger Index, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is published by the Food and Agriculture Organization of the United Nations.",
+     "truth": false,
+     "why": "It is the work of **non-government and academic bodies**. The 2026 edition names Welthungerhilfe, Helvetas and a research institute of Ruhr University Bochum. The index uses the FAO's data on undernourishment."
+    },
+    {
+     "label": "2",
+     "text": "Child wasting, one of its indicators, means low height for age.",
+     "truth": false,
+     "why": "Low height for age is **stunting**, a sign of poor nutrition over a long time. Wasting is **low weight for height**, a sign of a recent and sharp shortage."
+    },
+    {
+     "label": "3",
+     "text": "Three of its four indicators are about children.",
+     "truth": true,
+     "why": "They are child stunting, child wasting and child mortality. The fourth, undernourishment, covers the whole population."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Four indicators: undernourishment, child stunting (low height for age, chronic undernutrition), child wasting (low weight for height, acute undernutrition) and child mortality; 0 is the best score and 100 the worst.",
+    "basis": "Global Hunger Index, \"Methodology\": https://www.globalhungerindex.org/methodology.html"
+   },
+   {
+    "claim": "The index is published by Welthungerhilfe, Helvetas and the Institute for International Law of Peace and Armed Conflict (IFHV) at Ruhr-University Bochum; undernourishment data are from the FAO's report; ranks and values of different years' reports are not comparable.",
+    "basis": "Global Hunger Index, \"India\" (2026 edition): https://www.globalhungerindex.org/india.html"
+   },
+   {
+    "claim": "The Ministry said that three out of the four indicators relate to the health of children and cannot be representative of the entire population, and that the undernourishment estimate is based on an opinion poll with a very small sample of 3,000.",
+    "basis": "PIB (Ministry of Women and Child Development), \"Global Hunger Report 2022- The index is an erroneous measure of hunger and suffers from serious methodological issues\", 15 October 2022: https://pib.gov.in/PressReleasePage.aspx?PRID=1868103"
+   }
+  ]
+ },
+ {
+  "id": "n61-20",
+  "point": "61.21",
+  "asOf": "2026-12-22",
+  "stem": "With reference to food distribution in India, consider the following statements:\n\n1. Under One Nation One Ration Card, a migrant worker can take a part of the family's foodgrains in one State while the family takes the rest at home on the same card.\n\n2. The State governments decide the criteria for identifying priority households under the National Food Security Act, 2013.\n\n3. SARTHAK-PDS, approved by the Centre in May 2026, supports the movement of foodgrains within a State and the margin of fair price shop dealers.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Reform of the ration system is mostly about its weak links: people who move for work, families that are wrongly left out or included, and grain that is lost on the way to the shop.\n\n- **Statement 1: correct.** The existing card works at **any fair price shop** in the country after a biometric or Aadhaar check. No second card is needed.\n- **Statement 2: correct.** The Centre fixes how many people can be covered in a State. **Who** they are is decided by the State.\n- **Statement 3: correct.** It is an **umbrella** scheme. It also helps to modernise the ration system, and does not replace that system.\n\n**What changed after the book:** SARTHAK-PDS joined two older schemes under one name: the help to States for moving grain and paying dealers, and the scheme to modernise the ration system with technology (SMART-PDS). A draft Bill of 2026 to change the entitlement of the poorest (Antyodaya) households was put out for public comments.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to food distribution in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under One Nation One Ration Card, a migrant worker can take a part of the family's foodgrains in one State while the family takes the rest at home on the same card.",
+     "truth": true,
+     "why": "The existing card works at **any fair price shop** in the country after a biometric or Aadhaar check. No second card is needed."
+    },
+    {
+     "label": "2",
+     "text": "The State governments decide the criteria for identifying priority households under the National Food Security Act, 2013.",
+     "truth": true,
+     "why": "The Centre fixes how many people can be covered in a State. **Who** they are is decided by the State."
+    },
+    {
+     "label": "3",
+     "text": "SARTHAK-PDS, approved by the Centre in May 2026, supports the movement of foodgrains within a State and the margin of fair price shop dealers.",
+     "truth": true,
+     "why": "It is an **umbrella** scheme. It also helps to modernise the ration system, and does not replace that system."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "ONORC allows beneficiaries to claim full or part of their foodgrains from any fair price shop in the country through the existing ration card with biometric or Aadhaar authentication; family members back home can claim the balance on the same card.",
+    "basis": "PIB (Ministry of Consumer Affairs, Food and Public Distribution), \"Over 77 crore portable transactions recorded in One Nation One Ration Card Scheme (ONORC)\", 2 August 2022: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1847386"
+   },
+   {
+    "claim": "\"It is the responsibility of the State Governments/UTs, to evolve criteria for identification of priority households and their actual identification.\" State-wise coverage was determined by the Planning Commission.",
+    "basis": "Department of Food and Public Distribution, NFSA portal, \"Coverage and Entitlements under NFSA\": https://www.nfsa.gov.in/portal/Coverage_Entitlements_NFSA_AA"
+   },
+   {
+    "claim": "On 27 May 2026 the Cabinet Committee on Economic Affairs approved SARTHAK-PDS as an umbrella scheme: help to State agencies for intra-State movement of foodgrains, support to fair price shops and modernisation of the public distribution system; it is not a replacement of the existing PDS.",
+    "basis": "Akashvani News, \"Cabinet approves scheme for Assistance in Ration Transport & Handling\", 27 May 2026: https://newsonair.gov.in/cabinet-approves-scheme-for-assistance-in-ration-transport-handling-income-with-automation-in-pds/"
+   },
+   {
+    "claim": "SARTHAK-PDS integrates two existing schemes: assistance for intra-State movement and dealer margin under the NFSA, and SMART-PDS.",
+    "basis": "Drishti IAS, \"SARTHAK-PDS Scheme\": https://www.drishtiias.com/daily-updates/daily-news-analysis/sarthak-pds-scheme"
+   },
+   {
+    "claim": "The draft National Food Security (Amendment) Bill, 2026 proposes seven kilograms per person a month for Antyodaya households, up to 35 kilograms per household; comments were invited by 13 July 2026.",
+    "basis": "Department of Food and Public Distribution, \"Inviting comments on the draft National Food Security (Amendment) Bill, 2026\" (PRS copy): https://prsindia.org/files/parliamentry-announcement/2026-07-13/National_Food_Security_(Amendment)_Bill_2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n61-21",
+  "point": "61.22",
+  "asOf": "2026-12-22",
+  "stem": "With reference to Mission Saksham Anganwadi and Poshan 2.0, consider the following statements:\n\n1. The nutrition norms for its supplementary food are laid down in a Schedule to the National Food Security Act, 2013.\n\n2. Immunisation and health check-ups at Anganwadi centres are provided through the National Health Mission.\n\n3. The Poshan Tracker helps to find children who are stunted, wasted or underweight.\n\n4. Its supplementary nutrition is meant for children and not for pregnant women.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The mission belongs to the Ministry of Women and Child Development, but good nutrition needs food, health care and early learning together. So the Anganwadi centre is the meeting point of **two ministries**, and the food itself is backed by a **law**.\n\n- **Statement 1: correct.** They are in **Schedule II**, which was revised in January 2023 to include a more varied diet with protein and micronutrients.\n- **Statement 2: correct.** Of the six services, three are health services: immunisation, health check-up and referral. They come from the **health system**.\n- **Statement 3: correct.** Anganwadi workers enter data on a phone, and the tracker shows in **real time** which children need help.\n- **Statement 4: not correct.** Pregnant women, **lactating mothers** and children from 6 months to 6 years are all covered. A child's nutrition begins with the mother's.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Mission Saksham Anganwadi and Poshan 2.0, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The nutrition norms for its supplementary food are laid down in a Schedule to the National Food Security Act, 2013.",
+     "truth": true,
+     "why": "They are in **Schedule II**, which was revised in January 2023 to include a more varied diet with protein and micronutrients."
+    },
+    {
+     "label": "2",
+     "text": "Immunisation and health check-ups at Anganwadi centres are provided through the National Health Mission.",
+     "truth": true,
+     "why": "Of the six services, three are health services: immunisation, health check-up and referral. They come from the **health system**."
+    },
+    {
+     "label": "3",
+     "text": "The Poshan Tracker helps to find children who are stunted, wasted or underweight.",
+     "truth": true,
+     "why": "Anganwadi workers enter data on a phone, and the tracker shows in **real time** which children need help."
+    },
+    {
+     "label": "4",
+     "text": "Its supplementary nutrition is meant for children and not for pregnant women.",
+     "truth": false,
+     "why": "Pregnant women, **lactating mothers** and children from 6 months to 6 years are all covered. A child's nutrition begins with the mother's."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Six services: supplementary nutrition, pre-school non-formal education, nutrition and health education, immunisation, health check-up and referral; the last three are provided through the National Health Mission and public health infrastructure.",
+    "basis": "Ministry of Women and Child Development, Lok Sabha Unstarred Question No. 1114, answered on 24 July 2026: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1114_RTTMMR.pdf"
+   },
+   {
+    "claim": "Supplementary nutrition is provided to pregnant women, lactating mothers, children (6 months to 6 years) and adolescent girls (in Aspirational Districts and the North Eastern Region) as per the norms in Schedule II of the National Food Security Act, 2013, revised in January 2023. The Poshan Tracker captures real time data and is used for identifying stunting, wasting and underweight.",
+    "basis": "Ministry of Women and Child Development, Lok Sabha Unstarred Question No. 1114, answered on 24 July 2026: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1114_RTTMMR.pdf"
+   }
+  ]
+ }
+]

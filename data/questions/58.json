@@ -1,0 +1,818 @@
+[
+ {
+  "id": "n58-1",
+  "point": "58.2",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Body or service | What it does |\n| --- | --- | --- |\n| 1. | Telecom Regulatory Authority of India (TRAI) | Gives companies the authorisation to provide telecom services |\n| 2. | Telecom Disputes Settlement and Appellate Tribunal (TDSAT) | Settles disputes between two telecom service providers |\n| 3. | CERT-In | Is the national agency for responding to computer security incidents |\n| 4. | Chakshu, on the Sanchar Saathi portal | Takes complaints of money already lost in a cyber fraud |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1, 3 and 4 only",
+   "d": "2, 3 and 4 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "In telecom, the **Government authorises, TRAI regulates and TDSAT judges**.\n\n- **Pair 1: not correct.** Under the Telecommunications Act, 2023, the **Central Government** gives the authorisation. TRAI regulates services, including their **tariffs**.\n- **Pair 2: correct.** It took over this work from TRAI in 2000. It also hears **appeals against TRAI's orders**.\n- **Pair 3: correct.** It is the Indian Computer Emergency Response Team, under the Ministry of Electronics and Information Technology.\n- **Pair 4: not correct.** Chakshu is for reporting a **suspected** fraud call or message. Someone who has already lost money should use the helpline **1930** or the cybercrime portal.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Telecom Regulatory Authority of India (TRAI) – Gives companies the authorisation to provide telecom services",
+     "truth": false,
+     "why": "Under the Telecommunications Act, 2023, the **Central Government** gives the authorisation. TRAI regulates services, including their **tariffs**."
+    },
+    {
+     "label": "2",
+     "text": "Telecom Disputes Settlement and Appellate Tribunal (TDSAT) – Settles disputes between two telecom service providers",
+     "truth": true,
+     "why": "It took over this work from TRAI in 2000. It also hears **appeals against TRAI's orders**."
+    },
+    {
+     "label": "3",
+     "text": "CERT-In – Is the national agency for responding to computer security incidents",
+     "truth": true,
+     "why": "It is the Indian Computer Emergency Response Team, under the Ministry of Electronics and Information Technology."
+    },
+    {
+     "label": "4",
+     "text": "Chakshu, on the Sanchar Saathi portal – Takes complaints of money already lost in a cyber fraud",
+     "truth": false,
+     "why": "Chakshu is for reporting a **suspected** fraud call or message. Someone who has already lost money should use the helpline **1930** or the cybercrime portal."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Body or service",
+    "What it does"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "TRAI regulates telecom services including tariffs; TDSAT took over adjudicatory functions in 2000 and hears appeals against TRAI",
+    "basis": "Telecom Regulatory Authority of India, History: https://www.trai.gov.in/about-us/history"
+   },
+   {
+    "claim": "Section 3(1): authorisation from the Central Government",
+    "basis": "Telecommunications Act, 2023, Gazette of India: https://www.trai.gov.in/sites/default/files/2024-09/Telecommunications_01012024.pdf"
+   },
+   {
+    "claim": "CERT-In is the national agency under section 70B of the Information Technology Act, 2000; it handles cyber incidents reported to it; Ministry of Electronics and Information Technology",
+    "basis": "PIB (Ministry of Electronics and IT), CERT-In issues directions relating to information security practices, 28 April 2022: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1820904"
+   },
+   {
+    "claim": "Chakshu is for suspected fraud communication, not for financial fraud already suffered; 1930 and cybercrime.gov.in",
+    "basis": "Department of Telecommunications, Sanchar Saathi portal: https://www.sancharsaathi.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "n58-2",
+  "point": "58.3",
+  "asOf": "2026-12-22",
+  "stem": "TRAI's reports show an urban tele-density of more than 100 per cent in India. What does this mean?",
+  "options": {
+   "a": "There are more telephone connections than people in urban areas.",
+   "b": "Every person in urban areas has at least one telephone connection.",
+   "c": "Urban networks carry more calls and data than they were built to carry.",
+   "d": "The number of urban connections has more than doubled within one year."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**Tele-density** is the number of telephone connections, fixed and mobile, for every **100 people** in an area. It counts connections, not users.\n\n- One person can hold two SIM cards, and TRAI's count also includes the SIMs used by **machines**. So a figure above 100 does not show that everyone has a phone, and **option b** is wrong.\n- **Options c and d** speak of network load and yearly growth. Tele-density measures neither.\n\nIn October 2026, tele-density was about 157 per cent in urban areas and 61 per cent in rural areas. The gap between the two is one sign of the **digital divide**.",
+  "facts": [
+   {
+    "claim": "Tele-density: telephone (wireline and wireless) subscribers per 100 inhabitants",
+    "basis": "Department of Telecommunications, Telecom at a Glance (with definitions): https://dot.gov.in/static/uploads/2026/02/78586fc2712d7d231370ddb7d133b3ce.pdf"
+   },
+   {
+    "claim": "End of October 2026: urban 156.83%, rural 61.35%, with M2M (machine) connections counted",
+    "basis": "TRAI, Press Release No. 166 of 2026, Telecom Subscription Data as on 31 October 2026: https://trai.gov.in/sites/default/files/2026-12/PR_No166of2026.pdf"
+   },
+   {
+    "claim": "March 2026: urban 151.47%, rural 60.46%; overall 93.26%, or 84.57% without M2M cellular mobile",
+    "basis": "TRAI, The Indian Telecom Services Yearly Performance Indicators 2025-2026, 5 October 2026: https://trai.gov.in/sites/default/files/2026-10/YIR_05102026_0.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n58-3",
+  "point": "58.4",
+  "asOf": "2026-12-22",
+  "stem": "Telecom companies pay the Government a share of their Adjusted Gross Revenue (AGR). With reference to AGR, consider the following statements:\n\n1. In 2019, the Supreme Court accepted the view that AGR includes income from non-telecom activities as well.\n\n2. The reforms of 2021 removed non-telecom income from AGR for the past years too.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The AGR dispute was about **what counts as revenue**: only telecom income, or all income of the company.\n\n- **Statement 1: correct.** The Court upheld the **definition used by the Department of Telecommunications**. Companies then had to pay large past dues.\n- **Statement 2: not correct.** The change was made on a **prospective basis**, that is, only for the future. The dues of the earlier years stayed.\n\nFor the old dues, the 2021 package allowed companies to put off payment for up to four years.\n\n**What changed after the book:** after Supreme Court orders of October and November 2025 let the Government look again at the dues of Vodafone Idea, they were reworked in April 2026 to ₹64,046 crore, payable in stages up to 2040-41.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Telecom companies pay the Government a share of their Adjusted Gross Revenue (AGR). With reference to AGR, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In 2019, the Supreme Court accepted the view that AGR includes income from non-telecom activities as well.",
+     "truth": true,
+     "why": "The Court upheld the **definition used by the Department of Telecommunications**. Companies then had to pay large past dues."
+    },
+    {
+     "label": "2",
+     "text": "The reforms of 2021 removed non-telecom income from AGR for the past years too.",
+     "truth": false,
+     "why": "The change was made on a **prospective basis**, that is, only for the future. The dues of the earlier years stayed."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "October 2019 judgment upheld the DoT definition of AGR, including non-core revenues; October 2025 order let the Union reconsider the additional demand",
+    "basis": "LiveLaw, Supreme Court Allows Centre To Reconsider Demand For AGR Dues From Vodafone, 27 October 2025: https://www.livelaw.in/amp/top-stories/supreme-court-allows-centre-to-reconsider-demand-for-agr-dues-from-vodafone-307918"
+   },
+   {
+    "claim": "3 November 2025: the Court clarified that the Government may consider relief on the additional demand and also reassess all the dues",
+    "basis": "Business Today, Supreme Court says it will rectify order on Vodafone Idea's AGR case, 3 November 2025: https://www.businesstoday.in/latest/corporate/story/supreme-court-says-it-will-rectify-order-on-vodafone-ideas-agr-case-500624-2025-11-03"
+   },
+   {
+    "claim": "Non-telecom revenue excluded from AGR on prospective basis; moratorium of up to four years",
+    "basis": "PIB, Cabinet approves major Reforms in Telecom Sector, 15 September 2021: https://pib.gov.in/PressReleasePage.aspx?PRID=1755086"
+   },
+   {
+    "claim": "Dues of Rs 64,046 crore as on 31 December 2025; at least Rs 100 crore a year from 2031-32 to 2034-35, the rest in six equal instalments from 2035-36 to 2040-41",
+    "basis": "Vodafone Idea, letter to the stock exchanges, 30 April 2026: https://www.myvi.in/content/dam/microsite/pdfs/stock-exchange-submission/2026-27/SEIntimation-AGR-Update30042026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n58-4",
+  "point": "58.5",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn 2012, the Supreme Court cancelled the 2G telecom licences given on or after 10 January 2008, along with the spectrum given with them.\n\n**Statement II:**  \nThe Supreme Court has held that auction is the only method the Constitution allows for giving out natural resources.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The two rulings of 2012 are often mixed up. The first was about **2G spectrum**. The second was about **all natural resources**.\n\n- **Statement I: correct.** The Court declared the licences **illegal** and quashed them. It found a basic flaw in the **\"first-come-first-served\"** method and asked TRAI to suggest a fresh grant by auction.\n- **Statement II: not correct.** Later in 2012, on a reference made by the President, the Court said that auction is a better method but **not a constitutional requirement** for all natural resources.\n\nThe second opinion also gave a warning. If scarce resources go to private companies for profit by a method that is not competitive, the step may be **arbitrary** and break **Article 14** (equality before law).",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In 2012, the Supreme Court cancelled the 2G telecom licences given on or after 10 January 2008, along with the spectrum given with them.",
+     "truth": true,
+     "why": "The Court declared the licences **illegal** and quashed them. It found a basic flaw in the **\"first-come-first-served\"** method and asked TRAI to suggest a fresh grant by auction."
+    },
+    {
+     "label": "2",
+     "text": "The Supreme Court has held that auction is the only method the Constitution allows for giving out natural resources.",
+     "truth": false,
+     "why": "Later in 2012, on a reference made by the President, the Court said that auction is a better method but **not a constitutional requirement** for all natural resources."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Licences on or after 10.1.2008 and subsequent spectrum allocation declared illegal and quashed; flaw in first-come-first-served; TRAI to make fresh recommendations for auction (para 81)",
+    "basis": "Supreme Court, Centre for Public Interest Litigation v. Union of India, 2 February 2012: https://indiankanoon.org/doc/70191862/"
+   },
+   {
+    "claim": "Auction is a more preferable method but not a constitutional requirement (para 148); non-competitive means may be arbitrary under Article 14 (para 149)",
+    "basis": "Supreme Court, Special Reference No. 1 of 2012, 27 September 2012: https://api.sci.gov.in/jonew/judis/39596.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n58-5",
+  "point": "58.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Telecommunications Act, 2023, consider the following statements:\n\n1. Companies had to give up their old telecom licences as soon as the new authorisation system began.\n\n2. The Central Government can take back spectrum that has stayed unused without sufficient reason.\n\n3. A telecom network set up on a building is not treated as part of the building for property tax.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act replaces the licence system under the Indian Telegraph Act, 1885 with an **authorisation** given by the Central Government.\n\n- **Statement 1: not correct.** A company with an old licence **may continue** on its terms till the licence ends, or move to the new system. A licence without an end date may run for five more years.\n- **Statement 2: correct.** After hearing the company, it can **end the assignment** fully or in part, or set further conditions.\n- **Statement 3: correct.** The Act keeps the **network separate from the property** on which it stands. So it is also not caught by claims on that property.\n\n**What changed after the book:** the rules for the new authorisations, and for moving over from old licences, were notified on **23 June 2026**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Telecommunications Act, 2023, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Companies had to give up their old telecom licences as soon as the new authorisation system began.",
+     "truth": false,
+     "why": "A company with an old licence **may continue** on its terms till the licence ends, or move to the new system. A licence without an end date may run for five more years."
+    },
+    {
+     "label": "2",
+     "text": "The Central Government can take back spectrum that has stayed unused without sufficient reason.",
+     "truth": true,
+     "why": "After hearing the company, it can **end the assignment** fully or in part, or set further conditions."
+    },
+    {
+     "label": "3",
+     "text": "A telecom network set up on a building is not treated as part of the building for property tax.",
+     "truth": true,
+     "why": "The Act keeps the **network separate from the property** on which it stands. So it is also not caught by claims on that property."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 3(6): old licences continue for their validity, or five years where none is given, or migrate; section 7(2): unutilised spectrum; section 14: network distinct from property",
+    "basis": "Telecommunications Act, 2023, Gazette of India: https://www.trai.gov.in/sites/default/files/2024-09/Telecommunications_01012024.pdf"
+   },
+   {
+    "claim": "Sections 6 to 8 in force from 5 July 2024",
+    "basis": "PIB, sections 6 to 8, 48 and 59(b) of the Telecommunications Act, 2023 in force from 5 July 2024: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2031057"
+   },
+   {
+    "claim": "Authorisation and migration rules notified on 23 June 2026",
+    "basis": "PIB, Department of Telecommunications Opens Online Portal for Telecommunication Service Authorisations and License Migration, 25 June 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2277786"
+   }
+  ]
+ },
+ {
+  "id": "n58-6",
+  "point": "58.7",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Digital Personal Data Protection Act, 2023, consider the following statements:\n\n1. A Consent Manager, through whom people can give or withdraw consent, has to be registered with the Data Protection Board.\n\n2. The Act sends appeals against the orders of the Data Protection Board to the telecom tribunal, TDSAT.\n\n3. It also covers personal data that is kept only in paper files.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Act protects **digital** personal data. The person whose data it is gives consent, and the company or body that decides how it is used is answerable.\n\n- **Statement 1: correct.** It is a **single point of contact** for a person's consents to different companies, and is answerable to that person.\n- **Statement 2: correct.** The Act names the **Telecom Disputes Settlement and Appellate Tribunal** as its Appellate Tribunal.\n- **Statement 3: not correct.** It covers data collected in **digital form**, or collected on paper and **digitised later**. Data that stays on paper is outside it.\n\n**What changed after the book:** the Rules under the Act were published in **November 2025** and take effect in steps. As published, those on Consent Managers apply after one year, and those on appeals and most duties of companies after eighteen months, that is, in **May 2027**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Digital Personal Data Protection Act, 2023, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Consent Manager, through whom people can give or withdraw consent, has to be registered with the Data Protection Board.",
+     "truth": true,
+     "why": "It is a **single point of contact** for a person's consents to different companies, and is answerable to that person."
+    },
+    {
+     "label": "2",
+     "text": "The Act sends appeals against the orders of the Data Protection Board to the telecom tribunal, TDSAT.",
+     "truth": true,
+     "why": "The Act names the **Telecom Disputes Settlement and Appellate Tribunal** as its Appellate Tribunal."
+    },
+    {
+     "label": "3",
+     "text": "It also covers personal data that is kept only in paper files.",
+     "truth": false,
+     "why": "It covers data collected in **digital form**, or collected on paper and **digitised later**. Data that stays on paper is outside it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 3: digital form, or non-digital form digitised subsequently; section 2(g) and 6(7) to 6(9): Consent Manager; sections 2(a) and 29: appeals to TDSAT",
+    "basis": "Digital Personal Data Protection Act, 2023 (Ministry of Electronics and Information Technology): https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf"
+   },
+   {
+    "claim": "Rule 1: rule 4 (Consent Managers) after one year; rules 3, 5 to 16, 22 (appeals) and 23 after eighteen months",
+    "basis": "Digital Personal Data Protection Rules, 2025, Gazette of India, 13 November 2025: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n58-7",
+  "point": "58.8",
+  "asOf": "2026-12-22",
+  "stem": "With reference to 5G mobile networks, consider the following statements:\n\n1. The non-standalone form of 5G works without any support from a 4G network.\n\n2. Network slicing divides one physical network into several virtual networks for different uses.\n\n3. A company authorised to run a private 5G network for its own premises gets the spectrum along with the authorisation.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "5G can be added to an existing 4G network or built as a **separate, complete network**. The second way allows better slicing.\n\n- **Statement 1: not correct.** It is the other way round. Non-standalone 5G **combines 5G radio with 4G radio**, and can use the existing 4G core. The **standalone** form has its own 5G core.\n- **Statement 2: correct.** For example, one slice can serve a factory while the public uses the rest of the same network.\n- **Statement 3: not correct.** Under the rules of June 2026, the authorisation for such a **captive non-public network** gives **no right to spectrum**. That has to be obtained separately.\n\nA captive network serves only its owner. It cannot be linked to the public telephone network or used to sell services to the public.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to 5G mobile networks, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The non-standalone form of 5G works without any support from a 4G network.",
+     "truth": false,
+     "why": "It is the other way round. Non-standalone 5G **combines 5G radio with 4G radio**, and can use the existing 4G core. The **standalone** form has its own 5G core."
+    },
+    {
+     "label": "2",
+     "text": "Network slicing divides one physical network into several virtual networks for different uses.",
+     "truth": true,
+     "why": "For example, one slice can serve a factory while the public uses the rest of the same network."
+    },
+    {
+     "label": "3",
+     "text": "A company authorised to run a private 5G network for its own premises gets the spectrum along with the authorisation.",
+     "truth": false,
+     "why": "Under the rules of June 2026, the authorisation for such a **captive non-public network** gives **no right to spectrum**. That has to be obtained separately."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Non-standalone combines NR and LTE radio cells, core may be EPC or 5GC; standalone; 5GC offers superior network slicing (sections 3.1 and 3.2)",
+    "basis": "GSMA, Road to 5G: Introduction and Migration, April 2018: https://www.gsma.com/futurenetworks/wp-content/uploads/2018/04/Road-to-5G-Introduction-and-Migration_FINAL.pdf"
+   },
+   {
+    "claim": "Network slicing: several virtual slices of the network on top of the same physical infrastructure",
+    "basis": "TRAI, White Paper: Enabling 5G in India, 22 February 2019, para 3.10: https://www.trai.gov.in/sites/default/files/2024-10/White_Paper_22022019.pdf"
+   },
+   {
+    "claim": "CNPN authorisation confers no right to spectrum; no commercial or public services; no connection to public networks; rules of 23 June 2026",
+    "basis": "Telecommunications (Authorisation for Captive Telecommunication Services) Rules, 2026, Gazette of India, rules 45, 47 and 48: https://egazette.gov.in/WriteReadData/2026/273771.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n58-8",
+  "point": "58.9",
+  "asOf": "2026-12-22",
+  "stem": "Starlink and Eutelsat OneWeb hold GMPCS (Global Mobile Personal Communication by Satellite) licences to offer satellite internet in India. With reference to such services, consider the following statements:\n\n1. The Telecommunications Act, 2023 provides for giving them spectrum by an administrative process, and not by auction.\n\n2. The traffic of users in India has to pass through gateways located in India.\n\n3. The licence alone is not enough to begin commercial service.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "1, 2 and 3",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Satellite internet reaches places where cables and towers are hard to build. As its signals cross borders, the rules put weight on **security**.\n\n- **Statement 1: correct.** The Act makes auction the general rule, but its **First Schedule** lists exceptions. GMPCS is one of them.\n- **Statement 2: correct.** A gateway is the ground station that links the satellites to the internet. The security conditions of **May 2025** do not allow Indian traffic to go through a foreign gateway.\n- **Statement 3: correct.** The company also needs **spectrum for commercial service** and a **security clearance**. In early December 2026, licence holders had only trial spectrum and were still waiting for both.\n\n**What changed after the book:** Starlink got its licence in **June 2025**. Eutelsat OneWeb and Jio Satellite Communications already had theirs. New applicants now come under the authorisation system of the 2023 Act, which began in June 2026. The government's list of August 2026 did not yet show the section on spectrum as in force.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Starlink and Eutelsat OneWeb hold GMPCS (Global Mobile Personal Communication by Satellite) licences to offer satellite internet in India. With reference to such services, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Telecommunications Act, 2023 provides for giving them spectrum by an administrative process, and not by auction.",
+     "truth": true,
+     "why": "The Act makes auction the general rule, but its **First Schedule** lists exceptions. GMPCS is one of them."
+    },
+    {
+     "label": "2",
+     "text": "The traffic of users in India has to pass through gateways located in India.",
+     "truth": true,
+     "why": "A gateway is the ground station that links the satellites to the internet. The security conditions of **May 2025** do not allow Indian traffic to go through a foreign gateway."
+    },
+    {
+     "label": "3",
+     "text": "The licence alone is not enough to begin commercial service.",
+     "truth": true,
+     "why": "The company also needs **spectrum for commercial service** and a **security clearance**. In early December 2026, licence holders had only trial spectrum and were still waiting for both."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 4(4) and First Schedule entry 16: GMPCS among the exceptions to auction",
+    "basis": "Telecommunications Act, 2023, Gazette of India: https://www.trai.gov.in/sites/default/files/2024-09/Telecommunications_01012024.pdf"
+   },
+   {
+    "claim": "May 2025 security conditions: all user traffic through Indian gateways",
+    "basis": "AZB & Partners, Update: Security Conditions under the GMPCS License: https://www.azbpartners.com/bank/update-security-conditions-under-the-gmpcs-license/"
+   },
+   {
+    "claim": "Sections in force as told to the Lok Sabha: 1, 2, 6 to 8, 10 to 30, 42 to 44, 46 to 48, 50 to 58, 59(b), 61, 62, 3(1) and 3(6); section 4 is not among them",
+    "basis": "Indian Television, Government rolls out new telecom rules under Telecommunications Act 2023, 6 August 2026: https://indiantelevision.com/iworld/government-rolls-out-new-telecom-rules-under-telecommunications-act-2023/"
+   },
+   {
+    "claim": "Three GMPCS licence holders; provisional spectrum only; security clearance pending",
+    "basis": "Communications Today, Satcom spectrum pricing heads to Cabinet as DoT finalizes its note, October 2026: https://www.communicationstoday.co.in/satcom-spectrum-pricing-heads-to-cabinet-as-dot-finalizes-its-note/"
+   },
+   {
+    "claim": "December 2026: framework needs Cabinet approval before spectrum is assigned; security clearance unresolved; Starlink licensed in June 2025",
+    "basis": "Communications Today, India's telcos bet on AI compute as satcom awaits Cabinet nod, December 2026: https://www.communicationstoday.co.in/indias-telcos-bet-on-ai-compute-as-satcom-awaits-cabinet-nod/"
+   }
+  ]
+ },
+ {
+  "id": "n58-9",
+  "point": "58.10",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following bodies that work with the Ministry of Information and Broadcasting:\n\n1. Prasar Bharati\n\n2. Press Council of India\n\n3. Central Board of Film Certification\n\n4. National Film Development Corporation\n\nHow many of the above are statutory bodies?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "A **statutory body** gets its powers from an Act. A government **company** is only registered under company law, even if the Government owns it.\n\n- **Body 1: statutory.** It is a statutory corporation under the **Prasar Bharati Act, 1990**. Akashvani and Doordarshan are its two parts.\n- **Body 2: statutory.** It works under the **Press Council Act, 1978** to protect the freedom of the press and to improve the standards of newspapers and news agencies.\n- **Body 3: statutory.** It is a statutory body under the **Cinematograph Act, 1952** and certifies films for public showing.\n- **Body 4: not statutory.** It is a **public sector company**, incorporated in 1975. The work of four film units of the Ministry, among them the Films Division, was moved to it in 2022.\n\nFor office work, the Ministry treats the film certification board as a **subordinate office**, but this does not change its legal status.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following bodies that work with the Ministry of Information and Broadcasting:",
+   "ask": "How many of the above are statutory bodies?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Prasar Bharati",
+     "truth": true,
+     "why": "It is a statutory corporation under the **Prasar Bharati Act, 1990**. Akashvani and Doordarshan are its two parts."
+    },
+    {
+     "label": "2",
+     "text": "Press Council of India",
+     "truth": true,
+     "why": "It works under the **Press Council Act, 1978** to protect the freedom of the press and to improve the standards of newspapers and news agencies."
+    },
+    {
+     "label": "3",
+     "text": "Central Board of Film Certification",
+     "truth": true,
+     "why": "It is a statutory body under the **Cinematograph Act, 1952** and certifies films for public showing."
+    },
+    {
+     "label": "4",
+     "text": "National Film Development Corporation",
+     "truth": false,
+     "why": "It is a **public sector company**, incorporated in 1975. The work of four film units of the Ministry, among them the Films Division, was moved to it in 2022."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Prasar Bharati: statutory corporation under the 1990 Act; Press Council: statutory quasi-judicial autonomous authority under the 1978 Act; CBFC: statutory body, treated as a subordinate office for administrative purpose",
+    "basis": "Ministry of Information and Broadcasting, Annual Report 2024-25: https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf"
+   },
+   {
+    "claim": "NFDC is a Central Public Sector Undertaking incorporated in 1975; merger of four film media units approved",
+    "basis": "PIB, Cabinet approves Merger of Film Media Units, 23 December 2020: https://pib.gov.in/PressReleasePage.aspx?PRID=1682978"
+   },
+   {
+    "claim": "Mandate of the Films Division, Directorate of Film Festivals, National Film Archives of India and Children's Film Society transferred to NFDC",
+    "basis": "PIB, Merger of Film Media Units With National Films Development Corporation, 30 March 2022: https://pib.gov.in/PressReleasePage.aspx?PRID=1811671"
+   }
+  ]
+ },
+ {
+  "id": "n58-10",
+  "point": "58.11",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the certification of films in India after the changes made in 2023, consider the following statements:\n\n1. A certificate given to a film stays valid without a time limit.\n\n2. A \"UA 16+\" mark is advice for parents, and a cinema hall cannot enforce it.\n\n3. The Central Government has a general power to call for the record of a film from the certification board and pass any order it thinks fit.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Cinematograph (Amendment) Act, 2023 changed how films are **classed**, how long a certificate **lasts** and how **piracy** is punished.\n\n- **Statement 1: correct.** Earlier it was valid for **ten years**. The amendment removed these words from the Cinematograph Act, 1952.\n- **Statement 2: correct.** The UA class now has three marks, **7+, 13+ and 16+**. The Act says that nobody other than the parents or guardian shall enforce them.\n- **Statement 3: not correct.** This **power of revision** was removed. The Supreme Court had already ruled against it in the K.M. Shankarappa case. A narrower power stays: the Centre can by notification treat a certified film as uncertified or as an \"A\" film, or stop its shows for up to two months.\n\nA film with an **\"A\"** (adults) certificate needs a separate certificate before it can be shown on television. Recording a film illegally in a cinema hall can bring three months to three years in jail, along with a fine.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the certification of films in India after the changes made in 2023, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A certificate given to a film stays valid without a time limit.",
+     "truth": true,
+     "why": "Earlier it was valid for **ten years**. The amendment removed these words from the Cinematograph Act, 1952."
+    },
+    {
+     "label": "2",
+     "text": "A \"UA 16+\" mark is advice for parents, and a cinema hall cannot enforce it.",
+     "truth": true,
+     "why": "The UA class now has three marks, **7+, 13+ and 16+**. The Act says that nobody other than the parents or guardian shall enforce them."
+    },
+    {
+     "label": "3",
+     "text": "The Central Government has a general power to call for the record of a film from the certification board and pass any order it thinks fit.",
+     "truth": false,
+     "why": "This **power of revision** was removed. The Supreme Court had already ruled against it in the K.M. Shankarappa case. A narrower power stays: the Centre can by notification treat a certified film as uncertified or as an \"A\" film, or stop its shows for up to two months."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Sections 4(2) and 4(3): UA marker and who may enforce it, separate certificate for television; section 5A(3): \"for a period of ten years\" omitted; section 6(1) omitted; section 7(1A): punishment",
+    "basis": "Cinematograph (Amendment) Act, 2023, Gazette of India: https://prsindia.org/files/bills_acts/acts_parliament/2023/Cinematograph_(Amendment)_Act,_2023.pdf"
+   },
+   {
+    "claim": "Amendments in force from 11 August 2023; section 6(2), still in the Act: the Centre may by notification treat a certified film as uncertified or as an A film, or suspend its exhibition for up to two months",
+    "basis": "Cinematograph Act, 1952, incorporating latest amendments (Ministry of Information and Broadcasting): https://mib.gov.in/sites/default/files/2024-12/cinematograph-act-1952-incorporating-latest-amendments.pdf"
+   },
+   {
+    "claim": "Omission of revisional powers in the light of Union of India v. K.M. Shankarappa; UA 7+, 13+ and 16+",
+    "basis": "Cinematograph (Amendment) Bill, 2023, Statement of Objects and Reasons: https://prsindia.org/files/bills_acts/bills_parliament/2023/Cinematography_Bill_2023.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n58-11",
+  "point": "58.12",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the role of companies in India's space sector, consider the following statements:\n\n1. The Indian Space Policy, 2023 lets private companies own satellites and operate launch vehicles.\n\n2. Under the transfer of the SSLV rocket technology, Hindustan Aeronautics Limited (HAL) can build the rocket but not launch it commercially.\n\n3. As of December 2026, no rocket made by a private Indian company had reached orbit.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "After the reforms of 2020, companies are no longer only **suppliers of parts** to ISRO.\n\n- **Statement 1: correct.** They may carry out **end-to-end activities** in space, and even run their own launch sites, under the rules of **IN-SPACe**, the regulator.\n- **Statement 2: not correct.** HAL is to be able to **build, own and sell launches** of the Small Satellite Launch Vehicle on its own, after a period of help from ISRO.\n- **Statement 3: not correct.** In July 2026, **Vikram-I** of Skyroot Aerospace placed two satellites in low Earth orbit from Sriharikota.\n\n**What changed after the book:** the agreement to transfer the SSLV was signed in September 2025, and the Vikram-I launch came in 2026. Skyroot's flight of 2022 (Vikram-S) had been only a **sub-orbital** test.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the role of companies in India's space sector, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Indian Space Policy, 2023 lets private companies own satellites and operate launch vehicles.",
+     "truth": true,
+     "why": "They may carry out **end-to-end activities** in space, and even run their own launch sites, under the rules of **IN-SPACe**, the regulator."
+    },
+    {
+     "label": "2",
+     "text": "Under the transfer of the SSLV rocket technology, Hindustan Aeronautics Limited (HAL) can build the rocket but not launch it commercially.",
+     "truth": false,
+     "why": "HAL is to be able to **build, own and sell launches** of the Small Satellite Launch Vehicle on its own, after a period of help from ISRO."
+    },
+    {
+     "label": "3",
+     "text": "As of December 2026, no rocket made by a private Indian company had reached orbit.",
+     "truth": false,
+     "why": "In July 2026, **Vikram-I** of Skyroot Aerospace placed two satellites in low Earth orbit from Sriharikota."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 4: NGEs allowed end-to-end activities; own satellites; manufacture and operate launch vehicles; launch infrastructure; subject to IN-SPACe guidelines",
+    "basis": "Indian Space Policy 2023 (ISRO): https://www.isro.gov.in/media_isro/pdf/IndianSpacePolicy2023.pdf"
+   },
+   {
+    "claim": "HAL will have the capability to independently build, own and commercialise SSLV launches; transfer to take two years",
+    "basis": "The Tribune, Hindustan Aeronautics Limited to receive tech behind ISRO's small satellite launch vehicle, June 2025: https://www.tribuneindia.com/news/india/hindustan-aeronautics-limited-to-receive-tech-behind-isros-small-satellite-launch-vehicle"
+   },
+   {
+    "claim": "SSLV agreement signed on 10 September 2025",
+    "basis": "ISRO, Technology Transfer Agreement signed for Small Satellite Launch Vehicle (SSLV), 10 September 2025: https://www.isro.gov.in/Technology_Transfer_Agreement_SSLV.html"
+   },
+   {
+    "claim": "Vikram-I injected SCOPE and Grahaa into low Earth orbit; Vikram-S was a sub-orbital launch on 18 November 2022",
+    "basis": "ISRO, First private orbital launch lifts off from Sriharikota, July 2026: https://www.isro.gov.in/First_private_orbital_launch_lifts_from_Sriharikota.html"
+   }
+  ]
+ }
+]

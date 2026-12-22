@@ -4,8 +4,8 @@ UPSC-style practice questions on every topic in the book's index, arranged in Mr
 that looks and works like the UPSC app (`../UPSC/pyq-app`). Built in 32 short steps. Each step ends with
 something you can open and use.
 
-Written 21 December 2026. **Steps 1 to 27 are done** (steps 16 to 27 on 22 December 2026): pillars 1 to 4 are complete,
-and pillar 5 is done up to topic 56.5. Open `Open Economy Practice.html`. Step 28 is next.
+Written 21 December 2026. **Steps 1 to 30 are done** (steps 16 to 30 on 22 December 2026): pillars 1 to 5 are complete,
+and pillar 6 is done up to topic 63.8. Open `Open Economy Practice.html`. Step 31 is next.
 
 ## What the index shows
 
@@ -18,8 +18,8 @@ The pillar is hidden in the chapter number: its first digit is the pillar.
 | 3. International Trade and BoP | 30-36 | 79 | 45 | 38 | 100 |
 | 4. Sectors, GDP, Inflation, Microeconomics | 40-49 | 122 | 69 | 45 | 150 |
 | 5. Infrastructure | 50-59 | 69 | 54 | 27 | 75 |
-| 6. HRD and Social Sector | 60-68 | 78 | 55 | 7 | 75 |
-| **Total** | **55** | **638** | **346** | **222** | **750** |
+| 6. HRD and Social Sector | 60-68 | 78 | 55 | 7 | 78 |
+| **Total** | **55** | **638** | **346** | **222** | **753** |
 
 - The index has 646 numbered topics. Eight are not question material (disclaimers, "Mains Answer Writing", "What
   next?"), which leaves 638.
@@ -104,6 +104,27 @@ looked up on 21 December 2026; each is confirmed on the official page in its own
 | 55.5 Aviation | Aircraft Act, 1934; Rules of 1937 | Act of 2024 in force since 1 January 2025; [new Rules from 1 January 2027](https://newsonair.gov.in/govt-notifies-new-set-of-rules-governing-indias-civil-aviation-sector-replacing-colonial-era-aircraft-rules-1937/) |
 | 56.2, 56.3 AMRUT, Smart Cities | Both running | [AMRUT 2.0 ends on 31 March 2027](https://www.constructionworld.in/amp/urban-infrastructure/wastewater-and-sewage-treatment/panel-urges-mohua-to-expedite-wastewater-projects/95805); the Smart Cities Mission ended on 31 March 2025 |
 | 56.5 Money for cities | UIDF | [Urban Challenge Fund too, approved in February 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227986) |
+| 57.3 Panchayats | RGSA | [PM Viksit Gram Swaraj Yojana, 2026-27 to 2030-31, approved in October 2026](https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pradhan-mantri-viksit-gram-swaraj-yojana-as-a-centrally-sponsored-scheme-for-2026-27-to-2030-31/) |
+| 57.6 Border villages | First phase of Vibrant Villages; Border Area Development Programme | [Second phase, April 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2118730); [the older programme "in its sunset phase", March 2026](https://pib.gov.in/PressReleasePage.aspx?PRID=2245022) |
+| 57.7 Disaster management | Act of 2005 | [Amended in 2025: city authorities, legal status for the High-Level Committee](https://pib.gov.in/PressReleasePage.aspx?PRID=2226438) |
+| 58.6 Telecom licences | Old licence system | [Authorisations under the Act of 2023, from 23 June 2026](https://pib.gov.in/PressReleasePage.aspx?PRID=2277786) |
+| 58.7 Data protection | Act of 2023, rules awaited | [Rules of November 2025, in steps up to May 2027](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf) |
+| 58.12 Private space launches | Sub-orbital test flight of 2022 | [First private launch into orbit, July 2026](https://www.isro.gov.in/First_private_orbital_launch_lifts_from_Sriharikota.html) |
+| 59.2 NIIF | Smaller government commitment | [₹60,000 crore in all, June 2026](https://pib.gov.in/PressReleasePage.aspx?PRID=2279107) |
+| 59.4 National Monetisation Pipeline | First pipeline, to 2024-25 | [Second pipeline, 2025-26 to 2029-30, about ₹16.72 lakh crore](https://www.niti.gov.in/sites/default/files/2026-02/National-Monetisation-Pipeline.pdf) |
+| 59.8 Large transport projects | No single authority | [ITLA approved, October 2026](https://www.pmindia.gov.in/en/news_updates/cabinet-approves-setting-up-of-integrated-transport-logistics-authority/) |
+| 60.4 Census | Date not known | [Census 2027: digital, with caste in the second phase](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246847) |
+| 60.4 Family health survey | NFHS-5 | [NFHS-6 fact sheets, 29 May 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600) |
+| 61.4 Medicine prices | Price caps on listed medicines | [Trade margin capped on 137 cancer medicines outside the list, November 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2324743) |
+| 61.7 Newborn and child care at home | Two programmes, HBNC and HBYC | [Joined in one, SSBSK, June 2026](https://pib.gov.in/PressReleasePage.aspx?PRID=2279075) |
+| 61.9 HPV vaccine | Not yet a free national campaign | [Free campaign began on 28 February 2026](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026228807201.pdf) |
+| 61.21 Ration system | Separate schemes for transport cost and for technology | [One umbrella scheme, SARTHAK-PDS, May 2026](https://newsonair.gov.in/cabinet-approves-scheme-for-assistance-in-ration-transport-handling-income-with-automation-in-pds/) |
+| 62.2 Higher education regulator | Idea in the policy of 2020 | [Bill of December 2025, still with a joint committee](https://prsindia.org/billtrack/the-viksit-bharat-shiksha-adhishthan-bill-2025) |
+| 62.8 Samagra Shiksha | Approved to March 2026 | [Old rules extended for six months; a new design under discussion](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2212941) |
+| 62.9 Madrasa education | State madrasa boards | [Uttarakhand closed its board, July 2026](https://scroll.in/latest/1093998/uttarakhand-abolishes-madrasa-board-brings-all-minority-institutions-under-one-authority) |
+| 62.13 Exam cheating law | Act of 2024 | [Amended in 2026](https://prsindia.org/billtrack/the-public-examinations-prevention-of-unfair-means-amendment-bill-2026) |
+| 63.7 ITIs and internships | Announced in the Budget of July 2024 | [PM-SETU, October 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217881); [internships open to final-year students, April 2026](https://pib.gov.in/PressReleasePage.aspx?PRID=2254498) |
+| 63.8 Apprentices Act | Fines through a court | [Advisory, then warning, then civil penalty, from 22 June 2026](https://egazette.gov.in/WriteReadData/2026/273574.pdf) |
 | 64.7 MGNREGA | 100 days | [Repealed; VB-G RAM G Act, 125 days, from 1 July 2026](https://www.newsonair.gov.in/centre-notifies-implementation-of-viksit-bharat-g-ram-g-act-from-1st-of-july/) |
 | 17.13 Insurance FDI | 74% | [100%, rules notified on 2 May 2026; LIC stays at 20%](https://theprint.in/economy/finance-ministry-notifies-100-pc-fdi-in-insurance-sector-amends-fema-rules/2920380/) |
 | 13.11 Urban co-operative banks | No new licences since 2004 | [New licences open again, 30 November 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772) |
@@ -218,15 +239,15 @@ Each question step is 25 questions and takes me about 15 to 20 minutes, writing 
 |---|---|---|
 | 26 (done) | Mining, coal; electricity, renewables, fuels; sanitation. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; three statements that could be read two ways were reworded, and its other points led to fixes in the text of 8 more questions and a link in 1 more | 50.1-50.5, 51.2-51.18, 52.1 |
 | 27 (done) | Ports, roads, EVs, railways, aviation; cities and housing. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 9 questions | 53.2, 54.2-54.11, 55.2-55.6, 56.1-56.5 |
-| 28 | Rural and border; telecom, IT, space; PPP and NIP | 57.2-57.7, 58.2-58.12, 59.1-59.8 |
+| 28 (done) | Rural and border; telecom, IT, space; PPP and NIP. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; one statement that could be read two ways was reworded, and its other points and a first read-through led to fixes in the text of 9 more questions and in the sources of 4 others | 57.2-57.7, 58.2-58.12, 59.1-59.8 |
 
 **Pillar 6: HRD and Social Sector**
 
 | Step | What | Topics |
 |---|---|---|
-| 29 | Population; health and nutrition | 60.2-60.7, 61.2-61.22 |
-| 30 | Education; skilling | 62.2-62.18, 63.1-63.8 |
-| 31 | Poverty; SC, ST, women, children; HDI; SDGs | 64.2-64.10, 65.1-65.4, 66.2-66.7, 67.2-67.5, 68.2-68.4 |
+| 29 (done) | Population; health and nutrition. 27 written (it has 27 topics), 27 accepted, 0 dropped. The second AI got the same 27 answers; one statement that could be read two ways was reworded, and its other points and a first read-through led to fixes in the text of 7 more questions | 60.2-60.7, 61.2-61.22 |
+| 30 (done) | Education; skilling. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 10 questions and in the facts of 1 other | 62.2-62.18, 63.1-63.8 |
+| 31 | Poverty; SC, ST, women, children; HDI; SDGs (26 topics, so 26 questions) | 64.2-64.10, 65.1-65.4, 66.2-66.7, 67.2-67.5, 68.2-68.4 |
 
 **Finish**
 
@@ -327,11 +348,36 @@ Before Prelims 2027, about April, the dated facts need one more check, because B
 | Start date of the Railways (Amendment) Act, 2025 | n55-1 |
 | New aircraft rules from 1 January 2027 | n55-4 |
 | Swadesh Darshan 2.0 after March 2026 | n55-6 |
+| MPLADS guidelines; the border programme that is being closed | n57-3, n57-5 |
+| Vodafone Idea dues; urban and rural tele-density | n58-3, n58-2 |
+| Data protection rules: the main part starts in May 2027 | n58-6 |
+| Satellite internet: Cabinet decision on spectrum, security clearance, start of service | n58-8 |
+| Second flight of Vikram-I and other private launches | n58-11 |
+| Infrastructure Risk Guarantee Fund: approval still awaited | n59-2 |
+| Setting up of ITLA | n59-8 |
+
+**Pillar 6: likely to change first**
+
+| What to look for | Questions |
+|---|---|
+| Census 2027 results; report of the committee on demographic change | n60-3, n60-4 |
+| List of cancer medicines with a capped trade margin | n61-3 |
+| Health and nutrition schemes whose approval ended in March 2026: new approvals | n61-1, n61-5, n61-7, n61-14, n61-18, n61-21 |
+| Draft National Food Security (Amendment) Bill, 2026 | n61-20 |
+| Global Hunger Index: a new edition each October | n61-19 |
+| Higher education regulator Bill, with a joint committee | n62-1 |
+| PM POSHAN and Samagra Shiksha: new approvals | n62-4, n62-7 |
+| Which States hold children back in Classes 5 and 8 | n62-11 |
+| Status of the National Testing Agency; exam law | n62-12 |
+| Limits under PM-Vidyalaxmi and the merit scholarship | n62-14, n62-9 |
+| Skill India Programme: approval after March 2026, share of the stipend | n63-5 |
+| Internship scheme: from pilot to full scheme | n63-7 |
 
 ## Choices made for you (say so if you want any changed)
 
 - **A separate app** in this folder, not a new section in the live UPSC app. It can be moved in later.
-- **750 questions**: every topic covered at least once, with more where UPSC asks more.
+- **753 questions**: every topic covered at least once, with more where UPSC asks more. The first plan said 750;
+  pillar 6 has 78 topics, so it gets 78 questions and not 75.
 - **English**, like the UPSC app.
 - **Index order**, so practice follows your reading. Pillar 1 comes first and is also the one UPSC asks most.
 - **Nothing goes online** unless you ask. You asked for the code to be kept at

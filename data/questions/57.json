@@ -1,0 +1,413 @@
+[
+ {
+  "id": "n57-1",
+  "point": "57.2",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Shyama Prasad Mukherji Rurban Mission chose clusters of nearby villages for development, and not single villages.\n\n**Statement II:**  \nThe Mission was to be funded mainly by bringing existing government schemes together, with a central grant to fill the gap.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both statements are true, but the second is about **money** and the first is about the **choice of area**. The reason for clusters was different: many rural settlements lie close to each other and have **economic strengths** that can be developed together.\n\n- **Statement I: correct.** A cluster was a group of **villages next to each other**, with about 25,000 to 50,000 people in plain and coastal areas, and 5,000 to 15,000 in desert, hilly or tribal areas.\n- **Statement II: correct.** The grant, called **Critical Gap Funding**, was capped at 30 per cent of the capital cost or ₹30 crore, whichever was less (₹15 crore in desert, hilly and tribal areas).\n\nThe Mission was approved in 2015 for 300 clusters. It was set to end in March 2022, and the Budget for 2024-25 gave it no money.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Shyama Prasad Mukherji Rurban Mission chose clusters of nearby villages for development, and not single villages.",
+     "truth": true,
+     "why": "A cluster was a group of **villages next to each other**, with about 25,000 to 50,000 people in plain and coastal areas, and 5,000 to 15,000 in desert, hilly or tribal areas."
+    },
+    {
+     "label": "2",
+     "text": "The Mission was to be funded mainly by bringing existing government schemes together, with a central grant to fill the gap.",
+     "truth": true,
+     "why": "The grant, called **Critical Gap Funding**, was capped at 30 per cent of the capital cost or ₹30 crore, whichever was less (₹15 crore in desert, hilly and tribal areas)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Cluster definition and population; reason for clusters; 300 clusters",
+    "basis": "Shyama Prasad Mukherji Rurban Mission, Frequently Asked Questions (Ministry of Rural Development): https://rurban.gov.in/index.php/Public_home/faq"
+   },
+   {
+    "claim": "Funding by convergence; Critical Gap Funding capped at 30% of capital cost or Rs 30 crore, whichever is less, in plain areas, and Rs 15 crore in desert, hilly and tribal areas (para 13.4)",
+    "basis": "Ministry of Rural Development, Rurban Mission: Framework for Implementation (copy at IELRC): https://www.ielrc.org/content/e1608.pdf"
+   },
+   {
+    "claim": "Set to end in March 2022; not allocated any funds in 2024-25",
+    "basis": "PRS Legislative Research, Demand for Grants 2024-25 Analysis: Rural Development: https://prsindia.org/files/budget/budget_parliament/2024/DfG_2024-25_Analysis-Rural_Development.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n57-2",
+  "point": "57.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Pradhan Mantri Viksit Gram Swaraj Yojana (PM VGSY), approved in October 2026, consider the following statements:\n\n1. The States also bear a part of its cost.\n\n2. It also covers rural areas outside Part IX of the Constitution, the part that deals with Panchayats.\n\n3. It pays Panchayats the basic grants recommended by the Finance Commission.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "PM VGSY builds the **ability of Panchayats to plan and govern**: training, village development plans, online accounts and audit. Other departments go on running their own schemes as before.\n\n- **Statement 1: correct.** It is a **Centrally Sponsored Scheme**. Of the outlay of ₹7,395.55 crore for 2026-27 to 2030-31, the States are to give ₹2,526.07 crore.\n- **Statement 2: correct.** It extends to all States and Union Territories, including the **traditional local bodies** of areas where there are no Panchayats.\n- **Statement 3: not correct.** Those grants are separate and far larger: about ₹4.35 lakh crore for rural local bodies over the same five years. The scheme helps Panchayats to **use them well**.\n\n**What changed after the book:** the Cabinet approved this scheme in October 2026. Its period matches that of the Sixteenth Finance Commission.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Pradhan Mantri Viksit Gram Swaraj Yojana (PM VGSY), approved in October 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The States also bear a part of its cost.",
+     "truth": true,
+     "why": "It is a **Centrally Sponsored Scheme**. Of the outlay of ₹7,395.55 crore for 2026-27 to 2030-31, the States are to give ₹2,526.07 crore."
+    },
+    {
+     "label": "2",
+     "text": "It also covers rural areas outside Part IX of the Constitution, the part that deals with Panchayats.",
+     "truth": true,
+     "why": "It extends to all States and Union Territories, including the **traditional local bodies** of areas where there are no Panchayats."
+    },
+    {
+     "label": "3",
+     "text": "It pays Panchayats the basic grants recommended by the Finance Commission.",
+     "truth": false,
+     "why": "Those grants are separate and far larger: about ₹4.35 lakh crore for rural local bodies over the same five years. The scheme helps Panchayats to **use them well**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Centrally Sponsored Scheme, 2026-27 to 2030-31, outlay Rs 7,395.55 crore, State share Rs 2,526.07 crore",
+    "basis": "Prime Minister of India, Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31, 28 October 2026: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pradhan-mantri-viksit-gram-swaraj-yojana-as-a-centrally-sponsored-scheme-for-2026-27-to-2030-31/"
+   },
+   {
+    "claim": "Extends to all States/UTs including traditional local bodies in non-Part IX areas",
+    "basis": "Prime Minister of India, Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31, 28 October 2026: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pradhan-mantri-viksit-gram-swaraj-yojana-as-a-centrally-sponsored-scheme-for-2026-27-to-2030-31/"
+   },
+   {
+    "claim": "Sixteenth Finance Commission grants of around Rs 4.35 lakh crore for rural local bodies; the scheme strengthens the capacity to use Finance Commission grants",
+    "basis": "Prime Minister of India, Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana as a Centrally Sponsored Scheme for 2026-27 to 2030-31, 28 October 2026: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pradhan-mantri-viksit-gram-swaraj-yojana-as-a-centrally-sponsored-scheme-for-2026-27-to-2030-31/"
+   }
+  ]
+ },
+ {
+  "id": "n57-3",
+  "point": "57.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Members of Parliament Local Area Development Scheme (MPLADS), consider the following statements:\n\n1. A Member of Parliament recommends a work, but the district authority sanctions it.\n\n2. Money that a Member leaves unspent in a year lapses at the end of that year.\n\n3. An elected Member can also recommend some works outside the constituency or State from which the Member was elected.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "3 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "MPLADS is paid for fully by the Centre. The guiding idea is that the **MP proposes and the district administration decides**.\n\n- **Statement 1: correct.** The MP only **recommends**. The **district authority** checks the proposal, sanctions or rejects it, and sees to its execution.\n- **Statement 2: not correct.** The unspent balance is **carried forward** and added to the Member's amount for the next year.\n- **Statement 3: correct.** The usual area is the constituency (Lok Sabha) or the State of election (Rajya Sabha). Outside it, an elected Member can recommend works **anywhere in the country, within a yearly ceiling**.\n\nA **nominated** Member of the Rajya Sabha has no home area under the scheme and can recommend works anywhere in the country.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Members of Parliament Local Area Development Scheme (MPLADS), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Member of Parliament recommends a work, but the district authority sanctions it.",
+     "truth": true,
+     "why": "The MP only **recommends**. The **district authority** checks the proposal, sanctions or rejects it, and sees to its execution."
+    },
+    {
+     "label": "2",
+     "text": "Money that a Member leaves unspent in a year lapses at the end of that year.",
+     "truth": false,
+     "why": "The unspent balance is **carried forward** and added to the Member's amount for the next year."
+    },
+    {
+     "label": "3",
+     "text": "An elected Member can also recommend some works outside the constituency or State from which the Member was elected.",
+     "truth": true,
+     "why": "The usual area is the constituency (Lok Sabha) or the State of election (Rajya Sabha). Outside it, an elected Member can recommend works **anywhere in the country, within a yearly ceiling**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "MP recommends; Implementing District Authority sanctions or rejects within 45 days (para 3.2.4)",
+    "basis": "Ministry of Statistics and Programme Implementation, MPLADS Guidelines, 2023: https://pbeso.punjab.gov.in/esostatic/Static/PDF/MPLADS/Guidelines/MPLADSGuidelines2023.pdf"
+   },
+   {
+    "claim": "Sanction and execution are the responsibility of the District Authorities",
+    "basis": "PIB, reply on MPLADS and the eSAKSHI portal, 6 March 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2235932"
+   },
+   {
+    "claim": "Unspent balance is carried forward to the next year (para 10.4.4)",
+    "basis": "Ministry of Statistics and Programme Implementation, MPLADS Guidelines, 2023: https://pbeso.punjab.gov.in/esostatic/Static/PDF/MPLADS/Guidelines/MPLADSGuidelines2023.pdf"
+   },
+   {
+    "claim": "Region of works (para 3.1.1); works outside the usual region up to a yearly ceiling (para 3.1.2)",
+    "basis": "Ministry of Statistics and Programme Implementation, MPLADS Guidelines, 2023: https://pbeso.punjab.gov.in/esostatic/Static/PDF/MPLADS/Guidelines/MPLADSGuidelines2023.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n57-4",
+  "point": "57.5",
+  "asOf": "2026-12-22",
+  "stem": "The Saansad Adarsh Gram Yojana (SAGY) was launched in October 2014. Which one of the following is a feature of its design?",
+  "options": {
+   "a": "The Centre gives every chosen Gram Panchayat a fixed sum to spend as it likes.",
+   "b": "The State Government chooses the Gram Panchayats from a list of the poorest blocks.",
+   "c": "All its works have to be paid for from the local area fund of the MP (MPLADS).",
+   "d": "It gives no extra money of its own and relies on existing schemes."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "SAGY asks each MP to guide the making of **model villages**. It adds **leadership and planning**, not a new fund: a village development plan is prepared, and existing schemes are brought together to carry it out. Community and private resources can be added.\n\n- **Option a** is wrong because **no additional funds** are allotted under SAGY.\n- **Option b** is wrong because the **MP selects** the Gram Panchayat. It cannot be the village of the MP or of the MP's spouse.\n- **Option c** is wrong because MPLADS is only one of several sources that can be used.",
+  "facts": [
+   {
+    "claim": "Development through existing schemes in convergence mode and community and private resources; no additional funds allocated",
+    "basis": "PIB, Operational Guidelines for Saansad Adarsh Gram Yojana, 28 March 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1911560"
+   },
+   {
+    "claim": "MPs select the Gram Panchayat, other than their own or spouse's village; funds from existing schemes and MPLADS among the sources",
+    "basis": "PRS Legislative Research, Key highlights of the recently launched Saansad Adarsh Gram Yojana, 17 October 2014: https://prsindia.org/theprsblog/key-highlights-of-the-recently-launched-saansad-adarsh-gram-yojana-180"
+   }
+  ]
+ },
+ {
+  "id": "n57-5",
+  "point": "57.6",
+  "asOf": "2026-12-22",
+  "stem": "The Vibrant Villages Programme (VVP) has two phases, VVP-I and VVP-II. In this context, consider the following statements:\n\n1. VVP-II was approved for the villages along the northern border.\n\n2. Both phases were approved as Central Sector Schemes.\n\n3. VVP-II aims to give all villages of the blocks it covers road, telecom, television and electricity links.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The two phases differ in the **area** they cover and in the **type of scheme**.\n\n- **Statement 1: not correct.** The northern border is the area of **VVP-I** (Arunachal Pradesh, Sikkim, Uttarakhand, Himachal Pradesh and Ladakh). VVP-II covers blocks along the **other international land borders**.\n- **Statement 2: not correct.** Only VVP-II is a **Central Sector Scheme**, paid for fully by the Centre. VVP-I was approved in 2023 as a **Centrally Sponsored Scheme**, which is carried out with the States.\n- **Statement 3: correct.** These are its **four themes**. The links are to come mainly through existing schemes, such as the fourth phase of the rural roads scheme (PMGSY-IV).\n\n**What changed after the book:** VVP-II was approved in April 2025, with ₹6,839 crore up to 2028-29. The older Border Area Development Programme was described by the Government in March 2026 as being \"in its sunset phase\".",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Vibrant Villages Programme (VVP) has two phases, VVP-I and VVP-II. In this context, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "VVP-II was approved for the villages along the northern border.",
+     "truth": false,
+     "why": "The northern border is the area of **VVP-I** (Arunachal Pradesh, Sikkim, Uttarakhand, Himachal Pradesh and Ladakh). VVP-II covers blocks along the **other international land borders**."
+    },
+    {
+     "label": "2",
+     "text": "Both phases were approved as Central Sector Schemes.",
+     "truth": false,
+     "why": "Only VVP-II is a **Central Sector Scheme**, paid for fully by the Centre. VVP-I was approved in 2023 as a **Centrally Sponsored Scheme**, which is carried out with the States."
+    },
+    {
+     "label": "3",
+     "text": "VVP-II aims to give all villages of the blocks it covers road, telecom, television and electricity links.",
+     "truth": true,
+     "why": "These are its **four themes**. The links are to come mainly through existing schemes, such as the fourth phase of the rural roads scheme (PMGSY-IV)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "VVP-I is a Centrally Sponsored Scheme on the northern border; VVP-II is a Central Sector Scheme for other international land borders",
+    "basis": "PIB, Implementation of Vibrant Village Programme, 3 February 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2222585"
+   },
+   {
+    "claim": "VVP-II: 100% Centre funding, Rs 6,839 crore till 2028-29, saturation in four thematic areas, roads through PMGSY-IV",
+    "basis": "PIB, Cabinet approves Vibrant Villages Programme-II (VVP-II) for financial years 2024-25 to 2028-29, 4 April 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2118730"
+   },
+   {
+    "claim": "VVP-I is implemented with the States, VVP-II is funded fully by the Centre",
+    "basis": "PIB Backgrounder on the Vibrant Villages Programme, 6 September 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9806_20260906_10533201.pdf"
+   },
+   {
+    "claim": "BADP is in its sunset phase",
+    "basis": "PIB, Border Infrastructure Development, 25 March 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2245022"
+   }
+  ]
+ },
+ {
+  "id": "n57-6",
+  "point": "57.7",
+  "asOf": "2026-12-22",
+  "stem": "With reference to disaster management in India, consider the following statements:\n\n1. The National Disaster Response Fund and the National Disaster Mitigation Fund are two separate funds.\n\n2. A State Government can set up an Urban Disaster Management Authority for a city that has a Municipal Corporation.\n\n3. The Coalition for Disaster Resilient Infrastructure (CDRI) has both countries and international organisations as members.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Disaster policy now covers **preparing** for a disaster as well as **relief** after it.\n\n- **Statement 1: correct.** The Disaster Management Act, 2005 provides for each in a **separate section**. The Mitigation Fund is meant for **mitigation**, that is, work that reduces the damage in advance.\n- **Statement 2: correct.** A 2025 amendment added **section 41A** for State capitals and such cities, except Delhi and Chandigarh. The **Municipal Commissioner** heads the authority.\n- **Statement 3: correct.** The Prime Minister launched it in 2019 at a United Nations climate summit in New York. By February 2026 it had **53 countries and 12 international organisations**.\n\n**What changed after the book:** the Disaster Management (Amendment) Act, 2025 also gave legal status to the **High-Level Committee**, which approves aid to States from both national funds.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to disaster management in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The National Disaster Response Fund and the National Disaster Mitigation Fund are two separate funds.",
+     "truth": true,
+     "why": "The Disaster Management Act, 2005 provides for each in a **separate section**. The Mitigation Fund is meant for **mitigation**, that is, work that reduces the damage in advance."
+    },
+    {
+     "label": "2",
+     "text": "A State Government can set up an Urban Disaster Management Authority for a city that has a Municipal Corporation.",
+     "truth": true,
+     "why": "A 2025 amendment added **section 41A** for State capitals and such cities, except Delhi and Chandigarh. The **Municipal Commissioner** heads the authority."
+    },
+    {
+     "label": "3",
+     "text": "The Coalition for Disaster Resilient Infrastructure (CDRI) has both countries and international organisations as members.",
+     "truth": true,
+     "why": "The Prime Minister launched it in 2019 at a United Nations climate summit in New York. By February 2026 it had **53 countries and 12 international organisations**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 41A: State Government may constitute an Urban Authority; Municipal Commissioner is Chairperson; Delhi and Chandigarh excepted",
+    "basis": "Disaster Management (Amendment) Act, 2025, Gazette of India, 29 March 2025: https://www.thc.nic.in/Central%20Governmental%20Acts/Disaster%20Management%20Act,%202005.pdf"
+   },
+   {
+    "claim": "Sections 46 and 47: the Response Fund and the Mitigation Fund, as amended in 2025",
+    "basis": "Disaster Management (Amendment) Act, 2025, Gazette of India, 29 March 2025: https://www.thc.nic.in/Central%20Governmental%20Acts/Disaster%20Management%20Act,%202005.pdf"
+   },
+   {
+    "claim": "High-Level Committee approves assistance from NDRF and NDMF and got statutory status in 2025; CDRI launched on 23 September 2019, 53 countries and 12 international organisations",
+    "basis": "PIB, Disaster Management (Amendment) Act, 2025, 11 February 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2226438"
+   }
+  ]
+ }
+]

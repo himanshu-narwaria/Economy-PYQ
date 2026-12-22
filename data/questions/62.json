@@ -1,0 +1,1218 @@
+[
+ {
+  "id": "n62-1",
+  "point": "62.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the National Education Policy (NEP), 2020, consider the following statements:\n\n1. The foundational stage joins three years of pre-school with Classes 1 and 2.\n\n2. It makes Hindi one of the three languages that a State has to teach in its schools.\n\n3. The single regulator that it proposes for higher education would not cover medical and legal education.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The policy sets a new design for schools and proposes a single regulator for colleges, but it leaves the choice of languages to States and students.\n\n- **Statement 1: correct.** This stage covers ages 3 to 8. It is the first \"5\" in the 5+3+3+4 design of school education.\n- **Statement 2: not correct.** The policy says that no language will be imposed on any State. It asks that at least two of the three languages be native to India.\n- **Statement 3: correct.** The policy proposes a Higher Education Commission of India (HECI) with separate wings for regulation, accreditation, funding and standards. Its regulatory wing leaves out medical and legal education.\n\n**What changed after the book:** the Viksit Bharat Shiksha Adhishthan Bill, 2025 would replace the University Grants Commission (UGC) and two other regulators with one Commission. It leaves funding out. In December 2026 it was still before a joint committee of Parliament.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Education Policy (NEP), 2020, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The foundational stage joins three years of pre-school with Classes 1 and 2.",
+     "truth": true,
+     "why": "This stage covers ages 3 to 8. It is the first \"5\" in the 5+3+3+4 design of school education."
+    },
+    {
+     "label": "2",
+     "text": "It makes Hindi one of the three languages that a State has to teach in its schools.",
+     "truth": false,
+     "why": "The policy says that no language will be imposed on any State. It asks that at least two of the three languages be native to India."
+    },
+    {
+     "label": "3",
+     "text": "The single regulator that it proposes for higher education would not cover medical and legal education.",
+     "truth": true,
+     "why": "The policy proposes a Higher Education Commission of India (HECI) with separate wings for regulation, accreditation, funding and standards. Its regulatory wing leaves out medical and legal education."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Para 4.1: 5+3+3+4 design; Foundational Stage is 3 years of Anganwadi/pre-school plus Grades 1-2, covering ages 3-8.",
+    "basis": "National Education Policy 2020, Ministry of Human Resource Development: https://ncert.nic.in/pdf/nep/NEP_2020.pdf"
+   },
+   {
+    "claim": "Para 4.13: no language will be imposed on any State; the choice is of States, regions and students, so long as at least two of the three languages are native to India.",
+    "basis": "National Education Policy 2020, Ministry of Human Resource Development: https://ncert.nic.in/pdf/nep/NEP_2020.pdf"
+   },
+   {
+    "claim": "Paras 18.2-18.6: Higher Education Commission of India with four verticals: regulatory (NHERC, excluding medical and legal education), accreditation (NAC), funding (HEGC) and standards (GEC).",
+    "basis": "National Education Policy 2020, Ministry of Human Resource Development: https://ncert.nic.in/pdf/nep/NEP_2020.pdf"
+   },
+   {
+    "claim": "The Bill of 2025 replaces UGC, AICTE and NCTE with one Commission and three Councils, without the funding function; referred to a Joint Parliamentary Committee on 16 December 2025.",
+    "basis": "PRS Legislative Research, The Viksit Bharat Shiksha Adhishthan Bill, 2025: https://prsindia.org/billtrack/the-viksit-bharat-shiksha-adhishthan-bill-2025"
+   },
+   {
+    "claim": "On 17 December 2026 the committee had not completed its sittings.",
+    "basis": "Careers360, VBSA Bill further delayed? Parliament panel unlikely to submit report during winter session, 17 December 2026: https://news.careers360.com/vbsa-bill-not-in-parliament-winter-session-2026-dec-21-30-ugc-aicte-ncte-higher-education-commission-jpc-d-purandeswari-report"
+   }
+  ]
+ },
+ {
+  "id": "n62-2",
+  "point": "62.3",
+  "asOf": "2026-12-22",
+  "stem": "The PRAGYATA guidelines were issued by the Union Government in July 2020, when schools were closed because of COVID-19. Which one of the following did they advise schools to do?",
+  "options": {
+   "a": "Teach the full school timetable through live online classes every day",
+   "b": "Replace printed textbooks with electronic books in all the classes",
+   "c": "Begin daily online lessons in reading and writing from pre-school",
+   "d": "Limit the number and length of live online classes at each stage"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "PRAGYATA tried to keep children learning at home without too much screen time. So it set a **cap on live online classes** that rises with age.\n\nFor Classes 1 to 8, it advised not more than two sessions of 30 to 45 minutes on a day. For Classes 9 to 12, the limit was four such sessions. This is much less than a full school timetable.\n\nFor pre-school children, the online time was meant for talking to and guiding the parents, and for not more than 30 minutes on a given day.\n\nThe guidelines did not give up printed books. They asked for a balance of online and offline work. They also covered children who had little or no access to a digital device.",
+  "facts": [
+   {
+    "claim": "Released on 14 July 2020; cap on duration and number of online sessions in a day; pre-primary: interaction with parents, not more than 30 minutes; not more than two sessions of 30-45 minutes for Classes 1 to 8 and four for Classes 9 to 12; balanced online and offline activities; learners with limited or no access to devices.",
+    "basis": "PIB, Union HRD Minister virtually releases PRAGYATA Guidelines on Digital Education, 14 July 2020: https://pib.gov.in/PressReleasePage.aspx?PRID=1638541"
+   },
+   {
+    "claim": "Section 3.1.3: recommended screen time by class. The guidelines also ask that students read from textbooks every day besides online learning.",
+    "basis": "PRAGYATA: Guidelines for Digital Education, Department of School Education and Literacy, 2020: https://ncert.nic.in/pdf/announcement/PRAGYATA_Guidelines_English.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n62-3",
+  "point": "62.4",
+  "asOf": "2026-12-22",
+  "stem": "The Centre's school meal programme began in August 1995. In November 2001, the Supreme Court gave an order on it in the case of People's Union for Civil Liberties v. Union of India. What did this order change?",
+  "options": {
+   "a": "Children of Classes 6 to 8 were brought into the programme",
+   "b": "A cooked meal was to be served in place of dry rations",
+   "c": "The Centre began to pay the States for the cost of cooking",
+   "d": "Foodgrains were linked to an attendance of 80 per cent"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The programme of 1995 was mainly a **dry ration** scheme: a child got 3 kg of foodgrains a month. The Court told governments to serve a **prepared midday meal** in school instead.\n\nThe meal had to be given in every government and government-assisted primary school, for at least 200 days a year.\n\nThe other changes belong to other years. The attendance condition was there from the start. The Centre added help for cooking costs in September 2004. Children of Classes 6 to 8 came in from October 2007, first in educationally backward blocks. Since 2021 the programme has been called PM POSHAN.",
+  "facts": [
+   {
+    "claim": "Launched on 15 August 1995 as a dry ration scheme: 3 kg of foodgrains per student per month for classes I-V, subject to 80 per cent attendance; became a cooked meal scheme under the order of 28 November 2001; cooking cost support from September 2004; upper primary classes in 3,479 educationally backward blocks from October 2007.",
+    "basis": "Mid Day Meal Division, Information to be provided under RTI Act, Ministry of Education: https://pmposhan.education.gov.in/Files/Right%20to%20information/RTI-document.pdf"
+   },
+   {
+    "claim": "The Court directed a prepared mid day meal with a minimum content of 300 calories and 8-12 grams of protein, for a minimum of 200 days; governments giving dry rations had to start cooked meals.",
+    "basis": "Supreme Court of India, People's Union for Civil Liberties v. Union of India, W.P.(C) No. 196 of 2001, order of 28 November 2001: https://api.sci.gov.in/jonew/bosir/orderpdfold/33378.pdf"
+   },
+   {
+    "claim": "The mid-day meal scheme was continued from 2021-22 as the National Scheme for PM POSHAN in Schools.",
+    "basis": "PIB, Cabinet approves Continuation/Revisions/Modifications of Centrally Sponsored National Scheme for PM POSHAN in Schools for five more years, 29 September 2021: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1759255"
+   }
+  ]
+ },
+ {
+  "id": "n62-4",
+  "point": "62.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the PM POSHAN scheme, consider the following statements:\n\n1. It also covers the children of recognised private schools that get no government aid.\n\n2. The Centre bears the whole cost of the foodgrains, but it shares the cost of cooking with the States.\n\n3. Food given by local people under Tithi Bhojan adds to the school meal and does not take its place.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "PM POSHAN gives one hot cooked meal on school days. The Centre and the States run it together, and the local community can add to it.\n\n- **Statement 1: not correct.** It is meant for **government and government-aided** schools. It covers Classes 1 to 8 and Bal Vatika, the class just before Class 1.\n- **Statement 2: correct.** The Centre gives 100 per cent help for foodgrains. Cooking cost is shared 60:40 between the Centre and most States, and 90:10 in the north-eastern and some Himalayan regions.\n- **Statement 3: correct.** People may offer a full meal or an extra item on a festival or a birthday. This is voluntary, and the guidelines say that it is not a substitute for the school meal.\n\nThe idea of Tithi Bhojan was first taken up by Gujarat under the earlier Mid-Day Meal Scheme.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the PM POSHAN scheme, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It also covers the children of recognised private schools that get no government aid.",
+     "truth": false,
+     "why": "It is meant for **government and government-aided** schools. It covers Classes 1 to 8 and Bal Vatika, the class just before Class 1."
+    },
+    {
+     "label": "2",
+     "text": "The Centre bears the whole cost of the foodgrains, but it shares the cost of cooking with the States.",
+     "truth": true,
+     "why": "The Centre gives 100 per cent help for foodgrains. Cooking cost is shared 60:40 between the Centre and most States, and 90:10 in the north-eastern and some Himalayan regions."
+    },
+    {
+     "label": "3",
+     "text": "Food given by local people under Tithi Bhojan adds to the school meal and does not take its place.",
+     "truth": true,
+     "why": "People may offer a full meal or an extra item on a festival or a birthday. This is voluntary, and the guidelines say that it is not a substitute for the school meal."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Children of Bal Vatika (just before class I) and Classes I-VIII in Government and Government-aided schools.",
+    "basis": "Guidelines on PM POSHAN Scheme, Ministry of Education, 21 December 2022: https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf"
+   },
+   {
+    "claim": "Para 4.2: 100 per cent central assistance for the cost of food grains; cooking cost and honorarium shared 90:10 for North Eastern States, 2 Himalayan States and Jammu and Kashmir, 60:40 for other States and UTs with legislature, 100 per cent for UTs without legislature.",
+    "basis": "Guidelines on PM POSHAN Scheme, Ministry of Education, 21 December 2022: https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf"
+   },
+   {
+    "claim": "Para 12.1: Tithi Bhojan was originally initiated by the Government of Gujarat; voluntary; a full meal or an additional item; not a substitute for the school meal.",
+    "basis": "Guidelines on PM POSHAN Scheme, Ministry of Education, 21 December 2022: https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf"
+   },
+   {
+    "claim": "A reply of July 2026 lists PM POSHAN among the centrally sponsored schemes; it gives one hot cooked meal.",
+    "basis": "Lok Sabha Starred Question No. 15, Implementation of National Education Policy (NEP), 2020, answered on 20 July 2026: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS15_w4vibV.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n62-5",
+  "point": "62.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Sarva Shiksha Abhiyan (SSA), which began in 2001, consider the following statements:\n\n1. It became the main vehicle for carrying out the Right to Education Act, 2009.\n\n2. The Centre paid the full cost, so the States did not have to put in any money.\n\n3. It is still run as a separate scheme next to Samagra Shiksha.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "SSA was the programme to bring every child into **elementary education**, that is, Classes 1 to 8. The Right to Education Act later made this a legal right for children of 6 to 14 years.\n\n- **Statement 1: correct.** In 2010 its norms were changed to match the Act, for example on teachers and classrooms.\n- **Statement 2: not correct.** It was a **centrally sponsored scheme**. In 2010, for example, the shares were set at 65:35 between the Centre and the States, and at 90:10 for the north-eastern States.\n- **Statement 3: not correct.** From 2018-19 it was merged into Samagra Shiksha, along with the scheme for secondary schools and the one for teacher education.\n\nSo only one statement is correct.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Sarva Shiksha Abhiyan (SSA), which began in 2001, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It became the main vehicle for carrying out the Right to Education Act, 2009.",
+     "truth": true,
+     "why": "In 2010 its norms were changed to match the Act, for example on teachers and classrooms."
+    },
+    {
+     "label": "2",
+     "text": "The Centre paid the full cost, so the States did not have to put in any money.",
+     "truth": false,
+     "why": "It was a **centrally sponsored scheme**. In 2010, for example, the shares were set at 65:35 between the Centre and the States, and at 90:10 for the north-eastern States."
+    },
+    {
+     "label": "3",
+     "text": "It is still run as a separate scheme next to Samagra Shiksha.",
+     "truth": false,
+     "why": "From 2018-19 it was merged into Samagra Shiksha, along with the scheme for secondary schools and the one for teacher education."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "SSA, since its inception in 2001, aims to universalise elementary education; it is the designated scheme for implementing the RTE Act, 2009.",
+    "basis": "PIB, Implementation of Sarva Shiksha Abhiyan, 2017: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1485420"
+   },
+   {
+    "claim": "Norms revised to conform to the RTE Act; SSA is the main vehicle for its implementation; funding 65:35 for all States/UTs, 90:10 continued for the eight north-eastern States.",
+    "basis": "PIB, Aligning Sarva Shiksha Abhiyan Norms with the Right of Children to Free and Compulsory Education Act, 2009, 9 September 2010: https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=65637"
+   },
+   {
+    "claim": "Samagra Shiksha, from 2018-19, subsumes SSA, Rashtriya Madhyamik Shiksha Abhiyan and Teacher Education.",
+    "basis": "PIB, Government is running 'Samagra Shiksha' Scheme to ensure equitable and inclusive education - HRD Minister: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1606557"
+   },
+   {
+    "claim": "The Act provides free and compulsory education to children of the age of six to fourteen years.",
+    "basis": "PIB, Landmark initiatives in education sector in 2009, 31 December 2009: https://www.pib.gov.in/newsite/erelcontent.aspx?relid=56534"
+   }
+  ]
+ },
+ {
+  "id": "n62-6",
+  "point": "62.7",
+  "asOf": "2026-12-22",
+  "stem": "The Rashtriya Madhyamik Shiksha Abhiyan (RMSA) was approved in January 2009. Its plan was to open new schools and to strengthen existing ones, so that more children would be enrolled at one stage of schooling. Which stage was this?",
+  "options": {
+   "a": "Classes 1 to 5",
+   "b": "Classes 6 to 8",
+   "c": "Classes 9 and 10",
+   "d": "Classes 11 and 12"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "RMSA was the next step after the Sarva Shiksha Abhiyan. That programme was for Classes 1 to 8. RMSA aimed at the **secondary stage, Classes 9 and 10**.\n\nIn 2005-06, the enrolment ratio at this stage was only about 52 per cent. The scheme wanted to raise it to 75 per cent within five years, by having a secondary school within a reasonable distance of every habitation.\n\nClasses 11 and 12 were not in the plan at first. Officials of some States later asked for them to be added.\n\nIn 2018-19, RMSA was merged into Samagra Shiksha, which covers all classes from pre-school to Class 12.",
+  "facts": [
+   {
+    "claim": "CCEA approval on 2 January 2009: enrolment ratio for classes IX-X to rise from 52.26 per cent in 2005-06 to 75 per cent within 5 years by providing a secondary school within a reasonable distance of every habitation; strengthening existing and opening new secondary schools.",
+    "basis": "PIB, Rashtriya Madhyamik Shiksha Abhiyan (RMSA) for universalising access to secondary education, 2 January 2009: https://www.pib.gov.in/newsite/erelcontent.aspx?relid=46321"
+   },
+   {
+    "claim": "State Education Secretaries suggested that the scope be expanded to include the higher secondary stage, i.e. classes XI and XII.",
+    "basis": "PIB, Union HRD Minister Chairs first Meeting of National Mission of RMSA: https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=71793"
+   },
+   {
+    "claim": "Samagra Shiksha, from 2018-19, subsumes SSA, RMSA and Teacher Education and extends from pre-school to class XII.",
+    "basis": "PIB, Government is running 'Samagra Shiksha' Scheme to ensure equitable and inclusive education - HRD Minister: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1606557"
+   }
+  ]
+ },
+ {
+  "id": "n62-7",
+  "point": "62.8",
+  "asOf": "2026-12-22",
+  "stem": "With reference to Samagra Shiksha, consider the following statements:\n\n1. It brought three earlier schemes together to cover school education from pre-school to Class 12.\n\n2. The NIPUN Bharat mission for reading and number skills in the early classes was launched under it.\n\n3. PM POSHAN, the school meal scheme, has been merged into it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Samagra Shiksha treats the school as one unbroken journey from pre-school to Class 12, in place of one scheme for each stage.\n\n- **Statement 1: correct.** From 2018-19 it took in the Sarva Shiksha Abhiyan, the Rashtriya Madhyamik Shiksha Abhiyan and the scheme for Teacher Education.\n- **Statement 2: correct.** NIPUN Bharat began in July 2021. It wants every child to be able to read and do simple sums by the end of Class 3.\n- **Statement 3: not correct.** PM POSHAN is a separate centrally sponsored scheme with its own guidelines and funds.\n\n**What changed after the book:** the approval of 2021 ran up to March 2026. In 2026 the Education Ministry extended the old guidelines for six months while it worked on a new design, called Samagra Shiksha 3.0. We found no approval of the new design up to December 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Samagra Shiksha, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It brought three earlier schemes together to cover school education from pre-school to Class 12.",
+     "truth": true,
+     "why": "From 2018-19 it took in the Sarva Shiksha Abhiyan, the Rashtriya Madhyamik Shiksha Abhiyan and the scheme for Teacher Education."
+    },
+    {
+     "label": "2",
+     "text": "The NIPUN Bharat mission for reading and number skills in the early classes was launched under it.",
+     "truth": true,
+     "why": "NIPUN Bharat began in July 2021. It wants every child to be able to read and do simple sums by the end of Class 3."
+    },
+    {
+     "label": "3",
+     "text": "PM POSHAN, the school meal scheme, has been merged into it.",
+     "truth": false,
+     "why": "PM POSHAN is a separate centrally sponsored scheme with its own guidelines and funds."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Samagra Shiksha, from 2018-19, subsumes SSA, RMSA and Teacher Education; the school is seen as a continuum from pre-school to senior secondary.",
+    "basis": "PIB, Government is running 'Samagra Shiksha' Scheme to ensure equitable and inclusive education - HRD Minister: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1606557"
+   },
+   {
+    "claim": "Approval from 1 April 2021 to 31 March 2026; NIPUN Bharat launched on 5 July 2021 under Samagra Shiksha, for foundational literacy and numeracy in Grade 3 by 2026-27.",
+    "basis": "PIB, Cabinet approves continuation of Samagra Shiksha Scheme for School Education from 1st April, 2021 to 31st March, 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1742287"
+   },
+   {
+    "claim": "A reply of 20 July 2026 names Samagra Shiksha, PM SHRI, PM POSHAN and ULLAS as separate centrally sponsored schemes.",
+    "basis": "Lok Sabha Starred Question No. 15, Implementation of National Education Policy (NEP), 2020, answered on 20 July 2026: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS15_w4vibV.pdf"
+   },
+   {
+    "claim": "The existing guidelines were extended for six months while the new framework was being designed.",
+    "basis": "Careers360, Education Ministry Push: PM SHRI in West Bengal, Kerala, TN; NIPUN Bharat till Class 5, May 2026: https://news.careers360.com/education-ministry-pm-shri-west-bengal-kerala-nipun-bharat-mission-class-5-fln-mental-health-samagra-shiksha-abhiyan-school-ed"
+   },
+   {
+    "claim": "Meeting on Samagra Shiksha 3.0 for the next phase of the scheme.",
+    "basis": "PIB, Shri Dharmendra Pradhan chairs meeting on Samagra Shiksha 3.0 - 'Reimagining Samagra Shiksha', 9 January 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2212941"
+   }
+  ]
+ },
+ {
+  "id": "n62-8",
+  "point": "62.9",
+  "asOf": "2026-12-22",
+  "stem": "With reference to madrasa education in India, consider the following statements:\n\n1. In 2024, the Supreme Court upheld the Uttar Pradesh Board of Madarsa Education Act, 2004, except for its provisions on higher education degrees.\n\n2. The Centre's scheme that paid madrasa teachers of subjects like science and mathematics is still run, now by the Ministry of Minority Affairs.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Education is on the Concurrent List, so a State may make a law on madrasas. It cannot go against a central law on university standards.\n\n- **Statement 1: correct.** The Court said that a State can regulate the standard of education in madrasas. But the provisions on degrees such as Fazil and Kamil were in conflict with the University Grants Commission Act, a law of Parliament.\n- **Statement 2: not correct.** The scheme did move from the Education Ministry to the Ministry of Minority Affairs in April 2021. But it was **discontinued from 2022-23**.\n\n**What changed after the book:** in July 2026 Uttarakhand put its Minority Education Act into force and closed its madrasa board. One authority now looks after the institutions of all six notified minority communities there.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to madrasa education in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In 2024, the Supreme Court upheld the Uttar Pradesh Board of Madarsa Education Act, 2004, except for its provisions on higher education degrees.",
+     "truth": true,
+     "why": "The Court said that a State can regulate the standard of education in madrasas. But the provisions on degrees such as Fazil and Kamil were in conflict with the University Grants Commission Act, a law of Parliament."
+    },
+    {
+     "label": "2",
+     "text": "The Centre's scheme that paid madrasa teachers of subjects like science and mathematics is still run, now by the Ministry of Minority Affairs.",
+     "truth": false,
+     "why": "The scheme did move from the Education Ministry to the Ministry of Minority Affairs in April 2021. But it was **discontinued from 2022-23**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Para 104: the Act regulates the standard of education in recognised madrasas and is within the competence of the State under Entry 25 of List III; provisions on higher-education degrees such as Fazil and Kamil are unconstitutional as they conflict with the UGC Act, enacted under Entry 66 of List I. Para 105: the High Court judgment of 22 March 2024 is set aside.",
+    "basis": "Supreme Court of India, Anjum Kadari v. Union of India, 2024 INSC 831, judgment of 5 November 2024: https://api.sci.gov.in/supremecourt/2024/14432/14432_2024_1_1502_56834_Judgement_05-Nov-2024.pdf"
+   },
+   {
+    "claim": "The Scheme for Providing Education to Madrasas/Minorities (SPEMM) was transferred to the Ministry of Minority Affairs with effect from 1 April 2021.",
+    "basis": "PIB, Ministry of Minority Affairs, 4 August 2022: https://pib.gov.in/PressReleasePage.aspx?PRID=1848435"
+   },
+   {
+    "claim": "The Minister's reply in the Rajya Sabha: SPEMM has been discontinued from the year 2022-23.",
+    "basis": "The Federal, Funding for minority students plummets, govt figures show, 20 August 2025: https://thefederal.com/category/education/govt-data-sharp-drop-fund-allocation-minority-students-202664"
+   },
+   {
+    "claim": "Under the scheme, teachers were appointed to teach contemporary subjects such as mathematics and science; the Centre stopped the honorarium after 2021-22.",
+    "basis": "The Free Press Journal, Community Leaders Urge Govts To Continue Funding Modernisation Of Madrasas After UP Halts Teacher Payments: https://www.freepressjournal.in/india/community-leaders-urge-govts-to-continue-funding-modernisation-of-madrasas-after-up-halts-teacher-payments"
+   },
+   {
+    "claim": "The Uttarakhand Minority Education Act came into force on 1 July 2026, repealed the Madrasa Education Board Act of 2016 and set up one authority for all six notified minority communities.",
+    "basis": "Scroll, Uttarakhand abolishes madrasa board, brings all minority institutions under one authority, 2 July 2026: https://scroll.in/latest/1093998/uttarakhand-abolishes-madrasa-board-brings-all-minority-institutions-under-one-authority"
+   }
+  ]
+ },
+ {
+  "id": "n62-9",
+  "point": "62.10",
+  "asOf": "2026-12-22",
+  "stem": "With reference to two central schemes for secondary school students, the National Means-cum-Merit Scholarship Scheme (NMMSS) and the National Scheme of Incentive to Girls for Secondary Education (NSIGSE), consider the following statements:\n\n1. NMMSS is for students of State Government, government-aided and local body schools.\n\n2. A student who gets the NMMSS scholarship in Class 9 can have it renewed up to Class 12.\n\n3. NSIGSE, under which money was put in a fixed deposit for certain girls who joined Class 9, has been discontinued.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Both schemes were meant to stop children from dropping out after Class 8. One pays a yearly scholarship. The other promised a sum of money later.\n\n- **Statement 1: correct.** They must also pass a selection test held by the State, and the income of the parents must be within a limit.\n- **Statement 2: correct.** The aim is that children of poorer families do not leave school after Class 8. The renewal depends on their results.\n- **Statement 3: correct.** It was stopped from 2018-19. It was for girls of the Scheduled Castes and Tribes and girls from Kasturba Gandhi schools. They could take out the money after they turned 18 and had passed Class 10.\n\nSo all three statements are correct. NMMSS money goes straight to the bank account of the student.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to two central schemes for secondary school students, the National Means-cum-Merit Scholarship Scheme (NMMSS) and the National Scheme of Incentive to Girls for Secondary Education (NSIGSE), consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "NMMSS is for students of State Government, government-aided and local body schools.",
+     "truth": true,
+     "why": "They must also pass a selection test held by the State, and the income of the parents must be within a limit."
+    },
+    {
+     "label": "2",
+     "text": "A student who gets the NMMSS scholarship in Class 9 can have it renewed up to Class 12.",
+     "truth": true,
+     "why": "The aim is that children of poorer families do not leave school after Class 8. The renewal depends on their results."
+    },
+    {
+     "label": "3",
+     "text": "NSIGSE, under which money was put in a fixed deposit for certain girls who joined Class 9, has been discontinued.",
+     "truth": true,
+     "why": "It was stopped from 2018-19. It was for girls of the Scheduled Castes and Tribes and girls from Kasturba Gandhi schools. They could take out the money after they turned 18 and had passed Class 10."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "NMMSS applies only to students in State Government, government-aided and local body schools; fresh scholarships for Class 9 students who clear the exam conducted by the State and UT governments; renewed for Classes 10 to 12 on academic performance; aims to prevent drop-out after class eight.",
+    "basis": "Akashvani News, Last date for NMMSS extended till 30th September, September 2026: https://newsonair.gov.in/last-date-for-nmmss-extended-till-30th-september/"
+   },
+   {
+    "claim": "NMMSS: selection examination by the State/UT Governments, parental income limit, renewal from Classes X to XII, payment directly to bank accounts through DBT.",
+    "basis": "PIB, Last date for submission of applications under the National Means-cum-Merit Scholarship Scheme for academic year 2026-27 extended till November 15, 2026, 31 October 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2330936"
+   },
+   {
+    "claim": "NSIGSE: ₹3,000 kept as a fixed deposit for eligible girls (SC/ST girls and girls passing out of Kasturba Gandhi Balika Vidyalayas) enrolled in class IX; withdrawal on reaching 18 years and passing class 10.",
+    "basis": "Transforming India (MyGov), National Scheme of Incentive to Girls for Secondary Education: https://transformingindia.mygov.in/?p=81017"
+   },
+   {
+    "claim": "NSIGSE was discontinued with effect from 2018-19 on the recommendation of the Expenditure Finance Committee.",
+    "basis": "BehanBox, Central Government Disbands Scheme For Dalit And Adivasi Girls' Education, 2 August 2021: https://behanbox.com/2021/08/02/central-government-disbands-scheme-for-dalit-and-adivasi-girls-education/"
+   }
+  ]
+ },
+ {
+  "id": "n62-10",
+  "point": "62.11",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs about reports on school education in India:\n\n|  | Report or survey | What it is |\n| --- | --- | --- |\n| 1. | Annual Status of Education Report (ASER) | Household survey of the schooling and learning of rural children |\n| 2. | PARAKH Rashtriya Sarvekshan 2024 | Test of a sample of students in Classes 3, 6 and 9 |\n| 3. | Performance Grading Index (PGI) 2.0 | Rank list of the best schools of the country |\n| 4. | UDISE+ | Yearly data on schools, teachers and enrolment |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Ask two things of every report: who is measured (a child, a school, a State), and who does the measuring.\n\n- **Pair 1: correct.** It is run by a unit of the Pratham Education Foundation, not by the Government. Volunteers meet children at home, so those who are out of school are counted too.\n- **Pair 2: correct.** It was held in December 2024 and was earlier called the National Achievement Survey. It gives results for districts and States, not for a single child or school.\n- **Pair 3: not correct.** It puts **States and Union Territories** into grades on a scale of 1,000 points. A separate index does this for districts.\n- **Pair 4: correct.** UDISE+ is the Unified District Information System for Education Plus of the Education Ministry.\n\nSo three pairs are correctly matched.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs about reports on school education in India:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Annual Status of Education Report (ASER) – Household survey of the schooling and learning of rural children",
+     "truth": true,
+     "why": "It is run by a unit of the Pratham Education Foundation, not by the Government. Volunteers meet children at home, so those who are out of school are counted too."
+    },
+    {
+     "label": "2",
+     "text": "PARAKH Rashtriya Sarvekshan 2024 – Test of a sample of students in Classes 3, 6 and 9",
+     "truth": true,
+     "why": "It was held in December 2024 and was earlier called the National Achievement Survey. It gives results for districts and States, not for a single child or school."
+    },
+    {
+     "label": "3",
+     "text": "Performance Grading Index (PGI) 2.0 – Rank list of the best schools of the country",
+     "truth": false,
+     "why": "It puts **States and Union Territories** into grades on a scale of 1,000 points. A separate index does this for districts."
+    },
+    {
+     "label": "4",
+     "text": "UDISE+ – Yearly data on schools, teachers and enrolment",
+     "truth": true,
+     "why": "UDISE+ is the Unified District Information System for Education Plus of the Education Ministry."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Report or survey",
+    "What it is"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "ASER is a citizen-led, household-based survey of children's schooling and learning levels in rural India; it includes children who have never been to school or have dropped out.",
+    "basis": "ASER Centre, ASER Survey: https://asercentre.org/aser-survey/"
+   },
+   {
+    "claim": "ASER Centre is the measurement and assessment unit of Pratham Education Foundation.",
+    "basis": "ASER Centre, home page: https://asercentre.org/"
+   },
+   {
+    "claim": "PARAKH Rashtriya Sarvekshan, formerly the National Achievement Survey; sample-based; no individual school or student scores; district as the unit of reporting.",
+    "basis": "NCERT, FAQs - PARAKH Rashtriya Sarvekshan 2024: https://ncert.nic.in/parakh/faqs.php"
+   },
+   {
+    "claim": "Held on 4 December 2024 for students of the 3rd, 6th and 9th grades.",
+    "basis": "PIB, Year End Review 2024: Department of School Education & Literacy: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2091737"
+   },
+   {
+    "claim": "PGI 2.0 places States and UTs in grades, total weightage of 1000 points; PGI-D grades districts.",
+    "basis": "PIB, Union Ministry of Education Releases Report on Performance Grading Index 2.0 for States/UTs (PGI-S) and Performance Grading Index for Districts (PGI-D) for 2025-26, 7 July 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2282148"
+   },
+   {
+    "claim": "UDISE+ 2025-26: yearly report on school education with teachers, pupil-teacher ratio, dropout and enrolment.",
+    "basis": "PIB, The Union Ministry of Education Releases the Report on Unified District Information System for Education Plus (UDISE+) 2025-26 on School Education in India, 7 July 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2282141"
+   }
+  ]
+ },
+ {
+  "id": "n62-11",
+  "point": "62.12",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA child who fails in Class 5 may have to repeat the class in one State but may be promoted in another.\n\n**Statement II:**  \nThe Right to Education (Amendment) Act, 2019 lets the appropriate Government decide whether schools may hold back a child who fails in Class 5 or Class 8.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The Act of 2009 had stopped schools from holding back any child up to Class 8. The amendment of 2019 did not simply end that rule. It handed the choice to governments, and this is why the practice differs.\n\n- **Statement I: correct.** In December 2024, the Centre counted 18 States and Union Territories that had issued orders under the amended law. Sixteen others still promoted every child up to Class 8.\n- **Statement II: correct.** The child must first get extra teaching and a second chance at the examination within two months. After that, the Government may allow the school to hold the child back, or it may decide against it.\n\nIn December 2024, the Centre made such rules for its own schools and for those of Union Territories without a legislature. The Act does not let a school expel a child before Class 8 is completed.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A child who fails in Class 5 may have to repeat the class in one State but may be promoted in another.",
+     "truth": true,
+     "why": "In December 2024, the Centre counted 18 States and Union Territories that had issued orders under the amended law. Sixteen others still promoted every child up to Class 8."
+    },
+    {
+     "label": "2",
+     "text": "The Right to Education (Amendment) Act, 2019 lets the appropriate Government decide whether schools may hold back a child who fails in Class 5 or Class 8.",
+     "truth": true,
+     "why": "The child must first get extra teaching and a second chance at the examination within two months. After that, the Government may allow the school to hold the child back, or it may decide against it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 16 as substituted: regular examination in the fifth and eighth class; additional instruction and re-examination within two months; the appropriate Government may allow schools to hold back a child, or may decide not to; no child shall be expelled till the completion of elementary education.",
+    "basis": "Right of Children to Free and Compulsory Education (Amendment) Act, 2019 (No. 1 of 2019), Gazette: https://prsindia.org/files/bills_acts/acts_parliament/2019/the-right-of-children-to-free-and-compulsory-education-(amendment)-act,-2019.pdf"
+   },
+   {
+    "claim": "18 States/UTs had issued notifications; 16 States/UTs continued the no detention policy from Class I to VIII; central rules of 21 December 2024 for schools of the Centre and of UTs without legislature.",
+    "basis": "PIB, Ministry of Education to implement every aspect of NEP 2020, amends \"No Detention Policy\", 23 December 2024: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2087535"
+   },
+   {
+    "claim": "The Act of 2009 prohibited detention till the completion of elementary education, i.e. class 8.",
+    "basis": "PRS Legislative Research, The Right of Children to Free and Compulsory Education (Second Amendment) Bill, 2017: https://prsindia.org/billtrack/the-right-of-children-to-free-and-compulsory-education-second-amendment-bill-2017"
+   }
+  ]
+ },
+ {
+  "id": "n62-12",
+  "point": "62.13",
+  "asOf": "2026-12-22",
+  "stem": "With reference to national examinations in India, consider the following statements:\n\n1. The National Testing Agency (NTA) is a registered society and was not set up by an Act of Parliament.\n\n2. The Public Examinations (Prevention of Unfair Means) Act, 2024 covers both the entrance tests of the NTA and the recruitment tests of the Staff Selection Commission.\n\n3. A law of 2026 requires each State and Union Territory to name a special fast track court for offences under that Act.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Keep the agency and the law apart. The **NTA** holds tests such as NEET-UG and JEE (Main). The **Act of 2024** punishes paper leaks and organised cheating in many central examinations.\n\n- **Statement 1: correct.** A parliamentary committee noted in October 2026 that the NTA therefore does not place its annual report before Parliament, as a statutory body would.\n- **Statement 2: correct.** It also covers the Union Public Service Commission, the Railway Recruitment Boards and bank recruitment tests.\n- **Statement 3: correct.** The amendment of July 2026 wants a Court of Session to be named for this work. Trials are to be finished within three months of the chargesheet.\n\n**What changed after the book:** the amendment of 2026 also raised the punishments. For using unfair means, the jail term is now five to ten years. It was three to five years earlier.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to national examinations in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The National Testing Agency (NTA) is a registered society and was not set up by an Act of Parliament.",
+     "truth": true,
+     "why": "A parliamentary committee noted in October 2026 that the NTA therefore does not place its annual report before Parliament, as a statutory body would."
+    },
+    {
+     "label": "2",
+     "text": "The Public Examinations (Prevention of Unfair Means) Act, 2024 covers both the entrance tests of the NTA and the recruitment tests of the Staff Selection Commission.",
+     "truth": true,
+     "why": "It also covers the Union Public Service Commission, the Railway Recruitment Boards and bank recruitment tests."
+    },
+    {
+     "label": "3",
+     "text": "A law of 2026 requires each State and Union Territory to name a special fast track court for offences under that Act.",
+     "truth": true,
+     "why": "The amendment of July 2026 wants a Court of Session to be named for this work. Trials are to be finished within three months of the chargesheet."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "NTA is registered as a society, is not subject to the same level of parliamentary scrutiny as a statutory body and does not lay its annual report before Parliament; it conducts NEET-UG, JEE (Main), CUET-UG and UGC-NET.",
+    "basis": "PRS Legislative Research, Reforms and Strengthening of the National Testing Agency (Standing Committee report of 9 October 2026): https://prsindia.org/policy/report-summaries/reforms-and-strengthening-of-the-national-testing-agency"
+   },
+   {
+    "claim": "The Act covers examinations of UPSC, SSC, Railway Recruitment Board, NTA, Institute of Banking Personnel Selection and central government departments; unfair means include leakage of question papers; imprisonment between three and five years; organised crimes.",
+    "basis": "PRS Legislative Research, The Public Examinations (Prevention of Unfair Means) Bill, 2024: https://prsindia.org/billtrack/the-public-examinations-prevention-of-unfair-means-bill-2024"
+   },
+   {
+    "claim": "Section 10 amended: five to ten years; new section 12A: each State and UT shall designate a Court of Session as a Special Fast Track Court; trial to be completed within three months from the filing of the chargesheet.",
+    "basis": "Public Examinations (Prevention of Unfair Means) Amendment Act, 2026 (No. 10 of 2026), Gazette, 31 July 2026: https://www.livelaw.in/pdf_upload/2026/08/01/public-examination-prevention-of-unfair-means-amendment-act-2026-690864.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n62-13",
+  "point": "62.14",
+  "asOf": "2026-12-22",
+  "stem": "With reference to higher education in India, consider the following statements:\n\n1. The money that the Higher Education Financing Agency (HEFA) gives to an institution for its buildings is a grant, which does not have to be paid back.\n\n2. Under One Nation One Subscription, students of Central and State government institutions can read research journals through national licences.\n\n3. The Institutions of Eminence scheme promised private institutions the same financial support as public ones.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "These three steps help colleges in three ways: with loans, with shared access to journals, and with freedom from rules.\n\n- **Statement 1: not correct.** HEFA gives **loans** for buildings and other lasting assets. The institution repays the principal fully or partly, and the Government helps with the rest.\n- **Statement 2: correct.** The scheme started on 1 January 2025. It took the place of many separate subscriptions by libraries and groups of institutions.\n- **Statement 3: not correct.** Only the public ones were promised money, up to ₹1,000 crore each. The private ones got more freedom in running their affairs, but no financial support.\n\nHEFA is a joint venture of the Education Ministry and Canara Bank. It is a not-for-profit company.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to higher education in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The money that the Higher Education Financing Agency (HEFA) gives to an institution for its buildings is a grant, which does not have to be paid back.",
+     "truth": false,
+     "why": "HEFA gives **loans** for buildings and other lasting assets. The institution repays the principal fully or partly, and the Government helps with the rest."
+    },
+    {
+     "label": "2",
+     "text": "Under One Nation One Subscription, students of Central and State government institutions can read research journals through national licences.",
+     "truth": true,
+     "why": "The scheme started on 1 January 2025. It took the place of many separate subscriptions by libraries and groups of institutions."
+    },
+    {
+     "label": "3",
+     "text": "The Institutions of Eminence scheme promised private institutions the same financial support as public ones.",
+     "truth": false,
+     "why": "Only the public ones were promised money, up to ₹1,000 crore each. The private ones got more freedom in running their affairs, but no financial support."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Loan process: principal repaid fully or partly by the institute depending on the window of financing; interest/principal to be paid by the Government is serviced through grants to the loan account.",
+    "basis": "Higher Education Financing Agency, home page: https://hefa.co.in/"
+   },
+   {
+    "claim": "HEFA is a joint venture of the Ministry of Education and Canara Bank, registered under Section 8 (not-for-profit), for financing capital assets in educational institutions.",
+    "basis": "Higher Education Financing Agency, About Us: https://hefa.co.in/about-us"
+   },
+   {
+    "claim": "ONOS: national licences for journals for students, faculty and researchers of institutions managed by the Central and State governments and central R&D institutions; operation from 1 January 2025; earlier access was through library consortia and individual subscriptions.",
+    "basis": "One Nation One Subscription, About: https://www.onos.gov.in/about"
+   },
+   {
+    "claim": "Financial assistance of up to ₹1,000 crore each to public Institutions of Eminence; autonomy in academic, administrative and financial matters.",
+    "basis": "PIB, Steps taken by the government to develop educational institutions of global standards, 5 August 2021: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1742765"
+   },
+   {
+    "claim": "Private institutions proposed as Institutions of Eminence get no financial support but are entitled to more autonomy.",
+    "basis": "PIB, 20 Institutions recommended for status of 'Institutions of Eminence', August 2019: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1581182"
+   }
+  ]
+ },
+ {
+  "id": "n62-14",
+  "point": "62.15",
+  "asOf": "2026-12-22",
+  "stem": "With reference to education loans under the PM-Vidyalaxmi scheme, consider the following statements:\n\n1. A student whose family earns more than ₹8 lakh a year cannot get a loan under the scheme.\n\n2. The student does not have to give collateral or bring a third-party guarantor.\n\n3. The Government's credit guarantee is given for loans of up to ₹7.5 lakh.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The scheme has three separate benefits, and each has its own limit: a loan without security, a guarantee for the bank, and help with interest.\n\n- **Statement 1: not correct.** Students of all income groups can apply. The limit of ₹8 lakh matters only for the **3 per cent interest subvention**, which means that the Government pays a part of the interest.\n- **Statement 2: correct.** The student must have got admission on merit in one of the listed quality institutions. Seats under the management quota are left out.\n- **Statement 3: correct.** It covers 75 per cent, so that banks lend more freely. A student may still borrow more than this amount.\n\nThe help with interest runs during the course and one year after it, on up to ₹10 lakh of the loan.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to education loans under the PM-Vidyalaxmi scheme, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A student whose family earns more than ₹8 lakh a year cannot get a loan under the scheme.",
+     "truth": false,
+     "why": "Students of all income groups can apply. The limit of ₹8 lakh matters only for the **3 per cent interest subvention**, which means that the Government pays a part of the interest."
+    },
+    {
+     "label": "2",
+     "text": "The student does not have to give collateral or bring a third-party guarantor.",
+     "truth": true,
+     "why": "The student must have got admission on merit in one of the listed quality institutions. Seats under the management quota are left out."
+    },
+    {
+     "label": "3",
+     "text": "The Government's credit guarantee is given for loans of up to ₹7.5 lakh.",
+     "truth": true,
+     "why": "It covers 75 per cent, so that banks lend more freely. A student may still borrow more than this amount."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Collateral-free, guarantor-free loans for students admitted on merit to designated Quality Higher Educational Institutions; management quota and NRI quota admissions excluded; no cut-off on the highest amount; students from all income categories are eligible to apply.",
+    "basis": "PIB, Promoting Educational Inclusion in India (PM Vidyalaxmi), July 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729936401.pdf"
+   },
+   {
+    "claim": "75 per cent credit guarantee for loans up to ₹7.5 lakh; 3 per cent interest subvention on loans up to ₹10 lakh for family income up to ₹8 lakh, during the moratorium period (course period plus one year).",
+    "basis": "PIB, Promoting Educational Inclusion in India (PM Vidyalaxmi), July 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729936401.pdf"
+   },
+   {
+    "claim": "Same terms in a Lok Sabha reply.",
+    "basis": "PIB, PM-Vidyalaxmi Portal for Higher Education Loans, 27 July 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2290079"
+   }
+  ]
+ },
+ {
+  "id": "n62-15",
+  "point": "62.16",
+  "asOf": "2026-12-22",
+  "stem": "With reference to digital initiatives in education, consider the following statements:\n\n1. PM e-VIDYA, which was started in 2020, brings together teaching through the internet, television and radio.\n\n2. The APAAR number of a student works with the Academic Bank of Credits to carry the student's academic record.\n\n3. An Act of Parliament has made the APAAR number compulsory for school students.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "After the school closures of 2020, one effort went into reaching children at home. Another went into keeping one digital record for each student.\n\n- **Statement 1: correct.** It joins platforms such as DIKSHA and SWAYAM with television channels, radio and podcasts. So a child without the internet can also be reached.\n- **Statement 2: correct.** APAAR is a lifelong academic number linked to Aadhaar. It should make it easier to change schools or States and to move credits.\n- **Statement 3: not correct.** It rests on an **administrative scheme**, not on a law, and it needs the consent of the parents.\n\n**What changed after the book:** in July 2026 the Supreme Court said that the APAAR consent form should give parents a clear option to refuse, and it applied this to the whole country. It did not strike down the scheme.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to digital initiatives in education, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "PM e-VIDYA, which was started in 2020, brings together teaching through the internet, television and radio.",
+     "truth": true,
+     "why": "It joins platforms such as DIKSHA and SWAYAM with television channels, radio and podcasts. So a child without the internet can also be reached."
+    },
+    {
+     "label": "2",
+     "text": "The APAAR number of a student works with the Academic Bank of Credits to carry the student's academic record.",
+     "truth": true,
+     "why": "APAAR is a lifelong academic number linked to Aadhaar. It should make it easier to change schools or States and to move credits."
+    },
+    {
+     "label": "3",
+     "text": "An Act of Parliament has made the APAAR number compulsory for school students.",
+     "truth": false,
+     "why": "It rests on an **administrative scheme**, not on a law, and it needs the consent of the parents."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "PM e-VIDYA was launched on 17 May 2020; it integrates DIKSHA, SWAYAM, SWAYAM Prabha TV channels, radio and podcasts.",
+    "basis": "PIB, PM e-Vidya: Empowering Every Learner, Everywhere, 10 March 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026310818501.pdf"
+   },
+   {
+    "claim": "Para 2: APAAR is an Aadhaar-linked, lifelong digital academic identifier; it enables transfer of students across institutions and States and credit mobility through the Academic Bank of Credits. Para 7: directions for an express option to withhold or refuse consent, on a pan-India basis. Para 8: administrative scheme, not under a statutory mandate. Para 10: petition disposed of.",
+    "basis": "Supreme Court of India, Abhishek Baxi v. Union of India, W.P.(C) No. 832/2026, order of 20 July 2026: https://api.sci.gov.in/supremecourt/2026/28929/28929_2026_1_12_72179_Order_20-Jul-2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n62-16",
+  "point": "62.17",
+  "asOf": "2026-12-22",
+  "stem": "With reference to SWAYAM and SWAYAM Prabha, consider the following statements:\n\n1. A university may count a course passed on SWAYAM towards the degree of its student.\n\n2. SWAYAM Prabha is a group of television channels that carry educational programmes by satellite.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The two names look alike, but the medium is different: **SWAYAM is online**, while **SWAYAM Prabha is on television**.\n\n- **Statement 1: correct.** SWAYAM is a platform for free online courses. Rules of the University Grants Commission allow a part of the courses in a semester to be done on it. A certificate needs a supervised examination, for which there is a fee.\n- **Statement 2: correct.** The channels are free on direct-to-home (DTH) television, so they also help those who do not have the internet.\n\nTwo more names to know: the National Digital Library of India lets a learner search for books and other material through a single window, and Shodhganga is a store of theses from Indian universities.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to SWAYAM and SWAYAM Prabha, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A university may count a course passed on SWAYAM towards the degree of its student.",
+     "truth": true,
+     "why": "SWAYAM is a platform for free online courses. Rules of the University Grants Commission allow a part of the courses in a semester to be done on it. A certificate needs a supervised examination, for which there is a fee."
+    },
+    {
+     "label": "2",
+     "text": "SWAYAM Prabha is a group of television channels that carry educational programmes by satellite.",
+     "truth": true,
+     "why": "The channels are free on direct-to-home (DTH) television, so they also help those who do not have the internet."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "SWAYAM offers free access to courses; UGC (Credit Framework for Online Learning Courses through SWAYAM) Regulations, 2021 let institutions offer up to 40 per cent of the courses of a programme in a semester through SWAYAM; proctored final exams involve a fee; universities that approve credit transfer can use the marks or certificates.",
+    "basis": "PIB, PM e-Vidya: Empowering Every Learner, Everywhere, 10 March 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026310818501.pdf"
+   },
+   {
+    "claim": "SWAYAM Prabha is a group of 48 DTH channels telecasting educational programmes, freely available through DD Free Dish.",
+    "basis": "PIB, PM e-Vidya: Empowering Every Learner, Everywhere, 10 March 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026310818501.pdf"
+   },
+   {
+    "claim": "SWAYAM Prabha: DTH channels that take educational content to backward areas using satellite communication.",
+    "basis": "PIB, Government has taken up far-reaching education reforms to improve quality and access to education: https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=178290"
+   },
+   {
+    "claim": "National Digital Library of India: a virtual repository of learning resources with single-window search.",
+    "basis": "National Digital Library of India, home page: https://ndl.iitkgp.ac.in/"
+   },
+   {
+    "claim": "Shodhganga: a reservoir of Indian theses at the INFLIBNET Centre.",
+    "basis": "Shodhganga: a reservoir of Indian theses @ INFLIBNET, home page: https://shodhganga.inflibnet.ac.in/"
+   }
+  ]
+ },
+ {
+  "id": "n62-17",
+  "point": "62.18",
+  "asOf": "2026-12-22",
+  "stem": "With reference to youth organisations in India, consider the following statements:\n\n1. Mera Yuva Bharat (MY Bharat) is an autonomous body set up mainly for people aged 15 to 29 years.\n\n2. The National Cadet Corps (NCC) works under the Ministry of Youth Affairs and Sports.\n\n3. The main purpose of the National Service Scheme (NSS) is to give military training to students.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two of these bodies belong to the Ministry of Youth Affairs and Sports: MY Bharat and the NSS. The third, the NCC, belongs to the defence side.\n\n- **Statement 1: correct.** The Cabinet approved it in October 2023. It links young people with volunteering, training and career help, both online and on the ground.\n- **Statement 2: not correct.** The NCC works under the **Ministry of Defence**. It was formed under an Act of 1948.\n- **Statement 3: not correct.** The NSS gives students practical experience of **community service**. Training linked to the armed forces is a part of the NCC.\n\nThe age group of 15 to 29 years is taken from the definition of youth in the National Youth Policy.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to youth organisations in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Mera Yuva Bharat (MY Bharat) is an autonomous body set up mainly for people aged 15 to 29 years.",
+     "truth": true,
+     "why": "The Cabinet approved it in October 2023. It links young people with volunteering, training and career help, both online and on the ground."
+    },
+    {
+     "label": "2",
+     "text": "The National Cadet Corps (NCC) works under the Ministry of Youth Affairs and Sports.",
+     "truth": false,
+     "why": "The NCC works under the **Ministry of Defence**. It was formed under an Act of 1948."
+    },
+    {
+     "label": "3",
+     "text": "The main purpose of the National Service Scheme (NSS) is to give military training to students.",
+     "truth": false,
+     "why": "The NSS gives students practical experience of **community service**. Training linked to the armed forces is a part of the NCC."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Cabinet approval on 11 October 2023 for an autonomous body; youth in the age group of 15-29 years, in line with the National Youth Policy; \"phygital\" platform.",
+    "basis": "PIB, Mera Yuva Bharat (MY Bharat) Explainer, October 2023: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/oct/doc20231019262501.pdf"
+   },
+   {
+    "claim": "MY Bharat brings volunteering, experiential learning, skilling and career support together; NSS volunteers.",
+    "basis": "PIB, Empowering Youth, Transforming India, 13 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026813953701.pdf"
+   },
+   {
+    "claim": "NCC under the Ministry of Defence came into existence on 16 April 1948 through the NCC Act; it provides service training to youth.",
+    "basis": "Akashvani News, NCC completes 77 years of service, leadership, youth training: https://newsonair.gov.in/ncc-completes-77-years-of-service-leadership-youth-training/"
+   },
+   {
+    "claim": "The Ministry of Defence approved two new NCC State Directorates.",
+    "basis": "PIB, Ministry of Defence Establishes Two New NCC State Directorates in Andhra Pradesh and Jharkhand, 15 June 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2272881"
+   },
+   {
+    "claim": "NSS is a Central Sector Scheme of the Ministry of Youth Affairs and Sports; its sole aim is hands-on experience in delivering community service.",
+    "basis": "National Service Scheme, home page: https://nss.gov.in/"
+   }
+  ]
+ }
+]

@@ -1,0 +1,554 @@
+[
+ {
+  "id": "n63-1",
+  "point": "63.1",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs about training and jobs:\n\n|  | Scheme or service | Union Ministry in charge |\n| --- | --- | --- |\n| 1. | National Apprenticeship Training Scheme (NATS) | Ministry of Education |\n| 2. | Craftsmen Training Scheme in Industrial Training Institutes (ITIs) | Ministry of Labour and Employment |\n| 3. | National Career Service | Ministry of Labour and Employment |\n| 4. | Prime Minister Internship Scheme | Ministry of Corporate Affairs |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Training for work is spread over many Ministries. Much of it is with the Skill Ministry. But the service that matches people with jobs is with the Labour Ministry, and the Education Ministry has an apprenticeship scheme of its own.\n\n- **Pair 1: correct.** It is easy to mix up with the National Apprenticeship **Promotion** Scheme (NAPS), which belongs to the Ministry of Skill Development and Entrepreneurship.\n- **Pair 2: not correct.** It is under the **Ministry of Skill Development and Entrepreneurship**, through the Directorate General of Training.\n- **Pair 3: correct.** This is the portal that brings together job seekers and employers. It grew out of the older National Employment Service.\n- **Pair 4: correct.** The internships are in top companies, and the portal is run by this Ministry.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs about training and jobs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "National Apprenticeship Training Scheme (NATS) – Ministry of Education",
+     "truth": true,
+     "why": "It is easy to mix up with the National Apprenticeship **Promotion** Scheme (NAPS), which belongs to the Ministry of Skill Development and Entrepreneurship."
+    },
+    {
+     "label": "2",
+     "text": "Craftsmen Training Scheme in Industrial Training Institutes (ITIs) – Ministry of Labour and Employment",
+     "truth": false,
+     "why": "It is under the **Ministry of Skill Development and Entrepreneurship**, through the Directorate General of Training."
+    },
+    {
+     "label": "3",
+     "text": "National Career Service – Ministry of Labour and Employment",
+     "truth": true,
+     "why": "This is the portal that brings together job seekers and employers. It grew out of the older National Employment Service."
+    },
+    {
+     "label": "4",
+     "text": "Prime Minister Internship Scheme – Ministry of Corporate Affairs",
+     "truth": true,
+     "why": "The internships are in top companies, and the portal is run by this Ministry."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Scheme or service",
+    "Union Ministry in charge"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "NAPS (2016) is implemented by the Ministry of Skill Development and Entrepreneurship and NATS (1973) by the Ministry of Education.",
+    "basis": "PIB, National Apprenticeship Promotion and Training Schemes, 11 February 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226495"
+   },
+   {
+    "claim": "The Directorate General of Training under the Ministry of Skill Development and Entrepreneurship runs the Craftsman Training Scheme through ITIs.",
+    "basis": "PIB, Certifications under Artificial Intelligence, Robotics and Biotechnologies, 18 March 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2241727"
+   },
+   {
+    "claim": "The National Employment Service of the Ministry of Labour and Employment has been transformed into the National Career Service.",
+    "basis": "PIB, National Career Service Portal Mobilizes Over 10.05 Crore Vacancies Since Inception, 5 August 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294658"
+   },
+   {
+    "claim": "The Prime Minister Internship Scheme is run by the Ministry of Corporate Affairs; internships in top companies.",
+    "basis": "PIB, MCA expands eligibility criteria of the Prime Minister Internship Scheme (PMIS) to include final-year graduate and post graduate students, 22 April 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2254498"
+   }
+  ]
+ },
+ {
+  "id": "n63-2",
+  "point": "63.2",
+  "asOf": "2026-12-22",
+  "stem": "The Ministry of Skill Development and Entrepreneurship runs a scheme called Jan Shikshan Sansthan (JSS). Whom is it mainly meant for?",
+  "options": {
+   "a": "People who cannot read or write, and school dropouts",
+   "b": "Workers who want a certificate for skills they already have",
+   "c": "Graduates who are looking for an internship in a big company",
+   "d": "Students of a one-year or two-year trade course in an ITI"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "JSS takes simple skill training to people with **little or no schooling**. It serves non-literates, those who have just learnt to read, and school dropouts up to Class 12, as a rule between 15 and 45 years of age.\n\nWomen, the Scheduled Castes and Tribes, Other Backward Classes and minorities get priority in villages and in poor urban areas.\n\nThe other options belong to other schemes. A certificate for skills that a worker already has is called Recognition of Prior Learning, and it comes under the Pradhan Mantri Kaushal Vikas Yojana. Internships in top companies are offered by the Prime Minister Internship Scheme. Courses in Industrial Training Institutes (ITIs) come under the Craftsmen Training Scheme.\n\nJSS was with the Education Ministry till 2018.",
+  "facts": [
+   {
+    "claim": "JSS: vocational skills for non-literates, neo-literates, persons with a rudimentary level of education and school dropouts up to 12th standard, age 15-45 years with relaxation in some cases; priority to women, SC, ST, OBC and minorities in rural and urban low-income areas; PMKVY includes Recognition of Prior Learning; CTS is run through ITIs.",
+    "basis": "PIB, National Skill Qualification Framework, 7 August 2024: https://pib.gov.in/PressReleasePage.aspx?PRID=2042545"
+   },
+   {
+    "claim": "The JSS scheme was transferred from the Ministry of Education (then Ministry of Human Resource Development) in July 2018.",
+    "basis": "Ministry of Skill Development and Entrepreneurship, Annual Report 2023-24: https://www.msde.gov.in/static/uploads/2024/11/4f71465f72e9f90ff079f76ca2e374a9.pdf"
+   },
+   {
+    "claim": "JSS is one of the components of the Skill India Programme.",
+    "basis": "PIB, Cabinet Approves Continuation and Restructuring of Skill India Programme, 7 February 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2100847"
+   },
+   {
+    "claim": "The Prime Minister Internship Scheme offers internships in top companies.",
+    "basis": "PIB, MCA expands eligibility criteria of the Prime Minister Internship Scheme (PMIS) to include final-year graduate and post graduate students, 22 April 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2254498"
+   }
+  ]
+ },
+ {
+  "id": "n63-3",
+  "point": "63.3",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe National Skill Development Corporation (NSDC) is not a government company under the Companies Act.\n\n**Statement II:**  \nAlmost all the money that the NSDC had received up to March 2015 came from the Government.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Who **owns** a company and who **funds** it are two different things. Under the law, the shareholding decides whether it is a government company.\n\n- **Statement I: correct.** The Government holds 49 per cent of its shares, and the private sector holds 51 per cent. A government company needs at least 51 per cent with the Government.\n- **Statement II: correct.** The Comptroller and Auditor General (CAG) put the share at more than 99 per cent. Private owners had put in only about ₹5 crore as share capital.\n\nStatement II does not explain Statement I. It makes it look odd instead: a body that ran on public money was not a government company. The CAG said in 2015 that the structure was chosen so that, among other things, a CAG audit would not be needed. It added that the NSDC was also kept out of the oversight of Parliament.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The National Skill Development Corporation (NSDC) is not a government company under the Companies Act.",
+     "truth": true,
+     "why": "The Government holds 49 per cent of its shares, and the private sector holds 51 per cent. A government company needs at least 51 per cent with the Government."
+    },
+    {
+     "label": "2",
+     "text": "Almost all the money that the NSDC had received up to March 2015 came from the Government.",
+     "truth": true,
+     "why": "The Comptroller and Auditor General (CAG) put the share at more than 99 per cent. Private owners had put in only about ₹5 crore as share capital."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "NSDC is not a government company as defined under the Companies Act, 2013, since the Government holds only 49 per cent of its equity; the holding was kept below 51 per cent to prevent it from becoming one; 51 per cent (₹5.10 crore) was subscribed by the private sector.",
+    "basis": "CAG Report No. 45 of 2015 on the National Skill Development Fund and National Skill Development Corporation: https://cag.gov.in/en/audit-report/download/16017"
+   },
+   {
+    "claim": "Of ₹2,368 crore received by NSDC, Government sources gave 99.78 per cent as on 31 March 2015.",
+    "basis": "CAG Report No. 45 of 2015 on the National Skill Development Fund and National Skill Development Corporation: https://cag.gov.in/en/audit-report/download/16017"
+   },
+   {
+    "claim": "The structure dispensed with CAG audit; NSDC was kept out of parliamentary oversight.",
+    "basis": "CAG Report No. 45 of 2015, Executive Summary: https://cag.gov.in/uploads/download_audit_report/2015/National_Skill_Development_Corporation_45_2015_exe-sum.pdf"
+   },
+   {
+    "claim": "In July 2025 the Government held 49 per cent equity in NSDC, with a private sector majority.",
+    "basis": "PIB, Beneficiaries under NSDC and PMKVY Schemes, 21 July 2025: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2146563"
+   }
+  ]
+ },
+ {
+  "id": "n63-4",
+  "point": "63.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the bodies and tools of skill development in India, consider the following statements:\n\n1. The National Skill Development Fund is a trust that was set up by the Government to receive money for skill development.\n\n2. Under the National Skills Qualifications Framework, skills learnt without a formal course do not count towards a qualification.\n\n3. The National Council for Vocational Education and Training took over the work of the National Skill Development Agency.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Match each name with its job: the Fund holds money, the Framework sets levels, and the Council regulates.\n\n- **Statement 1: correct.** It was meant to collect contributions from the Government and other sources. The National Skill Development Corporation then uses the money.\n- **Statement 2: not correct.** Its levels, from 1 to 8, are based on **learning outcomes**, that is, on what a person knows and can do. Formal, non-formal and informal learning can all count, once it is assessed.\n- **Statement 3: correct.** It also took over the work of the National Council for Vocational Training. It is now the regulator that recognises the bodies which test and certify trainees.\n\nSo two statements are correct.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the bodies and tools of skill development in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The National Skill Development Fund is a trust that was set up by the Government to receive money for skill development.",
+     "truth": true,
+     "why": "It was meant to collect contributions from the Government and other sources. The National Skill Development Corporation then uses the money."
+    },
+    {
+     "label": "2",
+     "text": "Under the National Skills Qualifications Framework, skills learnt without a formal course do not count towards a qualification.",
+     "truth": false,
+     "why": "Its levels, from 1 to 8, are based on **learning outcomes**, that is, on what a person knows and can do. Formal, non-formal and informal learning can all count, once it is assessed."
+    },
+    {
+     "label": "3",
+     "text": "The National Council for Vocational Education and Training took over the work of the National Skill Development Agency.",
+     "truth": true,
+     "why": "It also took over the work of the National Council for Vocational Training. It is now the regulator that recognises the bodies which test and certify trainees."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "NSDF was incorporated as a trust under the Indian Trusts Act, 1882 by the Department of Economic Affairs, to act as the receptacle of funds from Government, bilateral, multilateral and other agencies; NSDC received funds from it.",
+    "basis": "CAG Report No. 45 of 2015, Executive Summary: https://cag.gov.in/uploads/download_audit_report/2015/National_Skill_Development_Corporation_45_2015_exe-sum.pdf"
+   },
+   {
+    "claim": "NSQF is an outcome and competency-based framework; Levels 1 to 8; learning outcomes acquired through formal, non-formal or informal learning.",
+    "basis": "PIB, National Skill Qualification Framework, 7 August 2024: https://pib.gov.in/PressReleasePage.aspx?PRID=2042545"
+   },
+   {
+    "claim": "NCVET was established by the notification of 5 December 2018 by subsuming the functions of the National Skill Development Agency (NSDA) and the National Council for Vocational Training (NCVT); it recognises and regulates awarding bodies and assessment agencies.",
+    "basis": "Ministry of Skill Development and Entrepreneurship, Annual Report 2023-24: https://www.msde.gov.in/static/uploads/2024/11/4f71465f72e9f90ff079f76ca2e374a9.pdf"
+   },
+   {
+    "claim": "NCVET is still the apex regulator for vocational education and training.",
+    "basis": "PIB, Year End Review 2025: Ministry of Skill Development and Entrepreneurship, 23 January 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217881"
+   }
+  ]
+ },
+ {
+  "id": "n63-5",
+  "point": "63.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Skill India Programme, as restructured by the Union Cabinet in February 2025, consider the following statements:\n\n1. It is a centrally sponsored scheme, so the States have to pay a part of its cost.\n\n2. Under its apprenticeship part, the Centre pays the whole stipend of the apprentice.\n\n3. Pradhan Mantri Kaushal Vikas Yojana 4.0 and Jan Shikshan Sansthan are both parts of it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In 2025 the Cabinet put three skill schemes of one Ministry under a single name: one for short training courses, one for apprenticeship and one for people with little schooling.\n\n- **Statement 1: not correct.** It is a **central sector scheme**. Such a scheme is paid for by the Centre.\n- **Statement 2: not correct.** The employer pays most of it. As a rule, the Centre gives 25 per cent of the prescribed minimum stipend, up to ₹1,500 a month, straight to the apprentice.\n- **Statement 3: correct.** The third part is the Pradhan Mantri National Apprenticeship Promotion Scheme.\n\nThe Cabinet approved it for the period up to March 2026. The Budget for 2026-27 again has money for the programme, with the same three parts.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Skill India Programme, as restructured by the Union Cabinet in February 2025, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is a centrally sponsored scheme, so the States have to pay a part of its cost.",
+     "truth": false,
+     "why": "It is a **central sector scheme**. Such a scheme is paid for by the Centre."
+    },
+    {
+     "label": "2",
+     "text": "Under its apprenticeship part, the Centre pays the whole stipend of the apprentice.",
+     "truth": false,
+     "why": "The employer pays most of it. As a rule, the Centre gives 25 per cent of the prescribed minimum stipend, up to ₹1,500 a month, straight to the apprentice."
+    },
+    {
+     "label": "3",
+     "text": "Pradhan Mantri Kaushal Vikas Yojana 4.0 and Jan Shikshan Sansthan are both parts of it.",
+     "truth": true,
+     "why": "The third part is the Pradhan Mantri National Apprenticeship Promotion Scheme."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Composite Central Sector Scheme \"Skill India Programme\", 2022-23 to 2025-26, with three components: PMKVY 4.0, PM-NAPS and JSS; PM-NAPS gives 25 per cent of the stipend, up to ₹1,500 per month per apprentice, through DBT.",
+    "basis": "PIB, Cabinet Approves Continuation and Restructuring of Skill India Programme, 7 February 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2100847"
+   },
+   {
+    "claim": "Government share under NAPS limited to 25 per cent of the prescribed minimum stipend, maximum ₹1,500 per month per apprentice, paid directly to apprentices.",
+    "basis": "PIB, National Apprenticeship Promotion and Training Schemes, 11 February 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226495"
+   },
+   {
+    "claim": "Budget estimate for 2026-27 for Skill India Programme [PMKVY + JSS + PM-NAPS].",
+    "basis": "PIB, Modernization of ITI under PM-SETU and AVGC Skilling, 1 April 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2247753"
+   }
+  ]
+ },
+ {
+  "id": "n63-6",
+  "point": "63.6",
+  "asOf": "2026-12-22",
+  "stem": "In February 2019, the then Ministry of Human Resource Development launched a scheme called SHREYAS. What was it meant to do?",
+  "options": {
+   "a": "Give fellowships for study abroad to students of weaker sections",
+   "b": "Give loans without security to students who join a skill course",
+   "c": "Teach a trade to school students from Class 6 onwards",
+   "d": "Give apprenticeships in industry to students of degree courses"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "This SHREYAS stands for **Scheme for Higher Education Youth in Apprenticeship and Skills**. It was meant for students of degree courses, primarily non-technical ones.\n\nThe idea was \"earn while you learn\": a student works in a company, gets a stipend, and is more ready for a job. It was run together with the National Apprenticeship Promotion Scheme, with a large role for the Sector Skill Councils.\n\nOption (a) is tempting because another scheme has the same short name. The SHREYAS of the Ministry of Social Justice and Empowerment stands for Scholarships for Higher Education for Young Achievers. It helps students of the Scheduled Castes and Other Backward Classes.",
+  "facts": [
+   {
+    "claim": "Launched on 27 February 2019 by the HRD Minister; for students in degree courses, primarily non-technical; on-the-job exposure and stipend; operated with NAPS; implemented by Sector Skill Councils; \"earn while you learn\".",
+    "basis": "PIB, Union HRD Minister launches the Scheme for Higher Education Youth in Apprenticeship and Skills (SHREYAS) for providing industry apprenticeship opportunities, 27 February 2019: https://pib.gov.in/PressReleasePage.aspx?PRID=1566528"
+   },
+   {
+    "claim": "Scholarships for Higher Education for Young Achievers Scheme (SHREYAS), Ministry of Social Justice and Empowerment, for SC and OBC students; components include overseas studies and research fellowships.",
+    "basis": "PIB, SHREYAS Strengthens Higher Education Opportunities for SC and OBC Students, September 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2310474"
+   }
+  ]
+ },
+ {
+  "id": "n63-7",
+  "point": "63.7",
+  "asOf": "2026-12-22",
+  "stem": "With reference to three schemes for the skills and jobs of young people that the Union Budget of July 2024 spoke of, consider the following statements:\n\n1. In 2026, final-year students of degree courses were allowed to apply for the Prime Minister Internship Scheme.\n\n2. The Centre alone pays for the upgradation of Industrial Training Institutes (ITIs) under PM-SETU.\n\n3. Under the revised skill loan scheme, a student can borrow up to ₹7.5 lakh without collateral.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The three schemes work on three sides of the same problem: experience in a company, better training institutes, and money to pay the fees.\n\n- **Statement 1: correct.** They need a no-objection certificate from their college. The scheme offers paid internships in top companies to people of 18 to 25 years.\n- **Statement 2: not correct.** It is a **centrally sponsored scheme**. The Centre, the States and industry all put in money, and companies formed with industry lead the work.\n- **Statement 3: correct.** The limit was ₹1.5 lakh before 2024. If the student does not repay, a guarantee fund makes good a part of the loss of the lender.\n\n**What changed after the book:** the Cabinet approved the ITI scheme in May 2025, and it was launched as PM-SETU in October 2025. Final-year students were let into the internship scheme, which was still in its pilot phase, in April 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to three schemes for the skills and jobs of young people that the Union Budget of July 2024 spoke of, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In 2026, final-year students of degree courses were allowed to apply for the Prime Minister Internship Scheme.",
+     "truth": true,
+     "why": "They need a no-objection certificate from their college. The scheme offers paid internships in top companies to people of 18 to 25 years."
+    },
+    {
+     "label": "2",
+     "text": "The Centre alone pays for the upgradation of Industrial Training Institutes (ITIs) under PM-SETU.",
+     "truth": false,
+     "why": "It is a **centrally sponsored scheme**. The Centre, the States and industry all put in money, and companies formed with industry lead the work."
+    },
+    {
+     "label": "3",
+     "text": "Under the revised skill loan scheme, a student can borrow up to ₹7.5 lakh without collateral.",
+     "truth": true,
+     "why": "The limit was ₹1.5 lakh before 2024. If the student does not repay, a guarantee fund makes good a part of the loss of the lender."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Prime Minister Internship Scheme was announced in the Union Budget 2024-25.",
+    "basis": "Akashvani News, PM Internship Scheme Aims to Provide 1.25 Lakh Opportunities, October 2024: https://www.newsonair.gov.in/pms-internship-scheme-aims-to-provide-1-25-lakh-opportunities"
+   },
+   {
+    "claim": "PMIS pilot phase opened to final-year undergraduate and postgraduate students with a no objection certificate; paid internships in top companies for eligible youth between 18 and 25 years.",
+    "basis": "PIB, MCA expands eligibility criteria of the Prime Minister Internship Scheme (PMIS) to include final-year graduate and post graduate students, 22 April 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2254498"
+   },
+   {
+    "claim": "Centrally Sponsored Scheme announced under Budget 2024-25 and Budget 2025-26; ₹60,000 crore: Centre ₹30,000 crore, States ₹20,000 crore, industry ₹10,000 crore; industry-led Special Purpose Vehicle model.",
+    "basis": "PIB, Cabinet approves National Scheme for Industrial Training Institute (ITI) Upgradation and Setting up of Five National Centres of Excellence for Skilling, 7 May 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2127416"
+   },
+   {
+    "claim": "PM-SETU launched on 4 October 2025.",
+    "basis": "PIB, Year End Review 2025: Ministry of Skill Development and Entrepreneurship, 23 January 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217881"
+   },
+   {
+    "claim": "The Model Skill Loan Scheme will be revised to facilitate loans up to ₹7.5 lakh (para 25); upgrading of 1,000 ITIs (para 24); internships in top companies (para 51).",
+    "basis": "Budget Speech, 23 July 2024: https://www.indiabudget.gov.in/budget2024-25/doc/Budget_Speech.pdf"
+   },
+   {
+    "claim": "Revised Model Skill Loan Scheme of July 2024: the largest loan that can get the credit guarantee cover was raised to ₹7.5 lakh from ₹1.5 lakh.",
+    "basis": "PIB, Model Skill Loan Scheme is reform, liberalisation which was demand of the public, 25 July 2024: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2037145"
+   },
+   {
+    "claim": "Today: loans from ₹5,000 to ₹7,50,000 with no collateral or guarantor; guarantee of 70-75 per cent of the amount in default.",
+    "basis": "National Skill Development Corporation, Skill Loan: https://nsdcindia.org/products/skill-loan"
+   }
+  ]
+ },
+ {
+  "id": "n63-8",
+  "point": "63.8",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nAs a rule, labour laws apply to an apprentice in the same way as to a regular worker.\n\n**Statement II:**  \nThe Apprentices Act, 1961 treats an apprentice who is trained in a designated trade as a trainee and not as a worker.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "An apprentice is in the workplace to **learn a trade**. The law therefore puts the apprentice under a separate Act.\n\n- **Statement I: not correct.** As a rule, they do **not** apply to an apprentice. The Apprentices Act has its own rules on the stipend, working hours and leave. For safety and for compensation after an injury, it makes parts of other laws apply to apprentices.\n- **Statement II: correct.** This is what Section 18 of the Act says, unless the Act itself provides something else.\n\n**What changed after the book:** since 22 June 2026, many defaults by an employer under this Act first bring an advisory and then a warning. From the third default there is a civil penalty, in place of a court fine.\n\nTwo skill projects that the World Bank supported are now over: STRIVE ended in May 2024 and SANKALP in March 2025.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "As a rule, labour laws apply to an apprentice in the same way as to a regular worker.",
+     "truth": false,
+     "why": "As a rule, they do **not** apply to an apprentice. The Apprentices Act has its own rules on the stipend, working hours and leave. For safety and for compensation after an injury, it makes parts of other laws apply to apprentices."
+    },
+    {
+     "label": "2",
+     "text": "The Apprentices Act, 1961 treats an apprentice who is trained in a designated trade as a trainee and not as a worker.",
+     "truth": true,
+     "why": "This is what Section 18 of the Act says, unless the Act itself provides something else."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 18: save as otherwise provided in this Act, every apprentice undergoing apprenticeship training in a designated trade in an establishment shall be a trainee and not a worker, and the provisions of any law with respect to labour shall not apply to or in relation to such apprentice. Sections 13 to 16: stipend; health, safety and welfare; hours of work, overtime, leave and holidays; compensation for injury.",
+    "basis": "Apprentices Act, 1961 (text on the site of the Government of Goa): https://dsde.goa.gov.in/wp-content/uploads/2024/08/Apprentices-Act-1961.pdf"
+   },
+   {
+    "claim": "The amendments to the Apprentices Act made by the Jan Vishwas (Amendment of Provisions) Act, 2026 came into force on 22 June 2026.",
+    "basis": "Ministry of Skill Development and Entrepreneurship, Notification S.O. 3185(E), 17 June 2026: https://egazette.gov.in/WriteReadData/2026/273574.pdf"
+   },
+   {
+    "claim": "First contravention: advisory; second: warning; later ones: civil penalty decided by an adjudicating officer; earlier these were fines through a court.",
+    "basis": "Apprentices Act, 1961, as on 22 June 2026, sections 30 and 31: https://constitutionofindia.in/wp-content/uploads/acts/the-apprentices-act-1961.en.pdf"
+   },
+   {
+    "claim": "The World Bank-supported STRIVE project concluded on 31 May 2024 and the World Bank-supported SANKALP programme in March 2025.",
+    "basis": "PIB, Year End Review 2025: Ministry of Skill Development and Entrepreneurship, 23 January 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217881"
+   }
+  ]
+ }
+]
