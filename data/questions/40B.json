@@ -1,0 +1,2182 @@
+[
+ {
+  "id": "n40B-1",
+  "point": "40B.1",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the laws on agricultural marketing in India, consider the following statements:\n\n1. Agricultural produce market committees (APMCs) are set up by State Governments under their own agricultural marketing laws.\n\n2. The model Agricultural Produce and Livestock Marketing (Promotion and Facilitation) Act, 2017 was passed by Parliament and binds every State.\n\n3. The central law of 2020 that allowed trade in farm produce outside APMC markets without any market fee was repealed in 2021.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Agricultural marketing is regulated mainly by State laws; the Centre's 2017 model was only a template.\n\n- **Statement 1: correct.** APMCs license traders, collect market fees and provide facilities in their markets.\n- **Statement 2: not correct.** The Central Government released it as a template for States to enact their own laws.\n- **Statement 3: correct.** The Farmers' Produce Trade and Commerce (Promotion and Facilitation) Act, 2020 was one of the three farm laws repealed by a Bill passed by both Houses on 29 November 2021.\n\nAs PRS noted in 2020, a few States such as Bihar, Kerala and Manipur had no APMC markets.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the laws on agricultural marketing in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Agricultural produce market committees (APMCs) are set up by State Governments under their own agricultural marketing laws.",
+     "truth": true,
+     "why": "APMCs license traders, collect market fees and provide facilities in their markets."
+    },
+    {
+     "label": "2",
+     "text": "The model Agricultural Produce and Livestock Marketing (Promotion and Facilitation) Act, 2017 was passed by Parliament and binds every State.",
+     "truth": false,
+     "why": "The Central Government released it as a template for States to enact their own laws."
+    },
+    {
+     "label": "3",
+     "text": "The central law of 2020 that allowed trade in farm produce outside APMC markets without any market fee was repealed in 2021.",
+     "truth": true,
+     "why": "The Farmers' Produce Trade and Commerce (Promotion and Facilitation) Act, 2020 was one of the three farm laws repealed by a Bill passed by both Houses on 29 November 2021."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "APMCs are established by state governments under their respective agricultural produce marketing laws; Bihar, Kerala and Manipur do not have APMC markets; in 2017 the central government released the model Agricultural Produce and Livestock Marketing (Promotion and Facilitation) Act, 2017 to provide states with a template; the 2020 central Ordinance allowed any PAN holder to purchase outside APMC markets without a fee or cess.",
+    "basis": "PRS Legislative Research, State Legislative Brief, \"Ordinances amending state agriculture produce marketing laws\" (Gujarat, 2020): https://prsindia.org/files/bills_acts/bills_states/gujarat/2020/State%20brief%20APMC%20Ordinances.pdf"
+   },
+   {
+    "claim": "The Farm Laws Repeal Bill, 2021 repeals the three farm laws of September 2020, including the Farmers' Produce Trade and Commerce (Promotion and Facilitation) Act, 2020; passed by Lok Sabha and Rajya Sabha on 29 November 2021.",
+    "basis": "PRS Legislative Research, The Farm Laws Repeal Bill, 2021 (bill page: introduced and passed by both Houses on 29 November 2021): https://prsindia.org/billtrack/the-farm-laws-repeal-bill-2021"
+   }
+  ]
+ },
+ {
+  "id": "n40B-2",
+  "point": "40B.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the National Agriculture Market (e-NAM), consider the following statements:\n\n1. It links existing physical wholesale mandis to an online trading platform instead of replacing them.\n\n2. A farmer can keep produce in a warehouse registered with the Warehousing Development and Regulatory Authority (WDRA) and sell it on e-NAM against an electronic negotiable warehouse receipt (e-NWR), without carrying it to a mandi.\n\n3. Money from a sale on e-NAM is first paid to the commission agent in the mandi, who then passes it on to the farmer.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "e-NAM, launched in April 2016, is an online layer over existing mandis.\n\n- **Statement 1: correct.** Mandis join it and the Centre gives up to ₹75 lakh per mandi for the needed facilities.\n- **Statement 2: correct.** This saves transport and cuts distress sales.\n- **Statement 3: not correct.** Sale proceeds are transferred directly to the farmer's registered bank account when the trade is completed.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Agriculture Market (e-NAM), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It links existing physical wholesale mandis to an online trading platform instead of replacing them.",
+     "truth": true,
+     "why": "Mandis join it and the Centre gives up to ₹75 lakh per mandi for the needed facilities."
+    },
+    {
+     "label": "2",
+     "text": "A farmer can keep produce in a warehouse registered with the Warehousing Development and Regulatory Authority (WDRA) and sell it on e-NAM against an electronic negotiable warehouse receipt (e-NWR), without carrying it to a mandi.",
+     "truth": true,
+     "why": "This saves transport and cuts distress sales."
+    },
+    {
+     "label": "3",
+     "text": "Money from a sale on e-NAM is first paid to the commission agent in the mandi, who then passes it on to the farmer.",
+     "truth": false,
+     "why": "Sale proceeds are transferred directly to the farmer's registered bank account when the trade is completed."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "e-NAM launched in April 2016, digitally integrating existing mandis; up to ₹75 lakh per mandi; sale proceeds directly transferred to farmers' registered bank accounts; farmers can store produce in WDRA-accredited warehouses, obtain e-NWRs and sell directly on e-NAM, reducing transport to mandis and distress sales.",
+    "basis": "PIB, backgrounder \"National Agriculture Market (e-NAM)\", 13 April 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026413845801.pdf"
+   },
+   {
+    "claim": "e-NAM is an online trading platform that integrates physical wholesale mandis across States and UTs.",
+    "basis": "PIB, Ministry of Agriculture and Farmers Welfare, \"e-NAM Integrates 1,656 Mandis, Benefits Over 1.80 Crore Farmers with ₹4.82 Lakh Crore Trade Since Inception\", 17 March 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2241414"
+   }
+  ]
+ },
+ {
+  "id": "n40B-3",
+  "point": "40B.3",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nUnder PM-KISAN, a farmer family with more cultivable land gets a larger amount each year than a family with less land.\n\n**Statement II:**  \nSince a decision of the Union Cabinet in May 2019, PM-KISAN covers all landholding farmer families, whatever the size of their holdings, subject to the exclusion criteria.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Income support pays a fixed sum to each eligible family; the sum does not grow with the size of the holding.\n\n- **Statement I: not correct.** Every eligible family gets the same ₹6,000 a year, in three equal instalments of ₹2,000, into Aadhaar-seeded bank accounts.\n- **Statement II: correct.** At its launch in February 2019 it was meant for small and marginal families holding up to 2 hectares.\n\n**What changed after the book:** in July 2026 the Union Cabinet approved the continuation of PM-KISAN from 2026-27 to 2030-31, with an outlay of ₹3.15 lakh crore.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under PM-KISAN, a farmer family with more cultivable land gets a larger amount each year than a family with less land.",
+     "truth": false,
+     "why": "Every eligible family gets the same ₹6,000 a year, in three equal instalments of ₹2,000, into Aadhaar-seeded bank accounts."
+    },
+    {
+     "label": "2",
+     "text": "Since a decision of the Union Cabinet in May 2019, PM-KISAN covers all landholding farmer families, whatever the size of their holdings, subject to the exclusion criteria.",
+     "truth": true,
+     "why": "At its launch in February 2019 it was meant for small and marginal families holding up to 2 hectares."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Each eligible farmer family receives ₹6,000 a year in three equal instalments of ₹2,000 into Aadhaar-seeded bank accounts; in July 2026 the Union Cabinet approved continuation of PM-KISAN from 2026-27 to 2030-31 with an outlay of ₹3.15 lakh crore.",
+    "basis": "PIB Backgrounder, \"24th Instalment of PM-KISAN\", 30 October 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2330414"
+   },
+   {
+    "claim": "The key element of PM-KISAN was income support of ₹6,000 to small and marginal landholder farmer families with up to 2 hectares; on 31 May 2019 the Cabinet extended it to all landholding eligible farmer families, subject to the exclusion criteria, irrespective of the size of land holdings.",
+    "basis": "PIB, \"PM-KISAN Scheme extension to include all eligible farmer families irrespective of the size of land holdings\", 31 May 2019: https://pib.gov.in/PressReleasePage.aspx?PRID=1573023"
+   },
+   {
+    "claim": "PM-KISAN launched in February 2019; ₹6,000 a year in three equal instalments by DBT.",
+    "basis": "PIB, Ministry of Agriculture and Farmers Welfare, \"Eligibility Criteria of PM-KISAN\", 22 July 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2146932"
+   }
+  ]
+ },
+ {
+  "id": "n40B-4",
+  "point": "40B.4",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Commission for Agricultural Costs and Prices (CACP) is not a statutory body.\n\n**Statement II:**  \nThe Government fixes the MSPs on the basis of the recommendations of the CACP, after considering the views of the State Governments and the Central Ministries concerned.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The CACP is non-statutory because it was created by a government resolution, not by an Act. How the Government uses its advice does not explain that.\n\n- **Statement I: correct.** It was set up as the Agricultural Prices Commission by a resolution of the Ministry of Food and Agriculture dated 8 January 1965 and renamed in 1985; it is an attached office of the Department of Agriculture and Farmers Welfare.\n- **Statement II: correct.** This is done every year for 22 mandated crops.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Commission for Agricultural Costs and Prices (CACP) is not a statutory body.",
+     "truth": true,
+     "why": "It was set up as the Agricultural Prices Commission by a resolution of the Ministry of Food and Agriculture dated 8 January 1965 and renamed in 1985; it is an attached office of the Department of Agriculture and Farmers Welfare."
+    },
+    {
+     "label": "2",
+     "text": "The Government fixes the MSPs on the basis of the recommendations of the CACP, after considering the views of the State Governments and the Central Ministries concerned.",
+     "truth": true,
+     "why": "This is done every year for 22 mandated crops."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Agricultural Prices Commission was set up vide Ministry of Food and Agriculture Resolution dated 08.01.1965 and renamed CACP vide Resolution dated 18 March 1985; CACP is an attached office under the Department of Agriculture and Farmers Welfare.",
+    "basis": "Commission for Agricultural Costs and Prices, home page (\"About us\"): https://cacp.da.gov.in/"
+   },
+   {
+    "claim": "Every year the Government fixes MSPs for 22 mandated crops based on the recommendations of the CACP, after considering the views of the State Governments and Central Ministries/Departments concerned.",
+    "basis": "PIB, Ministry of Agriculture and Farmers Welfare, \"Minimum Support Prices (MSPs) for All Crops\", 4 August 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2294446"
+   }
+  ]
+ },
+ {
+  "id": "n40B-5",
+  "point": "40B.4",
+  "asOf": "2026-12-22",
+  "stem": "In the cost concepts used by the Commission for Agricultural Costs and Prices (CACP), which one of the following is counted in cost C2 but not in cost A2+FL?",
+  "options": {
+   "a": "Wages paid to labourers hired from outside the farmer's own family",
+   "b": "The imputed value of the work done on the farm by members of the farmer's family",
+   "c": "Rental value of owned land and interest on fixed capital other than land",
+   "d": "Rent actually paid to the owner for land taken on lease"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A2+FL is the cost actually paid out (including wages of hired labour and rent paid for leased-in land) plus the imputed value of family labour. C2 adds the rental value of owned land (net of land revenue) and interest on fixed capital other than land.\n\nHired labour and rent paid for leased-in land are paid-out costs, already in A2; family labour is the \"FL\" in A2+FL. Since the Budget for 2018-19, MSP is fixed at least at 1.5 times the all-India weighted average cost of production, and the cost used covers paid-out costs and the imputed value of family labour.",
+  "facts": [
+   {
+    "claim": "A2: paid out cost; A2+FL: paid out cost plus imputed value of family labour; C2: paid out cost plus imputed value of family labour plus rental value of owned land (net of land revenue) and interest on fixed capital excluding land.",
+    "basis": "CACP, \"Price Policy for Kharif Crops: The Marketing Season 2025-26\" (list of acronyms: A2, A2+FL, C2), 2025: https://cacp.da.gov.in/Document/EnglishReports/KharifReports2025-26_20250825125215821.pdf"
+   },
+   {
+    "claim": "Cost includes all paid out costs such as hired human labour, bullock or machine labour, rent paid for leased in land, seeds, fertilizers, irrigation, depreciation, interest on working capital and imputed value of family labour; Budget 2018-19 announced MSP at a level of at least 1.5 times the all-India weighted average cost of production.",
+    "basis": "PIB, \"Cabinet approves Minimum Support Prices (MSP) for Kharif Crops for Marketing Season 2026-27\", 13 May 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260617"
+   }
+  ]
+ },
+ {
+  "id": "n40B-6",
+  "point": "40B.5",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs relating to the Pradhan Mantri Annadata Aay Sanrakshan Abhiyan (PM-AASHA):\n\n|  | Part of PM-AASHA | Crops it is mainly used for |\n| --- | --- | --- |\n| 1. | Price Support Scheme (PSS) | Pulses, oilseeds and copra |\n| 2. | Price Deficiency Payment Scheme (PDPS) | Wheat and paddy |\n| 3. | Market Intervention Scheme (MIS) | Perishable crops such as tomato, onion and potato, which have no MSP |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "PM-AASHA, launched in 2018, has four parts: the Price Support Scheme, the Price Stabilisation Fund, the Price Deficiency Payment Scheme and the Market Intervention Scheme.\n\n- **Pair 1: correct.** Central agencies such as NAFED and NCCF buy these at the MSP, at the request of the State, from registered farmers.\n- **Pair 2: not correct.** PDPS is mainly used for oilseeds.\n- **Pair 3: correct.** It comes into play when prices fall by at least 10 per cent from the previous normal season, with costs shared by the Centre and the States.\n\n**What changed after the book:** PM-AASHA got ₹7,200 crore for 2026-27. From 2024-25, the Committee of Secretaries can approve PSS buying beyond the usual 25 per cent of a State's production, up to 25 per cent of national production.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs relating to the Pradhan Mantri Annadata Aay Sanrakshan Abhiyan (PM-AASHA):",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Price Support Scheme (PSS) – Pulses, oilseeds and copra",
+     "truth": true,
+     "why": "Central agencies such as NAFED and NCCF buy these at the MSP, at the request of the State, from registered farmers."
+    },
+    {
+     "label": "2",
+     "text": "Price Deficiency Payment Scheme (PDPS) – Wheat and paddy",
+     "truth": false,
+     "why": "PDPS is mainly used for oilseeds."
+    },
+    {
+     "label": "3",
+     "text": "Market Intervention Scheme (MIS) – Perishable crops such as tomato, onion and potato, which have no MSP",
+     "truth": true,
+     "why": "It comes into play when prices fall by at least 10 per cent from the previous normal season, with costs shared by the Centre and the States."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   },
+   "columns": [
+    "Part of PM-AASHA",
+    "Crops it is mainly used for"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "PM-AASHA launched in 2018 with PSS, PSF, PDPS and MIS; PSS mainly covers pulses, oilseeds and copra, procured through NAFED and NCCF at the request of state governments from registered farmers; PDPS mainly used for oilseeds; MIS for perishables such as tomatoes, onions and potatoes without MSP, activated when prices drop by at least 10% over the previous normal season, with Centre-State cost sharing; from 2024-25, PSS procurement initially up to 25% of State production, more may be approved by the Committee of Secretaries up to 25% of national production; tur, urad and masur up to 100% of State production; ₹7,200 crore in 2026-27.",
+    "basis": "PIB, backgrounder \"Pradhan Mantri Annadata Aay Sanrakshan Abhiyan (PM-AASHA)\", 21 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026821965701.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n40B-7",
+  "point": "40B.5",
+  "asOf": "2026-12-22",
+  "stem": "Under the Price Deficiency Payment Scheme (PDPS) of PM-AASHA, a registered farmer who sells a notified oilseed in a notified market at a price below the MSP",
+  "options": {
+   "a": "must instead sell the whole crop to NAFED, which pays the full MSP and stores it",
+   "b": "gets the full MSP from the State, which then resells the crop in the open market",
+   "c": "gets no help, since PDPS covers only perishable crops that have no MSP",
+   "d": "is paid the gap between MSP and market price, up to 15 per cent of MSP"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Under PDPS the crop is not bought by the government. The farmer sells in the notified market and is paid the difference between the MSP and the actual market price, up to 15 per cent of the MSP, directly into the farmer's bank account.\n\nPhysical buying at the MSP by NAFED and NCCF is the Price Support Scheme, and perishable crops without an MSP fall under the Market Intervention Scheme. In September 2024 the Cabinet raised PDPS coverage from 25 to 40 per cent of a State's oilseed production and its period from three to four months, with the central compensation limited to 15 per cent of the MSP.",
+  "facts": [
+   {
+    "claim": "Under PDPS, produce is not physically procured; farmers are paid the difference between the MSP and the actual market price in the notified market, up to 15% of the MSP, directly into their bank accounts; mainly used for oilseeds.",
+    "basis": "PIB, backgrounder \"Pradhan Mantri Annadata Aay Sanrakshan Abhiyan (PM-AASHA)\", 21 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026821965701.pdf"
+   },
+   {
+    "claim": "PDPS coverage for notified oilseeds raised from 25% to 40% of state production and period from 3 months to 4 months; central compensation limited to 15% of MSP.",
+    "basis": "PIB, \"Cabinet approves continuation of schemes of PM-AASHA\", 18 September 2024: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2055990"
+   }
+  ]
+ },
+ {
+  "id": "n40B-8",
+  "point": "40B.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the management of foodgrains in the central pool, consider the following statements:\n\n1. Under the Decentralised Procurement (DCP) scheme, a State Government itself buys wheat or paddy on behalf of the Centre, stores it and distributes it under the public distribution system.\n\n2. The stocking norms for the central pool are fixed for each quarter of the year, as on 1 April, 1 July, 1 October and 1 January.\n\n3. The Food Corporation of India (FCI) was set up under the Food Corporations Act, 1964.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1, 2 and 3",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The central pool is built by the FCI and by States that procure on their own, and its required size changes through the year.\n\n- **Statement 1: correct.** Introduced in 1997-98, it hands any surplus to the FCI, and the Centre meets the State's procurement costs as per approved costing.\n- **Statement 2: correct.** The norm differs by quarter because procurement and off-take are seasonal.\n- **Statement 3: correct.** It was set up in 1965 to give price support to farmers, supply grain for the PDS and keep a reserve to steady markets.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the management of foodgrains in the central pool, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the Decentralised Procurement (DCP) scheme, a State Government itself buys wheat or paddy on behalf of the Centre, stores it and distributes it under the public distribution system.",
+     "truth": true,
+     "why": "Introduced in 1997-98, it hands any surplus to the FCI, and the Centre meets the State's procurement costs as per approved costing."
+    },
+    {
+     "label": "2",
+     "text": "The stocking norms for the central pool are fixed for each quarter of the year, as on 1 April, 1 July, 1 October and 1 January.",
+     "truth": true,
+     "why": "The norm differs by quarter because procurement and off-take are seasonal."
+    },
+    {
+     "label": "3",
+     "text": "The Food Corporation of India (FCI) was set up under the Food Corporations Act, 1964.",
+     "truth": true,
+     "why": "It was set up in 1965 to give price support to farmers, supply grain for the PDS and keep a reserve to steady markets."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Under DCP the State Government itself undertakes direct purchase of paddy and/or wheat on behalf of Government of India and procures, stores and distributes the grains for TPDS and other welfare schemes; surplus is handed over to FCI; the Central Government meets the expenditure as per approved costing; the scheme was introduced in 1997-98.",
+    "basis": "Indian Economic Service, Arthapedia, \"Decentralised Procurement Scheme\": https://ies.gov.in/arthapedia/concept/decentralised-procurement-scheme"
+   },
+   {
+    "claim": "Minimum buffer norms are fixed on a quarterly basis as on 1st April, 1st July, 1st October and 1st January; seasonality of production and procurement decides the norm in a quarter; FCI was set up in 1965 under the Food Corporation Act, 1964, to give price support to farmers, supply grains to the PDS and keep a strategic reserve to stabilise markets.",
+    "basis": "Indian Economic Service, Arthapedia, \"Buffer Stock\": https://ies.gov.in/arthapedia/concept/buffer-stock"
+   },
+   {
+    "claim": "The Department of Food and Public Distribution publishes stocks of the central pool against foodgrains stocking norms that change by quarter (for example as on 01.04.2026).",
+    "basis": "Department of Food and Public Distribution, Foodgrains Bulletin for May 2026, table \"Stock position of wheat, rice and coarsegrains in the central pool vis-a-vis foodgrains stocking norms\": https://dfpd.gov.in/WriteReadData/FoodBulletinUploadDocuments/8e362a0a-a5b9-45e1-9956-131f4a9c8755_Foodgrains%20Bulletin%20For%20May,%202026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n40B-9",
+  "point": "40B.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to free foodgrains and fortified rice under the public distribution system, consider the following statements:\n\n1. Under the Pradhan Mantri Garib Kalyan Anna Yojana (PMGKAY), the Centre provides foodgrains free of cost to its beneficiaries for five years from 1 January 2024.\n\n2. The cost of supplying fortified rice is shared between the Centre and the States in the ratio of 60:40.\n\n3. Fortified rice kernels, enriched with iron, folic acid and vitamin B12 as per FSSAI standards, are mixed with ordinary custom-milled rice.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "PMGKAY makes the grain free, and rice fortification is carried on it with the Centre paying the cost.\n\n- **Statement 1: correct.** The Cabinet took this decision in November 2023.\n- **Statement 2: not correct.** Rice fortification continues up to December 2028 as a central sector initiative with 100 per cent funding by the Centre, as part of PMGKAY (food subsidy).\n- **Statement 3: correct.** The aim is to fight anaemia and micronutrient deficiency.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to free foodgrains and fortified rice under the public distribution system, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the Pradhan Mantri Garib Kalyan Anna Yojana (PMGKAY), the Centre provides foodgrains free of cost to its beneficiaries for five years from 1 January 2024.",
+     "truth": true,
+     "why": "The Cabinet took this decision in November 2023."
+    },
+    {
+     "label": "2",
+     "text": "The cost of supplying fortified rice is shared between the Centre and the States in the ratio of 60:40.",
+     "truth": false,
+     "why": "Rice fortification continues up to December 2028 as a central sector initiative with 100 per cent funding by the Centre, as part of PMGKAY (food subsidy)."
+    },
+    {
+     "label": "3",
+     "text": "Fortified rice kernels, enriched with iron, folic acid and vitamin B12 as per FSSAI standards, are mixed with ordinary custom-milled rice.",
+     "truth": true,
+     "why": "The aim is to fight anaemia and micronutrient deficiency."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Central government will provide free food grains to about 81.35 crore beneficiaries under PMGKAY for five years with effect from 1 January 2024.",
+    "basis": "PIB, \"Free Foodgrains for 81.35 crore beneficiaries for five years: Cabinet Decision\", 29 November 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1980689"
+   },
+   {
+    "claim": "Universal supply of fortified rice continues from July 2024 up to December 2028 as a central sector initiative with 100% funding by the Government of India as part of PMGKAY (Food Subsidy); fortification adds Fortified Rice Kernels enriched with iron, folic acid and vitamin B12 as per FSSAI standards to regular custom milled rice, to address anaemia and micronutrient deficiency.",
+    "basis": "PIB, \"Cabinet approves continuation of supply of free Fortified Rice under Pradhan Mantri Garib Kalyan Anna Yojana (PMGKAY) and other welfare schemes from July, 2024 to December, 2028\", 9 October 2024: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2063446"
+   }
+  ]
+ },
+ {
+  "id": "n40B-10",
+  "point": "40B.7",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the grain storage plan in the cooperative sector, approved in May 2023, consider the following statements:\n\n1. It builds godowns and other facilities at Primary Agricultural Credit Societies (PACS) by bringing together existing schemes such as the Agriculture Infrastructure Fund and the Agricultural Marketing Infrastructure scheme.\n\n2. The Food Corporation of India has agreed to an assured hiring, for nine years, of eligible godowns built under the plan.\n\n3. The margin money that a PACS must put up has been raised from 10 per cent to 20 per cent.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "1 and 2 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The plan, begun as a pilot and since expanded, makes storage at PACS cheaper to build and assures it of use.\n\n- **Statement 1: correct.** Under AIF the PACS gets interest subvention on its loan, and under AMI a subsidy for building the godown.\n- **Statement 2: correct.** The assurance is uniform for godowns of PACS and other cooperative societies under the plan.\n- **Statement 3: not correct.** It has been reduced from 20 per cent to 10 per cent, and the subsidy for PACS raised from 25 to 33.33 per cent.\n\nWith NABARD's special refinance and the 3 per cent AIF subvention, the effective interest rate for PACS falls to 1 per cent.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the grain storage plan in the cooperative sector, approved in May 2023, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It builds godowns and other facilities at Primary Agricultural Credit Societies (PACS) by bringing together existing schemes such as the Agriculture Infrastructure Fund and the Agricultural Marketing Infrastructure scheme.",
+     "truth": true,
+     "why": "Under AIF the PACS gets interest subvention on its loan, and under AMI a subsidy for building the godown."
+    },
+    {
+     "label": "2",
+     "text": "The Food Corporation of India has agreed to an assured hiring, for nine years, of eligible godowns built under the plan.",
+     "truth": true,
+     "why": "The assurance is uniform for godowns of PACS and other cooperative societies under the plan."
+    },
+    {
+     "label": "3",
+     "text": "The margin money that a PACS must put up has been raised from 10 per cent to 20 per cent.",
+     "truth": false,
+     "why": "It has been reduced from 20 per cent to 10 per cent, and the subsidy for PACS raised from 25 to 33.33 per cent."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "On 31 May 2023 the Government approved the World's Largest Grain Storage Plan in Cooperative Sector, rolled out as a pilot, creating godowns, custom hiring centres, processing units and fair price shops at PACS through convergence of existing schemes such as AIF, AMI, SMAM and PMFME; AIF interest subvention on the loan and AMI subsidy for storage; margin money requirement reduced from 20% to 10%; subsidy for PACS increased from 25% to 33.33%; FCI agreed to provide uniform hiring assurance for 9 years; NABARD special refinance with 3% AIF subvention reduces the effective interest rate to 1%.",
+    "basis": "PIB, \"World's largest food storage scheme for farmers\", 18 March 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2241928"
+   }
+  ]
+ },
+ {
+  "id": "n40B-11",
+  "point": "40B.8",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following landholding farmer families, in each of which one member is:\n\n1. a person who paid income tax in the last assessment year\n\n2. a retired Group D employee of a State Government who draws a monthly pension of ₹12,000\n\n3. a former Member of a State Legislative Assembly\n\n4. a doctor registered with a professional body and in practice\n\nHow many of the above families are not eligible for the benefit of PM-KISAN under its exclusion criteria?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "PM-KISAN is for all landholding farmer families except institutional landholders and families of higher income status, as listed in its exclusion criteria.\n\n- **Family 1: not eligible.** All persons who paid income tax in the last assessment year come under the exclusions.\n- **Family 2: eligible.** Retired pensioners drawing ₹10,000 or more a month are excluded, but Multi Tasking Staff, Class IV and Group D employees are kept out of this exclusion.\n- **Family 3: not eligible.** Former and present MLAs, MPs, Ministers and holders of constitutional posts are excluded.\n- **Family 4: not eligible.** Registered professionals in practice, such as doctors, engineers, lawyers, chartered accountants and architects, are excluded.\n\nStates recover benefits wrongly paid to ineligible persons, such as income-tax payers.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following landholding farmer families, in each of which one member is:",
+   "ask": "How many of the above families are not eligible for the benefit of PM-KISAN under its exclusion criteria?",
+   "items": [
+    {
+     "label": "1",
+     "text": "a person who paid income tax in the last assessment year",
+     "truth": true,
+     "why": "All persons who paid income tax in the last assessment year come under the exclusions."
+    },
+    {
+     "label": "2",
+     "text": "a retired Group D employee of a State Government who draws a monthly pension of ₹12,000",
+     "truth": false,
+     "why": "Retired pensioners drawing ₹10,000 or more a month are excluded, but Multi Tasking Staff, Class IV and Group D employees are kept out of this exclusion."
+    },
+    {
+     "label": "3",
+     "text": "a former Member of a State Legislative Assembly",
+     "truth": true,
+     "why": "Former and present MLAs, MPs, Ministers and holders of constitutional posts are excluded."
+    },
+    {
+     "label": "4",
+     "text": "a doctor registered with a professional body and in practice",
+     "truth": true,
+     "why": "Registered professionals in practice, such as doctors, engineers, lawyers, chartered accountants and architects, are excluded."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Exclusions: institutional landholders; families with a member who is a former or present holder of a constitutional post, Minister, MP, MLA, MLC, Mayor or District Panchayat Chairperson; serving or retired government officers and employees (excluding MTS/Class IV/Group D); retired pensioners with monthly pension of ₹10,000 or more (excluding MTS/Class IV/Group D); persons who paid income tax in the last assessment year; registered professionals such as doctors, engineers, lawyers, CAs and architects carrying out practice.",
+    "basis": "PIB, Ministry of Agriculture and Farmers Welfare, \"Eligibility for PM Kisan Samman Nidhi Scheme\", 25 June 2019: https://pib.gov.in/PressReleasePage.aspx?PRID=1575610"
+   },
+   {
+    "claim": "Cultivable landholding is the primary eligibility criterion subject to exclusions relating to higher income status.",
+    "basis": "PIB, Ministry of Agriculture and Farmers Welfare, \"Eligibility Criteria of PM-KISAN\", 22 July 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2146932"
+   },
+   {
+    "claim": "States and UTs conduct recovery proceedings for benefits disbursed to ineligible individuals, including income tax payers.",
+    "basis": "PIB Backgrounder, \"24th Instalment of PM-KISAN\", 30 October 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2330414"
+   }
+  ]
+ },
+ {
+  "id": "n40B-12",
+  "point": "40B.9",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Consumer Price Index (CPI) on base 2024=100, released by the National Statistics Office (NSO) from February 2026, consider the following statements:\n\n1. Its item weights are taken from the Household Consumption Expenditure Survey (HCES) 2023-24.\n\n2. Food and beverages are no longer the largest component of its basket.\n\n3. Goods and services that households get free from the government are left out of it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The new series replaced the 2012 series. It follows the **COICOP 2018** classification of the UN Statistics Division, with **12 divisions in place of 6 groups**, and has 358 items against 299.\n\n- **Statement 1: correct.** The NSO says the expenditure weights in CPI 2024 are **derived from HCES 2023-24**.\n- **Statement 2: not correct.** Their weight **fell from 45.86 per cent to 36.75 per cent**, but the NSO says food and beverages **still remain the largest component** of the basket.\n- **Statement 3: correct.** **Free social transfers are excluded**: the NSO says a CPI should include only items on which households actually spend money, as the IMF's CPI manual also suggests.\n\n**What changed after the book:** the base year moved from 2012 to 2024 with the release of 12 February 2026. Food inflation is still measured with the Consumer Food Price Index (CFPI).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Consumer Price Index (CPI) on base 2024=100, released by the National Statistics Office (NSO) from February 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its item weights are taken from the Household Consumption Expenditure Survey (HCES) 2023-24.",
+     "truth": true,
+     "why": "The NSO says the expenditure weights in CPI 2024 are **derived from HCES 2023-24**."
+    },
+    {
+     "label": "2",
+     "text": "Food and beverages are no longer the largest component of its basket.",
+     "truth": false,
+     "why": "Their weight **fell from 45.86 per cent to 36.75 per cent**, but the NSO says food and beverages **still remain the largest component** of the basket."
+    },
+    {
+     "label": "3",
+     "text": "Goods and services that households get free from the government are left out of it.",
+     "truth": true,
+     "why": "**Free social transfers are excluded**: the NSO says a CPI should include only items on which households actually spend money, as the IMF's CPI manual also suggests."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Base revised from 2012 to 2024 using the Household Consumption Expenditure Survey 2023-24; in CPI 2024, expenditure weights are derived from HCES 2023-24. Dated 12 February 2026.",
+    "basis": "MoSPI (National Statistics Office), \"First Press Release of Consumer Price Index on Base 2024=100\", 12 February 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212787501.pdf"
+   },
+   {
+    "claim": "Share of Food & Beverages is declined in the new series; however, it continues to remain the largest component of the CPI basket. Weight of food and beverages: 45.86% in CPI 2012; 36.75 in CPI 2024.",
+    "basis": "MoSPI (National Statistics Office), \"First Press Release of Consumer Price Index on Base 2024=100\", 12 February 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212787501.pdf"
+   },
+   {
+    "claim": "FAQ 25: by definition, CPI should include only items on which households actually spend money; IMF's manual on CPI also suggests that social transfer in kind should not be considered; free social transfers are excluded from CPI.",
+    "basis": "MoSPI (National Statistics Office), \"First Press Release of Consumer Price Index on Base 2024=100\", 12 February 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212787501.pdf"
+   },
+   {
+    "claim": "12 Divisions in place of 6 Groups in accordance with COICOP 2018 (framework of UNSD); the number of weighted items has increased from 299 to 358 in CPI 2024.",
+    "basis": "MoSPI (National Statistics Office), \"First Press Release of Consumer Price Index on Base 2024=100\", 12 February 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212787501.pdf"
+   },
+   {
+    "claim": "Food inflation: year-on-year inflation rate based on the All India Consumer Food Price Index (CFPI).",
+    "basis": "MoSPI (National Statistics Office), \"First Press Release of Consumer Price Index on Base 2024=100\", 12 February 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212787501.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n40B-13",
+  "point": "40B.10",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Measure | What it involves |\n| --- | --- | --- |\n| 1. | Price Stabilisation Fund (PSF) | Buffer stocks of pulses and onions, released in a calibrated way |\n| 2. | Open Market Sale Scheme (Domestic) | Sale of the Food Corporation of India's wheat and rice to private buyers through e-auctions |\n| 3. | 'Bharat Rice' | Rice exported to neighbouring countries on a government-to-government basis |\n| 4. | 'Kanda Express' | Movement of onions by train from Nashik to Delhi NCR |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "All four measures in the left column are **supply-side steps** of the Ministry of Consumer Affairs, Food and Public Distribution to check food prices.\n\n- **Pair 1: correct.** Set up in **2014-15**, the PSF holds **dynamic buffer stocks of pulses** (tur, urad, moong, masur and gram) **and onions**; its onions are sold at retail through NCCF, NAFED, Safal and Kendriya Bhandar outlets.\n- **Pair 2: correct.** Under **OMSS (D)**, FCI wheat and rice are sold through **e-auctions** to moderate market prices; for 2026-27 the target for rice was doubled to 50 lakh tonnes.\n- **Pair 3: not correct.** **Bharat Rice** is sold to consumers in India through **NAFED, NCCF and Kendriya Bhandar**, to improve access to rice at affordable prices.\n- **Pair 4: correct.** In August 2026, as onions were released from the buffer, a **Kanda Express** train carried onions from **Nashik** to Delhi, arriving with over 450 tonnes.\n\nThe PSF is funded through annual budgetary support, and the proceeds from its sales go back to its corpus fund.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Price Stabilisation Fund (PSF) – Buffer stocks of pulses and onions, released in a calibrated way",
+     "truth": true,
+     "why": "Set up in **2014-15**, the PSF holds **dynamic buffer stocks of pulses** (tur, urad, moong, masur and gram) **and onions**; its onions are sold at retail through NCCF, NAFED, Safal and Kendriya Bhandar outlets."
+    },
+    {
+     "label": "2",
+     "text": "Open Market Sale Scheme (Domestic) – Sale of the Food Corporation of India's wheat and rice to private buyers through e-auctions",
+     "truth": true,
+     "why": "Under **OMSS (D)**, FCI wheat and rice are sold through **e-auctions** to moderate market prices; for 2026-27 the target for rice was doubled to 50 lakh tonnes."
+    },
+    {
+     "label": "3",
+     "text": "'Bharat Rice' – Rice exported to neighbouring countries on a government-to-government basis",
+     "truth": false,
+     "why": "**Bharat Rice** is sold to consumers in India through **NAFED, NCCF and Kendriya Bhandar**, to improve access to rice at affordable prices."
+    },
+    {
+     "label": "4",
+     "text": "'Kanda Express' – Movement of onions by train from Nashik to Delhi NCR",
+     "truth": true,
+     "why": "In August 2026, as onions were released from the buffer, a **Kanda Express** train carried onions from **Nashik** to Delhi, arriving with over 450 tonnes."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Measure",
+    "What it involves"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Price Stabilization Fund (PSF) was set up in 2014-15; dynamic buffer stock of pulses (Tur, Urad, Moong, Masur and Gram) and Onions created; released in calibrated manner to stabilize prices. Funds through annual budgetary support and accrual of sale proceeds to the corpus fund.",
+    "basis": "Lok Sabha Unstarred Question No. 3187, \"Price Stabilisation Fund\", answered on 19 March 2025 (Department of Consumer Affairs): https://fcainfoweb.nic.in/PMS/writereaddata/2025_LS_B_3187.pdf"
+   },
+   {
+    "claim": "Calibrated and targeted release of onions from the buffer stock; procurement target of 2 lakh tonnes of Rabi onion for the PSF buffer in 2026-27; onions sold at Rs 35 per kg through mobile vans and outlets of NCCF and NAFED, and through Safal and Kendriya Bhandar; the first Kanda Express has left Nashik for Delhi NCR with about 800 metric tonnes of onions. Dated 27 August 2026.",
+    "basis": "News On AIR, \"Centre begins targeted release of onions from buffer stocks to ensure adequate availability & check seasonal price rise\", 27 August 2026: https://newsonair.gov.in/centre-begins-targeted-release-of-onions-from-buffer-stocks-to-ensure-adequate-availability-check-seasonal-price-rise/"
+   },
+   {
+    "claim": "The first Kanda Express carrying over 450 tonnes of onions from Nashik, Maharashtra, has reached Delhi; the government has undertaken a calibrated and targeted release of buffer stocks.",
+    "basis": "News On AIR, \"1st Kanda Express carrying over 450 tonnes of onions from Nashik, Maharashtra reached Delhi\", 28 August 2026: https://newsonair.gov.in/1st-kanda-express-carrying-over-450-tonnes-of-onions-from-nashik-maharashtra-reached-delhi/"
+   },
+   {
+    "claim": "Wheat and rice released through e-auctions under OMSS (D); the move aims to moderate market prices, control inflation and enhance food availability; FCI's phased release.",
+    "basis": "News On AIR, \"Centre to E-auction 50 Lakh MT of wheat and 25 LMT of rice to tame inflation and enhance food availability\", 13 August 2023: https://www.newsonair.gov.in/centre-to-e-auction-50-lakh-mt-of-wheat-and-25-lmt-of-rice-to-tame-inflation-and-enhance-food-availability"
+   },
+   {
+    "claim": "Target for rice under OMSS (D) for 2026-27 doubled from 25 LMT to 50 LMT; rice sold to private parties through OMSS (D) e-auctions; additional 'Bharat Rice' allocated to NAFED, NCCF and Kendriya Bhandar to improve consumer access to rice at affordable prices.",
+    "basis": "ANI on webindia123, \"Centre doubles OMSS rice sale target to 50 LMT for 2026-27; 25 LMT already sold through e-auctions\", 6 November 2026: https://news.webindia123.com/news/Articles/India/20261106/4516867.html"
+   }
+  ]
+ },
+ {
+  "id": "n40B-14",
+  "point": "40B.11",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Government's missions for edible oils, consider the following statements:\n\n1. The National Mission on Edible Oils – Oilseeds (NMEO-Oilseeds), approved in October 2024, is a Centrally Sponsored Scheme for the seven years from 2024-25 to 2030-31.\n\n2. The National Mission on Edible Oils – Oil Palm (NMEO-OP), launched for 2021-22 to 2025-26, placed more than half of its target area for oil palm in the North-Eastern States.\n\n3. NMEO-OP provided for a Viability Gap Payment to oil palm farmers.\n\n4. The Technology Mission on Oilseeds was started after the Integrated Scheme on Oilseeds, Pulses, Oil Palm and Maize (ISOPOM) ended.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 2 and 3 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Department of Agriculture and Farmers Welfare has run these missions to cut India's dependence on imported edible oil.\n\n- **Statement 1: correct.** It was approved on **3 October 2024** with an outlay of ₹10,103 crore; one aim is to raise domestic edible oil output from **12.3 million tonnes (2022-23) to 25.45 million tonnes by 2030-31**.\n- **Statement 2: correct.** Of its target of **6.5 lakh hectares**, **3.28 lakh hectares** were in the North-Eastern States and 3.22 lakh hectares in the rest of India.\n- **Statement 3: correct.** **Viability Gap Payment** support went to oil palm farmers in States such as Goa, Tamil Nadu, Gujarat and Assam.\n- **Statement 4: not correct.** The order is the other way round: the **Technology Mission on Oilseeds ran from 1986 to 2004**, and **ISOPOM from 2004 to 2014**.\n\nBetween ISOPOM and the present missions came the National Mission on Oilseeds and Oil Palm (2014-18) and NFSM-Oilseeds and Oil Palm (2018-24).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Government's missions for edible oils, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The National Mission on Edible Oils – Oilseeds (NMEO-Oilseeds), approved in October 2024, is a Centrally Sponsored Scheme for the seven years from 2024-25 to 2030-31.",
+     "truth": true,
+     "why": "It was approved on **3 October 2024** with an outlay of ₹10,103 crore; one aim is to raise domestic edible oil output from **12.3 million tonnes (2022-23) to 25.45 million tonnes by 2030-31**."
+    },
+    {
+     "label": "2",
+     "text": "The National Mission on Edible Oils – Oil Palm (NMEO-OP), launched for 2021-22 to 2025-26, placed more than half of its target area for oil palm in the North-Eastern States.",
+     "truth": true,
+     "why": "Of its target of **6.5 lakh hectares**, **3.28 lakh hectares** were in the North-Eastern States and 3.22 lakh hectares in the rest of India."
+    },
+    {
+     "label": "3",
+     "text": "NMEO-OP provided for a Viability Gap Payment to oil palm farmers.",
+     "truth": true,
+     "why": "**Viability Gap Payment** support went to oil palm farmers in States such as Goa, Tamil Nadu, Gujarat and Assam."
+    },
+    {
+     "label": "4",
+     "text": "The Technology Mission on Oilseeds was started after the Integrated Scheme on Oilseeds, Pulses, Oil Palm and Maize (ISOPOM) ended.",
+     "truth": false,
+     "why": "The order is the other way round: the **Technology Mission on Oilseeds ran from 1986 to 2004**, and **ISOPOM from 2004 to 2014**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Government approved the Centrally Sponsored Scheme NMEO-Oilseeds on 3rd October 2024 with an outlay of Rs 10,103 crore over seven years from 2024-25 to 2030-31; objective to increase domestic production of edible oils from 12.3 million metric tonnes in 2022-23 to 25.45 million metric tonnes by 2030-31.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   },
+   {
+    "claim": "NMEO-OP launched as a Centrally Sponsored Scheme from 2021-22 to 2025-26; target area of 6.5 lakh ha with 3.28 lakh ha in North-Eastern states and 3.22 in Rest of India.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   },
+   {
+    "claim": "Viability Gap Payment (VGP) support extended to 8349 oil palm farmers in Goa, Tamil Nadu, Gujarat, Karnataka, Odisha, Arunachal Pradesh, Assam and Mizoram.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   },
+   {
+    "claim": "Previous missions: Technology Mission on Oilseeds 1986 to 2004; ISOPOM 2004 to 2014; NMOOP 2014 to 2018; NFSM-Oilseed & Oil Palm 2018 to 2023-24; aim of reducing dependence on edible oil imports.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n40B-15",
+  "point": "40B.11",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen the Government of India cut import duties on edible oils in September 2026, it kept the duty on refined edible oils higher than that on crude edible oils.\n\n**Statement II:**  \nA higher import duty on refined edible oils than on crude ones supports the refining of edible oil within India.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both statements are correct, and the second explains the first. The Ministry of Finance (Department of Revenue) notified the cut on 23 September 2026, effective the next day, to moderate edible oil prices.\n\n- **Statement I: correct.** The duty on **crude sunflower oil was cut from 10 per cent to nil**, and on **crude soybean and palm oil from 10 to 5 per cent**; the duty on refined oils was cut too, but a **gap of 19.25 percentage points** was kept.\n- **Statement II: correct.** The gap **discourages imports of refined oil** and **encourages refining and value addition in India**; this is why it was kept.\n\n**What changed after the book:** this cut came in September 2026. The Government also asked the industry to pass the full benefit on to consumers.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When the Government of India cut import duties on edible oils in September 2026, it kept the duty on refined edible oils higher than that on crude edible oils.",
+     "truth": true,
+     "why": "The duty on **crude sunflower oil was cut from 10 per cent to nil**, and on **crude soybean and palm oil from 10 to 5 per cent**; the duty on refined oils was cut too, but a **gap of 19.25 percentage points** was kept."
+    },
+    {
+     "label": "2",
+     "text": "A higher import duty on refined edible oils than on crude ones supports the refining of edible oil within India.",
+     "truth": true,
+     "why": "The gap **discourages imports of refined oil** and **encourages refining and value addition in India**; this is why it was kept."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "BCD on Crude Sunflower Oil reduced from 10% to Nil; on Crude Soybean Oil and Crude Palm Oil from 10% to 5%; BCD on refined edible oils also reduced while maintaining an import duty differential of 19.25% between crude and refined edible oils; aim of moderating domestic edible oil prices; advisory to industry to pass on the full benefit to consumers. Dated 24 September 2026.",
+    "basis": "News On AIR, \"Govt reduces Basic Customs Duty on crude edible oils amid rising global prices\", 24 September 2026: https://newsonair.gov.in/govt-reduces-bcd-on-crude-edible-oils-amid-rising-global-prices/"
+   },
+   {
+    "claim": "By maintaining the 19.25% differential the Government has ensured continued support for the domestic refining industry by discouraging excessive imports of refined products and encouraging value addition within India.",
+    "basis": "SCC Times, \"Government cuts import duty on major edible oils to ease prices\", 26 September 2026: https://www.scconline.com/blog/post/2026/09/26/government-cuts-import-duty-cut-on-major-edible-oils/"
+   },
+   {
+    "claim": "The Ministry of Finance (Department of Revenue) issued a notification dated September 23, 2026, reducing BCD on certain crude and refined edible oils, effective from September 24, 2026.",
+    "basis": "Taxscan, \"CBIC Reduces Customs Duty on Crude and Refined Edible Oils\", 24 September 2026: https://www.taxscan.in/top-stories/cbic-reduces-customs-duty-on-crude-and-refined-edible-oils-read-notification-1451920"
+   }
+  ]
+ },
+ {
+  "id": "n40B-16",
+  "point": "40B.12",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe wheat stock limits fixed by the Centre for 2025-26 applied to traders and retailers but not to processors.\n\n**Statement II:**  \nThe Centre fixes such stock limits by orders made under section 3 of the Essential Commodities Act, 1955.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Statement I is incorrect and Statement II is correct. The Essential Commodities Act, 1955 provides for **control of the production, supply and trade** of essential commodities.\n\n- **Statement I: not correct.** **Processors were covered too**: they could hold up to 60 per cent of their monthly installed capacity multiplied by the months left till April 2026. Traders and wholesalers had a limit of 2,000 tonnes, and retailers 8 tonnes per outlet.\n- **Statement II: correct.** The wheat order of **16 January 2026** (S.O. 245(E)) was made **under section 3 of the Act**; it amended the limits of the order of 27 May 2025, which ran up to 31 March 2026. In February 2026 the Centre withdrew that order, as stocks were comfortable.\n\nTraders, retailers and processors also had to declare their wheat stocks on a portal of the Department of Food and Public Distribution. Parliament passed a Bill in 2021 to repeal the Essential Commodities (Amendment) Act, 2020, which had allowed supply of items such as cereals, pulses and onions to be regulated only in extraordinary situations.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The wheat stock limits fixed by the Centre for 2025-26 applied to traders and retailers but not to processors.",
+     "truth": false,
+     "why": "**Processors were covered too**: they could hold up to 60 per cent of their monthly installed capacity multiplied by the months left till April 2026. Traders and wholesalers had a limit of 2,000 tonnes, and retailers 8 tonnes per outlet."
+    },
+    {
+     "label": "2",
+     "text": "The Centre fixes such stock limits by orders made under section 3 of the Essential Commodities Act, 1955.",
+     "truth": true,
+     "why": "The wheat order of **16 January 2026** (S.O. 245(E)) was made **under section 3 of the Act**; it amended the limits of the order of 27 May 2025, which ran up to 31 March 2026. In February 2026 the Centre withdrew that order, as stocks were comfortable."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "S.O. 245(E), New Delhi, 16 January 2026: in exercise of the powers conferred by Section 3 of the Essential Commodities Act, 1955, amendment of the order S.O. 2359(E) dated 27 May 2025; wheat stock limits up to 31st March 2026: Traders/Wholesaler 2000 MT; Retailer 8 MT for each retail outlet; Processors 60% of Monthly Installed Capacity multiplied by remaining months till April 2026; stocks to be declared on the portal of the Department of Food and PD.",
+    "basis": "TaxGuru, \"Wheat Stock Limits Extended Till March 2026 Under Essential Commodities Law\", 16 January 2026 (text of Order S.O. 245(E) of the Department of Food and Public Distribution): https://taxguru.in/?p=1019831"
+   },
+   {
+    "claim": "The government said it has withdrawn the stockholding limit on wheat as there is comfortable stock and prices are declining; the Central Government has decided to withdraw the wheat stock limit order dated May 27, 2025; all wheat stocking entities must declare their stock position every Friday on the food stock portal.",
+    "basis": "The Tribune, \"Supply normal, stockholding limit on wheat withdrawn\", 6 February 2026: https://www.tribuneindia.com/news/india/supply-normal-stockholding-limit-on-wheat-withdrawn/"
+   },
+   {
+    "claim": "The Essential Commodities Act, 1955 provides for control of production, supply, and trade of essential commodities.",
+    "basis": "PRS Legislative Research, The Essential Commodities (Amendment) Bill, 2020 (bill page with the note on the 2020 Ordinances): https://prsindia.org/billtrack/the-essential-commodities-amendment-bill-2020"
+   },
+   {
+    "claim": "The Farm Laws Repeal Bill, 2021 repeals three laws including the Essential Commodities (Amendment) Act, 2020, enacted to regulate the supply of certain food items (such as cereals, pulses, and onions) only under extraordinary circumstances such as war, famine, and extraordinary price rise; status: passed by Lok Sabha and Rajya Sabha.",
+    "basis": "PRS Legislative Research, The Farm Laws Repeal Bill, 2021 (introduced in and passed by Lok Sabha and Rajya Sabha on 29 November 2021): https://prsindia.org/billtrack/the-farm-laws-repeal-bill-2021"
+   }
+  ]
+ },
+ {
+  "id": "n40B-17",
+  "point": "40B.13",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nAccording to a Mint Street Memo of the Reserve Bank of India (2019), the food group of India's CPI went into deflation by May 2017, after inflation of 8 per cent in July 2016.\n\n**Statement II:**  \nFood had a much larger weight in India's CPI (base 2012) than in the consumer price indices of many other countries.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both statements are correct, but the second does **not explain** the first. The deflation came from a fall in the prices of food items themselves.\n\n- **Statement I: correct.** The memo traces this to a **collapse in vegetable prices after demonetisation** and a **sharp fall in pulses prices**, which followed record production in 2016-17, imports at zero duty, extended stock limits on pulses, higher MSPs and buffer stocks.\n- **Statement II: correct.** The memo puts food's share at **45.9 per cent in India**, against **10 to 20 per cent** in the other countries it studied. A large weight makes the index move more with food prices, in either direction, but it does not make prices fall.\n\nThe memo adds that pulses moved into deflation from 2017, pulling food inflation down to around 1 per cent in 2018-19. This memo gives the views of its authors, not necessarily those of the RBI.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "According to a Mint Street Memo of the Reserve Bank of India (2019), the food group of India's CPI went into deflation by May 2017, after inflation of 8 per cent in July 2016.",
+     "truth": true,
+     "why": "The memo traces this to a **collapse in vegetable prices after demonetisation** and a **sharp fall in pulses prices**, which followed record production in 2016-17, imports at zero duty, extended stock limits on pulses, higher MSPs and buffer stocks."
+    },
+    {
+     "label": "2",
+     "text": "Food had a much larger weight in India's CPI (base 2012) than in the consumer price indices of many other countries.",
+     "truth": true,
+     "why": "The memo puts food's share at **45.9 per cent in India**, against **10 to 20 per cent** in the other countries it studied. A large weight makes the index move more with food prices, in either direction, but it does not make prices fall."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Following the shock of demonetisation there was a sudden, large and broad-based collapse in vegetable prices; pulses prices declined sharply, owing to record production in 2016-17, imports at zero import duty, extension in stock limit of pulses, higher MSPs and maintaining buffer stocks; this pushed food group into deflation by May 2017 in contrast to the high inflation rate of 8.0 per cent in July 2016.",
+    "basis": "RBI, Mint Street Memo No. 19, \"Inflation Forecasts: Recent Experience in India and a Cross-country Assessment\", 2 May 2019 (views of the authors): https://www.rbi.org.in/scripts/MSM_Mintstreetmemos19.aspx"
+   },
+   {
+    "claim": "The share of food in CPI in India (45.9 per cent) is much higher than the 10-20 per cent in other countries.",
+    "basis": "RBI, Mint Street Memo No. 19, \"Inflation Forecasts: Recent Experience in India and a Cross-country Assessment\", 2 May 2019 (views of the authors): https://www.rbi.org.in/scripts/MSM_Mintstreetmemos19.aspx"
+   },
+   {
+    "claim": "Pulses moved into deflation beginning 2017, pulling down food inflation to around 1 per cent in 2018-19. The views expressed are those of the authors and do not necessarily represent the views of the RBI.",
+    "basis": "RBI, Mint Street Memo No. 19, \"Inflation Forecasts: Recent Experience in India and a Cross-country Assessment\", 2 May 2019 (views of the authors): https://www.rbi.org.in/scripts/MSM_Mintstreetmemos19.aspx"
+   }
+  ]
+ },
+ {
+  "id": "n40B-18",
+  "point": "40B.14",
+  "asOf": "2026-12-22",
+  "stem": "The 100 districts under the Prime Minister Dhan-Dhaanya Krishi Yojana were chosen on the basis of which one of the following sets of indicators?",
+  "options": {
+   "a": "High rural poverty, low female literacy and poor all-weather road links",
+   "b": "Frequent drought, falling groundwater and a high share of rainfed land",
+   "c": "Small average landholdings, high tenancy and low use of fertilisers",
+   "d": "Low productivity, low cropping intensity and less credit disbursement"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The districts were picked on **low productivity, low cropping intensity and less credit disbursement**. Following the Budget 2025-26, the Union Cabinet approved the scheme on **16 July 2025** for six years from 2025-26; it was launched on 11 October 2025.\n\nThe other sets are not the indicators named by the Department of Agriculture and Farmers Welfare. The scheme works through the **convergence of 36 existing schemes across 11 Departments**, along with State schemes and private partners, and aims at higher productivity, crop diversification, storage at panchayat and block level, irrigation and credit.\n\n**What changed after the book:** the scheme was approved and launched in 2025.",
+  "facts": [
+   {
+    "claim": "In pursuance of the Budget announcement for 2025-26, the Union Cabinet approved the Prime Minister Dhan-Dhaanya Krishi Yojana for six years on 16th July 2025, beginning with 2025-26, to cover 100 districts; formally launched on 11th October 2025; districts identified based on three key indicators of low productivity, low cropping intensity and less credit disbursement.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   },
+   {
+    "claim": "The Scheme aims to enhance productivity, increase crop diversification and sustainable practices, augment post-harvest storage at panchayat and block levels, improve irrigation and facilitate long-term and short-term credit; implemented through convergence of 36 existing schemes across 11 Departments, other State schemes and local partnerships with the private sector.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n40B-19",
+  "point": "40B.15",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about the Pradhan Mantri Rashtriya Krishi Vikas Yojana (PM-RKVY):\n\n1. It is a Central Sector Scheme, funded wholly by the Centre in every State.\n\n2. In each State, projects under the scheme are placed before a State Level Sanctioning Committee headed by the Chief Secretary of that State.\n\n3. From 2022-23 it was restructured as a 'cafeteria' scheme by merging several schemes, such as Rainfed Area Development and Agro Forestry.\n\n4. It has a programme that supports agricultural start-ups through agribusiness incubators.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Under PM-RKVY the Centre gives **grants to the States** to make them spend more on agriculture and allied sectors; States select and plan projects to suit their own priorities.\n\n- **Statement 1: not correct.** It is a **Centrally Sponsored Scheme**, launched in 2007-08. Since 2015-16 the Centre and the States share its cost **60:40** (90:10 for the North-Eastern and Himalayan States); Union Territories get full central funding.\n- **Statement 2: correct.** Projects go before the **State Level Sanctioning Committee (SLSC) under the Chief Secretary**. The Department's annual report says States send the projects the SLSC recommends to the Centre, where a Project Approval Committee chaired by the Secretary of the Department approves them.\n- **Statement 3: correct.** The **cafeteria scheme** of 2022-23 merged schemes including Soil Health and Fertility, Rainfed Area Development, Agro Forestry and the Crop Diversification Programme; it has been called PM-RKVY since 2024-25.\n- **Statement 4: correct.** The **Innovation and Agri-Entrepreneurship Development** programme, started under RKVY in 2018-19, supports start-ups through agribusiness incubators.\n\nIt was continued as **RKVY-RAFTAAR** from 2017-18.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about the Pradhan Mantri Rashtriya Krishi Vikas Yojana (PM-RKVY):",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is a Central Sector Scheme, funded wholly by the Centre in every State.",
+     "truth": false,
+     "why": "It is a **Centrally Sponsored Scheme**, launched in 2007-08. Since 2015-16 the Centre and the States share its cost **60:40** (90:10 for the North-Eastern and Himalayan States); Union Territories get full central funding."
+    },
+    {
+     "label": "2",
+     "text": "In each State, projects under the scheme are placed before a State Level Sanctioning Committee headed by the Chief Secretary of that State.",
+     "truth": true,
+     "why": "Projects go before the **State Level Sanctioning Committee (SLSC) under the Chief Secretary**. The Department's annual report says States send the projects the SLSC recommends to the Centre, where a Project Approval Committee chaired by the Secretary of the Department approves them."
+    },
+    {
+     "label": "3",
+     "text": "From 2022-23 it was restructured as a 'cafeteria' scheme by merging several schemes, such as Rainfed Area Development and Agro Forestry.",
+     "truth": true,
+     "why": "The **cafeteria scheme** of 2022-23 merged schemes including Soil Health and Fertility, Rainfed Area Development, Agro Forestry and the Crop Diversification Programme; it has been called PM-RKVY since 2024-25."
+    },
+    {
+     "label": "4",
+     "text": "It has a programme that supports agricultural start-ups through agribusiness incubators.",
+     "truth": true,
+     "why": "The **Innovation and Agri-Entrepreneurship Development** programme, started under RKVY in 2018-19, supports start-ups through agribusiness incubators."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "PM-RKVY, launched during 2007-08, is one of the Centrally Sponsored Schemes; funds released to States as grants to incentivize states to increase their expenditure on agriculture and allied sectors; States have flexibility and autonomy in selection, planning, approval and execution; from 2015-16 the funding pattern is 60:40 (90:10 for North Eastern & Himalayan States); funding to UTs continues to be 100% by the Central Government.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   },
+   {
+    "claim": "Continued as RKVY-RAFTAAR from 2017-18; re-structured as a Cafeteria Scheme from 2022-23 by merging Soil Health & Fertility, Rainfed Area Development, PKVY, Per Drop More Crop, Agriculture Mechanization, Agro Forestry and Crop Diversification Programme; renamed PM-RKVY from 2024-25.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   },
+   {
+    "claim": "States submit projects recommended by the State Level Sanctioning Committee (SLSC) headed by the Chief Secretary to the Government of India; projects approved by the Project Approval Committee chaired by Secretary DA&FW.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   },
+   {
+    "claim": "\"Innovation and Agri-Entrepreneurship Development\" launched under RKVY in 2018-19; start-ups supported; Knowledge Partners and Agribusiness Incubators (R-ABIs) appointed.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n40B-20",
+  "point": "40B.16",
+  "asOf": "2026-12-22",
+  "stem": "Which one of the following is NOT a part of the Krishonnati Yojana umbrella scheme?",
+  "options": {
+   "a": "Agro Forestry",
+   "b": "Mission for Integrated Development of Horticulture (MIDH)",
+   "c": "National Food Security and Nutrition Mission (NFSNM)",
+   "d": "Sub-Mission on Agriculture Extension (SMAE)"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**Agro Forestry** is a component of the **PM-RKVY** cafeteria scheme, not of Krishonnati Yojana. Krishonnati Yojana and RKVY are the **two umbrella schemes** of the Ministry of Agriculture and Farmers Welfare.\n\nMIDH, NFSNM and SMAE are all placed under Krishonnati Yojana by the Department of Agriculture and Farmers Welfare. PRS notes that Krishonnati Yojana took in earlier schemes such as those on agricultural marketing, the National Food Security Mission, horticulture, and agriculture census and statistics.",
+  "facts": [
+   {
+    "claim": "Krishionnati Yojana and Rashtriya Krishi Vikas Yojana (RKVY) are two umbrella schemes under the Ministry; Krishionnati Yojana subsumed earlier schemes such as the scheme on agricultural marketing, the national food security mission, the national mission on horticulture, and the scheme on agriculture census and statistics.",
+    "basis": "PRS Legislative Research, Demand for Grants 2026-27 Analysis: Agriculture and Farmers Welfare, 24 February 2026: https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Agriculture.pdf"
+   },
+   {
+    "claim": "Krishonnati Yojana (KY Umbrella) list of schemes includes ISAM, NFSNM, NMEO-OS, NMEO-OP and MIDH; Sub-Mission on Agriculture Extension (SMAE) is under Krishonnati Yojana; the seed component is merged with the National Food Security and Nutrition Mission (NFSNM) under Krishonnati Yojana.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   },
+   {
+    "claim": "PM-RKVY cafeteria scheme from 2022-23 merges schemes including Rainfed Area Development, Agro Forestry and Crop Diversification Programme.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n40B-21",
+  "point": "40B.17",
+  "asOf": "2026-12-22",
+  "stem": "With reference to schemes of the Ministry of Food Processing Industries, consider the following statements:\n\n1. The Mega Food Park Scheme was discontinued from 1 April 2021, with money provided only for the committed liabilities of ongoing projects.\n\n2. The Pradhan Mantri Formalisation of Micro food processing Enterprises (PMFME) Scheme was launched in June 2020 as a Central Sector Scheme.\n\n3. The Production Linked Incentive Scheme for Food Processing Industry (PLISFPI) covers segments such as marine products and mozzarella cheese.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Ministry's main schemes have been the Pradhan Mantri Kisan SAMPADA Yojana, PMFME and PLISFPI. PLISFPI is a **Central Sector Scheme** of ₹10,900 crore for 2021-22 to 2026-27.\n\n- **Statement 1: correct.** The Ministry says the scheme was **discontinued with effect from 01.04.2021**, with provision only for committed liabilities of ongoing projects.\n- **Statement 2: not correct.** PMFME, launched in June 2020 under the Aatmanirbhar Bharat Abhiyan, is a **Centrally Sponsored Scheme**. It follows a **One District One Product** approach and gives a credit-linked capital subsidy of 35 per cent, up to ₹10 lakh per unit.\n- **Statement 3: correct.** Its first component rewards four segments: **ready-to-cook and ready-to-eat foods** (including millet-based products), **processed fruits and vegetables, marine products and mozzarella cheese**.\n\n**What changed after the book:** PMFME was extended up to 30 September 2026, and in May 2026 a Joint Secretary of the Ministry said it was proposing a five-year continuation with revised guidelines.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to schemes of the Ministry of Food Processing Industries, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Mega Food Park Scheme was discontinued from 1 April 2021, with money provided only for the committed liabilities of ongoing projects.",
+     "truth": true,
+     "why": "The Ministry says the scheme was **discontinued with effect from 01.04.2021**, with provision only for committed liabilities of ongoing projects."
+    },
+    {
+     "label": "2",
+     "text": "The Pradhan Mantri Formalisation of Micro food processing Enterprises (PMFME) Scheme was launched in June 2020 as a Central Sector Scheme.",
+     "truth": false,
+     "why": "PMFME, launched in June 2020 under the Aatmanirbhar Bharat Abhiyan, is a **Centrally Sponsored Scheme**. It follows a **One District One Product** approach and gives a credit-linked capital subsidy of 35 per cent, up to ₹10 lakh per unit."
+    },
+    {
+     "label": "3",
+     "text": "The Production Linked Incentive Scheme for Food Processing Industry (PLISFPI) covers segments such as marine products and mozzarella cheese.",
+     "truth": true,
+     "why": "Its first component rewards four segments: **ready-to-cook and ready-to-eat foods** (including millet-based products), **processed fruits and vegetables, marine products and mozzarella cheese**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Mega Food Park scheme has been discontinued by the Government with effect from 01.04.2021 with provision for committed liabilities for ongoing projects only.",
+    "basis": "Ministry of Food Processing Industries, \"Mega Food Park Scheme\": https://www.mofpi.gov.in/schemes/mega-food-park-scheme"
+   },
+   {
+    "claim": "As part of Aatmanirbhar Bharat Abhiyan, MoFPI launched in June 2020 and is implementing the centrally sponsored PMFME Scheme; credit-linked capital subsidy @35% of the eligible project cost, maximum ceiling Rs 10 lakh per unit; One District One Product approach.",
+    "basis": "Ministry of Food Processing Industries, \"Pradhan Mantri Formalisation of Micro Food Processing Enterprises (PMFME)\": https://www.mofpi.gov.in/schemes/pmfme"
+   },
+   {
+    "claim": "PLISFPI is a Central Sector Scheme with an outlay of Rs 10900 crore, implemented over six years from 2021-22 to 2026-27; first component incentivises four segments: RTC/RTE foods including millet-based products, processed fruits & vegetables, marine products, mozzarella cheese.",
+    "basis": "Ministry of Food Processing Industries, \"Production Linked Incentive Scheme (PLISFPI)\": https://www.mofpi.gov.in/schemes/plisfpi"
+   },
+   {
+    "claim": "Schemes under PM Kisan SAMPADA Yojana include Operation Greens; the Mega Food Park component discontinued in the 15th FC cycle.",
+    "basis": "Ministry of Food Processing Industries, \"Pradhan Mantri Kisan SAMPADA Yojana\": https://www.mofpi.gov.in/schemes/pmksy"
+   },
+   {
+    "claim": "Joint Secretary Devesh Deval said the scheme, launched in 2020, is currently extended till September 2026; the Ministry is moving a proposal to continue it for the next five years with revised guidelines. Dated 23 May 2026.",
+    "basis": "The Hitavada, \"Food Processing Industries Ministry seeking PMFME scheme extension with revised norms\", 23 May 2026: https://www.thehitavada.com/Encyc/2026/5/23/food-processing-industries-ministry-seeking-pmfme-scheme-extension-with-revised-norms.html"
+   }
+  ]
+ },
+ {
+  "id": "n40B-22",
+  "point": "40B.17",
+  "asOf": "2026-12-22",
+  "stem": "With reference to 'Operation Greens', consider the following statements:\n\n1. It was announced in the Union Budget 2018-19, on the lines of 'Operation Flood', first for tomato, onion and potato.\n\n2. In 2020, its short-term measures were widened from tomato, onion and potato to all fruits and vegetables.\n\n3. Its long-term interventions were handed over to the Department of Agriculture and Farmers Welfare from 2023-24.\n\n4. Under its short-term measures, a subsidy of 50 per cent was given on transport and on hiring storage.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 2 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Operation Greens has two parts: **long-term interventions** (integrated value chain projects) and **short-term interventions** (help with moving and storing produce).\n\n- **Statement 1: correct.** It was announced with ₹500 crore on the lines of **Operation Flood**, for the value chains of **tomato, onion and potato (TOP)**, as a new vertical of the Pradhan Mantri Kisan SAMPADA Yojana.\n- **Statement 2: correct.** On **15 May 2020**, as part of the **Aatmanirbhar Bharat Package**, the short-term measures were widened to **all fruits and vegetables**.\n- **Statement 3: not correct.** It was the **short-term interventions** that went to that Department from 2023-24. The long-term ones are still listed by the Ministry of Food Processing Industries, and the Budget 2021-22 widened them to **22 perishable crops**.\n- **Statement 4: correct.** The short-term measures gave a **50 per cent subsidy on transport and on hiring storage**.\n\nFor long-term projects, grants are 35 per cent of the eligible cost in general areas and 50 per cent in difficult areas and for SC/ST, FPOs and SHGs.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to 'Operation Greens', consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It was announced in the Union Budget 2018-19, on the lines of 'Operation Flood', first for tomato, onion and potato.",
+     "truth": true,
+     "why": "It was announced with ₹500 crore on the lines of **Operation Flood**, for the value chains of **tomato, onion and potato (TOP)**, as a new vertical of the Pradhan Mantri Kisan SAMPADA Yojana."
+    },
+    {
+     "label": "2",
+     "text": "In 2020, its short-term measures were widened from tomato, onion and potato to all fruits and vegetables.",
+     "truth": true,
+     "why": "On **15 May 2020**, as part of the **Aatmanirbhar Bharat Package**, the short-term measures were widened to **all fruits and vegetables**."
+    },
+    {
+     "label": "3",
+     "text": "Its long-term interventions were handed over to the Department of Agriculture and Farmers Welfare from 2023-24.",
+     "truth": false,
+     "why": "It was the **short-term interventions** that went to that Department from 2023-24. The long-term ones are still listed by the Ministry of Food Processing Industries, and the Budget 2021-22 widened them to **22 perishable crops**."
+    },
+    {
+     "label": "4",
+     "text": "Under its short-term measures, a subsidy of 50 per cent was given on transport and on hiring storage.",
+     "truth": true,
+     "why": "The short-term measures gave a **50 per cent subsidy on transport and on hiring storage**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In the budget speech of Union Budget 2018-19, Operation Greens was announced on the line of Operation Flood with an outlay of Rs 500 crore; on 15.05.2020, as part of the Aatmanirbhar Bharat Package, the scope of short term measures was expanded from TOP to all fruits and vegetables; Budget 2021-22 enlarged the long-term interventions to 22 perishable crops.",
+    "basis": "Ministry of Food Processing Industries, \"Operation Greens\": https://www.mofpi.gov.in/schemes/opgs"
+   },
+   {
+    "claim": "Two parts: (I) Long Term Interventions; (II) Short Term Interventions [transferred to the Department of Agriculture and Farmers Welfare since 2023-24]; short-term subsidy @50% on transportation and hiring of storage; grants-in-aid @35% of eligible project cost in General Areas and @50% in Difficult Areas and for SC/ST, FPOs and SHGs. The page lists the status of long-term projects as on 31.05.2025.",
+    "basis": "Ministry of Food Processing Industries, \"Operation Greens\": https://www.mofpi.gov.in/schemes/opgs"
+   },
+   {
+    "claim": "Operation Greens for the integrated development of Tomato, Onion and Potato (TOP) value chains launched as a new vertical of PMKSY.",
+    "basis": "Ministry of Food Processing Industries, \"Pradhan Mantri Kisan SAMPADA Yojana\": https://www.mofpi.gov.in/schemes/pmksy"
+   }
+  ]
+ },
+ {
+  "id": "n40B-23",
+  "point": "40B.18",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about the Rashtriya Gokul Mission (RGM), as revised by the Union Cabinet in March 2025:\n\n1. It was to be carried out as a Centrally Sponsored Scheme, with the States sharing its cost.\n\n2. It added one-time help of 35 per cent of the capital cost for setting up heifer rearing centres.\n\n3. Under it, the Nationwide Artificial Insemination Programme offers free artificial insemination at the farmer's doorstep in districts where baseline coverage was below 50 per cent.\n\n4. 'Gau Chip' and 'Mahish Chip' are genomic chips developed for exotic cattle breeds brought in for cross-breeding.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Cabinet approved the **revised RGM** on 19 March 2025, with a total outlay of ₹3,400 crore for 2021-22 to 2025-26. The mission focuses on protecting and preserving India's **indigenous bovine breeds**.\n\n- **Statement 1: not correct.** The revised RGM is a **Central Sector component** of the 'Development Programmes' scheme, not a Centrally Sponsored Scheme.\n- **Statement 2: correct.** One new activity is **one-time help of 35 per cent of the capital cost** for heifer rearing centres; the other is a **3 per cent interest subvention** on loans to buy high genetic merit IVF heifers.\n- **Statement 3: correct.** The **Nationwide Artificial Insemination Programme** gives free AI at the doorstep in **605 districts** where baseline AI coverage was below 50 per cent.\n- **Statement 4: not correct.** **Gau Chip** and **Mahish Chip** are genomic chips for **indigenous** bovines, developed by NDDB and ICAR-NBAGR; NDDB also developed **Gau Sort**, a sex-sorted semen technology.\n\n**What changed after the book:** the revision of March 2025 added the two new activities. By August 2026, 28 heifer rearing centres had been approved and 24 IVF laboratories set up under the mission.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about the Rashtriya Gokul Mission (RGM), as revised by the Union Cabinet in March 2025:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It was to be carried out as a Centrally Sponsored Scheme, with the States sharing its cost.",
+     "truth": false,
+     "why": "The revised RGM is a **Central Sector component** of the 'Development Programmes' scheme, not a Centrally Sponsored Scheme."
+    },
+    {
+     "label": "2",
+     "text": "It added one-time help of 35 per cent of the capital cost for setting up heifer rearing centres.",
+     "truth": true,
+     "why": "One new activity is **one-time help of 35 per cent of the capital cost** for heifer rearing centres; the other is a **3 per cent interest subvention** on loans to buy high genetic merit IVF heifers."
+    },
+    {
+     "label": "3",
+     "text": "Under it, the Nationwide Artificial Insemination Programme offers free artificial insemination at the farmer's doorstep in districts where baseline coverage was below 50 per cent.",
+     "truth": true,
+     "why": "The **Nationwide Artificial Insemination Programme** gives free AI at the doorstep in **605 districts** where baseline AI coverage was below 50 per cent."
+    },
+    {
+     "label": "4",
+     "text": "'Gau Chip' and 'Mahish Chip' are genomic chips developed for exotic cattle breeds brought in for cross-breeding.",
+     "truth": false,
+     "why": "**Gau Chip** and **Mahish Chip** are genomic chips for **indigenous** bovines, developed by NDDB and ICAR-NBAGR; NDDB also developed **Gau Sort**, a sex-sorted semen technology."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Revised RGM implemented as Central Sector component of Development Programmes scheme, total outlay Rs 3400 crore during 2021-22 to 2025-26; new activities: one-time assistance of 35% of the capital cost for Heifer Rearing Centres (30 facilities, 15000 heifers) and 3% interest subvention on loans to purchase High genetic merit IVF heifers. Dated 19 March 2025.",
+    "basis": "PMIndia, \"Cabinet approves implementation of revised Rashtriya Gokul Mission with enhanced allocation for the years 2024-25 and 2025-26\", 19 March 2025: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-implementation-of-revised-rashtriya-gokul-mission-with-enhanced-allocation-for-the-years-2024-25-and-2025-26/"
+   },
+   {
+    "claim": "The Nationwide Artificial Insemination Programme provides free of cost AI at the farmer's doorstep in 605 districts where baseline AI coverage was below 50%; Gau Chip and Mahish Chip, genomic chips for indigenous bovines developed by NDDB and ICAR-NBAGR; Gau Sort, sex sorted semen technology developed by NDDB; focus on protection and preservation of indigenous bovine breeds.",
+    "basis": "PMIndia, \"Cabinet approves implementation of revised Rashtriya Gokul Mission with enhanced allocation for the years 2024-25 and 2025-26\", 19 March 2025: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-implementation-of-revised-rashtriya-gokul-mission-with-enhanced-allocation-for-the-years-2024-25-and-2025-26/"
+   },
+   {
+    "claim": "Gau Chip and Mahish Chip, genomic chips for indigenous bovines created by NDDB and ICAR-NBAGR; Gau Sort, an indigenously developed sex-sorted semen production technology.",
+    "basis": "DD News, \"Cabinet approves implementation of Revised Rashtriya Gokul Mission with enhanced allocation for 2024-25 and 2025-26\", 19 March 2025: https://ddnews.gov.in/en/cabinet-approves-implementation-of-revised-rashtriya-gokul-mission-with-enhanced-allocation-for-2024-25-and-2025-26/"
+   },
+   {
+    "claim": "24 IVF laboratories established and 28 heifer rearing centres approved under RGM as on 4th August 2026.",
+    "basis": "PIB Backgrounder, \"The New Era of Indian Agriculture and Allied Sectors\", 12 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026812952301.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n40B-24",
+  "point": "40B.18",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about the dairy and livestock sector in India:\n\n1. The first phase of Operation Flood was financed by selling skimmed milk powder and butter oil gifted by the European Economic Community through the World Food Programme.\n\n2. Dairy cooperatives were made eligible for the benefits of the Animal Husbandry Infrastructure Development Fund (AHIDF) when it was continued up to 2025-26.\n\n3. AHIDF gave a 3 per cent interest subvention on loans from scheduled banks, NABARD, NCDC and NDDB.\n\n4. Under the National Animal Disease Control Programme, animals are vaccinated against foot and mouth disease, and female calves against brucellosis.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "All four statements are correct. The Government says India accounts for **nearly 25 per cent of world milk output**.\n\n- **Statement 1: correct.** **Phase I (1970-80)** was financed this way; NDDB planned the programme and negotiated the details of the EEC aid.\n- **Statement 2: correct.** When the Cabinet continued AHIDF in February 2024, **dairy cooperatives** were added, for modernising and strengthening dairy plants, besides individuals, private companies, FPOs, MSMEs and Section 8 companies.\n- **Statement 3: correct.** The subvention is **3 per cent for 8 years, including two years of moratorium**, on loans of up to 90 per cent; a credit guarantee of up to 25 per cent of the loan comes from a fund of ₹750 crore.\n- **Statement 4: correct.** By March 2026, **132.49 crore doses of foot and mouth disease vaccine** had been given, and **3.17 crore female calves aged 4-8 months** had been vaccinated against brucellosis.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about the dairy and livestock sector in India:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The first phase of Operation Flood was financed by selling skimmed milk powder and butter oil gifted by the European Economic Community through the World Food Programme.",
+     "truth": true,
+     "why": "**Phase I (1970-80)** was financed this way; NDDB planned the programme and negotiated the details of the EEC aid."
+    },
+    {
+     "label": "2",
+     "text": "Dairy cooperatives were made eligible for the benefits of the Animal Husbandry Infrastructure Development Fund (AHIDF) when it was continued up to 2025-26.",
+     "truth": true,
+     "why": "When the Cabinet continued AHIDF in February 2024, **dairy cooperatives** were added, for modernising and strengthening dairy plants, besides individuals, private companies, FPOs, MSMEs and Section 8 companies."
+    },
+    {
+     "label": "3",
+     "text": "AHIDF gave a 3 per cent interest subvention on loans from scheduled banks, NABARD, NCDC and NDDB.",
+     "truth": true,
+     "why": "The subvention is **3 per cent for 8 years, including two years of moratorium**, on loans of up to 90 per cent; a credit guarantee of up to 25 per cent of the loan comes from a fund of ₹750 crore."
+    },
+    {
+     "label": "4",
+     "text": "Under the National Animal Disease Control Programme, animals are vaccinated against foot and mouth disease, and female calves against brucellosis.",
+     "truth": true,
+     "why": "By March 2026, **132.49 crore doses of foot and mouth disease vaccine** had been given, and **3.17 crore female calves aged 4-8 months** had been vaccinated against brucellosis."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Phase I (1970-1980) was financed by the sale of skimmed milk powder and butter oil gifted by the European Union then EEC through the World Food Programme; NDDB planned the programme and negotiated the details of EEC assistance.",
+    "basis": "National Dairy Development Board, \"Operation Flood\": https://www.nddb.coop/about/genesis/flood"
+   },
+   {
+    "claim": "Continuation of AHIDF under the Infrastructure Development Fund for three years up to 2025-26; 3% interest subvention for 8 years including two years of moratorium for loans up to 90% from scheduled banks, NCDC, NABARD and NDDB; eligible: individuals, Private Companies, FPO, MSME, Section 8 companies; now Dairy Cooperatives will also avail benefits for modernization and strengthening of dairy plants; credit guarantee to MSMEs and Dairy Cooperatives up to 25% of the credit from a fund of Rs 750 crore. Dated 1 February 2024.",
+    "basis": "PMIndia, \"Cabinet approves extension of Animal Husbandry Infrastructure Development Fund\", 1 February 2024: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-extension-of-animal-husbandry-infrastructure-development-fund/"
+   },
+   {
+    "claim": "Under NADCP, as of March 2026, 132.49 crore doses of FMD vaccine administered; Brucellosis Control Programme: 3.17 crore 4-8 months old bovine female calves vaccinated since inception. India accounts for nearly 25 percent of global milk output.",
+    "basis": "PIB Backgrounder, \"The New Era of Indian Agriculture and Allied Sectors\", 12 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026812952301.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n40B-25",
+  "point": "40B.19",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the fisheries sector in India, consider the following statements:\n\n1. The Blue Revolution was launched in 2015, and the Pradhan Mantri Matsya Sampada Yojana (PMMSY) followed in 2020.\n\n2. Since 2019 the Kisan Credit Card has also covered fisheries.\n\n3. In 2025, the Centre notified rules for the sustainable harnessing of fisheries in India's Exclusive Economic Zone.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1, 2 and 3",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "All three statements are correct. The Government says India is the world's **second-largest fish producer**, with about 8 per cent of world output.\n\n- **Statement 1: correct.** The **Blue Revolution (2015)** recast fisheries as a growth sector; **PMMSY (2020)** is now the central pillar of fisheries development.\n- **Statement 2: correct.** The **KCC was extended to fisheries in 2019**, and the lending limit for fisheries and allied activities was later raised from ₹2 lakh to ₹5 lakh.\n- **Statement 3: correct.** The **Sustainable Harnessing of Fisheries in the Exclusive Economic Zone Rules, 2025** came into force on 4 November 2025, under the 1976 Act on India's maritime zones.\n\nThe Fisheries and Aquaculture Infrastructure Development Fund came in 2018-19, between the Blue Revolution and PMMSY.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the fisheries sector in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Blue Revolution was launched in 2015, and the Pradhan Mantri Matsya Sampada Yojana (PMMSY) followed in 2020.",
+     "truth": true,
+     "why": "The **Blue Revolution (2015)** recast fisheries as a growth sector; **PMMSY (2020)** is now the central pillar of fisheries development."
+    },
+    {
+     "label": "2",
+     "text": "Since 2019 the Kisan Credit Card has also covered fisheries.",
+     "truth": true,
+     "why": "The **KCC was extended to fisheries in 2019**, and the lending limit for fisheries and allied activities was later raised from ₹2 lakh to ₹5 lakh."
+    },
+    {
+     "label": "3",
+     "text": "In 2025, the Centre notified rules for the sustainable harnessing of fisheries in India's Exclusive Economic Zone.",
+     "truth": true,
+     "why": "The **Sustainable Harnessing of Fisheries in the Exclusive Economic Zone Rules, 2025** came into force on 4 November 2025, under the 1976 Act on India's maritime zones."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Blue Revolution, launched in 2015; PMMSY in 2020; PMMSY continues to be the central pillar of fisheries development; India ranks as the world's second-largest fish-producing nation, accounting for approximately 8 percent of global production. Dated 6 April 2026.",
+    "basis": "PIB Backgrounder, \"Advancing India's Fisheries Sector: Institutions, Investment, and Inclusion\", 6 April 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202646840201.pdf"
+   },
+   {
+    "claim": "Since 2019 the scope of the KCC scheme has been expanded to include animal husbandry, dairy and fisheries; lending limit under KCC for fisheries and allied activities raised from Rs 2 lakh to Rs 5 lakh.",
+    "basis": "PIB Backgrounder, \"Advancing India's Fisheries Sector: Institutions, Investment, and Inclusion\", 6 April 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202646840201.pdf"
+   },
+   {
+    "claim": "In 2018-19, the FIDF was launched.",
+    "basis": "PIB Backgrounder, \"Advancing India's Fisheries Sector: Institutions, Investment, and Inclusion\", 6 April 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202646840201.pdf"
+   },
+   {
+    "claim": "On 4-11-2025, the Ministry of External Affairs notified the Sustainable Harnessing of Fisheries in the Exclusive Economic Zone Rules, 2025; the provisions came into force on 4-11-2025; the Rules come under the Territorial Waters, Continental Shelf, Exclusive Economic Zone and Other Maritime Zones Act, 1976; access pass issued by an officer of the Department of Fisheries.",
+    "basis": "SCC Online Blog, \"Sustainable Harnessing of Fisheries in Exclusive Economic Zone Rules, 2025\", 6 November 2025: https://www.scconline.com/blog/post/2025/11/06/sustainable-harnessing-of-fisheries-in-exclusive-economic-zone-rules-2025/"
+   }
+  ]
+ },
+ {
+  "id": "n40B-26",
+  "point": "40B.19",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Initiative | Feature |\n| --- | --- | --- |\n| 1. | Pradhan Mantri Matsya Kisan Samridhi Sah-Yojana (PM-MKSSY) | A Central Sector sub-scheme under the PMMSY |\n| 2. | National Fisheries Digital Platform (NFDP) | Work-based digital identities for fishers, fish farmers and others in the value chain |\n| 3. | Marine Fisheries Census 2025 | Data collected on paper forms and keyed in later |\n| 4. | Fisheries and Aquaculture Infrastructure Development Fund (FIDF) | Interest subvention of up to 3 per cent a year on loans for fisheries infrastructure |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 2 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "PMMSY is the umbrella fisheries scheme. PM-MKSSY works under it to **formalise** the sector and widen insurance and institutional finance.\n\n- **Pair 1: correct.** PM-MKSSY runs from **2023-24 to 2026-27** with an outlay of ₹6,000 crore; one of its parts is a one-time incentive of **40 per cent of the premium** for aquaculture insurance.\n- **Pair 2: correct.** Launched in **September 2024** under PM-MKSSY, it creates **work-based digital identities** and works as a single window for credit, insurance and incentives.\n- **Pair 3: not correct.** The census, launched on **31 October 2025**, was **digital and geo-referenced**, using mobile apps such as VyAS-NAV, VyAS-BHARAT and VyAS-SUTRA.\n- **Pair 4: correct.** Set up in **2018-19** and extended up to 2025-26, FIDF gave concessional finance through **NABARD, NCDC and scheduled banks**, at not less than 5 per cent a year; State Governments are among the eligible borrowers.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Pradhan Mantri Matsya Kisan Samridhi Sah-Yojana (PM-MKSSY) – A Central Sector sub-scheme under the PMMSY",
+     "truth": true,
+     "why": "PM-MKSSY runs from **2023-24 to 2026-27** with an outlay of ₹6,000 crore; one of its parts is a one-time incentive of **40 per cent of the premium** for aquaculture insurance."
+    },
+    {
+     "label": "2",
+     "text": "National Fisheries Digital Platform (NFDP) – Work-based digital identities for fishers, fish farmers and others in the value chain",
+     "truth": true,
+     "why": "Launched in **September 2024** under PM-MKSSY, it creates **work-based digital identities** and works as a single window for credit, insurance and incentives."
+    },
+    {
+     "label": "3",
+     "text": "Marine Fisheries Census 2025 – Data collected on paper forms and keyed in later",
+     "truth": false,
+     "why": "The census, launched on **31 October 2025**, was **digital and geo-referenced**, using mobile apps such as VyAS-NAV, VyAS-BHARAT and VyAS-SUTRA."
+    },
+    {
+     "label": "4",
+     "text": "Fisheries and Aquaculture Infrastructure Development Fund (FIDF) – Interest subvention of up to 3 per cent a year on loans for fisheries infrastructure",
+     "truth": true,
+     "why": "Set up in **2018-19** and extended up to 2025-26, FIDF gave concessional finance through **NABARD, NCDC and scheduled banks**, at not less than 5 per cent a year; State Governments are among the eligible borrowers."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Initiative",
+    "Feature"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "PM-MKSSY is a Central Sector sub-scheme implemented under the umbrella of the PMMSY, for 2023-24 to 2026-27, with an outlay of 6,000 crore; NFDP launched in September 2024 under PM-MKSSY generates work-based digital identities for fishers, fish farmers, cooperatives, enterprises and other value chain stakeholders; single-window access to credit, insurance and incentives.",
+    "basis": "PIB Backgrounder, \"Advancing India's Fisheries Sector: Institutions, Investment, and Inclusion\", 6 April 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202646840201.pdf"
+   },
+   {
+    "claim": "Marine Fisheries Census 2025, launched on 31st October 2025, fully digital, georeferenced data collection with mobile applications VyAS-NAV, VyAS-BHARAT and VyAS-SUTRA. FIDF launched in 2018-19, extended from April 2023 to March 2026; interest subvention of up to 3% per year; Nodal Loaning Entities offer concessional finance at a minimum interest rate of 5% per year.",
+    "basis": "PIB Backgrounder, \"Advancing India's Fisheries Sector: Institutions, Investment, and Inclusion\", 6 April 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202646840201.pdf"
+   },
+   {
+    "claim": "One-time incentive for aquaculture insurance at 40% of the cost of premium, subject to a limit of Rs 25,000 per hectare of water spread area, for farms of 4 ha and less; Central Sector Sub-scheme under the Central Sector Component of PMMSY, FY 2023-24 to 2026-27.",
+    "basis": "PMIndia, \"Cabinet approves Pradhan Mantri Matsya Kisan Samridhi Sah-Yojana (PM-MKSSY), a Central Sector Sub-scheme under the Pradhan Mantri Matsya Sampada ...\", 8 February 2024: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pradhan-mantri-matsya-kisan-samridhi-sah-yojana-pm-mkssy-a-central-sector-sub-scheme-under-the-pradhan-mantri-matsya-sampada-for-the-fisheries-sector-micro-and-small-enterprises/"
+   },
+   {
+    "claim": "FIDF extended for 3 years up to 2025-26; concessional finance to Eligible Entities, including State Governments/UTs, through NABARD, NCDC and all scheduled banks; interest subvention up to 3% per annum.",
+    "basis": "PMIndia, \"Cabinet approves extension of Fisheries and Aquaculture Infrastructure Development Fund (FIDF)\", 8 February 2024: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-extension-of-fisheries-and-aquaculture-infrastructure-development-fund-fidf/"
+   }
+  ]
+ },
+ {
+  "id": "n40B-27",
+  "point": "40B.20",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about agricultural research and extension in India:\n\n1. The Indian Council of Agricultural Research (ICAR) was set up in 1929 as a registered society, following the report of the Royal Commission on Agriculture.\n\n2. ICAR was set up after Independence by an Act of Parliament.\n\n3. The first Krishi Vigyan Kendra (KVK) was set up in Puducherry in 1974, and KVKs work at the district level.\n\n4. The origin of KVKs is traced to the Education Commission (1964-66), and a committee chaired by Mohan Singh Mehta (1973-74) laid the ground for their spread across the country.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1, 3 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "ICAR is the **apex body** for coordinating, guiding and managing research and education in agriculture, including horticulture, fisheries and animal sciences. Its headquarters is in New Delhi.\n\n- **Statement 1: correct.** ICAR, earlier the **Imperial Council of Agricultural Research**, was set up on **16 July 1929** under the **Societies Registration Act, 1860**.\n- **Statement 2: not correct.** It was set up in 1929 as a registered society, and is now an **autonomous organisation** under the Department of Agricultural Research and Education (DARE).\n- **Statement 3: correct.** KVKs are **district-level** frontline extension centres; the first came up in **Puducherry in 1974**, and ICAR counts 731 KVKs covering 638 rural districts.\n- **Statement 4: correct.** ICAR traces them to the **Education Commission (1964-66)**, which stressed vocational education in agriculture; the **Mohan Singh Mehta committee (1973-74)** laid the foundation for their nationwide expansion.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about agricultural research and extension in India:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Indian Council of Agricultural Research (ICAR) was set up in 1929 as a registered society, following the report of the Royal Commission on Agriculture.",
+     "truth": true,
+     "why": "ICAR, earlier the **Imperial Council of Agricultural Research**, was set up on **16 July 1929** under the **Societies Registration Act, 1860**."
+    },
+    {
+     "label": "2",
+     "text": "ICAR was set up after Independence by an Act of Parliament.",
+     "truth": false,
+     "why": "It was set up in 1929 as a registered society, and is now an **autonomous organisation** under the Department of Agricultural Research and Education (DARE)."
+    },
+    {
+     "label": "3",
+     "text": "The first Krishi Vigyan Kendra (KVK) was set up in Puducherry in 1974, and KVKs work at the district level.",
+     "truth": true,
+     "why": "KVKs are **district-level** frontline extension centres; the first came up in **Puducherry in 1974**, and ICAR counts 731 KVKs covering 638 rural districts."
+    },
+    {
+     "label": "4",
+     "text": "The origin of KVKs is traced to the Education Commission (1964-66), and a committee chaired by Mohan Singh Mehta (1973-74) laid the ground for their spread across the country.",
+     "truth": true,
+     "why": "ICAR traces them to the **Education Commission (1964-66)**, which stressed vocational education in agriculture; the **Mohan Singh Mehta committee (1973-74)** laid the foundation for their nationwide expansion."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "ICAR is an autonomous organisation under DARE, Ministry of Agriculture and Farmers Welfare; formerly known as Imperial Council of Agricultural Research, it was established on 16 July 1929 as a registered society under the Societies Registration Act, 1860 in pursuance of the report of the Royal Commission on Agriculture; headquarters at New Delhi; apex body for co-ordinating, guiding and managing research and education in agriculture including horticulture, fisheries and animal sciences.",
+    "basis": "Indian Council of Agricultural Research, \"About Us\": https://icar.org.in/en/about-us"
+   },
+   {
+    "claim": "KVKs operate at the district level; origin traces back to the Education Commission (1964-66), which emphasized vocational agricultural education; a committee chaired by Dr. Mohan Singh Mehta (1973-74) laid the foundation for their nationwide expansion; 731 KVKs covering 638 rural districts, with the first established in Puducherry in 1974.",
+    "basis": "Indian Council of Agricultural Research, \"Krishi Vigyan Kendras (KVKs)\": https://icar.org.in/en/krishi-vigyan-kendras-kvks"
+   }
+  ]
+ },
+ {
+  "id": "n40B-28",
+  "point": "40B.21",
+  "asOf": "2026-12-22",
+  "stem": "With reference to AgriStack, the digital public infrastructure for agriculture, consider the following statements:\n\n1. Its Farmers Registry is set up and maintained by the States, and gives each farmer a unique Farmer ID linked to Aadhaar.\n\n2. Its Crop Sown Registry draws on a Digital Crop Survey carried out every cropping season, with geotagged photographs.\n\n3. All its data sit in a single central database curated by the Centre, and farmers' data are shared without seeking their consent.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "1 and 2 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "AgriStack is being built jointly by the **Centre and the States**. Its three core registries are the **Farmers Registry, Geo-referenced Village Maps and the Crop Sown Registry**.\n\n- **Statement 1: correct.** **State Farmer Registries**, set up by the State Governments, issue **unique Farmer IDs linked to Aadhaar**.\n- **Statement 2: correct.** States run the **Digital Crop Survey** each season, with physical inspection and **geotagged photographs** of each plot.\n- **Statement 3: not correct.** It has a **federated architecture** in which the **States curate and maintain the data**; a **Consent Manager** lets farmers grant or revoke consent for sharing, in line with the Digital Personal Data Protection Act, 2023.\n\nIts Unified Farmer Service Interface (UFSI) moves information between government schemes and States much as UPI does between banks.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to AgriStack, the digital public infrastructure for agriculture, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its Farmers Registry is set up and maintained by the States, and gives each farmer a unique Farmer ID linked to Aadhaar.",
+     "truth": true,
+     "why": "**State Farmer Registries**, set up by the State Governments, issue **unique Farmer IDs linked to Aadhaar**."
+    },
+    {
+     "label": "2",
+     "text": "Its Crop Sown Registry draws on a Digital Crop Survey carried out every cropping season, with geotagged photographs.",
+     "truth": true,
+     "why": "States run the **Digital Crop Survey** each season, with physical inspection and **geotagged photographs** of each plot."
+    },
+    {
+     "label": "3",
+     "text": "All its data sit in a single central database curated by the Centre, and farmers' data are shared without seeking their consent.",
+     "truth": false,
+     "why": "It has a **federated architecture** in which the **States curate and maintain the data**; a **Consent Manager** lets farmers grant or revoke consent for sharing, in line with the Digital Personal Data Protection Act, 2023."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "AgriStack functions as a Digital Public Infrastructure collaboratively developed by the Central and State Governments; consent-based digital transactions within a federated architecture, where States curate and maintain data.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   },
+   {
+    "claim": "Core registries: Farmers Registry, Geo-Referenced Village Maps and Crop Sown Registry; Farmers Registry implemented and maintained by the States; registries established by State Governments facilitate unique Farmer IDs linked to Aadhaar.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   },
+   {
+    "claim": "Crop Sown Registry enabled through the Digital Crop Survey; State governments conduct DCS every cropping season; plot-level data with physical inspection and geotagged photographs.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   },
+   {
+    "claim": "The Consent Manager facilitates data sharing with the explicit consent of the farmer, in compliance with the Digital Personal Data Protection Act, 2023; farmers can grant or revoke consent; UFSI is similar to UPI in the flow of information.",
+    "basis": "Department of Agriculture & Farmers Welfare, Annual Report 2025-26: https://agriwelfare.gov.in/Documents/DAFW_AnnualReport_2025_26_En.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n40B-29",
+  "point": "40B.22",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Food and Agriculture Organization (FAO) of the United Nations, consider the following statements:\n\n1. Its constitution was signed in Quebec City in 1945, and its headquarters moved from Washington DC to Rome in 1951.\n\n2. India joined FAO after it became independent in 1947.\n\n3. The FAO Food Price Index measures the monthly change in international prices of a basket of food commodities.\n\n4. India proposed the International Year of Millets (2023) and chaired its Steering Committee.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "3 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "FAO grew out of a meeting at **Hot Springs, Virginia, in 1943**, where **44 governments** committed themselves to founding a permanent organisation for food and agriculture.\n\n- **Statement 1: correct.** FAO was born on **16 October 1945** when **34 countries** signed its constitution in **Quebec City**; it moved to **Rome in 1951**, where its predecessor, the International Institute of Agriculture, had been based.\n- **Statement 2: not correct.** India was **one of the founding members in 1945**, and FAO has been its partner since 1948.\n- **Statement 3: correct.** It averages **five commodity group indices** (cereals, vegetable oils, meat, dairy and sugar), weighted by their **export shares over 2014-2016**.\n- **Statement 4: correct.** FAO's Director-General thanked India for **proposing the Year and chairing its Steering Committee**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Food and Agriculture Organization (FAO) of the United Nations, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its constitution was signed in Quebec City in 1945, and its headquarters moved from Washington DC to Rome in 1951.",
+     "truth": true,
+     "why": "FAO was born on **16 October 1945** when **34 countries** signed its constitution in **Quebec City**; it moved to **Rome in 1951**, where its predecessor, the International Institute of Agriculture, had been based."
+    },
+    {
+     "label": "2",
+     "text": "India joined FAO after it became independent in 1947.",
+     "truth": false,
+     "why": "India was **one of the founding members in 1945**, and FAO has been its partner since 1948."
+    },
+    {
+     "label": "3",
+     "text": "The FAO Food Price Index measures the monthly change in international prices of a basket of food commodities.",
+     "truth": true,
+     "why": "It averages **five commodity group indices** (cereals, vegetable oils, meat, dairy and sugar), weighted by their **export shares over 2014-2016**."
+    },
+    {
+     "label": "4",
+     "text": "India proposed the International Year of Millets (2023) and chaired its Steering Committee.",
+     "truth": true,
+     "why": "FAO's Director-General thanked India for **proposing the Year and chairing its Steering Committee**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "FAO was born on 16 October 1945 when its constitution was signed in Quebec City, Canada, by 34 countries; original headquarters in Washington D.C.; moved to Rome in 1951, where its predecessor the International Institute of Agriculture had been headquartered.",
+    "basis": "FAO, \"75 years of growing, nourishing and sustaining our world\": https://www.fao.org/newsroom/story/75-years-of-growing-nourishing-and-sustaining-our-world/en"
+   },
+   {
+    "claim": "1943: forty-four governments, meeting in Hot Springs, Virginia, commit themselves to founding a permanent organization for food and agriculture; 1945: first session of FAO Conference, Quebec City; 1951: headquarters moved to Rome from Washington, DC.",
+    "basis": "FAO, \"A short history of FAO\": https://www.fao.org/unfao/histo-e.htm"
+   },
+   {
+    "claim": "India became one of the founding members of FAO in 1945; FAO has been a staunch partner since 1948.",
+    "basis": "FAO, \"FAO in India\": https://www.fao.org/india/fao-in-india/en/"
+   },
+   {
+    "claim": "The FFPI is a measure of the monthly change in international prices of a basket of food commodities; average of five commodity group price indices weighted by the average export shares over 2014-2016; group indices: cereal, vegetable oil, meat, dairy and sugar.",
+    "basis": "FAO, \"FAO Food Price Index\": https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+   },
+   {
+    "claim": "I would like to recognize and thank the Government of India for proposing this International Year, and for chairing its Steering Committee.",
+    "basis": "FAO Director-General, \"International Year of Millets 2023 Launch Ceremony Opening Remarks\": https://www.fao.org/director-general/speeches/details/International-Year-of-Millets-2023-Launch-Ceremony-Opening-Remarks/en"
+   },
+   {
+    "claim": "India presented the proposal for the International Year and is the chair of the Year's Steering Committee.",
+    "basis": "FAO Newsroom, \"International Year of Millets: Unleashing the potential of millets for the well-being of people and the environment\": https://www.fao.org/newsroom/detail/international-year-of-millets-unleashing-the-potential-of-millets-for-the-well-being-of-people-and-the-environment"
+   }
+  ]
+ },
+ {
+  "id": "n40B-30",
+  "point": "40B.23",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about two scientists of the Green Revolution:\n\n1. Norman Borlaug received the Nobel Peace Prize in 1970, and its citation spoke of 'the green revolution'.\n\n2. M. S. Swaminathan received the first World Food Prize, in 1987, while he was the Director General of ICAR.\n\n3. Borlaug developed a dwarf wheat while working in Mexico, and brought it into India and Pakistan in the mid-1960s.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Borlaug is called the **father of the Green Revolution**, and Swaminathan is popularly known as the **father of the Green Revolution in India**.\n\n- **Statement 1: correct.** His prize was **\"for having given a well-founded hope - the green revolution\"**.\n- **Statement 2: not correct.** He did receive the **first World Food Prize in 1987**, but he was then **Director General of the International Rice Research Institute** in the Philippines (1982-88); he had headed ICAR in 1972-79.\n- **Statement 3: correct.** Working in **Mexico** in the 1940s and 1950s, he developed **dwarf wheat**; in the **mid-1960s** he introduced it into India and Pakistan, and production rose enormously.\n\nSwaminathan also received the Ramon Magsaysay Award (1971) and the Padma Vibhushan (1989).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about two scientists of the Green Revolution:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Norman Borlaug received the Nobel Peace Prize in 1970, and its citation spoke of 'the green revolution'.",
+     "truth": true,
+     "why": "His prize was **\"for having given a well-founded hope - the green revolution\"**."
+    },
+    {
+     "label": "2",
+     "text": "M. S. Swaminathan received the first World Food Prize, in 1987, while he was the Director General of ICAR.",
+     "truth": false,
+     "why": "He did receive the **first World Food Prize in 1987**, but he was then **Director General of the International Rice Research Institute** in the Philippines (1982-88); he had headed ICAR in 1972-79."
+    },
+    {
+     "label": "3",
+     "text": "Borlaug developed a dwarf wheat while working in Mexico, and brought it into India and Pakistan in the mid-1960s.",
+     "truth": true,
+     "why": "Working in **Mexico** in the 1940s and 1950s, he developed **dwarf wheat**; in the **mid-1960s** he introduced it into India and Pakistan, and production rose enormously."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Nobel Peace Prize 1970; prize motivation: \"for having given a well-founded hope - the green revolution\"; Father of the Green Revolution; worked in Mexico in the 1940s and 1950s and developed dwarf wheat; in the mid-1960s he introduced dwarf wheat into India and Pakistan, and production increased enormously.",
+    "basis": "NobelPrize.org, \"Norman Borlaug - Facts\" (Nobel Peace Prize 1970): https://www.nobelprize.org/prizes/peace/1970/borlaug/facts/"
+   },
+   {
+    "claim": "Swaminathan: popularly known as the Father of Green Revolution in India; Director General of ICAR and Secretary DARE (1972-79); Director General, International Rice Research Institute, the Philippines (1982-88); first World Food Prize in 1987; Ramon Magsaysay Award 1971; Padma Vibhushan 1989.",
+    "basis": "IIT Kanpur, convocation profile, \"Dr. Monkombu Sambasivan Swaminathan\": https://www.iitk.ac.in/doaa/convocation/data/Profile-Prof.%20M%20S%20Swaminathan.pdf"
+   }
+  ]
+ }
+]

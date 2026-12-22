@@ -1,0 +1,367 @@
+[
+ {
+  "id": "n41-1",
+  "point": "41.1",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the economic reforms begun in 1991, consider the following statements:\n\n1. Industrial licensing was abolished for almost all products, but kept for a few, such as cigarettes and industrial explosives.\n\n2. Quantitative restrictions on imports of manufactured consumer goods and farm products were fully removed in 1991 itself.\n\n3. The Foreign Exchange Regulation Act, 1973 was replaced by the Foreign Exchange Management Act, 1999, which came into force on 1 June 2000.\n\n4. The Competition Act, 2002 repealed the Monopolies and Restrictive Trade Practices Act, 1969.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 4 only",
+   "c": "1, 2 and 3 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The reforms of 1991 moved the economy away from controls, towards **liberalisation, privatisation and globalisation**. In 1991 the rupee was also devalued, as an immediate step against the balance of payments crisis.\n\n- **Statement 1: correct.** NCERT names the few exceptions of that time: **alcohol, cigarettes, hazardous chemicals, industrial explosives, electronics, aerospace, and drugs and pharmaceuticals**.\n- **Statement 2: not correct.** These **quantitative restrictions were fully removed only from April 2001**. Import licensing was abolished except for hazardous and environmentally sensitive industries.\n- **Statement 3: correct.** Parliament enacted **FEMA to replace FERA**; FEMA came into force on **1 June 2000**, with the aim of facilitating external trade and payments and the orderly development of the foreign exchange market.\n- **Statement 4: correct.** Section 66 of the Competition Act **repeals the MRTP Act** and dissolves the MRTP Commission; the Competition Commission of India was set up from 14 October 2003.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the economic reforms begun in 1991, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Industrial licensing was abolished for almost all products, but kept for a few, such as cigarettes and industrial explosives.",
+     "truth": true,
+     "why": "NCERT names the few exceptions of that time: **alcohol, cigarettes, hazardous chemicals, industrial explosives, electronics, aerospace, and drugs and pharmaceuticals**."
+    },
+    {
+     "label": "2",
+     "text": "Quantitative restrictions on imports of manufactured consumer goods and farm products were fully removed in 1991 itself.",
+     "truth": false,
+     "why": "These **quantitative restrictions were fully removed only from April 2001**. Import licensing was abolished except for hazardous and environmentally sensitive industries."
+    },
+    {
+     "label": "3",
+     "text": "The Foreign Exchange Regulation Act, 1973 was replaced by the Foreign Exchange Management Act, 1999, which came into force on 1 June 2000.",
+     "truth": true,
+     "why": "Parliament enacted **FEMA to replace FERA**; FEMA came into force on **1 June 2000**, with the aim of facilitating external trade and payments and the orderly development of the foreign exchange market."
+    },
+    {
+     "label": "4",
+     "text": "The Competition Act, 2002 repealed the Monopolies and Restrictive Trade Practices Act, 1969.",
+     "truth": true,
+     "why": "Section 66 of the Competition Act **repeals the MRTP Act** and dissolves the MRTP Commission; the Competition Commission of India was set up from 14 October 2003."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Industrial licensing was abolished for almost all but product categories: alcohol, cigarettes, hazardous chemicals, industrial explosives, electronics, aerospace and drugs and pharmaceuticals.",
+    "basis": "NCERT, Indian Economic Development (Class XI), Chapter 3, \"Liberalisation, Privatisation and Globalisation: An Appraisal\", Reprint 2026-27: https://ncert.nic.in/textbook/pdf/keec103.pdf"
+   },
+   {
+    "claim": "Import licensing was abolished except in case of hazardous and environmentally sensitive industries; quantitative restrictions on imports of manufactured consumer goods and agricultural products were fully removed from April 2001. In 1991, as an immediate measure to resolve the balance of payments crisis, the rupee was devalued.",
+    "basis": "NCERT, Indian Economic Development (Class XI), Chapter 3, \"Liberalisation, Privatisation and Globalisation: An Appraisal\", Reprint 2026-27: https://ncert.nic.in/textbook/pdf/keec103.pdf"
+   },
+   {
+    "claim": "The Parliament has enacted the Foreign Exchange Management Act, 1999 to replace the Foreign Exchange Regulation Act, 1973; it came into force on the 1st day of June 2000; objective of facilitating external trade and payments and promoting the orderly development and maintenance of the foreign exchange market.",
+    "basis": "Department of Revenue, \"Foreign Exchange Management Act, 1999 (42 of 1999)\": https://dor.gov.in/foreign-exchange-management-act-1999-42-1999"
+   },
+   {
+    "claim": "FEMA, 1999 shall come into force on the 1st day of June 2000 (Government notification GSR 371(E) dated 1 May 2000).",
+    "basis": "RBI, A.D. (M.A. Series) Circular No. 11, 16 May 2000, on the coming into force of FEMA, 1999: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=183&Mode=0"
+   },
+   {
+    "claim": "Section 66(1): the Monopolies and Restrictive Trade Practices Act, 1969 is hereby repealed and the Monopolies and Restrictive Trade Practices Commission ... shall stand dissolved.",
+    "basis": "The Competition Act, 2002 (as amended), section 66, CCI copy: https://www.cci.gov.in/images/legalframeworkact/en/the-competition-act-20021652103427.pdf"
+   },
+   {
+    "claim": "The Competition Commission of India has been established by the Central Government with effect from 14th October 2003.",
+    "basis": "Competition Commission of India, \"About Us\": https://www.cci.gov.in/about-us"
+   }
+  ]
+ },
+ {
+  "id": "n41-2",
+  "point": "41.1",
+  "asOf": "2026-12-22",
+  "stem": "Under the New Industrial Policy Statement of July 1991, automatic approval of foreign direct investment (FDI) of up to 51 per cent of equity was available, until December 1996, to",
+  "options": {
+   "a": "a list of high-priority industries named in an annexure to the policy",
+   "b": "every industry that was not reserved for the public sector",
+   "c": "only units that exported the whole of their output",
+   "d": "only industries reserved for small-scale units"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Until December 1996, **only the industries listed in Annexure III** of the July 1991 statement (35 of them, by the count of the Economic Survey 1996-97) were eligible for automatic approval of FDI up to 51 per cent. In December 1996 the Government allowed automatic approval by the RBI of FDI up to 74 per cent in nine categories of industries, such as electricity and roads.\n\nSo the other options are wrong: automatic approval was limited to that list. Proposals outside the automatic route went to the Foreign Investment Promotion Board (FIPB), for which the first-ever guidelines were announced in 1996-97. The Economic Survey of 1996-97 also noted that only 14 industries were then still under industrial licensing.",
+  "facts": [
+   {
+    "claim": "Until December 1996 only 35 industries as mentioned in the Annexure III of the New Industrial Policy Statement of July 1991 were eligible for automatic approval of FDI up to 51 per cent of total equity; in December 1996 government allowed automatic approval of FDI up to 74 per cent by the RBI in nine categories of industries, including electricity generation and transmission and construction and maintenance of roads.",
+    "basis": "Economic Survey 1996-97, Chapter 7, \"Industry\": https://www.indiabudget.gov.in/budget_archive/es96-97/CHAPT7.HTM"
+   },
+   {
+    "claim": "First-ever guidelines for approving FDI by the FIPB announced to expedite approval of foreign investment in areas not covered under automatic approval; at present only 14 industries remain under the purview of industrial licensing.",
+    "basis": "Economic Survey 1996-97, Chapter 7, \"Industry\": https://www.indiabudget.gov.in/budget_archive/es96-97/CHAPT7.HTM"
+   }
+  ]
+ },
+ {
+  "id": "n41-3",
+  "point": "41.2",
+  "asOf": "2026-12-22",
+  "stem": "In Klaus Schwab's account for the World Economic Forum (2016), the 'Fourth Industrial Revolution' is marked by",
+  "options": {
+   "a": "the use of water and steam power to mechanise production",
+   "b": "the use of electric power to create mass production",
+   "c": "a fusion of technologies that blurs the lines between the physical, digital and biological spheres",
+   "d": "the use of electronics and information technology to automate production"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Schwab wrote that the Fourth Industrial Revolution builds on the Third, the **digital revolution**, and is marked by a **fusion of technologies** blurring the lines between the physical, digital and biological spheres.\n\nWater and steam power marked the **First** Industrial Revolution, electric power and mass production the **Second**, and electronics and information technology for automation the **Third**.\n\nIn India, the Ministry of Heavy Industries runs **SAMARTH Udyog Bharat 4.0**, an Industry 4.0 initiative under its scheme for the competitiveness of the capital goods sector.",
+  "facts": [
+   {
+    "claim": "The First Industrial Revolution used water and steam power to mechanize production. The Second used electric power to create mass production. The Third used electronics and information technology to automate production. A Fourth Industrial Revolution is building on the Third, the digital revolution; it is characterized by a fusion of technologies blurring the lines between the physical, digital, and biological spheres. Published 14 January 2016.",
+    "basis": "Klaus Schwab, World Economic Forum, \"The Fourth Industrial Revolution: what it means, how to respond\", 14 January 2016: https://www.weforum.org/stories/2016/01/the-fourth-industrial-revolution-what-it-means-and-how-to-respond/"
+   },
+   {
+    "claim": "SAMARTH Udyog Bharat 4.0 is an Industry 4.0 initiative of the Ministry of Heavy Industry under its scheme on Enhancement of Competitiveness in Indian Capital Goods Sector.",
+    "basis": "Ministry of Heavy Industries, \"SAMARTH Udyog Bharat 4.0\": https://heavyindustries.gov.in/samarth-udyog-bharat-40"
+   }
+  ]
+ },
+ {
+  "id": "n41-4",
+  "point": "41.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to India's rules for a circular economy, consider the following statements:\n\n1. The Environment Protection (End-of-Life Vehicles) Rules, 2025, in force from 1 April 2025, place Extended Producer Responsibility (EPR) on vehicle producers, with yearly targets for scrapping.\n\n2. Under these rules, a producer can meet its targets by buying EPR certificates generated by Registered Vehicle Scrapping Facilities.\n\n3. The Solid Waste Management Rules, 2026 make segregation of solid waste at source into four streams mandatory.\n\n4. The Solid Waste Management Rules, 2026 provide for environmental compensation, on the 'polluter pays' principle, for non-compliance.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 3 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "All four statements are correct. Both sets of rules were notified by the Ministry of Environment, Forest and Climate Change.\n\n- **Statement 1: correct.** Producers must meet **EPR obligations and scrapping targets** for the vehicles they put on the Indian market; the rules were notified on 6 January 2025.\n- **Statement 2: correct.** Certificates are issued through a central online portal in favour of the **Registered Vehicle Scrapping Facilities**, based on the **quantity of steel**; a certificate is valid for five years.\n- **Statement 3: correct.** The rules, in force from **1 April 2026**, make **four-stream segregation at source** mandatory; the Ministry says they build in the principles of a circular economy and EPR.\n- **Statement 4: correct.** **Environmental compensation** can be levied for failures such as operating without registration, false reporting or improper waste management.\n\n**What changed after the book:** the Solid Waste Management Rules, 2026 were notified in January 2026, and on 20 November 2026 the Ministry amended the vehicle rules: the rule on a producer's EPR obligations at closure now applies only when it permanently stops operating, and other automobile steel scrap no longer earns EPR certificates.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to India's rules for a circular economy, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Environment Protection (End-of-Life Vehicles) Rules, 2025, in force from 1 April 2025, place Extended Producer Responsibility (EPR) on vehicle producers, with yearly targets for scrapping.",
+     "truth": true,
+     "why": "Producers must meet **EPR obligations and scrapping targets** for the vehicles they put on the Indian market; the rules were notified on 6 January 2025."
+    },
+    {
+     "label": "2",
+     "text": "Under these rules, a producer can meet its targets by buying EPR certificates generated by Registered Vehicle Scrapping Facilities.",
+     "truth": true,
+     "why": "Certificates are issued through a central online portal in favour of the **Registered Vehicle Scrapping Facilities**, based on the **quantity of steel**; a certificate is valid for five years."
+    },
+    {
+     "label": "3",
+     "text": "The Solid Waste Management Rules, 2026 make segregation of solid waste at source into four streams mandatory.",
+     "truth": true,
+     "why": "The rules, in force from **1 April 2026**, make **four-stream segregation at source** mandatory; the Ministry says they build in the principles of a circular economy and EPR."
+    },
+    {
+     "label": "4",
+     "text": "The Solid Waste Management Rules, 2026 provide for environmental compensation, on the 'polluter pays' principle, for non-compliance.",
+     "truth": true,
+     "why": "**Environmental compensation** can be levied for failures such as operating without registration, false reporting or improper waste management."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "On 6-1-2025, MoEFCC notified the Environment Protection (End-of-Life Vehicles) Rules, 2025; in force from 1-4-2025; producers must fulfil the obligation of EPR for the vehicles introduced in the domestic market and meet scrapping targets; Central Board will issue EPR certificates through a centralized online portal in favour of RVSF, exchanged based on the quantity of steel; a producer can purchase EPR certificates up to its obligation; certificates valid for 5 years.",
+    "basis": "SCC Times, \"End-of-Life Vehicles Rules, 2025\", 8 January 2025: https://www.scconline.com/blog/post/2025/01/08/environment-protection-end-of-life-vehicles-rules-2025-legal-news/"
+   },
+   {
+    "claim": "Rules in force from April 1, 2025 require automakers to meet annual scrappage targets; manufacturers can meet obligations by purchasing EPR certificates from registered vehicle scrapping facilities, generated on the quantity of steel recovered. MoEFCC notified amendments: obligations for unfulfilled EPR commitments arise only when a producer permanently ceases operations. Dated 24 November 2026.",
+    "basis": "The Hans India, \"Auto industry gets relief as govt revises vehicle scrapping rules\", 24 November 2026: https://www.thehansindia.com/business/auto-industry-gets-relief-as-govt-revises-vehicle-scrapping-rules-1145412"
+   },
+   {
+    "claim": "S.O. 6326(E), 20 November 2026: under the amended Rule 4(6), the first proviso makes the rule operational only when a producer permanently ceases its operations; producers that continue to operate are not subject to it; the amendment to Rule 9(2) excludes other automobile-sector steel scrap from EPR certificate generation.",
+    "basis": "Corpseed, \"End-of-Life Vehicles Amendment Rules, 2026\" (S.O. 6326(E), 20 November 2026): https://www.corpseed.com/law-update/end-of-life-vehicles-amendment-rules"
+   },
+   {
+    "claim": "The Solid Waste Management Rules, 2026 come into effect from 1st April; MoEFCC said they integrate the principles of circular economy and extended producer responsibility; four-stream segregation at source made mandatory; environmental compensation based on the Polluter Pays principle for non-compliance, including operating without registration, false reporting and improper practices. Dated 28 January 2026.",
+    "basis": "News On AIR, \"Government notifies Solid Waste Management Rules 2026\", 28 January 2026: https://www.newsonair.gov.in/government-notifies-solid-waste-management-rules-2026"
+   }
+  ]
+ },
+ {
+  "id": "n41-5",
+  "point": "41.3",
+  "asOf": "2026-12-22",
+  "stem": "Which one of the following statements about Mission LiFE (Lifestyle for Environment) is correct?",
+  "options": {
+   "a": "It is a treaty under which member countries accept binding limits on household consumption.",
+   "b": "Its first phase seeks to change industrial and government policy, leaving change in individual demand to a later phase.",
+   "c": "It is run by the United Nations Environment Programme, with India taking part only as an observer.",
+   "d": "The idea of LiFE was put forward by India's Prime Minister at COP26 in Glasgow in November 2021."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "LiFE was introduced by the Prime Minister at **COP26 in Glasgow on 1 November 2021**, as a mass movement for \"mindful and deliberate utilization, instead of mindless and destructive consumption\". **Mission LiFE** was launched in October 2022 at Kevadia, Gujarat, in the presence of UN Secretary-General António Guterres.\n\nIt is an **India-led global mass movement**, not a treaty. Its **Phase I is \"Change in Demand\"**, nudging individuals; Phase II is change in supply and Phase III change in policy. It was to be incubated by **NITI Aayog** and then implemented by the **Ministry of Environment, Forest and Climate Change**. India has also written LiFE into its Nationally Determined Contribution.",
+  "facts": [
+   {
+    "claim": "LiFE is an India-led global mass movement, introduced by Prime Minister Narendra Modi at COP26 in Glasgow on 1 November 2021 as a mass movement for \"mindful and deliberate utilization, instead of mindless and destructive consumption\"; India included LiFE in its Nationally Determined Contributions.",
+    "basis": "NITI Aayog, \"LiFE: An India-led global mass movement to nudge individual and community action to protect and preserve the environment\" (brochure, October 2022): https://niti.gov.in/sites/default/files/2023-02/Brochure-10-pages-op-2-print-file-20102022.pdf"
+   },
+   {
+    "claim": "Change in Demand (Phase I), Change in Supply (Phase II), Change in Policy (Phase III); the mission will be incubated, curated and piloted by NITI Aayog and subsequently implemented by the Union Ministry of Environment, Forest and Climate Change.",
+    "basis": "NITI Aayog, \"LiFE: An India-led global mass movement to nudge individual and community action to protect and preserve the environment\" (brochure, October 2022): https://niti.gov.in/sites/default/files/2023-02/Brochure-10-pages-op-2-print-file-20102022.pdf"
+   },
+   {
+    "claim": "The concept was first presented by the Prime Minister at UNFCCC COP26 in Glasgow in November 2021; Mission LiFE was launched in October 2022 by the Prime Minister at Kevadia, Gujarat, in the presence of UN Secretary-General Antonio Guterres; Mission LiFE is included in the non-quantified targets of India's NDC.",
+    "basis": "Ministry of Environment, Forest and Climate Change, \"LiFE Cell\" page (Hindi text): https://moef.gov.in/life-cell"
+   }
+  ]
+ },
+ {
+  "id": "n41-6",
+  "point": "41.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the National Manufacturing Policy (NMP) released in November 2011, consider the following statements:\n\n1. It aimed to raise the share of manufacturing to at least 25 per cent of GDP by 2022.\n\n2. It aimed to create 100 million additional jobs in manufacturing by 2022.\n\n3. Under it, the Central Government was to select the land for National Investment and Manufacturing Zones (NIMZs) and bear the whole cost of their internal infrastructure.\n\n4. It provided for a high-level Manufacturing Industry Promotion Board to coordinate between central ministries and State Governments.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1, 2 and 4 only",
+   "b": "1 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Government released the NMP on **4 November 2011**, after a Prime Minister's Group (2008) recommended a well-structured policy for manufacturing. NIMZs were planned as integrated industrial townships with world-class infrastructure.\n\n- **Statement 1: correct.** This was one of its objectives, along with manufacturing growth of **12-14 per cent** over the medium term.\n- **Statement 2: correct.** It sought **100 million additional jobs** in manufacturing by 2022, and skills for rural migrants and the urban poor so that they could be absorbed.\n- **Statement 3: not correct.** The **State Government** was to select land of about 5,000 hectares. The Centre was to bear the cost of **master planning and external links** such as rail, roads and airports, and give viability gap funding of up to **20 per cent** of project costs; developers could raise external commercial borrowings for internal infrastructure.\n- **Statement 4: correct.** The **Manufacturing Industry Promotion Board (MIPB)** was meant to ensure this coordination.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Manufacturing Policy (NMP) released in November 2011, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It aimed to raise the share of manufacturing to at least 25 per cent of GDP by 2022.",
+     "truth": true,
+     "why": "This was one of its objectives, along with manufacturing growth of **12-14 per cent** over the medium term."
+    },
+    {
+     "label": "2",
+     "text": "It aimed to create 100 million additional jobs in manufacturing by 2022.",
+     "truth": true,
+     "why": "It sought **100 million additional jobs** in manufacturing by 2022, and skills for rural migrants and the urban poor so that they could be absorbed."
+    },
+    {
+     "label": "3",
+     "text": "Under it, the Central Government was to select the land for National Investment and Manufacturing Zones (NIMZs) and bear the whole cost of their internal infrastructure.",
+     "truth": false,
+     "why": "The **State Government** was to select land of about 5,000 hectares. The Centre was to bear the cost of **master planning and external links** such as rail, roads and airports, and give viability gap funding of up to **20 per cent** of project costs; developers could raise external commercial borrowings for internal infrastructure."
+    },
+    {
+     "label": "4",
+     "text": "It provided for a high-level Manufacturing Industry Promotion Board to coordinate between central ministries and State Governments.",
+     "truth": true,
+     "why": "The **Manufacturing Industry Promotion Board (MIPB)** was meant to ensure this coordination."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The government released the NMP on 4 November 2011 with the objectives to (i) increase manufacturing-sector growth to 12-14 per cent over the medium term; (ii) enable manufacturing to contribute at least 25 per cent of GDP by 2022; (iii) create 100 million additional jobs in the manufacturing sector by 2022; (iv) create appropriate skill sets among the rural migrant and urban poor for their easy absorption. The report of the Prime Minister's Group, submitted in 2008, had recommended a well structured manufacturing-sector policy.",
+    "basis": "Economic Survey 2011-12, Chapter 9, \"Industry\": https://www.indiabudget.gov.in/budget_archive/es2011-12/echap-09.pdf"
+   },
+   {
+    "claim": "NIMZs are envisaged as integrated industrial townships with world class physical and social infrastructure; the NMP provides for a high-level Manufacturing Industry Promotion Board (MIPB) to ensure coordination amongst central ministries and state governments.",
+    "basis": "Economic Survey 2011-12, Chapter 9, \"Industry\": https://www.indiabudget.gov.in/budget_archive/es2011-12/echap-09.pdf"
+   },
+   {
+    "claim": "Box 9.3: the state government would be responsible for selection of suitable land having an area of 5,000 ha; the central government will bear the cost of master planning and improve/provide external physical infrastructure linkages including rail, road, airports and telecommunications; viability gap funding not exceeding 20 per cent of project costs; developers allowed to raise ECBs for developing internal infrastructure.",
+    "basis": "Economic Survey 2011-12, Chapter 9, \"Industry\": https://www.indiabudget.gov.in/budget_archive/es2011-12/echap-09.pdf"
+   }
+  ]
+ }
+]

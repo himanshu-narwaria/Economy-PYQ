@@ -6,7 +6,7 @@ import path from 'node:path'
 
 const [from, to] = process.argv.slice(2)
 if (!from || !to) throw new Error('usage: node scripts/blind-set.mjs <folder with drafts> <output folder>')
-const files = fs.readdirSync(from).filter((f) => /^\d+\.json$/.test(f)).sort((a, b) => parseInt(a) - parseInt(b))
+const files = fs.readdirSync(from).filter((f) => /^\d+[A-Z]?\.json$/.test(f)).sort((a, b) => a.localeCompare(b, "en", { numeric: true }))
 const questions = files.flatMap((f) => JSON.parse(fs.readFileSync(path.join(from, f), 'utf8')))
 const blind = questions.map((q) =>
   [`## ${q.id}`, q.stem, Object.entries(q.options).map(([k, v]) => `(${k}) ${v}`).join('\n')].join('\n\n'))

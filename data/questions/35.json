@@ -527,5 +527,655 @@
     "basis": "WTO, Post-MC14 Briefing note, \"Investment Facilitation\": https://www.wto.org/english/thewto_e/minist_e/mc14_e/briefing_notes_e/investmentfacilitation_e.htm"
    }
   ]
+ },
+ {
+  "id": "n35-9",
+  "point": "35.9",
+  "stem": "In its basic form, the gravity model of international trade predicts that the trade between two countries is",
+  "options": {
+   "a": "directly proportional to the product of their economic sizes and inversely related to trade frictions such as distance",
+   "b": "directly proportional to the difference in their factor endowments, so that countries with very unlike resources trade most",
+   "c": "directly proportional to the gap in their incomes per head, and not affected by the physical distance between the two countries",
+   "d": "directly proportional to the distance between them, because remote countries cannot make the goods that each other needs"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The **gravity model** borrows Newton's law of gravitation. Trade between two countries is **directly proportional to the product of their sizes** (for example, their GDPs) and **inversely proportional to the trade frictions** between them, distance being the classic one. Large economies close to each other trade the most.\n\nOptions b and c tie trade to differences between the two countries, which is not what the basic model says. Options c and d go against it: in the model, more distance means **less** trade.\n\nA WTO-UNCTAD guide notes that Tinbergen used the gravity equation for trade flows in 1962, and that Anderson gave it its first theoretical economic foundation in 1979.",
+  "facts": [
+   {
+    "claim": "The gravity model of trade predicts that international trade (gravitational force) between two countries (objects) is directly proportional to the product of their sizes (masses) and inversely proportional to the trade frictions (the square of distance) between them.",
+    "basis": "WTO and UNCTAD, \"An Advanced Guide to Trade Policy Analysis: The Structural Gravity Model\", 2016: https://www.wto.org/english/res_e/booksp_e/advancedwtounctad2016_e.pdf"
+   },
+   {
+    "claim": "Countries trade in proportion to their respective market size (e.g. gross domestic products) and proximity. Ravenstein (1885) and Tinbergen (1962) used gravity to study immigration and trade flows, respectively. Anderson (1979) is the first to offer a theoretical economic foundation for the gravity equation.",
+    "basis": "WTO and UNCTAD, \"An Advanced Guide to Trade Policy Analysis: The Structural Gravity Model\", 2016: https://www.wto.org/english/res_e/booksp_e/advancedwtounctad2016_e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n35-10",
+  "point": "35.10",
+  "asOf": "2026-12-22",
+  "stem": "With reference to trade agreements under the rules of the World Trade Organization (WTO), consider the following statements:\n\n1. A customs union, unlike a free-trade area, requires its members to apply substantially the same duties to trade with countries outside it.\n\n2. In WTO usage, a preferential trade arrangement, such as a General System of Preferences (GSP) scheme, is a one-way (unilateral) privilege, while a regional trade agreement is reciprocal.\n\n3. A free-trade area under GATT Article XXIV must remove duties on all the trade between its members, without any exception.\n\n4. An arrangement among developing countries made under the Enabling Clause need not cover substantially all trade.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "WTO members may form trade agreements under **three sets of rules**: Article XXIV of the GATT for customs unions and free-trade areas in goods, the **Enabling Clause** for arrangements on goods trade among developing countries, and Article V of the General Agreement on Trade in Services (GATS) for services.\n\n- **Statement 1: correct.** GATT Article XXIV:8 defines a customs union by **two** conditions: duties removed on substantially all trade inside, and **substantially the same duties** applied to outsiders. A free-trade area needs only the first.\n- **Statement 2: correct.** The WTO calls any **reciprocal** agreement between two or more partners a regional trade agreement (RTA), even across regions; **unilateral** privileges such as GSP schemes are preferential trade arrangements.\n- **Statement 3: not correct.** It must remove duties on **substantially all** the trade in products originating in its members, and some restrictions permitted by other GATT articles may stay.\n- **Statement 4: correct.** The WTO says RTAs must cover substantially all trade **unless they are under the Enabling Clause**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to trade agreements under the rules of the World Trade Organization (WTO), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A customs union, unlike a free-trade area, requires its members to apply substantially the same duties to trade with countries outside it.",
+     "truth": true,
+     "why": "GATT Article XXIV:8 defines a customs union by **two** conditions: duties removed on substantially all trade inside, and **substantially the same duties** applied to outsiders. A free-trade area needs only the first."
+    },
+    {
+     "label": "2",
+     "text": "In WTO usage, a preferential trade arrangement, such as a General System of Preferences (GSP) scheme, is a one-way (unilateral) privilege, while a regional trade agreement is reciprocal.",
+     "truth": true,
+     "why": "The WTO calls any **reciprocal** agreement between two or more partners a regional trade agreement (RTA), even across regions; **unilateral** privileges such as GSP schemes are preferential trade arrangements."
+    },
+    {
+     "label": "3",
+     "text": "A free-trade area under GATT Article XXIV must remove duties on all the trade between its members, without any exception.",
+     "truth": false,
+     "why": "It must remove duties on **substantially all** the trade in products originating in its members, and some restrictions permitted by other GATT articles may stay."
+    },
+    {
+     "label": "4",
+     "text": "An arrangement among developing countries made under the Enabling Clause need not cover substantially all trade.",
+     "truth": true,
+     "why": "The WTO says RTAs must cover substantially all trade **unless they are under the Enabling Clause**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "GATT Art. XXIV:8(a): in a customs union, duties are eliminated with respect to substantially all the trade between the constituent territories, and substantially the same duties and other regulations of commerce are applied by each of the members to the trade of territories not included in the union. 8(b): in a free-trade area, duties and other restrictive regulations of commerce (except, where necessary, those permitted under Articles XI, XII, XIII, XIV, XV and XX) are eliminated on substantially all the trade between the constituent territories in products originating in such territories.",
+    "basis": "WTO legal texts, General Agreement on Tariffs and Trade 1947, Article XXIV, paragraph 8: https://www.wto.org/english/docs_e/legal_e/gatt47_02_e.htm"
+   },
+   {
+    "claim": "RTAs in the WTO are any reciprocal trade agreement between two or more partners, not necessarily belonging to the same region. PTAs refer to unilateral trade privileges such as General System of Preferences (GSP) schemes and non-reciprocal preferential programmes.",
+    "basis": "WTO, \"Regional Trade Agreements - scope of RTAs\": https://www.wto.org/english/tratop_e/region_e/scope_rta_e.htm"
+   },
+   {
+    "claim": "Three sets of rules: Article XXIV of GATT 1994 (customs unions and free-trade areas in goods), the Enabling Clause (arrangements for trade in goods between developing country members), Article V of GATS (services). RTAs must cover substantially all trade - unless they are under the Enabling Clause.",
+    "basis": "WTO, \"Regional Trade Agreements - scope of RTAs\": https://www.wto.org/english/tratop_e/region_e/scope_rta_e.htm"
+   }
+  ]
+ },
+ {
+  "id": "n35-11",
+  "point": "35.10",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following trade agreements of India:\n\n1. Trade and Economic Partnership Agreement with the European Free Trade Association (EFTA)\n\n2. Comprehensive Economic Partnership Agreement with Oman\n\n3. Free Trade Agreement with New Zealand\n\n4. Free Trade Agreement with the European Union\n\nHow many of the above had entered into force by 1 December 2026?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Signing an agreement does not bring it into force. Both sides must first complete their internal procedures and ratification, as India and the UK did before their agreement took effect.\n\n- **Agreement 1: in force by then.** It **entered into force on 1 October 2025**; the EFTA States are Iceland, Liechtenstein, Norway and Switzerland.\n- **Agreement 2: in force by then.** It **came into force on 1 June 2026**, about six months after it was signed.\n- **Agreement 3: in force by then.** Signed in New Delhi on 27 April 2026, it **came into force on 20 October 2026**.\n- **Agreement 4: not in force by then.** It was **signed in Brussels on 16 December 2026**. Euronews reports that it is expected to enter into force in 2027, once the European Parliament consents.\n\n**What changed after the book:** all four agreements moved forward in 2025-26, and the India-UK Comprehensive Economic and Trade Agreement (CETA) came into force on 15 July 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following trade agreements of India:",
+   "ask": "How many of the above had entered into force by 1 December 2026?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Trade and Economic Partnership Agreement with the European Free Trade Association (EFTA)",
+     "truth": true,
+     "why": "It **entered into force on 1 October 2025**; the EFTA States are Iceland, Liechtenstein, Norway and Switzerland."
+    },
+    {
+     "label": "2",
+     "text": "Comprehensive Economic Partnership Agreement with Oman",
+     "truth": true,
+     "why": "It **came into force on 1 June 2026**, about six months after it was signed."
+    },
+    {
+     "label": "3",
+     "text": "Free Trade Agreement with New Zealand",
+     "truth": true,
+     "why": "Signed in New Delhi on 27 April 2026, it **came into force on 20 October 2026**."
+    },
+    {
+     "label": "4",
+     "text": "Free Trade Agreement with the European Union",
+     "truth": false,
+     "why": "It was **signed in Brussels on 16 December 2026**. Euronews reports that it is expected to enter into force in 2027, once the European Parliament consents."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The TEPA between India and the EFTA States (Iceland, Liechtenstein, Norway and Switzerland) entered into force on 1 October 2025.",
+    "basis": "EFTA, joint communiqué \"EFTA-India Trade and Economic Partnership Agreement enters into force\", 1 October 2025: https://www.efta.int/sites/default/files/uploads/2025-10/Joint%20Communique%20-%20EFTA-India%20Trade%20and%20Economic%20Partnership%20Agreement%20enters%20into%20force-01.10.25.pdf"
+   },
+   {
+    "claim": "India-Oman CEPA, which was signed six months ago, has come into force from today (1 June 2026).",
+    "basis": "News On AIR, \"CEPA gives duty free acess to Indian exporters on 98 % of Oman's tariff lines: Union Minister Piyush Goyal\", 1 June 2026: https://newsonair.gov.in/india-oman-comprehensive-economic-partnership-agreement-comes-into-force/"
+   },
+   {
+    "claim": "India and New Zealand today (27 April 2026) signed the Free Trade Agreement in New Delhi.",
+    "basis": "News On AIR, \"PM Modi and his New Zealand counterpart Christopher Luxon describe inking of FTA, landmark moment in partnership between both countries\", 27 April 2026: https://newsonair.gov.in/pm-modi-and-his-new-zealand-counterpart-christopher-luxon-describe-inking-of-fta-landmark-moment-in-partnership-between-both-countries/"
+   },
+   {
+    "claim": "The India-New Zealand Free Trade Agreement will come into force from 20 October (2026).",
+    "basis": "News On AIR, \"India-New Zealand Free Trade Agreement to come into force from Oct 20\", 21 September 2026: https://newsonair.gov.in/india-new-zealand-free-trade-agreement-finalised-comes-into-force-on-oct-20-piyush-goyal/"
+   },
+   {
+    "claim": "India-New Zealand FTA Comes Into Force (report dated 20 October 2026).",
+    "basis": "Deccan Chronicle, \"India-New Zealand FTA Comes Into Force\", 20 October 2026: https://www.deccanchronicle.com/amp/world/australia-and-new-zealand/india-new-zealand-fta-takes-effect-boosts-trade-and-investment-1997367"
+   },
+   {
+    "claim": "The EU and India signed a landmark trade agreement in Brussels on Wednesday (16 December 2026); it is expected to enter into force in 2027, pending the European Parliament's consent.",
+    "basis": "Euronews, \"EU and India sign landmark trade deal, creating a market of 2 billion people\", 16 December 2026: https://www.euronews.com/my-europe/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people"
+   },
+   {
+    "claim": "Following the completion of internal procedures and ratifications by both governments, the CETA and the DCC will formally enter into force on 15 July 2026.",
+    "basis": "PIB (Ministry of Commerce & Industry), \"India and the United Kingdom Unleash a Next Generation Economic Corridor: Comprehensive Economic and Trade Agreement (CETA) and Agreement on Social Security Contributions Set to Enter into Force on 15th July 2026\", 17 June 2026 (copy on commerce.gov.in): https://www.commerce.gov.in/files/d-m-y/1.pdf"
+   },
+   {
+    "claim": "The India-UK CETA came into force on 15 July 2026.",
+    "basis": "News On AIR, \"India-UK Comprehensive Economic and Trade Agreement Comes into Force today\", 15 July 2026: https://newsonair.gov.in/india-uk-comprehensive-economic-and-trade-agreement-comes-into-force-today/"
+   }
+  ]
+ },
+ {
+  "id": "n35-12",
+  "point": "35.11",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following countries:\n\n1. Indonesia\n\n2. Japan\n\n3. Republic of Korea\n\n4. Viet Nam\n\nWhich of the above are parties to both the Regional Comprehensive Economic Partnership (RCEP) and the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP), and are also members of the Indo-Pacific Economic Framework (IPEF)?",
+  "options": {
+   "a": "2 and 4 only",
+   "b": "1, 2 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "RCEP has **15 members**: ten members of the Association of Southeast Asian Nations (ASEAN), Australia, China, Japan, Korea and New Zealand. The CPTPP has **12 parties**, among them the UK. IPEF has **14 founding members**, India among them.\n\n- **Country 1: not in all three.** It is in RCEP and IPEF, but **not a CPTPP party**. On 27 November 2026, CPTPP members set up an accession working group for it.\n- **Country 2: in all three.** It is a party to RCEP and the CPTPP and a member of IPEF.\n- **Country 3: not in all three.** It is in RCEP and IPEF, but **not among the 12 CPTPP parties**.\n- **Country 4: in all three.** It is a party to RCEP and the CPTPP and a member of IPEF.\n\nIndia is in IPEF only. It did not sign RCEP in 2020, but the agreement is open for India to join.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following countries:",
+   "ask": "Which of the above are parties to both the Regional Comprehensive Economic Partnership (RCEP) and the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP), and are also members of the Indo-Pacific Economic Framework (IPEF)?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Indonesia",
+     "truth": false,
+     "why": "It is in RCEP and IPEF, but **not a CPTPP party**. On 27 November 2026, CPTPP members set up an accession working group for it."
+    },
+    {
+     "label": "2",
+     "text": "Japan",
+     "truth": true,
+     "why": "It is a party to RCEP and the CPTPP and a member of IPEF."
+    },
+    {
+     "label": "3",
+     "text": "Republic of Korea",
+     "truth": false,
+     "why": "It is in RCEP and IPEF, but **not among the 12 CPTPP parties**."
+    },
+    {
+     "label": "4",
+     "text": "Viet Nam",
+     "truth": true,
+     "why": "It is a party to RCEP and the CPTPP and a member of IPEF."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "RCEP's current fifteen member economies include the Chinese mainland, ten member states of ASEAN (Brunei Darussalam, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand and Vietnam), Australia, Japan, South Korea, and New Zealand.",
+    "basis": "China Daily Hong Kong, \"HK welcomes creation of working group for RCEP accession\", 22 September 2026: https://www.chinadailyhk.com/hk/article/639967"
+   },
+   {
+    "claim": "Ministers of Australia, Brunei Darussalam, Canada, Chile, Japan, Malaysia, Mexico, New Zealand, Peru, Singapore, the United Kingdom and Viet Nam met in Ha Noi on 27 November 2026 for the 11th CPTPP Commission; they decided to establish Accession Working Groups for the United Arab Emirates, the Philippines and Indonesia.",
+    "basis": "GOV.UK, \"Joint ministerial statement for the 11th commission meeting of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP) 27 November, 2026\", published 27 November 2026: https://www.gov.uk/government/publications/cptpp-joint-ministerial-statement-from-the-11th-commission-meeting-27-november-2026/joint-ministerial-statement-for-the-11th-commission-meeting-of-the-comprehensive-and-progressive-agreement-for-trans-pacific-partnership-cptpp-27-no"
+   },
+   {
+    "claim": "Australia is a founding member of IPEF, alongside Brunei Darussalam, Fiji, India, Indonesia, Japan, Malaysia, New Zealand, the Philippines, Republic of Korea, Singapore, Thailand, the United States and Vietnam.",
+    "basis": "Australian Government, Department of Foreign Affairs and Trade, \"Indo-Pacific Economic Framework\": https://www.dfat.gov.au/international-relations/indo-pacific-economic-framework"
+   },
+   {
+    "claim": "India was not in a position to sign the RCEP Agreement in 2020; the Agreement is open for accession by India from the date of its entry into force.",
+    "basis": "Australian Government, DFAT, \"Ministers' Declaration on India's Participation in the Regional Comprehensive Economic Partnership (RCEP)\": https://www.dfat.gov.au/trade/agreements/not-yet-in-force/rcep/news/ministers-declaration-indias-participation-regional-comprehensive-economic-partnership-rcep"
+   }
+  ]
+ },
+ {
+  "id": "n35-13",
+  "point": "35.11",
+  "asOf": "2026-12-22",
+  "stem": "With reference to trade agreements that India has brought into force since 2025, consider the following statements:\n\n1. The India-United Kingdom Comprehensive Economic and Trade Agreement (CETA) came into force together with an agreement that spares Indian workers on temporary assignments in the UK from paying social security contributions twice.\n\n2. Under the India-UK CETA, India opened its dairy sector to duty-free imports from the UK.\n\n3. The India-EFTA Trade and Economic Partnership Agreement (TEPA) carries an objective of USD 100 billion of investment in India over fifteen years.\n\n4. Under the India-Oman Comprehensive Economic Partnership Agreement (CEPA), Indian generic medicines approved by regulators such as the US FDA are to get market authorisation in Oman within 90 days.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2, 3 and 4 only",
+   "c": "1, 2 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "These agreements go well beyond tariffs: they also deal with services, the movement of workers, investment and the approval of products.\n\n- **Statement 1: correct.** The CETA and the **Double Contribution Convention** came into force together on **15 July 2026**; the period of exemption was raised from three to five years.\n- **Statement 2: not correct.** India **protected** sensitive sectors such as dairy products, cereals, millets, edible oils, oilseeds and apples.\n- **Statement 3: correct.** When it entered into force on 1 October 2025, both sides welcomed the shared objectives of **USD 100 billion of investment over fifteen years** and **one million direct jobs**.\n- **Statement 4: correct.** Commerce Minister Piyush Goyal said generic medicines approved by the **US FDA, the European Medicines Agency or the UK MHRA** will get authorisation in Oman **within 90 days**.\n\nUnder the UK agreement, about 99 per cent of tariff lines give Indian goods zero duty in the UK. **What changed after the book:** all three agreements came into force in 2025-26.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to trade agreements that India has brought into force since 2025, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The India-United Kingdom Comprehensive Economic and Trade Agreement (CETA) came into force together with an agreement that spares Indian workers on temporary assignments in the UK from paying social security contributions twice.",
+     "truth": true,
+     "why": "The CETA and the **Double Contribution Convention** came into force together on **15 July 2026**; the period of exemption was raised from three to five years."
+    },
+    {
+     "label": "2",
+     "text": "Under the India-UK CETA, India opened its dairy sector to duty-free imports from the UK.",
+     "truth": false,
+     "why": "India **protected** sensitive sectors such as dairy products, cereals, millets, edible oils, oilseeds and apples."
+    },
+    {
+     "label": "3",
+     "text": "The India-EFTA Trade and Economic Partnership Agreement (TEPA) carries an objective of USD 100 billion of investment in India over fifteen years.",
+     "truth": true,
+     "why": "When it entered into force on 1 October 2025, both sides welcomed the shared objectives of **USD 100 billion of investment over fifteen years** and **one million direct jobs**."
+    },
+    {
+     "label": "4",
+     "text": "Under the India-Oman Comprehensive Economic Partnership Agreement (CEPA), Indian generic medicines approved by regulators such as the US FDA are to get market authorisation in Oman within 90 days.",
+     "truth": true,
+     "why": "Commerce Minister Piyush Goyal said generic medicines approved by the **US FDA, the European Medicines Agency or the UK MHRA** will get authorisation in Oman **within 90 days**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The CETA will enter into force on 15 July 2026; simultaneously, the Agreement on Social Security (Double Contribution Convention) will come into effect; the period of exemption under the DCC has been increased from 3 years to 5 years. It exempts Indian workers and employers from making dual social security contributions in the UK during temporary assignments.",
+    "basis": "PIB (Ministry of Commerce & Industry), \"India and the United Kingdom Unleash a Next Generation Economic Corridor: Comprehensive Economic and Trade Agreement (CETA) and Agreement on Social Security Contributions Set to Enter into Force on 15th July 2026\", 17 June 2026 (copy on commerce.gov.in): https://www.commerce.gov.in/files/d-m-y/1.pdf"
+   },
+   {
+    "claim": "India has protected sensitive sectors including dairy products, cereals, millets, edible oils, oilseeds, apples and several vegetable products. Goyal: \"By securing immediate duty-free access on 99% of our tariff lines...\" The UK's services commitments cover 137 sub-sectors; mobility pathways for business visitors, professionals and others.",
+    "basis": "PIB (Ministry of Commerce & Industry), \"India and the United Kingdom Unleash a Next Generation Economic Corridor: Comprehensive Economic and Trade Agreement (CETA) and Agreement on Social Security Contributions Set to Enter into Force on 15th July 2026\", 17 June 2026 (copy on commerce.gov.in): https://www.commerce.gov.in/files/d-m-y/1.pdf"
+   },
+   {
+    "claim": "The CETA and the DCC came into force on 15 July 2026.",
+    "basis": "News On AIR, \"India-UK Comprehensive Economic and Trade Agreement Comes into Force today\", 15 July 2026: https://newsonair.gov.in/india-uk-comprehensive-economic-and-trade-agreement-comes-into-force-today/"
+   },
+   {
+    "claim": "The TEPA entered into force on 1 October 2025; the dignitaries welcomed the shared objectives to mobilise USD 100 billion of investments in India over fifteen years and to support the creation of one million direct jobs.",
+    "basis": "EFTA, joint communiqué \"EFTA-India Trade and Economic Partnership Agreement enters into force\", 1 October 2025: https://www.efta.int/sites/default/files/uploads/2025-10/Joint%20Communique%20-%20EFTA-India%20Trade%20and%20Economic%20Partnership%20Agreement%20enters%20into%20force-01.10.25.pdf"
+   },
+   {
+    "claim": "Goyal: Indian generic medicines approved by US FDA, European Medicines Agency or UK MHRA will now receive market authorization in Oman within 90 days; the CEPA came into force on 1 June 2026.",
+    "basis": "News On AIR, \"CEPA gives duty free acess to Indian exporters on 98 % of Oman's tariff lines: Union Minister Piyush Goyal\", 1 June 2026: https://newsonair.gov.in/india-oman-comprehensive-economic-partnership-agreement-comes-into-force/"
+   }
+  ]
+ },
+ {
+  "id": "n35-14",
+  "point": "35.12",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Indo-Pacific Economic Framework for Prosperity (IPEF), consider the following statements:\n\n1. India has joined its pillars on supply chains, the clean economy and the fair economy, but is only an observer in its trade pillar.\n\n2. The IPEF Supply Chain Agreement set up a supply chain council, a crisis response network and a labour rights advisory board.\n\n3. An IPEF agreement can enter into force only after all fourteen partners have ratified it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "On 9 September 2022, the **14 IPEF members**, India among them, launched negotiations in four pillars, and a member could stay out of a pillar.\n\n- **Statement 1: correct.** IPEF has four pillars: Trade (I), Supply Chain Resilience (II), Clean Economy (III) and Fair Economy (IV). India joined **Pillars II to IV** and keeps **observer status in Pillar I**.\n- **Statement 2: correct.** The agreement, in force since **24 February 2024**, created the **Supply Chain Council**, the **Supply Chain Crisis Response Network** and the **Labor Rights Advisory Board**.\n- **Statement 3: not correct.** The agreements signed in June 2024 enter into force once **at least five** IPEF partners complete their procedures for ratification, acceptance or approval.\n\nIndia signed the Clean Economy, Fair Economy and overarching IPEF agreements in September 2024. Under the trade pillar, members have concluded several chapters.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Indo-Pacific Economic Framework for Prosperity (IPEF), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "India has joined its pillars on supply chains, the clean economy and the fair economy, but is only an observer in its trade pillar.",
+     "truth": true,
+     "why": "IPEF has four pillars: Trade (I), Supply Chain Resilience (II), Clean Economy (III) and Fair Economy (IV). India joined **Pillars II to IV** and keeps **observer status in Pillar I**."
+    },
+    {
+     "label": "2",
+     "text": "The IPEF Supply Chain Agreement set up a supply chain council, a crisis response network and a labour rights advisory board.",
+     "truth": true,
+     "why": "The agreement, in force since **24 February 2024**, created the **Supply Chain Council**, the **Supply Chain Crisis Response Network** and the **Labor Rights Advisory Board**."
+    },
+    {
+     "label": "3",
+     "text": "An IPEF agreement can enter into force only after all fourteen partners have ratified it.",
+     "truth": false,
+     "why": "The agreements signed in June 2024 enter into force once **at least five** IPEF partners complete their procedures for ratification, acceptance or approval."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The framework is structured around four pillars relating to Trade (Pillar I); Supply Chain Resilience (Pillar II); Clean Economy (Pillar III); and Fair Economy (Pillar IV). India had joined Pillars II to IV of IPEF while it has maintained an observer status in Pillar-I. These agreements will enter into force after at least five IPEF partners complete their internal legal procedures for ratification, acceptance or approval.",
+    "basis": "PIB (Ministry of Commerce & Industry), \"India attends Indo-Pacific Economic Framework for Prosperity (IPEF) Ministerial meeting in Singapore\", 6 June 2024: https://pib.gov.in/PressReleasePage.aspx?PRID=2023211"
+   },
+   {
+    "claim": "On 9 September 2022, Australia joined 13 other IPEF members to launch negotiations across four core pillars. The IPEF Supply Chain Agreement entered into force on 24 February 2024 and establishes the IPEF Supply Chain Council, the IPEF Supply Chain Crisis Response Network and the IPEF Labor Rights Advisory Board. IPEF members have concluded several chapters under the IPEF Trade Agreement.",
+    "basis": "Australian Government, Department of Foreign Affairs and Trade, \"Indo-Pacific Economic Framework\": https://www.dfat.gov.au/international-relations/indo-pacific-economic-framework"
+   },
+   {
+    "claim": "India has signed the agreements focused on a Clean Economy, Fair Economy, and the overarching IPEF in Delaware, USA (report of 22 September 2024).",
+    "basis": "News On AIR, \"India signs agreements on clean and fair economy under Indo-Pacific Economic Framework\", 22 September 2024: https://www.newsonair.gov.in/india-signs-agreements-on-clean-and-fair-economy-under-indo-pacific-economic-framework"
+   }
+  ]
+ },
+ {
+  "id": "n35-15",
+  "point": "35.13",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Regional Comprehensive Economic Partnership (RCEP) Agreement was open for India to join from the date it entered into force, whereas other States and separate customs territories could join only 18 months after that date.\n\n**Statement II:**  \nIndia took part in the RCEP negotiations as one of the original negotiating States.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both statements are correct, and the second **explains** the first: the special accession rule exists because India was one of the countries that negotiated RCEP.\n\n- **Statement I: correct.** Article 20.9 opens accession to others **18 months after entry into force**, but a footnote opens it to India **from the date of entry into force**.\n- **Statement II: correct.** The footnote gives India this treatment **\"as an original negotiating State\"**. India did not sign the Agreement in 2020.\n\nRCEP entered into force on 1 January 2022. Until India accedes, the ministers' declaration on India lets it attend RCEP meetings as an observer, on terms set by the signatories. By September 2026, RCEP had decided to create an accession working group for applicants, which include Hong Kong, Sri Lanka, Chile and Bangladesh.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Regional Comprehensive Economic Partnership (RCEP) Agreement was open for India to join from the date it entered into force, whereas other States and separate customs territories could join only 18 months after that date.",
+     "truth": true,
+     "why": "Article 20.9 opens accession to others **18 months after entry into force**, but a footnote opens it to India **from the date of entry into force**."
+    },
+    {
+     "label": "2",
+     "text": "India took part in the RCEP negotiations as one of the original negotiating States.",
+     "truth": true,
+     "why": "The footnote gives India this treatment **\"as an original negotiating State\"**. India did not sign the Agreement in 2020."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 20.9.1: This Agreement shall be open for accession by any State or separate customs territory 18 months after the date of entry into force of this Agreement. Footnote 2: Notwithstanding this sentence, this Agreement shall be open for accession by India, as an original negotiating State, from the date of entry into force of this Agreement.",
+    "basis": "RCEP Agreement, Chapter 20 (Final Provisions), Article 20.9 and footnote 2 (text on the DFAT website): https://www.dfat.gov.au/sites/default/files/rcep-chapter-20.pdf"
+   },
+   {
+    "claim": "Recognizing that India is not in a position to sign the RCEP Agreement in 2020; any time prior to its accession, India may participate in RCEP meetings as an observer and in economic cooperation activities, on terms and conditions to be jointly decided upon by the RCEP Signatory States.",
+    "basis": "Australian Government, DFAT, \"Ministers' Declaration on India's Participation in the Regional Comprehensive Economic Partnership (RCEP)\": https://www.dfat.gov.au/trade/agreements/not-yet-in-force/rcep/news/ministers-declaration-indias-participation-regional-comprehensive-economic-partnership-rcep"
+   },
+   {
+    "claim": "RCEP entered into force on January 1, 2022. The HKSAR government welcomed RCEP's decision to create a working group that would start the accession process for applying economies; other economies applying include Bangladesh, Chile and Sri Lanka (report of 22 September 2026).",
+    "basis": "China Daily Hong Kong, \"HK welcomes creation of working group for RCEP accession\", 22 September 2026: https://www.chinadailyhk.com/hk/article/639967"
+   }
+  ]
+ },
+ {
+  "id": "n35-16",
+  "point": "35.14",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Carbon Border Adjustment Mechanism (CBAM) of the European Union (EU), consider the following statements:\n\n1. It has applied in its definitive regime since 1 January 2026, under which authorised CBAM declarants must surrender CBAM certificates for the emissions embedded in goods imported from that date.\n\n2. In 2026, an importer whose total imports of CBAM goods in iron and steel, aluminium, fertilisers and cement stay within 50 tonnes in the year is exempt from CBAM obligations for those goods.\n\n3. An authorised CBAM declarant may claim a reduction in the certificates to be surrendered for a carbon price effectively paid outside the EU on the emissions embedded in the goods.\n\n4. The India-EU Free Trade Agreement signed in December 2026 exempts Indian exports from the CBAM.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1, 2 and 3 only",
+   "b": "1 and 2 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "CBAM puts a carbon price on imports of cement, iron and steel, aluminium, fertilisers, electricity and hydrogen, bringing them closer to the carbon costs that EU producers bear under the EU Emissions Trading System.\n\n- **Statement 1: correct.** After a **transitional phase (2023-25)**, the definitive regime began on **1 January 2026**, with the **purchase and surrender of certificates** for the carbon embedded in imports. Certificates go on sale from 1 February 2027, and those for 2026 imports must be surrendered by 30 September 2027.\n- **Statement 2: correct.** A 2025 amendment set a **single 50-tonne threshold** per importer per calendar year; it does not apply to electricity or hydrogen, and the Commission can adjust it.\n- **Statement 3: correct.** Article 9 allows a reduction for a carbon price **effectively paid** in a third country, net of rebates.\n- **Statement 4: not correct.** Commerce Secretary Rajesh Agrawal said it has an **annex for technical dialogue** on CBAM; India has also secured **most-favoured-nation treatment** for flexibilities the EU gives others. Indian exporters can still face CBAM costs.\n\n**What changed after the book:** the definitive regime and the 50-tonne exemption are new.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Carbon Border Adjustment Mechanism (CBAM) of the European Union (EU), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It has applied in its definitive regime since 1 January 2026, under which authorised CBAM declarants must surrender CBAM certificates for the emissions embedded in goods imported from that date.",
+     "truth": true,
+     "why": "After a **transitional phase (2023-25)**, the definitive regime began on **1 January 2026**, with the **purchase and surrender of certificates** for the carbon embedded in imports. Certificates go on sale from 1 February 2027, and those for 2026 imports must be surrendered by 30 September 2027."
+    },
+    {
+     "label": "2",
+     "text": "In 2026, an importer whose total imports of CBAM goods in iron and steel, aluminium, fertilisers and cement stay within 50 tonnes in the year is exempt from CBAM obligations for those goods.",
+     "truth": true,
+     "why": "A 2025 amendment set a **single 50-tonne threshold** per importer per calendar year; it does not apply to electricity or hydrogen, and the Commission can adjust it."
+    },
+    {
+     "label": "3",
+     "text": "An authorised CBAM declarant may claim a reduction in the certificates to be surrendered for a carbon price effectively paid outside the EU on the emissions embedded in the goods.",
+     "truth": true,
+     "why": "Article 9 allows a reduction for a carbon price **effectively paid** in a third country, net of rebates."
+    },
+    {
+     "label": "4",
+     "text": "The India-EU Free Trade Agreement signed in December 2026 exempts Indian exports from the CBAM.",
+     "truth": false,
+     "why": "Commerce Secretary Rajesh Agrawal said it has an **annex for technical dialogue** on CBAM; India has also secured **most-favoured-nation treatment** for flexibilities the EU gives others. Indian exporters can still face CBAM costs."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "CBAM operated under a transitional phase from 2023 to 2025. As of 1 January 2026, CBAM is applicable under its definitive regime, with obligations including the purchase and surrender of CBAM certificates. It applies to cement, iron and steel, aluminium, fertilisers, electricity and hydrogen.",
+    "basis": "European Commission, Taxation and Customs Union, \"Carbon Border Adjustment Mechanism\": https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en"
+   },
+   {
+    "claim": "New exemption threshold of 50 tonnes: companies importing less than 50 tonnes of goods subject to CBAM annually will be exempt; about 182,000 importers exempted while over 99% of emissions in scope remain covered.",
+    "basis": "European Commission, Taxation and Customs Union, \"Officially published: Simplifications for the Carbon Border Adjustment Mechanism (CBAM)\", 20 October 2025: https://taxation-customs.ec.europa.eu/news/officially-published-simplifications-carbon-border-adjustment-mechanism-cbam-2025-10-20_en"
+   },
+   {
+    "claim": "Article 20(1) as amended: from 1 February 2027, a Member State shall sell CBAM certificates on a common central platform to authorised CBAM declarants established in that Member State.",
+    "basis": "Regulation (EU) 2025/2083 of 8 October 2025 amending Regulation (EU) 2023/956 as regards simplifying and strengthening the carbon border adjustment mechanism (OJ 17.10.2025), new Article 2a, replaced Article 9 and amended Articles 20(1) and 22(1): https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R2083"
+   },
+   {
+    "claim": "Article 22(1) as amended: by 30 September of each year, and for the first time in 2027 for the year 2026, the authorised CBAM declarant shall surrender via the CBAM registry a number of CBAM certificates that corresponds to the embedded emissions declared.",
+    "basis": "Regulation (EU) 2025/2083 of 8 October 2025 amending Regulation (EU) 2023/956 as regards simplifying and strengthening the carbon border adjustment mechanism (OJ 17.10.2025), new Article 2a, replaced Article 9 and amended Articles 20(1) and 22(1): https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R2083"
+   },
+   {
+    "claim": "Article 2a (De minimis exemption): an importer is exempted where the net mass of the imported goods in a calendar year does not cumulatively exceed the single mass-based threshold (50 tonnes, Annex VII); the Commission may amend the threshold by delegated act; the Article shall not apply to imports of electricity or hydrogen. Article 9(1): an authorised CBAM declarant may claim a reduction for the carbon price paid in a third country, only if the carbon price has been effectively paid; any rebate or other compensation is taken into account. Article 9(4): by way of derogation, a reduction may be claimed by reference to yearly default carbon prices.",
+    "basis": "Regulation (EU) 2025/2083 of 8 October 2025 amending Regulation (EU) 2023/956 as regards simplifying and strengthening the carbon border adjustment mechanism (OJ 17.10.2025), new Article 2a, replaced Article 9 and amended Articles 20(1) and 22(1): https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R2083"
+   },
+   {
+    "claim": "Commerce Secretary Rajesh Agrawal said the FTA includes a dedicated annex providing for technical dialogue on CBAM; India secured MFN treatment for flexibilities the EU may grant to other countries under CBAM; even if the FTA eliminates customs duties, exporters could still face carbon-related costs under CBAM. CBAM seeks to impose a carbon price on imports, bringing them closer to the carbon costs borne by European manufacturers under the EU ETS. The first declarations and surrender of certificates for 2026 imports will take place in 2027.",
+    "basis": "Business Today, \"India-EU FTA provides for CBAM dialogue as exporters face carbon-cost challenge\", 16 December 2026: https://www.businesstoday.in/latest/economy/story/india-eu-fta-provides-for-cbam-dialogue-as-exporters-face-carbon-cost-challenge-573772-2026-12-16"
+   }
+  ]
  }
 ]

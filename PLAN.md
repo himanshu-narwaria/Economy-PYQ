@@ -4,8 +4,8 @@ UPSC-style practice questions on every topic in the book's index, arranged in Mr
 that looks and works like the UPSC app (`../UPSC/pyq-app`). Built in 32 short steps. Each step ends with
 something you can open and use.
 
-Written 21 December 2026. **Steps 1 to 18 are done** (steps 16 to 18 on 22 December 2026): pillars 1 and 2 are complete,
-and pillar 3 is done up to topic 35.8. Open `Open Economy Practice.html`. Step 19 is next.
+Written 21 December 2026. **Steps 1 to 21 are done** (steps 16 to 21 on 22 December 2026): pillars 1, 2 and 3 are complete,
+and pillar 4 is done up to topic 41.4. Open `Open Economy Practice.html`. Step 22 is next.
 
 ## What the index shows
 
@@ -59,6 +59,18 @@ looked up on 21 December 2026; each is confirmed on the official page in its own
 | 32.15 US Fed balance sheet | Shrinking (QT) | [QT ended on 1 December 2025](https://www.federalreserve.gov/monetarypolicy/policy-normalization.htm) |
 | 35.6 WTO e-commerce duty moratorium | Extended at MC13 | [Lapsed on 30 March 2026, at MC14](https://www.wto.org/english/tratop_e/ecom_e/ecom_work_programme_e.htm) |
 | 35.7 WTO fisheries subsidies | Agreement waiting for acceptances | [In force 15 September 2025; India accepted on 20 July 2026](https://www.wto.org/english/news_e/news25_e/fish_15sep25_e.htm) |
+| 35.10, 35.11 India's trade agreements | Signed or still under talks | [In force: EFTA on 1 October 2025](https://www.efta.int/sites/default/files/uploads/2025-10/Joint%20Communique%20-%20EFTA-India%20Trade%20and%20Economic%20Partnership%20Agreement%20enters%20into%20force-01.10.25.pdf), [UK on 15 July 2026](https://newsonair.gov.in/india-uk-comprehensive-economic-and-trade-agreement-comes-into-force-today/), Oman on 1 June 2026, [New Zealand on 20 October 2026](https://newsonair.gov.in/india-new-zealand-free-trade-agreement-finalised-comes-into-force-on-oct-20-piyush-goyal/); EU deal signed on 16 December 2026 |
+| 35.14 EU carbon border tax (CBAM) | Reporting phase only | [Certificates from 1 January 2026; importers of 50 tonnes or less a year exempt](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R2083) |
+| 36.2 SCO partners | Before 2025 | [Laos made a dialogue partner in 2025](https://eng.sectsco.org/20260306/2185663.html) |
+| 36.5 OPEC | UAE a member | [UAE left OPEC and OPEC+ on 1 May 2026](https://newsonair.gov.in/uae-announces-exit-from-opec-decision-to-take-effect-from-may-1-2026/) |
+| 36.6 G20 | India's summit of 2023 | [US summit at Doral, December 2026, without Brazil and South Africa; UK hosts in 2027](https://whitehouse.gov/presidential-actions/2026/12/doral-declaration) |
+| 36.8, 36.9 Tech and minerals groups | Older groups | TRUST (February 2025); [India joined Pax Silica in February 2026](https://carnegieendowment.org/posts/2026/03/india-signs-the-pax-silicaa-counter-to-pax-sinica); [FORGE replaced the Minerals Security Partnership, February 2026](https://www.koreaherald.com/article/10670817) |
+| 40A.6 Jal Jeevan Mission | To 2024 | [Extended to December 2028; central share ₹3.59 lakh crore](https://pib.gov.in/PressReleasePage.aspx?PRID=2237548) |
+| 40A.4 Seeds | Older varieties | [Two genome-edited rice varieties, May 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2126802) |
+| 40B.8 PM-KISAN | Running | [Continued from 2026-27 to 2030-31](https://pib.gov.in/PressReleasePage.aspx?PRID=2330414) |
+| 40B.9 CPI | Base 2012 | [Base 2024, from 12 February 2026](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212787501.pdf) |
+| 40B.11 Edible oil duty | Earlier rates | [Crude oils cut to 5% or nil from 24 September 2026; 19.25-point gap to refined kept](https://newsonair.gov.in/govt-reduces-bcd-on-crude-edible-oils-amid-rising-global-prices/) |
+| 41.3 Solid waste | Rules of 2016 | [Solid Waste Management Rules, 2026, in force from 1 April 2026](https://www.newsonair.gov.in/government-notifies-solid-waste-management-rules-2026) |
 | 43.5 to 43.9 Labour laws | Codes passed, not in force | [All four Codes in force since 21 November 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2192463) |
 | 64.7 MGNREGA | 100 days | [Repealed; VB-G RAM G Act, 125 days, from 1 July 2026](https://www.newsonair.gov.in/centre-notifies-implementation-of-viksit-bharat-g-ram-g-act-from-1st-of-july/) |
 | 17.13 Insurance FDI | 74% | [100%, rules notified on 2 May 2026; LIC stays at 20%](https://theprint.in/economy/finance-ministry-notifies-100-pc-fdi-in-insurance-sector-amends-fema-rules/2920380/) |
@@ -155,14 +167,14 @@ Each question step is 25 questions and takes me about 15 to 20 minutes, writing 
 | 16 (done) | BoP, exports and imports, SEZ, trade policy. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 8 questions and the sources of 2 more | 30.2-30.18 |
 | 17 (done) | FDI, FPI, GIFT City; forex reserves; exchange rate. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points led to fixes in the text of 7 questions and the sources of 2 more | 30.19-30.27, 31.1-31.4, 32.1-32.7 |
 | 18 (done) | LRS, FCRA, currency terms; World Bank, IMF, WTO. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 8 questions and the sources of 2 more | 32.8-32.16, 34.1-34.5, 35.2-35.8 |
-| 19 | Trade agreements; world groupings | 35.9-35.14, 36.1-36.15 |
+| 19 (done) | Trade agreements; world groupings. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 9 questions. One was a real fault: Laos's SCO status could be read two ways (n36-2) | 35.9-35.14, 36.1-36.15 |
 
 **Pillar 4: Sectors, GDP, Inflation, Microeconomics**
 
 | Step | What | Topics |
 |---|---|---|
-| 20 | Farm inputs; APMC, MSP, PDS, PM-KISAN | 40A.2-40A.14, 40B.1-40B.8 |
-| 21 | Food inflation, dairy, fisheries; LPG reforms | 40B.9-40B.23, 41.1-41.4 |
+| 20 (done) | Farm inputs; APMC, MSP, PDS, PM-KISAN. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 10 questions and the sources of 2 more | 40A.2-40A.14, 40B.1-40B.8 |
+| 21 (done) | Food inflation, dairy, fisheries; LPG reforms. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 11 questions and the sources of 1 more | 40B.9-40B.23, 41.1-41.4 |
 | 22 | Make in India, startups; patents and IPR | 41.5-41.11, 42.2-42.9, 43.2-43.4 |
 | 23 | Labour codes; textiles, MSME, e-commerce; planning | 43.5-43.12, 44.1-44.4, 45.2-45.4, 46.2-46.4 |
 | 24 | NITI Aayog, NSO; unemployment; how GDP is counted | 46.5-46.10, 47.1-47.10, 48.1-48.5 |
@@ -233,6 +245,25 @@ Before Prelims 2027, about April, the dated facts need one more check, because B
 | SAARC swap framework runs to 2027; BRICS CRA Treaty changes | n32-14, n32-15 |
 | IMF 16th quota review; AIIB votes; NDB members | n34-2, n34-3 |
 | WTO: e-commerce moratorium talks, the DS642 panel (report not before July 2027), fisheries talks for MC15 | n35-4, n35-6, n35-7, n35-8 |
+| India-EU FTA: in force expected in 2027, after the European Parliament agrees | n35-11, n35-16 |
+| CBAM: the 50-tonne limit can change each year; certificate sales start in February 2027 | n35-16 |
+| CPTPP and RCEP accessions (Indonesia and others); the US role in IPEF | n35-12, n35-14, n35-15, n36-15 |
+| SCO may merge observers and dialogue partners into one "partner" status | n36-1, n36-2 |
+| BRICS partners may become members; China chairs BRICS in 2027 | n36-4, n36-5 |
+| OPEC membership; G20 in 2027 under the UK | n36-6, n36-7, n36-13 |
+| Armenia and the EAEU Treaty (a meeting in late December 2026); India-EAEU talks | n36-17 |
+
+**Pillar 4: likely to change first**
+
+| What to look for | Questions |
+|---|---|
+| Seeds Bill and Pesticides Management Bill: still drafts, not yet in Parliament | n40A-4, n40A-8 |
+| Schemes approved only up to 2025-26: PM Krishi Sinchayee Yojana and its M-CADWM part, Namo Drone Didi, natural farming mission | n40A-5, n40A-6, n40A-10, n40A-11 |
+| AIF lending window extended to 31 March 2027 | n40A-12 |
+| PM-AASHA after 2025-26 (₹7,200 crore for 2026-27) | n40A-14, n40B-6, n40B-7 |
+| Wheat stock limits; edible oil duties; Bharat brand prices | n40B-13, n40B-15, n40B-16 |
+| Renewals after March 2026: PMFME (extended to September 2026), AHIDF, NMEO-Oil Palm, Rashtriya Gokul Mission | n40B-14, n40B-21, n40B-23, n40B-24 |
+| Vehicle scrapping and waste rules keep being amended | n41-4 |
 
 ## Choices made for you (say so if you want any changed)
 

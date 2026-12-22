@@ -1,0 +1,931 @@
+[
+ {
+  "id": "n40A-1",
+  "point": "40A.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to recent steps in the cooperative sector, consider the following statements:\n\n1. The National Cooperation Policy, 2025 aims to have at least one primary cooperative unit in every panchayat.\n\n2. After the 2023 amendment of the Multi-State Co-operative Societies Act, 2002, elections to the boards of multi-State cooperative societies are held by the State Election Commission of the State where the society has its head office.\n\n3. The Co-operative Rehabilitation, Reconstruction and Development Fund, created by the 2023 amendment, is financed by contributions from sick multi-State cooperative societies.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A new national policy and an amended central law now shape the cooperative sector.\n\n- **Statement 1: correct.** Unveiled on 24 July 2025, it is the second national policy after the one of 2002, as the Minister of Cooperation said. The unit can be a PACS, a dairy or fisheries cooperative or another primary society.\n- **Statement 2: not correct.** The amendment set up a Co-operative Election Authority, whose chairperson and members are appointed by the Central Government. Earlier, the existing board of the society held the election.\n- **Statement 3: not correct.** The fund revives sick societies, but it is fed by societies that were in profit for the preceding three years: each credits ₹1 crore or 1 per cent of its net profit, whichever is less.\n\nThe \"Tribhuvan\" Sahkari University, set up by a law of 2025, has made the Institute of Rural Management Anand (IRMA) one of its schools.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to recent steps in the cooperative sector, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The National Cooperation Policy, 2025 aims to have at least one primary cooperative unit in every panchayat.",
+     "truth": true,
+     "why": "Unveiled on 24 July 2025, it is the second national policy after the one of 2002, as the Minister of Cooperation said. The unit can be a PACS, a dairy or fisheries cooperative or another primary society."
+    },
+    {
+     "label": "2",
+     "text": "After the 2023 amendment of the Multi-State Co-operative Societies Act, 2002, elections to the boards of multi-State cooperative societies are held by the State Election Commission of the State where the society has its head office.",
+     "truth": false,
+     "why": "The amendment set up a Co-operative Election Authority, whose chairperson and members are appointed by the Central Government. Earlier, the existing board of the society held the election."
+    },
+    {
+     "label": "3",
+     "text": "The Co-operative Rehabilitation, Reconstruction and Development Fund, created by the 2023 amendment, is financed by contributions from sick multi-State cooperative societies.",
+     "truth": false,
+     "why": "The fund revives sick societies, but it is fed by societies that were in profit for the preceding three years: each credits ₹1 crore or 1 per cent of its net profit, whichever is less."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Amit Shah said that in 2002 the Government of India introduced a Cooperation Policy for the first time, and in 2025 presented the second; there will be at least one primary cooperative unit in every panchayat, which could be a PACS, primary dairy cooperative, primary fisheries cooperative or any other primary unit.",
+    "basis": "PIB, Ministry of Cooperation, \"Union Home Minister and Minister of Cooperation, Shri Amit Shah, unveils National Cooperative Policy - 2025 in New Delhi\", 24 July 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2148058"
+   },
+   {
+    "claim": "New section 45: the Central Government shall establish a Co-operative Election Authority (chairperson, vice-chairperson and up to three members appointed by the Central Government); new section 63A: Co-operative Rehabilitation, Reconstruction and Development Fund for revival of sick societies, credited annually by societies in profit for the preceding three financial years with ₹1 crore or 1 per cent of net profit, whichever is less.",
+    "basis": "The Multi-State Co-operative Societies (Amendment) Bill, 2023, as passed by Lok Sabha on 25 July 2023 (Bill No. 215-C of 2022), new sections 45 and 63A (text on PRS): https://prsindia.org/files/bills_acts/bills_parliament/2022/Multi%20State%20co-operative%20societies%20bill%20as%20passed%20by%20LS.pdf"
+   },
+   {
+    "claim": "Under the Act, elections to the board of a multi-state co-operative society are conducted by its existing board; the Bill was passed by Lok Sabha on 25 July 2023 and Rajya Sabha on 1 August 2023.",
+    "basis": "PRS Legislative Research, The Multi-State Co-operative Societies (Amendment) Bill, 2022 (bill page: passed by Lok Sabha on 25 July 2023 and by Rajya Sabha on 1 August 2023): https://prsindia.org/billtrack/the-multi-state-co-operative-societies-amendment-bill-2022"
+   },
+   {
+    "claim": "The Bill seeks to establish IRMA, Anand as the \"Tribhuvan\" Sahkari University; IRMA will become one of the schools of the University; the Bill was passed and became The Tribhuvan Sahkari University Act, 2025.",
+    "basis": "PRS Legislative Research, The \"Tribhuvan\" Sahkari University Bill, 2025 (bill page: introduced in Lok Sabha on 3 February 2025, passed by Lok Sabha on 26 March and by Rajya Sabha on 1 April 2025): https://prsindia.org/billtrack/the-tribhuvan-sahkari-university-bill-2025"
+   }
+  ]
+ },
+ {
+  "id": "n40A-2",
+  "point": "40A.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to farm land and soil in India, consider the following statements:\n\n1. In the Agriculture Census, an operational holding of less than 1 hectare is called \"marginal\", and one of 1 to 2 hectares is called \"small\".\n\n2. A Soil Health Card reports the nitrogen, phosphorus and potassium in the soil but does not cover micronutrients such as zinc and boron.\n\n3. Village-level soil testing labs under the Soil Health Card programme can be set up by young rural entrepreneurs, and also by self-help groups and farmer producer organisations.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Holdings are grouped by size, and soil is tested for many nutrients, not only the main three.\n\n- **Statement 1: correct.** The census uses five classes: marginal (below 1 ha), small (1 to 2 ha), semi-medium (2 to 4 ha), medium (4 to 10 ha) and large (10 ha and above).\n- **Statement 2: not correct.** The card reports 12 parameters: N, P, K and S; zinc, iron, copper, manganese and boron; and pH, electrical conductivity and organic carbon. It also suggests the fertiliser dose.\n- **Statement 3: correct.** The guidelines of June 2023 allow youth aged 18 to 27, self-help groups, schools, agricultural universities and FPOs to run such labs.\n\nThe Soil Health Card scheme was launched in February 2015 and since 2022-23 runs as the \"Soil Health & Fertility\" component of the Rashtriya Krishi Vikas Yojana.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to farm land and soil in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In the Agriculture Census, an operational holding of less than 1 hectare is called \"marginal\", and one of 1 to 2 hectares is called \"small\".",
+     "truth": true,
+     "why": "The census uses five classes: marginal (below 1 ha), small (1 to 2 ha), semi-medium (2 to 4 ha), medium (4 to 10 ha) and large (10 ha and above)."
+    },
+    {
+     "label": "2",
+     "text": "A Soil Health Card reports the nitrogen, phosphorus and potassium in the soil but does not cover micronutrients such as zinc and boron.",
+     "truth": false,
+     "why": "The card reports 12 parameters: N, P, K and S; zinc, iron, copper, manganese and boron; and pH, electrical conductivity and organic carbon. It also suggests the fertiliser dose."
+    },
+    {
+     "label": "3",
+     "text": "Village-level soil testing labs under the Soil Health Card programme can be set up by young rural entrepreneurs, and also by self-help groups and farmer producer organisations.",
+     "truth": true,
+     "why": "The guidelines of June 2023 allow youth aged 18 to 27, self-help groups, schools, agricultural universities and FPOs to run such labs."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Size classes of operational holdings: Marginal (less than 1 hectare), Small (1.0 to 2.0 hectares), Semi-Medium (2.0 to 4.0 hectares), Medium (4.0 to 10.0 hectares), Large (10.0 hectares and above).",
+    "basis": "MoSPI, chart \"Percentage share of number of operational holdings in different categories\" (Agriculture Census size classes): https://mospi.gov.in/sites/default/files/reports_and_publication/cso_research_and_publication_unit/COSIOIESIOTSDVOL-1/graph%201.3.pdf"
+   },
+   {
+    "claim": "The Soil Health Card contains status of the soil with respect to 12 parameters: N, P, K, S; Zn, Fe, Cu, Mn, Bo; and pH, EC and OC, and indicates fertilizer recommendations; the guideline of Village Level Soil Testing Labs (June 2023) lets rural youth aged 18 to 27, SHGs, schools, agriculture universities and FPOs set them up; the scheme was introduced on 19 February 2015 and merged in RKVY as \"Soil Health & Fertility\" from 2022-23.",
+    "basis": "PIB, Ministry of Agriculture and Farmers Welfare, \"Celebrating a Decade of Soil Health Cards: Swasth Dharaa, Khet Haraa\", 19 February 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/feb/doc2025218505001.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n40A-3",
+  "point": "40A.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to seeds and new crop varieties in India, consider the following statements:\n\n1. The two genome-edited rice varieties announced in 2025, Kamala and Pusa DST Rice 1, were made by inserting a gene taken from a bacterium into rice.\n\n2. Genome-edited plants of the SDN-1 and SDN-2 kinds that are free of foreign DNA are exempt from the approval rules that apply to genetically engineered organisms.\n\n3. Under the Protection of Plant Varieties and Farmers' Rights Act, 2001, a farmer may save, sow, exchange and sell the seed of a protected variety from the farmer's own crop, but not as branded seed.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Genome editing of the SDN-1 and SDN-2 kinds changes a plant's own genes without adding foreign DNA, and India treats such plants differently from genetically engineered plants.\n\n- **Statement 1: not correct.** They were made with CRISPR-Cas genome editing, which makes precise changes in the plant's own genes without adding foreign DNA. They are based on two major varieties, Samba Mahsuri and MTU 1010.\n- **Statement 2: correct.** An order of the Environment Ministry of 30 March 2022 exempted them from Rules 7 to 11 of the Rules of 1989 under the Environment (Protection) Act, 1986. Their release as a variety still follows the other laws.\n- **Statement 3: correct.** Section 39 keeps these rights as they stood before the Act. \"Branded seed\" means seed packed and labelled as being of the protected variety.\n\n**What changed after the book:** in May 2025 the Agriculture Minister announced the two genome-edited rice varieties, developed by ICAR institutes in Hyderabad and New Delhi.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to seeds and new crop varieties in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The two genome-edited rice varieties announced in 2025, Kamala and Pusa DST Rice 1, were made by inserting a gene taken from a bacterium into rice.",
+     "truth": false,
+     "why": "They were made with CRISPR-Cas genome editing, which makes precise changes in the plant's own genes without adding foreign DNA. They are based on two major varieties, Samba Mahsuri and MTU 1010."
+    },
+    {
+     "label": "2",
+     "text": "Genome-edited plants of the SDN-1 and SDN-2 kinds that are free of foreign DNA are exempt from the approval rules that apply to genetically engineered organisms.",
+     "truth": true,
+     "why": "An order of the Environment Ministry of 30 March 2022 exempted them from Rules 7 to 11 of the Rules of 1989 under the Environment (Protection) Act, 1986. Their release as a variety still follows the other laws."
+    },
+    {
+     "label": "3",
+     "text": "Under the Protection of Plant Varieties and Farmers' Rights Act, 2001, a farmer may save, sow, exchange and sell the seed of a protected variety from the farmer's own crop, but not as branded seed.",
+     "truth": true,
+     "why": "Section 39 keeps these rights as they stood before the Act. \"Branded seed\" means seed packed and labelled as being of the protected variety."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The new varieties were developed using genome-editing technology based on CRISPR-Cas, which makes precise changes without adding foreign DNA; DRR Rice 100 (Kamala) is based on Samba Mahsuri (ICAR-IIRR, Hyderabad) and Pusa DST Rice 1 on MTU 1010 (ICAR-IARI, New Delhi).",
+    "basis": "PIB, Ministry of Agriculture and Farmers Welfare, \"Union Agriculture Minister Shri Shivraj Singh Chouhan Announces Two Genome-Edited Rice Varieties Developed in India\", 4 May 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2126802"
+   },
+   {
+    "claim": "SDN-1 and SDN-2 genome edited plants free from exogenous introduced DNA are exempted from Rules 7 to 11 of the Rules, 1989 of the Environment (Protection) Act, 1986 (MoEF&CC O.M. dated 30 March 2022); release as a variety is governed by all other applicable laws.",
+    "basis": "PIB, Ministry of Science and Technology, \"Parliament Question: Bio-Safety Laboratories\", 17 December 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2205351"
+   },
+   {
+    "claim": "A farmer is entitled to save, use, sow, resow, exchange, share or sell his farm produce including seed of a protected variety as before the Act, but not branded seed, meaning seed packed and labelled as being of a protected variety.",
+    "basis": "Protection of Plant Varieties and Farmers' Rights Act, 2001, section 39 (text on Indian Kanoon): https://indiankanoon.org/doc/1385928/"
+   }
+  ]
+ },
+ {
+  "id": "n40A-4",
+  "point": "40A.4",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nUnder the Seeds Act, 1966, a person selling seed of a notified kind or variety is not bound to get it certified by a certification agency.\n\n**Statement II:**  \nThe Seeds Act, 1966 requires all seeds and planting material sold in India to be entered in a national register.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The 1966 Act makes quality and labelling rules compulsory for notified seed, but certification is optional.\n\n- **Statement I: correct.** Section 9 says such a seller \"may, if he desires\", apply for a certificate. What section 7 makes compulsory is that notified seed meets the minimum germination and purity and carries a correct label.\n- **Statement II: not correct.** The Act regulates only notified kinds and varieties; the Agriculture Minister said in September 2026 that about 70 per cent of seeds fall outside it. The proposed new Seed law would bring seeds and planting material into a national register, though registering traditional seeds would not be mandatory.\n\nIn September 2026 the new Seed law was still a proposal under consultation.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the Seeds Act, 1966, a person selling seed of a notified kind or variety is not bound to get it certified by a certification agency.",
+     "truth": true,
+     "why": "Section 9 says such a seller \"may, if he desires\", apply for a certificate. What section 7 makes compulsory is that notified seed meets the minimum germination and purity and carries a correct label."
+    },
+    {
+     "label": "2",
+     "text": "The Seeds Act, 1966 requires all seeds and planting material sold in India to be entered in a national register.",
+     "truth": false,
+     "why": "The Act regulates only notified kinds and varieties; the Agriculture Minister said in September 2026 that about 70 per cent of seeds fall outside it. The proposed new Seed law would bring seeds and planting material into a national register, though registering traditional seeds would not be mandatory."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 7: no person shall sell seed of a notified kind or variety unless it conforms to the minimum limits of germination and purity and its container bears the correct label; section 9(1): such a seller may, if he desires to have the seed certified, apply to the certification agency.",
+    "basis": "Seeds Act, 1966 (Act 54 of 1966), sections 6, 7 and 9 (text on the Delhi Government website): https://development.delhi.gov.in/sites/default/files/development/pdf_files/seed_act-1966.pdf"
+   },
+   {
+    "claim": "The existing Seed Act was enacted in 1966; around 70 percent of seeds currently fall outside it; the proposed legislation provides for registration of all seeds and planting material in a national register; registration of traditional seeds will not be mandatory.",
+    "basis": "News On AIR, \"Farmers' rights fully protected under proposed new Seed Act: Agriculture Minister Shivraj Singh Chouhan\", 11 September 2026: https://newsonair.gov.in/farmers-rights-fully-protected-under-proposed-new-seed-act-agriculture-minister-shivraj-singh-chouhan/"
+   }
+  ]
+ },
+ {
+  "id": "n40A-5",
+  "point": "40A.5",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs relating to irrigation programmes:\n\n|  | Programme | Main focus |\n| --- | --- | --- |\n| 1. | Accelerated Irrigation Benefit Programme (AIBP) | Completing ongoing major and medium irrigation projects |\n| 2. | Har Khet Ko Pani | Subsidy to individual farmers for drip and sprinkler sets |\n| 3. | Watershed Development | Raising the output of rainfed and degraded lands |\n| 4. | Per Drop More Crop | Micro-irrigation such as drip and sprinkler systems |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The Pradhan Mantri Krishi Sinchayee Yojana (PMKSY), launched on 1 July 2015, has had separate parts for big projects, new water sources, watersheds and water saving on the farm.\n\n- **Pair 1: correct.** AIBP aims at the rapid completion of ongoing major and medium projects, including national projects.\n- **Pair 2: not correct.** It creates new water sources through minor irrigation (surface and groundwater) and repairs, renovates and restores water bodies.\n- **Pair 3: correct.** It works through integrated watershed management.\n- **Pair 4: correct.** It was part of PMKSY from 2015-16 to 2021-22 and is part of PM-RKVY since 2022-23. Small and marginal farmers get 55 per cent assistance and others 45 per cent.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs relating to irrigation programmes:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Accelerated Irrigation Benefit Programme (AIBP) – Completing ongoing major and medium irrigation projects",
+     "truth": true,
+     "why": "AIBP aims at the rapid completion of ongoing major and medium projects, including national projects."
+    },
+    {
+     "label": "2",
+     "text": "Har Khet Ko Pani – Subsidy to individual farmers for drip and sprinkler sets",
+     "truth": false,
+     "why": "It creates new water sources through minor irrigation (surface and groundwater) and repairs, renovates and restores water bodies."
+    },
+    {
+     "label": "3",
+     "text": "Watershed Development – Raising the output of rainfed and degraded lands",
+     "truth": true,
+     "why": "It works through integrated watershed management."
+    },
+    {
+     "label": "4",
+     "text": "Per Drop More Crop – Micro-irrigation such as drip and sprinkler systems",
+     "truth": true,
+     "why": "It was part of PMKSY from 2015-16 to 2021-22 and is part of PM-RKVY since 2022-23. Small and marginal farmers get 55 per cent assistance and others 45 per cent."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Programme",
+    "Main focus"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "PMKSY launched on 1 July 2015; AIBP: rapid completion of ongoing major and medium irrigation projects; HKKP: new water sources through minor irrigation (surface and groundwater) and RRR schemes; Watershed Development: productive potential of rainfed and degraded lands; PDMC part of PMKSY 2015-16 to 2021-22 and of PM-RKVY from 2022-23, promoting drip and sprinkler; small and marginal farmers get 55 per cent and others 45 per cent assistance.",
+    "basis": "PIB, \"Pradhan Mantri Krishi Sinchayee Yojana (PMKSY): A Decade of Irrigation-Led Agricultural Transformation\", 30 June 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026630906701.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n40A-6",
+  "point": "40A.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to programmes of the Ministry of Jal Shakti, consider the following statements:\n\n1. Under the Jal Jeevan Mission as extended up to December 2028, the Centre meets the entire cost of rural drinking water schemes.\n\n2. Under the extended mission, a Gram Panchayat can declare itself \"Har Ghar Jal\" only after confirming that the State has put in place arrangements to run and maintain the water supply in the village.\n\n3. Under the Modernisation of Command Area Development and Water Management (M-CADWM), a sub-scheme of PMKSY approved in 2025, water from canals or other sources is to be taken to the farm gate through underground pressurised pipes.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Ministry runs both rural drinking water (Jal Jeevan Mission) and irrigation programmes such as M-CADWM.\n\n- **Statement 1: not correct.** Of the total outlay of ₹8.69 lakh crore approved in March 2026, the central assistance is ₹3.59 lakh crore.\n- **Statement 2: correct.** The restructured mission shifts the focus from building infrastructure to delivering a service.\n- **Statement 3: correct.** It uses SCADA and Internet of Things technology, and the irrigation assets are handed over to Water User Societies.\n\n**What changed after the book:** in March 2026 the Cabinet extended the Jal Jeevan Mission up to December 2028 and raised the central assistance from ₹2.08 lakh crore (approved in 2019-20) to ₹3.59 lakh crore.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to programmes of the Ministry of Jal Shakti, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the Jal Jeevan Mission as extended up to December 2028, the Centre meets the entire cost of rural drinking water schemes.",
+     "truth": false,
+     "why": "Of the total outlay of ₹8.69 lakh crore approved in March 2026, the central assistance is ₹3.59 lakh crore."
+    },
+    {
+     "label": "2",
+     "text": "Under the extended mission, a Gram Panchayat can declare itself \"Har Ghar Jal\" only after confirming that the State has put in place arrangements to run and maintain the water supply in the village.",
+     "truth": true,
+     "why": "The restructured mission shifts the focus from building infrastructure to delivering a service."
+    },
+    {
+     "label": "3",
+     "text": "Under the Modernisation of Command Area Development and Water Management (M-CADWM), a sub-scheme of PMKSY approved in 2025, water from canals or other sources is to be taken to the farm gate through underground pressurised pipes.",
+     "truth": true,
+     "why": "It uses SCADA and Internet of Things technology, and the irrigation assets are handed over to Water User Societies."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Cabinet approved extension of JJM up to December 2028, reorienting it from infrastructure creation to service delivery; total outlay ₹8.69 lakh crore with total central assistance of ₹3.59 lakh crore, up from ₹2.08 lakh crore approved in 2019-20; a Gram Panchayat shall declare itself \"Har Ghar Jal\" only upon confirmation that adequate in-village operation and maintenance mechanisms have been established by the State Government.",
+    "basis": "PIB, \"Cabinet approves extension of Jal Jeevan Mission (JJM) period up to December 2028 with enhanced outlay and restructured implementation focusing on structural reforms in rural drinking water supply sector under JJM 2.0\", 10 March 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2237548"
+   },
+   {
+    "claim": "M-CADWM supplies irrigation water from existing canals or other sources to the farm gate up to 1 ha with underground pressurised piped irrigation, using SCADA and Internet of Things technology; Irrigation Management Transfer to Water User Societies.",
+    "basis": "PMIndia, \"Cabinet approves Modernization of Command Area Development and Water Management as a sub-scheme of Pradhan Mantri Krishi Sinchayee Yojana for the period 2025-2026\": https://www.pmindia.gov.in/en/news_updates/cabinet-approves-modernization-of-command-area-development-and-water-management-as-a-sub-scheme-of-pradhan-mantri-krishi-sinchayee-yojana-for-the-period-2025-2026/"
+   },
+   {
+    "claim": "The Cabinet approved M-CADWM on 09.04.2025 as a sub-scheme of PMKSY for 2025-26 to undertake pilot projects (Ministry of Jal Shakti).",
+    "basis": "PIB, Ministry of Jal Shakti, \"Modernisation of Command Area Development and Water Management\", 1 December 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2197174"
+   }
+  ]
+ },
+ {
+  "id": "n40A-7",
+  "point": "40A.7",
+  "asOf": "2026-12-22",
+  "stem": "With reference to fertilisers in India, consider the following statements:\n\n1. Nano DAP has been notified under the Fertiliser Control Order, 1985.\n\n2. Under \"One Nation One Fertiliser\", subsidised fertilisers are sold under the single brand name \"Bharat\".\n\n3. Nano urea is meant to be mixed into the soil at sowing in place of the whole basal dose of conventional urea.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Nano urea is sprayed on the leaves; it reduces, but does not replace, the use of granular urea.\n\n- **Statement 1: correct.** It was notified on the basis of bio-efficacy trials and toxicology tests.\n- **Statement 2: correct.** Bags show \"Bharat Urea\", \"Bharat DAP\" or \"Bharat NPK\", with the company's name in smaller print.\n- **Statement 3: not correct.** It is sprayed on the leaves along with the recommended basal dose of conventional fertilisers. The Department of Fertilizers cites trials with comparable yields and 25 to 50 per cent less urea, and concerns at higher substitution such as 50 per cent in low-fertility soils.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to fertilisers in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Nano DAP has been notified under the Fertiliser Control Order, 1985.",
+     "truth": true,
+     "why": "It was notified on the basis of bio-efficacy trials and toxicology tests."
+    },
+    {
+     "label": "2",
+     "text": "Under \"One Nation One Fertiliser\", subsidised fertilisers are sold under the single brand name \"Bharat\".",
+     "truth": true,
+     "why": "Bags show \"Bharat Urea\", \"Bharat DAP\" or \"Bharat NPK\", with the company's name in smaller print."
+    },
+    {
+     "label": "3",
+     "text": "Nano urea is meant to be mixed into the soil at sowing in place of the whole basal dose of conventional urea.",
+     "truth": false,
+     "why": "It is sprayed on the leaves along with the recommended basal dose of conventional fertilisers. The Department of Fertilizers cites trials with comparable yields and 25 to 50 per cent less urea, and concerns at higher substitution such as 50 per cent in low-fertility soils."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Government of India has notified Nano DAP under the Fertilizer Control Order (FCO) 1985 on the basis of the bio efficacy trials and toxicology tests.",
+    "basis": "PIB, Ministry of Chemicals and Fertilizers, \"Nano Urea is made available at Pradhan Mantri Kisan Samridhi Kendras\", 6 December 2024: https://pib.gov.in/PressReleasePage.aspx?PRID=2081467"
+   },
+   {
+    "claim": "One Nation One Fertilizer uses a single brand name \"Bharat\" for all subsidised fertilizers; packaging shows \"Bharat Urea\", \"Bharat DAP\" or \"Bharat NPK\" with the company name in a smaller font.",
+    "basis": "PIB, \"AmritKaal: Empowering India's Farmers Through Strategic Fertilizer Policy\", 3 August 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc202583598601.pdf"
+   },
+   {
+    "claim": "Nano Urea as a foliar spray, along with the recommended basal dose of conventional fertilizers, can achieve comparable yields while reducing urea consumption by 25-50 per cent; concerns about inconsistent performance at higher substitution levels such as 50 per cent, particularly in low-fertility soils.",
+    "basis": "PIB, Department of Fertilizers, \"Government Highlights Significant Progress in Nano-Fertilizer Adoption and Drone-Led Agricultural Transformation\", 20 March 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2242958"
+   }
+  ]
+ },
+ {
+  "id": "n40A-8",
+  "point": "40A.8",
+  "asOf": "2026-12-22",
+  "stem": "Under the Insecticides Act, 1968, a person who wishes to manufacture or import an insecticide in India applies for its registration to",
+  "options": {
+   "a": "the Registration Committee set up under the Act",
+   "b": "the Central Insecticides Board set up under the Act",
+   "c": "the Food Safety and Standards Authority of India",
+   "d": "the agriculture department of the State where it will be sold"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Section 9 of the Act says such a person may apply to the Registration Committee. Under section 5, the Committee registers insecticides after scrutinising their formulae and verifying the claims about their efficacy and safety to human beings and animals.\n\nThe Central Insecticides Board (section 4) advises the Central and State Governments on technical matters under the Act; it does not register insecticides. Registration under section 9 is done by the central Committee, not by a food regulator or a State department. A draft Pesticides Management Bill, 2025, put out for public comment in January 2026, is meant to replace the 1968 Act and the Insecticides Rules, 1971; until such a law is made, the 1968 Act applies.",
+  "facts": [
+   {
+    "claim": "Section 4: Central Insecticides Board to advise the Central Government and State Governments on technical matters; section 5: Registration Committee to register insecticides after scrutinizing their formulae and verifying claims as regards their efficacy and safety to human beings and animals; section 9(1): any person desiring to import or manufacture any insecticide may apply to the Registration Committee.",
+    "basis": "Insecticides Act, 1968 (Act 46 of 1968), sections 4, 5 and 9 (text on the Delhi Government website): https://development.delhi.gov.in/sites/default/files/development/pdf_files/the_insecticidesact-1968.pdf"
+   },
+   {
+    "claim": "The draft Pesticides Management Bill, 2025 is intended to replace the Insecticides Act, 1968 and the Insecticides Rules, 1971; public feedback invited.",
+    "basis": "News On AIR, \"Govt invites public feedback on Draft Pesticides Management Bill 2025\", 7 January 2026: https://www.newsonair.gov.in/govt-invites-public-feedback-on-draft-pesticides-management-bill-2025"
+   }
+  ]
+ },
+ {
+  "id": "n40A-9",
+  "point": "40A.9",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Paramparagat Krishi Vikas Yojana (PKVY), consider the following statements:\n\n1. Farmers take up organic farming under it in clusters of 20 hectares.\n\n2. Of the assistance of ₹31,500 per hectare over three years, ₹15,000 for organic inputs is paid to farmers by direct benefit transfer.\n\n3. Under the Participatory Guarantee System for India (PGS-India), produce is certified by accredited third-party agencies of the Ministry of Commerce and Industry.\n\n4. Large Area Certification is meant for areas that have recently given up chemical farming.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "PKVY, launched in 2015, promotes organic farming in groups and pays for inputs, certification and marketing.\n\n- **Statement 1: correct.** Grouping cuts costs and keeps standards uniform.\n- **Statement 2: correct.** The rest goes to marketing and branding (₹4,500), certification (₹3,000) and training (₹9,000).\n- **Statement 3: not correct.** That is certification under the National Programme for Organic Production (NPOP), mainly for exports. PGS-India, under the Ministry of Agriculture, is a peer system in which farmers inspect one another, mainly for the domestic market.\n- **Statement 4: not correct.** It is meant for areas where chemical farming has never been practised, such as tribal belts and islands, and cuts the conversion period from 2 to 3 years to a few months.\n\nA farmer can be assisted for a holding of up to 2 hectares.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Paramparagat Krishi Vikas Yojana (PKVY), consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Farmers take up organic farming under it in clusters of 20 hectares.",
+     "truth": true,
+     "why": "Grouping cuts costs and keeps standards uniform."
+    },
+    {
+     "label": "2",
+     "text": "Of the assistance of ₹31,500 per hectare over three years, ₹15,000 for organic inputs is paid to farmers by direct benefit transfer.",
+     "truth": true,
+     "why": "The rest goes to marketing and branding (₹4,500), certification (₹3,000) and training (₹9,000)."
+    },
+    {
+     "label": "3",
+     "text": "Under the Participatory Guarantee System for India (PGS-India), produce is certified by accredited third-party agencies of the Ministry of Commerce and Industry.",
+     "truth": false,
+     "why": "That is certification under the National Programme for Organic Production (NPOP), mainly for exports. PGS-India, under the Ministry of Agriculture, is a peer system in which farmers inspect one another, mainly for the domestic market."
+    },
+    {
+     "label": "4",
+     "text": "Large Area Certification is meant for areas that have recently given up chemical farming.",
+     "truth": false,
+     "why": "It is meant for areas where chemical farming has never been practised, such as tribal belts and islands, and cuts the conversion period from 2 to 3 years to a few months."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "PKVY launched in 2015 under the National Mission for Sustainable Agriculture; groups of 20 hectares; ₹31,500 per hectare for three years: inputs ₹15,000 (DBT), marketing ₹4,500, certification ₹3,000, training ₹9,000; maximum landholding two hectares; NPOP third-party certification under the Ministry of Commerce and Industry for exports; PGS-India under the Ministry of Agriculture, peer inspections, mainly domestic market; Large Area Certification (2020-21) for regions where chemical farming has never been practised reduces conversion from 2-3 years to a few months.",
+    "basis": "PIB, \"PKVY: Nurturing Organic Farming in India\", October 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc2025106657801.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n40A-10",
+  "point": "40A.10",
+  "asOf": "2026-12-22",
+  "stem": "Under the National Mission on Natural Farming (NMNF), Bio-input Resource Centres (BRCs) are set up mainly to",
+  "options": {
+   "a": "test soil samples in each cluster and issue Soil Health Cards to its farmers",
+   "b": "certify the produce of natural farming clusters for export under the NPOP",
+   "c": "sell chemical fertilisers at subsidised rates during the years of transition",
+   "d": "supply ready-to-use natural farming inputs such as Jeevamrut and Beejamrut"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A BRC is a cluster-level enterprise that supplies ready-to-use natural farming bio-inputs, such as Beejamrut and Jeevamrut, to farmers who do not make them on their own farms, as alternatives to chemical fertilisers and pesticides. It also trains farmers in their use.\n\nSoil Health Cards come from a separate programme, and NPOP is third-party certification for exports, whereas NMNF gives farmers a simple certification system and common branding. NMNF, approved in November 2024 as a standalone Centrally Sponsored Scheme, was formed by scaling up Bharatiya Prakritik Krishi Paddhati (BPKP), a sub-scheme of PKVY that excluded synthetic chemical inputs. Farmers get an output-based incentive of ₹4,000 per acre a year for two years, for up to 1 acre.",
+  "facts": [
+   {
+    "claim": "NMNF approved as a standalone Centrally Sponsored Scheme; need-based 10,000 Bio-input Resource Centres to provide ready-to-use natural farming inputs; simple certification system and common branding.",
+    "basis": "PIB, Ministry of Agriculture and Farmers Welfare, \"Launch of National Mission on Natural Farming\", 25 November 2024: https://pib.gov.in/PressReleasePage.aspx?PRID=2077094"
+   },
+   {
+    "claim": "A BRC is a cluster-level enterprise that provides ready to use natural farming bio-inputs such as Beejamrut and Jeevamrut to farmers who may not make on-farm inputs, as alternatives to chemical fertilizers and pesticides; BRCs also give training and demonstrations; output based incentive of ₹4,000 per acre per year per farmer for 2 years (up to 1 acre).",
+    "basis": "PIB, Ministry of Agriculture and Farmers Welfare, \"Government Launches Twin Initiatives DDKY and National Mission on Natural Farming to Boost Productivity, Sustainability and Farmer Welfare\", 24 March 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2244625"
+   },
+   {
+    "claim": "BPKP, a sub-scheme of PKVY, emphasises exclusion of all synthetic chemical inputs; NMNF has been formulated by up-scaling BPKP.",
+    "basis": "PIB, Ministry of Agriculture and Farmers Welfare, \"Promotion of Natural Farming\", 21 March 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1909210"
+   },
+   {
+    "claim": "Third-party certification under NPOP of the Ministry of Commerce and Industry covers trading and exports.",
+    "basis": "PIB, \"PKVY: Nurturing Organic Farming in India\", October 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc2025106657801.pdf"
+   },
+   {
+    "claim": "Soil Health Cards are issued under the Soil Health Card scheme launched in 2015.",
+    "basis": "PIB, Ministry of Agriculture and Farmers Welfare, \"Celebrating a Decade of Soil Health Cards: Swasth Dharaa, Khet Haraa\", 19 February 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/feb/doc2025218505001.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n40A-11",
+  "point": "40A.11",
+  "asOf": "2026-12-22",
+  "stem": "With reference to support for farm machinery, consider the following statements:\n\n1. Under the Sub-Mission on Agricultural Mechanization (SMAM), a small or marginal farmer gets the same rate of subsidy on a machine as other farmers.\n\n2. SMAM earmarks 30 per cent of its total funds for women farmers.\n\n3. Under the scheme approved in 2023 to give drones to women self-help groups, the Centre was to bear the full cost of each drone.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Machinery support leans towards small farmers and women, but beneficiaries still share the cost.\n\n- **Statement 1: not correct.** The subsidy for individual ownership is 40 per cent of the machine cost for general beneficiaries and 50 per cent for SC/ST farmers, small and marginal farmers and beneficiaries in the North-East.\n- **Statement 2: correct.** This aims to widen their access to machinery.\n- **Statement 3: not correct.** Central assistance was 80 per cent of the cost of the drone and accessories, up to ₹8 lakh, under a scheme for 2023-24 to 2025-26. The rest could be borrowed under the Agriculture Infrastructure Fund, with 3 per cent interest subvention.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to support for farm machinery, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the Sub-Mission on Agricultural Mechanization (SMAM), a small or marginal farmer gets the same rate of subsidy on a machine as other farmers.",
+     "truth": false,
+     "why": "The subsidy for individual ownership is 40 per cent of the machine cost for general beneficiaries and 50 per cent for SC/ST farmers, small and marginal farmers and beneficiaries in the North-East."
+    },
+    {
+     "label": "2",
+     "text": "SMAM earmarks 30 per cent of its total funds for women farmers.",
+     "truth": true,
+     "why": "This aims to widen their access to machinery."
+    },
+    {
+     "label": "3",
+     "text": "Under the scheme approved in 2023 to give drones to women self-help groups, the Centre was to bear the full cost of each drone.",
+     "truth": false,
+     "why": "Central assistance was 80 per cent of the cost of the drone and accessories, up to ₹8 lakh, under a scheme for 2023-24 to 2025-26. The rest could be borrowed under the Agriculture Infrastructure Fund, with 3 per cent interest subvention."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "SMAM, launched in 2014-15, covers 40 per cent of machine cost for general beneficiaries and 50 per cent for SC/ST farmers, small and marginal farmers and North-Eastern beneficiaries; it earmarks 30 percent of total funds for women farmers.",
+    "basis": "PIB, \"Sub-Mission on Agricultural Mechanization\", 9 July 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202679916301.pdf"
+   },
+   {
+    "claim": "Central Financial Assistance at 80 per cent of the cost of drone and accessories, up to ₹8 lakh, to women SHGs; the balance may be raised as a loan under AIF with interest subvention at 3 per cent.",
+    "basis": "PIB, \"Cabinet approves Central Sector Scheme for providing Drones to the Women Self Help Groups\", 29 November 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1980681"
+   }
+  ]
+ },
+ {
+  "id": "n40A-12",
+  "point": "40A.12",
+  "asOf": "2026-12-22",
+  "stem": "Under the Agriculture Infrastructure Fund (AIF), which runs from 2020-21 to 2032-33, the interest subvention of 3 per cent a year is given on a loan",
+  "options": {
+   "a": "of any amount, for the whole period of the loan",
+   "b": "of up to ₹2 crore, for a maximum of seven years",
+   "c": "of up to ₹2 crore, but only for the first two years of the loan",
+   "d": "only if the borrower is a cooperative society, with no upper limit"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "AIF is a ₹1 lakh crore financing facility for post-harvest and farm-gate infrastructure. Its loans carry interest subvention of 3 per cent a year up to ₹2 crore (on a bigger loan the subvention is limited to ₹2 crore), for at most 7 years.\n\nThe subvention is neither unlimited nor confined to two years, and it is open to many borrowers, such as PACS, farmer producer organisations, agri-entrepreneurs and start-ups. Loans of up to ₹2 crore also get credit guarantee cover under CGTMSE, with the fee paid by the Government.",
+  "facts": [
+   {
+    "claim": "Financing facility of ₹1,00,000 crore for projects at farm-gate and aggregation points (PACS, FPOs, agriculture entrepreneurs, start-ups etc.); interest subvention of 3 per cent per annum up to a limit of ₹2 crore, for a maximum period of 7 years; credit guarantee under CGTMSE for loans up to ₹2 crore, fee paid by the Government; operational from 2020-21 to 2032-33.",
+    "basis": "Agriculture Infrastructure Fund (Ministry of Agriculture and Farmers Welfare), \"Scheme Overview\": https://agriinfra.dac.gov.in/Home/SchemeOverview"
+   },
+   {
+    "claim": "AIF launched in 2020-21; interest subvention of 3% per annum up to ₹2 crore for a maximum of 7 years; scheme operational from 2020-21 to 2032-33.",
+    "basis": "PIB, Ministry of Agriculture and Farmers Welfare, \"Agricultural Infrastructure Fund\", 11 February 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2101845"
+   }
+  ]
+ },
+ {
+  "id": "n40A-13",
+  "point": "40A.13",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the management of paddy straw in north India, consider the following statements:\n\n1. Under the scheme on crop residue management in Punjab, Haryana, Uttar Pradesh and Delhi, farmers get 50 per cent of the cost of machines, and groups such as cooperatives, FPOs and panchayats get 80 per cent for custom hiring centres.\n\n2. Rules notified in 2023 require thermal power plants in the National Capital Region (NCR) and adjoining areas to burn pellets or briquettes made of crop residue along with coal.\n\n3. The Commission for Air Quality Management (CAQM) has directed Punjab and Haryana to make paddy straw pellets or briquettes compulsory in brick kilns in districts beyond the NCR.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Straw can be managed in the field (in-situ: mixed or mulched into the soil by machines) or taken out and used elsewhere (ex-situ: as pellets and briquettes in power plants and kilns).\n\n- **Statement 1: correct.** The scheme has run since 2018-19. Its 2025 guidelines run it as a part of the Rashtriya Krishi Vikas Yojana, also in Madhya Pradesh, with costs shared 60:40 by the Centre and the States (fully central in Delhi).\n- **Statement 2: correct.** The blend must be at least 5 per cent, failing which environmental compensation is charged.\n- **Statement 3: correct.** This is Direction No. 92 of 3 June 2025.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the management of paddy straw in north India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the scheme on crop residue management in Punjab, Haryana, Uttar Pradesh and Delhi, farmers get 50 per cent of the cost of machines, and groups such as cooperatives, FPOs and panchayats get 80 per cent for custom hiring centres.",
+     "truth": true,
+     "why": "The scheme has run since 2018-19. Its 2025 guidelines run it as a part of the Rashtriya Krishi Vikas Yojana, also in Madhya Pradesh, with costs shared 60:40 by the Centre and the States (fully central in Delhi)."
+    },
+    {
+     "label": "2",
+     "text": "Rules notified in 2023 require thermal power plants in the National Capital Region (NCR) and adjoining areas to burn pellets or briquettes made of crop residue along with coal.",
+     "truth": true,
+     "why": "The blend must be at least 5 per cent, failing which environmental compensation is charged."
+    },
+    {
+     "label": "3",
+     "text": "The Commission for Air Quality Management (CAQM) has directed Punjab and Haryana to make paddy straw pellets or briquettes compulsory in brick kilns in districts beyond the NCR.",
+     "truth": true,
+     "why": "This is Direction No. 92 of 3 June 2025."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Scheme on Crop Residue Management since 2018-19 for Punjab, Haryana, Uttar Pradesh and Delhi: 50% to farmers for machinery and 80% to rural entrepreneurs, cooperative societies, SHGs, FPOs and Panchayats for custom hiring centres; in-situ management means mulching or incorporating residue in the field by machinery; Environment (Utilisation of Crop Residue by Thermal Power Plants) Rules, 2023 mandate a minimum five per cent blend of crop residue pellets or briquettes with coal in plants in the NCR and adjoining areas, failing which environmental compensation; CAQM Direction No. 92 dated 03.06.2025 directed Punjab and Haryana to mandate paddy straw pellets or briquettes in all brick kilns in districts beyond NCR.",
+    "basis": "PIB, Ministry of Environment, Forest and Climate Change, \"Parliament Question: Major steps taken by Government to discourage and mitigate crop residue burning\", 16 March 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2240644"
+   },
+   {
+    "claim": "Crop Residue Management in the States of Punjab, Haryana, Uttar Pradesh, Madhya Pradesh and NCT of Delhi; implemented as a component of Rashtriya Krishi Vikas Yojana (RKVY); fund sharing 60:40 for Punjab, Haryana, Uttar Pradesh and Madhya Pradesh and 100:0 for NCT of Delhi; financial assistance @ 50% of the cost of machinery to farmers; 80% of the project cost for custom hiring centres.",
+    "basis": "Department of Agriculture & Farmers Welfare, \"Operational Guidelines for Crop Residue Management - 2025\" (copy on the Punjab Agricultural University site): https://www.pau.edu/content/banner/6757_2.pdf"
+   },
+   {
+    "claim": "In 2022 the crop residue management scheme was merged with SMAM; balers and rakes collect straw in bales for ex-situ use.",
+    "basis": "PIB, \"Guidelines for Providing One-Time Financial Assistance for Establishment of Paddy Straw Based Pelletisation and Torrefaction Plants\", 24 July 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1942108"
+   }
+  ]
+ },
+ {
+  "id": "n40A-14",
+  "point": "40A.14",
+  "asOf": "2026-12-22",
+  "stem": "With reference to farm measures announced in recent Union Budgets, consider the following statements:\n\n1. The Agriculture Accelerator Fund, announced in the Budget for 2023-24, was meant to give farmers interest-free crop loans through cooperative banks.\n\n2. Under PM-PRANAM, a State that uses less chemical fertiliser in a year than its average of the previous three years gets an incentive equal to half of the fertiliser subsidy so saved.\n\n3. Under the Mission for Aatmanirbharta in Pulses, announced in the Budget for 2025-26, NAFED and NCCF are to buy at the MSP all the tur, urad and masoor of farmers in participating States who register with them and enter into agreements, for four years.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Recent Budgets back rural agri-startups, reward States for cutting chemical fertiliser and seek self-reliance in pulses.\n\n- **Statement 1: not correct.** The Budget said the Fund would be set up to encourage agri-startups in rural areas.\n- **Statement 2: correct.** Of this grant, 95 per cent goes to the State and 5 per cent is kept for monitoring, awareness, research and rewards. PM-PRANAM was announced in the Budget for 2023-24.\n- **Statement 3: correct.** The purchase is made under the Price Support Scheme of PM-AASHA.\n\nThe Cabinet approved the pulses mission in October 2025 for 2025-26 to 2030-31.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to farm measures announced in recent Union Budgets, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Agriculture Accelerator Fund, announced in the Budget for 2023-24, was meant to give farmers interest-free crop loans through cooperative banks.",
+     "truth": false,
+     "why": "The Budget said the Fund would be set up to encourage agri-startups in rural areas."
+    },
+    {
+     "label": "2",
+     "text": "Under PM-PRANAM, a State that uses less chemical fertiliser in a year than its average of the previous three years gets an incentive equal to half of the fertiliser subsidy so saved.",
+     "truth": true,
+     "why": "Of this grant, 95 per cent goes to the State and 5 per cent is kept for monitoring, awareness, research and rewards. PM-PRANAM was announced in the Budget for 2023-24."
+    },
+    {
+     "label": "3",
+     "text": "Under the Mission for Aatmanirbharta in Pulses, announced in the Budget for 2025-26, NAFED and NCCF are to buy at the MSP all the tur, urad and masoor of farmers in participating States who register with them and enter into agreements, for four years.",
+     "truth": true,
+     "why": "The purchase is made under the Price Support Scheme of PM-AASHA."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Budget 2023-24: An Agriculture Accelerator Fund will be set up to encourage agri-startups in rural areas.",
+    "basis": "PRS Legislative Research, Union Budget 2023-24 Analysis: https://prsindia.org/budgets/parliament/union-budget-2023-24-analysis"
+   },
+   {
+    "claim": "PM-PRANAM gives incentives to States/UTs for reducing consumption of chemical fertilizers compared to the average of the previous three years, equal to 50% of the fertilizer subsidy saved; 95% of the grant to the State and 5% for monitoring, IEC, research, capacity building and rewards.",
+    "basis": "PIB, Department of Fertilizers, \"Government Promotes Balanced Use of Fertilizers and Sustainable Practices\" (subtitle: \"CCEA Approves PM-PRANAM to Promote Sustainable and Balanced Use of Fertilizers\"), 24 March 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2244397"
+   },
+   {
+    "claim": "Budget 2023-24: PM Programme for Restoration, Awareness, Nourishment and Amelioration of Mother Earth (PM-PRANAM) will be launched.",
+    "basis": "PRS Legislative Research, Union Budget 2023-24 Analysis: https://prsindia.org/budgets/parliament/union-budget-2023-24-analysis"
+   },
+   {
+    "claim": "A 6-year Mission for Aatmanirbharta in Pulses was announced in the FY 2025-26 Budget; NAFED and NCCF will undertake 100% procurement of tur, urad and masoor under PSS of PM-AASHA in participating states for four years from farmers who register and enter into agreements; approved for 2025-26 to 2030-31.",
+    "basis": "PMIndia, \"Union Cabinet Approves Mission for Aatmanirbharta in Pulses for 2025-26 to 2030-31\", 1 October 2025: https://www.pmindia.gov.in/en/news_updates/union-cabinet-approves-mission-for-aatmanirbharta-in-pulses-for-2025-26-to-2030-31/"
+   }
+  ]
+ }
+]

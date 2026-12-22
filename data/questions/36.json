@@ -1,0 +1,1187 @@
+[
+ {
+  "id": "n36-1",
+  "point": "36.1",
+  "asOf": "2026-12-22",
+  "stem": "Which one of the following groupings has both Myanmar and the Maldives among its members, but not Pakistan?",
+  "options": {
+   "a": "Shanghai Cooperation Organisation",
+   "b": "Colombo Plan",
+   "c": "Indian Ocean Rim Association",
+   "d": "South Asia Subregional Economic Cooperation"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The **South Asia Subregional Economic Cooperation (SASEC)** programme brings together Bangladesh, Bhutan, India, the Maldives, Myanmar, Nepal and Sri Lanka in a project-based partnership. The Maldives became a full member in May 2014 and Myanmar in February 2017. The Asian Development Bank (ADB) finances many SASEC projects.\n\nThe **Shanghai Cooperation Organisation** has Pakistan as a member, while it lists Myanmar and the Maldives only as dialogue partners. The **Colombo Plan** has all three among its 26 members; Pakistan is one of its founders of 1951. The **Indian Ocean Rim Association** includes the Maldives but neither Myanmar nor Pakistan.",
+  "facts": [
+   {
+    "claim": "The SASEC program brings together Bangladesh, Bhutan, India, Maldives, Myanmar, Nepal, and Sri Lanka in a project-based partnership. Maldives became a full SASEC member in May 2014; Myanmar in February 2017. 99 ADB-financed investment projects.",
+    "basis": "SASEC (South Asia Subregional Economic Cooperation), \"What is SASEC?\": https://www.sasec.asia/index.php?page=what-is-sasec"
+   },
+   {
+    "claim": "SCO member states include Pakistan; the Maldives and Myanmar are among the 15 dialogue partners.",
+    "basis": "Shanghai Cooperation Organisation, \"Observers and dialogue partners\", 6 March 2026: https://eng.sectsco.org/20260306/2185663.html"
+   },
+   {
+    "claim": "SCO has ten member states: Belarus, India, Iran, Kazakhstan, China, Kyrgyzstan, Pakistan, Russia, Tajikistan and Uzbekistan.",
+    "basis": "Shanghai Cooperation Organisation, \"About Shanghai Cooperation Organisation\": https://eng.sectsco.org/20170110/192193.html"
+   },
+   {
+    "claim": "The Colombo Plan was established on 1 July 1951 by Australia, Canada, India, Pakistan, New Zealand, Sri Lanka and the UK; it has 26 member countries, including Maldives and Myanmar.",
+    "basis": "The Colombo Plan, \"Member Countries\": https://colombo-plan.org/member-countries/"
+   },
+   {
+    "claim": "IORA has 23 member states: Australia, Bangladesh, Comoros, France, India, Indonesia, Iran, Kenya, Madagascar, Malaysia, Maldives, Mauritius, Mozambique, Oman, Seychelles, Singapore, Somalia, South Africa, Sri Lanka, Tanzania, Thailand, the UAE and Yemen.",
+    "basis": "Australian Government, DFAT, \"Indian Ocean Rim Association (IORA)\": https://www.dfat.gov.au/international-relations/regional-architecture/indian-ocean/indian-ocean-rim-association"
+   }
+  ]
+ },
+ {
+  "id": "n36-2",
+  "point": "36.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Shanghai Cooperation Organisation (SCO), consider the following statements:\n\n1. Belarus is a member state of the SCO.\n\n2. Mongolia is a member state of the SCO.\n\n3. Laos, a member of the Association of Southeast Asian Nations (ASEAN), was granted the status of an SCO dialogue partner at the SCO summit in Tianjin in 2025.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The SCO has **ten member states**: Belarus, China, India, Iran, Kazakhstan, Kyrgyzstan, Pakistan, Russia, Tajikistan and Uzbekistan. Other countries are linked to it with a lesser status; its website lists two observers and 15 dialogue partners. India and Pakistan became full members in 2017.\n\n- **Statement 1: correct.** Belarus **joined as a member state in 2024**, making ten members.\n- **Statement 2: not correct.** Mongolia is **not a member**; the SCO lists it as an **observer**, a status it has held since 2004.\n- **Statement 3: correct.** By a decision of **1 September 2025**, taken at the Tianjin summit, the SCO granted Laos the status of **dialogue partner**; the memorandum was signed in Beijing on 10 July 2026.\n\nAt the summit in Bishkek on 1 September 2026, the chairmanship for 2026-27 passed to Pakistan. **What changed after the book:** Laos was granted dialogue partner status.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Shanghai Cooperation Organisation (SCO), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Belarus is a member state of the SCO.",
+     "truth": true,
+     "why": "Belarus **joined as a member state in 2024**, making ten members."
+    },
+    {
+     "label": "2",
+     "text": "Mongolia is a member state of the SCO.",
+     "truth": false,
+     "why": "Mongolia is **not a member**; the SCO lists it as an **observer**, a status it has held since 2004."
+    },
+    {
+     "label": "3",
+     "text": "Laos, a member of the Association of Southeast Asian Nations (ASEAN), was granted the status of an SCO dialogue partner at the SCO summit in Tianjin in 2025.",
+     "truth": true,
+     "why": "By a decision of **1 September 2025**, taken at the Tianjin summit, the SCO granted Laos the status of **dialogue partner**; the memorandum was signed in Beijing on 10 July 2026."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "10 member states: Belarus, India, Iran, Kazakhstan, China, Kyrgyzstan, Pakistan, Russia, Tajikistan and Uzbekistan. In 2017, full membership was granted to India and Pakistan. In 2024, Belarus joined the SCO as a member state.",
+    "basis": "Shanghai Cooperation Organisation, \"About Shanghai Cooperation Organisation\": https://eng.sectsco.org/20170110/192193.html"
+   },
+   {
+    "claim": "Two countries have observer status: Afghanistan and Mongolia (observer since 17 June 2004). 15 dialogue partners: Azerbaijan, Armenia, Bahrain, Egypt, Cambodia, Qatar, Kuwait, Laos, the Maldives, Myanmar, Nepal, the UAE, Saudi Arabia, Türkiye and Sri Lanka. Laos received dialogue partner status per Decision No 3 dated 1 September 2025; the memorandum was signed on 10 July 2026 in Beijing.",
+    "basis": "Shanghai Cooperation Organisation, \"Observers and dialogue partners\", 6 March 2026: https://eng.sectsco.org/20260306/2185663.html"
+   },
+   {
+    "claim": "At the 25th Council of Heads of State in Tianjin (1 September 2025), a decision was taken to grant Laos the status of SCO Dialogue Partner.",
+    "basis": "Shanghai Cooperation Organisation, \"25th Council of Heads of SCO Member States and the SCO plus in Tianjin\", 1 September 2025: https://eng.sectsco.org/20250901/1963431.html"
+   },
+   {
+    "claim": "ASEAN members include Brunei Darussalam, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand...",
+    "basis": "APEC, \"Our members\": https://apec.org/who-we-are/our-members"
+   },
+   {
+    "claim": "The 26th CHS meeting was held on 1 September 2026 in Bishkek; the chairmanship for 2026-2027 was passed to Pakistan.",
+    "basis": "Shanghai Cooperation Organisation, \"The 26th Meeting of the Council of Heads of State of the SCO Member States and the 'SCO Plus' Meeting Held in Kyrgyzstan\", 1 September 2026: https://eng.sectsco.org/20260901/2493609.html"
+   }
+  ]
+ },
+ {
+  "id": "n36-3",
+  "point": "36.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Indian Ocean Rim Association (IORA), consider the following statements:\n\n1. Its secretariat is in Mauritius.\n\n2. France is one of its member states.\n\n3. China and the United States are among its member states.\n\n4. Its decisions are taken by a two-thirds majority of the member states.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1, 2 and 3 only",
+   "b": "2 and 4 only",
+   "c": "1 and 2 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "IORA, set up on **7 March 1997**, is an intergovernmental organisation of countries around the Indian Ocean. Its highest decision-making body is the Council of Ministers, made up of the foreign ministers of the member states.\n\n- **Statement 1: correct.** The IORA Secretariat has its headquarters in **Ebene, Mauritius**.\n- **Statement 2: correct.** France is among the **23 member states**, as are Australia, Iran, South Africa and the UAE.\n- **Statement 3: not correct.** Both are among its **12 dialogue partners**, with the EU, Japan, Russia and the UK.\n- **Statement 4: not correct.** Decisions are reached by **consensus**, and commitments are voluntary.\n\n**What changed after the book:** India took over the chair for 2025-27 from Sri Lanka in November 2025, and hosted the 25th Council of Ministers in New Delhi on 27 November 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Indian Ocean Rim Association (IORA), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its secretariat is in Mauritius.",
+     "truth": true,
+     "why": "The IORA Secretariat has its headquarters in **Ebene, Mauritius**."
+    },
+    {
+     "label": "2",
+     "text": "France is one of its member states.",
+     "truth": true,
+     "why": "France is among the **23 member states**, as are Australia, Iran, South Africa and the UAE."
+    },
+    {
+     "label": "3",
+     "text": "China and the United States are among its member states.",
+     "truth": false,
+     "why": "Both are among its **12 dialogue partners**, with the EU, Japan, Russia and the UK."
+    },
+    {
+     "label": "4",
+     "text": "Its decisions are taken by a two-thirds majority of the member states.",
+     "truth": false,
+     "why": "Decisions are reached by **consensus**, and commitments are voluntary."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Secretariat has its headquarters in Ebene, Republic of Mauritius. The Council of Ministers is the highest decision-making body, comprising the Ministers of Foreign Affairs of all Member States.",
+    "basis": "IORA, \"Institutional Mechanisms\": https://iora.int/institutional-mechanisms"
+   },
+   {
+    "claim": "IORA has 23 member states (including France) and 12 dialogue partners: China, Egypt, European Union, Germany, Italy, Japan, Russia, Saudi Arabia, Türkiye, the Republic of Korea, the United Kingdom and the United States. India is the current Chair, having taken over from Sri Lanka as Chair (2025-27) on 12 November 2025. Decisions are reached by consensus and commitments are undertaken on a voluntary basis.",
+    "basis": "Australian Government, DFAT, \"Indian Ocean Rim Association (IORA)\": https://www.dfat.gov.au/international-relations/regional-architecture/indian-ocean/indian-ocean-rim-association"
+   },
+   {
+    "claim": "India hosts the 25th IORA Council of Ministers Meeting in New Delhi (27 November 2026). IORA was established on 7 March 1997.",
+    "basis": "News On AIR, \"India to host 25th IORA Council of Ministers Meeting in New Delhi today\", 27 November 2026: https://newsonair.gov.in/india-to-host-25th-iora-council-of-ministers-meeting-in-new-delhi-today/"
+   }
+  ]
+ },
+ {
+  "id": "n36-4",
+  "point": "36.4",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following countries:\n\n1. Ethiopia\n\n2. Nigeria\n\n3. Malaysia\n\n4. United Arab Emirates\n\nHow many of the above are full members of BRICS?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "BRICS now has **members** and **partner countries**, a category created at the Kazan summit of 2024. Partners may attend the summit and the foreign ministers' meeting and may endorse BRICS declarations.\n\n- **Country 1: a full member.** It became a **full member on 1 January 2024**, with Egypt, Iran and the UAE.\n- **Country 2: not a full member.** It is a **partner country**, one of nine that joined in January 2025.\n- **Country 3: not a full member.** It too has been a **partner country** since 1 January 2025.\n- **Country 4: a full member.** It became a **full member on 1 January 2024**.\n\nIndonesia joined as a full member in January 2025. **What changed after the book:** the Rio de Janeiro Declaration of July 2025 welcomed ten partner countries, including Viet Nam.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following countries:",
+   "ask": "How many of the above are full members of BRICS?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Ethiopia",
+     "truth": true,
+     "why": "It became a **full member on 1 January 2024**, with Egypt, Iran and the UAE."
+    },
+    {
+     "label": "2",
+     "text": "Nigeria",
+     "truth": false,
+     "why": "It is a **partner country**, one of nine that joined in January 2025."
+    },
+    {
+     "label": "3",
+     "text": "Malaysia",
+     "truth": false,
+     "why": "It too has been a **partner country** since 1 January 2025."
+    },
+    {
+     "label": "4",
+     "text": "United Arab Emirates",
+     "truth": true,
+     "why": "It became a **full member on 1 January 2024**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Egypt, Ethiopia, Iran and UAE became full members of BRICS from January 1, 2024. In January 2025, Indonesia joined as a full member, while Belarus, Bolivia, Kazakhstan, Cuba, Malaysia, Nigeria, Thailand, Uganda and Uzbekistan were inducted as partner countries.",
+    "basis": "The Tribune (ANI), \"BRICS welcomes Indonesia as member, and 10 partner countries, including Belarus, Malaysia\", 7 July 2025: https://www.tribuneindia.com/news/world/brics-welcomes-indonesia-as-member-and-10-partner-countries-including-belarus-malaysia"
+   },
+   {
+    "claim": "Belarus, Bolivia, Kazakhstan, Cuba, Malaysia, Thailand, Uganda, Uzbekistan and Nigeria were announced as partner countries as of January 1st, 2025, inaugurating the modality created at the Kazan Summit in October 2024. Partner countries are invited to the Summit and the Foreign Ministers' meeting and may endorse BRICS Summit Declarations and other final documents.",
+    "basis": "Government of Brazil (Planalto), \"Nine nations announced as BRICS 'partner countries'\", published 17 January 2025, updated 29 October 2026: https://www.gov.br/planalto/en/international-agenda/brics/nine-nations-announced-as-brics-2018partner-countries2019"
+   },
+   {
+    "claim": "We welcome the Republic of Indonesia as a BRICS member, as well as Belarus, Bolivia, Kazakhstan, Cuba, Nigeria, Malaysia, Thailand, Vietnam, Uganda and Uzbekistan as BRICS partner countries (6-7 July 2025).",
+    "basis": "Rio de Janeiro Declaration - Strengthening Global South Cooperation for a More Inclusive and Sustainable Governance, 6-7 July 2025 (on pmindia.gov.in): https://www.pmindia.gov.in/en/news_updates/rio-de-janeiro-declaration-strengthening-global-south-cooperation-for-a-more-inclusive-and-sustainable-governance/"
+   }
+  ]
+ },
+ {
+  "id": "n36-5",
+  "point": "36.5",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n1. In 2026, India held the chairship of BRICS for the fourth time.\n\n2. BRICS partner countries may endorse BRICS summit declarations.\n\n3. India is one of the Key Partners of the Organisation for Economic Co-operation and Development (OECD).\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "India is a founding member of BRICS. It is not a member of the OECD, but works closely with it as a **Key Partner**.\n\n- **Statement 1: correct.** India held it earlier in **2012, 2016 and 2021**, and took up its fourth chairship on 1 January 2026; the 18th summit met in New Delhi on 12-13 September 2026.\n- **Statement 2: correct.** Partners are invited to the summit and the foreign ministers' meeting and **may endorse** summit declarations and other final documents.\n- **Statement 3: correct.** The OECD's **Key Partners** are Brazil, China, India, Indonesia and South Africa. India is **not** among the eight countries in the process of joining the OECD.\n\nChina holds the BRICS chairship in 2027. **What changed after the book:** India chaired BRICS in 2026, and the OECD Council welcomed the first Strategic Framework for OECD Co-operation with India in June 2025.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In 2026, India held the chairship of BRICS for the fourth time.",
+     "truth": true,
+     "why": "India held it earlier in **2012, 2016 and 2021**, and took up its fourth chairship on 1 January 2026; the 18th summit met in New Delhi on 12-13 September 2026."
+    },
+    {
+     "label": "2",
+     "text": "BRICS partner countries may endorse BRICS summit declarations.",
+     "truth": true,
+     "why": "Partners are invited to the summit and the foreign ministers' meeting and **may endorse** summit declarations and other final documents."
+    },
+    {
+     "label": "3",
+     "text": "India is one of the Key Partners of the Organisation for Economic Co-operation and Development (OECD).",
+     "truth": true,
+     "why": "The OECD's **Key Partners** are Brazil, China, India, Indonesia and South Africa. India is **not** among the eight countries in the process of joining the OECD."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "India is a founding member of BRICS and has previously held the Chairship in 2012, 2016 and 2021. It assumed its fourth BRICS Chairship on 1 January (2026).",
+    "basis": "News On AIR, \"India to host 18th BRICS Summit on Sept 12 & 13 in New Delhi\", 27 August 2026: https://newsonair.gov.in/india-to-host-18th-brics-summit-on-sept-12-13-in-new-delhi/"
+   },
+   {
+    "claim": "The Leaders met in New Delhi from 12 to 13 September 2026 for the XVIII BRICS Summit; full support to China for its BRICS Chairship in 2027.",
+    "basis": "BRICS New Delhi Declaration: Building for Resilience, Innovation, Cooperation and Sustainability, 12 September 2026 (on pmindia.gov.in): https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability-september-12-2026/"
+   },
+   {
+    "claim": "Partner countries are invited to participate in the Summit and the Foreign Ministers' meeting; they may also endorse BRICS Summit Declarations, BRICS Foreign Ministers' Joint Declarations, and other final documents.",
+    "basis": "Government of Brazil (Planalto), \"Nine nations announced as BRICS 'partner countries'\", published 17 January 2025, updated 29 October 2026: https://www.gov.br/planalto/en/international-agenda/brics/nine-nations-announced-as-brics-2018partner-countries2019"
+   },
+   {
+    "claim": "Eight countries are in the accession process: Brazil, Bulgaria, Croatia, Peru and Romania (from 2022) and Argentina, Indonesia and Thailand (from 2024). Key Partners: Brazil, China, India, Indonesia and South Africa. The first Strategic Framework for OECD Co-operation with India was welcomed by Council in June 2025.",
+    "basis": "OECD, \"Secretary-General's Report to Ministers on OECD Global Relations 2026\", C/MIN(2026)3, Meeting of the OECD Council at Ministerial Level, Paris, 3-4 June 2026 (copy published by the Austrian Federal Chancellery): https://www.bundeskanzleramt.gv.at/dam/jcr:5223d74c-2cfd-48c1-81ed-a4ca853d5c63/62_5_beilage_5_nb.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n36-6",
+  "point": "36.5",
+  "asOf": "2026-12-22",
+  "stem": "Which one of the following countries announced in April 2026 that it would leave both OPEC and the wider OPEC+ group, with effect from 1 May 2026?",
+  "options": {
+   "a": "Qatar",
+   "b": "Kuwait",
+   "c": "United Arab Emirates",
+   "d": "Oman"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The **United Arab Emirates (UAE)** said it would leave the Organization of the Petroleum Exporting Countries (OPEC) and OPEC+ from **1 May 2026**, after a review of its production policy and capacity. Abu Dhabi had joined OPEC in **1967**, before the UAE federation was formed in 1971.\n\n**Qatar** had left OPEC earlier. **Kuwait**, one of the five founders of OPEC at the Baghdad Conference of 1960, remains a member. **Oman** is not an OPEC member; it works with OPEC through OPEC+, which has brought in Russia and other producers since 2016.\n\n**What changed after the book:** the UAE's exit in 2026.",
+  "facts": [
+   {
+    "claim": "The UAE announced it will exit OPEC and the broader OPEC+ alliance, with the decision taking effect from May 1, 2026, following a comprehensive review of national production policy, capacity, and long-term economic priorities. The UAE joined OPEC in 1967 through Abu Dhabi and remained a member after the federation was formed in 1971.",
+    "basis": "News On AIR, \"UAE Announces Exit from OPEC, Decision to Take Effect from May 1, 2026\", 28 April 2026: https://newsonair.gov.in/uae-announces-exit-from-opec-decision-to-take-effect-from-may-1-2026/"
+   },
+   {
+    "claim": "OPEC was created at the Baghdad Conference in September 1960 by Iran, Iraq, Kuwait, Saudi Arabia and Venezuela. OPEC currently has 12 members, including, aside from the UAE: Algeria, Republic of the Congo, Equatorial Guinea, Gabon, Iran, Iraq, Kuwait, Libya, Nigeria, Saudi Arabia, and Venezuela. Since 2016, OPEC has cooperated with Russia, Azerbaijan, Kazakhstan, Bahrain, Brunei, Malaysia, Mexico, Oman, South Sudan and Sudan through OPEC+. Others to have withdrawn in recent years include Indonesia, Qatar, Ecuador, Angola and Gabon.",
+    "basis": "Al Jazeera, \"What are OPEC and OPEC+, and why has the UAE quit?\", 28 April 2026: https://www.aljazeera.com/economy/2026/4/28/what-are-opec-and-opec-and-why-has-the-uae-quit"
+   }
+  ]
+ },
+ {
+  "id": "n36-7",
+  "point": "36.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the G20 summit held at Doral, Miami, in December 2026, consider the following statements:\n\n1. Its Doral Declaration was endorsed by all the members of the G20.\n\n2. The declaration names the United Kingdom as the G20 host for 2027 and the Republic of Korea for 2028.\n\n3. Poland and Nigeria, which endorsed the declaration, are members of the G20.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The G20 has 21 members: **19 countries, the European Union and the African Union**. The host also invites guest countries, which may join in endorsing the leaders' declaration.\n\n- **Statement 1: not correct.** **Brazil declined to sign** it, and **South Africa**, a G20 member, was not invited, Al Jazeera reported. The declaration lists the African Union, the EU and 17 countries as endorsing members.\n- **Statement 2: correct.** It welcomes the host years of the **United Kingdom (2027), Korea (2028), Mexico (2029) and Saudi Arabia (2030)**.\n- **Statement 3: not correct.** They endorsed it as **guest countries**, along with others such as Egypt, Spain and Viet Nam. The four future hosts have committed to support Poland's participation as a guest.\n\n**What changed after the book:** the US hosted the G20 in 2026; the UK is the host for 2027.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the G20 summit held at Doral, Miami, in December 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its Doral Declaration was endorsed by all the members of the G20.",
+     "truth": false,
+     "why": "**Brazil declined to sign** it, and **South Africa**, a G20 member, was not invited, Al Jazeera reported. The declaration lists the African Union, the EU and 17 countries as endorsing members."
+    },
+    {
+     "label": "2",
+     "text": "The declaration names the United Kingdom as the G20 host for 2027 and the Republic of Korea for 2028.",
+     "truth": true,
+     "why": "It welcomes the host years of the **United Kingdom (2027), Korea (2028), Mexico (2029) and Saudi Arabia (2030)**."
+    },
+    {
+     "label": "3",
+     "text": "Poland and Nigeria, which endorsed the declaration, are members of the G20.",
+     "truth": false,
+     "why": "They endorsed it as **guest countries**, along with others such as Egypt, Spain and Viet Nam. The four future hosts have committed to support Poland's participation as a guest."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "We, the Leaders of the African Union, Argentina, Australia, Canada, China, the European Union, France, Germany, India, Indonesia, Italy, Japan, Mexico, the Republic of Korea, Russia, Saudi Arabia, Türkiye, the United Kingdom, and the United States ... are pleased to be joined by Armenia, Azerbaijan, Egypt, Finland, Ireland, Kazakhstan, Kenya, the Netherlands, Nigeria, Norway, Poland, Qatar, Singapore, Spain, the United Arab Emirates, Uzbekistan, and Vietnam in endorsing this declaration. We welcome the upcoming G20 host years of the United Kingdom, the Republic of Korea, Mexico, and Saudi Arabia in 2027, 2028, 2029, and 2030; these four countries have committed to support Poland's participation as a guest country.",
+    "basis": "The White House, \"Doral Declaration\", December 2026: https://whitehouse.gov/presidential-actions/2026/12/doral-declaration"
+   },
+   {
+    "claim": "Brazil was a notable exception, declining to sign onto the document. G20 member South Africa was not invited to the gathering. The US will hand over the G20 presidency to the United Kingdom.",
+    "basis": "Al Jazeera, \"Ukraine, AI, energy security dominate final day of G20 discussions\", 15 December 2026: https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
+   },
+   {
+    "claim": "The Doral Declaration was adopted at the G20 Leaders' Summit in Miami, Florida, hosted by US President Donald Trump.",
+    "basis": "News On AIR, \"G20 Leaders Adopt Doral Declaration on Economic Growth and Energy Abundance\", 16 December 2026: https://newsonair.gov.in/g20-leaders-adopt-doral-declaration-on-economic-growth-and-energy-abundance/"
+   }
+  ]
+ },
+ {
+  "id": "n36-8",
+  "point": "36.6",
+  "stem": "The G20 New Delhi Leaders' Declaration of September 2023 refers to several outcomes of India's presidency. Consider the following pairs:\n\n|  | Outcome | Subject |\n| --- | --- | --- |\n| 1. | Deccan High-Level Principles | Food security and nutrition |\n| 2. | Chennai High-Level Principles | Digitalisation of trade documents |\n| 3. | Jaipur Call for Action | Access of small businesses to information |\n| 4. | Goa Roadmap | Tourism |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The declaration, adopted on 9 September 2023, welcomes or takes note of several sets of principles and roadmaps from the meetings held during India's presidency.\n\n- **Pair 1: correct.** Leaders committed to food security and nutrition in line with the **Deccan High-Level Principles**.\n- **Pair 2: not correct.** The **Chennai** principles are for a **sustainable and resilient blue (ocean-based) economy**; the principles on digitalisation of trade documents carry no city's name.\n- **Pair 3: correct.** It aims at **enhancing the access of Micro, Small and Medium Enterprises (MSMEs) to information**, to help them join international trade.\n- **Pair 4: correct.** Leaders took note of the **Goa Roadmap for Tourism** as one of the vehicles for achieving the Sustainable Development Goals.\n\nThe **Gandhinagar Implementation Roadmap** concerns land degradation; leaders only noted the discussions on it.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "The G20 New Delhi Leaders' Declaration of September 2023 refers to several outcomes of India's presidency. Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Deccan High-Level Principles – Food security and nutrition",
+     "truth": true,
+     "why": "Leaders committed to food security and nutrition in line with the **Deccan High-Level Principles**."
+    },
+    {
+     "label": "2",
+     "text": "Chennai High-Level Principles – Digitalisation of trade documents",
+     "truth": false,
+     "why": "The **Chennai** principles are for a **sustainable and resilient blue (ocean-based) economy**; the principles on digitalisation of trade documents carry no city's name."
+    },
+    {
+     "label": "3",
+     "text": "Jaipur Call for Action – Access of small businesses to information",
+     "truth": true,
+     "why": "It aims at **enhancing the access of Micro, Small and Medium Enterprises (MSMEs) to information**, to help them join international trade."
+    },
+    {
+     "label": "4",
+     "text": "Goa Roadmap – Tourism",
+     "truth": true,
+     "why": "Leaders took note of the **Goa Roadmap for Tourism** as one of the vehicles for achieving the Sustainable Development Goals."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Outcome",
+    "Subject"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "We commit to enhance global food security and nutrition for all in line with the G20 Deccan High-Level Principles on Food Security and Nutrition 2023.",
+    "basis": "G20 New Delhi Leaders' Declaration, 9 September 2023 (G20 Information Centre, University of Toronto): http://www.g20.utoronto.ca/2023/230909-declaration.html"
+   },
+   {
+    "claim": "Welcome the Chennai High-Level Principles for a Sustainable and Resilient Blue/Ocean-based Economy. Welcome the High-Level Principles on Digitalization of Trade Documents.",
+    "basis": "G20 New Delhi Leaders' Declaration, 9 September 2023 (G20 Information Centre, University of Toronto): http://www.g20.utoronto.ca/2023/230909-declaration.html"
+   },
+   {
+    "claim": "Welcome Jaipur Call for Action for enhancing MSMEs' access to information to promote the integration of MSMEs into international trade.",
+    "basis": "G20 New Delhi Leaders' Declaration, 9 September 2023 (G20 Information Centre, University of Toronto): http://www.g20.utoronto.ca/2023/230909-declaration.html"
+   },
+   {
+    "claim": "Take note of the Goa Roadmap for Tourism as one of the vehicles for achieving the SDGs.",
+    "basis": "G20 New Delhi Leaders' Declaration, 9 September 2023 (G20 Information Centre, University of Toronto): http://www.g20.utoronto.ca/2023/230909-declaration.html"
+   },
+   {
+    "claim": "Support the G20 ambition to reduce land degradation by 50% by 2040 ... and note the discussions on the Gandhinagar Implementation Roadmap and the Gandhinagar Information Platform.",
+    "basis": "G20 New Delhi Leaders' Declaration, 9 September 2023 (G20 Information Centre, University of Toronto): http://www.g20.utoronto.ca/2023/230909-declaration.html"
+   }
+  ]
+ },
+ {
+  "id": "n36-9",
+  "point": "36.7",
+  "stem": "The Rapid Response Mechanism against foreign threats to democracies, the Hiroshima AI Process on artificial intelligence and the Partnership for Global Infrastructure and Investment (PGII) are initiatives of",
+  "options": {
+   "a": "the Group of Twenty (G20)",
+   "b": "the Group of Seven (G7)",
+   "c": "the Organisation for Economic Co-operation and Development (OECD)",
+   "d": "the Quadrilateral Security Dialogue (Quad)"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "All three come from **G7** summits. The **G7 Rapid Response Mechanism** was set up by leaders at the 2018 summit in Charlevoix; Canada houses its permanent secretariat. The **Hiroshima AI Process** was launched in May 2023 following the G7 Hiroshima Summit. At Elmau in 2022, G7 leaders aimed to mobilise up to **USD 600 billion** over five years, with the **PGII** as their joint offer for quality infrastructure.\n\nThe G20 is a wider group that also includes emerging economies such as India and China. These three initiatives are not G20, OECD or Quad projects, though the G7 Rapid Response Mechanism also has associate members such as Australia and New Zealand.",
+  "facts": [
+   {
+    "claim": "The G7 RRM was established by Leaders at the 2018 G7 Summit in Charlevoix; RRM Canada houses its permanent secretariat. It includes all G7 members, including the EU, and six associate members (Australia, the Netherlands, New Zealand, Sweden, Poland, and NATO's Public Diplomacy Division), to counter foreign threats to democracies.",
+    "basis": "Global Affairs Canada, \"Rapid Response Mechanism Canada\": https://www.international.gc.ca/transparency-transparence/rapid-response-mechanism-mecanisme-reponse-rapide/index.aspx?lang=eng"
+   },
+   {
+    "claim": "The Hiroshima AI Process was launched in May 2023, following the Leaders' direction at the G7 Hiroshima Summit.",
+    "basis": "Ministry of Internal Affairs and Communications, Japan, \"Hiroshima AI Process\": https://www.soumu.go.jp/hiroshimaaiprocess/en/index.html"
+   },
+   {
+    "claim": "We have further shaped and implemented our Partnership for Global Infrastructure and Investment (PGII) as a joint offer to narrow the investment gap for quality infrastructure; we aim at collectively mobilising up to USD 600 billion in public and private investments over the next five years.",
+    "basis": "G7 Leaders' Communiqué, Elmau, 28 June 2022 (G7 Information Centre, University of Toronto): http://www.g8.utoronto.ca/summit/2022elmau/220628-communique.html"
+   },
+   {
+    "claim": "Doral Declaration endorsed by G20 leaders including China and India.",
+    "basis": "The White House, \"Doral Declaration\", December 2026: https://whitehouse.gov/presidential-actions/2026/12/doral-declaration"
+   }
+  ]
+ },
+ {
+  "id": "n36-10",
+  "point": "36.8",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the technology partnerships of India, consider the following statements:\n\n1. The India-US TRUST initiative, launched in February 2025, covers critical and emerging technologies in areas such as semiconductors, quantum and biotechnology.\n\n2. India was one of the countries that signed the original Pax Silica Declaration of December 2025.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Both are about **trusted technology supply chains**. TRUST was announced in the India-US Joint Statement issued during the Prime Minister's visit to Washington on 13 February 2025. Pax Silica, in the words of the Ministry of Electronics and Information Technology (MeitY), is about securing the full technology stack that will power the AI-driven global economy.\n\n- **Statement 1: correct.** TRUST (Transforming the Relationship Utilizing Strategic Technology) covers areas like **defence, artificial intelligence, semiconductors, quantum, biotechnology, energy and space**.\n- **Statement 2: not correct.** India was **not a signatory** of the original declaration. It **joined the US-led Pax Silica coalition** later, at the India AI Impact Summit 2026.\n\nUnder TRUST, the two countries also committed to build trusted supply chains for semiconductors, critical minerals, advanced materials and pharmaceuticals. **What changed after the book:** both are new since 2025.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the technology partnerships of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The India-US TRUST initiative, launched in February 2025, covers critical and emerging technologies in areas such as semiconductors, quantum and biotechnology.",
+     "truth": true,
+     "why": "TRUST (Transforming the Relationship Utilizing Strategic Technology) covers areas like **defence, artificial intelligence, semiconductors, quantum, biotechnology, energy and space**."
+    },
+    {
+     "label": "2",
+     "text": "India was one of the countries that signed the original Pax Silica Declaration of December 2025.",
+     "truth": false,
+     "why": "India was **not a signatory** of the original declaration. It **joined the US-led Pax Silica coalition** later, at the India AI Impact Summit 2026."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The leaders announced the launch of the U.S.-India TRUST (\"Transforming the Relationship Utilizing Strategic Technology\") initiative, to promote application of critical and emerging technologies in areas like defense, artificial intelligence, semiconductors, quantum, biotechnology, energy and space. As part of TRUST, they committed to build trusted and resilient supply chains, including for semiconductors, critical minerals, advanced materials and pharmaceuticals.",
+    "basis": "India - U.S. Joint Statement during the visit of Prime Minister of India to US (visit of 13 February 2025; posted 14 February 2025 on pmindia.gov.in): https://www.pmindia.gov.in/en/news_updates/india-u-s-joint-statement-during-the-visit-of-prime-minister-of-india-to-us/"
+   },
+   {
+    "claim": "On the last day of the India AI Impact Summit, India signed Pax Silica, a U.S.-led declaration. In the original Pax Silica Declaration signed in December 2025, India was not a signatory or even a participatory country.",
+    "basis": "Carnegie Endowment for International Peace, \"India Signs the Pax Silica—A Counter to Pax Sinica?\", March 2026: https://carnegieendowment.org/posts/2026/03/india-signs-the-pax-silicaa-counter-to-pax-sinica"
+   },
+   {
+    "claim": "On the fifth day of the India AI Impact Summit 2026, India formally joined the Pax Silica coalition, underscoring a shared commitment to securing the full technology stack that will power the AI-driven global economy.",
+    "basis": "Digital India (MeitY), \"India Joins Pax Silica at India AI Impact Summit 2026, Deepens Strategic Technology Cooperation with United States\": https://www.digitalindia.gov.in/press_release/india-joins-pax-silica-at-india-ai-impact-summit-2026-deepens-strategic-technology-cooperation-with-united-states/"
+   }
+  ]
+ },
+ {
+  "id": "n36-11",
+  "point": "36.9",
+  "asOf": "2026-12-22",
+  "stem": "FORGE, launched at a ministerial meeting in Washington in February 2026, is best described as",
+  "options": {
+   "a": "a cartel of lithium-producing countries of South America that fixes output quotas and export prices for its members",
+   "b": "a forum of partner countries, built on the Minerals Security Partnership, to cooperate on critical minerals",
+   "c": "a fund set up by the G20 to pay for the clean-up of abandoned mines in the developing countries of Africa and Asia",
+   "d": "a treaty under the International Energy Agency that obliges its members to hold emergency stocks of rare earth elements"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The **Forum on Resource Geostrategic Engagement (FORGE)** was unveiled at the first Critical Minerals Ministerial, hosted by the US Secretary of State on 4 February 2026 with 54 countries and the European Commission. It succeeds the US-led **Minerals Security Partnership (MSP)**; its partners are to work together at the policy and project levels for diversified, resilient and secure critical minerals supply chains.\n\nIt is not a producers' cartel, a G20 fund or a stockholding treaty. External Affairs Minister S. Jaishankar announced India's support for FORGE at the meeting.\n\n**What changed after the book:** FORGE was launched in 2026.",
+  "facts": [
+   {
+    "claim": "FORGE, or Forum on Resource Geostrategic Engagement, was announced after the inaugural Critical Minerals Ministerial; \"FORGE, which will be chaired by the Republic of Korea through June... building on the MSP, FORGE partners will collaborate at the policy and project levels to advance initiatives that strengthen diversified, resilient, and secure critical minerals supply chains\" (State Department fact sheet). Secretary of State Marco Rubio hosted the meeting, with officials from 54 countries and the European Commission, including India.",
+    "basis": "The Korea Herald (Yonhap), \"S. Korea to chair FORGE critical minerals initiative through June: State Dept.\", 5 February 2026: https://www.koreaherald.com/article/10670817"
+   },
+   {
+    "claim": "EAM S Jaishankar announced India's support for the new US-led FORGE initiative, a successor to the Mineral Security Partnership, at the Critical Minerals Ministerial in Washington DC.",
+    "basis": "Asianet Newsable (ANI), \"India backs new US-led critical minerals forum FORGE: Jaishankar\", 5 February 2026: https://newsable.asianetnews.com/amp/world/india-backs-new-usled-critical-minerals-forum-forge-jaishankar-articleshow-vg01vmd"
+   },
+   {
+    "claim": "FORGE was announced at the inaugural Critical Minerals Ministerial in Washington, DC (photo dated February 4, 2026).",
+    "basis": "Atlantic Council, \"US critical minerals policy goes collaborative with FORGE\", 12 February 2026: https://www.atlanticcouncil.org/dispatches/us-critical-minerals-policy-goes-collaborative-with-forge/"
+   }
+  ]
+ },
+ {
+  "id": "n36-12",
+  "point": "36.10",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the India-Middle East-Europe Economic Corridor (IMEC), consider the following statements:\n\n1. It is planned as two corridors: an east corridor linking India to the Arabian Gulf and a northern corridor linking the Gulf to Europe.\n\n2. Besides a railway, the participants intend to lay cables for electricity and digital connectivity and a pipe for exporting clean hydrogen along the route.\n\n3. The memorandum of understanding on IMEC sets out political commitments and does not create rights or obligations under international law.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The IMEC memorandum of understanding of **9 September 2023** was agreed by Saudi Arabia, the EU, India, the UAE, France, Germany, Italy and the US. Its planned ship-to-rail network is meant to let goods and services move between India, the UAE, Saudi Arabia, Jordan, Israel and Europe.\n\n- **Statement 1: correct.** The memorandum describes **two separate corridors**, east and northern, with a railway for ship-to-rail transit.\n- **Statement 2: correct.** Along the railway route, the participants intend to enable **electricity and digital cables** and a **clean hydrogen pipe**.\n- **Statement 3: correct.** The memorandum says so in as many words; it is the result of initial consultations.\n\nAnother infrastructure initiative is the EU's **Global Gateway**, its investment plan for digital, energy and transport connections around the world; the European Commission says it has mobilised more than €402 billion.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the India-Middle East-Europe Economic Corridor (IMEC), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is planned as two corridors: an east corridor linking India to the Arabian Gulf and a northern corridor linking the Gulf to Europe.",
+     "truth": true,
+     "why": "The memorandum describes **two separate corridors**, east and northern, with a railway for ship-to-rail transit."
+    },
+    {
+     "label": "2",
+     "text": "Besides a railway, the participants intend to lay cables for electricity and digital connectivity and a pipe for exporting clean hydrogen along the route.",
+     "truth": true,
+     "why": "Along the railway route, the participants intend to enable **electricity and digital cables** and a **clean hydrogen pipe**."
+    },
+    {
+     "label": "3",
+     "text": "The memorandum of understanding on IMEC sets out political commitments and does not create rights or obligations under international law.",
+     "truth": true,
+     "why": "The memorandum says so in as many words; it is the result of initial consultations."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Participants: Saudi Arabia, the EU, India, the UAE, France, Germany, Italy and the US. The IMEC will be comprised of two separate corridors, the east corridor connecting India to the Arabian Gulf and the northern corridor connecting the Arabian Gulf to Europe; a railway for ship-to-rail transit between India, the UAE, Saudi Arabia, Jordan, Israel, and Europe. Along the railway route, Participants intend to enable the laying of cable for electricity and digital connectivity, as well as pipe for clean hydrogen export. The MoU is the result of initial consultations; it sets forth political commitments and does not create rights or obligations under international law.",
+    "basis": "The White House (archived), \"Memorandum of Understanding on the Principles of an India - Middle East - Europe Economic Corridor\", 9 September 2023: https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/09/09/memorandum-of-understanding-on-the-principles-of-an-india-middle-east-europe-economic-corridor/"
+   },
+   {
+    "claim": "Global Gateway is the European Union's investment plan for global progress, bringing smart, clean and secure connections in digital, energy and transport; more than €402 billion in investments mobilised.",
+    "basis": "European Commission, International Partnerships, \"Global Gateway\": https://international-partnerships.ec.europa.eu/policies/global-gateway_en"
+   }
+  ]
+ },
+ {
+  "id": "n36-13",
+  "point": "36.11",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nOman and Bahrain are members of the Gulf Cooperation Council (GCC).\n\n**Statement II:**  \nEvery member of the GCC is also a member of OPEC.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Statement I is correct, but Statement II is not: belonging to the GCC, a grouping of six Gulf states, is separate from belonging to the oil producers' group OPEC.\n\n- **Statement I: correct.** The GCC's six members are Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the UAE; its charter places the headquarters in **Riyadh**.\n- **Statement II: not correct.** Of the six, only **Saudi Arabia and Kuwait** are in OPEC now. Oman and Bahrain work with it through OPEC+, Qatar left earlier, and the UAE left from 1 May 2026.\n\nThe **Organisation of Islamic Cooperation (OIC)** is much bigger: it has 57 member states and calls itself the second-largest intergovernmental organisation after the United Nations.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Oman and Bahrain are members of the Gulf Cooperation Council (GCC).",
+     "truth": true,
+     "why": "The GCC's six members are Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the UAE; its charter places the headquarters in **Riyadh**."
+    },
+    {
+     "label": "2",
+     "text": "Every member of the GCC is also a member of OPEC.",
+     "truth": false,
+     "why": "Of the six, only **Saudi Arabia and Kuwait** are in OPEC now. Oman and Bahrain work with it through OPEC+, Qatar left earlier, and the UAE left from 1 May 2026."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "GCC: United Arab Emirates, Kingdom of Bahrain, Kingdom of Saudi Arabia, Oman, Qatar, Kuwait. Charter: the headquarters of the GCC shall be located in Riyadh; the GCC shall consist of the six countries that participated in the Foreign Ministers' Meeting in Riyadh on February 4, 1981.",
+    "basis": "Gulf Cooperation Council Secretariat General, \"About Us\" (GCC Charter): https://www.gcc-sg.org/en/AboutUs/Pages/default.aspx"
+   },
+   {
+    "claim": "OPEC members aside from the UAE: Algeria, Republic of the Congo, Equatorial Guinea, Gabon, Iran, Iraq, Kuwait, Libya, Nigeria, Saudi Arabia, and Venezuela. OPEC+ partners include Bahrain and Oman. Qatar has withdrawn. The UAE's withdrawal effective on May 1.",
+    "basis": "Al Jazeera, \"What are OPEC and OPEC+, and why has the UAE quit?\", 28 April 2026: https://www.aljazeera.com/economy/2026/4/28/what-are-opec-and-opec-and-why-has-the-uae-quit"
+   },
+   {
+    "claim": "The UAE exits OPEC and OPEC+ from May 1, 2026.",
+    "basis": "News On AIR, \"UAE Announces Exit from OPEC, Decision to Take Effect from May 1, 2026\", 28 April 2026: https://newsonair.gov.in/uae-announces-exit-from-opec-decision-to-take-effect-from-may-1-2026/"
+   },
+   {
+    "claim": "The Organisation of Islamic Cooperation is the second-largest intergovernmental organisation after the United Nations with a membership of 57 states.",
+    "basis": "Organisation of Islamic Cooperation, About page: https://www.oic-oci.org/page/?p_id=52&p_ref=26&lan=en"
+   }
+  ]
+ },
+ {
+  "id": "n36-14",
+  "point": "36.12",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Report | Published by |\n| --- | --- | --- |\n| 1. | Global Gender Gap Report | World Economic Forum |\n| 2. | Global Risks Report | World Economic Forum |\n| 3. | Employment Outlook | OECD |\n| 4. | World Competitiveness Ranking | World Economic Forum |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1, 2 and 3 only",
+   "b": "1 and 2 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "The **World Economic Forum (WEF)**, founded in 1971, is an independent not-for-profit organisation headquartered in Geneva. Its reports include the Global Gender Gap Report, the Global Risks Report and the Future of Jobs Report.\n\n- **Pair 1: correct.** The WEF's Global Gender Gap Index has been published **since 2006**.\n- **Pair 2: correct.** The 2026 report, published in January 2026, was the **21st edition** of this annual WEF report.\n- **Pair 3: correct.** The **OECD Employment Outlook** gives an annual assessment of labour markets in OECD member countries.\n- **Pair 4: not correct.** It comes from **IMD**, a business school, through its World Competitiveness Center; the 2026 edition covers 70 economies.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Global Gender Gap Report – World Economic Forum",
+     "truth": true,
+     "why": "The WEF's Global Gender Gap Index has been published **since 2006**."
+    },
+    {
+     "label": "2",
+     "text": "Global Risks Report – World Economic Forum",
+     "truth": true,
+     "why": "The 2026 report, published in January 2026, was the **21st edition** of this annual WEF report."
+    },
+    {
+     "label": "3",
+     "text": "Employment Outlook – OECD",
+     "truth": true,
+     "why": "The **OECD Employment Outlook** gives an annual assessment of labour markets in OECD member countries."
+    },
+    {
+     "label": "4",
+     "text": "World Competitiveness Ranking – World Economic Forum",
+     "truth": false,
+     "why": "It comes from **IMD**, a business school, through its World Competitiveness Center; the 2026 edition covers 70 economies."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Report",
+    "Published by"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Since 1971...; the Forum is an independent, not-for-profit organization, headquartered in Geneva, Switzerland.",
+    "basis": "World Economic Forum, \"Who We Are\": https://www.weforum.org/about/world-economic-forum/"
+   },
+   {
+    "claim": "Published Jun 11, 2025: the Global Gender Gap Index annually benchmarks gender parity; since launching in 2006; the 19th edition covers 148 economies.",
+    "basis": "World Economic Forum, \"Global Gender Gap Report 2025\", published 11 June 2025: https://www.weforum.org/publications/global-gender-gap-report-2025/"
+   },
+   {
+    "claim": "Published Jan 14, 2026: The Global Risks Report 2026, the 21st edition of this annual report.",
+    "basis": "World Economic Forum, \"The Global Risks Report 2026\", published 14 January 2026: https://www.weforum.org/publications/global-risks-report-2026/"
+   },
+   {
+    "claim": "The OECD Employment Outlook provides an annual assessment of key labour market developments and prospects in OECD member countries.",
+    "basis": "Sweden Abroad (Sweden's delegation to the OECD and UNESCO), \"OECD Employment Outlook 2025\": https://www.swedenabroad.se/en/embassies/oecd-unesco/current/news/oecd-employment-outlook-2025/"
+   },
+   {
+    "claim": "IMD World Competitiveness Ranking: the 2026 edition, with coverage of 70 global economies (IMD World Competitiveness Center).",
+    "basis": "IMD, \"2026 World Competitiveness Ranking\" (IMD World Competitiveness Center): https://www.imd.org/centers/wcc/world-competitiveness-center/rankings/world-competitiveness-ranking/"
+   },
+   {
+    "claim": "The Future of Jobs Report 2025 is a World Economic Forum publication.",
+    "basis": "World Economic Forum, \"The Future of Jobs Report 2025\": https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+   }
+  ]
+ },
+ {
+  "id": "n36-15",
+  "point": "36.13",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following groupings:\n\n1. Asia-Pacific Economic Cooperation (APEC)\n\n2. Colombo Plan\n\n3. Conference on Interaction and Confidence Building Measures in Asia (CICA)\n\n4. Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP)\n\nHow many of the above groupings have India as a member?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "APEC is a framework for 21 economies of the Asia-Pacific region and the CPTPP a trans-Pacific trade agreement; India is in neither. It is, however, a founder of the Colombo Plan and a member of CICA.\n\n- **Grouping 1: India is not a member.** APEC has **21 member economies**, from Australia to Viet Nam; India is not one of them.\n- **Grouping 2: India is a member.** India is one of the **seven founders** of the Colombo Plan, set up on 1 July 1951; it now has 26 members.\n- **Grouping 3: India is a member.** India is among its member states, as are China and Pakistan.\n- **Grouping 4: India is not a member.** Its **12 parties** are Australia, Brunei, Canada, Chile, Japan, Malaysia, Mexico, New Zealand, Peru, Singapore, the UK and Viet Nam.\n\nChina chairs APEC in 2026. The Colombo Plan began as a Commonwealth initiative and now includes countries of ASEAN and SAARC (South Asian Association for Regional Cooperation).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following groupings:",
+   "ask": "How many of the above groupings have India as a member?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Asia-Pacific Economic Cooperation (APEC)",
+     "truth": false,
+     "why": "APEC has **21 member economies**, from Australia to Viet Nam; India is not one of them."
+    },
+    {
+     "label": "2",
+     "text": "Colombo Plan",
+     "truth": true,
+     "why": "India is one of the **seven founders** of the Colombo Plan, set up on 1 July 1951; it now has 26 members."
+    },
+    {
+     "label": "3",
+     "text": "Conference on Interaction and Confidence Building Measures in Asia (CICA)",
+     "truth": true,
+     "why": "India is among its member states, as are China and Pakistan."
+    },
+    {
+     "label": "4",
+     "text": "Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP)",
+     "truth": false,
+     "why": "Its **12 parties** are Australia, Brunei, Canada, Chile, Japan, Malaysia, Mexico, New Zealand, Peru, Singapore, the UK and Viet Nam."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "APEC: framework for economic cooperation among 21 economies; the 2026 chair is China. Members: Australia; Brunei; Canada; Chile; China; Hong Kong, China; Indonesia; Japan; Korea; Malaysia; Mexico; New Zealand; Papua New Guinea; Peru; Philippines; Russia; Singapore; Chinese Taipei; Thailand; United States; Viet Nam.",
+    "basis": "Ministry of Foreign Affairs of Japan, \"About APEC\", 2 April 2026: https://www.mofa.go.jp/ecm/apec/page24e_000286.html"
+   },
+   {
+    "claim": "The Colombo Plan was established on 1 July 1951 by Australia, Canada, India, Pakistan, New Zealand, Sri Lanka and the United Kingdom and has expanded to 26 member countries including non-Commonwealth countries and countries belonging to ASEAN and SAARC; at its inception it was a hallmark Commonwealth initiative.",
+    "basis": "The Colombo Plan, \"Member Countries\": https://colombo-plan.org/member-countries/"
+   },
+   {
+    "claim": "CICA Member States include China, India and Pakistan (29 states listed).",
+    "basis": "CICA (Conference on Interaction and Confidence Building Measures in Asia), \"Member States\": https://www.s-cica.org/index.php?view=page&t=member_states"
+   },
+   {
+    "claim": "CPTPP Commission members: Australia, Brunei Darussalam, Canada, Chile, Japan, Malaysia, Mexico, New Zealand, Peru, Singapore, the United Kingdom and Viet Nam.",
+    "basis": "GOV.UK, \"Joint ministerial statement for the 11th commission meeting of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP) 27 November, 2026\", published 27 November 2026: https://www.gov.uk/government/publications/cptpp-joint-ministerial-statement-from-the-11th-commission-meeting-27-november-2026/joint-ministerial-statement-for-the-11th-commission-meeting-of-the-comprehensive-and-progressive-agreement-for-trans-pacific-partnership-cptpp-27-no"
+   }
+  ]
+ },
+ {
+  "id": "n36-16",
+  "point": "36.14",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the multilateral export control regimes, consider the following statements:\n\n1. India became a partner of the Missile Technology Control Regime (MTCR) before it joined the Wassenaar Arrangement.\n\n2. Both India and China are participating governments of the Nuclear Suppliers Group (NSG).\n\n3. India joined the Australia Group, which seeks to prevent the spread of chemical and biological weapons through export controls, in 2018.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The four regimes divide the field: the **NSG** deals with nuclear technology, the **MTCR** with missiles, the **Australia Group** with chemical and biological weapons, and the **Wassenaar Arrangement** with conventional arms and dual-use goods.\n\n- **Statement 1: correct.** India joined the **MTCR in 2016** and the **Wassenaar Arrangement**, a regime for conventional arms and dual-use goods, in **December 2017**.\n- **Statement 2: not correct.** **China** has taken part **since 2004**, but India is **not** among the 48 participating governments.\n- **Statement 3: correct.** India became the group's **43rd member on 19 January 2018**; the group works through voluntary export controls.\n\nIndia has said it wants to join the NSG. When India joined the Australia Group, its Ministry of External Affairs said this would help to establish its credentials for the NSG; China had blocked India's attempt in June 2016, the Arms Control Association reported.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the multilateral export control regimes, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "India became a partner of the Missile Technology Control Regime (MTCR) before it joined the Wassenaar Arrangement.",
+     "truth": true,
+     "why": "India joined the **MTCR in 2016** and the **Wassenaar Arrangement**, a regime for conventional arms and dual-use goods, in **December 2017**."
+    },
+    {
+     "label": "2",
+     "text": "Both India and China are participating governments of the Nuclear Suppliers Group (NSG).",
+     "truth": false,
+     "why": "**China** has taken part **since 2004**, but India is **not** among the 48 participating governments."
+    },
+    {
+     "label": "3",
+     "text": "India joined the Australia Group, which seeks to prevent the spread of chemical and biological weapons through export controls, in 2018.",
+     "truth": true,
+     "why": "India became the group's **43rd member on 19 January 2018**; the group works through voluntary export controls."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "MTCR partners: India (2016).",
+    "basis": "MTCR, \"Partners\": https://www.mtcr.info/en/partners"
+   },
+   {
+    "claim": "The Participating States of the Wassenaar Arrangement include India; it covers transfers of conventional arms and dual-use goods and technologies.",
+    "basis": "The Wassenaar Arrangement, \"About Us\": https://www.wassenaar.org/about-us/"
+   },
+   {
+    "claim": "There are currently 48 Participating Governments of the NSG; the table of participants and years of adherence lists China (2004) and does not list India.",
+    "basis": "Nuclear Suppliers Group, \"Participants\": https://www.nuclearsuppliersgroup.org/en/about/participants"
+   },
+   {
+    "claim": "India became the Australia Group's 43rd member on Jan. 19 (2018). The Australia Group is dedicated to preventing the proliferation of biological and chemical weapons through voluntary export controls. It is the third nonproliferation consortium India joined, after the Wassenaar Arrangement (December 2017) and the MTCR, committed to limiting the spread of missiles (June 2016). MEA spokesperson Raveesh Kumar said the accession would help establish credentials for India to join the NSG, which restricts the spread of nuclear technology; China blocked India's last attempt in June 2016.",
+    "basis": "Arms Control Association, \"India Joins Australia Group\", Arms Control Today, March 2018: https://www.armscontrol.org/act/2018-03/news-briefs/india-joins-australia-group"
+   }
+  ]
+ },
+ {
+  "id": "n36-17",
+  "point": "36.15",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIndia and the Eurasian Economic Union (EAEU) are negotiating a free trade agreement and held their second round of talks in Moscow in June 2026.\n\n**Statement II:**  \nAs of 1 December 2026, the member states of the EAEU were Armenia, Belarus, Kazakhstan, Kyrgyzstan and Russia.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both statements are correct, but the second does **not explain** the first: who belongs to the EAEU says nothing about why it began trade talks with India.\n\n- **Statement I: correct.** The Eurasian Economic Commission says that by September 2026 two rounds had been held, the **second in June 2026 in Moscow**; on 10 September 2026, both sides agreed to hold the next full round in November.\n- **Statement II: correct.** These **five countries** make up the union; its permanent regulatory body, the Eurasian Economic Commission, started work on 2 February 2012.\n\nDecisions of the Commission are binding in the member states. Tajikistan is a member of the Collective Security Treaty Organization (CSTO), but not of the EAEU. **What changed after the book:** formal negotiations on an India-EAEU free trade agreement are now under way.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "India and the Eurasian Economic Union (EAEU) are negotiating a free trade agreement and held their second round of talks in Moscow in June 2026.",
+     "truth": true,
+     "why": "The Eurasian Economic Commission says that by September 2026 two rounds had been held, the **second in June 2026 in Moscow**; on 10 September 2026, both sides agreed to hold the next full round in November."
+    },
+    {
+     "label": "2",
+     "text": "As of 1 December 2026, the member states of the EAEU were Armenia, Belarus, Kazakhstan, Kyrgyzstan and Russia.",
+     "truth": true,
+     "why": "These **five countries** make up the union; its permanent regulatory body, the Eurasian Economic Commission, started work on 2 February 2012."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Andrey Slepnev and Piyush Goyal met on September 10 in New Delhi and discussed the progress of negotiations on a Free Trade Agreement between the EAEU and India; they agreed to hold the next full-fledged round in November. To date, there have been two rounds of negotiations; the second round took place in June 2026 in Moscow.",
+    "basis": "Eurasian Economic Commission, \"Andrey Slepnev and India's Minister of Commerce and Industry discussed progress of negotiations on Free Trade Agreement\", 11 September 2026: https://eec.eaeunion.org/en/news/andrey-slepnev-obsudil-ministrom-torgovli-i-promyshlennosti-indii-khod-peregovorov-po-soglasheniyu-o/"
+   },
+   {
+    "claim": "The EEC is the permanent regulatory body of the EAEU; it started work on February 2, 2012. Currently there are five EEC countries: Armenia, Belarus, Kazakhstan, the Kyrgyz Republic and the Russian Federation. Decisions of the Commission are obligatory for execution on the territory of the EAEU Member States.",
+    "basis": "Eurasian Economic Commission, \"Structure of the Commission\": https://eec.eaeunion.org/en/comission/about/"
+   },
+   {
+    "claim": "The Organization today includes Armenia, Belarus, Kazakhstan, the Kyrgyz Republic, the Russian Federation and Tajikistan.",
+    "basis": "Collective Security Treaty Organization, \"From the Treaty to the Organization\": https://en.odkb-csto.org/25years/"
+   }
+  ]
+ }
+]
