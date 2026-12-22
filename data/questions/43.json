@@ -1,0 +1,1051 @@
+[
+ {
+  "id": "n43-1",
+  "point": "43.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the measures for ease of doing business announced in the Union Budget 2023-24, consider the following statements:\n\n1. For business establishments required to have a Permanent Account Number (PAN), the PAN was to be used as the common identifier for all digital systems of specified government agencies.\n\n2. Under the proposed 'Unified Filing Process', information filed on a common portal was to be shared with all government agencies automatically, whatever the filer's choice.\n\n3. Under 'Vivad se Vishwas I', 95 per cent of the bid or performance security forfeited from MSMEs that had failed to execute contracts during the Covid period was to be returned to them.\n\n4. An 'Entity DigiLocker' was to be set up for MSMEs, large businesses and charitable trusts to store and share documents online.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 4 only",
+   "c": "1, 2, 3 and 4",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The speech recalled that **more than 39,000 compliances** had been reduced and **more than 3,400 legal provisions** decriminalised, and then proposed a series of further measures.\n\n- **Statement 1: correct.** The speech said this would bring ease of doing business and would be **facilitated through a legal mandate**.\n- **Statement 2: not correct.** The information was to be shared with other agencies **as per the filer's choice**, so that the same information need not be submitted separately to different agencies.\n- **Statement 3: correct.** The government and government undertakings were to return it. **'Vivad se Vishwas II'** was a separate voluntary settlement scheme for contractual disputes in which an arbitral award is under challenge in a court.\n- **Statement 4: correct.** It was meant for storing and sharing documents securely with authorities, regulators, banks and other business entities.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the measures for ease of doing business announced in the Union Budget 2023-24, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "For business establishments required to have a Permanent Account Number (PAN), the PAN was to be used as the common identifier for all digital systems of specified government agencies.",
+     "truth": true,
+     "why": "The speech said this would bring ease of doing business and would be **facilitated through a legal mandate**."
+    },
+    {
+     "label": "2",
+     "text": "Under the proposed 'Unified Filing Process', information filed on a common portal was to be shared with all government agencies automatically, whatever the filer's choice.",
+     "truth": false,
+     "why": "The information was to be shared with other agencies **as per the filer's choice**, so that the same information need not be submitted separately to different agencies."
+    },
+    {
+     "label": "3",
+     "text": "Under 'Vivad se Vishwas I', 95 per cent of the bid or performance security forfeited from MSMEs that had failed to execute contracts during the Covid period was to be returned to them.",
+     "truth": true,
+     "why": "The government and government undertakings were to return it. **'Vivad se Vishwas II'** was a separate voluntary settlement scheme for contractual disputes in which an arbitral award is under challenge in a court."
+    },
+    {
+     "label": "4",
+     "text": "An 'Entity DigiLocker' was to be set up for MSMEs, large businesses and charitable trusts to store and share documents online.",
+     "truth": true,
+     "why": "It was meant for storing and sharing documents securely with authorities, regulators, banks and other business entities."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Para 59: more than 39,000 compliances have been reduced and more than 3,400 legal provisions have been decriminalized; this Budget proposes a series of measures to unleash the potential of our economy. Para 64: for business establishments required to have a PAN, the PAN will be used as the common identifier for all digital systems of specified government agencies; it will be facilitated through a legal mandate. Para 65: a system of 'Unified Filing Process' will be set up to obviate separate submission of the same information to different agencies; filing on a common portal will be shared with other agencies as per filer's choice.",
+    "basis": "Budget 2023-2024, Speech of Nirmala Sitharaman, Minister of Finance, 1 February 2023: https://www.indiabudget.gov.in/budget2023-24/doc/Budget_Speech.pdf"
+   },
+   {
+    "claim": "Para 66: in cases of failure by MSMEs to execute contracts during the Covid period, 95 per cent of the forfeited amount relating to bid or performance security will be returned to them by government and government undertakings. Para 67: to settle contractual disputes wherein arbitral award is under challenge in a court, a voluntary settlement scheme will be introduced. Para 72: an Entity DigiLocker will be set up for use by MSMEs, large business and charitable trusts, for storing and sharing documents online securely with various authorities, regulators, banks and other business entities.",
+    "basis": "Budget 2023-2024, Speech of Nirmala Sitharaman, Minister of Finance, 1 February 2023: https://www.indiabudget.gov.in/budget2023-24/doc/Budget_Speech.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n43-2",
+  "point": "43.2",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Jan Vishwas (Amendment of Provisions) Act, 2023 amended 42 Central Acts and replaced imprisonment with monetary penalties for many minor violations.\n\n**Statement II:**  \nThe Jan Vishwas (Amendment of Provisions) Bill, 2025 was withdrawn in March 2026, and a fresh Bill passed in its place became the Jan Vishwas (Amendment of Provisions) Act, 2026.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both statements are correct, but the second does **not explain** the first: it describes a later round of the same reform, not the reason for the 2023 Act.\n\n- **Statement I: correct.** According to the Government, it decriminalised **183 provisions** by replacing imprisonment with monetary penalties and other administrative enforcement mechanisms. The Union Budget 2023-24 had mentioned the Bill for it.\n- **Statement II: correct.** The 2025 Bill went to a **Select Committee of the Lok Sabha**, which reported on 13 March 2026, and it was **withdrawn on 17 March 2026**. The fresh Bill, introduced on 27 March 2026, received the President's assent on **7 April 2026** as Act No. 8 of 2026.\n\n**What changed after the book:** the Jan Vishwas Act of 2026 followed the one of 2023. Both raise the fines and penalties in the Acts they amend by **10 per cent of the minimum amount every three years**. The 2026 Act adds that an Act with its own method of revision follows that method.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Jan Vishwas (Amendment of Provisions) Act, 2023 amended 42 Central Acts and replaced imprisonment with monetary penalties for many minor violations.",
+     "truth": true,
+     "why": "According to the Government, it decriminalised **183 provisions** by replacing imprisonment with monetary penalties and other administrative enforcement mechanisms. The Union Budget 2023-24 had mentioned the Bill for it."
+    },
+    {
+     "label": "2",
+     "text": "The Jan Vishwas (Amendment of Provisions) Bill, 2025 was withdrawn in March 2026, and a fresh Bill passed in its place became the Jan Vishwas (Amendment of Provisions) Act, 2026.",
+     "truth": true,
+     "why": "The 2025 Bill went to a **Select Committee of the Lok Sabha**, which reported on 13 March 2026, and it was **withdrawn on 17 March 2026**. The fresh Bill, introduced on 27 March 2026, received the President's assent on **7 April 2026** as Act No. 8 of 2026."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The reform initiative began with the enactment of the Jan Vishwas (Amendment of Provisions) Act, 2023, which amended 42 Central Acts and decriminalised 183 provisions by replacing imprisonment with monetary penalties and other administrative enforcement mechanisms. Dated 4 April 2026.",
+    "basis": "PIB Backgrounder, \"Jan Vishwas (Amendment of Provisions) Bill, 2026: Simplifying Laws, Strengthening Trust\", 4 April 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc202644839301.pdf"
+   },
+   {
+    "claim": "Para 59: we have introduced the Jan Vishwas Bill to amend 42 Central Acts.",
+    "basis": "Budget 2023-2024, Speech of Nirmala Sitharaman, Minister of Finance, 1 February 2023: https://www.indiabudget.gov.in/budget2023-24/doc/Budget_Speech.pdf"
+   },
+   {
+    "claim": "The Jan Vishwas (Amendment of Provisions) Bill, 2026 was introduced in Lok Sabha on March 27, 2026, in place of the 2025 Bill introduced on August 18, 2025, which was referred to a Select Committee of Lok Sabha; the Committee submitted its report on March 13, 2026; the 2025 Bill was withdrawn on March 17, 2026.",
+    "basis": "PRS Legislative Research, Bill Summary, \"The Jan Vishwas (Amendment of Provisions) Bill, 2026\": https://prsindia.org/billtrack/prs-products/prs-bill-summary-1774843420"
+   },
+   {
+    "claim": "The Jan Vishwas (Amendment of Provisions) Act, 2026, No. 8 of 2026, received the assent of the President on 7th April 2026. Section 3: fines and penalties in the enactments in the Schedule shall be increased by ten per cent of the minimum amount after the expiry of every three years from commencement; if an enactment provides its own manner of revision, only that provision shall apply.",
+    "basis": "Gazette of India, The Jan Vishwas (Amendment of Provisions) Act, 2026 (No. 8 of 2026), assented to on 7 April 2026: https://cdnbbsr.s3waas.gov.in/s30f46c64b74a6c964c674853a89796c8e/uploads/2026/06/202606011478834830.pdf"
+   },
+   {
+    "claim": "Section 3 of the 2023 Act: fines and penalties in the enactments in the Schedule shall be increased by ten per cent of the minimum amount after the expiry of every three years from the date of commencement of the Act.",
+    "basis": "The Jan Vishwas (Amendment of Provisions) Act, 2023 (No. 18 of 2023), section 3 (Gazette text on a Goa government website): https://ifbgoa.goa.gov.in/sites/default/files/2024-11/The%20Jan%20Vishwas%20%28Amendment%20of%20Provisions%29%20Act%2C%202023.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n43-3",
+  "point": "43.3",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about ease of doing business measures announced in Union Budgets:\n\n1. The Union Budget 2022-23 said that the next phase, 'EODB 2.0', would follow the idea of 'trust-based governance' and be guided by an active involvement of the States.\n\n2. The Union Budget 2022-23 proposed that surety bonds be made acceptable as a substitute for bank guarantees in government procurement.\n\n3. The Union Budget 2022-23 announced the launch of PARIVESH, a single window portal for green clearances.\n\n4. The High-Level Committee for Regulatory Reforms announced in the Union Budget 2025-26 was to review the regulations of the financial sector.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Both Budgets tied ease of doing business to **trust**: the 2025-26 speech spoke of a \"light-touch regulatory framework based on principles and trust\".\n\n- **Statement 1: correct.** EODB 2.0 and Ease of Living were to follow **'trust-based governance'**, with **active involvement of the States**, digitisation of manual processes, IT bridges between central and State systems, and removal of overlapping compliances.\n- **Statement 2: correct.** This was to **reduce indirect costs** for suppliers and work-contractors; IRDAI had given a framework for the issue of surety bonds by insurance companies.\n- **Statement 3: not correct.** PARIVESH had been **launched in 2018**; the Budget 2022-23 proposed to **expand its scope**, for example to allow applying for all four approvals through a single form.\n- **Statement 4: not correct.** It was to review **all non-financial sector regulations**, certifications, licences and permissions, and recommend within a year; for **financial** regulations the same Budget proposed a separate mechanism under the **Financial Stability and Development Council (FSDC)**.\n\nThe 2022-23 speech recorded that over 25,000 compliances had been reduced and 1,486 Union laws repealed.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about ease of doing business measures announced in Union Budgets:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Union Budget 2022-23 said that the next phase, 'EODB 2.0', would follow the idea of 'trust-based governance' and be guided by an active involvement of the States.",
+     "truth": true,
+     "why": "EODB 2.0 and Ease of Living were to follow **'trust-based governance'**, with **active involvement of the States**, digitisation of manual processes, IT bridges between central and State systems, and removal of overlapping compliances."
+    },
+    {
+     "label": "2",
+     "text": "The Union Budget 2022-23 proposed that surety bonds be made acceptable as a substitute for bank guarantees in government procurement.",
+     "truth": true,
+     "why": "This was to **reduce indirect costs** for suppliers and work-contractors; IRDAI had given a framework for the issue of surety bonds by insurance companies."
+    },
+    {
+     "label": "3",
+     "text": "The Union Budget 2022-23 announced the launch of PARIVESH, a single window portal for green clearances.",
+     "truth": false,
+     "why": "PARIVESH had been **launched in 2018**; the Budget 2022-23 proposed to **expand its scope**, for example to allow applying for all four approvals through a single form."
+    },
+    {
+     "label": "4",
+     "text": "The High-Level Committee for Regulatory Reforms announced in the Union Budget 2025-26 was to review the regulations of the financial sector.",
+     "truth": false,
+     "why": "It was to review **all non-financial sector regulations**, certifications, licences and permissions, and recommend within a year; for **financial** regulations the same Budget proposed a separate mechanism under the **Financial Stability and Development Council (FSDC)**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Para 63: over 25,000 compliances were reduced and 1486 Union laws were repealed. Para 64: the next phase of Ease of Doing Business EODB 2.0 and Ease of Living will be launched; we will follow the idea of 'trust-based governance'. Para 65: guided by an active involvement of the states, digitisation of manual processes and interventions, integration of the central and state-level systems through IT bridges, a single point access for citizen-centric services, and removal of overlapping compliances.",
+    "basis": "Budget 2022-2023, Speech of Nirmala Sitharaman, Minister of Finance, 1 February 2022: https://www.indiabudget.gov.in/budget2022-23/doc/Budget_Speech.pdf"
+   },
+   {
+    "claim": "Para 66: a single window portal, PARIVESH, for all green clearances was launched in 2018; the scope of this portal will now be expanded; it will enable application for all four approvals through a single form. Para 80: to reduce indirect cost for suppliers and work-contractors, the use of surety bonds as a substitute for bank guarantee will be made acceptable in government procurements; IRDAI has given the framework for issue of surety bonds by insurance companies.",
+    "basis": "Budget 2022-2023, Speech of Nirmala Sitharaman, Minister of Finance, 1 February 2022: https://www.indiabudget.gov.in/budget2022-23/doc/Budget_Speech.pdf"
+   },
+   {
+    "claim": "Para 103: a light-touch regulatory framework based on principles and trust. Para 104: a High-Level Committee for Regulatory Reforms will be set up for a review of all non-financial sector regulations, certifications, licenses, and permissions; expected to make recommendations within a year. Para 106: under the FSDC, a mechanism will be set up to evaluate impact of the current financial regulations and subsidiary instructions.",
+    "basis": "Budget 2025-2026, Speech of Nirmala Sitharaman, Minister of Finance, 1 February 2025: https://www.indiabudget.gov.in/budget2025-26/doc/Budget_Speech.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n43-4",
+  "point": "43.4",
+  "asOf": "2026-12-22",
+  "stem": "The Economic Survey 2019-20, in its chapter 'Pro-Business versus Pro-Crony', compared a stock market index of 75 'connected' firms, compiled by a brokerage, with the BSE 500 index. What did it find?",
+  "options": {
+   "a": "The 'connected' firms beat the market both before and after the CAG report on the 2G spectrum allocation.",
+   "b": "The 'connected' firms trailed the market both before and after the CAG report on the 2G spectrum allocation.",
+   "c": "The 'connected' firms beat the market until 2010 and trailed it after the CAG report on the 2G allocation.",
+   "d": "The 'connected' firms began to beat the market only after natural resources came to be allocated through auctions."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The index of 'connected' firms **outperformed the market by about 7 per cent a year from 2007 to 2010**, reflecting abnormal profits; after the **Comptroller and Auditor General's report on the 2G spectrum allocation** in late 2010, it **underperformed by about 7.5 per cent from 2011**.\n\nThe Survey read the early gains as rents extracted at society's expense, and the later losses as a sign that such firms were inefficient. It contrasted **'pro-business'** policy, which unleashes competitive markets and creative destruction, with **'pro-crony'** policy, which may favour specific private interests, especially powerful incumbents. It also noted that discretionary allocation of natural resources till 2011 led to rent-seeking, while competitive allocation after 2014 ended such rent extraction.",
+  "facts": [
+   {
+    "claim": "An equity index of connected firms significantly outperformed the market by 7 per cent a year from 2007 to 2010, reflecting abnormal profits extracted at common citizens' expense; the index underperforms the market by 7.5 per cent from 2011, reflecting the inefficiency and value destruction inherent in such firms. Discretionary allocation of natural resources till 2011 led to rent-seeking, while competitive allocation post 2014 put an end to such rent extraction.",
+    "basis": "Economic Survey 2019-20, Volume 1, Chapter 3, \"Pro-Business versus Pro-Crony\": https://www.indiabudget.gov.in/budget2020-21/economicsurvey/doc/vol1chapter/echap03_vol1.pdf"
+   },
+   {
+    "claim": "Para 3.20: Ambit Pvt Ltd, a brokerage, publishes a stock market index of 75 Indian firms that they define as \"connected\"; Figure 12 compares this index to the BSE 500. Para 3.21: in late 2010, the CAG's audit report on the 2G spectrum allocation named companies that benefitted. Para 3.22: the \"connected\" index started to underperform the market starting 2011. Para 3.24: pre-2010 outperformance indicates rents extracted at society's expense; post-2010 underperformance illustrates that such firms were likely inefficient.",
+    "basis": "Economic Survey 2019-20, Volume 1, Chapter 3, \"Pro-Business versus Pro-Crony\": https://www.indiabudget.gov.in/budget2020-21/economicsurvey/doc/vol1chapter/echap03_vol1.pdf"
+   },
+   {
+    "claim": "\"Pro-business\" policy unleashes the power of competitive markets to generate wealth; \"pro-crony\" policy may favour specific private interests, especially powerful incumbents. Creative destruction has increased significantly after reform.",
+    "basis": "Economic Survey 2019-20, Volume 1, Chapter 3, \"Pro-Business versus Pro-Crony\": https://www.indiabudget.gov.in/budget2020-21/economicsurvey/doc/vol1chapter/echap03_vol1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n43-5",
+  "point": "43.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the four Labour Codes of India, consider the following statements:\n\n1. They came into force on 21 November 2025 and replace 29 central labour laws.\n\n2. The Code on Wages was enacted in the same year as the other three Codes, 2020.\n\n3. Since labour is a concurrent subject, both the Centre and the States make rules under the Codes.\n\n4. Grouping the labour laws into a few codes had been recommended by the second National Commission on Labour.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Codes were **enacted in 2019 and 2020**, after tripartite talks held from 2015 to 2019, but were **brought into force only on 21 November 2025**.\n\n- **Statement 1: correct.** The Ministry of Labour and Employment issued gazette notifications making all four Codes **effective from 21 November 2025**; together they **replace 29 central labour laws**.\n- **Statement 2: not correct.** The **Code on Wages is of 2019** and was notified on 8 August 2019; the other three Codes were notified on 29 September 2020.\n- **Statement 3: correct.** The appropriate governments, **the Centre and the States**, have to notify rules to enforce the Codes fully. The Centre notified its rules in May 2026.\n- **Statement 4: correct.** The **second National Commission on Labour** recommended grouping the existing laws into **four or five codes** on a functional basis.\n\n**What changed after the book:** the Codes came into force on 21 November 2025, and the Centre's rules under them were notified in May 2026, after draft rules of 30 December 2025.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the four Labour Codes of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "They came into force on 21 November 2025 and replace 29 central labour laws.",
+     "truth": true,
+     "why": "The Ministry of Labour and Employment issued gazette notifications making all four Codes **effective from 21 November 2025**; together they **replace 29 central labour laws**."
+    },
+    {
+     "label": "2",
+     "text": "The Code on Wages was enacted in the same year as the other three Codes, 2020.",
+     "truth": false,
+     "why": "The **Code on Wages is of 2019** and was notified on 8 August 2019; the other three Codes were notified on 29 September 2020."
+    },
+    {
+     "label": "3",
+     "text": "Since labour is a concurrent subject, both the Centre and the States make rules under the Codes.",
+     "truth": true,
+     "why": "The appropriate governments, **the Centre and the States**, have to notify rules to enforce the Codes fully. The Centre notified its rules in May 2026."
+    },
+    {
+     "label": "4",
+     "text": "Grouping the labour laws into a few codes had been recommended by the second National Commission on Labour.",
+     "truth": true,
+     "why": "The **second National Commission on Labour** recommended grouping the existing laws into **four or five codes** on a functional basis."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Government consolidated 29 labour laws into four Labour Codes: the Code on Wages, 2019, the Industrial Relations Code, 2020, the Code on Social Security, 2020 and the Occupational Safety, Health and Working Conditions Code, 2020. The second National Commission on Labour recommended that existing labour laws be broadly grouped into four/five Labour Codes on functional basis. The Codes were enacted after tripartite deliberations during 2015 to 2019. The Code on Wages, 2019 was notified on 8 August 2019 and the remaining three Codes on 29 September 2020.",
+    "basis": "PIB Backgrounder, \"India's Labour Reforms: Simplification, Security, and Sustainable Growth\", 21 November 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701501.pdf"
+   },
+   {
+    "claim": "The four Labour Codes are being made effective from 21st November 2025; official gazette notifications were issued by the Ministry of Labour and Employment; the move consolidates and replaces 29 Central labour laws.",
+    "basis": "LiveLaw, \"Centre Brings Four Labour Codes Into Operation With Effect From November 21\", 21 November 2025: https://www.livelaw.in/top-stories/centre-brings-four-labour-codes-into-operation-with-effect-from-november-21-310772"
+   },
+   {
+    "claim": "The codes came into effect from November 21, 2025; the draft rules were published on December 30, 2025; the rules under the four codes are now notified. Since labour is a concurrent subject, the appropriate governments, the Centre and states, are required to notify the rules under the four codes to enforce them fully. Dated 9 May 2026.",
+    "basis": "Deccan Herald (PTI), \"Labour reforms: Govt fully operationalises four new codes by publishing rules\", 9 May 2026: https://www.deccanherald.com/india/labour-reforms-govt-fully-operationalises-four-new-codes-by-publishing-rules-3996661"
+   },
+   {
+    "claim": "Code on Wages: draft Rules released on December 30, 2025; final Rules notified on May 8, 2026.",
+    "basis": "PRS Legislative Research, \"Code on Wages (Central) Rules, 2026\" (summary and analysis): https://prsindia.org/billtrack/code-on-wages-central-rules-2026"
+   }
+  ]
+ },
+ {
+  "id": "n43-6",
+  "point": "43.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to gig and platform workers under the Code on Social Security, 2020, consider the following statements:\n\n1. A gig worker is defined as a person who earns from work done outside the traditional employer-employee relationship.\n\n2. Aggregators are to contribute 1 to 2 per cent of their annual turnover to a Social Security Fund, subject to a cap of 5 per cent of what they pay or owe to such workers.\n\n3. Each worker who registers on the e-Shram portal gets a unique Aadhaar-linked ID, which, according to the Government, allows benefits to be portable across platforms.\n\n4. The Code treats platform workers as employees of the aggregator, so that the EPF and ESI schemes apply to them as to regular employees.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Three statements are correct. The Code gives these workers **formal recognition**; earlier they had no recognition under the EPF and ESI Acts or the wage laws.\n\n- **Statement 1: correct.** This is the Code's definition. A **platform worker** does such work through an **online platform**, for payment.\n- **Statement 2: correct.** The **Social Security Fund** finances welfare schemes for these workers; it can also get money from the Government and from CSR.\n- **Statement 3: correct.** According to the Government, the ID makes the benefits **portable**, so a worker keeps them when switching from one platform to another.\n- **Statement 4: not correct.** Platform work is by definition **outside** the employer-employee relationship. These workers become eligible for **social security schemes notified by the Government**, such as accident insurance and health and maternity benefits.\n\nThe appropriate Government may also set up a toll-free helpline, call centre or facilitation centre for their grievances.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to gig and platform workers under the Code on Social Security, 2020, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A gig worker is defined as a person who earns from work done outside the traditional employer-employee relationship.",
+     "truth": true,
+     "why": "This is the Code's definition. A **platform worker** does such work through an **online platform**, for payment."
+    },
+    {
+     "label": "2",
+     "text": "Aggregators are to contribute 1 to 2 per cent of their annual turnover to a Social Security Fund, subject to a cap of 5 per cent of what they pay or owe to such workers.",
+     "truth": true,
+     "why": "The **Social Security Fund** finances welfare schemes for these workers; it can also get money from the Government and from CSR."
+    },
+    {
+     "label": "3",
+     "text": "Each worker who registers on the e-Shram portal gets a unique Aadhaar-linked ID, which, according to the Government, allows benefits to be portable across platforms.",
+     "truth": true,
+     "why": "According to the Government, the ID makes the benefits **portable**, so a worker keeps them when switching from one platform to another."
+    },
+    {
+     "label": "4",
+     "text": "The Code treats platform workers as employees of the aggregator, so that the EPF and ESI schemes apply to them as to regular employees.",
+     "truth": false,
+     "why": "Platform work is by definition **outside** the employer-employee relationship. These workers become eligible for **social security schemes notified by the Government**, such as accident insurance and health and maternity benefits."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "With no recognition under the Payment of Wages Act (1936), Minimum Wages Act (1948), EPF Act, or ESI Act, gig and platform workers were considered part of the informal sector; the SS Code provides a formal recognition. 'Gig worker': a person who performs work and earns from such activities outside of traditional employer-employee relationship. 'Platform work': work arrangement outside a traditional employer-employee relationship in which organisations or individuals use an online platform to provide specific services, in exchange for payment.",
+    "basis": "PIB, \"Labour Reforms: Formalising and Safeguarding India's Gig & Platform Workforce\", 9 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025129723601.pdf"
+   },
+   {
+    "claim": "Aggregators are required to contribute 1-2% of their annual turnover (capped at 5% of payments made or payable to gig/platform workers) to a Social Security Fund; the fund finances welfare schemes; multiple financing from the Government, CSR initiatives, etc.",
+    "basis": "PIB, \"Labour Reforms: Formalising and Safeguarding India's Gig & Platform Workforce\", 9 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025129723601.pdf"
+   },
+   {
+    "claim": "Each worker will receive a unique Aadhaar-linked ID generated through registration on e-Shram, allowing benefits to be portable across platforms; workers can self-register on the e-Shram portal.",
+    "basis": "PIB, \"Labour Reforms: Formalising and Safeguarding India's Gig & Platform Workforce\", 9 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025129723601.pdf"
+   },
+   {
+    "claim": "Gig and platform workers now become eligible for government-notified social security benefits such as accident insurance, health and maternity benefits; the appropriate Government may set up a toll-free helpline, call centre, or facilitation centre to address grievances.",
+    "basis": "PIB, \"Labour Reforms: Formalising and Safeguarding India's Gig & Platform Workforce\", 9 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025129723601.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n43-7",
+  "point": "43.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the norms for fixing minimum wages in India, consider the following statements:\n\n1. The 15th Indian Labour Conference (1957) suggested a daily intake of 2,700 calories per consumption unit.\n\n2. The concept of a floor wage was introduced in 1996, on the recommendation of the National Commission on Rural Labour (1991).\n\n3. The Code on Wages (Central) Rules, 2026 lay down the calorie and consumption-unit norms for calculating minimum wages.\n\n4. Under the Code on Wages, 2019, minimum wages are fixed for the employments listed in a schedule, as under the Minimum Wages Act, 1948.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Two statements are correct. The old norms come from the Indian Labour Conference, but the central rules notified on 8 May 2026 leave the method to a separate order of the Centre.\n\n- **Statement 1: correct.** This norm, with **three consumption units** per earner, was used along with a Supreme Court judgment of 1992 for fixing the floor wage before the Labour Codes.\n- **Statement 2: correct.** It was meant as a **baseline wage**, to fight low minimum wages and the differences between States.\n- **Statement 3: not correct.** The **draft rules of 2025** had such details, but the **final rules of 2026 do not**; the Centre will specify the criteria by a special or general order.\n- **Statement 4: not correct.** The concept of **scheduled employment has been done away with**; minimum wages now cover **all employees**, while earlier they covered about 30 per cent of workers.\n\n**What changed after the book:** the Code came into force on 21 November 2025 and its central rules in May 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the norms for fixing minimum wages in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The 15th Indian Labour Conference (1957) suggested a daily intake of 2,700 calories per consumption unit.",
+     "truth": true,
+     "why": "This norm, with **three consumption units** per earner, was used along with a Supreme Court judgment of 1992 for fixing the floor wage before the Labour Codes."
+    },
+    {
+     "label": "2",
+     "text": "The concept of a floor wage was introduced in 1996, on the recommendation of the National Commission on Rural Labour (1991).",
+     "truth": true,
+     "why": "It was meant as a **baseline wage**, to fight low minimum wages and the differences between States."
+    },
+    {
+     "label": "3",
+     "text": "The Code on Wages (Central) Rules, 2026 lay down the calorie and consumption-unit norms for calculating minimum wages.",
+     "truth": false,
+     "why": "The **draft rules of 2025** had such details, but the **final rules of 2026 do not**; the Centre will specify the criteria by a special or general order."
+    },
+    {
+     "label": "4",
+     "text": "Under the Code on Wages, 2019, minimum wages are fixed for the employments listed in a schedule, as under the Minimum Wages Act, 1948.",
+     "truth": false,
+     "why": "The concept of **scheduled employment has been done away with**; minimum wages now cover **all employees**, while earlier they covered about 30 per cent of workers."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In 1957, the 15th Labour Conference had suggested daily calorific intake of 2700 calories per consumption unit. Prior to the new Labour Codes, the floor wage was fixed on the basis of the recommendations of the 15th ILC, 1957 and a judgement of the Supreme Court (1992); these norms included three consumption units and 2,700 calories per adult per day.",
+    "basis": "PRS Legislative Research, \"Code on Wages (Central) Rules, 2026\" (summary and analysis): https://prsindia.org/billtrack/code-on-wages-central-rules-2026"
+   },
+   {
+    "claim": "The concept of a floor wage was introduced in 1996 on the recommendation of the National Commission on Rural Labour (1991), as a baseline wage to combat low minimum wages and address state-wide disparities.",
+    "basis": "PRS Legislative Research, \"Code on Wages (Central) Rules, 2026\" (summary and analysis): https://prsindia.org/billtrack/code-on-wages-central-rules-2026"
+   },
+   {
+    "claim": "The 2025 draft Rules provided detailed criteria (three consumption units, 2,700 calories, etc.); the 2026 Rules do not specify such details; the central government will specify the criteria through a special or a general order. Final Rules notified on May 8, 2026.",
+    "basis": "PRS Legislative Research, \"Code on Wages (Central) Rules, 2026\" (summary and analysis): https://prsindia.org/billtrack/code-on-wages-central-rules-2026"
+   },
+   {
+    "claim": "The concept of scheduled employment has been done away under the Code on Wages; the Code is universally applicable to all employees.",
+    "basis": "Ministry of Labour and Employment, \"FAQs - Code on Wages, 2019\" (uploaded January 2026): https://www.labour.gov.in/static/uploads/2026/01/75252c07c1fe3a2f5571ff1464e2375e.pdf"
+   },
+   {
+    "claim": "Earlier, the Minimum Wages Act applied only to scheduled employments covering ~30% of workers.",
+    "basis": "PIB Backgrounder, \"India's Labour Reforms: Simplification, Security, and Sustainable Growth\", 21 November 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701501.pdf"
+   },
+   {
+    "claim": "The four Labour Codes made effective from 21 November 2025.",
+    "basis": "LiveLaw, \"Centre Brings Four Labour Codes Into Operation With Effect From November 21\", 21 November 2025: https://www.livelaw.in/top-stories/centre-brings-four-labour-codes-into-operation-with-effect-from-november-21-310772"
+   }
+  ]
+ },
+ {
+  "id": "n43-8",
+  "point": "43.6",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nUnder the Code on Wages, 2019, a State may fix minimum wages below the floor wage in areas where the cost of living is low.\n\n**Statement II:**  \nUnder the Code, the floor wage is fixed by the Central Government on the basis of minimum living standards, and it may differ across geographical areas.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Statement I is incorrect and Statement II is correct. Variation between areas is allowed **in the floor wage itself**, not as a way for a State to go below it.\n\n- **Statement I: not correct.** Minimum wages fixed by the Centre or a State **cannot be lower than the floor wage**; and where a State's earlier minimum wage is above the floor wage, the State **may not reduce it**.\n- **Statement II: correct.** Before fixing it, the Centre may take the advice of the **Central Advisory Board** and consult the States. The central rules of 2026 name food, clothing and housing among these standards and allow revision every five years.\n\n**What changed after the book:** the Code came into force on 21 November 2025, and the Central Advisory Board under it was notified on 21 July 2026, with the Labour Minister as its chairperson.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the Code on Wages, 2019, a State may fix minimum wages below the floor wage in areas where the cost of living is low.",
+     "truth": false,
+     "why": "Minimum wages fixed by the Centre or a State **cannot be lower than the floor wage**; and where a State's earlier minimum wage is above the floor wage, the State **may not reduce it**."
+    },
+    {
+     "label": "2",
+     "text": "Under the Code, the floor wage is fixed by the Central Government on the basis of minimum living standards, and it may differ across geographical areas.",
+     "truth": true,
+     "why": "Before fixing it, the Centre may take the advice of the **Central Advisory Board** and consult the States. The central rules of 2026 name food, clothing and housing among these standards and allow revision every five years."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Code states that the central government must fix the floor wage considering the minimum living standards of a worker; floor wage may be different across geographical areas; before fixing it, the central government may obtain the advice of the Central Advisory Board and consult with states. The Rules: floor wage based on minimum living standards including food, clothing, housing and other factors; may be revised every five years. Minimum wages fixed by the central or state governments cannot be lower than the floor wage.",
+    "basis": "PRS Legislative Research, \"Code on Wages (Central) Rules, 2026\" (summary and analysis): https://prsindia.org/billtrack/code-on-wages-central-rules-2026"
+   },
+   {
+    "claim": "Floor Wage is a baseline. Where the minimum rates of wages fixed by the State Government earlier is more than the floor wage, the State Government shall not reduce such minimum rates.",
+    "basis": "Ministry of Labour and Employment, \"FAQs - Code on Wages, 2019\" (uploaded January 2026): https://www.labour.gov.in/static/uploads/2026/01/75252c07c1fe3a2f5571ff1464e2375e.pdf"
+   },
+   {
+    "claim": "A statutory floor wage shall be set by the Government based on minimum living standards, with scope for regional variation; no state can fix minimum wages below this level.",
+    "basis": "PIB Backgrounder, \"India's Labour Reforms: Simplification, Security, and Sustainable Growth\", 21 November 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701501.pdf"
+   },
+   {
+    "claim": "The government notified the Central Advisory Board under the Code on Wages on July 21, with Labour and Employment Minister Mansukh Mandaviya as its chairperson.",
+    "basis": "Business Standard, \"Trade unions question composition of minimum wage advisory board\", 10 September 2026: https://www.business-standard.com/india-news/wage-code-unions-question-composition-of-minimum-wage-advisory-board-126091001244_1.html"
+   },
+   {
+    "claim": "The four Labour Codes made effective from 21 November 2025.",
+    "basis": "LiveLaw, \"Centre Brings Four Labour Codes Into Operation With Effect From November 21\", 21 November 2025: https://www.livelaw.in/top-stories/centre-brings-four-labour-codes-into-operation-with-effect-from-november-21-310772"
+   }
+  ]
+ },
+ {
+  "id": "n43-9",
+  "point": "43.7",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Code on Wages, 2019, consider the following statements:\n\n1. It replaces four laws, among them the Payment of Bonus Act, 1965.\n\n2. Under it, the total deductions from an employee's wages may go up to 75 per cent of the wages.\n\n3. Minimum wages under it are to be reviewed or revised at intervals not exceeding five years.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Code brings the rules on **minimum wages, payment of wages, bonus and equal pay** under one law. Its rules on timely payment and unauthorised deductions now cover **all employees**; earlier they covered those earning up to ₹24,000 a month.\n\n- **Statement 1: correct.** The other three are the **Payment of Wages Act, 1936**, the **Minimum Wages Act, 1948** and the **Equal Remuneration Act, 1976**.\n- **Statement 2: not correct.** All deductions are capped at **50 per cent** of wages; the earlier limit of 75 per cent applied where deductions for cooperative societies were included.\n- **Statement 3: correct.** The minimum wages notified by the Government have to be **reviewed or revised at least once in five years**.\n\nOvertime must be paid at **at least twice** the normal rate, and employers may not discriminate on the ground of gender, including transgender identity, in wages and recruitment.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Code on Wages, 2019, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It replaces four laws, among them the Payment of Bonus Act, 1965.",
+     "truth": true,
+     "why": "The other three are the **Payment of Wages Act, 1936**, the **Minimum Wages Act, 1948** and the **Equal Remuneration Act, 1976**."
+    },
+    {
+     "label": "2",
+     "text": "Under it, the total deductions from an employee's wages may go up to 75 per cent of the wages.",
+     "truth": false,
+     "why": "All deductions are capped at **50 per cent** of wages; the earlier limit of 75 per cent applied where deductions for cooperative societies were included."
+    },
+    {
+     "label": "3",
+     "text": "Minimum wages under it are to be reviewed or revised at intervals not exceeding five years.",
+     "truth": true,
+     "why": "The minimum wages notified by the Government have to be **reviewed or revised at least once in five years**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Code on Wages, 2019 seeks to consolidate four existing laws: the Payment of Wages Act, 1936; the Minimum Wages Act, 1948; the Payment of Bonus Act, 1965; and the Equal Remuneration Act, 1976. Provisions ensuring timely payment and preventing unauthorised deductions will apply to all employees, irrespective of wage limits (earlier applicable only to employees earning up to 24,000/month). Overtime at least twice the normal rate. No discrimination on the basis of gender, including transgender identity, in recruitment, wages and conditions of employment.",
+    "basis": "PIB Backgrounder, \"India's Labour Reforms: Simplification, Security, and Sustainable Growth\", 21 November 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701501.pdf"
+   },
+   {
+    "claim": "Minimum wages now cover all employees and must be reviewed or revised at intervals not exceeding five years. Provisions on timely payment and unauthorised deductions, earlier applicable only to employees earning up to 24,000 per month, now apply to all employees.",
+    "basis": "PIB, \"New Labour Codes Modernizing India's MSME Ecosystem\", 5 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025125719501.pdf"
+   },
+   {
+    "claim": "The Code caps all deductions at 50% of wages, compared to earlier 75% for cooperative deductions.",
+    "basis": "Ministry of Labour and Employment, \"FAQs - Code on Wages, 2019\" (uploaded January 2026): https://www.labour.gov.in/static/uploads/2026/01/75252c07c1fe3a2f5571ff1464e2375e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n43-10",
+  "point": "43.8",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Occupational Safety, Health and Working Conditions Code, 2020, which has taken the place of the Factories Act, 1948, consider the following statements:\n\n1. The number of workers at which a unit using power is covered as a factory has been raised from 10 to 20.\n\n2. Women may work at night, before 6 AM and after 7 PM, in all types of establishments, with their consent and subject to safety measures.\n\n3. A worker becomes entitled to annual leave with wages after working 180 days in a calendar year, against 240 days earlier.\n\n4. The number of contract workers at which the provisions on contract labour apply was lowered from 50 to 20.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 2 and 3 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Code merges **13 central laws**, including the Factories Act, 1948 and the Contract Labour (Regulation and Abolition) Act, 1970, and raises several thresholds to ease compliance for small units.\n\n- **Statement 1: correct.** For units **without power**, the threshold went up from **20 to 40** workers.\n- **Statement 2: correct.** The Code allows women to work in **all types of establishments** and at night, with their **consent** and **safety measures**.\n- **Statement 3: correct.** The qualifying period for **annual leave with wages** was cut from **240 to 180 days**.\n- **Statement 4: not correct.** It was **raised from 20 to 50**: contractors with fewer than 50 workers do not need a licence, and an all-India licence valid for five years is provided.\n\nNormal working hours stay capped at **8 hours a day and 48 hours a week**; overtime needs the worker's consent and is paid at twice the regular rate.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Occupational Safety, Health and Working Conditions Code, 2020, which has taken the place of the Factories Act, 1948, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The number of workers at which a unit using power is covered as a factory has been raised from 10 to 20.",
+     "truth": true,
+     "why": "For units **without power**, the threshold went up from **20 to 40** workers."
+    },
+    {
+     "label": "2",
+     "text": "Women may work at night, before 6 AM and after 7 PM, in all types of establishments, with their consent and subject to safety measures.",
+     "truth": true,
+     "why": "The Code allows women to work in **all types of establishments** and at night, with their **consent** and **safety measures**."
+    },
+    {
+     "label": "3",
+     "text": "A worker becomes entitled to annual leave with wages after working 180 days in a calendar year, against 240 days earlier.",
+     "truth": true,
+     "why": "The qualifying period for **annual leave with wages** was cut from **240 to 180 days**."
+    },
+    {
+     "label": "4",
+     "text": "The number of contract workers at which the provisions on contract labour apply was lowered from 50 to 20.",
+     "truth": false,
+     "why": "It was **raised from 20 to 50**: contractors with fewer than 50 workers do not need a licence, and an all-India licence valid for five years is provided."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The OSH Code was drafted after amalgamation of 13 Central Labour Acts, including the Factories Act, 1948 and the Contract Labour (Regulation and Abolition) Act, 1970. Women can work in all types of establishments and during night hours (before 6AM, beyond 7PM) with consent and safety measures. Contract labour applicability threshold raised from 20 to 50 contract workers; all India license valid for 5 years. Factory applicability increased from 10 to 20 workers (with power) and 20 to 40 workers (without power). Normal working hours capped at 8 hours/day and 48 hours/week; overtime only with worker consent and paid at twice the regular rate.",
+    "basis": "PIB Backgrounder, \"India's Labour Reforms: Simplification, Security, and Sustainable Growth\", 21 November 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701501.pdf"
+   },
+   {
+    "claim": "Workers are entitled to paid leave on working for 180 days or more in a calendar year (reduced from 240 days). Contractors employing fewer than 50 workers do not need a license.",
+    "basis": "PIB, \"New Labour Codes Modernizing India's MSME Ecosystem\", 5 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025125719501.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n43-11",
+  "point": "43.9",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Industrial Relations Code, 2020, which has taken the place of the Industrial Disputes Act, 1947, consider the following statements:\n\n1. Prior permission of the Government for lay-off, retrenchment or closure is needed in industrial establishments with 300 or more workers, and a State may raise this limit.\n\n2. Notice of a strike, given at least 14 days in advance, is now required in every industrial establishment, not only in public utility services.\n\n3. A retrenched worker gets 15 days' wages from a re-skilling fund in place of retrenchment compensation.\n\n4. A trade union with 51 per cent membership is recognised as the negotiating union.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2, 3 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Code merges the **Trade Unions Act, 1926**, the **Industrial Employment (Standing Orders) Act, 1946** and the **Industrial Disputes Act, 1947**.\n\n- **Statement 1: correct.** The limit was **raised from 100 to 300 workers**, and **States may raise it further**; establishments with fewer than 300 workers do not need such approval.\n- **Statement 2: correct.** The **14-day notice** now applies to **all establishments**, and strikes are restricted while conciliation or tribunal proceedings are on.\n- **Statement 3: not correct.** The employer pays **15 days' wages** per retrenched worker into the fund **in addition to** retrenchment compensation; the amount is credited to the worker within 45 days.\n- **Statement 4: correct.** If no union has 51 per cent, a **negotiating council** is formed of unions that have at least 20 per cent membership.\n\nA 'strike' now also covers **mass casual leave**, and industrial tribunals have two members, one judicial and one administrative.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Industrial Relations Code, 2020, which has taken the place of the Industrial Disputes Act, 1947, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Prior permission of the Government for lay-off, retrenchment or closure is needed in industrial establishments with 300 or more workers, and a State may raise this limit.",
+     "truth": true,
+     "why": "The limit was **raised from 100 to 300 workers**, and **States may raise it further**; establishments with fewer than 300 workers do not need such approval."
+    },
+    {
+     "label": "2",
+     "text": "Notice of a strike, given at least 14 days in advance, is now required in every industrial establishment, not only in public utility services.",
+     "truth": true,
+     "why": "The **14-day notice** now applies to **all establishments**, and strikes are restricted while conciliation or tribunal proceedings are on."
+    },
+    {
+     "label": "3",
+     "text": "A retrenched worker gets 15 days' wages from a re-skilling fund in place of retrenchment compensation.",
+     "truth": false,
+     "why": "The employer pays **15 days' wages** per retrenched worker into the fund **in addition to** retrenchment compensation; the amount is credited to the worker within 45 days."
+    },
+    {
+     "label": "4",
+     "text": "A trade union with 51 per cent membership is recognised as the negotiating union.",
+     "truth": true,
+     "why": "If no union has 51 per cent, a **negotiating council** is formed of unions that have at least 20 per cent membership."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The IR Code amalgamates the Trade Unions Act, 1926, the Industrial Employment (Standing Orders) Act, 1946 and the Industrial Disputes Act, 1947. Approval limit for lay-off/retrenchment/closure raised from 100 to 300 workers; States may enhance the limit further. Re-skilling fund: 15 days' wages for every worker retrenched, in addition to retrenchment compensation, credited within 45 days. Unions with 51% membership get recognition as the Negotiating Union; otherwise a Negotiating Council of unions with not less than 20% membership. Mandatory 14-day notice for strikes/lockouts for all establishments. Strike includes mass casual leave. Two-member tribunals of a judicial and an administrative member.",
+    "basis": "PIB Backgrounder, \"India's Labour Reforms: Simplification, Security, and Sustainable Growth\", 21 November 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701501.pdf"
+   },
+   {
+    "claim": "Smaller industrial establishments employing fewer than 300 workers can restructure without needing government approvals. Strikes require 14 days' notice and are restricted during conciliation or tribunal proceedings.",
+    "basis": "PIB, \"New Labour Codes Modernizing India's MSME Ecosystem\", 5 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025125719501.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n43-12",
+  "point": "43.10",
+  "asOf": "2026-12-22",
+  "stem": "The Shram Suvidha Portal of the Ministry of Labour and Employment is mainly a platform for",
+  "options": {
+   "a": "labour law compliance, under which each inspectable unit gets one Labour Identification Number",
+   "b": "registration of unorganised, gig and platform workers, who get an Aadhaar-linked identity number on it",
+   "c": "filing of claims by micro and small enterprises against buyers who delay their payments",
+   "d": "notice of vacancies that employers have to give to career centres before they recruit"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The portal is a **one-stop shop for labour law compliance** for four bodies: the Chief Labour Commissioner (Central), the Directorate General of Mines Safety, the EPFO and the ESIC. Each inspectable unit gets one **Labour Identification Number (LIN)**; the portal carries online inspection reports, a self-certified single annual return and a common monthly return for EPFO and ESIC.\n\nGig and platform workers register on **e-Shram**; delayed payments to micro and small enterprises go to the **MSME ODR Portal**; reporting vacancies to career centres is a duty under the Code on Social Security.\n\n**What changed after the book:** according to the Ministry's annual report, cited by Policy Circle in June 2026, Shram Suvidha is being revamped for single registration, common licences and a common annual return under the Labour Codes.",
+  "facts": [
+   {
+    "claim": "The Unified Shram Suvidha Portal caters to four organisations: Office of Chief Labour Commissioner (Central); Directorate General of Mines Safety; EPFO; and ESIC. Each inspectable unit under any Labour Law has been assigned one Labour Identification Number (LIN). It is a 'One-Stop-Shop for Labour Law Compliance'. Features: online inspection reports; self-certified and simplified single online annual return; unified e-Challan cum Return (ECR) under EPFO/ESIC.",
+    "basis": "PIB, \"Frequently Asked Questions (FAQs): Unified Shram Suvidha Portal (Ministry of Labour and Employment)\", 21 March 2022: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/mar/doc202232127301.pdf"
+   },
+   {
+    "claim": "Each worker gets a unique Aadhaar-linked ID through registration on e-Shram; gig and platform workers can self-register on the e-Shram portal.",
+    "basis": "PIB, \"Labour Reforms: Formalising and Safeguarding India's Gig & Platform Workforce\", 9 December 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025129723601.pdf"
+   },
+   {
+    "claim": "All new delayed payment applications will now be filed at the MSME ODR Portal.",
+    "basis": "Ministry of MSME, \"MSME SAMADHAAN - Delayed Payment Monitoring System\" (home page): https://samadhaan.msme.gov.in/"
+   },
+   {
+    "claim": "Code on Social Security: employers shall report vacancies to specified career centres before recruitment.",
+    "basis": "PIB Backgrounder, \"India's Labour Reforms: Simplification, Security, and Sustainable Growth\", 21 November 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701501.pdf"
+   },
+   {
+    "claim": "The labour ministry's own annual report says Shram Suvidha is being revamped for single registration, common licences, a common annual return and web-based randomised inspections under the codes. Dated 21 June 2026.",
+    "basis": "Policy Circle, \"Labour codes rollout now depends on state capacity\", 21 June 2026: https://www.policycircle.org/society/labour-codes-shram-suvidha/"
+   }
+  ]
+ },
+ {
+  "id": "n43-13",
+  "point": "43.11",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn October 2020, the Supreme Court quashed notifications of the Gujarat Government that had exempted all factories from the limits on daily and weekly working hours in the Factories Act during the COVID-19 pandemic.\n\n**Statement II:**  \nThe Court held that the economic slowdown caused by the pandemic was not an internal disturbance threatening the security of India, which is needed for a 'public emergency' under section 5 of the Factories Act.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both statements are correct, and the second explains the first: without a public emergency, the State had no power under section 5. The case is **Gujarat Mazdoor Sabha v. State of Gujarat**.\n\n- **Statement I: correct.** The notifications of **17 April and 20 July 2020** allowed up to **12 hours a day and 72 hours a week**, with wages only in proportion to existing wages.\n- **Statement II: correct.** Section 5 allows exemptions only in a **public emergency**, defined as a grave emergency threatening India's security by war, external aggression or internal disturbance.\n\nUnder Article 142, the Court directed that **overtime wages under section 59** be paid to all eligible workers who had worked since the notifications were issued.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In October 2020, the Supreme Court quashed notifications of the Gujarat Government that had exempted all factories from the limits on daily and weekly working hours in the Factories Act during the COVID-19 pandemic.",
+     "truth": true,
+     "why": "The notifications of **17 April and 20 July 2020** allowed up to **12 hours a day and 72 hours a week**, with wages only in proportion to existing wages."
+    },
+    {
+     "label": "2",
+     "text": "The Court held that the economic slowdown caused by the pandemic was not an internal disturbance threatening the security of India, which is needed for a 'public emergency' under section 5 of the Factories Act.",
+     "truth": true,
+     "why": "Section 5 allows exemptions only in a **public emergency**, defined as a grave emergency threatening India's security by war, external aggression or internal disturbance."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "On 17 April 2020 the Gujarat Labour and Employment Department, under Section 5 of the Factories Act, exempted all registered factories from provisions on weekly hours, daily hours, intervals for rest etc. under Sections 51, 54, 55 and 56: no more than twelve hours in any day and seventy two hours in any week; wages in proportion to existing wages. A similar notification of 20 July 2020 extended this till 19 October 2020.",
+    "basis": "Supreme Court of India, Gujarat Mazdoor Sabha v. State of Gujarat, judgment of 1 October 2020: https://api.sci.gov.in/supremecourt/2020/11439/11439_2020_34_1501_24245_Judgement_01-Oct-2020.pdf"
+   },
+   {
+    "claim": "Section 5: public emergency means a grave emergency whereby the security of India is threatened by war, external aggression or internal disturbance; the economic slowdown created by the COVID-19 pandemic does not qualify as an internal disturbance threatening the security of the state.",
+    "basis": "Supreme Court of India, Gujarat Mazdoor Sabha v. State of Gujarat, judgment of 1 October 2020: https://api.sci.gov.in/supremecourt/2020/11439/11439_2020_34_1501_24245_Judgement_01-Oct-2020.pdf"
+   },
+   {
+    "claim": "The writ petition is allowed and the notifications dated 17 April 2020 and 20 July 2020 are quashed; under Article 142, overtime wages shall be paid in accordance with Section 59 to all eligible workers working since the issuance of the notifications. Judgment of 1 October 2020.",
+    "basis": "Supreme Court of India, Gujarat Mazdoor Sabha v. State of Gujarat, judgment of 1 October 2020: https://api.sci.gov.in/supremecourt/2020/11439/11439_2020_34_1501_24245_Judgement_01-Oct-2020.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n43-14",
+  "point": "43.12",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the rules for shops and for building and construction work in India, consider the following statements:\n\n1. The Model Shops and Establishment (Regulation of Employment and Conditions of Service) Bill, 2016 was sent to the States and Union Territories, which could adopt it as it is or with changes.\n\n2. The Model Bill covers manufacturing units that employ ten or more workers.\n\n3. The Model Bill gives establishments the freedom to remain open on all 365 days of the year.\n\n4. The Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act, 1996 remains a separate law outside the four Labour Codes.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The States and UTs have their own Acts on shops and establishments, so the Centre framed a **model Bill** for them to adopt or modify. For construction work, the Labour Codes have absorbed both laws of 1996.\n\n- **Statement 1: correct.** The Union Cabinet considered it in **June 2016** as a **model**, so that States and UTs could modify their own Acts if they wished.\n- **Statement 2: not correct.** It covers establishments employing **ten or more workers, except manufacturing units**.\n- **Statement 3: correct.** It also leaves **opening and closing times** to the establishment, and allows women on night shifts if shelter, transport and other safeguards exist.\n- **Statement 4: not correct.** It is one of the **13 Acts merged into the Occupational Safety, Health and Working Conditions Code**; the Building and Other Construction Workers' Welfare Cess Act, 1996 went into the Code on Social Security.\n\nUnder the Code on Social Security, employers can now **self-assess the construction cess** they owe; earlier a notified government authority assessed it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the rules for shops and for building and construction work in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Model Shops and Establishment (Regulation of Employment and Conditions of Service) Bill, 2016 was sent to the States and Union Territories, which could adopt it as it is or with changes.",
+     "truth": true,
+     "why": "The Union Cabinet considered it in **June 2016** as a **model**, so that States and UTs could modify their own Acts if they wished."
+    },
+    {
+     "label": "2",
+     "text": "The Model Bill covers manufacturing units that employ ten or more workers.",
+     "truth": false,
+     "why": "It covers establishments employing **ten or more workers, except manufacturing units**."
+    },
+    {
+     "label": "3",
+     "text": "The Model Bill gives establishments the freedom to remain open on all 365 days of the year.",
+     "truth": true,
+     "why": "It also leaves **opening and closing times** to the establishment, and allows women on night shifts if shelter, transport and other safeguards exist."
+    },
+    {
+     "label": "4",
+     "text": "The Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act, 1996 remains a separate law outside the four Labour Codes.",
+     "truth": false,
+     "why": "It is one of the **13 Acts merged into the Occupational Safety, Health and Working Conditions Code**; the Building and Other Construction Workers' Welfare Cess Act, 1996 went into the Code on Social Security."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Union Cabinet has considered the Model Shops and Establishment (Regulation of Employment and Conditions of Service) Bill, 2016; it will be sent to States/UTs to enable them to modify their individual Acts, by adopting it as it is or after modifying it. It will cover only establishments employing ten or more workers except manufacturing units; freedom to operate 365 days in a year and opening/closing time; women permitted during night shift if shelter, rest room, ladies toilet, protection of dignity and transportation exist. Dated 30 June 2016.",
+    "basis": "LiveLaw, \"Cabinet considers Model Shops and Establishments (Regulation of Employment and Conditions of Service) Bill, 2016\", 30 June 2016 (text of the PIB release): https://www.livelaw.in/cabinet-considers-model-shops-establishments-regulation-employment-conditions-service-bill-2016"
+   },
+   {
+    "claim": "The OSH Code amalgamates 13 Central Labour Acts, including the Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act, 1996. The Code on Social Security incorporates nine Acts, including the Building and Other Construction Workers' Welfare Cess Act, 1996. Employers can now self-assess cess liabilities for building and other construction work, previously assessed by the notified Government authority.",
+    "basis": "PIB Backgrounder, \"India's Labour Reforms: Simplification, Security, and Sustainable Growth\", 21 November 2025: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251121701501.pdf"
+   }
+  ]
+ }
+]

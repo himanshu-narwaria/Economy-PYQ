@@ -1,0 +1,859 @@
+[
+ {
+  "id": "n47-1",
+  "point": "47.1",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the International Labour Organization (ILO), consider the following statements:\n\n1. It became a specialised agency of the United Nations in 1946, and was awarded the Nobel Peace Prize on its fiftieth anniversary.\n\n2. India holds one of the non-elective government seats on its Governing Body, which are kept for ten member States of chief industrial importance.\n\n3. Its Declaration of Philadelphia, which says that \"labour is not a commodity\", was adopted along with its Constitution in 1919.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The International Labour Conference elects the members of the Governing Body for a **three-year term**; the ten States of chief industrial importance are not elected.\n\n- **Statement 1: correct.** It became a **UN specialised agency in 1946** and won the **Nobel Peace Prize in 1969**, its 50th anniversary.\n- **Statement 2: correct.** The ten are Brazil, China, France, Germany, **India**, Italy, Japan, the Russian Federation, the United Kingdom and the United States. A **1986 amendment** that would end these seats has **not entered into force**; as of 18 November 2026, India and Italy were the only two of the ten to have ratified it.\n- **Statement 3: not correct.** The Declaration was adopted at the International Labour Conference held in **Philadelphia in 1944**, during the Second World War, as an **annex** to the Constitution; it remains the charter of the ILO's aims.\n\nThe 1986 amendment needs ratification by two-thirds of the ILO's members, including at least five of the ten.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the International Labour Organization (ILO), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It became a specialised agency of the United Nations in 1946, and was awarded the Nobel Peace Prize on its fiftieth anniversary.",
+     "truth": true,
+     "why": "It became a **UN specialised agency in 1946** and won the **Nobel Peace Prize in 1969**, its 50th anniversary."
+    },
+    {
+     "label": "2",
+     "text": "India holds one of the non-elective government seats on its Governing Body, which are kept for ten member States of chief industrial importance.",
+     "truth": true,
+     "why": "The ten are Brazil, China, France, Germany, **India**, Italy, Japan, the Russian Federation, the United Kingdom and the United States. A **1986 amendment** that would end these seats has **not entered into force**; as of 18 November 2026, India and Italy were the only two of the ten to have ratified it."
+    },
+    {
+     "label": "3",
+     "text": "Its Declaration of Philadelphia, which says that \"labour is not a commodity\", was adopted along with its Constitution in 1919.",
+     "truth": false,
+     "why": "The Declaration was adopted at the International Labour Conference held in **Philadelphia in 1944**, during the Second World War, as an **annex** to the Constitution; it remains the charter of the ILO's aims."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In 1946, the ILO became a specialized agency of the newly formed United Nations; the Organization won the Nobel Peace Prize on its 50th anniversary in 1969; during the Philadelphia meeting of the International Labour Conference, in the midst of the Second World War, delegates adopted the Declaration of Philadelphia as an annex to the ILO Constitution; it includes that \"labour is not a commodity\" and still constitutes the Charter of the aims and objectives of the ILO.",
+    "basis": "ILO, \"History of the ILO\": https://www.ilo.org/about-ilo/history-ilo"
+   },
+   {
+    "claim": "ILO. 1944: Declaration concerning the aims and purposes of the International Labour Organisation (Philadelphia Declaration), International Labour Conference, 26th Session, Philadelphia.",
+    "basis": "ILO Library, \"Key Documents: 1944 - The ILO during the Second World War\" (Declaration concerning the aims and purposes of the ILO, 26th Session of the International Labour Conference, Philadelphia): https://webapps.ilo.org/static/english/lib/century/sources/sources1944.htm"
+   },
+   {
+    "claim": "The ILC elects the members of the Governing Body for a three-year term; the ten Member States of chief industrial importance who hold non-elective regular seats are Brazil, China, France, Germany, India, Italy, Japan, Russian Federation, United Kingdom and United States.",
+    "basis": "ILO, International Labour Conference, 112th Session, \"Election of Government members of the Governing Body of the International Labour Office\", information note, 5 June 2024: https://www.ilo.org/sites/default/files/2024-06/ILC112-Governments-electoral-note-EN.pdf"
+   },
+   {
+    "claim": "If the 1986 Amendment enters into force, there would no longer be non-elective seats for the ten Members of chief industrial importance; to enter into force it must be ratified by two-thirds of Member States, including at least five of the 10; as of 18 November 2026, 133 ratifications were registered, of which two were from Members of chief industrial importance (India and Italy).",
+    "basis": "ILO, \"Questions and answers about the 1986 Instrument of Amendment to the ILO Constitution\" (ratification status as of 18 November 2026): https://www.ilo.org/resource/questions-and-answers-about-1986-instrument-amendment-ilo-constitution"
+   }
+  ]
+ },
+ {
+  "id": "n47-2",
+  "point": "47.2",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe market supply curve of labour bends backward at high wage rates, just as the supply curve of an individual worker does.\n\n**Statement II:**  \nAt high wage rates some individuals may choose to work fewer hours, but higher wages also draw many more individuals into supplying labour.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "In the labour market, households supply labour and firms demand it; \"labour\" here means **hours of work**, not the number of labourers.\n\n- **Statement I: not correct.** NCERT says that while an **individual's** labour supply curve is **backward bending**, the **market** supply curve is **upward sloping**.\n- **Statement II: correct.** A higher wage raises the opportunity cost of leisure, so a person works more; but it also raises purchasing power, so she wants more leisure. At high wages the second effect wins for the individual. In the market, though, **many more individuals are attracted** to supply labour, so the total still rises.\n\nOn the demand side, a firm in perfect competition hires labour until the wage equals the **value of the marginal product of labour (VMPL)**.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The market supply curve of labour bends backward at high wage rates, just as the supply curve of an individual worker does.",
+     "truth": false,
+     "why": "NCERT says that while an **individual's** labour supply curve is **backward bending**, the **market** supply curve is **upward sloping**."
+    },
+    {
+     "label": "2",
+     "text": "At high wage rates some individuals may choose to work fewer hours, but higher wages also draw many more individuals into supplying labour.",
+     "truth": true,
+     "why": "A higher wage raises the opportunity cost of leisure, so a person works more; but it also raises purchasing power, so she wants more leisure. At high wages the second effect wins for the individual. In the market, though, **many more individuals are attracted** to supply labour, so the total still rises."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In the labour market, households are the suppliers of labour and the demand for labour comes from firms; by labour, we mean the hours of work provided by labourers and not the number of labourers; the firm produces at w = VMPL; due to the increase in wage rate the opportunity cost of leisure increases, and the purchasing power of the individual increases; at high wage rates the second effect dominates, giving a backward bending individual labour supply curve; the market supply curve of labour will be upward sloping because though at higher wages some individuals may be willing to work less, many more individuals will be attracted to supply more labour.",
+    "basis": "NCERT, Introductory Microeconomics (Class XII), Chapter 5, \"Market Equilibrium\", section \"Wage Determination in Labour Market\", Reprint 2026-27: https://ncert.nic.in/textbook/pdf/leec205.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n47-3",
+  "point": "47.3",
+  "asOf": "2026-12-22",
+  "stem": "According to the Periodic Labour Force Survey (PLFS) Annual Report for 2025, consider the following statements about workers in usual status:\n\n1. Agriculture continued to account for the largest share of workers.\n\n2. Among female workers, casual labour was the largest category of status in employment.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The National Statistics Office's report for **January to December 2025** is the first PLFS annual report based on the calendar year.\n\n- **Statement 1: correct.** Agriculture **continues to account for the largest share** of employment, though its share fell from 44.8 per cent in 2024 to 43.0 per cent in 2025; manufacturing rose to 12.1 per cent.\n- **Statement 2: not correct.** **Self-employment** is by far the largest category for women, at 64.2 per cent of female workers in 2025. For all workers, self-employment was 56.2 per cent, regular wage or salaried work 23.6 per cent and casual labour about one-fifth.\n\nThe share of self-employment fell slightly between 2024 and 2025, while that of regular wage or salaried work rose for both men and women.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "According to the Periodic Labour Force Survey (PLFS) Annual Report for 2025, consider the following statements about workers in usual status:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Agriculture continued to account for the largest share of workers.",
+     "truth": true,
+     "why": "Agriculture **continues to account for the largest share** of employment, though its share fell from 44.8 per cent in 2024 to 43.0 per cent in 2025; manufacturing rose to 12.1 per cent."
+    },
+    {
+     "label": "2",
+     "text": "Among female workers, casual labour was the largest category of status in employment.",
+     "truth": false,
+     "why": "**Self-employment** is by far the largest category for women, at 64.2 per cent of female workers in 2025. For all workers, self-employment was 56.2 per cent, regular wage or salaried work 23.6 per cent and casual labour about one-fifth."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Agriculture continues to account for the largest share of employment, though it has decreased from 44.8% in 2024 to 43.0% in 2025; manufacturing has seen improvement from 11.6% to 12.1%.",
+    "basis": "MoSPI (National Statistics Office), \"Press Note on Periodic Labour Force Survey Annual Report, 2025 [January 2025 - December 2025]\", March 2026: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774607827733_3e8964a9-268b-4cc9-ad65-cfc8a9e32f08_Press_note_AR_PLFS_2025_23032025_V2.1_26032026_final.pdf"
+   },
+   {
+    "claim": "The share of self-employment declined from 57.5% in 2024 to 56.2% in 2025, with reductions for both male (52.9% to 52.0%) and female (66.5% to 64.2%); regular wage/salaried employment rose from 22.4% to 23.6% (female 16.6% to 18.2%); casual labour broadly stable at around one-fifth of total employment (20.2% in 2025).",
+    "basis": "MoSPI (National Statistics Office), \"Press Note on Periodic Labour Force Survey Annual Report, 2025 [January 2025 - December 2025]\", March 2026: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774607827733_3e8964a9-268b-4cc9-ad65-cfc8a9e32f08_Press_note_AR_PLFS_2025_23032025_V2.1_26032026_final.pdf"
+   },
+   {
+    "claim": "The Annual Report, PLFS 2025 is the first comprehensive report based on the calendar year (January 2025-December 2025) as the survey period.",
+    "basis": "MoSPI (National Statistics Office), \"Press Note on Periodic Labour Force Survey Annual Report, 2025 [January 2025 - December 2025]\", March 2026: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774607827733_3e8964a9-268b-4cc9-ad65-cfc8a9e32f08_Press_note_AR_PLFS_2025_23032025_V2.1_26032026_final.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n47-4",
+  "point": "47.4",
+  "stem": "Consider the following pairs:\n\n|  | Situation | Type of unemployment |\n| --- | --- | --- |\n| 1. | A software engineer who leaves one job and spends three weeks searching for a better one | Frictional |\n| 2. | Handloom weavers who lose work as their craft declines and lack the skills needed for the jobs on offer | Structural |\n| 3. | Five workers and family members working on a farm that needs only two workers | Disguised |\n| 4. | Factory workers laid off when demand falls during an economic downturn | Seasonal |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Economists group unemployment by its cause; the types can overlap.\n\n- **Pair 1: correct.** **Frictional** unemployment arises when people move between jobs; it is generally short term, less than a month.\n- **Pair 2: correct.** **Structural** unemployment comes from a mismatch between available jobs and the skills or location of jobseekers, often in declining industries; it tends to last longer.\n- **Pair 3: correct.** NCERT gives this case as **disguised unemployment**: more people are engaged on the farm than its work needs.\n- **Pair 4: not correct.** Job losses caused by a shortfall of demand in a downturn are **cyclical** unemployment. **Seasonal** unemployment follows the seasons, as when farm work stops for part of the year.\n\nNCERT notes that seasonal unemployment is common in India: when there is no farm work, villagers migrate to towns in search of jobs.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A software engineer who leaves one job and spends three weeks searching for a better one – Frictional",
+     "truth": true,
+     "why": "**Frictional** unemployment arises when people move between jobs; it is generally short term, less than a month."
+    },
+    {
+     "label": "2",
+     "text": "Handloom weavers who lose work as their craft declines and lack the skills needed for the jobs on offer – Structural",
+     "truth": true,
+     "why": "**Structural** unemployment comes from a mismatch between available jobs and the skills or location of jobseekers, often in declining industries; it tends to last longer."
+    },
+    {
+     "label": "3",
+     "text": "Five workers and family members working on a farm that needs only two workers – Disguised",
+     "truth": true,
+     "why": "NCERT gives this case as **disguised unemployment**: more people are engaged on the farm than its work needs."
+    },
+    {
+     "label": "4",
+     "text": "Factory workers laid off when demand falls during an economic downturn – Seasonal",
+     "truth": false,
+     "why": "Job losses caused by a shortfall of demand in a downturn are **cyclical** unemployment. **Seasonal** unemployment follows the seasons, as when farm work stops for part of the year."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Situation",
+    "Type of unemployment"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "There are three main types of unemployment, cyclical, structural and frictional, and they can often overlap; cyclical unemployment occurs with changes in economic activity over the business cycle; during a downturn a shortfall of demand results in a lack of jobs; structural unemployment occurs when there is a mismatch between available jobs and jobseekers' skills or location, as in declining industries, and tends to be longer lasting; frictional unemployment occurs when people move between jobs and is generally shorter term (less than one month); seasonal unemployment occurs because of seasonal patterns that affect jobs.",
+    "basis": "Reserve Bank of Australia, \"Unemployment: Its Measurement and Types\" (explainer): https://www.rba.gov.au/education/resources/explainers/unemployment-its-measurement-and-types.html"
+   },
+   {
+    "claim": "A farmer with four acres who needs only two workers but employs five workers and his family members: this situation is known as disguised unemployment; when there is no work on farms people go to urban areas and look for jobs, known as seasonal unemployment, a common form of unemployment in India.",
+    "basis": "NCERT, Indian Economic Development (Class XI), Chapter 6, \"Employment: Growth, Informalisation and Other Issues\", Reprint 2026-27: https://ncert.nic.in/textbook/pdf/keec106.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n47-5",
+  "point": "47.5",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about terms used in discussions of employment:\n\n1. In India's Periodic Labour Force Survey (PLFS), a person who is not working and is available for work, but is not seeking it, is counted as outside the labour force.\n\n2. A worker who is employed but wants, and is available, to work more hours is said to be underemployed.\n\n3. Discouraged workers, who have given up looking for work though they still wish to work, may be left out of the count of the unemployed; this is called hidden unemployment.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Besides the unemployment rate, economists use other terms for people who could do more work than they do.\n\n- **Statement 1: not correct.** The PLFS counts as unemployed those who are **\"seeking or available for work\"**; in current weekly status, a person who did not seek but was available gets a separate code (82) and is in the labour force.\n- **Statement 2: correct.** This is **underemployment**; the Reserve Bank of Australia calls its rate a complementary indicator to the unemployment rate.\n- **Statement 3: correct.** **Hidden unemployment** covers people not counted as unemployed in official statistics who would probably work if they had the chance, such as **discouraged workers**.\n\nThe Reserve Bank of Australia notes that underemployment rates are generally higher among groups with many part-time workers, such as women, younger workers and older workers.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about terms used in discussions of employment:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In India's Periodic Labour Force Survey (PLFS), a person who is not working and is available for work, but is not seeking it, is counted as outside the labour force.",
+     "truth": false,
+     "why": "The PLFS counts as unemployed those who are **\"seeking or available for work\"**; in current weekly status, a person who did not seek but was available gets a separate code (82) and is in the labour force."
+    },
+    {
+     "label": "2",
+     "text": "A worker who is employed but wants, and is available, to work more hours is said to be underemployed.",
+     "truth": true,
+     "why": "This is **underemployment**; the Reserve Bank of Australia calls its rate a complementary indicator to the unemployment rate."
+    },
+    {
+     "label": "3",
+     "text": "Discouraged workers, who have given up looking for work though they still wish to work, may be left out of the count of the unemployed; this is called hidden unemployment.",
+     "truth": true,
+     "why": "**Hidden unemployment** covers people not counted as unemployed in official statistics who would probably work if they had the chance, such as **discouraged workers**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Labour force: persons who were either working (or employed) or seeking or available for work (or unemployed), activity status codes 11-82; unemployed codes 81 or 82; in current weekly status, 81 = sought work and 82 = did not seek but was available for work.",
+    "basis": "MoSPI (National Statistics Office), Annual Report, Periodic Labour Force Survey (PLFS), July 2023 - June 2024, Appendix C, \"Concepts and Definitions\": https://mospi.gov.in/sites/default/files/publication_reports/AnnualReport_PLFS2023-24L2.pdf"
+   },
+   {
+    "claim": "LFPR is defined as the percentage of persons in labour force (i.e. working or seeking or available for work) in the population.",
+    "basis": "MoSPI (National Statistics Office), \"Press Note on Periodic Labour Force Survey Annual Report, 2025 [January 2025 - December 2025]\", March 2026: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774607827733_3e8964a9-268b-4cc9-ad65-cfc8a9e32f08_Press_note_AR_PLFS_2025_23032025_V2.1_26032026_final.pdf"
+   },
+   {
+    "claim": "The underemployment rate can be thought of as a complementary indicator to the unemployment rate; underemployment occurs when people are employed, but would like and are available to work more hours; underemployment rates are generally higher among groups with a larger proportion of part-time workers, such as females, younger workers and older workers; hidden unemployment occurs when people are not counted as unemployed in the formal statistics, but would probably work if they had the chance, sometimes referred to as 'discouraged workers'.",
+    "basis": "Reserve Bank of Australia, \"Unemployment: Its Measurement and Types\" (explainer): https://www.rba.gov.au/education/resources/explainers/unemployment-its-measurement-and-types.html"
+   }
+  ]
+ },
+ {
+  "id": "n47-6",
+  "point": "47.6",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Survey of the National Statistics Office | Feature |\n| --- | --- | --- |\n| 1. | Annual Survey of Unincorporated Sector Enterprises (ASUSE) | Covers unincorporated non-agricultural establishments, including those in construction |\n| 2. | Time Use Survey | Second all-India round held in 2024 |\n| 3. | National Household Travel Survey | First all-India round held from July 2025 to June 2026 |\n| 4. | Household Consumption Expenditure Survey | Held in two back-to-back rounds, 2022-23 and 2023-24 |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 3 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "The National Statistics Office (NSO) has been working to widen the scope, coverage and frequency of its surveys.\n\n- **Pair 1: not correct.** ASUSE covers unincorporated non-agricultural establishments in manufacturing, trade and other services, **excluding construction**.\n- **Pair 2: correct.** The NSO completed the **second pan-India Time Use Survey** in **2024**.\n- **Pair 3: correct.** This **first-ever** all-India survey of household travel ran from **July 2025 to June 2026**; its findings came out in October 2026.\n- **Pair 4: correct.** The NSO carried out **back-to-back** rounds in **2022-23 and 2023-24**.\n\nASUSE data are also used in compiling the national accounts. **What changed after the book:** the travel survey was held for the first time, and ASUSE 2025 covered the calendar year January to December 2025.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Annual Survey of Unincorporated Sector Enterprises (ASUSE) – Covers unincorporated non-agricultural establishments, including those in construction",
+     "truth": false,
+     "why": "ASUSE covers unincorporated non-agricultural establishments in manufacturing, trade and other services, **excluding construction**."
+    },
+    {
+     "label": "2",
+     "text": "Time Use Survey – Second all-India round held in 2024",
+     "truth": true,
+     "why": "The NSO completed the **second pan-India Time Use Survey** in **2024**."
+    },
+    {
+     "label": "3",
+     "text": "National Household Travel Survey – First all-India round held from July 2025 to June 2026",
+     "truth": true,
+     "why": "This **first-ever** all-India survey of household travel ran from **July 2025 to June 2026**; its findings came out in October 2026."
+    },
+    {
+     "label": "4",
+     "text": "Household Consumption Expenditure Survey – Held in two back-to-back rounds, 2022-23 and 2023-24",
+     "truth": true,
+     "why": "The NSO carried out **back-to-back** rounds in **2022-23 and 2023-24**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Survey of the National Statistics Office",
+    "Feature"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "ASUSE measures unincorporated non-agricultural establishments engaged in manufacturing, trade and other services sectors (excluding construction); survey period January 2025 to December 2025; useful for National Accounts.",
+    "basis": "MoSPI (National Statistics Office), \"Press Note on Annual Survey of Unincorporated Sector Enterprises (ASUSE) 2025 (Survey period: January 2025 to December 2025)\", March 2026: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774347321466_c16ddf22-bfff-4097-88a7-b3134e464d51_Press_Note_ASUSE_2025_English.pdf"
+   },
+   {
+    "claim": "NSO continues its endeavour to enhance the scope, relevance and coverage of the surveys conducted by NSS, with enhancement of their frequency; NSO has conducted back-to-back surveys of Household Consumption Expenditure during 2022-23 and 2023-24, has completed the second pan-India Time Use Survey undertaken during 2024, and is undertaking the first ever pan-India National Household Travel Survey from July 2025.",
+    "basis": "MoSPI (National Statistics Office), \"Press Note: Changes in Periodic Labour Force Survey (PLFS) from 2025\", 14 May 2025: https://mospi.gov.in/sites/default/files/press_release/Press_note_changes_sample_design_Final.pdf"
+   },
+   {
+    "claim": "The NSO has conducted the first-ever all-India survey on household travel, during July 2025 to June 2026. Dated 5 October 2026.",
+    "basis": "News On AIR, \"NSO conducts India's first-ever Household Travel Survey\", 5 October 2026: https://newsonair.gov.in/nso-conducts-indias-first-ever-household-travel-survey/"
+   }
+  ]
+ },
+ {
+  "id": "n47-7",
+  "point": "47.7",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Periodic Labour Force Survey (PLFS), as revamped from January 2025, consider the following statements:\n\n1. It gives monthly estimates of the labour force participation rate, worker population ratio and unemployment rate in current weekly status, for rural and urban areas, at the all-India level.\n\n2. Its quarterly estimates are still limited to urban areas, as they were before 2025.\n\n3. Its annual results continue to follow the July-June agricultural year.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The National Statistics Office launched the PLFS in **2017**; it was revamped to give more frequent labour market indicators with wider coverage.\n\n- **Statement 1: correct.** **Monthly** estimates in current weekly status are a new feature; the first monthly bulletin was for April 2025.\n- **Statement 2: not correct.** Quarterly results were **extended to rural areas**, starting with the quarter April to June 2025; before 2025 they covered urban areas alone.\n- **Statement 3: not correct.** From 2025 the survey period moved to the **January-December calendar year**, to keep uniformity with international practice.\n\nThe sample rose to **22,692 first-stage units** with 12 households each, about 2.72 lakh households, around 2.65 times the earlier size.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Periodic Labour Force Survey (PLFS), as revamped from January 2025, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It gives monthly estimates of the labour force participation rate, worker population ratio and unemployment rate in current weekly status, for rural and urban areas, at the all-India level.",
+     "truth": true,
+     "why": "**Monthly** estimates in current weekly status are a new feature; the first monthly bulletin was for April 2025."
+    },
+    {
+     "label": "2",
+     "text": "Its quarterly estimates are still limited to urban areas, as they were before 2025.",
+     "truth": false,
+     "why": "Quarterly results were **extended to rural areas**, starting with the quarter April to June 2025; before 2025 they covered urban areas alone."
+    },
+    {
+     "label": "3",
+     "text": "Its annual results continue to follow the July-June agricultural year.",
+     "truth": false,
+     "why": "From 2025 the survey period moved to the **January-December calendar year**, to keep uniformity with international practice."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "PLFS was launched in 2017 to generate key indicators quarterly for urban areas only in CWS and annually for rural and urban areas; revamped design will give monthly estimates of LFPR, WPR and UR at the all-India level in CWS (first monthly bulletin for April 2025); quarterly estimates for both rural and urban areas (first bulletin for April-June 2025); from 2025 annual results on calendar year basis. Dated 14 May 2025.",
+    "basis": "MoSPI (National Statistics Office), \"Press Note: Changes in Periodic Labour Force Survey (PLFS) from 2025\", 14 May 2025: https://mospi.gov.in/sites/default/files/press_release/Press_note_changes_sample_design_Final.pdf"
+   },
+   {
+    "claim": "Survey period shifted from the July-June cycle (agricultural year) to the January-December cycle (calendar year) from 2025 to keep uniformity with the international practice; monthly estimates for rural and urban areas in CWS at all-India level; sample increased to 22,692 FSUs with 12 households per FSU, about 2.72 lakh households, around 2.65 times higher than earlier.",
+    "basis": "MoSPI (National Statistics Office), \"Press Note on Periodic Labour Force Survey Annual Report, 2025 [January 2025 - December 2025]\", March 2026: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774607827733_3e8964a9-268b-4cc9-ad65-cfc8a9e32f08_Press_note_AR_PLFS_2025_23032025_V2.1_26032026_final.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n47-8",
+  "point": "47.7",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nUnder the design of the Periodic Labour Force Survey (PLFS) followed since January 2025, about three-fourths of the sample households of one month are surveyed again in the next month.\n\n**Statement II:**  \nUnder its rotational panel scheme, each selected household is visited in four consecutive months.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The revamped design, covering both rural and urban areas, uses **four consecutive monthly visits** under a **rotational panel**, and it is this design that ensures the 75 per cent overlap; so Statement II explains Statement I.\n\n- **Statement I: correct.** The National Statistics Office says the design ensures **75 per cent matching** of samples between consecutive months, and 50 per cent across successive quarters.\n- **Statement II: correct.** Each household gets a **first visit and three revisits** in the following three months. As one group of households leaves the panel each month and a new one joins, **three of every four** households overlap with the month before.\n\nFirst-stage units are now selected by simple random sampling, one per stratum each month.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the design of the Periodic Labour Force Survey (PLFS) followed since January 2025, about three-fourths of the sample households of one month are surveyed again in the next month.",
+     "truth": true,
+     "why": "The National Statistics Office says the design ensures **75 per cent matching** of samples between consecutive months, and 50 per cent across successive quarters."
+    },
+    {
+     "label": "2",
+     "text": "Under its rotational panel scheme, each selected household is visited in four consecutive months.",
+     "truth": true,
+     "why": "Each household gets a **first visit and three revisits** in the following three months. As one group of households leaves the panel each month and a new one joins, **three of every four** households overlap with the month before."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Monthly rotational panel scheme implemented for both rural and urban areas, wherein each selected household is visited four times in four consecutive months, one with first visit schedule and other three with the revisit schedule.",
+    "basis": "MoSPI (National Statistics Office), \"Press Note: Changes in Periodic Labour Force Survey (PLFS) from 2025\", 14 May 2025: https://mospi.gov.in/sites/default/files/press_release/Press_note_changes_sample_design_Final.pdf"
+   },
+   {
+    "claim": "From January 2025, the revamped design covers both rural and urban sectors, with four consecutive monthly visits following a rotational panel scheme; this ensures 75% matching of samples surveyed between consecutive months and 50% matching across successive quarters; FSUs are selected using Simple Random Sampling, with one FSU drawn per stratum/sub-stratum each month.",
+    "basis": "MoSPI (National Statistics Office), \"Press Note on Periodic Labour Force Survey Annual Report, 2025 [January 2025 - December 2025]\", March 2026: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774607827733_3e8964a9-268b-4cc9-ad65-cfc8a9e32f08_Press_note_AR_PLFS_2025_23032025_V2.1_26032026_final.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n47-9",
+  "point": "47.8",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the measures used in the Periodic Labour Force Survey (PLFS), consider the following statements:\n\n1. The labour force participation rate (LFPR) is the percentage of persons in the labour force, that is, those working or seeking or available for work, in the population.\n\n2. The worker population ratio (WPR) is the percentage of employed persons among the persons in the labour force.\n\n3. Usual status is decided with a reference period of the last 365 days, and current weekly status with the last 7 days.\n\n4. An economic activity is recorded as a person's subsidiary status only if it was pursued for at least six months of the reference year.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The PLFS publishes its three headline measures in **usual status (principal plus subsidiary)** and in **current weekly status**.\n\n- **Statement 1: correct.** This is the PLFS definition of **LFPR**.\n- **Statement 2: not correct.** WPR is the percentage of employed persons **in the population**, not in the labour force.\n- **Statement 3: correct.** Usual status looks at the **last 365 days**; current weekly status at the **last 7 days** before the survey.\n- **Statement 4: not correct.** A subsidiary economic activity needs only **30 days or more** in the 365-day reference period, in addition to the person's principal status.\n\nThe unemployment rate is the percentage of persons unemployed among the persons in the **labour force**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the measures used in the Periodic Labour Force Survey (PLFS), consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The labour force participation rate (LFPR) is the percentage of persons in the labour force, that is, those working or seeking or available for work, in the population.",
+     "truth": true,
+     "why": "This is the PLFS definition of **LFPR**."
+    },
+    {
+     "label": "2",
+     "text": "The worker population ratio (WPR) is the percentage of employed persons among the persons in the labour force.",
+     "truth": false,
+     "why": "WPR is the percentage of employed persons **in the population**, not in the labour force."
+    },
+    {
+     "label": "3",
+     "text": "Usual status is decided with a reference period of the last 365 days, and current weekly status with the last 7 days.",
+     "truth": true,
+     "why": "Usual status looks at the **last 365 days**; current weekly status at the **last 7 days** before the survey."
+    },
+    {
+     "label": "4",
+     "text": "An economic activity is recorded as a person's subsidiary status only if it was pursued for at least six months of the reference year.",
+     "truth": false,
+     "why": "A subsidiary economic activity needs only **30 days or more** in the 365-day reference period, in addition to the person's principal status."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "LFPR is the percentage of persons in labour force (i.e. working or seeking or available for work) in the population; WPR is the percentage of employed persons in the population; UR is the percentage of persons unemployed among the persons in the labour force; usual status: reference period of last 365 days; subsidiary economic activity status: some economic activity for 30 days or more in the 365 days, in addition to the usual principal status; current weekly status: reference period of last 7 days.",
+    "basis": "MoSPI (National Statistics Office), \"Press Note on Periodic Labour Force Survey Annual Report, 2025 [January 2025 - December 2025]\", March 2026: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774607827733_3e8964a9-268b-4cc9-ad65-cfc8a9e32f08_Press_note_AR_PLFS_2025_23032025_V2.1_26032026_final.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n47-10",
+  "point": "47.8",
+  "asOf": "2026-12-22",
+  "stem": "In a labour force survey, the labour force participation rate (LFPR) of a region is 60 per cent and its worker population ratio (WPR) is 57 per cent, both measured over the same population. What is its unemployment rate?",
+  "options": {
+   "a": "5 per cent",
+   "b": "3 per cent",
+   "c": "5.3 per cent",
+   "d": "95 per cent"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The unemployed are 60 - 57 = **3 per cent of the population**. The unemployment rate is the share of the unemployed in the **labour force**, not in the population: 3 / 60 x 100 = **5 per cent**.\n\n(b) gives the unemployed as a share of the whole population. (c) divides by the WPR, that is, by the employed alone. (d) is the share of the employed in the labour force (57 / 60), which is 100 minus the unemployment rate. The Periodic Labour Force Survey defines LFPR and WPR as percentages of the population, and the unemployment rate as the percentage of persons unemployed among the persons in the labour force.",
+  "facts": [
+   {
+    "claim": "LFPR is the percentage of persons in labour force in the population; WPR is the percentage of employed persons in the population; UR is the percentage of persons unemployed among the persons in the labour force.",
+    "basis": "MoSPI (National Statistics Office), \"Press Note on Periodic Labour Force Survey Annual Report, 2025 [January 2025 - December 2025]\", March 2026: https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774607827733_3e8964a9-268b-4cc9-ad65-cfc8a9e32f08_Press_note_AR_PLFS_2025_23032025_V2.1_26032026_final.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n47-11",
+  "point": "47.9",
+  "asOf": "2026-12-22",
+  "stem": "Under the concepts of the Periodic Labour Force Survey (PLFS), consider the following persons, each classified by current weekly status:\n\n1. A woman who helped in her husband's shop for several hours during the week without being paid\n\n2. A clerk with a regular salaried job who did not work during the week because she was ill\n\n3. A casual labourer who did not work during the week because of a short illness\n\n4. A person who sought work on several days but did not get work even for one hour\n\nHow many of the above persons are counted as workers?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "In current weekly status, a person is a worker if he or she **worked for at least one hour** on at least one day of the 7 days, or had such work but did not do it.\n\n- **Person 1: a worker.** Unpaid household members who help in a household enterprise are **workers**. They are self-employed, reported since 2025 as **\"contributing family workers\"**, earlier called \"unpaid helpers\".\n- **Person 2: a worker.** A person with **regular salaried employment** who did not work owing to **sickness** is still a worker (code 71).\n- **Person 3: not a worker.** For **casual workers**, not working owing to sickness is coded 98, under **\"neither working nor available for work\"**: outside the labour force.\n- **Person 4: not a worker.** This person did not work even one hour but sought work, so is **unemployed** (code 81): in the labour force, but not a worker.\n\n**What changed after the book:** from 2025 the PLFS uses the term \"contributing family worker\"; it covers the same set of workers as the earlier \"unpaid helper in household enterprise\".",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Under the concepts of the Periodic Labour Force Survey (PLFS), consider the following persons, each classified by current weekly status:",
+   "ask": "How many of the above persons are counted as workers?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A woman who helped in her husband's shop for several hours during the week without being paid",
+     "truth": true,
+     "why": "Unpaid household members who help in a household enterprise are **workers**. They are self-employed, reported since 2025 as **\"contributing family workers\"**, earlier called \"unpaid helpers\"."
+    },
+    {
+     "label": "2",
+     "text": "A clerk with a regular salaried job who did not work during the week because she was ill",
+     "truth": true,
+     "why": "A person with **regular salaried employment** who did not work owing to **sickness** is still a worker (code 71)."
+    },
+    {
+     "label": "3",
+     "text": "A casual labourer who did not work during the week because of a short illness",
+     "truth": false,
+     "why": "For **casual workers**, not working owing to sickness is coded 98, under **\"neither working nor available for work\"**: outside the labour force."
+    },
+    {
+     "label": "4",
+     "text": "A person who sought work on several days but did not get work even for one hour",
+     "truth": false,
+     "why": "This person did not work even one hour but sought work, so is **unemployed** (code 81): in the labour force, but not a worker."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Workers: persons engaged in any economic activity or who, despite their attachment to economic activity, abstained from work for reason of illness or other contingencies; unpaid household members who assisted in household farm or non-farm activities were also considered as workers; codes 11 to 72; regular wage/salaried codes 31, 71, 72 (71 = did not work owing to sickness but had regular salaried/wage employment); unemployed codes 81, 82; not in labour force includes 98 = did not work owing to sickness (for casual workers only); CWS: working if worked at least one hour on at least one day during the 7 days, or had work but did not do it; unemployed if no work but sought or was available for at least one hour.",
+    "basis": "MoSPI (National Statistics Office), Annual Report, Periodic Labour Force Survey (PLFS), July 2023 - June 2024, Appendix C, \"Concepts and Definitions\": https://mospi.gov.in/sites/default/files/publication_reports/AnnualReport_PLFS2023-24L2.pdf"
+   },
+   {
+    "claim": "Current weekly status codes in 2025 include: had regular salaried/wage employment but did not work due to sickness -71; sought work -81; did not seek but was available for work -82; did not work due to temporary sickness (for casual workers only) -98.",
+    "basis": "MoSPI (National Statistics Office), \"Periodic Labour Force Survey (PLFS): Changes in 2025\" (schedule codes): https://www.mospi.gov.in/sites/default/files/publication_reports/PLFS_Changes-in-2025_rev.pdf"
+   },
+   {
+    "claim": "Self-employed split into own account worker and employer, and contributing family worker; in PLFS results up to December 2024 these workers were mentioned as unpaid helpers in household enterprise; both terms represent the same set of workers.",
+    "basis": "MoSPI (National Statistics Office), \"Periodic Labour Force Survey (PLFS) Quarterly Bulletin, April - June 2025\": https://www.mospi.gov.in/uploads/publications_reports/publications_reports1757323377120_dab45d40-9160-4804-8ac0-387846ebd44d_QuarterlyBulletinPLFS_April_June_2025.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n47-12",
+  "point": "47.10",
+  "asOf": "2026-12-22",
+  "stem": "With reference to data on formal and informal jobs in India, consider the following statements:\n\n1. The monthly payroll data released by the Employees' Provident Fund Organisation (EPFO) are provisional, and are revised as employee records are updated.\n\n2. EPFO's net payroll for a month counts first-time members, deducts members who exit, and adds those who had exited earlier and rejoin.\n\n3. A worker who is a member of the EPFO or of the Employees' State Insurance Corporation (ESIC) can register on the e-Shram portal as an unorganised worker.\n\n4. Since October 2024, the e-Shram portal has also served as a 'One-Stop Solution' that brings several central social security and welfare schemes together in one place.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 4 only",
+   "b": "2 and 3 only",
+   "c": "1, 2, 3 and 4",
+   "d": "1, 2 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "EPFO's payroll data count members joining and leaving its coverage, while e-Shram is an Aadhaar-seeded national database of **unorganised workers**.\n\n- **Statement 1: correct.** EPFO calls its payroll data **provisional**: records keep being updated, for example when exit dates are marked later.\n- **Statement 2: correct.** Net payroll takes **first-time members** (through an Aadhaar-validated Universal Account Number), **exits** and **those who exited but rejoined**.\n- **Statement 3: not correct.** An unorganised worker for e-Shram is one who is **not a member of ESIC or EPFO**; income tax payers are also excluded.\n- **Statement 4: correct.** The **One-Stop Solution**, launched on **21 October 2024**, brings together **15** social security and welfare schemes.\n\nEPFO has released payroll data since **April 2018**, from September 2017 onwards. e-Shram was launched on **26 August 2021**, and each registered worker gets a 12-digit Universal Account Number (UAN). **What changed after the book:** e-Shram became a One-Stop Solution in October 2024.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to data on formal and informal jobs in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The monthly payroll data released by the Employees' Provident Fund Organisation (EPFO) are provisional, and are revised as employee records are updated.",
+     "truth": true,
+     "why": "EPFO calls its payroll data **provisional**: records keep being updated, for example when exit dates are marked later."
+    },
+    {
+     "label": "2",
+     "text": "EPFO's net payroll for a month counts first-time members, deducts members who exit, and adds those who had exited earlier and rejoin.",
+     "truth": true,
+     "why": "Net payroll takes **first-time members** (through an Aadhaar-validated Universal Account Number), **exits** and **those who exited but rejoined**."
+    },
+    {
+     "label": "3",
+     "text": "A worker who is a member of the EPFO or of the Employees' State Insurance Corporation (ESIC) can register on the e-Shram portal as an unorganised worker.",
+     "truth": false,
+     "why": "An unorganised worker for e-Shram is one who is **not a member of ESIC or EPFO**; income tax payers are also excluded."
+    },
+    {
+     "label": "4",
+     "text": "Since October 2024, the e-Shram portal has also served as a 'One-Stop Solution' that brings several central social security and welfare schemes together in one place.",
+     "truth": true,
+     "why": "The **One-Stop Solution**, launched on **21 October 2024**, brings together **15** social security and welfare schemes."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The payroll data is provisional since updating employee record is a continuous process; previous data gets updated every month, including date of exit marked later; from April 2018 EPFO has been releasing payroll data covering September 2017 onwards; the count of members joining EPFO for the first time through Aadhaar validated UAN, existing members exiting and those who exited but re-joined is taken to arrive at net monthly payroll.",
+    "basis": "PIB (Ministry of Labour and Employment), \"EPFO Records All-Time Highest Net Addition of Nearly 22 Lakh Members during June 2025\": https://pib.gov.in/PressReleasePage.aspx?PRID=2158341"
+   },
+   {
+    "claim": "An unorganised worker is a home-based, self-employed or wage worker in the unorganised sector and not a member of ESIC or EPFO; UAN is a 12 digit number uniquely assigned to each unorganised worker after registration on e-Shram, and is permanent; the worker should not be an income tax payee.",
+    "basis": "Ministry of Labour and Employment, e-Shram portal, \"FAQs\": https://eshram.gov.in/faqs"
+   },
+   {
+    "claim": "e-Shram Portal launched on 26 August 2021; Aadhaar-seeded National Database of Unorganised Workers; each registered worker gets a unique 12-digit UAN; a worker must not be an income tax payer or a member of EPFO or ESIC; e-Shram One-Stop Solution launched on 21 October 2024, bringing together 15 social security and welfare schemes.",
+    "basis": "PIB Backgrounder, \"5 Years of e-Shram Portal: Building an Inclusive Social Security Ecosystem\", 25 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9692_20260825_14270901.pdf"
+   }
+  ]
+ }
+]

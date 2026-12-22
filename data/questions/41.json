@@ -363,5 +363,670 @@
     "basis": "Economic Survey 2011-12, Chapter 9, \"Industry\": https://www.indiabudget.gov.in/budget_archive/es2011-12/echap-09.pdf"
    }
   ]
+ },
+ {
+  "id": "n41-7",
+  "point": "41.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Production Linked Incentive (PLI) schemes of the Government of India, consider the following statements:\n\n1. They generally give eligible companies incentives on incremental sales of goods manufactured in India, that is, on sales above a base-year level.\n\n2. Only Indian-owned companies can receive incentives under them.\n\n3. The PLI scheme for large-scale electronics manufacturing has ended, and the Mobile Phone Manufacturing Scheme approved in July 2026 gives an extra incentive linked to the domestic sourcing of key components.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The PLI scheme covers **14 sectors** and has a **time-bound sunset clause**, which, NITI Aayog says, encourages lasting competitiveness and removes long-term dependence on government support.\n\n- **Statement 1: correct.** NITI Aayog describes the PLI scheme as giving financial incentives **on incremental sales of goods manufactured in India**; incentive claims grow as production expands **beyond the base-year levels**.\n- **Statement 2: not correct.** Foreign firms take part too: NITI Aayog found that the scheme for large-scale electronics manufacturing raised output and jobs **across both domestic and global firms**.\n- **Statement 3: correct.** The tenure of PLI-LSEM **ended on 31 March 2026**. The Mobile Phone Manufacturing Scheme (MPMS), with an outlay of ₹62,500 crore for 2026-27 to 2030-31, pays 2.25 to 5 per cent on eligible sales, **up to 1.5 per cent more for domestic sourcing** of key components or sub-assemblies, and 3 per cent more for design and R&D by Indian brands.\n\n**What changed after the book:** PLI-LSEM ended in March 2026, the Union Cabinet approved MPMS on 15 July 2026, and NITI Aayog published its mid-course assessment of the 14 PLI schemes in November 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Production Linked Incentive (PLI) schemes of the Government of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "They generally give eligible companies incentives on incremental sales of goods manufactured in India, that is, on sales above a base-year level.",
+     "truth": true,
+     "why": "NITI Aayog describes the PLI scheme as giving financial incentives **on incremental sales of goods manufactured in India**; incentive claims grow as production expands **beyond the base-year levels**."
+    },
+    {
+     "label": "2",
+     "text": "Only Indian-owned companies can receive incentives under them.",
+     "truth": false,
+     "why": "Foreign firms take part too: NITI Aayog found that the scheme for large-scale electronics manufacturing raised output and jobs **across both domestic and global firms**."
+    },
+    {
+     "label": "3",
+     "text": "The PLI scheme for large-scale electronics manufacturing has ended, and the Mobile Phone Manufacturing Scheme approved in July 2026 gives an extra incentive linked to the domestic sourcing of key components.",
+     "truth": true,
+     "why": "The tenure of PLI-LSEM **ended on 31 March 2026**. The Mobile Phone Manufacturing Scheme (MPMS), with an outlay of ₹62,500 crore for 2026-27 to 2030-31, pays 2.25 to 5 per cent on eligible sales, **up to 1.5 per cent more for domestic sourcing** of key components or sub-assemblies, and 3 per cent more for design and R&D by Indian brands."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Covering 14 strategic sectors, the scheme provides financial incentives to eligible companies on incremental sales of goods manufactured in India. The time-bound sunset clause encourages sustainable competitiveness and removes long-term dependence on government support. The study evaluates the performance of the 14 schemes at the mid-course stage.",
+    "basis": "NITI Aayog, \"Impact Assessment of PLI Schemes\", November 2026: https://www.niti.gov.in/sites/default/files/2026-11/Impact-Assessment-of-PLI-Schemes.pdf"
+   },
+   {
+    "claim": "As participating projects mature, manufacturing capacity becomes operational and production expands beyond the base-year levels, eligible incremental sales and corresponding incentive claims increase.",
+    "basis": "NITI Aayog, \"Impact Assessment of PLI Schemes\", November 2026: https://www.niti.gov.in/sites/default/files/2026-11/Impact-Assessment-of-PLI-Schemes.pdf"
+   },
+   {
+    "claim": "Large Scale Electronics Manufacturing (LSEM) has emerged as one of the strongest performers, particularly in mobile manufacturing, with significant growth in production, sales, exports and employment across both domestic and global firms.",
+    "basis": "NITI Aayog, \"Impact Assessment of PLI Schemes\", November 2026: https://www.niti.gov.in/sites/default/files/2026-11/Impact-Assessment-of-PLI-Schemes.pdf"
+   },
+   {
+    "claim": "MPMS approved with a budgetary outlay of Rs 62,500 crore; tenure FY 2026-27 to FY 2030-31; incentive on eligible sales at rates from 2.25% to 5%; additional incentive of up to 1.5% linked to domestic sourcing of key components/sub-assemblies; additional 3% for design and R&D for building Indian brands. The tenure of PLI-LSEM ended on 31st March 2026. Dated 15 July 2026.",
+    "basis": "PMIndia, \"Cabinet approves Mobile Phone Manufacturing Scheme (MPMS)\", 15 July 2026: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-mobile-phone-manufacturing-scheme-mpms/"
+   }
+  ]
+ },
+ {
+  "id": "n41-8",
+  "point": "41.5",
+  "asOf": "2026-12-22",
+  "stem": "Under the Public Procurement (Preference to Make in India) Order, 2017, as revised by the Department for Promotion of Industry and Internal Trade (DPIIT) in July 2024, purchase preference in procurement by central government entities is given to",
+  "options": {
+   "a": "Class-I and Class-II local suppliers alike, if their price is within the margin of purchase preference",
+   "b": "any supplier that has a factory in India, whatever the local content of the goods it offers",
+   "c": "Class-I local suppliers only",
+   "d": "non-local suppliers that agree to set up a factory in India within a fixed period"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**Only a 'Class-I local supplier' gets purchase preference.** Its goods, services or works must have at least **50 per cent local content** (a nodal ministry may prescribe more). A 'Class-II local supplier' has at least 20 per cent but less than the Class-I level, and the Order says that it **will not get purchase preference in any procurement**. A supplier below the Class-II level is a 'non-local supplier'.\n\nIf the lowest bid (L1) is not from a Class-I supplier, the lowest Class-I bidder within the **20 per cent margin of purchase preference** is invited to match L1; for divisible goods, half the quantity goes to L1 first. Class-II suppliers may still bid, except where the nodal ministry has found enough local capacity and competition and only Class-I suppliers may bid. A firm that has received a PLI incentive for an item is treated as a deemed Class-II supplier of that item, for the period its PLI ministry notifies, unless its local content reaches the Class-I level.",
+  "facts": [
+   {
+    "claim": "Order dated 19 July 2024 issues the revised Public Procurement (Preference to Make in India) Order 2017 with immediate effect. Para 3A(a): purchase preference shall be given to 'Class-I local supplier'. Para 3A(d): 'Class-II local supplier' will not get purchase preference in any procurement undertaken by procuring entities.",
+    "basis": "DPIIT (Public Procurement Section), Order No. P-45021/2/2017-PP (BE-II)-Part(4)Vol.II, \"Public Procurement (Preference to Make in India), Order 2017 - Revision\", dated 19 July 2024 (copy on the Department of Telecommunications website): https://www.dot.gov.in/static/uploads/2026/05/2dcea4c9d16dac8330428634a661b440.pdf"
+   },
+   {
+    "claim": "Para 5: local content for 'Class-I local supplier' is minimum 50%; for 'Class-II local supplier' minimum 20%; the Nodal Ministry may prescribe only a higher percentage. 'Non-Local supplier' has local content less than that prescribed for Class-II. Para 6: margin of purchase preference shall be 20%.",
+    "basis": "DPIIT (Public Procurement Section), Order No. P-45021/2/2017-PP (BE-II)-Part(4)Vol.II, \"Public Procurement (Preference to Make in India), Order 2017 - Revision\", dated 19 July 2024 (copy on the Department of Telecommunications website): https://www.dot.gov.in/static/uploads/2026/05/2dcea4c9d16dac8330428634a661b440.pdf"
+   },
+   {
+    "claim": "Para 3A(b): for divisible goods, if L1 is not a Class-I local supplier, 50% of the order quantity is awarded to L1 and the lowest Class-I local supplier is invited to match the L1 price for the remaining 50%, subject to its price being within the margin of purchase preference. Para 3(a): where the Nodal Ministry has communicated that there is sufficient local capacity and local competition, only 'Class-I local supplier' shall be eligible to bid. Para 3(b): only Class-I and Class-II local suppliers are eligible to bid, except in global tender enquiries.",
+    "basis": "DPIIT (Public Procurement Section), Order No. P-45021/2/2017-PP (BE-II)-Part(4)Vol.II, \"Public Procurement (Preference to Make in India), Order 2017 - Revision\", dated 19 July 2024 (copy on the Department of Telecommunications website): https://www.dot.gov.in/static/uploads/2026/05/2dcea4c9d16dac8330428634a661b440.pdf"
+   },
+   {
+    "claim": "Para 2A: manufacturers making an item under a PLI scheme shall be treated as deemed Class II local supplier for that item unless they have minimum local content equal to or higher than that notified for Class-I.",
+    "basis": "DPIIT (Public Procurement Section), Order No. P-45021/2/2017-PP (BE-II)-Part(4)Vol.II, \"Public Procurement (Preference to Make in India), Order 2017 - Revision\", dated 19 July 2024 (copy on the Department of Telecommunications website): https://www.dot.gov.in/static/uploads/2026/05/2dcea4c9d16dac8330428634a661b440.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n41-9",
+  "point": "41.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to Make in India, consider the following statements:\n\n1. Under Make in India 2.0, the initiative focuses on 27 sectors, among them service sectors such as legal services and education services.\n\n2. According to the Ministry of Commerce and Industry (2021), under Make in India 2.0 the Department for Promotion of Industry and Internal Trade (DPIIT) coordinates the action plans for the manufacturing sectors, while the Department of Commerce coordinates those for the service sectors.\n\n3. The National Manufacturing Mission announced in the Union Budget 2025-26 was to cover small, medium and large industries and to support clean tech manufacturing, for example of electrolyzers and grid-scale batteries.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Make in India was launched on **25 September 2014** to facilitate investment, foster innovation, build manufacturing infrastructure and make it easy to do business.\n\n- **Statement 1: correct.** Make in India 2.0 covers **27 sectors, 15 in manufacturing and 12 in services**; the services include legal services and education services.\n- **Statement 2: correct.** The Ministry of Commerce and Industry described this **division of work** in a reply in the Lok Sabha in February 2021.\n- **Statement 3: correct.** The Budget speech said the Mission would cover **small, medium and large industries** with policy support, execution roadmaps and a monitoring framework, and would support **clean tech** such as solar PV cells, EV batteries, electrolyzers, wind turbines and grid scale batteries.\n\nThe Budget 2025-26 gave the Mission five focus areas: ease and cost of doing business, a future-ready workforce, a vibrant MSME sector, availability of technology, and quality products.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Make in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under Make in India 2.0, the initiative focuses on 27 sectors, among them service sectors such as legal services and education services.",
+     "truth": true,
+     "why": "Make in India 2.0 covers **27 sectors, 15 in manufacturing and 12 in services**; the services include legal services and education services."
+    },
+    {
+     "label": "2",
+     "text": "According to the Ministry of Commerce and Industry (2021), under Make in India 2.0 the Department for Promotion of Industry and Internal Trade (DPIIT) coordinates the action plans for the manufacturing sectors, while the Department of Commerce coordinates those for the service sectors.",
+     "truth": true,
+     "why": "The Ministry of Commerce and Industry described this **division of work** in a reply in the Lok Sabha in February 2021."
+    },
+    {
+     "label": "3",
+     "text": "The National Manufacturing Mission announced in the Union Budget 2025-26 was to cover small, medium and large industries and to support clean tech manufacturing, for example of electrolyzers and grid-scale batteries.",
+     "truth": true,
+     "why": "The Budget speech said the Mission would cover **small, medium and large industries** with policy support, execution roadmaps and a monitoring framework, and would support **clean tech** such as solar PV cells, EV batteries, electrolyzers, wind turbines and grid scale batteries."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Make in India initiative was launched on September 25, 2014 with the objective of facilitating investment, fostering innovation, building best in class manufacturing infrastructure, making it easy to do business and enhancing skill development. It presently focuses on 27 sectors under Make in India 2.0. DPIIT is coordinating action plans for manufacturing sectors, while Department of Commerce is coordinating service sectors. The service sectors listed include Legal Services and Education Services. Written reply in the Lok Sabha, 3 February 2021.",
+    "basis": "PIB (Ministry of Commerce & Industry), \"MAKE IN INDIA 2.0\", 3 February 2021 (written reply in the Lok Sabha): https://pib.gov.in/PressReleasePage.aspx?PRID=1694804"
+   },
+   {
+    "claim": "The initiative has subsequently been expanded under Make in India 2.0 and now focuses on 27 sectors, which include 15 in manufacturing and 12 in services. Dated 25 September 2026.",
+    "basis": "News On AIR, \"Make in India initiative completes 12 years\", 25 September 2026: https://newsonair.gov.in/make-in-india-initiative-completes-12-years/"
+   },
+   {
+    "claim": "Para 37: Our Government will set up a National Manufacturing Mission covering small, medium and large industries for furthering \"Make in India\" by providing policy support, execution roadmaps, governance and monitoring framework for central ministries and states. Para 38: the Mission will also support Clean Tech manufacturing, for solar PV cells, EV batteries, motors and controllers, electrolyzers, wind turbines, very high voltage transmission equipment and grid scale batteries.",
+    "basis": "Budget 2025-2026, Speech of Nirmala Sitharaman, Minister of Finance, 1 February 2025: https://www.indiabudget.gov.in/budget2025-26/doc/Budget_Speech.pdf"
+   },
+   {
+    "claim": "Annexure E: the Mission's mandate will include 5 focus areas: ease and cost of doing business; future ready workforce for in-demand jobs; a vibrant and dynamic MSME sector; availability of technology; and quality products.",
+    "basis": "Budget 2025-2026, Speech of Nirmala Sitharaman, Minister of Finance, 1 February 2025: https://www.indiabudget.gov.in/budget2025-26/doc/Budget_Speech.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n41-10",
+  "point": "41.7",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Economic Survey 2019-20 advised India to make network products, such as electronic and telecommunication equipment, wholly within the country rather than assemble imported parts.\n\n**Statement II:**  \nNetwork products are usually not made from start to finish in one country, and their global value chains are controlled by leading multinational enterprises.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Statement I is not correct and Statement II is correct. In the Survey, 'network products' include computers, electronic and electrical equipment, telecommunication equipment and road vehicles.\n\n- **Statement I: not correct.** The Survey advised the opposite: by integrating **'Assemble in India for the world'** into Make in India, India could do what China did by **importing components and assembling them** for the world, and create about 4 crore well-paid jobs by 2025 and 8 crore by 2030.\n- **Statement II: correct.** The Survey says the global value chains of network products are controlled by leading MNEs such as **Apple, Samsung and Sony**; each country specialises in a stage, and labour-abundant countries take stages such as **assembly**.\n\nThe Survey added that lead firms keep skill- and knowledge-intensive stages such as R&D in high-income countries and place assembly in low-wage countries.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Economic Survey 2019-20 advised India to make network products, such as electronic and telecommunication equipment, wholly within the country rather than assemble imported parts.",
+     "truth": false,
+     "why": "The Survey advised the opposite: by integrating **'Assemble in India for the world'** into Make in India, India could do what China did by **importing components and assembling them** for the world, and create about 4 crore well-paid jobs by 2025 and 8 crore by 2030."
+    },
+    {
+     "label": "2",
+     "text": "Network products are usually not made from start to finish in one country, and their global value chains are controlled by leading multinational enterprises.",
+     "truth": true,
+     "why": "The Survey says the global value chains of network products are controlled by leading MNEs such as **Apple, Samsung and Sony**; each country specialises in a stage, and labour-abundant countries take stages such as **assembly**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Network products, where production processes are globally fragmented and controlled by leading MNEs; examples include computers, electronic and electrical equipment, telecommunication equipment, road vehicles. By importing components and assembling them in China for the world, China created jobs at an unprecedented scale. By integrating \"Assemble in India for the world\" into Make in India, India can create about 4 crore well-paid jobs by 2025 and about 8 crore by 2030.",
+    "basis": "Economic Survey 2019-20, Volume 1, Chapter 5, \"Creating Jobs and Growth by Specializing to Exports in Network Products\": https://www.indiabudget.gov.in/budget2020-21/economicsurvey/doc/vol1chapter/echap05_vol1.pdf"
+   },
+   {
+    "claim": "Para 5.21: the GVCs in these industries are controlled by leading MNEs such as Apple, Samsung, Sony etc.; these products are not produced from start to finish within a given country; labour abundant countries specialise in low skilled labour-intensive stages such as assembly; lead firms retain skill and knowledge-intensive stages such as R&D in high-income headquarters but locate assembly related activities in low wage countries.",
+    "basis": "Economic Survey 2019-20, Volume 1, Chapter 5, \"Creating Jobs and Growth by Specializing to Exports in Network Products\": https://www.indiabudget.gov.in/budget2020-21/economicsurvey/doc/vol1chapter/echap05_vol1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n41-11",
+  "point": "41.8",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the recognition of startups under the notification issued by the Department for Promotion of Industry and Internal Trade (DPIIT) in February 2026, consider the following statements:\n\n1. An entity can be recognised as a startup for up to ten years from its incorporation or registration, and as a 'Deep Tech Startup' for up to twenty years.\n\n2. An entity whose turnover has exceeded ₹200 crore in any financial year since its incorporation cannot be recognised as a startup, unless it is a Deep Tech Startup, for which the limit is ₹300 crore.\n\n3. A cooperative society registered under a State cooperative societies law can be recognised as a startup.\n\n4. An entity formed by splitting up or reconstruction of an existing business can be recognised as a startup if it meets the age and turnover limits.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Notification **G.S.R. 108(E) of 4 February 2026** replaced the framework of 2019. A startup may be a private limited company, a registered partnership firm, a limited liability partnership, or a cooperative society.\n\n- **Statement 1: correct.** The age limit is **ten years**, and **twenty years** for a Deep Tech Startup, in view of the long gestation of research-heavy ventures.\n- **Statement 2: correct.** The turnover limit was raised **from ₹100 crore to ₹200 crore**; for a Deep Tech Startup it is **₹300 crore**.\n- **Statement 3: correct.** Recognition was **extended to cooperatives**: multi-State cooperative societies, and cooperative societies registered under State and Union Territory laws.\n- **Statement 4: not correct.** The notification says that such an entity **shall not be considered a startup**.\n\n**What changed after the book:** the higher turnover limit, the Deep Tech category and the inclusion of cooperatives all came with this notification.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the recognition of startups under the notification issued by the Department for Promotion of Industry and Internal Trade (DPIIT) in February 2026, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An entity can be recognised as a startup for up to ten years from its incorporation or registration, and as a 'Deep Tech Startup' for up to twenty years.",
+     "truth": true,
+     "why": "The age limit is **ten years**, and **twenty years** for a Deep Tech Startup, in view of the long gestation of research-heavy ventures."
+    },
+    {
+     "label": "2",
+     "text": "An entity whose turnover has exceeded ₹200 crore in any financial year since its incorporation cannot be recognised as a startup, unless it is a Deep Tech Startup, for which the limit is ₹300 crore.",
+     "truth": true,
+     "why": "The turnover limit was raised **from ₹100 crore to ₹200 crore**; for a Deep Tech Startup it is **₹300 crore**."
+    },
+    {
+     "label": "3",
+     "text": "A cooperative society registered under a State cooperative societies law can be recognised as a startup.",
+     "truth": true,
+     "why": "Recognition was **extended to cooperatives**: multi-State cooperative societies, and cooperative societies registered under State and Union Territory laws."
+    },
+    {
+     "label": "4",
+     "text": "An entity formed by splitting up or reconstruction of an existing business can be recognised as a startup if it meets the age and turnover limits.",
+     "truth": false,
+     "why": "The notification says that such an entity **shall not be considered a startup**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "G.S.R. 108(E), issued in supersession of G.S.R. 127(E) of February 19, 2019: 'Startup' means an entity incorporated or registered in India as a private limited company, a partnership firm, a limited liability partnership, a Multi-State Cooperative Society or a Cooperative Society registered under any State or Union Territory Cooperative Societies Act; within ten years from incorporation or registration; turnover for any of the financial years since incorporation not exceeding two hundred crore rupees. For a Deep Tech Startup, the period is up to twenty years and the turnover limit three hundred crore rupees. An entity formed by splitting up or reconstruction of an existing business shall not be considered a Startup.",
+    "basis": "TaxGuru, \"New Startup Definition in India: DPIIT Expands Eligibility and Limits\" (full text of DPIIT notification G.S.R. 108(E), 4 February 2026): https://taxguru.in/corporate-law/startup-definition-india-dpiit-expands-eligibility-limits.html"
+   },
+   {
+    "claim": "The turnover limit for recognition as a startup has been increased from Rs 100 crore to Rs 200 crore; for Deep Tech Startups, age limit increased to 20 years and turnover limit to Rs 300 crore, in recognition of the long gestation periods; startup recognition eligibility has been extended to cooperative entities. Dated 5 February 2026.",
+    "basis": "PIB (Ministry of Commerce & Industry), \"Government Revises Startup Recognition Framework to Strengthen Startup India Action Plan\", 5 February 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2224069"
+   }
+  ]
+ },
+ {
+  "id": "n41-12",
+  "point": "41.8",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the funding of startups in India, consider the following statements:\n\n1. Under the Fund of Funds for Startups (FFS), launched in 2016, the Small Industries Development Bank of India (SIDBI) gives capital to SEBI-registered Alternative Investment Funds (AIFs), which in turn invest in startups.\n\n2. The so-called 'angel tax' taxed a closely held company on the amount by which the price it received for issuing shares exceeded their fair market value.\n\n3. When the angel tax was abolished from the assessment year 2025-26, the relief was limited to investments by SEBI-registered funds.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Government's money for startups works **through venture funds**: the FFS \"provides capital to venture funds so they can invest in startups\".\n\n- **Statement 1: correct.** SIDBI operates the FFS, and the selected **AIFs invest in DPIIT-recognised startups** through equity and equity-linked instruments. The Startup India Fund of Funds 2.0, with a corpus of ₹10,000 crore, works the same way, with SIDBI as an implementation agency.\n- **Statement 2: correct.** Section **56(2)(viib)** of the Income-tax Act, 1961, inserted in 2012, taxed such excess consideration as the company's **income from other sources**.\n- **Statement 3: not correct.** The Budget speech of July 2024 proposed to abolish it **\"for all classes of investors\"**, and the clause does not apply from the **assessment year 2025-26**.\n\n**What changed after the book:** the Union Cabinet approved the Startup India Fund of Funds 2.0 on 14 February 2026, and it was notified in April 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the funding of startups in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the Fund of Funds for Startups (FFS), launched in 2016, the Small Industries Development Bank of India (SIDBI) gives capital to SEBI-registered Alternative Investment Funds (AIFs), which in turn invest in startups.",
+     "truth": true,
+     "why": "SIDBI operates the FFS, and the selected **AIFs invest in DPIIT-recognised startups** through equity and equity-linked instruments. The Startup India Fund of Funds 2.0, with a corpus of ₹10,000 crore, works the same way, with SIDBI as an implementation agency."
+    },
+    {
+     "label": "2",
+     "text": "The so-called 'angel tax' taxed a closely held company on the amount by which the price it received for issuing shares exceeded their fair market value.",
+     "truth": true,
+     "why": "Section **56(2)(viib)** of the Income-tax Act, 1961, inserted in 2012, taxed such excess consideration as the company's **income from other sources**."
+    },
+    {
+     "label": "3",
+     "text": "When the angel tax was abolished from the assessment year 2025-26, the relief was limited to investments by SEBI-registered funds.",
+     "truth": false,
+     "why": "The Budget speech of July 2024 proposed to abolish it **\"for all classes of investors\"**, and the clause does not apply from the **assessment year 2025-26**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Fund of Funds for Startups (FFS) provides capital to venture funds so they can invest in startups. It is operationalized by SIDBI, which provides capital to SEBI-registered AIFs who in turn invest in startups through equity and equity-linked instruments; the funding is provided to DPIIT recognised startups by selected AIFs. Startup India FoF 2.0 has a total corpus of 10,000 crore; SIDBI shall also be the Implementing Agency, and the IA(s) will provide capital to SEBI-registered Category I and II AIFs.",
+    "basis": "Startup India (DPIIT), \"Playbook of Government Schemes and Initiatives for Startups\", June 2026: https://www.startupindia.gov.in/content/dam/startupindia/homebanners/Startup-Schemes-Playbook-June-2026.pdf"
+   },
+   {
+    "claim": "The Union Cabinet approved the Startup India Fund of Funds 2.0 with a total corpus of Rs. 10,000 crore; FFS 1.0 was launched in 2016. Dated 14 February 2026.",
+    "basis": "PMIndia, \"Cabinet approves Startup India Fund of Funds 2.0 to Mobilize Venture Capital for India's Startup Ecosystem\", 14 February 2026: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-startup-india-fund-of-funds-2-0-to-mobilize-venture-capital-for-indias-startup-ecosystem"
+   },
+   {
+    "claim": "The government has notified the Startup India Fund of Funds 2.0 with a corpus of ten thousand crore rupees; SIDBI will commence operationalization of the scheme as the Implementation Agency with effect from the date of notification. Dated 14 April 2026.",
+    "basis": "News On AIR, \"Govt notifies Startup India Fund of Funds 2.0 with a corpus of ten thousand crore rupees to boost startup ecosystem\", 14 April 2026: https://newsonair.gov.in/govt-notifies-startup-india-fund-of-funds-2-0-with-ten-thousand-crore-rupees-corpus/"
+   },
+   {
+    "claim": "Vide Finance Act, 2012, clause (viib) was inserted in section 56(2): where a company, not being a company in which the public are substantially interested, receives consideration for issue of shares exceeding their fair market value, the excess is chargeable to income tax under \"Income from other sources\". The provisions of this clause shall not apply from assessment year 2025-26.",
+    "basis": "Memorandum Explaining the Provisions in the Finance (No. 2) Bill, 2024, \"Amendment of Section 56 of the Act\": https://www.indiabudget.gov.in/budget2024-25/doc/memo.pdf"
+   },
+   {
+    "claim": "Para 153: I propose to abolish the so-called angel tax for all classes of investors.",
+    "basis": "Budget 2024-2025, Speech of Nirmala Sitharaman, Minister of Finance, 23 July 2024, para 153: https://www.indiabudget.gov.in/budget2024-25/doc/Budget_Speech.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n41-13",
+  "point": "41.9",
+  "asOf": "2026-12-22",
+  "stem": "One of the main strategies of the National Policy on Electronics 2019 is to facilitate semiconductor wafer fabrication in India. Semicon 2.0, approved by the Union Cabinet in July 2026, has a pillar for which Semicon 1.0 had no scheme of its own. That pillar supports",
+  "options": {
+   "a": "companies setting up display fabs in India",
+   "b": "makers of the machines, materials, chemicals and gases used to make chips",
+   "c": "units that assemble, test, mark and package chips made elsewhere (ATMP/OSAT units)",
+   "d": "startups and MSMEs that design chips, through design-linked incentives"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Semicon 1.0, with an outlay of ₹76,000 crore, had schemes for **semiconductor fabs, a display fab, compound semiconductors and ATMP/OSAT units, and design-linked incentives (DLI)**. Semicon 2.0, with ₹1,27,500 crore, rests on six pillars: design, **machines and materials**, more fabs, ATMP/OSAT, research and development, and talent.\n\nDisplay fabs, ATMP/OSAT units and chip design were all supported under Semicon 1.0, and each has a place in Semicon 2.0 as well. The new pillar will incentivise companies that make or research the **machines**, and make the **materials, chemicals and gases**, needed to manufacture semiconductors.\n\n**What changed after the book:** Semicon 2.0 was approved on 15 July 2026; by then twelve manufacturing units had been approved, and the first fab was scheduled to be commissioned in 2028.",
+  "facts": [
+   {
+    "claim": "The vision of NPE 2019 is to position India as a global hub for ESDM; one of its main strategies is to facilitate setting up of semiconductor wafer fabrication facilities and its eco-system.",
+    "basis": "India Semiconductor Mission, \"Semiconductor Fab\" (Semicon 1.0 scheme page): https://ism.gov.in/schemes/semicon1.0/semiconductor-fab"
+   },
+   {
+    "claim": "Semicon 1.0, with an outlay of Rs 76,000 crore, under the following schemes: Semiconductor Fabs; Display Fab; Compound Semiconductor (ATMP/OSAT) Fab; Design Linked Incentive (DLI) Schemes.",
+    "basis": "India Semiconductor Mission, \"Home\" (Semicon 1.0 and Semicon 2.0): https://ism.gov.in/"
+   },
+   {
+    "claim": "Semicon 2.0 approved with an outlay of Rs. 1,27,500 crore on six pillars: design; machines and materials (companies involved in the manufacturing and R&D of the machines and manufacturing of materials, chemicals and gases essential for manufacturing semiconductors will be incentivized); setting up more fabs, including display fabs, with the first fab scheduled to be commissioned in 2028; ATMP/OSAT; research and development; talent development. Twelve manufacturing units approved so far. Dated 15 July 2026.",
+    "basis": "PMIndia, \"Cabinet approves Semicon 2.0 – Government delivers on its commitment for a long-term policy support to Semiconductors in India\", 15 July 2026: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-semicon-2-0-government-delivers-on-its-commitment-for-a-long-term-policy-support-to-semiconductors-in-india/"
+   }
+  ]
+ },
+ {
+  "id": "n41-14",
+  "point": "41.10",
+  "asOf": "2026-12-22",
+  "stem": "Lack of collateral makes it hard for many startups to borrow. With reference to the Credit Guarantee Scheme for Startups (CGSS), as revised in December 2026, consider the following statements:\n\n1. The guarantee is not given to the startup directly but, through a trustee, to the institution that lends to it.\n\n2. Debt funding by SEBI-registered Alternative Investment Funds can be covered, besides loans by banks and NBFCs.\n\n3. A startup need not be recognised by DPIIT to borrow under it.\n\n4. It guarantees the whole of the amount in default on loans of up to ₹20 crore.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 2 and 4 only",
+   "c": "2 and 3 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The scheme, notified in October 2022, aims at **collateral-free debt** for startups, such as working capital, term loans and venture debt.\n\n- **Statement 1: correct.** The trustee, the **National Credit Guarantee Trustee Company (NCGTC)**, gives guarantee cover to the **Member Institutions** that lend to startups.\n- **Statement 2: correct.** **Scheduled commercial banks**, financial institutions, and NBFCs rated BBB or above with a net worth of at least ₹100 crore, can take cover loan by loan. **SEBI-registered AIFs** can use only the **umbrella cover**, which is meant for venture debt funds.\n- **Statement 3: not correct.** The borrower must be a **startup recognised by DPIIT**, not in default and not classified as a non-performing asset.\n- **Statement 4: not correct.** ₹20 crore is the ceiling on cover per borrower. On single loans the cover is **85 per cent** of the amount in default for loans up to ₹10 crore and **75 per cent** for bigger loans.\n\n**What changed after the book:** the ceiling was raised from ₹10 crore to ₹20 crore in May 2025. A revised scheme notified on **14 December 2026** replaced that notification and kept the ceiling.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Lack of collateral makes it hard for many startups to borrow. With reference to the Credit Guarantee Scheme for Startups (CGSS), as revised in December 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The guarantee is not given to the startup directly but, through a trustee, to the institution that lends to it.",
+     "truth": true,
+     "why": "The trustee, the **National Credit Guarantee Trustee Company (NCGTC)**, gives guarantee cover to the **Member Institutions** that lend to startups."
+    },
+    {
+     "label": "2",
+     "text": "Debt funding by SEBI-registered Alternative Investment Funds can be covered, besides loans by banks and NBFCs.",
+     "truth": true,
+     "why": "**Scheduled commercial banks**, financial institutions, and NBFCs rated BBB or above with a net worth of at least ₹100 crore, can take cover loan by loan. **SEBI-registered AIFs** can use only the **umbrella cover**, which is meant for venture debt funds."
+    },
+    {
+     "label": "3",
+     "text": "A startup need not be recognised by DPIIT to borrow under it.",
+     "truth": false,
+     "why": "The borrower must be a **startup recognised by DPIIT**, not in default and not classified as a non-performing asset."
+    },
+    {
+     "label": "4",
+     "text": "It guarantees the whole of the amount in default on loans of up to ₹20 crore.",
+     "truth": false,
+     "why": "₹20 crore is the ceiling on cover per borrower. On single loans the cover is **85 per cent** of the amount in default for loans up to ₹10 crore and **75 per cent** for bigger loans."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "CGSS does not provide guarantee cover to DPIIT recognised startups directly, but through a Trustee (NCGTC), which in turn provides guarantee cover to MIs who provide loans to startups. Eligible borrower: startup recognised by DPIIT, not in default and not classified as NPA. Eligible lenders: Scheduled Commercial Banks and Financial Institutions; NBFCs rated BBB and above with minimum networth of Rs. 100 crore; SEBI registered AIFs.",
+    "basis": "Startup India, \"Credit Guarantee Scheme for Startups\": https://www.startupindia.gov.in/content/sih/en/credit-guarantee-scheme-for-startups.html"
+   },
+   {
+    "claim": "Ceiling on guarantee cover per borrower increased from Rs. 10 crore to Rs. 20 crore; cover increased to 85% of the amount in default for loans up to Rs. 10 crore and 75% for loans exceeding Rs. 10 crore; Annual Guarantee Fee for startups in 27 Champion Sectors reduced to 1% p.a. from 2% p.a.; CGSS notified on 6th October 2022; objective of collateral free debt funding through working capital, term loans and venture debt; the Union Budget 2025-26 had proposed the enhancement. Dated 9 May 2025.",
+    "basis": "PIB (Ministry of Commerce & Industry), \"Government notifies the expansion of the Credit Guarantee Scheme for Startups (CGSS) to increase capital mobilization for startups\", 9 May 2025: https://pib.gov.in/PressReleasePage.aspx?PRID=2127843"
+   },
+   {
+    "claim": "CGSS provides credit guarantee against loans extended by Member Institutions to entities recognised as startups by DPIIT; operated by NCGTC; Scheduled Commercial Banks and Financial Institutions, RBI-registered NBFCs and SEBI-registered AIFs can become member institutions; maximum guarantee of 20 crore or actual outstanding credit amount, whichever is less. Dated June 2026.",
+    "basis": "Startup India (DPIIT), \"Playbook of Government Schemes and Initiatives for Startups\", June 2026: https://www.startupindia.gov.in/content/dam/startupindia/homebanners/Startup-Schemes-Playbook-June-2026.pdf"
+   },
+   {
+    "claim": "The borrower must be recognised by DPIIT; AIFs cannot take transaction-based cover; maximum guarantee cover per borrower shall not exceed Rs. 20 crores; 85% of the amount in default for loan amount up to Rs. 10 crores and 75% of the amount in default for loan amount exceeding Rs. 10 crores.",
+    "basis": "Gazette of India, S.O. 6870(E), 14 December 2026, \"Credit Guarantee Scheme for Startups (CGSS)\": https://egazette.gov.in/WriteReadData/2026/278944.pdf"
+   },
+   {
+    "claim": "Notification S.O. 6870(E) of 14 December 2026 supersedes S.O. 2046(E) of 8 May 2025; the implementing trustee is NCGTC; the borrower needs recognition by DPIIT and no existing default or NPA classification; SEBI-registered AIFs are eligible institutions but cannot obtain transaction-based guarantees.",
+    "basis": "Dr. Abhishek Gandhi, \"Startup Loans Without Conventional Collateral: How the Revised Credit Guarantee Scheme for Startups, 2026, Can Transform Access to Business Finance\" (on Gazette notification S.O. 6870(E) of 14 December 2026): https://advocategandhi.com/startup-loans-without-conventional-collateral-how-the-revised-credit-guarantee-scheme-for-startups-2026-can-transform-access-to-business-finance/"
+   },
+   {
+    "claim": "The framework of 14 December 2026 supersedes that of 8 May 2025 and keeps the cap of ₹20 crore per borrower. Transaction-based cover: 85% of the amount in default for loans up to ₹10 crore and 75% for loans above ₹10 crore. NBFCs need at least a BBB rating and ₹100 crore net worth; AIFs can participate only through the umbrella-based mechanism, designed for venture debt funds.",
+    "basis": "Elets BFSI, \"Startup Credit Guarantee Scheme Revised, ₹20 Cr Cap Retained\", 20 December 2026: https://bfsi.eletsonline.com/startup-credit-guarantee-scheme-revised/"
+   }
+  ]
+ },
+ {
+  "id": "n41-15",
+  "point": "41.11",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the exit of companies in India, consider the following statements:\n\n1. The Board for Industrial and Financial Reconstruction (BIFR) was dissolved when the repeal of the Sick Industrial Companies (Special Provisions) Act, 1985 (SICA) took effect on 1 December 2016.\n\n2. References pending before BIFR on that date were transferred to the National Company Law Tribunal, which continued them under SICA.\n\n3. A company that has extinguished all its liabilities may apply to the Registrar of Companies to remove its name from the register, by a special resolution or with the consent of members holding 75 per cent of its paid-up share capital.\n\n4. Such applications for removal of names are processed centrally by the Centre for Processing Accelerated Corporate Exit (C-PACE).\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "With SICA gone, a company in distress goes to the **National Company Law Tribunal under the Insolvency and Bankruptcy Code**, while an **inactive** company can leave the register through **strike-off**.\n\n- **Statement 1: correct.** The Repeal Act of 2003 was brought into force on **1 December 2016**, and BIFR and its appellate authority, AAIFR, stood dissolved from that date.\n- **Statement 2: not correct.** Pending references and appeals **abated**. A company whose case abated could make a **fresh reference** to the NCLT **under the Insolvency and Bankruptcy Code, 2016** within 180 days of the Code's commencement, without any fee.\n- **Statement 3: correct.** This is **voluntary strike-off under section 248(2)** of the Companies Act, 2013, on grounds such as not carrying on business for two financial years; it is not open to section 8 companies.\n- **Statement 4: correct.** C-PACE, set up in **March 2023** at the Indian Institute of Corporate Affairs, Manesar, centralises voluntary strike-off under section 248(2); since 2024 it also handles the strike-off of LLPs.\n\nThe Budget 2022-23 had announced C-PACE to cut the time for such voluntary exits from 2 years to less than 6 months.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the exit of companies in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Board for Industrial and Financial Reconstruction (BIFR) was dissolved when the repeal of the Sick Industrial Companies (Special Provisions) Act, 1985 (SICA) took effect on 1 December 2016.",
+     "truth": true,
+     "why": "The Repeal Act of 2003 was brought into force on **1 December 2016**, and BIFR and its appellate authority, AAIFR, stood dissolved from that date."
+    },
+    {
+     "label": "2",
+     "text": "References pending before BIFR on that date were transferred to the National Company Law Tribunal, which continued them under SICA.",
+     "truth": false,
+     "why": "Pending references and appeals **abated**. A company whose case abated could make a **fresh reference** to the NCLT **under the Insolvency and Bankruptcy Code, 2016** within 180 days of the Code's commencement, without any fee."
+    },
+    {
+     "label": "3",
+     "text": "A company that has extinguished all its liabilities may apply to the Registrar of Companies to remove its name from the register, by a special resolution or with the consent of members holding 75 per cent of its paid-up share capital.",
+     "truth": true,
+     "why": "This is **voluntary strike-off under section 248(2)** of the Companies Act, 2013, on grounds such as not carrying on business for two financial years; it is not open to section 8 companies."
+    },
+    {
+     "label": "4",
+     "text": "Such applications for removal of names are processed centrally by the Centre for Processing Accelerated Corporate Exit (C-PACE).",
+     "truth": true,
+     "why": "C-PACE, set up in **March 2023** at the Indian Institute of Corporate Affairs, Manesar, centralises voluntary strike-off under section 248(2); since 2024 it also handles the strike-off of LLPs."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "MoF notifications S.O. 3568(E) and 3569(E) notified 1 December 2016 as the date on which the Repeal Act comes into force; SICA is repealed with effect from 1 December 2016; the BIFR and AIFR stand dissolved and all proceedings before them stand abated; abated appeals or references may be referred to the NCLT under the Insolvency Act within 180 days from its commencement, and no fees would be charged.",
+    "basis": "PwC India, Regulatory Insights, \"Sick Industrial Companies (Special Provisions) Act, 1985 repealed and BIFR/AIFR dissolved\", 1 December 2016: https://www.pwc.in/assets/pdfs/news-alert-tax/2016/pwc_news_alert_1_december_2016_sick_industrial_companies_act_1985_repealed_and_bifr-aifr_dissolved.pdf"
+   },
+   {
+    "claim": "Amended section 4(b) of the Repeal Act: pending appeals, references and inquiries under SICA shall stand abated; a company whose appeal or reference or inquiry stands abated may make reference to the NCLT under the Insolvency and Bankruptcy Code, 2016 within one hundred and eighty days from the commencement of the Code; no fees shall be payable for such reference.",
+    "basis": "High Court of Delhi, M/s ATV Projects (India) Ltd v. Union of India, W.P.(C) 4340/2017, decided 5 December 2017 (quoting section 4(b) of the SICA Repeal Act as amended by the Insolvency and Bankruptcy Code, 2016; copy on the IBBI website): https://ibbi.gov.in/webadmin/pdf/order/2018/Feb/5th%20Dec%202017%20in%20the%20matter%20of%20ATV%20Projects%20(India)%20Ltd%20Vs.%20Union%20of%20India%20&%20Ors.%20WP%20(C)%204340-2017_2018-02-07%2009:59:07.pdf"
+   },
+   {
+    "claim": "Section 248(2): a company may, after extinguishing all its liabilities, by a special resolution or consent of seventy-five per cent. members in terms of paid-up share capital, file an application to the Registrar for removing its name from the register on all or any of the grounds in sub-section (1). Section 248(1)(c): not carrying on any business or operation for two immediately preceding financial years. Section 248(3): nothing in sub-section (2) shall apply to a company registered under section 8.",
+    "basis": "Companies Act, 2013, section 248 (Gazette text on the PRS website): https://PRSINDIA.org/files/bills_acts/bills_parliament/2016/Companies%20Act%202013.pdf"
+   },
+   {
+    "claim": "Section 248(2) in The Companies Act, 2013: a company may, after extinguishing all its liabilities, by a special resolution or consent of seventy-five per cent. members in terms of paid-up share capital, file an application to the Registrar for removing the name of the company from the register of companies.",
+    "basis": "Indian Kanoon, \"Section 248(2) in The Companies Act, 2013\": https://indiankanoon.org/doc/78437547/"
+   },
+   {
+    "claim": "C-PACE was established vide MCA Notification S.O. 1269(E) dated 17th March 2023 at the Indian Institute of Corporate Affairs (IICA), IMT Manesar; established under section 396(1) and in operation through the Registrar of Companies.",
+    "basis": "PIB (Ministry of Corporate Affairs), \"Centre for Processing Accelerated Corporate Exit (C-PACE) established for providing hassle-free filing, timely and process-bound striking off companies from MCA Register\", 13 May 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1923879"
+   },
+   {
+    "claim": "C-PACE was established to centralize and speed up the voluntary strike off process of companies u/s 248(2) of the Companies Act, 2013; vide G.S.R. 475(E) dated 5th August 2024 the Ministry centralized the striking off of LLPs by empowering C-PACE.",
+    "basis": "PIB (Ministry of Corporate Affairs), \"Ministry of Corporate Affairs has taken several steps to improve ease of doing business and enhance ease of compliance\", 3 December 2024: https://pib.gov.in/PressReleasePage.aspx?PRID=2080297"
+   },
+   {
+    "claim": "Para 77: C-PACE will be established to facilitate and speed up the voluntary winding-up of these companies from the currently required 2 years to less than 6 months.",
+    "basis": "Budget 2022-2023, Speech of Nirmala Sitharaman, Minister of Finance, 1 February 2022: https://www.indiabudget.gov.in/budget2022-23/doc/Budget_Speech.pdf"
+   },
+   {
+    "claim": "The Insolvency Act amended the Companies Act, 2013 to delete the provisions relating to sick companies; it amended the Repeal Act to allow companies with pending SICA proceedings to approach the NCLT under the Insolvency Act.",
+    "basis": "PwC India, Regulatory Insights, \"Sick Industrial Companies (Special Provisions) Act, 1985 repealed and BIFR/AIFR dissolved\", 1 December 2016: https://www.pwc.in/assets/pdfs/news-alert-tax/2016/pwc_news_alert_1_december_2016_sick_industrial_companies_act_1985_repealed_and_bifr-aifr_dissolved.pdf"
+   }
+  ]
  }
 ]

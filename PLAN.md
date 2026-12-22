@@ -4,8 +4,8 @@ UPSC-style practice questions on every topic in the book's index, arranged in Mr
 that looks and works like the UPSC app (`../UPSC/pyq-app`). Built in 32 short steps. Each step ends with
 something you can open and use.
 
-Written 21 December 2026. **Steps 1 to 21 are done** (steps 16 to 21 on 22 December 2026): pillars 1, 2 and 3 are complete,
-and pillar 4 is done up to topic 41.4. Open `Open Economy Practice.html`. Step 22 is next.
+Written 21 December 2026. **Steps 1 to 24 are done** (steps 16 to 24 on 22 December 2026): pillars 1, 2 and 3 are complete,
+and pillar 4 is done up to topic 48.5. Open `Open Economy Practice.html`. Step 25 is next.
 
 ## What the index shows
 
@@ -71,7 +71,19 @@ looked up on 21 December 2026; each is confirmed on the official page in its own
 | 40B.9 CPI | Base 2012 | [Base 2024, from 12 February 2026](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212787501.pdf) |
 | 40B.11 Edible oil duty | Earlier rates | [Crude oils cut to 5% or nil from 24 September 2026; 19.25-point gap to refined kept](https://newsonair.gov.in/govt-reduces-bcd-on-crude-edible-oils-amid-rising-global-prices/) |
 | 41.3 Solid waste | Rules of 2016 | [Solid Waste Management Rules, 2026, in force from 1 April 2026](https://www.newsonair.gov.in/government-notifies-solid-waste-management-rules-2026) |
-| 43.5 to 43.9 Labour laws | Codes passed, not in force | [All four Codes in force since 21 November 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2192463) |
+| 41.5 PLI schemes | 14 schemes running | [PLI for large-scale electronics manufacturing ended on 31 March 2026; Mobile Phone Manufacturing Scheme approved on 15 July 2026](https://www.pmindia.gov.in/en/news_updates/cabinet-approves-mobile-phone-manufacturing-scheme-mpms/) |
+| 41.8 Startup definition | Turnover up to ₹100 crore | [New definition of 4 February 2026: higher turnover limit, a Deep Tech category, cooperatives included](https://pib.gov.in/PressReleasePage.aspx?PRID=2224069) |
+| 41.9 Semiconductors | Semicon India programme | [Semicon 2.0 approved on 15 July 2026](https://www.pmindia.gov.in/en/news_updates/cabinet-approves-semicon-2-0-government-delivers-on-its-commitment-for-a-long-term-policy-support-to-semiconductors-in-india/) |
+| 41.10 Credit guarantee for startups | Cover up to ₹10 crore | [Up to ₹20 crore since May 2025; scheme revised on 14 December 2026](https://bfsi.eletsonline.com/startup-credit-guarantee-scheme-revised/) |
+| 42.8 SIPP (help for startups with patents) | Running | [Ended on 31 March 2026, no extension found](https://ssrana.in/articles/the-sipp-scheme-what-its-expiry-means-for-startups/) |
+| 42.4, 43.2, 45.3 Decriminalising small offences | Jan Vishwas Act, 2023 | [Jan Vishwas (Amendment of Provisions) Act, 2026](https://cdnbbsr.s3waas.gov.in/s30f46c64b74a6c964c674853a89796c8e/uploads/2026/06/202606011478834830.pdf) |
+| 43.5 to 43.9 Labour laws | Codes passed, not in force | [All four Codes in force since 21 November 2025](https://pib.gov.in/PressReleasePage.aspx?PRID=2192463); [central rules notified in May 2026](https://prsindia.org/billtrack/code-on-wages-central-rules-2026) |
+| 44.2 MSME limits | Limits of 2020 | [Higher limits from 1 April 2025](https://newsonair.gov.in/govt-notifies-revised-criteria-for-classifying-msmes) |
+| 45.2 E-commerce rules | Rules of 2020 | [Amendment Rules of 2026 apply from 1 January 2027](https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2308759) |
+| 45.3 BIS quality control orders | More orders in force | [14 orders withdrawn in November 2025](https://www.tribuneindia.com/news/business/govt-withdraws-14-bis-quality-control-orders-a-landmark-step-for-industry-and-ease-of-doing-business/amp) |
+| 46.5 NITI Aayog | Members of 2024 | [Reconstituted on 24 April 2026](https://www.niti.gov.in/sites/default/files/2026-04/Revised-Composition-of-the-National-Institution-for-Transforming-India-NITI-Aayog-24-04-26.pdf) |
+| 46.9 NSO | CSO and NSSO as wings | [Old names dropped by a MoSPI order of 14 October 2024](https://mospi.gov.in/sites/default/files/iss-circular/Restructuring%20Order%2014-10-2024.pdf) |
+| 47.7 PLFS | Yearly results, quarterly for towns only | [From 2025: monthly all-India figures, quarterly for rural and urban areas](https://mospi.gov.in/sites/default/files/press_release/Press_note_changes_sample_design_Final.pdf) |
 | 64.7 MGNREGA | 100 days | [Repealed; VB-G RAM G Act, 125 days, from 1 July 2026](https://www.newsonair.gov.in/centre-notifies-implementation-of-viksit-bharat-g-ram-g-act-from-1st-of-july/) |
 | 17.13 Insurance FDI | 74% | [100%, rules notified on 2 May 2026; LIC stays at 20%](https://theprint.in/economy/finance-ministry-notifies-100-pc-fdi-in-insurance-sector-amends-fema-rules/2920380/) |
 | 13.11 Urban co-operative banks | No new licences since 2004 | [New licences open again, 30 November 2026](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772) |
@@ -83,7 +95,7 @@ looked up on 21 December 2026; each is confirmed on the official page in its own
 | 10.17 MDR on UPI | No MDR on UPI | [0.4% announced for some merchant payments above ₹2,000; start put off, no date yet](https://theprint.in/economy/npci-defers-levy-of-mdr-on-upi-transactions-no-new-date-announced-for-implementation/3070301/) |
 | 12.2 CRR | 4% | [3% after four cuts, September to November 2025](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12858) |
 | 12.12 Priority sector, small finance banks | 75% | [60% from 2025-26](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12875&Mode=0) |
-| 48, 49 GDP, CPI, IIP | Base years 2011-12 and 2012 | [GDP 2022-23](https://theprint.in/economy/explainer-mospi-releases-new-gdp-series-with-base-year-2022-23/2865933), CPI 2024, IIP 2022-23 |
+| 48, 49 GDP, CPI, IIP | Base years 2011-12 and 2012 | [GDP 2022-23](https://theprint.in/economy/explainer-mospi-releases-new-gdp-series-with-base-year-2022-23/2865933), CPI 2024, [IIP 2022-23](https://www.mospi.gov.in/uploads/latestReleases/latest_release_1779857844835_f8e09093-f2ef-4fb3-9890-6149d4162032_FAQ_for_new_IIP_series_with_base_year_2022-23.pdf) |
 | 12.5, 12.15 Repo rate | 2024 figures | [6.00% after the December 2026 meeting](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116) |
 
 Two rules follow. The question uses today's position, and the explanation says what changed since the book. A figure
@@ -175,9 +187,9 @@ Each question step is 25 questions and takes me about 15 to 20 minutes, writing 
 |---|---|---|
 | 20 (done) | Farm inputs; APMC, MSP, PDS, PM-KISAN. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 10 questions and the sources of 2 more | 40A.2-40A.14, 40B.1-40B.8 |
 | 21 (done) | Food inflation, dairy, fisheries; LPG reforms. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 11 questions and the sources of 1 more | 40B.9-40B.23, 41.1-41.4 |
-| 22 | Make in India, startups; patents and IPR | 41.5-41.11, 42.2-42.9, 43.2-43.4 |
-| 23 | Labour codes; textiles, MSME, e-commerce; planning | 43.5-43.12, 44.1-44.4, 45.2-45.4, 46.2-46.4 |
-| 24 | NITI Aayog, NSO; unemployment; how GDP is counted | 46.5-46.10, 47.1-47.10, 48.1-48.5 |
+| 22 (done) | Make in India, startups; patents and IPR. 25 written, 25 accepted, 0 dropped. The second AI got the same answer in 24; one statement on the 2016 IPR policy could be read two ways and was reworded. Its other points led to fixes in the text of 7 more questions and a link in 1 more | 41.5-41.11, 42.2-42.9, 43.2-43.4 |
+| 23 (done) | Labour codes; textiles, MSME, e-commerce; planning. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 8 questions, one of them a lost minus sign (GDP fell 5.2% in 1979-80) | 43.5-43.12, 44.1-44.4, 45.2-45.4, 46.2-46.4 |
+| 24 (done) | NITI Aayog, NSO; unemployment; how GDP is counted. 25 written, 25 accepted, 0 dropped. The second AI got the same 25 answers; its points and a first read-through led to fixes in the text of 11 questions | 46.5-46.10, 47.1-47.10, 48.1-48.5 |
 | 25 | GDP growth and income; inflation and indices | 48.6-48.18, 49.1-49.11 |
 
 **Pillar 5: Infrastructure**
@@ -264,6 +276,13 @@ Before Prelims 2027, about April, the dated facts need one more check, because B
 | Wheat stock limits; edible oil duties; Bharat brand prices | n40B-13, n40B-15, n40B-16 |
 | Renewals after March 2026: PMFME (extended to September 2026), AHIDF, NMEO-Oil Palm, Rashtriya Gokul Mission | n40B-14, n40B-21, n40B-23, n40B-24 |
 | Vehicle scrapping and waste rules keep being amended | n41-4 |
+| New schemes: Mobile Phone Manufacturing Scheme, Semicon 2.0, Startup Fund of Funds 2.0; NITI Aayog's review of the PLI schemes | n41-7, n41-12, n41-13 |
+| Credit guarantee for startups, revised on 14 December 2026; SIPP may be renewed | n41-14, n42-11 |
+| Labour Codes: the order on minimum-wage criteria has not come yet; Shram Suvidha is being revamped | n43-7, n43-12 |
+| Cotton mission and the Integrated Programme for textiles (Budget 2026-27) | n44-1 |
+| E-commerce rule changes apply from 1 January 2027 | n45-1 |
+| Members of NITI Aayog and the EAC-PM; statutory status for the NSC | n46-5, n46-8, n46-11 |
+| New PLFS, ASUSE and GDP figures | n47-6, n48-2 |
 
 ## Choices made for you (say so if you want any changed)
 

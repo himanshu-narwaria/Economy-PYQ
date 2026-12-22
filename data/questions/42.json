@@ -1,0 +1,868 @@
+[
+ {
+  "id": "n42-1",
+  "point": "42.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the bodies under the Copyright Act, 1957, consider the following statements:\n\n1. The Copyright Office is under the immediate control of a Registrar of Copyrights, who is appointed by the Central Government and acts under its superintendence and directions.\n\n2. The Appellate Board under the Act has been abolished, and most of its functions now lie with the Commercial Courts, which include the Commercial Divisions of High Courts.\n\n3. An appeal against a final decision or order of the Registrar of Copyrights lies to the High Court.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Copyright comes into existence as soon as a work is created, and no formality is needed. Registration is optional, and the Act sets up bodies to keep the register and to settle disputes.\n\n- **Statement 1: correct.** **Section 9** of the Act provides for this office. It now works under the **Office of the Controller General of Patents, Designs and Trade Marks (CGPDTM)** in DPIIT and keeps the Register of Copyrights.\n- **Statement 2: correct.** The **Tribunals Reforms Act, 2021**, deemed in force from 4 April 2021, put **'Commercial Court'** in place of 'Appellate Board' in most sections; the term covers a court set up under the Commercial Courts Act, 2015 and the Commercial Division of a High Court.\n- **Statement 3: correct.** The amended **section 72** lets any person aggrieved by such a decision or order **appeal to the High Court within three months**.\n\nThe same law of 2021 also moved the work of the appellate boards under the Patents Act, the Trade Marks Act and the Geographical Indications Act to the High Courts.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the bodies under the Copyright Act, 1957, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Copyright Office is under the immediate control of a Registrar of Copyrights, who is appointed by the Central Government and acts under its superintendence and directions.",
+     "truth": true,
+     "why": "**Section 9** of the Act provides for this office. It now works under the **Office of the Controller General of Patents, Designs and Trade Marks (CGPDTM)** in DPIIT and keeps the Register of Copyrights."
+    },
+    {
+     "label": "2",
+     "text": "The Appellate Board under the Act has been abolished, and most of its functions now lie with the Commercial Courts, which include the Commercial Divisions of High Courts.",
+     "truth": true,
+     "why": "The **Tribunals Reforms Act, 2021**, deemed in force from 4 April 2021, put **'Commercial Court'** in place of 'Appellate Board' in most sections; the term covers a court set up under the Commercial Courts Act, 2015 and the Commercial Division of a High Court."
+    },
+    {
+     "label": "3",
+     "text": "An appeal against a final decision or order of the Registrar of Copyrights lies to the High Court.",
+     "truth": true,
+     "why": "The amended **section 72** lets any person aggrieved by such a decision or order **appeal to the High Court within three months**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 9 of the Copyright Act requires the establishment of the Copyright Office, under the immediate control of a Registrar of Copyrights appointed by the Central Government, who acts under the superintendence and directions of the Central Government.",
+    "basis": "IP India, \"Establishment of Copyright Office & Location\": https://ipindia.gov.in/establishment-location"
+   },
+   {
+    "claim": "Copyright comes into existence as soon as a work is created and no formality is required; facilities exist for registration in the Register of Copyrights maintained in the Copyright Office under the office of CGPDTM, DPIIT, Ministry of Commerce and Industry.",
+    "basis": "IP India, \"Basic of Copyright | Before You Apply | Copyright\": https://ipindia.gov.in/page-content/basic-of-copyright-1"
+   },
+   {
+    "claim": "Tribunals Reforms Act, 2021, No. 33 of 2021, assent 13 August 2021, deemed to have come into force on 4 April 2021. Amendments to the Copyright Act: \"Commercial Court\" means a Commercial Court constituted under section 3, or the Commercial Division of a High Court under section 4, of the Commercial Courts Act, 2015; for \"Appellate Board\", \"Commercial Court\" substituted in several sections; new section 72(1): any person aggrieved by any final decision or order of the Registrar of Copyrights may, within three months, appeal to the High Court.",
+    "basis": "TaxGuru, \"Tribunals Reforms Act, 2021\" (Gazette text of Act No. 33 of 2021, assented to on 13 August 2021): https://taxguru.in/corporate-law/tribunals-reforms-act-2021.html"
+   },
+   {
+    "claim": "Table 1: functions of the Appellate Board under the Copyright Act, 1957 go to the Commercial Court or the Commercial Division of a High Court; those of the Appellate Boards under the Trade Marks Act, 1999, the Patents Act, 1970 and the Geographical Indications of Goods Act, 1999 go to the High Court. Passed by Lok Sabha on 3 August 2021 and Rajya Sabha on 9 August 2021.",
+    "basis": "PRS Legislative Research, \"The Tribunals Reforms Bill, 2021\" (introduced 2 August 2021; passed by Lok Sabha 3 August and Rajya Sabha 9 August 2021): https://prsindia.org/billtrack/the-tribunals-reforms-bill-2021"
+   }
+  ]
+ },
+ {
+  "id": "n42-2",
+  "point": "42.3",
+  "asOf": "2026-12-22",
+  "stem": "Under section 3 of the Patents Act, 1970, some things are 'not inventions' and so cannot be patented. Consider the following:\n\n1. A method of agriculture or horticulture\n\n2. A business method\n\n3. The topography of an integrated circuit\n\n4. A known process that employs at least one new reactant\n\nHow many of the above are 'not inventions' under section 3?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Section 3 lists, in clauses (a) to (p), what are **not inventions** within the meaning of the Act.\n\n- **Item 1: not an invention under section 3.** Clause **3(h)** names it.\n- **Item 2: not an invention under section 3.** Clause **3(k)** covers a mathematical or business method, a computer programme per se, and algorithms.\n- **Item 3: not an invention under section 3.** Clause **3(o)** covers it; the layout designs of integrated circuits are protected under a separate, **sui generis** system instead.\n- **Item 4: not excluded by section 3.** Clause **3(d)** excludes the mere use of a known process **unless** it results in a new product or **employs at least one new reactant**, so this one is not caught by section 3.\n\nSection 3 also excludes, for example, traditional knowledge and the aggregation or duplication of its known properties (clause (p)), and literary, dramatic, musical or artistic works (clause (l)).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Under section 3 of the Patents Act, 1970, some things are 'not inventions' and so cannot be patented. Consider the following:",
+   "ask": "How many of the above are 'not inventions' under section 3?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A method of agriculture or horticulture",
+     "truth": true,
+     "why": "Clause **3(h)** names it."
+    },
+    {
+     "label": "2",
+     "text": "A business method",
+     "truth": true,
+     "why": "Clause **3(k)** covers a mathematical or business method, a computer programme per se, and algorithms."
+    },
+    {
+     "label": "3",
+     "text": "The topography of an integrated circuit",
+     "truth": true,
+     "why": "Clause **3(o)** covers it; the layout designs of integrated circuits are protected under a separate, **sui generis** system instead."
+    },
+    {
+     "label": "4",
+     "text": "A known process that employs at least one new reactant",
+     "truth": false,
+     "why": "Clause **3(d)** excludes the mere use of a known process **unless** it results in a new product or **employs at least one new reactant**, so this one is not caught by section 3."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 3: the following are not inventions within the meaning of this Act: (d) the mere discovery of a new form of a known substance ... or of the mere use of a known process, machine or apparatus unless such known process results in a new product or employs at least one new reactant; (h) a method of agriculture or horticulture; (k) a mathematical or business method or a computer programme per se or algorithms; (l) a literary, dramatic, musical or artistic work or any other aesthetic creation; (o) topography of integrated circuits; (p) an invention which in effect is traditional knowledge or an aggregation or duplication of known properties of traditionally known components.",
+    "basis": "IP India, \"Section 3 – What are not inventions – Patent Act 1970\": https://ipindia.gov.in/acts/patent-act-1970/section-3"
+   },
+   {
+    "claim": "The layout design (topography) of integrated circuits is protected under a sui generis intellectual property system.",
+    "basis": "IP India, \"Introduction | Before you Apply | SICLDR\": https://ipindia.gov.in/introduction"
+   }
+  ]
+ },
+ {
+  "id": "n42-3",
+  "point": "42.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Patents Act, 1970, consider the following statements:\n\n1. No patent can be granted for an invention relating to atomic energy that falls within section 20(1) of the Atomic Energy Act, 1962.\n\n2. A process for treating animals to make them free of disease or to increase their economic value can be patented, though a process for treating human beings cannot.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Section 4 deals with atomic energy on its own, while section 3 lists what are 'not inventions' under the Act.\n\n- **Statement 1: correct.** **Section 4** of the Patents Act bars such patents.\n- **Statement 2: not correct.** Clause **3(i)** treats both alike. It excludes any process for the medicinal, surgical, curative, prophylactic, diagnostic, therapeutic or other treatment of human beings, **and any process for a similar treatment of animals** to render them free of disease or to increase their economic value or that of their products.\n\nClause 3(b) also excludes an invention whose primary or intended use could be contrary to public order or morality or could seriously harm human, animal or plant life or health or the environment.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Patents Act, 1970, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "No patent can be granted for an invention relating to atomic energy that falls within section 20(1) of the Atomic Energy Act, 1962.",
+     "truth": true,
+     "why": "**Section 4** of the Patents Act bars such patents."
+    },
+    {
+     "label": "2",
+     "text": "A process for treating animals to make them free of disease or to increase their economic value can be patented, though a process for treating human beings cannot.",
+     "truth": false,
+     "why": "Clause **3(i)** treats both alike. It excludes any process for the medicinal, surgical, curative, prophylactic, diagnostic, therapeutic or other treatment of human beings, **and any process for a similar treatment of animals** to render them free of disease or to increase their economic value or that of their products."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 4: No patent shall be granted in respect of an invention relating to atomic energy falling within sub-section (1) of section 20 of the Atomic Energy Act, 1962.",
+    "basis": "IP India, \"Section 4 – Inventions relating to atomic energy not patentable – Patent Act 1970\": https://ipindia.gov.in/acts/patent-act-1970/section-4"
+   },
+   {
+    "claim": "Section 3(i): any process for the medicinal, surgical, curative, prophylactic diagnostic, therapeutic or other treatment of human beings or any process for a similar treatment of animals to render them free of disease or to increase their economic value or that of their products. Section 3(b): an invention the primary or intended use or commercial exploitation of which could be contrary to public order or morality or which causes serious prejudice to human, animal or plant life or health or to the environment.",
+    "basis": "IP India, \"Section 3 – What are not inventions – Patent Act 1970\": https://ipindia.gov.in/acts/patent-act-1970/section-3"
+   }
+  ]
+ },
+ {
+  "id": "n42-4",
+  "point": "42.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to compulsory licences and the working of patents under the Patents Act, 1970, consider the following statements:\n\n1. An application for a compulsory licence under section 84 can be made only after three years from the date of grant of the patent.\n\n2. One of the grounds for such a licence is that the patented invention is not available to the public at a reasonably affordable price.\n\n3. A compulsory licence under section 84 is meant to be an exclusive licence that the licensee may assign to others.\n\n4. Under the patent rules as amended in 2024, the statement on the working of a patent in India (Form 27) is filed once for every period of three financial years.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2, 3 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Working in India matters here: **non-working** is a ground, and every patentee and licensee must file a statement of working.\n\n- **Statement 1: correct.** Section 84 lets **any person interested** apply **after three years from the grant** of the patent.\n- **Statement 2: correct.** The three grounds are that the **reasonable requirements of the public** are not met, that the invention is **not available at a reasonably affordable price**, or that it is **not worked in the territory of India**.\n- **Statement 3: not correct.** Under section 90, the Controller is to try to secure that the licence is **non-exclusive** and the licensee's right **non-assignable**, with a reasonable royalty for the patentee and supply mainly for the Indian market.\n- **Statement 4: correct.** Since the **Patents (Amendment) Rules, 2024** took effect on 15 March 2024, Form 27 is filed once for every three financial years, within six months of the end of that period.\n\nNot filing Form 27 can lead to a penalty under section 122 of the Act, as amended by the Jan Vishwas (Amendment of Provisions) Act, 2023.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to compulsory licences and the working of patents under the Patents Act, 1970, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An application for a compulsory licence under section 84 can be made only after three years from the date of grant of the patent.",
+     "truth": true,
+     "why": "Section 84 lets **any person interested** apply **after three years from the grant** of the patent."
+    },
+    {
+     "label": "2",
+     "text": "One of the grounds for such a licence is that the patented invention is not available to the public at a reasonably affordable price.",
+     "truth": true,
+     "why": "The three grounds are that the **reasonable requirements of the public** are not met, that the invention is **not available at a reasonably affordable price**, or that it is **not worked in the territory of India**."
+    },
+    {
+     "label": "3",
+     "text": "A compulsory licence under section 84 is meant to be an exclusive licence that the licensee may assign to others.",
+     "truth": false,
+     "why": "Under section 90, the Controller is to try to secure that the licence is **non-exclusive** and the licensee's right **non-assignable**, with a reasonable royalty for the patentee and supply mainly for the Indian market."
+    },
+    {
+     "label": "4",
+     "text": "Under the patent rules as amended in 2024, the statement on the working of a patent in India (Form 27) is filed once for every period of three financial years.",
+     "truth": true,
+     "why": "Since the **Patents (Amendment) Rules, 2024** took effect on 15 March 2024, Form 27 is filed once for every three financial years, within six months of the end of that period."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 84(1): at any time after the expiration of three years from the date of the grant of a patent, any person interested may apply for a compulsory licence on the grounds (a) that the reasonable requirements of the public have not been satisfied, (b) that the patented invention is not available to the public at a reasonably affordable price, or (c) that it is not worked in the territory of India.",
+    "basis": "IP India, \"Section 84 – Compulsory licences – Patent Act 1970\": https://ipindia.gov.in/acts/patent-act-1970/section-84"
+   },
+   {
+    "claim": "Section 90(1): in settling the terms of a licence under section 84, the Controller shall endeavour to secure (i) a reasonable royalty, (iv) that the licence granted is a non-exclusive licence, (v) that the right of the licensee is non-assignable, (vii) that the licence is granted with a predominant purpose of supply in the Indian market.",
+    "basis": "IP India, \"Section 90 – Terms and conditions of compulsory licences – Patent Act 1970\": https://ipindia.gov.in/acts/patent-act-1970/section-90"
+   },
+   {
+    "claim": "Form-27 is a statutory requirement under section 146(2) of the Act and rule 131(1) for submission of a statement regarding the working of the patented invention on a commercial scale in India; every patentee and every licensee shall file it. Form-27 shall be filed once in respect of every period of three financial years, within six months following the end of each three-year period; the Patents (Amendment) Rules, 2024 come into effect from 15th March 2024; non-filing may lead to a penalty under section 122 of the Patents Act, as amended through the Jan Vishwas (Amendment of Provisions) Act, 2023.",
+    "basis": "Office of the CGPDTM, \"Frequently Asked Questions (FAQs) on Form 27\", 26 August 2024: https://ipindia.gov.in/frontend/pdf/patents/1001_1_final_faqs_form-27_26thaugust2024.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n42-5",
+  "point": "42.4",
+  "asOf": "2026-12-22",
+  "stem": "Section 92A of the Patents Act, 1970 provides for a compulsory licence for the",
+  "options": {
+   "a": "import of a patented medicine from a country where its patent holder sells it at a lower price",
+   "b": "use of a patented medicine by government hospitals without paying any royalty to the patent holder",
+   "c": "manufacture of a patented medicine in India during a national emergency declared by notification",
+   "d": "manufacture and export of a patented medicine to a country lacking the capacity to make it"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Section 92A makes a compulsory licence available for the **manufacture and export of patented pharmaceutical products** to a country with **insufficient or no manufacturing capacity** in the pharmaceutical sector for that product, to address public health problems.\n\nThe importing country must itself have **granted a compulsory licence** or **allowed the import** of the product from India, by notification or otherwise; the Controller then grants a licence **solely for manufacture and export** to that country. Licences linked to a national emergency, extreme urgency or public non-commercial use, after a notification of the Central Government, come under **section 92**. Section 92A says nothing about imports or royalty-free use by hospitals.",
+  "facts": [
+   {
+    "claim": "Section 92A(1): compulsory licence shall be available for manufacture and export of patented pharmaceutical products to any country having insufficient or no manufacturing capacity in the pharmaceutical sector for the concerned product to address public health problems, provided compulsory licence has been granted by such country or such country has, by notification or otherwise, allowed importation of the patented pharmaceutical products from India. Section 92A(2): the Controller shall grant a compulsory licence solely for manufacture and export of the concerned pharmaceutical product to such country.",
+    "basis": "IP India, \"Section 92A – Compulsory licence for export of patented pharmaceutical products in certain exceptional circumstances – Patent Act 1970\": https://ipindia.gov.in/acts/patent-act-1970/section-92a"
+   },
+   {
+    "claim": "Section 92(1): if the Central Government is satisfied, in circumstances of national emergency or extreme urgency or in case of public non-commercial use, that compulsory licences should be granted, it may make a declaration by notification in the Official Gazette.",
+    "basis": "IP India, \"Section 92 – Special provision for compulsory licences on notifications by Central Government – Patent Act 1970\": https://ipindia.gov.in/acts/patent-act-1970/section-92"
+   }
+  ]
+ },
+ {
+  "id": "n42-6",
+  "point": "42.5",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn Novartis AG v. Union of India (2013), the Supreme Court held that the beta crystalline form of imatinib mesylate failed the test of section 3(d) of the Patents Act, 1970, although it had better flow properties and thermodynamic stability.\n\n**Statement II:**  \nUnder section 3(d), a new form of a known substance is not an invention unless it enhances the known efficacy of that substance; for a medicine, the Supreme Court has held, this means its therapeutic efficacy.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both statements are correct, and the second explains the first. Counsel in the case described **'evergreening'** as making a trifling change to an existing product, claiming it as a new invention, and using that protection to extend exclusive rights over the product.\n\n- **Statement I: correct.** The Court said these properties, and **lower hygroscopicity**, \"may be otherwise beneficial\" but have **nothing to do with therapeutic efficacy**; no research data showed that its higher bioavailability enhanced therapeutic efficacy either.\n- **Statement II: correct.** The Explanation to section 3(d) treats **salts, polymorphs, isomers and other derivatives** as the same substance unless they **differ significantly in properties with regard to efficacy**; the Court held that for a medicine, efficacy means **therapeutic efficacy**, judged strictly and narrowly.\n\nThe words on 'enhancement of the known efficacy' were added to section 3(d) by the 2005 amendment of the Act.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In Novartis AG v. Union of India (2013), the Supreme Court held that the beta crystalline form of imatinib mesylate failed the test of section 3(d) of the Patents Act, 1970, although it had better flow properties and thermodynamic stability.",
+     "truth": true,
+     "why": "The Court said these properties, and **lower hygroscopicity**, \"may be otherwise beneficial\" but have **nothing to do with therapeutic efficacy**; no research data showed that its higher bioavailability enhanced therapeutic efficacy either."
+    },
+    {
+     "label": "2",
+     "text": "Under section 3(d), a new form of a known substance is not an invention unless it enhances the known efficacy of that substance; for a medicine, the Supreme Court has held, this means its therapeutic efficacy.",
+     "truth": true,
+     "why": "The Explanation to section 3(d) treats **salts, polymorphs, isomers and other derivatives** as the same substance unless they **differ significantly in properties with regard to efficacy**; the Court held that for a medicine, efficacy means **therapeutic efficacy**, judged strictly and narrowly."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Para 187: the physico-chemical properties of beta crystalline form of Imatinib Mesylate, namely more beneficial flow properties, better thermodynamic stability and lower hygroscopicity, may be otherwise beneficial but cannot be taken into account for the test of section 3(d), since these properties have nothing to do with therapeutic efficacy. Para 189: no material has been offered to indicate that the beta crystalline form will produce an enhanced or superior therapeutic efficacy. Para 190: the subject product fails the test of section 3(d).",
+    "basis": "Supreme Court of India, Novartis AG v. Union of India & Others, Civil Appeal Nos. 2706-2716 of 2013, judgment of 1 April 2013: https://api.sci.gov.in/jonew/judis/40212.pdf"
+   },
+   {
+    "claim": "Para 180: in the case of a medicine that claims to cure a disease, the test of efficacy can only be \"therapeutic efficacy\", which must be judged strictly and narrowly; the text added to section 3(d) by the 2005 amendment lays down the condition of \"enhancement of the known efficacy\".",
+    "basis": "Supreme Court of India, Novartis AG v. Union of India & Others, Civil Appeal Nos. 2706-2716 of 2013, judgment of 1 April 2013: https://api.sci.gov.in/jonew/judis/40212.pdf"
+   },
+   {
+    "claim": "Para 100 (submission of counsel): \"Evergreening\" is a term used to label practices wherein a trifling change is made to an existing product and claimed as a new invention; the protection is then used to extend the patentee's exclusive rights over the product, preventing competition.",
+    "basis": "Supreme Court of India, Novartis AG v. Union of India & Others, Civil Appeal Nos. 2706-2716 of 2013, judgment of 1 April 2013: https://api.sci.gov.in/jonew/judis/40212.pdf"
+   },
+   {
+    "claim": "Section 3(d) and its Explanation: salts, esters, ethers, polymorphs, metabolites, pure form, particle size, isomers, mixtures of isomers, complexes, combinations and other derivatives of known substance shall be considered to be the same substance, unless they differ significantly in properties with regard to efficacy.",
+    "basis": "IP India, \"Section 3 – What are not inventions – Patent Act 1970\": https://ipindia.gov.in/acts/patent-act-1970/section-3"
+   }
+  ]
+ },
+ {
+  "id": "n42-7",
+  "point": "42.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the ways of challenging patent claims in India, consider the following statements:\n\n1. A pre-grant opposition can be filed by any person after the patent application is published and before the patent is granted.\n\n2. A post-grant opposition can be filed by any person interested within one year from the date of publication of the grant of the patent.\n\n3. In Novartis AG v. Union of India (2013), the Supreme Court said that section 3(d) bars patent protection for all incremental inventions of chemical and pharmaceutical substances.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "2 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Opposition lets the public test a patent claim at **two stages**, before and after grant. A claim that is not patentable under the Act, for instance because of section 3(d), which counsel in the Novartis case linked to preventing evergreening, can be opposed.\n\n- **Statement 1: correct.** Under **section 25(1)**, any person may oppose once the application is published and before grant. One ground is that the claim is **not an invention or not patentable under the Act**, which allows section 3(d) to be raised.\n- **Statement 2: correct.** Under **section 25(2)**, the right is narrower: only a **person interested** may oppose, before one year from the publication of the grant.\n- **Statement 3: not correct.** The Court said the opposite: its ruling was **\"not to say\"** that section 3(d) bars patent protection **for all incremental inventions** of chemical and pharmaceutical substances.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the ways of challenging patent claims in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A pre-grant opposition can be filed by any person after the patent application is published and before the patent is granted.",
+     "truth": true,
+     "why": "Under **section 25(1)**, any person may oppose once the application is published and before grant. One ground is that the claim is **not an invention or not patentable under the Act**, which allows section 3(d) to be raised."
+    },
+    {
+     "label": "2",
+     "text": "A post-grant opposition can be filed by any person interested within one year from the date of publication of the grant of the patent.",
+     "truth": true,
+     "why": "Under **section 25(2)**, the right is narrower: only a **person interested** may oppose, before one year from the publication of the grant."
+    },
+    {
+     "label": "3",
+     "text": "In Novartis AG v. Union of India (2013), the Supreme Court said that section 3(d) bars patent protection for all incremental inventions of chemical and pharmaceutical substances.",
+     "truth": false,
+     "why": "The Court said the opposite: its ruling was **\"not to say\"** that section 3(d) bars patent protection **for all incremental inventions** of chemical and pharmaceutical substances."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 25(1): where an application for a patent has been published but a patent has not been granted, any person may represent by way of opposition, on grounds including (f) that the subject of any claim is not an invention within the meaning of this Act, or is not patentable under this Act. Section 25(2): at any time after the grant of patent but before the expiry of one year from the date of publication of grant, any person interested may give notice of opposition.",
+    "basis": "IP India, \"Section 25 – Opposition to the patent – Patent Act 1970\": https://ipindia.gov.in/acts/patent-act-1970/section-25"
+   },
+   {
+    "claim": "Para 191: the beta crystalline form does not qualify the test of Section 3(d), but that is not to say that Section 3(d) bars patent protection for all incremental inventions of chemical and pharmaceutical substances.",
+    "basis": "Supreme Court of India, Novartis AG v. Union of India & Others, Civil Appeal Nos. 2706-2716 of 2013, judgment of 1 April 2013: https://api.sci.gov.in/jonew/judis/40212.pdf"
+   },
+   {
+    "claim": "Para 100 (submission of counsel): the primary purpose of section 3(d) is to prevent \"evergreening\" and yet to encourage incremental inventions.",
+    "basis": "Supreme Court of India, Novartis AG v. Union of India & Others, Civil Appeal Nos. 2706-2716 of 2013, judgment of 1 April 2013: https://api.sci.gov.in/jonew/judis/40212.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n42-8",
+  "point": "42.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to utility models, consider the following statements:\n\n1. The TRIPS Agreement of the World Trade Organization requires its members to protect utility models.\n\n2. The National Intellectual Property Rights Policy of India, adopted in 2016, does not provide for utility models, although the idea had appeared in its draft of 2015.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Like patents, utility models protect new technical inventions with a limited exclusive right. Compared with patents they usually have **less stringent requirements** (such as a lower inventive step), **simpler procedures** and a **shorter term**, usually 6 to 15 years.\n\n- **Statement 1: not correct.** WIPO notes that **no international treaty obliges** countries to have a utility model system, and that **TRIPS does not refer to utility models** at all.\n- **Statement 2: correct.** The European IP Helpdesk notes that utility models were in the **2015 draft** as a possible tool for incremental innovations but were **left out of the final policy**; it added that, as of March 2025, India had not put a utility model system in place.\n\nIn most countries utility model applications get no substantive examination, and fees are generally lower than for patents.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to utility models, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The TRIPS Agreement of the World Trade Organization requires its members to protect utility models.",
+     "truth": false,
+     "why": "WIPO notes that **no international treaty obliges** countries to have a utility model system, and that **TRIPS does not refer to utility models** at all."
+    },
+    {
+     "label": "2",
+     "text": "The National Intellectual Property Rights Policy of India, adopted in 2016, does not provide for utility models, although the idea had appeared in its draft of 2015.",
+     "truth": true,
+     "why": "The European IP Helpdesk notes that utility models were in the **2015 draft** as a possible tool for incremental innovations but were **left out of the final policy**; it added that, as of March 2025, India had not put a utility model system in place."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Utility models protect new technical inventions through a limited exclusive right; compared with patents, utility model systems require less stringent requirements (for example, lower level of inventive step), have simpler procedures and offer shorter term of protection, usually between 6 and 15 years. No international treaty obliges Member States to implement a utility model system; no reference to utility models is found in the TRIPS Agreement. There is no substantive examination of utility model applications in most countries; official fees are generally lower than for patents.",
+    "basis": "WIPO, \"Utility models\": https://www.wipo.int/patents/en/topics/utility_models.html"
+   },
+   {
+    "claim": "The concept was included in the draft version of the National IPR Policy in 2015 as a possible instrument for protecting incremental innovations; the proposal was excluded from the final version of the policy; as of March 2025, India has not yet implemented a utility model system. Dated 2 September 2025.",
+    "basis": "European IP Helpdesk, \"Exploring the Potential of Utility Models in India for Grassroots Innovation\", 2 September 2025: https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/exploring-potential-utility-models-india-grassroots-innovation-2025-09-02_en"
+   }
+  ]
+ },
+ {
+  "id": "n42-9",
+  "point": "42.7",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the National Intellectual Property Rights Policy approved by the Union Cabinet in May 2016, consider the following statements:\n\n1. Its slogan is 'Creative India; Innovative India'.\n\n2. It lays down seven objectives, one of which is the commercialisation of intellectual property rights.\n\n3. It stated that the administration of the Semiconductor Integrated Circuits Layout-Design Act, 2000 was being brought under the Department of Industrial Policy and Promotion (DIPP).\n\n4. It proposed a separate tribunal, outside the court system, to decide all disputes over intellectual property rights.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2, 3 and 4 only",
+   "c": "1, 2 and 3 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The policy aims to integrate intellectual property as a policy and strategic tool in national development plans, with steps assigned to the ministries concerned.\n\n- **Statement 1: correct.** The policy adopted the national slogan **\"Creative India; Innovative India\"**.\n- **Statement 2: correct.** The seven objectives are IPR awareness, generation of IPRs, legal and legislative framework, administration and management, **commercialisation of IPR**, enforcement and adjudication, and human capital development.\n- **Statement 3: correct.** Layout-designs had been the responsibility of the **Department of Information Technology**; the policy said that this Act and the Copyright Act were **being brought under the aegis of DIPP**, along with a new **Cell for IPR Promotion and Management (CIPAM)**.\n- **Statement 4: not correct.** It said it would be desirable to decide IPR disputes **through specialised commercial courts**, and that alternative dispute resolution may also be explored.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Intellectual Property Rights Policy approved by the Union Cabinet in May 2016, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its slogan is 'Creative India; Innovative India'.",
+     "truth": true,
+     "why": "The policy adopted the national slogan **\"Creative India; Innovative India\"**."
+    },
+    {
+     "label": "2",
+     "text": "It lays down seven objectives, one of which is the commercialisation of intellectual property rights.",
+     "truth": true,
+     "why": "The seven objectives are IPR awareness, generation of IPRs, legal and legislative framework, administration and management, **commercialisation of IPR**, enforcement and adjudication, and human capital development."
+    },
+    {
+     "label": "3",
+     "text": "It stated that the administration of the Semiconductor Integrated Circuits Layout-Design Act, 2000 was being brought under the Department of Industrial Policy and Promotion (DIPP).",
+     "truth": true,
+     "why": "Layout-designs had been the responsibility of the **Department of Information Technology**; the policy said that this Act and the Copyright Act were **being brought under the aegis of DIPP**, along with a new **Cell for IPR Promotion and Management (CIPAM)**."
+    },
+    {
+     "label": "4",
+     "text": "It proposed a separate tribunal, outside the court system, to decide all disputes over intellectual property rights.",
+     "truth": false,
+     "why": "It said it would be desirable to decide IPR disputes **through specialised commercial courts**, and that alternative dispute resolution may also be explored."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Union Cabinet approved the National IPR Policy; \"Creative India; Innovative India\"; the Policy lays down seven objectives. Dated 12 May 2016.",
+    "basis": "PMIndia, \"Cabinet approves National Intellectual Property Rights Policy\", 12 May 2016: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-national-intellectual-property-rights-policy/"
+   },
+   {
+    "claim": "Objectives: (1) IPR Awareness: Outreach and Promotion; (2) Generation of IPRs; (3) Legal and Legislative Framework; (4) Administration and Management; (5) Commercialization of IPR; (6) Enforcement and Adjudication; (7) Human Capital Development. The administration of the Copyright Act, 1957 and the Semiconductor Integrated Circuits Layout-Design Act, 2000 is being brought under the aegis of DIPP, besides constituting a Cell for IPR Promotion and Management (CIPAM). The Department of Information Technology was responsible for Semiconductor Integrated Circuits Layout-designs.",
+    "basis": "DIPP, \"National Intellectual Property Rights Policy\", 12 May 2016 (copy on the JETRO website): https://www.jetro.go.jp/ext_images/world/asia/in/ip/pdf/national_ip_20160512en.pdf"
+   },
+   {
+    "claim": "It would be desirable to adjudicate on IPR disputes through specialised commercial courts; Alternative Dispute Resolution mechanism may also be explored. The present IP Policy aims to integrate IP as a policy and strategic tool in national development plans; steps are to be undertaken by the identified nodal Ministry/department.",
+    "basis": "DIPP, \"National Intellectual Property Rights Policy\", 12 May 2016 (copy on the JETRO website): https://www.jetro.go.jp/ext_images/world/asia/in/ip/pdf/national_ip_20160512en.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n42-10",
+  "point": "42.7",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Law | Ministry or Department that administers it |\n| --- | --- | --- |\n| 1. | Copyright Act, 1957 | Ministry of Education |\n| 2. | Protection of Plant Varieties and Farmers' Rights Act, 2001 | Ministry of Agriculture and Farmers Welfare |\n| 3. | Geographical Indications of Goods (Registration and Protection) Act, 1999 | Ministry of Culture |\n| 4. | Designs Act, 2000 | Department for Promotion of Industry and Internal Trade |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "2 only",
+   "b": "2 and 4 only",
+   "c": "1, 2 and 4 only",
+   "d": "2, 3 and 4 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Most intellectual property laws are administered by the **Office of the Controller General of Patents, Designs and Trade Marks (CGPDTM)** under DPIIT, but some sit with other ministries.\n\n- **Pair 1: not correct.** The Copyright Office now works under the **CGPDTM in DPIIT** (Ministry of Commerce and Industry). Copyright was handled by the Ministry of Human Resource Development until it was transferred to DIPP (now DPIIT) in early 2016, shortly before the IPR policy of May 2016.\n- **Pair 2: correct.** This **sui generis** law protects plant varieties and farmers' rights; its Authority belongs to the **Ministry of Agriculture and Farmers Welfare**.\n- **Pair 3: not correct.** Applications go to the **Registrar of Geographical Indications**, part of the CGPDTM under DPIIT.\n- **Pair 4: correct.** Designs are administered by the CGPDTM under **DPIIT**, which in January 2026 put out a concept note proposing amendments to the Designs Act.\n\nThe 2016 policy noted that biological diversity, protected under the Biological Diversity Act, 2002, came under the Ministry of Environment and Forests.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Copyright Act, 1957 – Ministry of Education",
+     "truth": false,
+     "why": "The Copyright Office now works under the **CGPDTM in DPIIT** (Ministry of Commerce and Industry). Copyright was handled by the Ministry of Human Resource Development until it was transferred to DIPP (now DPIIT) in early 2016, shortly before the IPR policy of May 2016."
+    },
+    {
+     "label": "2",
+     "text": "Protection of Plant Varieties and Farmers' Rights Act, 2001 – Ministry of Agriculture and Farmers Welfare",
+     "truth": true,
+     "why": "This **sui generis** law protects plant varieties and farmers' rights; its Authority belongs to the **Ministry of Agriculture and Farmers Welfare**."
+    },
+    {
+     "label": "3",
+     "text": "Geographical Indications of Goods (Registration and Protection) Act, 1999 – Ministry of Culture",
+     "truth": false,
+     "why": "Applications go to the **Registrar of Geographical Indications**, part of the CGPDTM under DPIIT."
+    },
+    {
+     "label": "4",
+     "text": "Designs Act, 2000 – Department for Promotion of Industry and Internal Trade",
+     "truth": true,
+     "why": "Designs are administered by the CGPDTM under **DPIIT**, which in January 2026 put out a concept note proposing amendments to the Designs Act."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Law",
+    "Ministry or Department that administers it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Copyright registration is done in the Register of Copyrights maintained in the Copyright Office under the office of CGPDTM, Department for Promotion of Industry and Internal Trade, Ministry of Commerce and Industry.",
+    "basis": "IP India, \"Basic of Copyright | Before You Apply | Copyright\": https://ipindia.gov.in/page-content/basic-of-copyright-1"
+   },
+   {
+    "claim": "The government transferred copyrights from the Human Resource Development Ministry to DIPP, and semiconductor layout-designs from the IT Ministry to DIPP. Dated 3 April 2016.",
+    "basis": "SpicyIP, \"DIPP Becomes the Chief IP Body: Copyrights and Semiconductors Now Under its Ambit\", 3 April 2016: https://spicyip.com/2016/04/spicy-ip-titbit-dipp-becomes-the-chief-ip-body-copyrights-and-semiconductors-now-under-its-ambit.html"
+   },
+   {
+    "claim": "Copyrights were administered by the Ministry of Human Resource Development; the administration of the Copyright Act, 1957 is being brought under the aegis of DIPP. The Protection of Plant Varieties and Farmers' Rights Act, 2001 is a sui generis legislation providing protection for plant varieties and rights of farmers and is under the aegis of the Ministry of Agriculture. The CGPDTM under DIPP administers the laws relating to Patents, Designs, Trade Marks and Geographical Indications. The preservation of biological diversity is under the Ministry of Environment and Forests; the Biological Diversity Act 2002.",
+    "basis": "DIPP, \"National Intellectual Property Rights Policy\", 12 May 2016 (copy on the JETRO website): https://www.jetro.go.jp/ext_images/world/asia/in/ip/pdf/national_ip_20160512en.pdf"
+   },
+   {
+    "claim": "Official website of Protection of Plant Varieties and Farmers' Rights Authority, Ministry of Agriculture and Farmers Welfare, Government of India.",
+    "basis": "Protection of Plant Varieties and Farmers' Rights Authority, Ministry of Agriculture and Farmers Welfare, official website: https://plantauthority.gov.in/"
+   },
+   {
+    "claim": "The application for registration of a geographical indication should be addressed to the Registrar of Geographical Indications; website content owned by the Office of the CGPDTM, DPIIT, Ministry of Commerce and Industry.",
+    "basis": "IP India, \"Geographical Indications: An Introduction | Before You Apply | Geographical Indications\": https://ipindia.gov.in/page-content/geographical-indications-an-introduction"
+   },
+   {
+    "claim": "DPIIT, Ministry of Commerce & Industry, has released a Concept Note proposing amendments to the Designs Act, 2000. Dated 29 January 2026.",
+    "basis": "PIB (Ministry of Commerce & Industry), \"Department for Promotion of Industry and Internal Trade Proposes Amendments to Designs Act to Align with Global Best Practices\", 29 January 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2219951"
+   }
+  ]
+ },
+ {
+  "id": "n42-11",
+  "point": "42.8",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Initiative | Main feature |\n| --- | --- | --- |\n| 1. | KAPILA (Kalam Program for IP Literacy and Awareness) | Campaign of the Ministry of Education to make students in higher educational institutions aware of patenting their inventions |\n| 2. | SPRIHA | Setting up of IPR Chairs in universities and institutes of higher learning |\n| 3. | National Intellectual Property Awareness Mission (NIPAM) | Rebate in patent fees for micro and small enterprises |\n| 4. | Scheme for Facilitating Startups Intellectual Property Protection (SIPP) | Professional fees of IP facilitators for the patent, design and trademark filings of startups, borne by the Office of the CGPDTM |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "NIPAM, SPRIHA and SIPP are DPIIT measures for IP awareness, teaching and protection; KAPILA is a campaign of the Ministry of Education.\n\n- **Pair 1: correct.** It was launched by the Union Education Minister on **15 October 2020**, Dr A.P.J. Abdul Kalam's birth anniversary; students in higher educational institutions are to get information on the patenting system.\n- **Pair 2: correct.** Under the Scheme for Pedagogy and Research in IPRs for Holistic Education and Academia, DPIIT supports **IPR Chairs** to promote the study, research and awareness of IPR; there were 38 by December 2024.\n- **Pair 3: not correct.** NIPAM, launched in **December 2021**, spreads **IP awareness and basic IPR training** in educational institutions, including in rural and remote areas. Fee rebates for startups and small entities are a separate measure.\n- **Pair 4: correct.** Under SIPP, launched in 2016, the **facilitators' professional fees were paid or reimbursed by the CGPDTM**, so that startups generally bore only the statutory fees. The version last notified ended on **31 March 2026**, and IP India's page on the scheme showed no further extension in December 2026.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "KAPILA (Kalam Program for IP Literacy and Awareness) – Campaign of the Ministry of Education to make students in higher educational institutions aware of patenting their inventions",
+     "truth": true,
+     "why": "It was launched by the Union Education Minister on **15 October 2020**, Dr A.P.J. Abdul Kalam's birth anniversary; students in higher educational institutions are to get information on the patenting system."
+    },
+    {
+     "label": "2",
+     "text": "SPRIHA – Setting up of IPR Chairs in universities and institutes of higher learning",
+     "truth": true,
+     "why": "Under the Scheme for Pedagogy and Research in IPRs for Holistic Education and Academia, DPIIT supports **IPR Chairs** to promote the study, research and awareness of IPR; there were 38 by December 2024."
+    },
+    {
+     "label": "3",
+     "text": "National Intellectual Property Awareness Mission (NIPAM) – Rebate in patent fees for micro and small enterprises",
+     "truth": false,
+     "why": "NIPAM, launched in **December 2021**, spreads **IP awareness and basic IPR training** in educational institutions, including in rural and remote areas. Fee rebates for startups and small entities are a separate measure."
+    },
+    {
+     "label": "4",
+     "text": "Scheme for Facilitating Startups Intellectual Property Protection (SIPP) – Professional fees of IP facilitators for the patent, design and trademark filings of startups, borne by the Office of the CGPDTM",
+     "truth": true,
+     "why": "Under SIPP, launched in 2016, the **facilitators' professional fees were paid or reimbursed by the CGPDTM**, so that startups generally bore only the statutory fees. The version last notified ended on **31 March 2026**, and IP India's page on the scheme showed no further extension in December 2026."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Initiative",
+    "Main feature"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The Union Education Minister launched the 'KAPILA' Kalam Program for Intellectual Property Literacy and Awareness campaign on the 89th birth anniversary of Dr. APJ Abdul Kalam; under this campaign, students pursuing education in higher educational institutions will get information about the system of applying for patents. Dated 15 October 2020.",
+    "basis": "PIB (Ministry of Education), \"Union Education Minister virtually launches 'KAPILA' Kalam Program for IP Literacy and Awareness\", 15 October 2020: https://pib.gov.in/PressReleasePage.aspx?PRID=1664883"
+   },
+   {
+    "claim": "NIPAM was launched in December 2021 with the aim of raising IP awareness and providing basic IPR training across educational institutions, including in rural and remote areas. SPRIHA: DPIIT has appointed IPR Chair Professors at higher educational institutions to promote the study, education, research and awareness of IPR; the total is 38. SIPP was launched in 2016 to provide pro bono facilitation to startups for filing and processing their patent, design or trademark applications through government empanelled IP facilitators. Fee rebates are given to startups and small entities. Dated 17 December 2024.",
+    "basis": "PIB (Ministry of Commerce & Industry), \"DPIIT conducts over 1,300 programs to foster deeper understanding of Intellectual Property Rights\", 17 December 2024: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2085346"
+   },
+   {
+    "claim": "SIPP: facilitates startups in filing and processing of patent, design or trademark applications through IP Facilitators; professional fees of facilitators are paid/reimbursed by the office of CGPDTM; startups generally bear only statutory government fees.",
+    "basis": "Startup India (DPIIT), \"Playbook of Government Schemes and Initiatives for Startups\", June 2026: https://www.startupindia.gov.in/content/dam/startupindia/homebanners/Startup-Schemes-Playbook-June-2026.pdf"
+   },
+   {
+    "claim": "The recent notified version of SIPP came to an end on 31 March 2026; as of May 2026 there had been no official announcement of an extension, renewal or replacement. Launched in 2016 under the Startup India initiative. Dated 26 May 2026.",
+    "basis": "S.S. Rana & Co., \"The SIPP Scheme: What Its Expiry Means for Startups\", 26 May 2026: https://ssrana.in/articles/the-sipp-scheme-what-its-expiry-means-for-startups/"
+   },
+   {
+    "claim": "The latest extension listed for SIPP is for a period of three years with effect from 01-04-2023.",
+    "basis": "IP India, \"Startups Intellectual Property Protection (SIPP)\" (page last updated 21 December 2026): https://ipindia.gov.in/page-content/startups-intellectual-property-protection-sipp"
+   },
+   {
+    "claim": "The Department has implemented the Scheme for Pedagogy and Research in IPRs for Holistic Education and Academia (SPRIHA) for setting up IPR Chairs in Universities and Institutes of Higher learning on a pan India basis for encouraging study, research and promoting outreach on IPR matters.",
+    "basis": "Rajya Sabha, Committee on Commerce, 161st Report, \"Review of the Intellectual Property Rights Regime in India\", 23 July 2021 (copy on IPRMENTLAW): https://iprmentlaw.com/wp-content/uploads/2021/07/Review-of-the-Intellectual-Property-Rights-Regime-in-India.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n42-12",
+  "point": "42.9",
+  "asOf": "2026-12-22",
+  "stem": "In the Global Innovation Index (GII) 2026, published by the World Intellectual Property Organization (WIPO), the overall GII score of an economy is",
+  "options": {
+   "a": "the simple average of its Innovation Input and Innovation Output Sub-Index scores",
+   "b": "the ratio of its Innovation Output Sub-Index score to its Input Sub-Index score",
+   "c": "the average of its seven pillar scores, each pillar carrying the same weight",
+   "d": "its Innovation Output Sub-Index score, with the input pillars used only to break ties"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The GII rests on **two equally weighted sub-indices**: the Innovation Input Sub-Index, with **five pillars**, and the Innovation Output Sub-Index, with **two pillars**. The overall score is the **simple average** of the two, and the rankings come from it.\n\nBecause the Output Sub-Index has fewer pillars but the same weight, **output indicators carry proportionally greater weight** than input indicators; a plain average of the seven pillars would therefore differ. The GII 2026 produces three measures (the two sub-indices and the overall score) from 79 indicators for 139 economies. WIPO has been its **sole publisher since 2021**.",
+  "facts": [
+   {
+    "claim": "The GII's conceptual framework rests on two equally weighted sub-indices: Innovation Input Sub-Index (five pillars) and Innovation Output Sub-Index (two pillars). Although the Output Sub-Index has fewer pillars, it carries the same weight in the overall GII score, which means output indicators receive proportionally greater weight. Overall GII score: the simple average of the Input and Output Sub-Indices, from which the GII economy rankings are derived. Three measures are produced.",
+    "basis": "WIPO, Global Innovation Index 2026, \"Appendix I – Conceptual and measurement framework of the Global Innovation Index\": https://www.wipo.int/web-publications/global-innovation-index-2026/en/appendix-i-conceptual-and-measurement-framework-of-the-global-innovation-index.html"
+   },
+   {
+    "claim": "In 2021, WIPO became the sole publisher of the GII. The GII 2026 ranks 139 economies. The 79 indicators included in the GII 2026 model.",
+    "basis": "WIPO, Global Innovation Index 2026, \"Appendix I – Conceptual and measurement framework of the Global Innovation Index\": https://www.wipo.int/web-publications/global-innovation-index-2026/en/appendix-i-conceptual-and-measurement-framework-of-the-global-innovation-index.html"
+   }
+  ]
+ }
+]

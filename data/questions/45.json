@@ -1,0 +1,362 @@
+[
+ {
+  "id": "n45-1",
+  "point": "45.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Consumer Protection (E-Commerce) (Amendment) Rules, 2026, which are to come into force on 1 January 2027, consider the following statements:\n\n1. When a price reduction is announced, the 'prior price' shown must be the lowest price at which the item was offered in the 30 days before the announcement.\n\n2. Every e-commerce entity has to become a partner in the convergence process of the National Consumer Helpline.\n\n3. E-commerce entities have to carry out a yearly self-audit for dark patterns and display a certificate of compliance.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "1 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "All three are correct. The Department of Consumer Affairs made these amendments to the **E-Commerce Rules, 2020**, which are framed under the Consumer Protection Act, 2019.\n\n- **Statement 1: correct.** Both the **reduced price and the prior price** have to be displayed, and the prior price is the **lowest price of the preceding 30 days**.\n- **Statement 2: correct.** This links platforms with the national grievance system; in 2025 about **29 per cent** of the grievances received by the Helpline concerned e-commerce.\n- **Statement 3: correct.** They must follow the **Guidelines for Prevention and Regulation of Dark Patterns, 2023**, audit themselves **every year** and prominently display the certificate.\n\nThe amendments also bar manipulation of search results, require clear disclosure of sponsored listings, and require importer details and country of origin for imported goods.\n\n**What changed after the book:** the amendments were announced on 10 September 2026 and apply from 1 January 2027.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Consumer Protection (E-Commerce) (Amendment) Rules, 2026, which are to come into force on 1 January 2027, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When a price reduction is announced, the 'prior price' shown must be the lowest price at which the item was offered in the 30 days before the announcement.",
+     "truth": true,
+     "why": "Both the **reduced price and the prior price** have to be displayed, and the prior price is the **lowest price of the preceding 30 days**."
+    },
+    {
+     "label": "2",
+     "text": "Every e-commerce entity has to become a partner in the convergence process of the National Consumer Helpline.",
+     "truth": true,
+     "why": "This links platforms with the national grievance system; in 2025 about **29 per cent** of the grievances received by the Helpline concerned e-commerce."
+    },
+    {
+     "label": "3",
+     "text": "E-commerce entities have to carry out a yearly self-audit for dark patterns and display a certificate of compliance.",
+     "truth": true,
+     "why": "They must follow the **Guidelines for Prevention and Regulation of Dark Patterns, 2023**, audit themselves **every year** and prominently display the certificate."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Department of Consumer Affairs has amended the Consumer Protection (E-Commerce) Rules, 2020, notified under the Consumer Protection Act, 2019, through the Consumer Protection (E-Commerce) (Amendment) Rules, 2026, which shall come into force from January 1, 2027. Every e-commerce entity to become a partner in the convergence process of the National Consumer Helpline (NCH); during 2025 the NCH received 17,71,622 grievances, of which around 29 per cent related to e-commerce. Where a price reduction is announced, the reduced price and prior price shall both be displayed; prior price means the lowest price during the 30 days preceding the announcement. Comply with the Dark Patterns Guidelines, 2023, undertake a yearly self-audit and prominently display a certificate of compliance. No manipulation of search results; sponsored listings identified through clear and prominent disclosures; importer details and country of origin for imported goods. Posted on 10 September 2026.",
+    "basis": "PIB, \"Government amends E-Commerce Rules to strengthen consumer protection and promote transparency\", 10 September 2026 (Release ID 2308759, https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2308759; copy hosted by LiveLaw): https://www.livelaw.in/pdf_upload/2026/09/15/press-release-press-information-bureau-700276.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n45-2",
+  "point": "45.2",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs of dark patterns, as specified in the Guidelines for Prevention and Regulation of Dark Patterns, 2023, and examples of them:\n\n|  | Dark pattern | Example |\n| --- | --- | --- |\n| 1. | Basket sneaking | Travel insurance added automatically when a user buys a flight ticket |\n| 2. | Confirm shaming | A flight booking site using the phrase \"I will stay unsecured\" when a user leaves out insurance |\n| 3. | Drip pricing | \"Only 2 rooms left! 30 others are looking at this right now\" |\n| 4. | Subscription trap | Hiding the option to cancel a subscription |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Three pairs are correctly matched. The Central Consumer Protection Authority (CCPA) issued the Guidelines on 30 November 2023 under section 18 of the Consumer Protection Act, 2019. They list **13 dark patterns** and apply to platforms, advertisers and sellers.\n\n- **Pair 1: correct.** Basket sneaking adds items or payments at checkout **without the user's consent**; necessary fees disclosed at the time of purchase, such as delivery charges, are not counted.\n- **Pair 2: correct.** It uses **fear, shame, ridicule or guilt** to nudge a user into buying, or into continuing a subscription.\n- **Pair 3: not correct.** This is the Guidelines' illustration of **false urgency**, which falsely suggests scarcity or demand to push an immediate purchase. Drip pricing hides elements of the price or reveals them only later.\n- **Pair 4: correct.** Making cancellation impossible or lengthy, hiding it, or making its instructions confusing are all forms of the **subscription trap**.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs of dark patterns, as specified in the Guidelines for Prevention and Regulation of Dark Patterns, 2023, and examples of them:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Basket sneaking – Travel insurance added automatically when a user buys a flight ticket",
+     "truth": true,
+     "why": "Basket sneaking adds items or payments at checkout **without the user's consent**; necessary fees disclosed at the time of purchase, such as delivery charges, are not counted."
+    },
+    {
+     "label": "2",
+     "text": "Confirm shaming – A flight booking site using the phrase \"I will stay unsecured\" when a user leaves out insurance",
+     "truth": true,
+     "why": "It uses **fear, shame, ridicule or guilt** to nudge a user into buying, or into continuing a subscription."
+    },
+    {
+     "label": "3",
+     "text": "Drip pricing – \"Only 2 rooms left! 30 others are looking at this right now\"",
+     "truth": false,
+     "why": "This is the Guidelines' illustration of **false urgency**, which falsely suggests scarcity or demand to push an immediate purchase. Drip pricing hides elements of the price or reveals them only later."
+    },
+    {
+     "label": "4",
+     "text": "Subscription trap – Hiding the option to cancel a subscription",
+     "truth": true,
+     "why": "Making cancellation impossible or lengthy, hiding it, or making its instructions confusing are all forms of the **subscription trap**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Dark pattern",
+    "Example"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Notification of 30 November 2023 by the CCPA under section 18 of the Consumer Protection Act, 2019; the guidelines apply to all platforms systematically offering goods or services in India, advertisers and sellers; Annexure 1 lists the specified dark patterns (thirteen, numbered 1 to 13).",
+    "basis": "TaxGuru, \"Guidelines for Prevention and Regulation of Dark Patterns, 2023\" (text of CCPA notification F. No. CCPA-1/1/2023-CCPA-(Reg), 30 November 2023): https://taxguru.in/?p=896142"
+   },
+   {
+    "claim": "False urgency: falsely stating or implying urgency or scarcity to mislead a user into an immediate purchase; illustration: \"Only 2 rooms left! 30 others are looking at this right now\". Basket sneaking: inclusion of additional items at checkout without the consent of the user; necessary fees disclosed at the time of purchase, such as delivery charges, are not basket sneaking; illustration: automatically adding travel insurance while a user purchases a flight ticket. Confirm shaming: creating fear, shame, ridicule or guilt to nudge a user to purchase or continue a subscription; illustration: \"I will stay unsecured\" on a flight booking platform. Subscription trap: making cancellation impossible or complex and lengthy, hiding the cancellation option, or making instructions ambiguous or confusing. Drip pricing: elements of prices not revealed upfront or revealed surreptitiously.",
+    "basis": "TaxGuru, \"Guidelines for Prevention and Regulation of Dark Patterns, 2023\" (text of CCPA notification F. No. CCPA-1/1/2023-CCPA-(Reg), 30 November 2023): https://taxguru.in/?p=896142"
+   }
+  ]
+ },
+ {
+  "id": "n45-3",
+  "point": "45.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the rules on standards and measures for goods in India, consider the following statements:\n\n1. Under the Bureau of Indian Standards Act, 2016, it is the Bureau of Indian Standards, and not the Central Government, that orders the compulsory use of the Standard Mark on goods.\n\n2. In November 2025, the Government withdrew Quality Control Orders on several polymer and fibre inputs, including polyester yarns and fibres.\n\n3. Under the Jan Vishwas (Amendment of Provisions) Act, 2026, a Legal Metrology Officer can issue an improvement notice for specified first-time procedural lapses before penal proceedings begin.\n\n4. If a hallmarked article does not conform to the standard, the compensation to the buyer is two times the difference worked out on the shortfall in purity for the weight sold, and the testing charges.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2, 3 and 4 only",
+   "b": "2 and 3 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Three statements are correct. Orders under **section 16 of the BIS Act, 2016**, that certain goods must conform to a standard and carry the Standard Mark, are issued by the Central Government.\n\n- **Statement 1: not correct.** The **Central Government** issues the order, **after consulting the Bureau**, on grounds such as public interest, human, animal or plant health, the environment, prevention of unfair trade practices or national security.\n- **Statement 2: correct.** The orders withdrawn also covered **terephthalic acid, ethylene glycol** and plastics such as polypropylene and PVC; the Ministry of Chemicals and Fertilizers announced the move to ease raw material supply for downstream MSMEs.\n- **Statement 3: correct.** The entity gets time to **rectify** the lapse; repeated violations, fraud and tampering still attract penal action. These provisions were notified on 27 April 2026.\n- **Statement 4: correct.** This is laid down in **rule 49 of the BIS Rules, 2018**.\n\n**What changed after the book:** the orders were withdrawn in November 2025, and the improvement notice came with the Jan Vishwas Act of 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the rules on standards and measures for goods in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the Bureau of Indian Standards Act, 2016, it is the Bureau of Indian Standards, and not the Central Government, that orders the compulsory use of the Standard Mark on goods.",
+     "truth": false,
+     "why": "The **Central Government** issues the order, **after consulting the Bureau**, on grounds such as public interest, human, animal or plant health, the environment, prevention of unfair trade practices or national security."
+    },
+    {
+     "label": "2",
+     "text": "In November 2025, the Government withdrew Quality Control Orders on several polymer and fibre inputs, including polyester yarns and fibres.",
+     "truth": true,
+     "why": "The orders withdrawn also covered **terephthalic acid, ethylene glycol** and plastics such as polypropylene and PVC; the Ministry of Chemicals and Fertilizers announced the move to ease raw material supply for downstream MSMEs."
+    },
+    {
+     "label": "3",
+     "text": "Under the Jan Vishwas (Amendment of Provisions) Act, 2026, a Legal Metrology Officer can issue an improvement notice for specified first-time procedural lapses before penal proceedings begin.",
+     "truth": true,
+     "why": "The entity gets time to **rectify** the lapse; repeated violations, fraud and tampering still attract penal action. These provisions were notified on 27 April 2026."
+    },
+    {
+     "label": "4",
+     "text": "If a hallmarked article does not conform to the standard, the compensation to the buyer is two times the difference worked out on the shortfall in purity for the weight sold, and the testing charges.",
+     "truth": true,
+     "why": "This is laid down in **rule 49 of the BIS Rules, 2018**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 16(1): if the Central Government is of the opinion that it is necessary or expedient so to do in the public interest or for the protection of human, animal or plant health, safety of the environment, or prevention of unfair trade practices, or national security, it may, after consulting the Bureau, by order notify goods which shall conform to a standard and direct the use of the Standard Mark as compulsory.",
+    "basis": "The Bureau of Indian Standards Act, 2016 (copy on the Tripura High Court website): https://www.thc.nic.in/Central%20Governmental%20Acts/BIS%20Act,%202016.pdf"
+   },
+   {
+    "claim": "The government has withdrawn 14 BIS Quality Control Orders covering Terephthalic Acid, Ethylene Glycol, Polyester Yarns and Fibres, Polypropylene, Polyethylene, PVC, ABS and Polycarbonate; announced by the Ministry of Chemicals and Fertilizers; aims to ensure raw material availability and lower input costs for downstream MSMEs. Dated 13 November 2025.",
+    "basis": "The Tribune (ANI), \"Govt withdraws 14 BIS Quality Control Orders, a landmark step for industry and Ease of Doing Business\", 13 November 2025: https://www.tribuneindia.com/news/business/govt-withdraws-14-bis-quality-control-orders-a-landmark-step-for-industry-and-ease-of-doing-business/amp"
+   },
+   {
+    "claim": "Improvement Notice mechanism under the Legal Metrology Act, 2009 through the Jan Vishwas (Amendment of Provisions) Act, 2026; a Legal Metrology Officer can issue an Improvement Notice for specified first-time procedural or regulatory violations, giving reasonable time to correct the deficiencies; failure to comply, repeated violations, fraud and tampering continue to attract strict action. Dated 29 June 2026.",
+    "basis": "News On AIR, \"Government Introduces Improvement Notice Mechanism Under the Legal Metrology Act\", 29 June 2026: https://newsonair.gov.in/government-introduces-improvement-notice-mechanism-under-the-legal-metrology-act/"
+   },
+   {
+    "claim": "On 27 April 2026, the Ministry of Consumer Affairs notified the enforcement of the provisions of the Jan Vishwas (Amendment of Provisions) Act, 2026 relating to the Legal Metrology Act, 2009; the mechanism allows rectification before penal proceedings are initiated.",
+    "basis": "SCC Times, \"Jan Vishwas (Amendment of Provisions) Act, 2026: Government Introduces Improvement Notice Mechanism under the Legal Metrology Act, 2009\", 1 July 2026: https://www.scconline.com/blog/post/2026/07/01/government-introduces-improvement-notice-mechanism-under-legal-metrology-act/"
+   },
+   {
+    "claim": "As per section 49 of BIS Rules, 2018, in case of a precious metal article not conforming to the relevant standards, compensation shall be two times the amount of difference calculated on the basis of shortage of purity for the weight of such article sold and the testing charges.",
+    "basis": "Bureau of Indian Standards, Hallmarking FAQs (mandatory hallmarking): https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/mandatory/?lang=en"
+   }
+  ]
+ },
+ {
+  "id": "n45-4",
+  "point": "45.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Consumer Protection Act, 2019, consider the following statements:\n\n1. The Central Consumer Protection Authority (CCPA) may impose a penalty of up to ₹10 lakh on the endorser of a false or misleading advertisement, and up to ₹50 lakh for a subsequent contravention.\n\n2. A product manufacturer is liable for a product that does not conform to its express warranty, even if it proves that it was not negligent in making the warranty.\n\n3. An endorser who has exercised due diligence to verify the claims made in an advertisement can still be penalised by the CCPA for that advertisement.\n\n4. The e-Jagriti platform, launched on 1 January 2025, brought older applications such as e-Daakhil into a single platform for consumer cases.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 2 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Three statements are correct. The Act sets up the **CCPA under section 10** to protect the rights of consumers **as a class**; its powers over false advertisements are in section 21.\n\n- **Statement 1: correct.** It may also bar the endorser from endorsing for up to **one year**, or **three years** for a subsequent contravention.\n- **Statement 2: correct.** **Section 84(2)** makes the manufacturer liable even if it proves it was **not negligent or fraudulent** in making the express warranty.\n- **Statement 3: not correct.** Under **section 21(5)**, an endorser is **not liable** to the penalty or the bar if the endorser has exercised **due diligence** to verify the claims about the product or service.\n- **Statement 4: correct.** It unified **four** legacy applications, OCMS, e-Daakhil, NCDRC CMS and CONFONET, into one paperless platform; it won a Silver Award at the National Awards for e-Governance 2026.\n\nUnder **section 83**, a product liability action can be brought against a product manufacturer, a product service provider or a product seller, as the case may be.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Consumer Protection Act, 2019, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Central Consumer Protection Authority (CCPA) may impose a penalty of up to ₹10 lakh on the endorser of a false or misleading advertisement, and up to ₹50 lakh for a subsequent contravention.",
+     "truth": true,
+     "why": "It may also bar the endorser from endorsing for up to **one year**, or **three years** for a subsequent contravention."
+    },
+    {
+     "label": "2",
+     "text": "A product manufacturer is liable for a product that does not conform to its express warranty, even if it proves that it was not negligent in making the warranty.",
+     "truth": true,
+     "why": "**Section 84(2)** makes the manufacturer liable even if it proves it was **not negligent or fraudulent** in making the express warranty."
+    },
+    {
+     "label": "3",
+     "text": "An endorser who has exercised due diligence to verify the claims made in an advertisement can still be penalised by the CCPA for that advertisement.",
+     "truth": false,
+     "why": "Under **section 21(5)**, an endorser is **not liable** to the penalty or the bar if the endorser has exercised **due diligence** to verify the claims about the product or service."
+    },
+    {
+     "label": "4",
+     "text": "The e-Jagriti platform, launched on 1 January 2025, brought older applications such as e-Daakhil into a single platform for consumer cases.",
+     "truth": true,
+     "why": "It unified **four** legacy applications, OCMS, e-Daakhil, NCDRC CMS and CONFONET, into one paperless platform; it won a Silver Award at the National Awards for e-Governance 2026."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 21(2): the Central Authority may impose on a manufacturer or endorser a penalty which may extend to ten lakh rupees; for every subsequent contravention, fifty lakh rupees. Section 21(3): it may prohibit the endorser from making endorsement for a period which may extend to one year; for every subsequent contravention, three years. Section 21(5): no endorser shall be liable if he has exercised due diligence to verify the claims.",
+    "basis": "The Consumer Protection Act, 2019 (Gazette text, PRS copy): https://prsindia.org/files/bills_acts/bills_parliament/2019/Consumer%20Protection%20Act,%202019.pdf"
+   },
+   {
+    "claim": "Section 84(1)(d) and (2): a product manufacturer shall be liable if the product does not conform to the express warranty, even if he proves that he was not negligent or fraudulent in making the express warranty. Section 83: a product liability action may be brought against a product manufacturer or a product service provider or a product seller. Section 10: Central Consumer Protection Authority to promote, protect and enforce the rights of consumers as a class.",
+    "basis": "The Consumer Protection Act, 2019 (Gazette text, PRS copy): https://prsindia.org/files/bills_acts/bills_parliament/2019/Consumer%20Protection%20Act,%202019.pdf"
+   },
+   {
+    "claim": "Launched on January 1, 2025, e-Jagriti has unified four legacy applications OCMS, e-Daakhil, NCDRC CMS and CONFONET into a single AI-enabled, paperless platform; it won the Silver Award at the National Awards for e-Governance 2026.",
+    "basis": "IANS, \"e-Jagriti grievance platform wins Silver Award for e-Governance, records 90.75 pc disposal rate\", 7 June 2026: https://ianslive.in/e-jagriti-grievance-platform-wins-silver-award-for-e-governance-records-9075-pc-disposal-rate--20260607150003"
+   }
+  ]
+ },
+ {
+  "id": "n45-5",
+  "point": "45.4",
+  "asOf": "2026-12-22",
+  "stem": "A consumer paid ₹1.8 crore for a service and, alleging a deficiency in it, claims compensation of ₹3 crore. Under the rules on jurisdiction made in 2021 under the Consumer Protection Act, 2019, the complaint is to be filed before the",
+  "options": {
+   "a": "District Commission",
+   "b": "State Commission",
+   "c": "National Commission",
+   "d": "Central Consumer Protection Authority"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Under the Consumer Protection (Jurisdiction of the District Commission, the State Commission and the National Commission) Rules, 2021, jurisdiction depends on the **value of the goods or services paid as consideration**, not on the compensation claimed. ₹1.8 crore falls in the State Commission's band: **above ₹50 lakh and up to ₹2 crore**.\n\nThe **District Commission** takes complaints up to ₹50 lakh, and the **National Commission** those above ₹2 crore; the ₹3 crore claimed does not decide the forum. Complaints go to these commissions; the **CCPA**, under section 10 of the Act, regulates violations of consumer rights, unfair trade practices and false or misleading advertisements, and enforces consumers' rights **as a class**.",
+  "facts": [
+   {
+    "claim": "Rule 3: the District Commission shall have jurisdiction to entertain complaints where the value of the goods or services paid as consideration does not exceed fifty lakh rupees. Rule 4: the State Commission, where it exceeds fifty lakh but does not exceed two crore rupees. Rule 5: the National Commission, where it exceeds two crore rupees. G.S.R. 912(E), 30 December 2021.",
+    "basis": "Department of Consumer Affairs, G.S.R. 912(E), 30 December 2021, Consumer Protection (Jurisdiction of the District Commission, the State Commission and the National Commission) Rules, 2021: https://www.thc.nic.in/Central%20Governmental%20Rules/Consumer%20Protection%20(Jurisdiction%20of%20the%20District%20Commission,%20the%20State%20Commission%20and%20the%20National%20Commission)%20Rules,%202021.pdf"
+   },
+   {
+    "claim": "Section 10(1): a Central Consumer Protection Authority to regulate matters relating to violation of rights of consumers, unfair trade practices and false or misleading advertisements, and to promote, protect and enforce the rights of consumers as a class.",
+    "basis": "The Consumer Protection Act, 2019 (Gazette text, PRS copy): https://prsindia.org/files/bills_acts/bills_parliament/2019/Consumer%20Protection%20Act,%202019.pdf"
+   }
+  ]
+ }
+]

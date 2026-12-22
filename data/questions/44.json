@@ -1,0 +1,445 @@
+[
+ {
+  "id": "n44-1",
+  "point": "44.1",
+  "asOf": "2026-12-22",
+  "stem": "With reference to schemes for the textile sector in India, consider the following statements:\n\n1. Seven PM Mega Integrated Textile Region and Apparel (PM MITRA) Parks were approved with an outlay of ₹4,445 crore for seven years up to 2027-28.\n\n2. The Production Linked Incentive (PLI) Scheme for Textiles promotes the production of man-made fibre (MMF) apparel and fabrics and of technical textiles.\n\n3. The Mission for Cotton Productivity, approved in May 2026, covers the five years from 2024-25 to 2028-29.\n\n4. Samarth 2.0, a skilling programme, is one of the five sub-components of the Integrated Programme for the textile sector proposed in the Union Budget 2026-27.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2, 3 and 4 only",
+   "c": "1, 2 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Three statements are correct. The cotton mission, approved in 2026, runs to 2030-31, in line with the '5F' vision: Farm to Fibre to Factory to Fashion to Foreign.\n\n- **Statement 1: correct.** The parks are on **greenfield or brownfield sites** in Tamil Nadu, Telangana, Gujarat, Karnataka, Madhya Pradesh, Uttar Pradesh and Maharashtra.\n- **Statement 2: correct.** The scheme runs **up to 2029-30**; in April 2026, 52 more applications were approved under its third round.\n- **Statement 3: not correct.** It covers **2026-27 to 2030-31**, with an outlay of ₹5,659.22 crore, and is implemented by the **Ministry of Agriculture and Farmers Welfare and the Ministry of Textiles**.\n- **Statement 4: correct.** The other four are the **National Fibre Scheme**, the **Textile Expansion and Employment Scheme**, the **National Handloom and Handicraft Programme** and the **Tex-Eco Initiative**.\n\n**What changed after the book:** the Union Budget 2026-27 proposed the Integrated Programme and new Mega Textile Parks in challenge mode, and the cotton mission was approved on 5 May 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to schemes for the textile sector in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Seven PM Mega Integrated Textile Region and Apparel (PM MITRA) Parks were approved with an outlay of ₹4,445 crore for seven years up to 2027-28.",
+     "truth": true,
+     "why": "The parks are on **greenfield or brownfield sites** in Tamil Nadu, Telangana, Gujarat, Karnataka, Madhya Pradesh, Uttar Pradesh and Maharashtra."
+    },
+    {
+     "label": "2",
+     "text": "The Production Linked Incentive (PLI) Scheme for Textiles promotes the production of man-made fibre (MMF) apparel and fabrics and of technical textiles.",
+     "truth": true,
+     "why": "The scheme runs **up to 2029-30**; in April 2026, 52 more applications were approved under its third round."
+    },
+    {
+     "label": "3",
+     "text": "The Mission for Cotton Productivity, approved in May 2026, covers the five years from 2024-25 to 2028-29.",
+     "truth": false,
+     "why": "It covers **2026-27 to 2030-31**, with an outlay of ₹5,659.22 crore, and is implemented by the **Ministry of Agriculture and Farmers Welfare and the Ministry of Textiles**."
+    },
+    {
+     "label": "4",
+     "text": "Samarth 2.0, a skilling programme, is one of the five sub-components of the Integrated Programme for the textile sector proposed in the Union Budget 2026-27.",
+     "truth": true,
+     "why": "The other four are the **National Fibre Scheme**, the **Textile Expansion and Employment Scheme**, the **National Handloom and Handicraft Programme** and the **Tex-Eco Initiative**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Government approved 7 PM MITRA Parks in Greenfield/Brownfield sites with an outlay of 4445 crore for a period of 7 years up to 2027-28. The PLI Scheme for Textiles, operational up to FY 2029-30, aims to promote production of MMF Apparel & Fabrics and products of Technical Textiles. Integrated Programme for the textile sector with five sub-components: National Fibre Scheme; Textile Expansion and Employment Scheme; National Handloom and Handicraft Programme; Tex-Eco Initiative; Samarth 2.0, an upgraded skilling programme. Mega Textile Parks in challenge mode. Dated 4 February 2026.",
+    "basis": "PIB, \"Union Budget 2026-27: Strengthening India's Textile Value Chain\", 4 February 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202624778601.pdf"
+   },
+   {
+    "claim": "The seven PM MITRA parks will come up in Virudhnagar (Tamil Nadu), Warangal (Telangana), Navasari (Gujarat), Kalaburagi (Karnataka), Dhar (Madhya Pradesh), Lucknow (Uttar Pradesh) and Amravati (Maharashtra). Dated 27 March 2026.",
+    "basis": "Lokmat Times (IANS), \"7 PM Mitra textile parks finalised, no new sites planned: Giriraj Singh\", 27 March 2026: https://www.lokmattimes.com/business/7-pm-mitra-textile-parks-finalised-no-new-sites-planned-giriraj-singh/amp"
+   },
+   {
+    "claim": "Govt approves 52 new applications under Round III of PLI Scheme for Textiles. Dated 11 April 2026.",
+    "basis": "News On AIR, \"Govt approves 52 new applications under Round III of PLI Scheme for Textiles\", 11 April 2026: https://www.newsonair.gov.in/govt-approves-52-new-applications-under-round-iii-of-pli-scheme-for-textiles/"
+   },
+   {
+    "claim": "Cabinet approved Rs.5659.22 crore for Mission for Cotton Productivity (2026-27 to 2030-31); aligned with the 5F vision (Farm to Fibre to Factory to Fashion to Foreign); implemented by the Ministry of Agriculture and Farmers Welfare and Ministry of Textiles.",
+    "basis": "PMIndia, \"Cabinet approves 'Mission for Cotton Productivity' with Rs.5659.22 crore Outlay for Self-Sufficiency in Cotton and Competitiveness in Global Textile Markets by 2030-31\", May 2026: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-mission-for-cotton-productivity-with-rs-5659-22-crore-outlay-for-self-sufficiency-in-cotton-and-competitiveness-in-global-textile-markets-by-2030-31/"
+   },
+   {
+    "claim": "The Union Cabinet on Tuesday approved the mission; it will be implemented jointly by the Ministry of Agriculture and Farmers Welfare and the Ministry of Textiles. Published 5 May 2026.",
+    "basis": "Deccan Herald, \"Centre launches Rs 5,659 crore mission to boost cotton productivity\", 5 May 2026: https://www.deccanherald.com/india/centre-launches-rs-5659-crore-mission-to-boost-cotton-productivity-3992170"
+   }
+  ]
+ },
+ {
+  "id": "n44-2",
+  "point": "44.2",
+  "asOf": "2026-12-22",
+  "stem": "A micro enterprise registered on the Udyam portal grows, and its investment and turnover now place it in the small category. Under the classification notification of the Ministry of Micro, Small and Medium Enterprises (MSME), as amended in October 2022, what happens to the non-tax benefits it had as a micro enterprise?",
+  "options": {
+   "a": "They end on the date of the upward change",
+   "b": "They continue until the end of that financial year",
+   "c": "They continue for three years from the date of the upward change",
+   "d": "They continue for as long as the enterprise stays registered on the Udyam portal"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Notification **S.O. 4926(E) of 18 October 2022** says that after an upward change in investment or turnover or both, an enterprise keeps **all non-tax benefits** of its earlier category **for three years** from the date of the change.\n\nThe rule fixes a period of three years, so the benefits neither end at once or with the financial year, nor last as long as the registration does. An enterprise is now micro if its investment does not exceed ₹2.5 crore and its turnover ₹10 crore; small, up to ₹25 crore and ₹100 crore; medium, up to ₹125 crore and ₹500 crore.\n\n**What changed after the book:** these revised limits took effect on 1 April 2025.",
+  "facts": [
+   {
+    "claim": "S.O. 4926(E), 18 October 2022: in case of an upward change in investment in plant and machinery or equipment or turnover or both, and consequent re-classification, an enterprise shall continue to avail of all non-tax benefits of the category it was in before the re-classification, for a period of three years from the date of such upward change.",
+    "basis": "Ministry of MSME, Notification S.O. 4926(E), 18 October 2022, Gazette of India: https://Udyamregistration.gov.in/docs/239737.pdf"
+   },
+   {
+    "claim": "Micro: investment not exceeding 2.5 crore rupees and turnover not exceeding 10 crore rupees; small: 25 crore and 100 crore; medium: 125 crore and 500 crore.",
+    "basis": "Ministry of MSME, Udyam Registration portal (home page): https://udyamregistration.gov.in/"
+   },
+   {
+    "claim": "Revised criteria for classifying MSMEs will take effect from April 1. Dated 24 March 2025.",
+    "basis": "News On AIR, \"Govt notifies revised criteria for classifying MSMEs\", 24 March 2025: https://newsonair.gov.in/govt-notifies-revised-criteria-for-classifying-msmes"
+   }
+  ]
+ },
+ {
+  "id": "n44-3",
+  "point": "44.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the registration of micro, small and medium enterprises (MSMEs) in India, consider the following statements:\n\n1. Udyam Registration is free of cost and paperless, and no documents need to be uploaded for it.\n\n2. A Udyam Registration does not need to be renewed.\n\n3. One Udyam Registration can cover any number of activities, whether manufacturing or service or both.\n\n4. The certificate given to informal micro enterprises through the Udyam Assist Platform is on par with a Udyam Registration Certificate for priority sector lending.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "All four are correct. Udyam Registration is done on the Ministry of MSME's portal on the basis of **self-declaration**; details of investment and turnover are taken from the income-tax and GST systems through PAN and GSTIN.\n\n- **Statement 1: correct.** The portal says registration is **free, paperless and based on self-declaration**, and **no documents or proof** have to be uploaded.\n- **Statement 2: correct.** A **permanent registration number** is given, and there is **no need for renewal**.\n- **Statement 3: correct.** No enterprise may file **more than one** Udyam Registration, but any number of activities can be added to it.\n- **Statement 4: correct.** The **Udyam Assist Platform**, launched on 11 January 2023 and developed by SIDBI, lets banks, NBFCs and other designated agencies register informal micro enterprises not registered with GST authorities.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the registration of micro, small and medium enterprises (MSMEs) in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Udyam Registration is free of cost and paperless, and no documents need to be uploaded for it.",
+     "truth": true,
+     "why": "The portal says registration is **free, paperless and based on self-declaration**, and **no documents or proof** have to be uploaded."
+    },
+    {
+     "label": "2",
+     "text": "A Udyam Registration does not need to be renewed.",
+     "truth": true,
+     "why": "A **permanent registration number** is given, and there is **no need for renewal**."
+    },
+    {
+     "label": "3",
+     "text": "One Udyam Registration can cover any number of activities, whether manufacturing or service or both.",
+     "truth": true,
+     "why": "No enterprise may file **more than one** Udyam Registration, but any number of activities can be added to it."
+    },
+    {
+     "label": "4",
+     "text": "The certificate given to informal micro enterprises through the Udyam Assist Platform is on par with a Udyam Registration Certificate for priority sector lending.",
+     "truth": true,
+     "why": "The **Udyam Assist Platform**, launched on 11 January 2023 and developed by SIDBI, lets banks, NBFCs and other designated agencies register informal micro enterprises not registered with GST authorities."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "MSME registration is free, paperless and based on self-declaration; no documents or proof are required to be uploaded; a permanent registration number will be given; there will be no need for renewal of registration; PAN and GST linked details on investment and turnover will be taken automatically from Government databases; the system is integrated with Income Tax and GSTIN systems; no enterprise shall file more than one Udyam Registration, but any number of activities including manufacturing or service or both may be added in one Registration.",
+    "basis": "Ministry of MSME, Udyam Registration portal (home page): https://udyamregistration.gov.in/"
+   },
+   {
+    "claim": "The principal objective is to provide Udyam Registration to Informal Micro Enterprises not registered with GST authorities. UAP was developed by SIDBI with banks, NBFCs, MFIs etc. and government departments acting as Designated Agencies. MoMSME and RBI have notified that the certificate from UAP shall be on par with the Udyam Registration Certificate for Priority Sector Lending. UAP was launched on January 11, 2023.",
+    "basis": "SIDBI, \"Udyam Assist Platform\": https://www.sidbi.in/udyam-assist-platform"
+   }
+  ]
+ },
+ {
+  "id": "n44-4",
+  "point": "44.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to delayed payments to micro and small enterprises (MSEs), consider the following statements:\n\n1. A buyer who does not pay an MSE supplier within the time allowed under the Micro, Small and Medium Enterprises Development (MSMED) Act, 2006 is liable to pay compound interest with monthly rests at three times the bank rate notified by the RBI.\n\n2. The income-tax rule that delays a buyer's deduction for such dues until they are actually paid also covers dues to medium enterprises.\n\n3. New applications against delayed payments are now filed on the MSME ODR Portal instead of on MSME Samadhaan.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The MSMED Act and the income-tax law both push buyers to pay MSEs on time. The tax rule, added by the Finance Act, 2023, allows the deduction for a late payment **only when it is actually paid**.\n\n- **Statement 1: correct.** The time allowed under **section 15** cannot exceed **45 days**; after that, the interest under **section 16** applies.\n- **Statement 2: not correct.** Section 43B(h) of the Income-tax Act, 1961, now **section 37(2)(g) of the Income-tax Act, 2025**, applies only to sums payable to **micro or small** enterprises beyond the section 15 limit.\n- **Statement 3: correct.** MSME Samadhaan, launched on 30 October 2017, now sends **all new delayed-payment applications** to the **Online Dispute Resolution (ODR) Portal**.\n\nUnder the Act, a reference to the State's **MSE Facilitation Council** is to be decided within 90 days.\n\n**What changed after the book:** new filings moved to the ODR Portal, and the tax rule continues under the Income-tax Act, 2025.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to delayed payments to micro and small enterprises (MSEs), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A buyer who does not pay an MSE supplier within the time allowed under the Micro, Small and Medium Enterprises Development (MSMED) Act, 2006 is liable to pay compound interest with monthly rests at three times the bank rate notified by the RBI.",
+     "truth": true,
+     "why": "The time allowed under **section 15** cannot exceed **45 days**; after that, the interest under **section 16** applies."
+    },
+    {
+     "label": "2",
+     "text": "The income-tax rule that delays a buyer's deduction for such dues until they are actually paid also covers dues to medium enterprises.",
+     "truth": false,
+     "why": "Section 43B(h) of the Income-tax Act, 1961, now **section 37(2)(g) of the Income-tax Act, 2025**, applies only to sums payable to **micro or small** enterprises beyond the section 15 limit."
+    },
+    {
+     "label": "3",
+     "text": "New applications against delayed payments are now filed on the MSME ODR Portal instead of on MSME Samadhaan.",
+     "truth": true,
+     "why": "MSME Samadhaan, launched on 30 October 2017, now sends **all new delayed-payment applications** to the **Online Dispute Resolution (ODR) Portal**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The buyer is liable to pay compound interest with monthly rests at three times the bank rate notified by RBI if he does not pay within 45 days of the acceptance of the goods/services (Section 16). Every reference to the MSEFC shall be decided within ninety days. All new delayed payment applications will now be filed at the MSME ODR Portal. Cases filed after 30/10/2017, i.e. after launch of MSME-Samadhaan.",
+    "basis": "Ministry of MSME, \"MSME SAMADHAAN - Delayed Payment Monitoring System\" (home page): https://samadhaan.msme.gov.in/"
+   },
+   {
+    "claim": "Section 43B(h) of the Income-tax Act, 1961, introduced by the Finance Act, 2023 (section 37(2)(g) of the Income-tax Act, 2025), provides that any sum payable to a micro or small enterprise beyond the time limit specified in section 15 of the MSMED Act, 2006 is allowed as deduction only on actual payment; the time limit under section 15 shall not exceed 45 days; the section is applicable on amounts payable to micro or small enterprises.",
+    "basis": "TaxGuru, \"Finance Ministry Clarifies Section 43B(h) and 45-Day MSME Payment Rule\" (text of Rajya Sabha Unstarred Question No. 242, answered on 21 July 2026): https://taxguru.in/income-tax/finance-ministry-clarifies-section-43bh-45-day-msme-payment-rule.html"
+   }
+  ]
+ },
+ {
+  "id": "n44-5",
+  "point": "44.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to credit for micro and small enterprises (MSEs), consider the following statements:\n\n1. For loans sanctioned or renewed on or after 1 April 2026, banks must not accept collateral security for loans up to ₹20 lakh to MSE units.\n\n2. A bank does not break this rule if the borrower voluntarily pledges gold or silver for such a loan.\n\n3. The ceiling of guarantee cover under the Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE) was raised from ₹5 crore to ₹10 crore.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "All three are correct. Both steps widen **collateral-free credit**; the PIB notes that the higher guarantee ceiling enables larger collateral-free support for MSMEs.\n\n- **Statement 1: correct.** The RBI's amendment directions of **9 February 2026** made this mandatory; a bank may raise the limit to **₹25 lakh** for units with a good track record, as per its own policy.\n- **Statement 2: correct.** The directions say that accepting **gold and silver pledged voluntarily** for loans within the collateral-free limit is **not a violation**.\n- **Statement 3: correct.** The higher ceiling applies **from 1 April 2025**. Separately, the standard annual guarantee fee has been cut by half, to as low as **0.37 per cent** a year.\n\nBanks are also advised to give collateral-free loans up to ₹20 lakh to all units financed under the **Prime Minister Employment Generation Programme (PMEGP)**.\n\n**What changed after the book:** the ₹20 lakh limit applies from 1 April 2026 and the ₹10 crore ceiling from 1 April 2025.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to credit for micro and small enterprises (MSEs), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "For loans sanctioned or renewed on or after 1 April 2026, banks must not accept collateral security for loans up to ₹20 lakh to MSE units.",
+     "truth": true,
+     "why": "The RBI's amendment directions of **9 February 2026** made this mandatory; a bank may raise the limit to **₹25 lakh** for units with a good track record, as per its own policy."
+    },
+    {
+     "label": "2",
+     "text": "A bank does not break this rule if the borrower voluntarily pledges gold or silver for such a loan.",
+     "truth": true,
+     "why": "The directions say that accepting **gold and silver pledged voluntarily** for loans within the collateral-free limit is **not a violation**."
+    },
+    {
+     "label": "3",
+     "text": "The ceiling of guarantee cover under the Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE) was raised from ₹5 crore to ₹10 crore.",
+     "truth": true,
+     "why": "The higher ceiling applies **from 1 April 2025**. Separately, the standard annual guarantee fee has been cut by half, to as low as **0.37 per cent** a year."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Banks are mandated not to accept collateral security for loans up to ₹20 lakh extended to units in the MSE sector; banks are advised to extend collateral-free loans up to ₹20 lakh to all units financed under PMEGP; banks may, on the basis of good track record and financial position, increase the limit up to ₹25 lakh as per internal policy; accepting gold and silver pledged voluntarily by borrowers for loans up to the collateral-free limit will not be construed as a violation; in force for loans sanctioned or renewed on or after April 01, 2026. Dated February 09, 2026.",
+    "basis": "RBI, \"Lending to Micro, Small & Medium Enterprises (MSME) Sector (Amendment) Directions, 2026\", 9 February 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13290&Mode=0"
+   },
+   {
+    "claim": "The guarantee coverage ceiling under CGTMSE was enhanced from 5 crore to 10 crore, enabling larger collateral-free support for MSMEs.",
+    "basis": "PIB, \"From Enterprise to Empowerment: The MSME Story\", 26 June 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026626903401.pdf"
+   },
+   {
+    "claim": "The guarantee ceiling has been enhanced from Rs 5 crore to Rs 10 crore with effect from April 1, 2025; the standard Annual Guarantee Fee reduced by 50 per cent to as low as 0.37 per cent per annum.",
+    "basis": "BW Businessworld, \"Govt Increases Credit Guarantee Cover For MSMEs, MoS Informs Lok Sabha\", 24 July 2026: https://www.businessworld.in/article/govt-increases-credit-guarantee-cover-for-msmes-mos-informs-lok-sabha-616367"
+   }
+  ]
+ },
+ {
+  "id": "n44-6",
+  "point": "44.4",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs of initiatives of the Ministry of Micro, Small and Medium Enterprises and their purposes:\n\n|  | Initiative | Purpose |\n| --- | --- | --- |\n| 1. | MSME Sambandh Portal | Monitoring of procurement by Central Public Sector Enterprises |\n| 2. | CHAMPIONS Portal | Redressal of grievances of enterprises |\n| 3. | SFURTI | Organising traditional artisans into clusters |\n| 4. | ASPIRE | Equity support of ₹50,000 crore to MSMEs through a mother fund and daughter funds |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 2 and 3 only",
+   "c": "3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Pairs 1, 2 and 3 are correctly matched. These initiatives deal with **market access, grievances, traditional clusters and rural enterprise**.\n\n- **Pair 1: correct.** It tracks procurement by **CPSEs** and other government entities, including the share bought from micro and small enterprises.\n- **Pair 2: correct.** It handles **grievances** of enterprises; in 2025-26 it resolved 39,387 of the 39,494 grievances received.\n- **Pair 3: correct.** The **Scheme of Fund for Regeneration of Traditional Industries** organises traditional artisans into clusters for better competitiveness and product development.\n- **Pair 4: not correct.** **ASPIRE** (A Scheme for Promotion of Innovation, Rural Industry and Entrepreneurship) supports **rural entrepreneurship** through Livelihood Business Incubators. Equity of **₹50,000 crore** through a **mother fund and daughter funds** is the **Self-Reliant India (SRI) Fund**: ₹10,000 crore from the Government and ₹40,000 crore to be raised from private equity and venture capital funds. It got ₹2,000 crore more in the Budget 2026-27.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs of initiatives of the Ministry of Micro, Small and Medium Enterprises and their purposes:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "MSME Sambandh Portal – Monitoring of procurement by Central Public Sector Enterprises",
+     "truth": true,
+     "why": "It tracks procurement by **CPSEs** and other government entities, including the share bought from micro and small enterprises."
+    },
+    {
+     "label": "2",
+     "text": "CHAMPIONS Portal – Redressal of grievances of enterprises",
+     "truth": true,
+     "why": "It handles **grievances** of enterprises; in 2025-26 it resolved 39,387 of the 39,494 grievances received."
+    },
+    {
+     "label": "3",
+     "text": "SFURTI – Organising traditional artisans into clusters",
+     "truth": true,
+     "why": "The **Scheme of Fund for Regeneration of Traditional Industries** organises traditional artisans into clusters for better competitiveness and product development."
+    },
+    {
+     "label": "4",
+     "text": "ASPIRE – Equity support of ₹50,000 crore to MSMEs through a mother fund and daughter funds",
+     "truth": false,
+     "why": "**ASPIRE** (A Scheme for Promotion of Innovation, Rural Industry and Entrepreneurship) supports **rural entrepreneurship** through Livelihood Business Incubators. Equity of **₹50,000 crore** through a **mother fund and daughter funds** is the **Self-Reliant India (SRI) Fund**: ₹10,000 crore from the Government and ₹40,000 crore to be raised from private equity and venture capital funds. It got ₹2,000 crore more in the Budget 2026-27."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Initiative",
+    "Purpose"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Procurement by Central Public Sector Enterprises and Government entities is monitored through the MSME Sambandh Portal; share sourced from MSEs. The CHAMPIONS Portal strengthened grievance redressal; during 2025-26 it received 39,494 grievances, of which 39,387 were resolved. ASPIRE promotes entrepreneurship and livelihood generation in rural areas through skill development, incubation and support for micro-enterprises, with Livelihood Business Incubators. The SRI Fund is a Fund of Funds providing equity support to promising MSMEs; the Budget 2026-27 provided an additional 2,000 crore. SFURTI organises traditional artisans into clusters for improved competitiveness and product development. Dated 26 June 2026.",
+    "basis": "PIB, \"From Enterprise to Empowerment: The MSME Story\", 26 June 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jun/doc2026626903401.pdf"
+   },
+   {
+    "claim": "The Self-Reliant India (SRI) Fund was launched to provide 50,000 crore in equity support to MSMEs through a Fund of Funds mechanism. The Fund comprises 10,000 crore from the Government and 40,000 crore to be raised through Private Equity / Venture Capital funds; it operates through a Mother Fund-Daughter Fund structure, managed by NSIC Venture Capital Fund Limited (NVCFL). Dated 14 May 2026.",
+    "basis": "PIB, \"Empowering the Grassroots Economy: A Comprehensive Push for Rural and Semi-Urban MSMEs\", 14 May 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026514869801.pdf"
+   }
+  ]
+ }
+]

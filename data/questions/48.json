@@ -1,0 +1,360 @@
+[
+ {
+  "id": "n48-1",
+  "point": "48.1",
+  "stem": "In the expenditure method, GDP is measured as C + I + G + X - M. Why are imports (M) subtracted?",
+  "options": {
+   "a": "Spending on consumption, investment and government purchases includes spending on goods made abroad",
+   "b": "Payments for imports are transfers of income to foreigners, and transfers are left out of national income",
+   "c": "Imports are raw materials and other intermediate goods, which are not counted in GDP",
+   "d": "Imports reduce the foreign exchange reserves held by the central bank of the country"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "NCERT shows that part of consumption (C), investment (I) and government expenditure (G) goes on **imports** (Cm, Im and Gm); only the rest is received by domestic firms. Adding up all final spending and then taking away M = Cm + Im + Gm leaves the value of final goods and services **produced within the country**.\n\n(b) is wrong because imports are purchases of goods and services, not transfers. (c) is wrong because imports include consumption and investment goods, and the method adds up final spending. (d) is not the reason: the subtraction is about measuring what is produced at home. NCERT also notes that, of the components, investment expenditure is the most unstable.",
+  "facts": [
+   {
+    "claim": "A part of C is spent on imports of consumption goods (Cm); I - Im is the part of investment spent on domestic firms; Gm is the part of G spent on imports; M = Cm + Im + Gm is the aggregate imports expenditure; GDP = C + I + G + X - M; investment expenditure, I, is the most unstable.",
+    "basis": "NCERT, Introductory Macroeconomics (Class XII), Chapter 2, \"National Income Accounting\", Reprint 2026-27: https://ncert.nic.in/textbook/pdf/leec102.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n48-2",
+  "point": "48.2",
+  "asOf": "2026-12-22",
+  "stem": "With reference to how the National Statistics Office estimates GDP from the expenditure side in the series with base year 2022-23, consider the following statements:\n\n1. With the use of Supply and Use Tables, the statistical discrepancy between production-side and expenditure-side GDP has been brought to zero at current prices in the final annual estimates.\n\n2. Private final consumption expenditure is estimated by a mix of the Household Consumption Expenditure Survey, direct estimates from production and other data, and the commodity flow method.\n\n3. Data from the e-Vahan portal are used to estimate private final consumption expenditure on road transport services.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The new series, released on **27 February 2026**, replaced the series with base year 2011-12; it was the eighth revision of the base year.\n\n- **Statement 1: correct.** With the annual accounts fully integrated with the **Supply and Use Table (SUT)** framework, the discrepancy has been **made \"0\" at current prices**, through reconciliation of the estimates at the final stage.\n- **Statement 2: correct.** The new series uses this **mixed approach**, whereas the 2011-12 series relied mostly on the **commodity flow** method.\n- **Statement 3: correct.** MoSPI lists **e-Vahan** among the new data sources, used for spending on **road transport services**.\n\nIn the new series, headline gross capital formation is the sum of **gross fixed capital formation, change in stocks and valuables**, not the flow-of-funds estimate. **What changed after the book:** the old series showed a statistical discrepancy explicitly; updated estimates of the new series followed on 31 August 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to how the National Statistics Office estimates GDP from the expenditure side in the series with base year 2022-23, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "With the use of Supply and Use Tables, the statistical discrepancy between production-side and expenditure-side GDP has been brought to zero at current prices in the final annual estimates.",
+     "truth": true,
+     "why": "With the annual accounts fully integrated with the **Supply and Use Table (SUT)** framework, the discrepancy has been **made \"0\" at current prices**, through reconciliation of the estimates at the final stage."
+    },
+    {
+     "label": "2",
+     "text": "Private final consumption expenditure is estimated by a mix of the Household Consumption Expenditure Survey, direct estimates from production and other data, and the commodity flow method.",
+     "truth": true,
+     "why": "The new series uses this **mixed approach**, whereas the 2011-12 series relied mostly on the **commodity flow** method."
+    },
+    {
+     "label": "3",
+     "text": "Data from the e-Vahan portal are used to estimate private final consumption expenditure on road transport services.",
+     "truth": true,
+     "why": "MoSPI lists **e-Vahan** among the new data sources, used for spending on **road transport services**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "MoSPI released the new series of national accounts with base year 2022-23 on 27 February 2026, replacing the 2011-12 series (eighth revision of the base year), and released the updated series on 31 August 2026; the annual estimates at current prices have been fully integrated with the SUT framework and the discrepancy has been eliminated; the statistical discrepancy between production side and expenditure side estimates of GDP has been made '0' at current prices; headline GCF is now taken as sum of GFCF, CIS and Valuables as against GCF estimated using Flow of Funds approach; unlike the earlier series, where a statistical discrepancy was explicitly recorded, the new framework eliminates the need for it.",
+    "basis": "MoSPI, National Statistics Office, \"Sources and Methods for Compilation of National Accounts Statistics\", September 2026: https://www.mospi.gov.in/uploads/documents/pressRelease/1789976245319-Sources%20and%20Methods%20for%20Compilation%20of%20National%20Accounts%20Statistics.pdf"
+   },
+   {
+    "claim": "PFCE: the 2011-12 series followed the Commodity Flow method for most items, whereas the 2022-23 series adopts a mixed approach comprising enhanced use of HCES, direct estimation based on production and other data sources, and the Commodity Flow approach.",
+    "basis": "MoSPI, National Statistics Office, \"Sources and Methods for Compilation of National Accounts Statistics\", September 2026: https://www.mospi.gov.in/uploads/documents/pressRelease/1789976245319-Sources%20and%20Methods%20for%20Compilation%20of%20National%20Accounts%20Statistics.pdf"
+   },
+   {
+    "claim": "e-Vahan: data from e-Vahan are being used to estimate PFCE related to road transport services; Supply and Use Table used so that discrepancy is minimized/eliminated.",
+    "basis": "MoSPI, \"Understanding the New Series of GDP - Frequently Asked Questions\", 26 February 2026: https://www.mospi.gov.in/uploads/announcements/announcements_1772117257791_84ae898f-7be2-4b7d-a135-565e1a809513_FAQ_GDP_26022026_1902.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n48-3",
+  "point": "48.3",
+  "asOf": "2026-12-22",
+  "stem": "In India's national accounts, GDP is obtained by adding taxes on products to gross value added (GVA) at basic prices and subtracting subsidies on products. Which one of the following is a tax on products?",
+  "options": {
+   "a": "Land revenue paid by a farmer",
+   "b": "Stamp duty paid on registering the sale deed of a house",
+   "c": "Corporation tax paid on a company's profits",
+   "d": "Goods and Services Tax (GST) charged on a sale"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A **tax on a product** is payable **per unit** of a good or service, as a fixed amount or a percentage of its value. The National Statistics Office counts **GST**, excise duties, customs duties and sales taxes as product taxes.\n\nMoSPI's Sources and Methods (2026) treat land revenue and stamp duties as **production taxes**, payable on land, fixed assets or certain transactions whatever the volume of output. They are already inside GVA at basic prices, which is GVA at factor cost plus net production taxes. Corporation tax is a tax on **income**, treated as a current transfer, so it is in neither. NCERT notes that in January 2015 the Central Statistics Office replaced GDP at factor cost with GVA at basic prices.",
+  "facts": [
+   {
+    "claim": "A tax on a product is payable per unit of some good or service, as a specific amount or ad valorem; examples GST, excise, sales tax, customs; production tax consists of all taxes except taxes on products that enterprises incur as a result of engaging in production, payable regardless of profitability, on land, fixed assets or labour or certain transactions; land revenue and stamp duties are treated as production taxes; taxes on income such as corporate income tax are treated as current transfers.",
+    "basis": "MoSPI, National Statistics Office, \"Sources and Methods for Compilation of National Accounts Statistics\", September 2026: https://www.mospi.gov.in/uploads/documents/pressRelease/1789976245319-Sources%20and%20Methods%20for%20Compilation%20of%20National%20Accounts%20Statistics.pdf"
+   },
+   {
+    "claim": "GDP is arrived at by summing all the GVAs and adding taxes on products and subtracting subsidies on products.",
+    "basis": "MoSPI, \"Understanding the New Series of GDP - Frequently Asked Questions\", 26 February 2026: https://www.mospi.gov.in/uploads/announcements/announcements_1772117257791_84ae898f-7be2-4b7d-a135-565e1a809513_FAQ_GDP_26022026_1902.pdf"
+   },
+   {
+    "claim": "In January 2015 the CSO replaced GDP at factor cost with GVA at basic prices; production taxes such as land revenues, stamp and registration fee are independent of the volume of production; product taxes such as excise tax, service tax, export and import duties are paid per unit; GVA at factor costs + net production taxes = GVA at basic prices; GVA at basic prices + net product taxes = GVA at market prices.",
+    "basis": "NCERT, Introductory Macroeconomics (Class XII), Chapter 2, \"National Income Accounting\", Reprint 2026-27: https://ncert.nic.in/textbook/pdf/leec102.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n48-4",
+  "point": "48.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the estimation of gross value added (GVA) in the national accounts series with base year 2022-23, consider the following statements:\n\n1. The whole GVA of a private non-financial company with several lines of business is still assigned to its main activity.\n\n2. For the unincorporated sector in manufacturing and services, GVA is estimated from GVA per worker found by the Annual Survey of Unincorporated Sector Enterprises (ASUSE) and the number of workers from the Periodic Labour Force Survey (PLFS).\n\n3. GVA at constant prices in manufacturing is estimated mainly by double deflation, in which output and inputs are deflated separately.\n\n4. Electricity that households generate for their own use from rooftop solar panels is counted in GVA.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 and 3 only",
+   "b": "1, 2 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "GVA at basic prices is output valued at basic prices less intermediate consumption valued at purchasers' prices.\n\n- **Statement 1: not correct.** Data from forms **MGT-7 and MGT-7A**, shared by the Ministry of Corporate Affairs, give the share of turnover from each activity, so the activities of such companies are **split across industries**; in the 2011-12 series, the whole company went to its major activity.\n- **Statement 2: correct.** This **labour input method**, with annual data, replaced the benchmark-indicator method of the 2011-12 series.\n- **Statement 3: correct.** **Double deflation** replaced single deflation in manufacturing, except in two of its 30 compilation categories, as it does not assume that input and output prices move together.\n- **Statement 4: correct.** Such **own-account generation** falls within the production boundary and is included in the new series.\n\n**What changed after the book:** the new series also enlarged the Supply and Use Tables from 140 products and 66 industries to 155 products and 67 industries.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the estimation of gross value added (GVA) in the national accounts series with base year 2022-23, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The whole GVA of a private non-financial company with several lines of business is still assigned to its main activity.",
+     "truth": false,
+     "why": "Data from forms **MGT-7 and MGT-7A**, shared by the Ministry of Corporate Affairs, give the share of turnover from each activity, so the activities of such companies are **split across industries**; in the 2011-12 series, the whole company went to its major activity."
+    },
+    {
+     "label": "2",
+     "text": "For the unincorporated sector in manufacturing and services, GVA is estimated from GVA per worker found by the Annual Survey of Unincorporated Sector Enterprises (ASUSE) and the number of workers from the Periodic Labour Force Survey (PLFS).",
+     "truth": true,
+     "why": "This **labour input method**, with annual data, replaced the benchmark-indicator method of the 2011-12 series."
+    },
+    {
+     "label": "3",
+     "text": "GVA at constant prices in manufacturing is estimated mainly by double deflation, in which output and inputs are deflated separately.",
+     "truth": true,
+     "why": "**Double deflation** replaced single deflation in manufacturing, except in two of its 30 compilation categories, as it does not assume that input and output prices move together."
+    },
+    {
+     "label": "4",
+     "text": "Electricity that households generate for their own use from rooftop solar panels is counted in GVA.",
+     "truth": true,
+     "why": "Such **own-account generation** falls within the production boundary and is included in the new series."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In 2022-23 series, MGT-7 and MGT-7A data provided by the Ministry of Corporate Affairs (with percentage turnover from each business activity) used to assign major activity and to segregate activities of multi-activity enterprises for the Non-Financial Private Corporations sector; in the 2011-12 series the entire contribution of multi-activity companies was allocated to the major activity.",
+    "basis": "MoSPI, National Statistics Office, \"Sources and Methods for Compilation of National Accounts Statistics\", September 2026: https://www.mospi.gov.in/uploads/documents/pressRelease/1789976245319-Sources%20and%20Methods%20for%20Compilation%20of%20National%20Accounts%20Statistics.pdf"
+   },
+   {
+    "claim": "A labour input method has been adopted in 2022-23 series in place of the benchmark indicator method; GVA per worker from ASUSE and workforce estimates from PLFS used for the unincorporated sector (including cooperatives, quasi-corporations and households); applicable to all industries except agriculture and construction.",
+    "basis": "MoSPI, National Statistics Office, \"Sources and Methods for Compilation of National Accounts Statistics\", September 2026: https://www.mospi.gov.in/uploads/documents/pressRelease/1789976245319-Sources%20and%20Methods%20for%20Compilation%20of%20National%20Accounts%20Statistics.pdf"
+   },
+   {
+    "claim": "Constant price GVA for manufacturing compiled using Double Deflation as against single deflation in 2011-12 series; double deflation doesn't assume that output and input prices move together; except two of 30 compilation categories where single extrapolation has been used.",
+    "basis": "MoSPI, National Statistics Office, \"Sources and Methods for Compilation of National Accounts Statistics\", September 2026: https://www.mospi.gov.in/uploads/documents/pressRelease/1789976245319-Sources%20and%20Methods%20for%20Compilation%20of%20National%20Accounts%20Statistics.pdf"
+   },
+   {
+    "claim": "Own-account electricity generation by households through rooftop solar panels falls within the SNA production boundary and has been incorporated in the new series; SUT dimensions revised from 140 products x 66 industries to 155 products x 67 industries; GVA at basic prices is output at basic prices less intermediate consumption at purchasers' prices.",
+    "basis": "MoSPI, National Statistics Office, \"Sources and Methods for Compilation of National Accounts Statistics\", September 2026: https://www.mospi.gov.in/uploads/documents/pressRelease/1789976245319-Sources%20and%20Methods%20for%20Compilation%20of%20National%20Accounts%20Statistics.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n48-5",
+  "point": "48.4",
+  "stem": "Consider the following payments:\n\n1. Rent received by the owner of a shop let out to a firm\n\n2. Interest received by a household on a loan given to a firm\n\n3. A scholarship paid by the government to a student\n\nWhich of the above are counted as factor incomes when GDP is measured by the income method?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "1 and 2 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Under the income method, GDP is the sum of the incomes earned by the factors of production: **wages (W), profits (P), interest (In) and rent (R)**.\n\n- **Item 1: counted.** **Rent (R)** is one of the four factor incomes in NCERT's equation for the income method.\n- **Item 2: counted.** **Interest (In)** is the reward for capital; NCERT counts the interest received by households among the incomes that make up GDP.\n- **Item 3: not counted.** A scholarship is a **transfer payment**: nothing is produced in return. NCERT adds transfers such as pensions, scholarships and prizes only when moving from national income to **personal income**.\n\nThe method works because the revenue of all firms must be paid out to the factors of production; so the sum of final expenditures equals the sum of factor incomes.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following payments:",
+   "ask": "Which of the above are counted as factor incomes when GDP is measured by the income method?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Rent received by the owner of a shop let out to a firm",
+     "truth": true,
+     "why": "**Rent (R)** is one of the four factor incomes in NCERT's equation for the income method."
+    },
+    {
+     "label": "2",
+     "text": "Interest received by a household on a loan given to a firm",
+     "truth": true,
+     "why": "**Interest (In)** is the reward for capital; NCERT counts the interest received by households among the incomes that make up GDP."
+    },
+    {
+     "label": "3",
+     "text": "A scholarship paid by the government to a student",
+     "truth": false,
+     "why": "A scholarship is a **transfer payment**: nothing is produced in return. NCERT adds transfers such as pensions, scholarships and prizes only when moving from national income to **personal income**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "GDP = W + P + In + R, where W, P, In and R are the wages and salaries, gross profits, interest payments and rents received by households; capital's remuneration is called interest; the sum of final expenditures must be equal to the incomes received by all the factors of production; households receive transfer payments from government and firms (pensions, scholarship, prizes) which are added to calculate Personal Income.",
+    "basis": "NCERT, Introductory Macroeconomics (Class XII), Chapter 2, \"National Income Accounting\", Reprint 2026-27: https://ncert.nic.in/textbook/pdf/leec102.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n48-6",
+  "point": "48.5",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn India's national accounts, the surplus of a household enterprise run by a self-employed tailor, left after paying for its inputs, hired help and net taxes on production, is recorded as mixed income rather than operating surplus.\n\n**Statement II:**  \nLike operating surplus, mixed income is measured before any interest or rent payable on borrowed funds or rented land is deducted.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "On the income side, GVA is made up of compensation of employees, production taxes less subsidies, consumption of fixed capital and **operating surplus or mixed income**.\n\n- **Statement I: correct.** For household enterprises, this balancing item is called **mixed income** because it contains **a reward for the work of the owner** or family members that **cannot be separated** from the owner's return as entrepreneur.\n- **Statement II: correct.** Both measure the surplus from production **before** interest, rent or similar charges are paid. Since this is true of both, it does not say why the tailor's surplus is called \"mixed\".\n\nIn its Supply and Use Tables, the National Statistics Office derives each industry's operating surplus or mixed income **as a residual**; for the household sector, compensation of employees is estimated with a ratio from the Annual Survey of Unincorporated Sector Enterprises.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In India's national accounts, the surplus of a household enterprise run by a self-employed tailor, left after paying for its inputs, hired help and net taxes on production, is recorded as mixed income rather than operating surplus.",
+     "truth": true,
+     "why": "For household enterprises, this balancing item is called **mixed income** because it contains **a reward for the work of the owner** or family members that **cannot be separated** from the owner's return as entrepreneur."
+    },
+    {
+     "label": "2",
+     "text": "Like operating surplus, mixed income is measured before any interest or rent payable on borrowed funds or rented land is deducted.",
+     "truth": true,
+     "why": "Both measure the surplus from production **before** interest, rent or similar charges are paid. Since this is true of both, it does not say why the tailor's surplus is called \"mixed\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The balancing item is described as operating surplus except for unincorporated enterprises owned by households in which the owner(s) or members of the same household may contribute unpaid labour inputs; in the latter case it is described as mixed income because it implicitly contains an element of remuneration for work done by the owner or other members of the household that cannot be separately identified from the return to the owner as entrepreneur; operating surplus or mixed income measures the surplus or deficit from production before taking account of any interest, rent or similar charges payable on financial assets or natural resources borrowed or rented.",
+    "basis": "MoSPI, National Statistics Office, \"Sources and Methods for Compilation of National Accounts Statistics\", September 2026: https://www.mospi.gov.in/uploads/documents/pressRelease/1789976245319-Sources%20and%20Methods%20for%20Compilation%20of%20National%20Accounts%20Statistics.pdf"
+   },
+   {
+    "claim": "Components under the income approach: Production Taxes less Subsidies, Consumption of Fixed Capital, Compensation to Employee and Operating Surplus/Mixed Income; CE of the household sector estimated using the CE/GVA ratio derived from ASUSE; industry-wise OS/MI is derived residually.",
+    "basis": "MoSPI, National Statistics Office, \"Sources and Methods for Compilation of National Accounts Statistics\", September 2026: https://www.mospi.gov.in/uploads/documents/pressRelease/1789976245319-Sources%20and%20Methods%20for%20Compilation%20of%20National%20Accounts%20Statistics.pdf"
+   }
+  ]
+ }
+]
