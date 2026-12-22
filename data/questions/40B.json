@@ -323,7 +323,7 @@
   "answer": "a",
   "answerStatus": "ai-checked",
   "format": "pairs-code",
-  "explanation": "PM-AASHA, launched in 2018, has four parts: the Price Support Scheme, the Price Stabilisation Fund, the Price Deficiency Payment Scheme and the Market Intervention Scheme.\n\n- **Pair 1: correct.** Central agencies such as NAFED and NCCF buy these at the MSP, at the request of the State, from registered farmers.\n- **Pair 2: not correct.** PDPS is mainly used for oilseeds.\n- **Pair 3: correct.** It comes into play when prices fall by at least 10 per cent from the previous normal season, with costs shared by the Centre and the States.\n\n**What changed after the book:** PM-AASHA got ₹7,200 crore for 2026-27. From 2024-25, the Committee of Secretaries can approve PSS buying beyond the usual 25 per cent of a State's production, up to 25 per cent of national production.",
+  "explanation": "PM-AASHA, launched in 2018, has four parts: the Price Support Scheme, the Price Stabilisation Fund, the Price Deficiency Payment Scheme and the Market Intervention Scheme.\n\n- **Pair 1: correct.** Central agencies such as NAFED and NCCF buy these at the MSP, at the request of the State, from registered farmers.\n- **Pair 2: not correct.** PDPS is mainly used for oilseeds.\n- **Pair 3: correct.** It comes into play when prices fall by at least 10 per cent from the previous normal season, with costs shared by the Centre and the States.\n\n**What changed after the book:** PM-AASHA got ₹7,200 crore for 2026-27. From 2024-25, the Committee of Secretaries can approve PSS buying beyond the usual 25 per cent of a State's production, up to 25 per cent of national production. For tur, urad and masur, it can go up to 100 per cent of the State's production.",
   "statements": {
    "kind": "pairs",
    "polarity": "positive",
@@ -493,7 +493,7 @@
   "id": "n40B-9",
   "point": "40B.6",
   "asOf": "2026-12-22",
-  "stem": "With reference to free foodgrains and fortified rice under the public distribution system, consider the following statements:\n\n1. Under the Pradhan Mantri Garib Kalyan Anna Yojana (PMGKAY), the Centre provides foodgrains free of cost to its beneficiaries for five years from 1 January 2024.\n\n2. The cost of supplying fortified rice is shared between the Centre and the States in the ratio of 60:40.\n\n3. Fortified rice kernels, enriched with iron, folic acid and vitamin B12 as per FSSAI standards, are mixed with ordinary custom-milled rice.\n\nHow many of the above statements are correct?",
+  "stem": "With reference to free foodgrains and fortified rice under the public distribution system, consider the following statements:\n\n1. Under the Pradhan Mantri Garib Kalyan Anna Yojana (PMGKAY), the Centre provides foodgrains free of cost to its beneficiaries for five years from 1 January 2024.\n\n2. The cost of supplying fortified rice is shared between the Centre and the States in the ratio of 60:40.\n\n3. Fortified rice is made by mixing rice kernels enriched with iron, folic acid and vitamin B12, as per FSSAI standards, with ordinary custom-milled rice.\n\nHow many of the above statements are correct?",
   "options": {
    "a": "Only one",
    "b": "Only two",
@@ -503,7 +503,7 @@
   "answer": "b",
   "answerStatus": "ai-checked",
   "format": "statements-how-many",
-  "explanation": "PMGKAY makes the grain free, and rice fortification is carried on it with the Centre paying the cost.\n\n- **Statement 1: correct.** The Cabinet took this decision in November 2023.\n- **Statement 2: not correct.** Rice fortification continues up to December 2028 as a central sector initiative with 100 per cent funding by the Centre, as part of PMGKAY (food subsidy).\n- **Statement 3: correct.** The aim is to fight anaemia and micronutrient deficiency.",
+  "explanation": "PMGKAY makes the grain free, and the Centre bears the full cost of the fortified rice given under it.\n\n- **Statement 1: correct.** The Cabinet took this decision in November 2023.\n- **Statement 2: not correct.** It is a central sector initiative with 100 per cent funding by the Centre, as part of PMGKAY (food subsidy). In October 2024 the Cabinet approved it up to December 2028.\n- **Statement 3: correct.** The aim is to fight anaemia and micronutrient deficiency.\n\n**What changed after the book:** on 27 February 2026 the Government stopped rice fortification for the time being, because long storage reduces the added nutrients. The free grain continues. Up to December 2026 we found no restart.",
   "statements": {
    "kind": "statements",
    "polarity": "positive",
@@ -520,11 +520,11 @@
      "label": "2",
      "text": "The cost of supplying fortified rice is shared between the Centre and the States in the ratio of 60:40.",
      "truth": false,
-     "why": "Rice fortification continues up to December 2028 as a central sector initiative with 100 per cent funding by the Centre, as part of PMGKAY (food subsidy)."
+     "why": "It is a central sector initiative with 100 per cent funding by the Centre, as part of PMGKAY (food subsidy). In October 2024 the Cabinet approved it up to December 2028."
     },
     {
      "label": "3",
-     "text": "Fortified rice kernels, enriched with iron, folic acid and vitamin B12 as per FSSAI standards, are mixed with ordinary custom-milled rice.",
+     "text": "Fortified rice is made by mixing rice kernels enriched with iron, folic acid and vitamin B12, as per FSSAI standards, with ordinary custom-milled rice.",
      "truth": true,
      "why": "The aim is to fight anaemia and micronutrient deficiency."
     }
@@ -551,8 +551,12 @@
     "basis": "PIB, \"Free Foodgrains for 81.35 crore beneficiaries for five years: Cabinet Decision\", 29 November 2023: https://pib.gov.in/PressReleasePage.aspx?PRID=1980689"
    },
    {
-    "claim": "Universal supply of fortified rice continues from July 2024 up to December 2028 as a central sector initiative with 100% funding by the Government of India as part of PMGKAY (Food Subsidy); fortification adds Fortified Rice Kernels enriched with iron, folic acid and vitamin B12 as per FSSAI standards to regular custom milled rice, to address anaemia and micronutrient deficiency.",
+    "claim": "The Cabinet approved the universal supply of fortified rice from July 2024 up to December 2028 as a central sector initiative with 100% funding by the Government of India as part of PMGKAY (Food Subsidy); fortification adds Fortified Rice Kernels enriched with iron, folic acid and vitamin B12 as per FSSAI standards to regular custom milled rice, to address anaemia and micronutrient deficiency.",
     "basis": "PIB, \"Cabinet approves continuation of supply of free Fortified Rice under Pradhan Mantri Garib Kalyan Anna Yojana (PMGKAY) and other welfare schemes from July, 2024 to December, 2028\", 9 October 2024: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2063446"
+   },
+   {
+    "claim": "Rice fortification under PMGKAY and allied schemes is temporarily discontinued until a more effective way of giving the nutrients is identified; a study by IIT Kharagpur found that they are reduced during prolonged storage and routine handling. The foodgrain entitlements do not change.",
+    "basis": "PIB, Ministry of Consumer Affairs, Food & Public Distribution, \"Recalibration of Nutrition Intervention - Temporary Discontinuation of Rice Fortification\", 27 February 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2233779"
    }
   ]
  },
@@ -987,7 +991,7 @@
   "answer": "a",
   "answerStatus": "ai-checked",
   "format": "statement-reason",
-  "explanation": "Both statements are correct, and the second explains the first. The Ministry of Finance (Department of Revenue) notified the cut on 23 September 2026, effective the next day, to moderate edible oil prices.\n\n- **Statement I: correct.** The duty on **crude sunflower oil was cut from 10 per cent to nil**, and on **crude soybean and palm oil from 10 to 5 per cent**; the duty on refined oils was cut too, but a **gap of 19.25 percentage points** was kept.\n- **Statement II: correct.** The gap **discourages imports of refined oil** and **encourages refining and value addition in India**; this is why it was kept.\n\n**What changed after the book:** this cut came in September 2026. The Government also asked the industry to pass the full benefit on to consumers.",
+  "explanation": "Both statements are correct, and the second explains the first. The Ministry of Finance (Department of Revenue) notified the cut on 23 September 2026, effective the next day, to moderate edible oil prices.\n\n- **Statement I: correct.** The **basic customs duty** on crude sunflower oil was cut from 10 per cent to nil, and on crude soybean and palm oil from 10 to 5 per cent. With cess and surcharge, the total duty is still 5.5 per cent on the first and 11 per cent on the other two. The duty on refined oils was cut too, but a **gap of 19.25 percentage points** in the total duty was kept.\n- **Statement II: correct.** The gap **discourages imports of refined oil** and **encourages refining and value addition in India**; this is why it was kept.\n\n**What changed after the book:** this cut came in September 2026. The Government also asked the industry to pass the full benefit on to consumers.",
   "statements": {
    "kind": "sr",
    "polarity": "positive",
@@ -998,7 +1002,7 @@
      "label": "1",
      "text": "When the Government of India cut import duties on edible oils in September 2026, it kept the duty on refined edible oils higher than that on crude edible oils.",
      "truth": true,
-     "why": "The duty on **crude sunflower oil was cut from 10 per cent to nil**, and on **crude soybean and palm oil from 10 to 5 per cent**; the duty on refined oils was cut too, but a **gap of 19.25 percentage points** was kept."
+     "why": "The **basic customs duty** on crude sunflower oil was cut from 10 per cent to nil, and on crude soybean and palm oil from 10 to 5 per cent. With cess and surcharge, the total duty is still 5.5 per cent on the first and 11 per cent on the other two. The duty on refined oils was cut too, but a **gap of 19.25 percentage points** in the total duty was kept."
     },
     {
      "label": "2",
@@ -1039,6 +1043,10 @@
    {
     "claim": "The Ministry of Finance (Department of Revenue) issued a notification dated September 23, 2026, reducing BCD on certain crude and refined edible oils, effective from September 24, 2026.",
     "basis": "Taxscan, \"CBIC Reduces Customs Duty on Crude and Refined Edible Oils\", 24 September 2026: https://www.taxscan.in/top-stories/cbic-reduces-customs-duty-on-crude-and-refined-edible-oils-read-notification-1451920"
+   },
+   {
+    "claim": "With the Agriculture Infrastructure and Development Cess and the Social Welfare Surcharge, the total import duty on crude palm and soybean oil falls to 11 per cent from 16.5 per cent, and on crude sunflower oil to 5.5 per cent from 16.5 per cent.",
+    "basis": "Business Today, \"Govt cuts customs duty on edible oil ahead of festive season\", 24 September 2026: https://www.businesstoday.in/latest/economy/story/govt-cuts-customs-duty-on-edible-oil-ahead-of-festive-season-557539-2026-09-24"
    }
   ]
  },

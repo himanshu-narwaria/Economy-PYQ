@@ -89,7 +89,7 @@
  {
   "id": "n18-2",
   "point": "18.1",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "stem": "With reference to the schemes run by the Employees' Provident Fund Organisation (EPFO), consider the following statements:\n\n1. An employee of a covered establishment with a wage of ₹20,000 a month now comes under compulsory coverage.\n\n2. A part of the employee's own contribution goes into the pension fund.\n\n3. The employer can recover from the employee's wages what it pays for the deposit-linked insurance.\n\nHow many of the above statements are correct?",
   "options": {
    "a": "Only one",
@@ -100,7 +100,7 @@
   "answer": "a",
   "answerStatus": "ai-checked",
   "format": "statements-how-many",
-  "explanation": "EPFO runs three schemes together: a provident fund (savings), a pension, and a life insurance cover linked to the provident fund.\n\n- **Statement 1: correct.** The wage ceiling for compulsory coverage went up from ₹15,000 to **₹25,000** a month on 17 September 2026.\n- **Statement 2: not correct.** The pension part, 8.33 per cent of the wage up to the ceiling, comes out of the **employer's** contribution. The Central Government adds a smaller amount.\n- **Statement 3: not correct.** The scheme forbids this. The employer has to bear the cost of this life cover.\n\nSo only one statement is correct. **What changed after the book:** the wage ceiling, which had stayed the same since September 2014.",
+  "explanation": "EPFO runs three schemes together: a provident fund (savings), a pension, and a life insurance cover linked to the provident fund.\n\n- **Statement 1: correct.** The wage ceiling for compulsory coverage went up from ₹15,000 to **₹25,000** a month on 17 September 2026.\n- **Statement 2: not correct.** The pension part, 8.33 per cent of the wage up to the ceiling, comes out of the **employer's** contribution. The Central Government adds a smaller amount, which is still counted only on wages up to ₹15,000.\n- **Statement 3: not correct.** The scheme forbids this. The employer has to bear the cost of this life cover.\n\nSo only one statement is correct. **What changed after the book:** the wage ceiling, which had stayed the same since September 2014.",
   "statements": {
    "kind": "statements",
    "polarity": "positive",
@@ -117,7 +117,7 @@
      "label": "2",
      "text": "A part of the employee's own contribution goes into the pension fund.",
      "truth": false,
-     "why": "The pension part, 8.33 per cent of the wage up to the ceiling, comes out of the **employer's** contribution. The Central Government adds a smaller amount."
+     "why": "The pension part, 8.33 per cent of the wage up to the ceiling, comes out of the **employer's** contribution. The Central Government adds a smaller amount, which is still counted only on wages up to ₹15,000."
     },
     {
      "label": "3",
@@ -154,13 +154,17 @@
    {
     "claim": "Paragraphs 5 and 8: the insurance contribution is payable by the employer, who shall not deduct it from the wages of the employees or recover it from them in any other manner.",
     "basis": "Employees' Deposit-Linked Insurance Scheme, 2026, Gazette, 29 June 2026: https://employmentlaw.lkslaw.com/file/updates/legacy/edli-scheme-2026.pdf"
+   },
+   {
+    "claim": "The contribution of the Central Government to the pension fund is limited to wages up to ₹15,000 a month, with effect from 17 September 2026.",
+    "basis": "Employees' Pension Scheme, 2026, amendment G.S.R. 890(E) of 15 October 2026, text on StaffNews: https://www.staffnews.in/2026/10/amendments-in-the-employees-pension-scheme-2026.html"
    }
   ]
  },
  {
   "id": "n18-3",
   "point": "18.2",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "stem": "With reference to the Pradhan Mantri Viksit Bharat Rozgar Yojana, consider the following statements:\n\n1. A first-time employee gets the whole incentive in the first month of the job.\n\n2. Employers can get an incentive for additional employees who are kept for at least six months.\n\n3. Employers in manufacturing can get the incentive for a longer time than other employers.\n\nWhich of the statements given above is/are correct?",
   "options": {
    "a": "1 only",
@@ -171,7 +175,7 @@
   "answer": "d",
   "answerStatus": "ai-checked",
   "format": "statements-code",
-  "explanation": "The scheme rewards jobs that **last**, not just the act of hiring. This is why it pays both sides only after months of service.\n\n- **Statement 1: not correct.** It comes in **two instalments**, after 6 and 12 months of service. The second one also needs a course in financial literacy.\n- **Statement 2: correct.** It is up to ₹3,000 a month for each such employee, for two years.\n- **Statement 3: correct.** For them it goes on in the third and the fourth year as well.\n\nThe incentive for the new employee equals one month's wage for provident fund purposes, up to ₹15,000. **What changed after the book:** the scheme itself, which covers jobs created from 1 August 2025 to 31 July 2027.",
+  "explanation": "The scheme rewards jobs that **last**, not just the act of hiring. This is why it pays both sides only after months of service.\n\n- **Statement 1: not correct.** It comes in **two instalments**, after 6 and 12 months of service. The second one also needs a course in financial literacy.\n- **Statement 2: correct.** It is up to ₹3,000 a month for each such employee, for two years.\n- **Statement 3: correct.** For them it goes on in the third and the fourth year as well.\n\nThe incentive for the new employee equals one month's wage for provident fund purposes, up to ₹15,000. Both incentives are only for employees who earn up to ₹1 lakh a month. **What changed after the book:** the scheme itself, which covers jobs created from 1 August 2025 to 31 July 2027.",
   "statements": {
    "kind": "statements",
    "polarity": "positive",
@@ -232,6 +236,10 @@
    },
    {
     "claim": "The scheme covers jobs created between 1 August 2025 and 31 July 2027.",
+    "basis": "PIB backgrounder on PM Viksit Bharat Rozgar Yojana, 1 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202681940301.pdf"
+   },
+   {
+    "claim": "Both parts of the scheme are for employees with a salary of up to ₹1,00,000 a month.",
     "basis": "PIB backgrounder on PM Viksit Bharat Rozgar Yojana, 1 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202681940301.pdf"
    }
   ]

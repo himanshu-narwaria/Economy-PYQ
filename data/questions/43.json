@@ -446,7 +446,7 @@
   "id": "n43-7",
   "point": "43.6",
   "asOf": "2026-12-22",
-  "stem": "With reference to the norms for fixing minimum wages in India, consider the following statements:\n\n1. The 15th Indian Labour Conference (1957) suggested a daily intake of 2,700 calories per consumption unit.\n\n2. The concept of a floor wage was introduced in 1996, on the recommendation of the National Commission on Rural Labour (1991).\n\n3. The Code on Wages (Central) Rules, 2026 lay down the calorie and consumption-unit norms for calculating minimum wages.\n\n4. Under the Code on Wages, 2019, minimum wages are fixed for the employments listed in a schedule, as under the Minimum Wages Act, 1948.\n\nHow many of the above statements are correct?",
+  "stem": "With reference to the norms for fixing minimum wages in India, consider the following statements:\n\n1. The 15th Indian Labour Conference (1957) suggested a daily intake of 2,700 calories per consumption unit.\n\n2. The concept of a floor wage was introduced in 1996, on the recommendation of the National Commission on Rural Labour (1991).\n\n3. The central rules of 2026 under the Code on Wages lay down the calorie and consumption-unit norms for calculating minimum wages.\n\n4. Under the Code on Wages, 2019, minimum wages are fixed for the employments listed in a schedule, as under the Minimum Wages Act, 1948.\n\nHow many of the above statements are correct?",
   "options": {
    "a": "Only one",
    "b": "Only two",
@@ -477,7 +477,7 @@
     },
     {
      "label": "3",
-     "text": "The Code on Wages (Central) Rules, 2026 lay down the calorie and consumption-unit norms for calculating minimum wages.",
+     "text": "The central rules of 2026 under the Code on Wages lay down the calorie and consumption-unit norms for calculating minimum wages.",
      "truth": false,
      "why": "The **draft rules of 2025** had such details, but the **final rules of 2026 do not**; the Centre will specify the criteria by a special or general order."
     },
@@ -871,7 +871,7 @@
   "answer": "a",
   "answerStatus": "ai-checked",
   "format": "direct",
-  "explanation": "The portal is a **one-stop shop for labour law compliance** for four bodies: the Chief Labour Commissioner (Central), the Directorate General of Mines Safety, the EPFO and the ESIC. Each inspectable unit gets one **Labour Identification Number (LIN)**; the portal carries online inspection reports, a self-certified single annual return and a common monthly return for EPFO and ESIC.\n\nGig and platform workers register on **e-Shram**; delayed payments to micro and small enterprises go to the **MSME ODR Portal**; reporting vacancies to career centres is a duty under the Code on Social Security.\n\n**What changed after the book:** according to the Ministry's annual report, cited by Policy Circle in June 2026, Shram Suvidha is being revamped for single registration, common licences and a common annual return under the Labour Codes.",
+  "explanation": "The portal is a **one-stop shop for labour law compliance** for four bodies: the Chief Labour Commissioner (Central), the Directorate General of Mines Safety, the EPFO and the ESIC. Each inspectable unit gets one **Labour Identification Number (LIN)**; the portal carries online inspection reports, a self-certified single annual return and a common monthly return for EPFO and ESIC.\n\nGig and platform workers register on **e-Shram**; delayed payments to micro and small enterprises go to the **MSME ODR Portal**; reporting vacancies to career centres is a duty under the Code on Social Security.\n\n**What changed after the book:** in May 2026 the Ministry launched **version 2.0** of the portal, which brings registration, licences, inspections and returns onto one platform.",
   "facts": [
    {
     "claim": "The Unified Shram Suvidha Portal caters to four organisations: Office of Chief Labour Commissioner (Central); Directorate General of Mines Safety; EPFO; and ESIC. Each inspectable unit under any Labour Law has been assigned one Labour Identification Number (LIN). It is a 'One-Stop-Shop for Labour Law Compliance'. Features: online inspection reports; self-certified and simplified single online annual return; unified e-Challan cum Return (ECR) under EPFO/ESIC.",
@@ -892,6 +892,10 @@
    {
     "claim": "The labour ministry's own annual report says Shram Suvidha is being revamped for single registration, common licences, a common annual return and web-based randomised inspections under the codes. Dated 21 June 2026.",
     "basis": "Policy Circle, \"Labour codes rollout now depends on state capacity\", 21 June 2026: https://www.policycircle.org/society/labour-codes-shram-suvidha/"
+   },
+   {
+    "claim": "The Ministry launched the upgraded Shram Suvidha Portal 2.0 on 12 May 2026; it joins registration, licensing, inspections and the filing of returns on one digital platform.",
+    "basis": "Business Today, report of 13 May 2026 (read in the text given by a search engine, as the page itself did not open): https://www.businesstoday.in/latest/economy/story/modi-govt-rolls-out-upgraded-ssp-2-0-portal-for-workers-employers-details-here-531205-2026-05-13"
    }
   ]
  },

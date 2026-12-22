@@ -1432,7 +1432,7 @@
   "answer": "c",
   "answerStatus": "ai-checked",
   "format": "statements-code",
-  "explanation": "An NDF lets a non-resident **hedge or bet on the rupee** without dealing in rupees, outside the influence of the domestic authorities.\n\n- **Statement 1: correct.** Rupee NDFs are traded over the counter at **offshore financial centres** such as Singapore, Hong Kong, London, Dubai and New York.\n- **Statement 2: not correct.** No rupees change hands: only the **difference between the agreed forward rate and the spot rate at maturity** is paid, usually in US dollars.\n- **Statement 3: correct.** NDFs trade in currencies not readily available outside their home country, mainly of countries with **partial or no capital account convertibility**.\n\nThe RBI's Task Force on Offshore Rupee Markets (2019) noted that offshore volumes had grown large, raising concerns about what determines the rupee's value and about the authorities' ability to keep it stable.",
+  "explanation": "An NDF lets a non-resident **hedge or bet on the rupee** without dealing in rupees, outside the influence of the domestic authorities.\n\n- **Statement 1: correct.** Rupee NDFs are traded over the counter at **offshore financial centres** such as Singapore, Hong Kong, London, Dubai and New York.\n- **Statement 2: not correct.** The full amounts are never exchanged: only the **difference between the agreed forward rate and the spot rate at maturity** is paid, usually in US dollars. Since June 2023, banks in India may also settle such contracts in rupees.\n- **Statement 3: correct.** NDFs trade in currencies not readily available outside their home country, mainly of countries with **partial or no capital account convertibility**.\n\nThe RBI's Task Force on Offshore Rupee Markets (2019) noted that offshore volumes had grown large, raising concerns about what determines the rupee's value and about the authorities' ability to keep it stable.",
   "statements": {
    "kind": "statements",
    "polarity": "positive",
@@ -1449,7 +1449,7 @@
      "label": "2",
      "text": "At maturity, the full amounts of both currencies are exchanged, as in an ordinary forward contract.",
      "truth": false,
-     "why": "No rupees change hands: only the **difference between the agreed forward rate and the spot rate at maturity** is paid, usually in US dollars."
+     "why": "The full amounts are never exchanged: only the **difference between the agreed forward rate and the spot rate at maturity** is paid, usually in US dollars. Since June 2023, banks in India may also settle such contracts in rupees."
     },
     {
      "label": "3",
@@ -1498,6 +1498,10 @@
    {
     "claim": "The growth in offshore Rupee NDF volumes raised concerns around the forces determining the value of the rupee and the ability of authorities to ensure currency stability.",
     "basis": "RBI, Report of the Task Force on Offshore Rupee Markets, 8 August 2019: https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=937"
+   },
+   {
+    "claim": "Banks in India that run IFSC units may settle non-deliverable rupee contracts with persons resident outside India in rupees or any foreign currency; those offered to residents for hedging have to be cash settled in rupees.",
+    "basis": "RBI, A.P. (DIR Series) Circular No. 05, Risk Management and Inter-Bank Dealings - Non-deliverable derivative contracts (NDDCs), 6 June 2023: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12509&Mode=0"
    }
   ]
  }

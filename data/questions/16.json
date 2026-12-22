@@ -622,7 +622,7 @@
   "answer": "b",
   "answerStatus": "ai-checked",
   "format": "statement-reason",
-  "explanation": "The halts came from **market-wide circuit breakers**. These stop trading across the country when the Sensex or the Nifty 50 moves by 10, 15 or 20 per cent. The limits on short positions were a separate step, meant to calm the market. So Statement II does not explain the halts.\n\n- **Statement I: correct.** Trading stopped for a time on 13 March and again on 23 March 2020, after falls of about 10 per cent.\n- **Statement II: correct.** SEBI announced these limits on 20 March 2020 to control the sharp movement of prices, and later extended them more than once.\n\nThe circuit breakers work in both directions, on a steep rise as well as on a steep fall.",
+  "explanation": "The halts came from **market-wide circuit breakers**. These stop trading across the country when the Sensex or the Nifty 50 moves by 10, 15 or 20 per cent. The limits on short positions were a separate step, meant to calm the market. So Statement II does not explain the halts.\n\n- **Statement I: correct.** Trading stopped for a time on 13 March and again on 23 March 2020, after falls of about 10 per cent.\n- **Statement II: correct.** SEBI announced these limits on 20 March 2020 to control the sharp movement of prices, and later extended them more than once.\n\nThe circuit breakers work in both directions, on a steep rise as well as on a steep fall. There is one exception: a move of 10 per cent at or after 2:30 p.m. does not stop trading.",
   "statements": {
    "kind": "sr",
    "polarity": "positive",
@@ -682,6 +682,10 @@
    {
     "claim": "The measures were extended up to 26 November 2020; after that, the limits on index derivatives were to stay in force till further directions.",
     "basis": "SEBI, press release 59/2020: https://www.sebi.gov.in/sebi_data/attachdocs/nov-2020/1606307655727.pdf"
+   },
+   {
+    "claim": "If the index moves by 10 per cent at or after 2:30 pm, there is no trading halt at the 10 per cent level and the market continues trading.",
+    "basis": "SEBI circular, \"Index based market wide circuit breaker in compulsory rolling settlement\", 28 June 2001: https://www.sebi.gov.in/legal/circulars/jun-2001/index-based-market-wide-circuit-breaker-in-compulsory-rolling-settlement_17986.html"
    }
   ]
  },

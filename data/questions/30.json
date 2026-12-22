@@ -2079,7 +2079,7 @@
   "answer": "d",
   "answerStatus": "ai-checked",
   "format": "statements-code",
-  "explanation": "Foreign investment is allowed in the marketplace model, where the platform only links buyers and sellers. It is not allowed in the inventory-based model, where the company owns the goods and sells them to consumers, except for exports.\n\n- **Statement 1: not correct.** No marketplace may require any seller to sell any product exclusively on its platform. Nor may it influence, directly or indirectly, the sale price of goods.\n- **Statement 2: correct.** Since 3 September 2026, the inventory-based model has been allowed exclusively for the export of goods manufactured or produced in India, under the Foreign Trade Policy 2023. For sales in India, foreign investment in the inventory model is not allowed.\n- **Statement 3: correct.** Online retail may come first, on the condition that brick-and-mortar stores open within two years from the start of online sales.\n\n**What changed after the book:** the Department for Promotion of Industry and Internal Trade (DPIIT) opened the inventory model for exports by Press Note 3 of 2026; the change entered the Non-debt Instruments Rules with effect from 3 September 2026.",
+  "explanation": "Foreign investment is allowed in the marketplace model, where the platform only links buyers and sellers. As a rule, it is not allowed in the inventory-based model, where the company owns the goods and sells them to consumers.\n\n- **Statement 1: not correct.** No marketplace may require any seller to sell any product exclusively on its platform. Nor may it influence, directly or indirectly, the sale price of goods.\n- **Statement 2: correct.** Since 3 September 2026, the inventory-based model has been allowed for exports, but only of goods made or produced in India. For sales in India the ban stays. Older exceptions cover single-brand retailers, companies that make their goods in India and, with Government approval, sellers of food products made in India.\n- **Statement 3: correct.** Online retail may come first, on the condition that brick-and-mortar stores open within two years from the start of online sales.\n\n**What changed after the book:** the Department for Promotion of Industry and Internal Trade (DPIIT) opened the inventory model for exports by Press Note 3 of 2026; the change entered the Non-debt Instruments Rules with effect from 3 September 2026.",
   "statements": {
    "kind": "statements",
    "polarity": "positive",
@@ -2096,7 +2096,7 @@
      "label": "2",
      "text": "An e-commerce company with foreign investment may own stock and sell it directly, if it does so only to export goods made or produced in India.",
      "truth": true,
-     "why": "Since 3 September 2026, the inventory-based model has been allowed exclusively for the export of goods manufactured or produced in India, under the Foreign Trade Policy 2023. For sales in India, foreign investment in the inventory model is not allowed."
+     "why": "Since 3 September 2026, the inventory-based model has been allowed for exports, but only of goods made or produced in India. For sales in India the ban stays. Older exceptions cover single-brand retailers, companies that make their goods in India and, with Government approval, sellers of food products made in India."
     },
     {
      "label": "3",
@@ -2149,6 +2149,10 @@
    {
     "claim": "The change was incorporated in the NDI Rules effective 3 September 2026, the date of publication of Notification S.O. 4870(E) dated 2 September 2026; Press Note 3 is dated 23 July 2026.",
     "basis": "EY India tax alert, DPIIT permits foreign investment in export-oriented inventory-based e-commerce model, September 2026: https://www.ey.com/en_in/technical/alerts-hub/2026/09/dpiit-permits-foreign-investment-in-export-oriented"
+   },
+   {
+    "claim": "A manufacturer may sell the products it makes in India through wholesale and retail, including through e-commerce, without Government approval; 100 per cent foreign investment under the Government route is allowed for trading, including through e-commerce, in food products manufactured or produced in India (Schedule I, entry 5.1).",
+    "basis": "Foreign Exchange Management (Non-debt Instruments) Rules, 2019 (updated up to September 02, 2026), RBI: https://www.rbi.org.in/Scripts/BS_ViewContent.aspx?Id=5083"
    }
   ]
  },

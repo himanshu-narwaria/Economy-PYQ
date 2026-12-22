@@ -159,7 +159,7 @@
   "id": "n42-3",
   "point": "42.3",
   "asOf": "2026-12-22",
-  "stem": "With reference to the Patents Act, 1970, consider the following statements:\n\n1. No patent can be granted for an invention relating to atomic energy that falls within section 20(1) of the Atomic Energy Act, 1962.\n\n2. A process for treating animals to make them free of disease or to increase their economic value can be patented, though a process for treating human beings cannot.\n\nWhich of the statements given above is/are correct?",
+  "stem": "With reference to the Patents Act, 1970, as it stood before the change made by the SHANTI Act, 2025, consider the following statements:\n\n1. No patent can be granted for an invention relating to atomic energy that falls within section 20(1) of the Atomic Energy Act, 1962.\n\n2. A process for treating animals to make them free of disease or to increase their economic value can be patented, though a process for treating human beings cannot.\n\nWhich of the statements given above is/are correct?",
   "options": {
    "a": "1 only",
    "b": "2 only",
@@ -169,18 +169,18 @@
   "answer": "a",
   "answerStatus": "ai-checked",
   "format": "statements-code",
-  "explanation": "Section 4 deals with atomic energy on its own, while section 3 lists what are 'not inventions' under the Act.\n\n- **Statement 1: correct.** **Section 4** of the Patents Act bars such patents.\n- **Statement 2: not correct.** Clause **3(i)** treats both alike. It excludes any process for the medicinal, surgical, curative, prophylactic, diagnostic, therapeutic or other treatment of human beings, **and any process for a similar treatment of animals** to render them free of disease or to increase their economic value or that of their products.\n\nClause 3(b) also excludes an invention whose primary or intended use could be contrary to public order or morality or could seriously harm human, animal or plant life or health or the environment.",
+  "explanation": "Section 4 deals with atomic energy on its own, while section 3 lists what are 'not inventions' under the Act.\n\n- **Statement 1: correct.** **Section 4** of the Patents Act bars such patents. The SHANTI Act on nuclear energy puts a new section in its place.\n- **Statement 2: not correct.** Clause **3(i)** treats both alike. It excludes any process for the medicinal, surgical, curative, prophylactic, diagnostic, therapeutic or other treatment of human beings, **and any process for a similar treatment of animals** to render them free of disease or to increase their economic value or that of their products.\n\nClause 3(b) also excludes an invention whose primary or intended use could be contrary to public order or morality or could seriously harm human, animal or plant life or health or the environment.\n\n**What changed after the book:** under the new section 4, patents may be granted for the peaceful uses of nuclear energy, but not for inventions that are sensitive or affect national security. The change takes effect on a date to be notified. Up to 22 December 2026 we found no such notification.",
   "statements": {
    "kind": "statements",
    "polarity": "positive",
-   "lead": "With reference to the Patents Act, 1970, consider the following statements:",
+   "lead": "With reference to the Patents Act, 1970, as it stood before the change made by the SHANTI Act, 2025, consider the following statements:",
    "ask": "Which of the statements given above is/are correct?",
    "items": [
     {
      "label": "1",
      "text": "No patent can be granted for an invention relating to atomic energy that falls within section 20(1) of the Atomic Energy Act, 1962.",
      "truth": true,
-     "why": "**Section 4** of the Patents Act bars such patents."
+     "why": "**Section 4** of the Patents Act bars such patents. The SHANTI Act on nuclear energy puts a new section in its place."
     },
     {
      "label": "2",
@@ -217,6 +217,10 @@
    {
     "claim": "Section 3(i): any process for the medicinal, surgical, curative, prophylactic diagnostic, therapeutic or other treatment of human beings or any process for a similar treatment of animals to render them free of disease or to increase their economic value or that of their products. Section 3(b): an invention the primary or intended use or commercial exploitation of which could be contrary to public order or morality or which causes serious prejudice to human, animal or plant life or health or to the environment.",
     "basis": "IP India, \"Section 3 – What are not inventions – Patent Act 1970\": https://ipindia.gov.in/acts/patent-act-1970/section-3"
+   },
+   {
+    "claim": "The Act replaces section 4 of the Patents Act, 1970: patents may be granted for inventions relating to nuclear energy subject to section 38 of the new Act. Section 38 allows patents for the peaceful uses of nuclear energy and radiation, but not for inventions that are sensitive or have national security implications, or that relate to the activities kept for the Central Government. The Act comes into force on a date to be notified; different dates are possible for different provisions.",
+    "basis": "The Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India Act, 2025 (No. 39 of 2025), sections 1(2) and 38 and Third Schedule (copy of PRS Legislative Research): https://prsindia.org/files/bills_acts/acts_parliament/2025/The_SHANTI_Act_2025.pdf"
    }
   ]
  },

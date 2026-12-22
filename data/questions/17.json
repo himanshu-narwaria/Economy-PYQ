@@ -112,7 +112,7 @@
   "answer": "b",
   "answerStatus": "ai-checked",
   "format": "pairs-how-many",
-  "explanation": "Life policies cover two opposite risks: dying too early, and living too long to be able to earn.\n\n- **Pair 1: correct.** The person never gets the money. It goes to the heirs or beneficiaries.\n- **Pair 2: correct.** It ends after a limited number of years, and pays even if the person is still alive.\n- **Pair 3: not correct.** As a rule, it pays on the **first** death, to the person or persons who survive. A husband and wife, or two business partners, often take it.\n- **Pair 4: not correct.** It pays a **regular income**, monthly or yearly for example, after the person reaches a certain age.\n\nSo only two pairs are correctly matched. An annuity covers the second risk. The National Pension System, for example, usually makes people buy one with a part of their savings.",
+  "explanation": "Life policies cover two opposite risks: dying too early, and living too long to be able to earn.\n\n- **Pair 1: correct.** The money ordinarily goes to the heirs or beneficiaries. Some whole life plans also pay the insured person on reaching a very high age, such as 100.\n- **Pair 2: correct.** It ends after a limited number of years, and pays even if the person is still alive.\n- **Pair 3: not correct.** As a rule, it pays on the **first** death, to the person or persons who survive. A husband and wife, or two business partners, often take it.\n- **Pair 4: not correct.** It pays a **regular income**, monthly or yearly for example, after the person reaches a certain age.\n\nSo only two pairs are correctly matched. An annuity covers the second risk. The National Pension System, for example, usually makes people buy one with a part of their savings.",
   "statements": {
    "kind": "pairs",
    "polarity": "positive",
@@ -123,7 +123,7 @@
      "label": "1",
      "text": "Whole life policy – After the death of the insured person",
      "truth": true,
-     "why": "The person never gets the money. It goes to the heirs or beneficiaries."
+     "why": "The money ordinarily goes to the heirs or beneficiaries. Some whole life plans also pay the insured person on reaching a very high age, such as 100."
     },
     {
      "label": "2",
@@ -180,6 +180,10 @@
    {
     "claim": "At normal exit from NPS a part of the corpus has to be used to buy an annuity.",
     "basis": "PFRDA, NPS All Citizen Model: https://www.pfrda.org.in/schemes/national-pension-system/nps-for-all-citizen-models"
+   },
+   {
+    "claim": "LIC's Jeevan Umang, a whole life insurance plan, matures when the insured person is 100 years old and then pays the sum assured on maturity.",
+    "basis": "LIC, Jeevan Umang, sales brochure (UIN 512N312V03): https://licindia.in/documents/20121/1248984/LIC_Jeevan+Umang_Sales+Brochure_4+inch+x+9+inch_Eng+(4).pdf/49408411-b3fa-8a15-19be-e17069f4558c?t=1728398820534"
    }
   ]
  },

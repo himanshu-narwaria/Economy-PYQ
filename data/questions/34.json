@@ -13,7 +13,7 @@
   "answer": "b",
   "answerStatus": "ai-checked",
   "format": "statements-code",
-  "explanation": "IDA was created to give the **poorest countries** finance on softer terms than IBRD loans: grants and concessional loans.\n\n- **Statement 1: not correct.** The IBRD was set up in **1944**; IDA was launched on **24 September 1960**, with India among its 15 signatories.\n- **Statement 2: correct.** IDA is **replenished every three years**, and also uses World Bank Group contributions, loan repayments and **capital market borrowing**.\n- **Statement 3: not correct.** India is an **IDA graduate**; its last IDA credit was in **FY14**.\n- **Statement 4: correct.** Countries such as **Nigeria and Pakistan** fit this description and are called **\"blend\" countries**.\n\nIn December 2024 the World Bank Group announced a record US$ 23.7 billion replenishment for **IDA21**, which covers July 2025 to June 2028; these contributions support a package of about US$ 100 billion.",
+  "explanation": "IDA was created to give the **poorest countries** finance on softer terms than IBRD loans: grants and concessional loans.\n\n- **Statement 1: not correct.** The IBRD was set up in **1944**; IDA was launched on **24 September 1960**, with India among its 15 signatories.\n- **Statement 2: correct.** IDA is **replenished every three years**, and also uses World Bank Group contributions, loan repayments and **capital market borrowing**.\n- **Statement 3: not correct.** India is an **IDA graduate** since **30 June 2014**, and IDA counts it among the countries that no longer borrow from it. A few credits still came later: help for the change-over up to 2017, and two small ones in 2023 and 2024.\n- **Statement 4: correct.** Countries such as **Nigeria and Pakistan** fit this description and are called **\"blend\" countries**.\n\nIn December 2024 the World Bank Group announced a record US$ 23.7 billion replenishment for **IDA21**, which covers July 2025 to June 2028; these contributions support a package of about US$ 100 billion.",
   "statements": {
    "kind": "statements",
    "polarity": "positive",
@@ -36,7 +36,7 @@
      "label": "3",
      "text": "India continues to borrow from it.",
      "truth": false,
-     "why": "India is an **IDA graduate**; its last IDA credit was in **FY14**."
+     "why": "India is an **IDA graduate** since **30 June 2014**, and IDA counts it among the countries that no longer borrow from it. A few credits still came later: help for the change-over up to 2017, and two small ones in 2023 and 2024."
     },
     {
      "label": "4",
@@ -97,6 +97,18 @@
    {
     "claim": "December 6, 2024: the World Bank Group announced a record $23.7 billion replenishment of IDA; IDA21 runs July 2025 to June 2028; IDA's hybrid model leveraged donor and market funds, multiplying contributions fourfold and mobilizing $100 billion in grants and low-interest loans.",
     "basis": "World Bank, IDA, \"IDA Contributors\": https://ida.worldbank.org/en/about/contributor-countries"
+   },
+   {
+    "claim": "India graduated from IDA on 30 June 2014. Transitional support was to be provided to it during IDA17; by 30 June 2015, commitments of $1,687 million had been made.",
+    "basis": "IDA, \"Management's Discussion & Analysis and Financial Statements, June 30, 2015\": https://thedocs.worldbank.org/en/doc/660501586358616454-0040012020/original/IDAFinancialStatementsJune2015.pdf"
+   },
+   {
+    "claim": "In June 2023 a loan package for India's low-carbon transition included a $56.57 million IDA credit, a recommitment of cancelled IDA credit balances.",
+    "basis": "World Bank press release, \"World Bank Approves $1.5 Billion in Financing to Support India's Low-Carbon Transition\", 29 June 2023: https://www.worldbank.org/en/news/press-release/2023/06/29/world-bank-approves-1-5-billion-in-financing-to-support-india-s-low-carbon-transition"
+   },
+   {
+    "claim": "In June 2024 the second package for the same purpose included a $31.5 million IDA credit.",
+    "basis": "World Bank press release, \"World Bank Approves Additional $1.5 Billion in Financing to Support India's Low-Carbon Transition\", 28 June 2024: https://www.worldbank.org/en/news/press-release/2024/06/28/world-bank-approves-additional-1-5-billion-in-financing-to-support-india-s-low-carbon-transition"
    }
   ]
  },

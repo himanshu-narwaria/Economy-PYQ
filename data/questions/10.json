@@ -791,7 +791,7 @@
   "answer": "a",
   "answerStatus": "ai-checked",
   "format": "statements-code",
-  "explanation": "Whose money is spent separates the three cards. A **debit** card uses money in your account, a **credit** card uses a loan from the issuer, and a **prepaid** card uses money loaded earlier.\n\n- **Statement 1: correct.** A debit card spends the customer's own money, so banks may not issue it on cash credit or loan accounts. The only relaxation: the overdraft on a Jan Dhan account, or a Kisan Credit Card account, may be linked to a debit card.\n- **Statement 2: not correct.** Prepaid payment instruments can be issued by banks and by **non-bank companies** authorised by the RBI.\n- **Statement 3: not correct.** Since 1 October 2022, only the card issuer and the card network may store the full card number. A shop keeps a **token**, a substitute number, instead.",
+  "explanation": "Whose money is spent separates the three cards. A **debit** card uses money in your account, a **credit** card uses a loan from the issuer, and a **prepaid** card uses money loaded earlier.\n\n- **Statement 1: correct.** A debit card spends the customer's own money, so banks may not issue it on cash credit or loan accounts. The only relaxation: the overdraft on a Jan Dhan account, or a Kisan Credit Card account, may be linked to a debit card.\n- **Statement 2: not correct.** Prepaid payment instruments can be issued by banks and by **non-bank companies** authorised by the RBI.\n- **Statement 3: not correct.** Since 1 October 2022, only the card issuer and the card network may keep the card details on file for later payments. A shop keeps a **token**, a substitute number, instead.",
   "statements": {
    "kind": "statements",
    "polarity": "positive",
@@ -814,7 +814,7 @@
      "label": "3",
      "text": "An online shop may store a customer's full card number for future purchases if the customer agrees.",
      "truth": false,
-     "why": "Since 1 October 2022, only the card issuer and the card network may store the full card number. A shop keeps a **token**, a substitute number, instead."
+     "why": "Since 1 October 2022, only the card issuer and the card network may keep the card details on file for later payments. A shop keeps a **token**, a substitute number, instead."
     }
    ],
    "source": "ai",
@@ -851,7 +851,7 @@
     "basis": "RBI, FAQs on Prepaid Payment Instruments: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=126"
    },
    {
-    "claim": "From 1 October 2022 no entity in the payment chain other than card issuers and card networks may store card-on-file data.",
+    "claim": "From 1 October 2022 no entity in the payment chain other than card issuers and card networks may store card-on-file data; for a payment made without saving the card, the merchant was allowed to hold it for a few days, only to settle that payment.",
     "basis": "RBI circular, 28 July 2022: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12363&Mode=0"
    }
   ]
@@ -1118,7 +1118,7 @@
   "answer": "c",
   "answerStatus": "ai-checked",
   "format": "statements-code",
-  "explanation": "Under section 4 of the Act, nobody other than the RBI can run a payment system in India without its authorisation.\n\n- **Item 1: needs it.** The Act expressly covers systems that enable credit card and debit card operations.\n- **Item 2: needs it.** Issuers of prepaid payment instruments are payment system operators.\n- **Item 3: does not need it.** Section 34 keeps stock exchanges and their clearing corporations out of the Act. They are regulated by **SEBI**.\n- **Item 4: needs it.** TReDS platforms, where bills of small businesses are financed, also work with RBI authorisation.\n\nOther authorised operators include NPCI, the Clearing Corporation of India (CCIL) and white-label ATM operators.",
+  "explanation": "Under section 4 of the Act, nobody other than the RBI can run a payment system in India without its authorisation.\n\n- **Item 1: needs it.** The Act expressly covers systems that enable credit card and debit card operations.\n- **Item 2: needs it.** Issuers of prepaid payment instruments are payment system operators. A wallet that can be used only to buy from the company that issued it is an exception.\n- **Item 3: does not need it.** Section 34 keeps stock exchanges and their clearing corporations out of the Act. They are regulated by **SEBI**.\n- **Item 4: needs it.** TReDS platforms, where bills of small businesses are financed, also work with RBI authorisation.\n\nOther authorised operators include NPCI, the Clearing Corporation of India (CCIL) and white-label ATM operators.",
   "statements": {
    "kind": "statements",
    "polarity": "positive",
@@ -1135,7 +1135,7 @@
      "label": "2",
      "text": "A non-bank company that issues prepaid wallets",
      "truth": true,
-     "why": "Issuers of prepaid payment instruments are payment system operators."
+     "why": "Issuers of prepaid payment instruments are payment system operators. A wallet that can be used only to buy from the company that issued it is an exception."
     },
     {
      "label": "3",
@@ -1186,6 +1186,10 @@
    {
     "claim": "Authorised operators include CCIL, NPCI, card payment networks, ATM networks, prepaid payment instrument issuers and TReDS platforms.",
     "basis": "RBI, Payment Systems Report, December 2024: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23127; list of authorised operators: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=12043"
+   },
+   {
+    "claim": "A prepaid instrument that can be used only to buy from the entity that issued it (closed system) is not a payment system that needs the RBI's authorisation.",
+    "basis": "RBI, FAQs on Prepaid Payment Instruments, question 7: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=126"
    }
   ]
  },
