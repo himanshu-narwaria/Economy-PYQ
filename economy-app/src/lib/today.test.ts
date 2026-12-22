@@ -89,6 +89,11 @@ describe('quick 10 and the streak', () => {
   it('prefers untried questions, then falls back to any', () => {
     const tried = answerAll(scorable.slice(0, -10), (q) => q.answer!, NOW)
     expect(quickSet(index.questions, tried).map((q) => q.id).sort()).toEqual(scorable.slice(-10).map((q) => q.id).sort())
+    // with only a few left, all of those are in it
+    const few = answerAll(scorable.slice(0, -4), (q) => q.answer!, NOW)
+    const ids = quickSet(index.questions, few).map((q) => q.id)
+    expect(new Set(ids).size).toBe(10)
+    expect(ids).toEqual(expect.arrayContaining(scorable.slice(-4).map((q) => q.id)))
     const all = answerAll(scorable, (q) => q.answer!, NOW)
     expect(quickSet(index.questions, all)).toHaveLength(10)
     expect(quickSet(index.inTopic('2', '25'), emptyProgress())).toHaveLength(1)

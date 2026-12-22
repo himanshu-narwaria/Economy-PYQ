@@ -8,16 +8,15 @@ import { sourceLabel, useBank } from '../lib/bank'
 import { bankLink } from '../lib/filters'
 import { fmtMarks, MARK } from '../lib/scoring'
 import { accuracy, BREAK_EVEN, CONFIDENCE_LABEL, confidenceStats, pct, tallyBy } from '../lib/stats'
-import { downloadJson, exportProgress } from '../lib/backup'
+import { dateStamp, downloadJson, exportProgress, isFromOtherApp } from '../lib/backup'
 import { bootTheme } from '../lib/boot'
-import { countNew } from '../lib/progressData'
+import { answerCount, countNew } from '../lib/progressData'
 import { actions, parseProgress, undoInfo, useProgress, useStorageHealth } from '../lib/store'
 import { dayNumber, dayToDate } from '../lib/srs'
 import { activityByDay, DEFAULT_GOAL, GOAL_CHOICES, streak } from '../lib/today'
 import { usePractice } from '../lib/usePractice'
 import type { AnswerStatus, Progress } from '../types'
 
-const stamp = () => new Date().toISOString().slice(0, 10)
 
 const STATUS_LABEL: Record<AnswerStatus, string> = {
   official: 'Official UPSC key',
@@ -145,6 +144,11 @@ export default function Me() {
       const raw = JSON.parse(await file.text())
       const parsed = parseProgress(raw, report)
       if (!parsed) throw new Error('not a progress file')
+      if (isFromOtherApp(raw, (id) => bank.byId.has(id))) {
+        setPending(null)
+        setMessage('That backup is from another app, such as Prelims PYQ. The two keep their progress apart, so nothing was changed.')
+        return
+      }
       const fresh = countNew(progress, parsed).attempts
       setPending({ data: parsed, name: file.name, dropped: report.dropped, fresh })
       setMessage('')
@@ -162,7 +166,7 @@ export default function Me() {
     setMessage(
       how === 'merge'
         ? `Merged: added ${pending.fresh} answers from the file. Nothing here was removed.`
-        : `Replaced with the file: ${pending.data.attempts.length} answers.`,
+        : `Replaced with the file: ${answerCount(pending.data)} answers.`,
     )
     setPending(null)
     refreshUndo()
@@ -360,7 +364,7 @@ export default function Me() {
         {pending && (
           <div className="import-choice">
             <p>
-              <strong>{pending.name}</strong> holds {pending.data.attempts.length} answers. {pending.fresh} of them are not on this device yet.
+              <strong>{pending.name}</strong> holds {answerCount(pending.data)} answers. {pending.fresh} of them are not on this device yet.
               {pending.dropped > 0 && ` ${pending.dropped} damaged records in the file will be skipped.`}
             </p>
             <div className="row gap wrap">
@@ -384,7 +388,7 @@ export default function Me() {
         )}
         {message && <p role="status">{message}</p>}
         <p className="muted small">
-          {progress.attempts.length} answers on this device.
+          {answerCount(progress)} answers on this device.
         </p>
       </section>
 
@@ -418,7 +422,7 @@ export default function Me() {
               className="btn btn-quiet"
               onClick={() =>
                 downloadJson(
-                  `economy-practice-flags-${stamp()}.json`,
+                  `economy-practice-flags-${dateStamp()}.json`,
                   flags.map(([id, s]) => ({ id, note: s.flag!.text, flaggedAt: new Date(s.flag!.t).toISOString() })),
                 )
               }

@@ -207,7 +207,7 @@ export default function TestResult() {
             {seen > 0 && (
               <div className={'fresh-note' + (seen / questions.length >= 0.2 ? ' is-warn' : '')}>
                 <strong>
-                  You had answered {seen} of these {questions.length} questions before
+                  You had already seen the answer to {seen} of these {questions.length} questions
                 </strong>
                 , because too few untried ones were left. The score may flatter you.
               </div>

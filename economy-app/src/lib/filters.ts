@@ -1,4 +1,5 @@
 import type { Progress, QState, Question, QuestionKind } from '../types'
+import { isScorable } from './scoring'
 import { summarize } from './store'
 import { dayNumber, INTERVALS, isDue } from './srs'
 
@@ -122,7 +123,7 @@ export function applyFilter(questions: Question[], f: Filter, progress: Progress
 export function dueQuestions(questions: Question[], progress: Progress, today: number = dayNumber()): Question[] {
   const urgency = (s: NonNullable<QState['srs']>) => (today - s.due + 1) / INTERVALS[Math.min(s.box, INTERVALS.length - 1)]
   return questions
-    .filter((q) => isDue(progress.q[q.id], today))
+    .filter((q) => isScorable(q) && isDue(progress.q[q.id], today))
     .sort((a, b) => {
       const x = progress.q[a.id]!.srs!
       const y = progress.q[b.id]!.srs!

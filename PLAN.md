@@ -267,6 +267,8 @@ Each question step is 25 questions and takes me about 15 to 20 minutes, writing 
 |---|---|---|
 | 32 (done) | Timed tests: a mixed one and one for each pillar, 25 questions in 30 minutes. All 638 topics have a question. All questions were compared with each other and with the UPSC ones: one real repeat was found (n27-15 repeated n27-8) and replaced by a new question, n27-25, which passed the same two checks | - |
 
+**After the steps, 22 December 2026:** a review of the whole app, and fixes from it. On a phone each statement is now printed once and in full, with its ✓ and ✗ beside it. Merging two devices keeps the notes, bookmarks and revision of both; a typed note is saved by itself; a corrected answer key marks the old answers again; discarding a test also undoes what it did to revision; and about ten smaller ones. Each fix has a test.
+
 Before Prelims 2027, about April, the dated facts need one more check, because Budget 2027 will change some of them.
 
 **Pillar 1: likely to change first**

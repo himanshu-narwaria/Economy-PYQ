@@ -83,6 +83,17 @@ describe('the questions of a test', () => {
     expect(new Set(qs)).toEqual(new Set([...fresh, ...tried.slice(0, 15)]))
   })
 
+  it('are not ones whose answer has been shown, while enough others are left', () => {
+    const pool = index.questions.filter((q) => q.subject === '6' && isScorable(q))
+    const looked = pool.slice(0, pool.length - 25)
+    const p: Progress = {
+      ...emptyProgress(),
+      attempts: looked.map((q, i) => ({ qid: q.id, t: NOW + i, choice: null, correct: null, confidence: null, mode: 'practice', seen: true })),
+    }
+    expect(new Set(buildTest(index, p, plans[6], 7))).toEqual(new Set(pool.slice(-25)))
+    expect(seenBefore(pool, p, NOW + 3)).toEqual(new Set(looked.slice(0, 3).map((q) => q.id)))
+  })
+
   it('leave out the ones in a test that is still running', () => {
     const first = buildTest(index, emptyProgress(), plans[1], 7)
     const p = { ...emptyProgress(), mocks: [session({ ids: first.map((q) => q.id) })] }

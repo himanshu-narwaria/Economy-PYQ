@@ -1718,9 +1718,13 @@ span.md {
 .option:disabled {
   cursor: default;
 }
-.option:not(:disabled):hover {
-  border-color: var(--line-strong);
-  background: var(--soft);
+/* only for a mouse, and never on the chosen option: after a tap a phone keeps an option "hovered", which
+   painted it grey instead of green */
+@media (hover: hover) {
+  .option:not(:disabled):not(.is-selected):hover {
+    border-color: var(--line-strong);
+    background: var(--soft);
+  }
 }
 .option:not(:disabled):active {
   transform: scale(0.99);
@@ -3602,15 +3606,67 @@ textarea {
   }
 }
 
-/* ---------- the statement panel (UX review, phase 2): each row is a one-line reminder of a statement printed in
-   full just above it, so the panel no longer pushes the options down a phone screen ---------- */
-.judge-text {
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+/* ---------- the statements with their buttons: part of the question's text, printed once and in full ---------- */
+.judge.is-inline {
+  margin: 14px 0;
+  padding: 0;
+  background: none;
 }
-.judge.is-revealed .judge-row {
-  flex-wrap: wrap;
+.judge.is-inline .judge-list {
+  gap: 0;
+}
+.judge.is-inline .judge-row {
+  padding: 10px 0;
+  border-radius: 0;
+  border-top: 1px solid var(--line);
+  background: none;
+  align-items: flex-start;
+}
+.judge.is-inline .judge-row:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.judge.is-inline.is-revealed .judge-row {
+  padding-left: 10px;
+}
+.judge.is-inline .judge-advice {
+  padding: 0;
+  background: none;
+}
+.judge.is-inline .judge-text {
+  font-size: var(--fs-lg);
+  line-height: 1.5;
+  color: inherit;
+}
+.judge.is-inline .judge-label {
+  margin-top: 3px;
+}
+.judge.is-inline .judge-truth {
+  margin-top: 5px;
+}
+.judge-hint {
+  margin: 8px 0 0;
+}
+@media (max-width: 560px) {
+  .judge:not(.is-inline) {
+    padding: 10px 8px;
+  }
+  .judge:not(.is-inline) .judge-row {
+    padding: 6px;
+  }
+  .judge-row.is-long .judge-buttons {
+    flex-direction: column;
+  }
+  .judge.is-revealed .judge-row {
+    flex-wrap: wrap;
+  }
+  /* what the answer says goes under the statement, not beside it */
+  .judge.is-revealed .judge-truth {
+    flex-basis: 100%;
+    max-width: none;
+    margin-top: 0;
+    padding-left: 34px;
+    text-align: left;
+  }
 }
 
 /* U9: your score drawn on the cut-off bar (a dot, labelled below), so a score at or under zero still shows */

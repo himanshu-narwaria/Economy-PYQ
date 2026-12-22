@@ -4,7 +4,7 @@ import { Modal } from '../components/Modal'
 import { useBank } from '../lib/bank'
 import { CUTOFF_AVERAGE, CUTOFF_YEARS } from '../lib/cutoffs'
 import { fmtMarks, isScorable, MARK } from '../lib/scoring'
-import { actions, summarize, useProgress } from '../lib/store'
+import { actions, shownOnly, summarize, useProgress } from '../lib/store'
 import { subjectStyle } from '../lib/subjects'
 import { buildTest, scoreOf, SECONDS_PER_QUESTION, TEST_SIZE, testDurationMs, testMark, testPlans, testTitle, type TestPlan } from '../lib/tests'
 import { TimedOutNote } from '../components/TestNotes'
@@ -20,6 +20,7 @@ export default function Tests() {
   // a link from a pillar page opens the start box of that pillar's test
   const [starting, setStarting] = useState<TestPlan | null>(() => plans.find((p) => p.key === params.get('start')) ?? null)
   const summary = summarize(progress)
+  const shown = shownOnly(progress)
   const running = progress.mocks.filter((m) => !m.submittedAt)
   const done = progress.mocks.filter((m) => m.submittedAt).sort((a, b) => a.submittedAt! - b.submittedAt!)
   const minutes = testDurationMs(TEST_SIZE) / 60_000
@@ -73,7 +74,7 @@ export default function Tests() {
         <div className="test-grid">
           {plans.map((p) => {
             const questions = bank.questions.filter((q) => isScorable(q) && (p.pillar === null || q.subject === p.pillar))
-            const untried = questions.filter((q) => !summary.has(q.id)).length
+            const untried = questions.filter((q) => !summary.has(q.id) && !shown.has(q.id)).length
             const last = done.filter((m) => m.paperKey === p.key).at(-1)
             const s = last && scoreOf(bank, last)
             return (

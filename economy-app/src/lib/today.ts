@@ -3,7 +3,7 @@ import { newestFirst, type BankIndex } from './bank'
 import { dueQuestions } from './filters'
 import { isScorable } from './scoring'
 import { dayNumber } from './srs'
-import { summarize } from './store'
+import { shownOnly, summarize } from './store'
 
 export const DEFAULT_GOAL = 20
 export const GOAL_CHOICES = [10, 20, 30, 50]
@@ -94,6 +94,9 @@ export function buildMission(bank: BankIndex, progress: Progress, goal: number =
   const dueAll = dueQuestions(bank.questions, progress, today)
   const shape = setShape(goal, dueAll.length)
   const summary = summarize(progress)
+  // a question whose answer was only shown still has to be answered one day, after the ones never seen
+  const shown = shownOnly(progress)
+  const unseenFirst = (a: Question, b: Question) => Number(shown.has(a.id)) - Number(shown.has(b.id)) || newestFirst(a, b)
   let due = dueAll.slice(0, shape.revision)
   const want = goal - due.length
 
@@ -140,13 +143,13 @@ export function buildMission(bank: BankIndex, progress: Progress, goal: number =
 
   const fresh: Question[] = []
   const top = scored[0]
-  if (top) fresh.push(...[...top.b.fresh].sort(newestFirst).slice(0, Math.ceil(want * FOCUS_SHARE)))
+  if (top) fresh.push(...[...top.b.fresh].sort(unseenFirst).slice(0, Math.ceil(want * FOCUS_SHARE)))
   const fromFocus = fresh.length
   // the rest mixed: one at a time from each chapter already started, best-scoring first
   const queues = scored
     .slice(1)
     .filter((x) => x.b.attempted > 0)
-    .map((x) => [...x.b.fresh].sort(newestFirst))
+    .map((x) => [...x.b.fresh].sort(unseenFirst))
   for (let round = 0; fresh.length < want && queues.some((qq) => qq.length > round); round++) {
     for (const qq of queues) {
       if (fresh.length >= want) break
@@ -158,7 +161,7 @@ export function buildMission(bank: BankIndex, progress: Progress, goal: number =
   const have = new Set(fresh.map((q) => q.id))
   for (const { b } of scored) {
     if (fresh.length >= want) break
-    for (const q of [...b.fresh].sort(newestFirst)) {
+    for (const q of [...b.fresh].sort(unseenFirst)) {
       if (fresh.length >= want) break
       if (!have.has(q.id)) {
         fresh.push(q)
@@ -189,17 +192,22 @@ export function buildMission(bank: BankIndex, progress: Progress, goal: number =
   }
 }
 
-/** A short random set of questions not yet attempted, falling back to any when too few are left. */
-export function quickSet(questions: Question[], progress: Progress, size = 10): Question[] {
-  const summary = summarize(progress)
-  const pool = questions.filter(isScorable)
-  const fresh = pool.filter((q) => !summary.has(q.id))
-  const a = [...(fresh.length >= size ? fresh : pool)]
+function shuffle<T>(list: T[]): T[] {
+  const a = [...list]
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1))
     ;[a[i], a[j]] = [a[j], a[i]]
   }
-  return a.slice(0, size)
+  return a
+}
+
+/** A short random set of questions never tried nor shown; when too few are left, all of those and some others. */
+export function quickSet(questions: Question[], progress: Progress, size = 10): Question[] {
+  const summary = summarize(progress)
+  const shown = shownOnly(progress)
+  const pool = shuffle(questions.filter(isScorable))
+  const met = (q: Question) => (summary.has(q.id) ? 2 : shown.has(q.id) ? 1 : 0)
+  return shuffle(pool.sort((a, b) => met(a) - met(b)).slice(0, size))
 }
 
 export function greeting(now: Date = new Date()): string {

@@ -2,7 +2,7 @@ import type { MockSession, Progress, Question } from '../types'
 import type { BankIndex } from './bank'
 import { CUTOFF_AVERAGE } from './cutoffs'
 import { isScorable, scoreMock } from './scoring'
-import { summarize } from './store'
+import { shownOnly, summarize } from './store'
 
 /**
  * Timed tests: 25 questions at UPSC's pace, marked the UPSC way, one for each pillar and one mixed. The store
@@ -64,9 +64,9 @@ function split(sizes: Map<string, number>, places: number): Map<string, number> 
 }
 
 /**
- * The questions of a new test. Questions not tried yet are used while there are enough of them, spread over
- * the chapters (or, in the mixed test, the pillars) by how many each has left. When they run out, the ones
- * tried longest ago fill the test. A question that is in a test still running is not given again.
+ * The questions of a new test. Questions not tried yet, and whose answer was never shown, are used while there
+ * are enough of them, spread over the chapters (or, in the mixed test, the pillars) by how many each has left.
+ * When they run out, the ones tried or shown longest ago fill the test. A question that is in a test still running is not given again.
  */
 export function buildTest(bank: BankIndex, progress: Progress, plan: TestPlan, seed: number = Date.now()): Question[] {
   const summary = summarize(progress)
@@ -76,9 +76,11 @@ export function buildTest(bank: BankIndex, progress: Progress, plan: TestPlan, s
     bank.questions.filter((q) => isScorable(q) && (plan.pillar === null || q.subject === plan.pillar) && !running.has(q.id)),
     random,
   )
-  const fresh = pool.filter((q) => !summary.has(q.id))
+  const shown = shownOnly(progress)
+  const lastMet = (q: Question) => summary.get(q.id)?.last.t ?? shown.get(q.id)
+  const fresh = pool.filter((q) => lastMet(q) === undefined)
   if (fresh.length < TEST_SIZE) {
-    const oldestFirst = pool.filter((q) => summary.has(q.id)).sort((a, b) => summary.get(a.id)!.last.t - summary.get(b.id)!.last.t)
+    const oldestFirst = pool.filter((q) => lastMet(q) !== undefined).sort((a, b) => lastMet(a)! - lastMet(b)!)
     return shuffled([...fresh, ...oldestFirst.slice(0, TEST_SIZE - fresh.length)], random)
   }
   const groupOf = (q: Question) => (plan.pillar === null ? q.subject : q.topic)
@@ -110,10 +112,10 @@ export function testMark(max: number): number {
   return Math.round((CUTOFF_AVERAGE / 200) * max * 100) / 100
 }
 
-/** The questions of a test that had been answered before it began. */
+/** The questions of a test that had been answered, or whose answer had been shown, before it began. */
 export function seenBefore(questions: Question[], progress: Progress, before: number): Set<string> {
   const ids = new Set(questions.map((q) => q.id))
-  return new Set(progress.attempts.filter((a) => a.t < before && a.choice && ids.has(a.qid)).map((a) => a.qid))
+  return new Set(progress.attempts.filter((a) => a.t < before && (a.choice || a.seen) && ids.has(a.qid)).map((a) => a.qid))
 }
 
 export const scoreOf = (bank: BankIndex, test: MockSession) => scoreMock(testQuestions(bank, test), test.answers, test.confidence)

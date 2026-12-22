@@ -47,7 +47,7 @@ The scripts it uses, all in `scripts/`:
 | `question-kit.mjs` | turns a short draft into the full question, so the text, the options, the "judge each statement" data and the explanation always agree |
 | `check-new.mjs --draft=<folder>` | checks a drafted set before it is added |
 | `blind-set.mjs` | makes a copy without answers for the second checker |
-| `add-questions.mjs` | puts a checked set into `../data/questions` |
+| `add-questions.mjs` | puts a checked set into `../data/questions`; a question already there is replaced only with `--replace` |
 
 `list-questions.mjs` and `check-new.mjs` also compare with the "From the options" questions of the Prelims PYQ app, if its
 folder (`UPSC`) is next to this project. Without it they say so and go on.

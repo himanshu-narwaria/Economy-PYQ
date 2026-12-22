@@ -727,3 +727,117 @@ describe('a device clock that was a year ahead for a day', () => {
     expect(Object.values(saved().q).filter((s) => s.srs).map((s) => s.srs!.due)).toEqual(dues)
   })
 })
+
+// ---------------------------------------------------------------------------------------------------
+// The review of 22 December 2026
+
+describe('a test that is discarded', () => {
+  it('leaves revision as it was before the test, not only without its answers', async () => {
+    const A = await openTab()
+    const [q, fresh] = gs
+    // up the ladder to the 21-day step
+    A.actions.answer(q, wrongOf(q), 'sure', 'practice')
+    for (const days of [1, 3, 7]) {
+      later(days * DAY)
+      A.actions.answer(q, rightOf(q), 'sure', 'revision')
+    }
+    const before = A.getProgress().q[q.id].srs
+    expect(before).toMatchObject({ box: 3 })
+    later(DAY)
+    const m = A.actions.startMock('mixed', { ids: [q.id, fresh.id], title: 'Mixed test', durationMs: 30 * 60_000 })
+    A.actions.updateMock(m.id, (x) => ({ ...x, answers: { [q.id]: wrongOf(q), [fresh.id]: wrongOf(fresh) } }))
+    later(60_000)
+    A.actions.submitMock(m.id, [q, fresh])
+    expect(A.getProgress().q[q.id].srs).toMatchObject({ box: 0 })
+    A.actions.deleteMock(m.id)
+    expect(A.getProgress().q[q.id].srs).toEqual(before)
+    expect(A.getProgress().q[fresh.id].srs).toBeUndefined()
+    expect(A.getProgress().attempts).toHaveLength(4)
+  })
+})
+
+describe('an answer key that is corrected', () => {
+  const key = (changed: Question) => (id: string) => (id === changed.id ? changed : byId.get(id))
+
+  it('marks the old answers again, and puts revision right', async () => {
+    const A = await openTab()
+    const [q, other] = gs
+    A.actions.answer(q, wrongOf(q), 'sure', 'practice')
+    A.actions.answer(other, wrongOf(other), 'sure', 'practice')
+    A.actions.setNote(q.id, 'kept')
+    closeAll()
+    later(DAY)
+    // the next version of the app: the option that was chosen is the right one after all
+    const B = await openTab()
+    B.startGrading(key({ ...q, answer: wrongOf(q) }))
+    expect(B.statusOf(B.getProgress(), q.id)).toBe('correct')
+    expect(B.getProgress().q[q.id].srs).toBeUndefined()
+    expect(B.getProgress().q[q.id].note).toBe('kept')
+    expect(B.statusOf(B.getProgress(), other.id)).toBe('wrong')
+    expect(B.getProgress().q[other.id].srs).toBeDefined()
+    expect(saved().attempts.find((a) => a.qid === q.id)!.correct).toBe(true)
+  })
+
+  it('a question that UPSC drops leaves revision and the figures', async () => {
+    const A = await openTab()
+    A.actions.answer(gs[0], wrongOf(gs[0]), 'sure', 'practice')
+    A.startGrading(key({ ...gs[0], answer: null, answerStatus: 'dropped' }))
+    expect(A.summarize(A.getProgress()).has(gs[0].id)).toBe(false)
+    expect(A.getProgress().q[gs[0].id].srs).toBeUndefined()
+  })
+
+  it('a backup from before the correction is marked by the new key as it comes in', async () => {
+    const A = await openTab()
+    A.startGrading(key({ ...gs[9], answer: 'a' }))
+    await A.actions.importProgress(backupFile(), 'merge')
+    expect(A.getProgress().attempts[0].correct).toBe(true)
+    expect(await A.undoInfo()).toMatchObject({ kind: 'import' })
+  })
+
+  it('changes nothing, and saves nothing, when every key is as it was', async () => {
+    const A = await openTab()
+    A.actions.answer(gs[0], wrongOf(gs[0]), 'sure', 'practice')
+    const before = A.getProgress()
+    A.startGrading((id) => byId.get(id))
+    expect(A.getProgress()).toBe(before)
+  })
+})
+
+describe('an answer that was shown before the question was answered', () => {
+  it('is kept once, and the answer given later is not counted as a first try', async () => {
+    const A = await openTab()
+    const [q, other] = gs
+    A.actions.see(q)
+    A.actions.see(q)
+    expect(A.getProgress().attempts).toHaveLength(1)
+    expect([...A.shownOnly(A.getProgress()).keys()]).toEqual([q.id])
+    expect(A.summarize(A.getProgress()).has(q.id)).toBe(false)
+    later(DAY)
+    A.actions.answer(q, rightOf(q), 'sure', 'practice')
+    expect(A.shownOnly(A.getProgress()).size).toBe(0)
+    expect(A.summarize(A.getProgress()).get(q.id)).toMatchObject({ firstCorrect: false, seenFirst: true, status: 'correct' })
+    // looking at an answered question again is nothing new
+    A.actions.answer(other, rightOf(other), 'sure', 'practice')
+    A.actions.see(other)
+    expect(A.summarize(A.getProgress()).get(other.id)).toMatchObject({ firstCorrect: true, seenFirst: false })
+    expect(A.getProgress().attempts).toHaveLength(3)
+    closeAll()
+    const B = await openTab()
+    expect(B.summarize(B.getProgress()).get(q.id)).toMatchObject({ seenFirst: true })
+  })
+})
+
+describe('a computer clock set back during a test', () => {
+  it('the test is closed at the time by its own clock, and later changes still count as later', async () => {
+    const A = await openTab()
+    const m = A.actions.startMock('mixed', { ids: [gs[0].id], title: 'Mixed test', durationMs: 30 * 60_000 })
+    later(20 * 60_000)
+    A.actions.updateMock(m.id, (x) => ({ ...x, answers: { [gs[0].id]: rightOf(gs[0]) } }))
+    const changed = A.getProgress().mocks[0].u!
+    vi.setSystemTime(Date.now() - HOUR)
+    A.actions.updateMock(m.id, (x) => ({ ...x, answers: {} }))
+    expect(A.getProgress().mocks[0].u).toBeGreaterThan(changed)
+    A.actions.submitMock(m.id, [gs[0]], m.startedAt + 25 * 60_000)
+    expect(A.getProgress().mocks[0].submittedAt).toBe(m.startedAt + 25 * 60_000)
+  })
+})

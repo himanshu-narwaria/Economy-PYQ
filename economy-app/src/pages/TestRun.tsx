@@ -19,13 +19,19 @@ function clock(ms: number): string {
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
 }
 
-function useTimeLeft(test: MockSession | undefined): number {
-  const [now, setNow] = useState(Date.now())
+/**
+ * The time by the test's own clock. Setting the computer's clock back does not give more time: it never runs
+ * behind the time that has really passed since the page opened, nor behind the last change to the test.
+ */
+function useTestClock(test: MockSession | undefined): { left: number; now: () => number } {
+  const opened = useRef({ clock: Math.max(Date.now(), test?.u ?? 0), ticks: performance.now() })
+  const now = useCallback(() => Math.max(Date.now(), Math.round(opened.current.clock + performance.now() - opened.current.ticks)), [])
+  const [time, setTime] = useState(now)
   useEffect(() => {
-    const t = setInterval(() => setNow(Date.now()), 500)
+    const t = setInterval(() => setTime(now()), 500)
     return () => clearInterval(t)
-  }, [])
-  return test ? test.startedAt + test.durationMs - now : 0
+  }, [now])
+  return { left: test ? test.startedAt + test.durationMs - time : 0, now }
 }
 
 /** A timed test being taken: one question at a time, no answers, until it is submitted or the time is over. */
@@ -36,7 +42,7 @@ export default function TestRun() {
   const navigate = useNavigate()
   const test = progress.mocks.find((m) => m.id === id)
   const questions = useMemo(() => (test ? testQuestions(bank, test) : []), [bank, test])
-  const left = useTimeLeft(test)
+  const { left, now } = useTestClock(test)
   const [confirm, setConfirm] = useState(false)
   const [palette, setPalette] = useState(false)
 
@@ -54,9 +60,9 @@ export default function TestRun() {
 
   const submit = useCallback(() => {
     flushTime()
-    actions.submitMock(id, questions)
+    actions.submitMock(id, questions, now())
     navigate(`/tests/${id}/result`, { replace: true })
-  }, [id, questions, navigate, flushTime])
+  }, [id, questions, navigate, flushTime, now])
 
   const live = !!test && !test.submittedAt
   useEffect(() => {
@@ -110,14 +116,15 @@ export default function TestRun() {
     [id, questions.length],
   )
 
-  // choosing the chosen option again, or "Clear answer", leaves the question blank
+  // Only "Clear answer" leaves the question blank. Choosing the chosen option again changes nothing: a
+  // double-click, or a letter key held a moment too long, must not take the answer away.
   const choose = useCallback(
     (c: Choice | null) => {
       if (!q) return
       actions.updateMock(id, (m) => {
         const answers = { ...m.answers }
         const confidence = { ...m.confidence }
-        if (c === null || answers[q.id] === c) {
+        if (c === null) {
           delete answers[q.id]
           delete confidence[q.id]
         } else answers[q.id] = c
@@ -252,7 +259,8 @@ export default function TestRun() {
                       key={l}
                       className={'chip' + (test.confidence[q.id] === l ? ' is-on' : '')}
                       aria-pressed={test.confidence[q.id] === l}
-                      onClick={() => setConfidence(l)}
+                      // (the second click of a double-click does not take the mark off again)
+                      onClick={(e) => e.detail < 2 && setConfidence(l)}
                     >
                       {CONFIDENCE_LABEL[l]}
                     </button>

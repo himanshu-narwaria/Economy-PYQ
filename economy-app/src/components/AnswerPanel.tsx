@@ -1,8 +1,8 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { pageImageUrl, useBank } from '../lib/bank'
 import { isAccepted } from '../lib/scoring'
 import { dayNumber, dayToDate } from '../lib/srs'
-import { actions, useProgress } from '../lib/store'
+import { actions, getProgress, useProgress } from '../lib/store'
 import { Modal } from './Modal'
 import type { AnswerStatus, Choice, Question, WhyWrong } from '../types'
 import { WHY_LABEL } from '../lib/insights'
@@ -69,23 +69,56 @@ export function PageModal({ q, onClose }: { q: Question; onClose: () => void }) 
   )
 }
 
-/** Tools that sit under every revealed question: the original page (UPSC questions), a note, a flag. */
+/**
+ * Tools that sit under every revealed question: the original page (UPSC questions), a note, a flag.
+ * Give it the question's id as its key: each question then has its own, and what was typed is saved when it goes.
+ */
 export function QuestionTools({ q }: { q: Question }) {
   const progress = useProgress()
   const qs = progress.q[q.id] ?? {}
   const [showPage, setShowPage] = useState(false)
   const [panel, setPanel] = useState<'' | 'note' | 'flag'>('')
-  const [note, setNote] = useState(qs.note ?? '')
-  const [flag, setFlag] = useState(qs.flag?.text ?? '')
+  const [note, setNote] = useState('')
+  const [flag, setFlag] = useState('')
 
+  // What is typed and not saved yet. It is saved by itself on leaving the question or the app, so that a note
+  // is never lost to pressing Next; only Cancel throws it away.
+  const typed = useRef<{ note?: string; flag?: string }>({})
+  // (a box left empty takes a saved note away only with "Save note")
+  const saveTyped = () => {
+    const t = typed.current
+    typed.current = {}
+    if (t.note?.trim()) actions.setNote(q.id, t.note)
+    if (t.flag?.trim()) actions.setFlag(q.id, t.flag.trim())
+  }
+  const save = useRef(saveTyped)
+  save.current = saveTyped
   useEffect(() => {
-    setNote(qs.note ?? '')
-    setFlag(qs.flag?.text ?? '')
+    const leave = () => save.current()
+    const hide = () => {
+      if (document.visibilityState === 'hidden') leave()
+    }
+    window.addEventListener('pagehide', leave)
+    document.addEventListener('visibilitychange', hide)
+    return () => {
+      window.removeEventListener('pagehide', leave)
+      document.removeEventListener('visibilitychange', hide)
+      leave()
+    }
+  }, [])
+  /** Open one of the two boxes with what is saved, or close the open one and keep what was typed. */
+  const toggle = (which: 'note' | 'flag') => {
+    saveTyped()
+    if (panel === which) return setPanel('')
+    const now = getProgress().q[q.id]
+    setNote(now?.note ?? '')
+    setFlag(now?.flag?.text ?? '')
+    setPanel(which)
+  }
+  const cancel = () => {
+    typed.current = {}
     setPanel('')
-    setShowPage(false)
-    // reset when moving to another question
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [q.id])
+  }
 
   return (
     <div className="tools">
@@ -96,10 +129,10 @@ export function QuestionTools({ q }: { q: Question }) {
             View original page
           </button>
         )}
-        <button className={'btn btn-quiet btn-small' + (qs.note ? ' is-on' : '')} onClick={() => setPanel(panel === 'note' ? '' : 'note')}>
+        <button className={'btn btn-quiet btn-small' + (qs.note ? ' is-on' : '')} onClick={() => toggle('note')}>
           {qs.note ? 'Edit note' : 'Add note'}
         </button>
-        <button className={'btn btn-quiet btn-small' + (qs.flag ? ' is-warn' : '')} onClick={() => setPanel(panel === 'flag' ? '' : 'flag')}>
+        <button className={'btn btn-quiet btn-small' + (qs.flag ? ' is-warn' : '')} onClick={() => toggle('flag')}>
           {qs.flag ? 'Flagged' : 'Report an error'}
         </button>
       </div>
@@ -109,32 +142,53 @@ export function QuestionTools({ q }: { q: Question }) {
       {panel === 'note' && (
         <div className="tool-panel">
           <label htmlFor="note">My note on this question</label>
-          <textarea id="note" rows={3} value={note} onChange={(e) => setNote(e.target.value)} autoFocus />
+          <textarea
+            id="note"
+            rows={3}
+            value={note}
+            onChange={(e) => {
+              setNote(e.target.value)
+              typed.current.note = e.target.value
+            }}
+            autoFocus
+          />
           <div className="row gap">
             <button
               className="btn"
               onClick={() => {
+                typed.current = {}
                 actions.setNote(q.id, note)
                 setPanel('')
               }}
             >
               Save note
             </button>
-            <button className="btn btn-quiet" onClick={() => setPanel('')}>
+            <button className="btn btn-quiet" onClick={cancel}>
               Cancel
             </button>
           </div>
+          <p className="muted small">Also saved by itself when you move to another question.</p>
         </div>
       )}
 
       {panel === 'flag' && (
         <div className="tool-panel">
           <label htmlFor="flag">What looks wrong? (text, options or answer)</label>
-          <textarea id="flag" rows={2} value={flag} onChange={(e) => setFlag(e.target.value)} autoFocus />
+          <textarea
+            id="flag"
+            rows={2}
+            value={flag}
+            onChange={(e) => {
+              setFlag(e.target.value)
+              typed.current.flag = e.target.value
+            }}
+            autoFocus
+          />
           <div className="row gap">
             <button
               className="btn"
               onClick={() => {
+                typed.current = {}
                 actions.setFlag(q.id, flag.trim() || 'Flagged')
                 setPanel('')
               }}
@@ -145,8 +199,8 @@ export function QuestionTools({ q }: { q: Question }) {
               <button
                 className="btn btn-quiet"
                 onClick={() => {
+                  typed.current = {}
                   actions.setFlag(q.id, null)
-                  setFlag('')
                   setPanel('')
                 }}
               >
@@ -293,7 +347,7 @@ export function AnswerPanel({ q, choice }: { q: Question; choice: Choice | null 
       )}
       <Sources q={q} />
       {format && <p className="muted small">Format: {format.name}</p>}
-      <QuestionTools q={q} />
+      <QuestionTools key={q.id} q={q} />
     </div>
   )
 }

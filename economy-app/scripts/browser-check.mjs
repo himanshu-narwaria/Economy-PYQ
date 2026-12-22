@@ -1,6 +1,6 @@
 /**
  * Opens the built app in Chrome the way a double-click does (file://) and uses it like a student.
- *   npm run build, then:  node scripts/browser-check.mjs [only=questions|screens|study|finding|tests|looks] [folder for screenshots]
+ *   npm run build, then:  node scripts/browser-check.mjs [only=questions|screens|study|finding|tests|slips|looks] [folder for screenshots]
  * Each part has its own browser profile, so they run side by side. All of it takes under a minute.
  */
 import fs from 'node:fs'
@@ -71,6 +71,19 @@ const currentQuestion = (page) =>
     return s && { id: s.ids[s.index], index: s.index, total: s.ids.length }
   })
 
+/** Open the app at these questions, as a set that was left part done (each tab keeps a copy of its own). */
+const openSet = async (page, ids, kind = 'practice') => {
+  await page.evaluate(
+    (set) => {
+      for (const copy of [sessionStorage, localStorage]) copy.setItem('eco-session', JSON.stringify(set))
+    },
+    { kind, title: 'Check', ids, index: 0, answered: {}, back: '/' },
+  )
+  await page.reload() // the app keeps the open set in memory
+  await page.waitForSelector('main h1')
+  await go(page, '/practice')
+}
+
 /** Every one of the questions, on a phone screen: opens, fits, and the app agrees with the answer key. */
 function everyQuestion(from, to) {
   return async function questions(page) {
@@ -91,6 +104,25 @@ function everyQuestion(from, to) {
         const out = [...document.querySelectorAll('.q-card button')].find((b) => b.getBoundingClientRect().right > card.right - 8)
         return out ? out.textContent : ''
       })
+      if (q.statements) {
+        const judge = await page.evaluate(() => {
+          const card = document.querySelector('.q-card')
+          const texts = [...card.querySelectorAll('.judge-text')]
+          return {
+            texts: texts.map((t) => t.textContent.replace(/\s+/g, ' ').trim()),
+            cut: texts.some((t) => t.scrollWidth > t.clientWidth + 1 || t.scrollHeight > t.clientHeight + 4 || getComputedStyle(t).textOverflow === 'ellipsis'),
+            narrow: Math.min(...texts.map((t) => t.getBoundingClientRect().width)),
+            buttons: card.querySelectorAll('.judge-buttons button').length,
+            // how often the first statement is on the screen
+            times: card.textContent.replace(/\s+/g, '').split(texts[0].textContent.replace(/\s+/g, '')).length - 1,
+          }
+        })
+        const n = q.statements.items.length
+        check(judge.texts.length === n && judge.buttons === 2 * n, id + ' has two buttons for each statement', judge.buttons)
+        check(!judge.cut && judge.texts.every((t) => !/…$|\.\.\.$/.test(t)), id + ' has no statement cut short')
+        check(q.statements.kind === 'pairs' || judge.times === 1, id + ' prints its statements once', judge.times)
+        check(judge.narrow >= 120, id + ' leaves its statements enough width', judge.narrow)
+      }
       await page.keyboard.press('1')
       const got = await page.evaluate((sticksOut) => {
         const panel = document.querySelector('.answer-panel')
@@ -116,7 +148,8 @@ function everyQuestion(from, to) {
       check(!got.out, id + ' keeps its buttons inside the card', got.out)
       check(got.chip === (q.kind === 'new' ? 'New question, not from UPSC' : `UPSC ${q.year} · Q${q.number}`), id + ' label', got.chip)
       if (q.kind === 'new') {
-        await page.locator('.sources summary').click()
+        // opened from the page itself: a mouse click would wait a second for the scrolling to end, 750 times over
+        await page.evaluate(() => document.querySelector('.sources summary').click())
         const src = await page.evaluate(() => ({
           facts: document.querySelectorAll('.sources li').length,
           dated: /Checked on/.test(document.querySelector('.sources').innerText),
@@ -480,10 +513,112 @@ async function tests(page) {
   await page.getByText('Abandon without scoring').click()
   await page.getByRole('heading', { name: 'Timed tests' }).waitFor()
   const end = await saved(page)
-  check(end.mocks.length === 2 && end.attempts.length === 31, 'nothing is left of the other two', `${end.mocks.length} tests, ${end.attempts.length} answers`)
+  const given = end.attempts.filter((a) => a.choice).length
+  check(end.mocks.length === 2 && given === 31, 'nothing is left of the other two', `${end.mocks.length} tests, ${given} answers`)
+  // the blank question that was looked at in the review: its answer has been seen, and that is remembered
+  check(end.attempts.filter((a) => a.seen).map((a) => a.qid).join() === list[16].id, 'a blank question seen in a review is no longer untried')
   check(dialogs.length === 2, 'both asked first', dialogs.join(' | '))
   const keys = await page.evaluate(() => Object.keys(localStorage))
   check(keys.every((k) => k.startsWith('eco-')), 'everything is saved under this app’s own names', keys.join())
+}
+
+/** The slips and mishaps of real use: double taps, a note left unsaved, midnight, a changed clock. */
+async function slips(page) {
+  await page.clock.install({ time: new Date(2026, 11, 21, 9) })
+  await page.goto(appUrl)
+  await page.waitForSelector('.home h1')
+  const set = news.filter((q) => q.statements?.kind === 'statements').slice(0, 3)
+  const [one, two, three] = set
+  const option = (c) => page.locator(`.option[data-choice="${c}"]`)
+  const colour = (c) =>
+    option(c).evaluate(async (o) => {
+      await Promise.all(o.getAnimations().map((a) => a.finished)) // the colour fades in
+      return getComputedStyle(o).backgroundColor
+    })
+  await openSet(page, set.map((q) => q.id))
+
+  // the chosen option looks chosen, also while the mouse is still on it
+  const pick = wrongOf(one)
+  await option(pick).click()
+  const under = await colour(pick)
+  await option(one.answer).hover()
+  const pointed = await colour(one.answer)
+  check(under === (await colour(pick)) && under !== pointed, 'the chosen option has its own colour under the mouse', under + ' / ' + pointed)
+
+  // a double-click marks a statement and does not take the mark off again; a second click later does
+  const yes = page.locator('.jb-t').first()
+  await yes.dblclick()
+  check((await yes.getAttribute('aria-pressed')) === 'true', 'a double-click on ✓ leaves it on')
+  await yes.click()
+  check((await yes.getAttribute('aria-pressed')) === 'false', 'another click takes it off')
+
+  // a note that was typed but not saved is there on coming back, and under its own question
+  await page.locator('.conf-sure').click()
+  await page.getByRole('button', { name: 'Add note' }).click()
+  await page.locator('#note').fill('typed, not saved')
+  await page.getByRole('button', { name: 'Next' }).click()
+  await page.getByRole('heading', { name: 'Question 2 of 3' }).waitFor()
+  check((await saved(page)).q[one.id].note === 'typed, not saved', 'a typed note is kept on leaving the question')
+  await option(two.answer).click()
+  await page.locator('.conf-sure').click()
+  check((await page.locator('.note-preview, #note').count()) === 0, 'and does not move on to the next question')
+  await page.getByRole('button', { name: 'Previous' }).click()
+  check((await page.locator('.note-preview').innerText()) === 'typed, not saved', 'it shows on coming back')
+  await page.getByRole('button', { name: 'Edit note' }).click()
+  await page.locator('#note').fill('a slip')
+  await page.getByRole('button', { name: 'Cancel' }).click()
+  await page.getByRole('button', { name: 'Next' }).click()
+  check((await saved(page)).q[one.id].note === 'typed, not saved', 'Cancel throws away what was typed')
+
+  // recall mode: the button says and changes what is really on
+  await openSet(page, [one.id], 'revision')
+  await page.waitForSelector('.recall-gate')
+  const recall = page.getByRole('button', { name: 'Recall mode' })
+  check((await recall.getAttribute('aria-pressed')) === 'true', 'recall mode shows as on while the options are hidden')
+  await recall.click()
+  check((await page.locator('.option').count()) === 4 && (await recall.getAttribute('aria-pressed')) === 'false', 'one press shows the options')
+  await recall.click()
+  check((await page.locator('.option').count()) === 0, 'and one more hides them')
+
+  // an answer that was only looked at: not untried any more, and a right answer later is no first try
+  await openSet(page, [three.id], 'revision')
+  await page.getByRole('button', { name: 'Just show the answer' }).click()
+  await page.waitForSelector('.answer-panel')
+  check((await saved(page)).attempts.filter((a) => a.qid === three.id && a.seen).length === 1, 'an answer that was shown is remembered')
+
+  // the app stays open over midnight: the wrong answer is due
+  await go(page, '/')
+  check((await page.locator('.nav-tab .badge').count()) === 0, 'nothing due before midnight')
+  await page.clock.runFor(15 * 3_600_000 + 60_000)
+  check((await page.locator('.nav-tab .badge').innerText().catch(() => 'none')) === '1', 'one due after midnight, without a reload')
+
+  // a timed test: double-clicks, and a computer clock that is set back
+  await go(page, '/tests')
+  await page.getByRole('button', { name: 'Start: Mixed test' }).click()
+  await page.getByRole('button', { name: 'Start the clock' }).click()
+  await page.getByRole('heading', { name: 'Question 1 of 25' }).waitFor()
+  await option('b').dblclick()
+  const sure = page.getByRole('button', { name: 'Sure', exact: true })
+  await sure.dblclick()
+  const test = (await saved(page)).mocks.at(-1)
+  check(test.answers[test.ids[0]] === 'b' && test.confidence[test.ids[0]] === 'sure', 'double-clicks in a test keep the answer', JSON.stringify(test.answers))
+  await page.clock.runFor(10 * 60_000)
+  const before = await page.locator('.timer').innerText()
+  await page.clock.setSystemTime(new Date(2026, 11, 21, 20))
+  await page.clock.runFor(60_000)
+  const after = await page.locator('.timer').innerText()
+  check(/^(20:00|19:5\d)$/.test(before) && /^(19:00|18:5\d)$/.test(after), 'setting the clock back gives no more time', before + ' then ' + after)
+
+  // the backup of the other app is refused, and says why
+  await page.clock.setSystemTime(new Date(2026, 11, 22, 1))
+  const other = path.join(tmp, 'other.json')
+  fs.writeFileSync(other, JSON.stringify({ version: 1, attempts: [{ qid: '2024-csat-011', t: 1, choice: 'a', correct: true, confidence: 'sure', mode: 'practice' }], q: {}, mocks: [], settings: {} }))
+  await go(page, '/me')
+  const had = JSON.stringify((await saved(page)).attempts)
+  await page.locator('input[type=file]').setInputFiles(other)
+  await page.getByText(/another app|other app|Prelims PYQ/i).first().waitFor()
+  check((await page.getByRole('button', { name: 'Merge into my progress' }).count()) === 0, 'there is nothing to press for it')
+  check(JSON.stringify((await saved(page)).attempts) === had, 'and nothing changed')
 }
 
 /** Every screen at phone and laptop width, light and dark; pictures when a folder is given. */
@@ -570,12 +705,11 @@ const look = (name, viewport, colorScheme) =>
     const st = upsc.find((q) => q.statements && q.quick && q.year === 2024)
     const show = async (q, what) => {
       await go(page, '/')
-      await page.evaluate((id) => {
-        localStorage.setItem('eco-session', JSON.stringify({ kind: 'practice', title: 'Check', ids: [id], index: 0, answered: {}, back: '/', startedAt: Date.now() }))
-      }, q.id)
-      await page.reload() // the app keeps the open set in memory
-      await page.waitForSelector('main h1')
-      await go(page, '/practice')
+      await openSet(page, [q.id])
+      await page.waitForSelector('.practice .q-card')
+      // the test above may by chance have had this question: got wrong there, it hides its options first
+      const gate = page.getByRole('button', { name: 'Show options' })
+      if (await gate.count()) await gate.click()
       await page.locator(`.option[data-choice="${wrongOf(q)}"]`).click()
       await picture('question' + what, false)
       await page.locator('.conf-sure').click()
@@ -600,6 +734,7 @@ try {
     open({}, study),
     open({}, finding),
     open({ viewport: PHONE }, tests),
+    open({}, slips),
   ])
   await Promise.all([
     open({ viewport: PHONE }, look('phone-light', PHONE, 'light')),

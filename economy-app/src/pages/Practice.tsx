@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { AnswerPanel } from '../components/AnswerPanel'
 import { QuestionBody, QuestionMeta } from '../components/QuestionBody'
@@ -11,7 +11,7 @@ import { possibleOptions } from '../lib/statements'
 import { StatementJudge } from '../components/StatementJudge'
 import { clearSession, saveSession, validSession, type Session } from '../lib/session'
 import { CONFIDENCE_LABEL } from '../lib/stats'
-import { actions, useProgress } from '../lib/store'
+import { actions, getProgress, useProgress } from '../lib/store'
 import { subjectStyle } from '../lib/subjects'
 import { usePractice } from '../lib/usePractice'
 import { CHOICES, type Choice, type Confidence, type Mark } from '../types'
@@ -41,9 +41,22 @@ export default function Practice() {
   const revealed = !!done || peeked || readOnly
   // a question you are revising asks you to recall the answer before it shows the options: seeing the
   // same four options again mostly tests whether you remember which letter it was
-  const revising = !!q && !!progress.q[q.id]?.srs && progress.settings?.recallRevision !== false
-  const recall = (!!progress.settings?.recall || (revising && !revealed)) && !readOnly
-  const hideOptions = recall && !revealed && !optionsShown
+  // (whether it was one when it came up: a wrong answer puts a question into revision only from tomorrow)
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const revising = useMemo(() => !!q && !!getProgress().q[q.id]?.srs, [q?.id])
+  const recall = !!progress.settings?.recall || (revising && progress.settings?.recallRevision !== false)
+  const hideOptions = recall && !readOnly && !revealed && !optionsShown
+  // the button says whether options are being hidden here, so it must switch what hides them here: for a
+  // question in revision that is a setting of its own
+  const switchRecall = () =>
+    actions.setSettings(recall ? { recall: false, ...(revising ? { recallRevision: false } : {}) } : revising ? { recallRevision: true } : { recall: true })
+
+  // a blank question looked through after a test: its answer is now known
+  const unanswered = !!q && readOnly && !done?.choice
+  useEffect(() => {
+    if (unanswered) actions.see(q)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [q?.id, unanswered])
 
   useEffect(() => {
     setSelected(null)
@@ -261,7 +274,7 @@ export default function Practice() {
             className={'btn btn-quiet btn-small' + (recall ? ' is-on' : '')}
             aria-pressed={recall}
             title="Hide the options until you have thought of the answer"
-            onClick={() => actions.setSettings({ recall: !progress.settings?.recall })}
+            onClick={switchRecall}
           >
             Recall mode<span className="wide-only"> {recall ? 'on' : 'off'}</span>
           </button>
@@ -331,7 +344,13 @@ export default function Practice() {
               ) : (
                 <p className="commit-idle">
                   <span>Pick an option.</span>
-                  <button className="link peek-link" onClick={() => setPeeked(true)}>
+                  <button
+                    className="link peek-link"
+                    onClick={() => {
+                      setPeeked(true)
+                      actions.see(q)
+                    }}
+                  >
                     Just show the answer
                   </button>
                 </p>

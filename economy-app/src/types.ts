@@ -123,6 +123,8 @@ export interface Attempt {
   marks?: Record<string, Mark>
   /** the student chose to skip instead of answering (choice is null) */
   skipped?: boolean
+  /** the answer was shown before the student had ever answered the question (choice is null) */
+  seen?: boolean
   /** why the student thinks they got it wrong, tagged after seeing the answer */
   why?: WhyWrong
   /** when the reason was last set or cleared, so the newer choice wins when two tabs are merged */
@@ -148,9 +150,17 @@ export interface QState {
   srs?: Srs
   /** set when a question has climbed the whole ladder */
   mastered?: boolean
-  /** epoch ms of the last change to this record; the newer record wins when two tabs or devices merge */
+  /** epoch ms of the last change to this record */
   u?: number
+  /**
+   * When each part last changed, also when it was removed. Two copies of a record are merged part by part, so
+   * a note made on one device is not lost to an answer given later on another. Records saved before December
+   * 2026 have no `at`: `u` then stands for every part they hold. "srs" covers `mastered` too.
+   */
+  at?: Partial<Record<QPart, number>>
 }
+
+export type QPart = 'note' | 'bookmarked' | 'flag' | 'srs'
 
 /** A timed test (see lib/tests.ts), running or submitted. */
 export interface MockSession {

@@ -1,4 +1,5 @@
 import { Component, type ReactNode } from 'react'
+import { dateStamp } from '../lib/backup'
 import { rawSavedData } from '../lib/store'
 
 interface Props {
@@ -29,7 +30,7 @@ export class ErrorBoundary extends Component<Props, State> {
     const url = URL.createObjectURL(new Blob([rawSavedData()], { type: 'application/json' }))
     const a = document.createElement('a')
     a.href = url
-    a.download = `economy-practice-raw-data-${new Date().toISOString().slice(0, 10)}.json`
+    a.download = `economy-practice-raw-data-${dateStamp()}.json`
     document.body.appendChild(a)
     a.click()
     a.remove()

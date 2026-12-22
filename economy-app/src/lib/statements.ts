@@ -1,4 +1,4 @@
-import type { Choice, Mark, StatementSet } from '../types'
+import type { Choice, Mark, Question, StatementSet } from '../types'
 import { CHOICES } from '../types'
 import { MARK, PENALTY_FRACTION } from './scoring'
 
@@ -18,6 +18,52 @@ export function possibleOptions(st: StatementSet, marks: Record<string, Mark>): 
     if (typeof imp.count === 'number') return yes <= imp.count && imp.count <= n - no
     return marked.every(([label, m]) => imp[label] === undefined || imp[label] === (m === 't'))
   })
+}
+
+export interface StemParts {
+  /** the text above the statements, the statements as printed, and the text below them (all Markdown) */
+  before: string
+  items: string[]
+  after: string
+}
+
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII']
+/** Letters and digits only: how the same words look with and without markup, dashes and quotes. */
+const words = (s: string) => s.replace(/<[^>]+>/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim().toLowerCase()
+const splits = new WeakMap<Question, StemParts | null>()
+
+/**
+ * The question's text cut at its statements, so that each can be shown once, with its own buttons beside it.
+ * Null when the text is not a plain list that matches the statements word for word (a table of pairs, for
+ * one): the question is then shown whole.
+ */
+export function splitStem(q: Question): StemParts | null {
+  let parts = splits.get(q)
+  if (parts === undefined) splits.set(q, (parts = cut(q)))
+  return parts
+}
+
+function cut(q: Question): StemParts | null {
+  const st = q.statements
+  if (!st || st.kind === 'pairs') return null
+  const lines = q.stem.split('\n')
+  // the line each statement starts on, and what that line holds after its number
+  const starts: { at: number; rest: string }[] = []
+  for (const [i, it] of st.items.entries()) {
+    const label = new RegExp(`^\\s{0,3}\\**(?:Statement[\\s-]*)?(?:${it.label}|${ROMAN[i]})\\s*[.):]+\\**\\s*(.*)$`, 'i')
+    const from = i ? starts[i - 1].at + 1 : 0
+    const at = lines.findIndex((l, n) => n >= from && label.test(l))
+    if (at < 0) return null
+    starts.push({ at, rest: lines[at].match(label)![1] })
+  }
+  const last = starts[starts.length - 1]
+  let end = last.at + 1
+  // the last statement ends at the first empty line after its text
+  let text = last.rest.trim()
+  while (end < lines.length && (lines[end].trim() || !text)) text += lines[end++]
+  const items = starts.map((s, i) => [s.rest, ...lines.slice(s.at + 1, starts[i + 1]?.at ?? end)].join('\n').trim())
+  if (items.some((t, i) => words(t) !== words(st.items[i].text))) return null
+  return { before: lines.slice(0, starts[0].at).join('\n').trim(), items, after: lines.slice(end).join('\n').trim() }
 }
 
 /**

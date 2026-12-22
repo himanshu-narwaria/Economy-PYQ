@@ -109,8 +109,14 @@ export function pairs(d) {
   })
 }
 
-/** Writes the chapter's file; ids follow the order of the list, from `first` on. */
-export function write(chapter, questions, dir = path.join(import.meta.dirname, '..', '..', 'data', 'questions'), first = 1) {
+/**
+ * Writes the chapter's file into the draft folder `dir`; ids follow the order of the list, from `first` on.
+ * Never into ../data/questions: the file there holds the whole chapter and would be written over.
+ */
+export function write(chapter, questions, dir, first = 1) {
+  if (!dir) throw new Error(`write('${chapter}', …) needs the folder of the draft as its third argument.`)
+  if (path.resolve(dir) === path.join(import.meta.dirname, '..', '..', 'data', 'questions'))
+    throw new Error('write() makes drafts. Add a checked draft to data/questions with add-questions.mjs.')
   fs.mkdirSync(dir, { recursive: true })
   const out = questions.map((q, i) => ({ id: q.id ?? `n${chapter}-${i + first}`, ...q }))
   for (const q of out) if (q.asOf === undefined) delete q.asOf

@@ -14,6 +14,7 @@ import { subjectStyle } from '../lib/subjects'
 import { TEST_SIZE, testDurationMs, testTitle } from '../lib/tests'
 import { buildMission, DEFAULT_GOAL, greeting, quickSet, streak } from '../lib/today'
 import { usePractice } from '../lib/usePractice'
+import { useToday } from '../lib/useToday'
 
 export default function Home() {
   const bank = useBank()
@@ -36,9 +37,10 @@ export default function Home() {
   }
 
   const goal = progress.settings?.dailyGoal ?? DEFAULT_GOAL
-  const st = streak(progress)
+  const today = useToday()
+  const st = streak(progress, today)
   const goalDone = st.today >= goal
-  const mission = useMemo(() => buildMission(bank, progress, goal), [bank, progress, goal])
+  const mission = useMemo(() => buildMission(bank, progress, goal, today), [bank, progress, goal, today])
   const missionTotal = mission.due.length + mission.fresh.length
   const session = openSession((id) => bank.byId.has(id))
   const summary = summarize(progress)

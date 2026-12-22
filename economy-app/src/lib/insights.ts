@@ -24,7 +24,7 @@ export function formatStats(bank: BankIndex, progress: Progress): FormatRow[] {
   }
   for (const s of summarize(progress).values()) {
     const q = bank.byId.get(s.first.qid)
-    if (!q || !isScorable(q)) continue
+    if (!q || !isScorable(q) || s.seenFirst) continue
     const r = row(q.format)
     r.answered++
     if (s.firstCorrect) {
@@ -79,7 +79,7 @@ export function sureCalibration(bank: BankIndex, progress: Progress): { sure: nu
   let sure = 0
   let right = 0
   for (const s of summarize(progress).values()) {
-    if (!bank.byId.has(s.first.qid) || s.first.confidence !== 'sure') continue
+    if (!bank.byId.has(s.first.qid) || s.seenFirst || s.first.confidence !== 'sure') continue
     sure++
     if (s.firstCorrect) right++
   }

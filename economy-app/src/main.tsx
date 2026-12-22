@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client'
 import App from './App'
 import { BankContext, loadBank, type BankIndex } from './lib/bank'
 import { bootDone, bootFailed } from './lib/boot'
-import { loadProgress, startMockClocks } from './lib/store'
+import { loadProgress, startGrading, startMockClocks } from './lib/store'
 import { testQuestions } from './lib/tests'
 import './styles.css'
 import './styles/r3-data.css'
@@ -26,6 +26,8 @@ function Root({ bank }: { bank: BankIndex }) {
 // Until the bank is here the page shows the loading screen written into index.html.
 Promise.all([loadBank(), loadProgress()])
   .then(([bank]) => {
+    // answers saved under a key that has since been corrected are marked again
+    startGrading((id) => bank.byId.get(id))
     // a test whose time ran out while the app was closed is scored now, and a running one when its time is over
     startMockClocks((test) => testQuestions(bank, test))
     createRoot(document.getElementById('root')!).render(

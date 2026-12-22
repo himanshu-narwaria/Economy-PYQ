@@ -55,7 +55,7 @@ export function confidenceStats(bank: BankIndex, progress: Progress): Confidence
   }
   for (const s of summarize(progress).values()) {
     const a = s.first
-    if (!a.confidence || a.correct === null || !bank.byId.has(a.qid)) continue
+    if (s.seenFirst || !a.confidence || a.correct === null || !bank.byId.has(a.qid)) continue
     const r = rows[a.confidence]
     r.attempts += 1
     if (a.correct) {

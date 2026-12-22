@@ -14,9 +14,9 @@ import type {
   Settings,
 } from '../types'
 import { del, get, set } from './kv'
-import { cleanProgress, emptyProgress, hasMore, mergeProgress, workPrint, type CleanReport } from './progressData'
-import { judge, MOCK_DURATION_MS } from './scoring'
-import { dayNumber, nextSrs } from './srs'
+import { cleanProgress, emptyProgress, hasMore, mergeProgress, partStamp, Q_PARTS, workPrint, type CleanReport } from './progressData'
+import { isScorable, judge, MOCK_DURATION_MS } from './scoring'
+import { dayNumber, nextSrs, queueAs, replaySrs } from './srs'
 import { setPersisted, storageHealth } from './storageHealth'
 import { createTabStore } from './tabStore'
 
@@ -66,12 +66,17 @@ export function useProgress(): Progress {
   return useSyncExternalStore(disk.subscribe, disk.get)
 }
 
-function patchQ(q: Progress['q'], qid: string, patch: Partial<QState>, u: number = Date.now()): Progress['q'] {
-  const next: QState = { ...q[qid], ...patch, u }
+function patchQ(q: Progress['q'], qid: string, patch: Partial<Omit<QState, 'u' | 'at'>>, t: number = Date.now()): Progress['q'] {
+  const was = q[qid]
+  // each part keeps the stamp of its own last change, so that merging with another tab or device neither
+  // loses the other parts nor brings back what was removed here
+  const at: QState['at'] = {}
+  for (const part of Q_PARTS) if (partStamp(was, part) >= 0) at[part] = partStamp(was, part)
+  for (const k of Object.keys(patch) as (keyof typeof patch)[]) at[k === 'mastered' ? 'srs' : k] = t
+  const next: QState = { ...was, ...patch, at, u: Math.max(was?.u ?? 0, t) }
   for (const k of Object.keys(next) as (keyof QState)[]) {
     if (next[k] === undefined || next[k] === false || next[k] === '') delete next[k]
   }
-  // an emptied record stays as { u } so that merging with another tab does not bring the old one back
   return { ...q, [qid]: next }
 }
 
@@ -92,10 +97,8 @@ export function applyAnswer(
   if (marks && Object.keys(marks).length) attempt.marks = marks
   let qmap = p.q
   if (correct !== null) {
-    // right but "Fairly sure" in a mock: not queued for the week-later check that practice gives it. A full
-    // paper would add about 15 of them at once, on top of its mistakes (third review, learning item 2).
-    const queueAs = mode === 'mock' && correct && confidence === 'fair' && !p.q[q.id]?.srs ? null : confidence
-    const { srs, mastered } = nextSrs(p.q[q.id] ?? {}, correct, queueAs)
+    const state = p.q[q.id] ?? {}
+    const { srs, mastered } = nextSrs(state, correct, queueAs(state, mode, correct, confidence))
     qmap = patchQ(p.q, q.id, { srs, mastered }, t)
   }
   return { ...p, attempts: [...p.attempts, attempt], q: qmap }
@@ -191,7 +194,7 @@ function changeWithUndo(
     for (let tries = 0; ; tries++) {
       syncFromDisk()
       const before = disk.get()
-      const next = closeExpiredMocks(build(before))
+      const next = regrade(closeExpiredMocks(build(before)))
       const stash: UndoStash = { at: Date.now(), kind, progress: before, after: workPrint(next), settingsAt: next.settingsAt }
       // the copy is put away first, so that closing the tab mid-way cannot leave a reset without its undo
       let kept = await set(UNDO_KEY, stash).then(
@@ -205,7 +208,7 @@ function changeWithUndo(
         // it keeps changing under us: go ahead with what is here now, without an undo
         await forgetUndoCopy()
         kept = false
-        mutate((p) => closeExpiredMocks(build(p)))
+        mutate((p) => regrade(closeExpiredMocks(build(p))))
         saveIdb()
         return kept
       }
@@ -294,6 +297,40 @@ export function startMockClocks(questionsOf: (m: MockSession) => Question[]) {
   })
 }
 
+// ---------------------------------------------------------------- answer keys that were corrected
+
+/** Given by the app once the question bank is loaded. */
+let questionById: ((id: string) => Question | undefined) | null = null
+
+/**
+ * A copy in which every saved answer is marked by today's key. Each answer is saved with its result, so when a
+ * key is corrected, or UPSC drops a question, the old answers must be marked again, and what they did to
+ * revision worked out again. Returns the same object when nothing has changed.
+ */
+function regrade(p: Progress): Progress {
+  const find = questionById
+  if (!find) return p
+  const changed = new Set<string>()
+  const attempts = p.attempts.map((a) => {
+    const q = a.choice ? find(a.qid) : undefined
+    if (!q) return a
+    const correct = judge(q, a.choice)
+    if (correct === a.correct) return a
+    changed.add(a.qid)
+    return { ...a, correct }
+  })
+  if (!changed.size) return p
+  let q = p.q
+  for (const id of changed) q = patchQ(q, id, replaySrs(attempts.filter((a) => a.qid === id)))
+  return { ...p, attempts, q }
+}
+
+/** Call once the question bank is loaded: marks the saved answers by its keys, now and after every import. */
+export function startGrading(byId: (id: string) => Question | undefined) {
+  questionById = byId
+  if (regrade(disk.get()) !== disk.get()) mutate(regrade)
+}
+
 export const actions = {
   answer(q: Question, choice: Choice, confidence: Confidence | null, mode: Mode, marks?: Record<string, Mark>) {
     mutate((p) => applyAnswer(p, q, choice, confidence, mode, Date.now(), undefined, marks))
@@ -304,6 +341,17 @@ export const actions = {
       const t = Date.now()
       return { ...p, attempts: [...p.attempts, { qid: q.id, t, choice: null, correct: null, confidence: null, mode, skipped: true }] }
     })
+  },
+  /**
+   * The answer was shown to a student who has never answered the question ("Just show the answer", or a blank
+   * one looked through after a test). It is no longer a question that shows what they know.
+   */
+  see(q: Question) {
+    if (!isScorable(q) || disk.get().attempts.some((a) => a.qid === q.id && (a.seen || a.correct !== null))) return
+    mutate((p) => ({
+      ...p,
+      attempts: [...p.attempts, { qid: q.id, t: Date.now(), choice: null, correct: null, confidence: null, mode: 'practice', seen: true }],
+    }))
   },
   /** Tag the latest wrong answer to a question with the reason the student gives. */
   tagMistake(qid: string, why: WhyWrong | null) {
@@ -355,23 +403,27 @@ export const actions = {
     return mock
   },
   updateMock(id: string, fn: (m: MockSession) => MockSession) {
-    mutate((p) => ({ ...p, mocks: p.mocks.map((m) => (m.id === id && !m.submittedAt ? { ...fn(m), u: Date.now() } : m)) }))
+    mutate((p) => ({ ...p, mocks: p.mocks.map((m) => (m.id === id && !m.submittedAt ? { ...fn(m), u: Math.max(Date.now(), (m.u ?? 0) + 1) } : m)) }))
   },
   /**
    * Close the mock and log every answered question as an attempt. A mock that ran out of time while
    * closed is filed at its end time; answers given elsewhere since then stay the latest result, and
-   * do not have their revision step overwritten by the older mock answer.
+   * do not have their revision step overwritten by the older mock answer. `at` is the time by the test's own
+   * clock, which a change of the computer's clock does not move back.
    */
-  submitMock(id: string, questions: Question[]) {
-    mutate((p) => fileMock(p, id, questions, Date.now(), true))
+  submitMock(id: string, questions: Question[], at: number = Date.now()) {
+    mutate((p) => fileMock(p, id, questions, at, true))
   },
+  /** Take a test away with all it did: its answers, and what they changed in revision. */
   deleteMock(id: string) {
-    mutate((p) => ({
-      ...p,
-      mocks: p.mocks.filter((m) => m.id !== id),
-      attempts: p.attempts.filter((a) => a.mockId !== id),
-      deletedMocks: [...new Set([...(p.deletedMocks ?? []), id])],
-    }))
+    mutate((p) => {
+      const attempts = p.attempts.filter((a) => a.mockId !== id)
+      let q = p.q
+      for (const qid of new Set(p.attempts.filter((a) => a.mockId === id).map((a) => a.qid))) {
+        q = patchQ(q, qid, replaySrs(attempts.filter((a) => a.qid === qid)))
+      }
+      return { ...p, mocks: p.mocks.filter((m) => m.id !== id), attempts, q, deletedMocks: [...new Set([...(p.deletedMocks ?? []), id])] }
+    })
   },
 
   setSettings(patch: Partial<Settings>) {
@@ -440,12 +492,15 @@ export interface QSummary {
   last: Attempt
   /** latest result: what is still to fix */
   status: QStatus
-  /** whether the first answer was right */
+  /** whether the first answer was right, given without having been shown the answer before */
   firstCorrect: boolean
+  /** the answer had been shown before the first one was given: that one says nothing about guessing or sureness */
+  seenFirst: boolean
 }
 
 let summaryFor: Attempt[] | undefined
 let summaryCache = new Map<string, QSummary>()
+let shownCache = new Map<string, number>()
 
 /**
  * First and latest result, and attempt count, per question. Cached until attempts change.
@@ -453,20 +508,32 @@ let summaryCache = new Map<string, QSummary>()
 export function summarize(p: Progress): Map<string, QSummary> {
   if (summaryFor === p.attempts) return summaryCache
   const m = new Map<string, QSummary>()
+  const shown = new Map<string, number>()
   for (const a of p.attempts) {
+    if (a.seen && !m.has(a.qid) && !shown.has(a.qid)) shown.set(a.qid, a.t)
     if (a.correct === null) continue
     const prev = m.get(a.qid)
+    const seenFirst = prev ? prev.seenFirst : shown.has(a.qid)
     m.set(a.qid, {
       attempts: (prev?.attempts ?? 0) + 1,
       first: prev?.first ?? a,
       last: a,
       status: a.correct ? 'correct' : 'wrong',
-      firstCorrect: prev ? prev.firstCorrect : a.correct,
+      firstCorrect: prev ? prev.firstCorrect : a.correct && !seenFirst,
+      seenFirst,
     })
   }
+  for (const id of m.keys()) shown.delete(id)
   summaryFor = p.attempts
   summaryCache = m
+  shownCache = shown
   return m
+}
+
+/** Questions whose answer was shown but which were never answered, with when: not answered, and not fresh either. */
+export function shownOnly(p: Progress): Map<string, number> {
+  summarize(p)
+  return shownCache
 }
 
 export function statusOf(p: Progress, qid: string): QStatus {

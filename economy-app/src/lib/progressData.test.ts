@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { Attempt, MockSession, Progress } from '../types'
 import { cleanProgress, countNew, emptyProgress, hasMore, mergeProgress, workPrint } from './progressData'
+import { replaySrs } from './srs'
 
 const att = (qid: string, t: number, extra: Partial<Attempt> = {}): Attempt => ({
   qid,
@@ -86,10 +87,99 @@ describe('mergeProgress', () => {
 
   it('keeps the newer version of each question record, including a removal', () => {
     const a = prog({ q: { x: { bookmarked: true, u: 100 }, y: { note: 'old', u: 50 } } })
-    const b = prog({ q: { x: { u: 200 }, y: { note: 'new', u: 60 } } })
+    const b = prog({ q: { x: { u: 200, at: { bookmarked: 200 } }, y: { note: 'new', u: 60 } } })
     const m = mergeProgress(a, b)
     expect(m.q.x.bookmarked).toBeUndefined()
     expect(m.q.y.note).toBe('new')
+  })
+
+  it('a note and a bookmark made on one device survive a later answer on another (22 December 2026)', () => {
+    // records as saved before the parts had stamps of their own, and as saved since
+    const old = prog({ q: { x: { note: 'mine', bookmarked: true, u: 100 } }, attempts: [att('x', 100)] })
+    const now = prog({ q: { x: { note: 'mine', bookmarked: true, u: 100, at: { note: 90, bookmarked: 95, srs: 100 } } }, attempts: [att('x', 100)] })
+    for (const phone of [old, now]) {
+      for (const laptop of [prog({ q: { x: { u: 200 } }, attempts: [att('x', 200)] }), prog({ q: { x: { u: 200, at: { srs: 200 } } }, attempts: [att('x', 200)] })]) {
+        for (const m of [mergeProgress(laptop, phone), mergeProgress(phone, laptop), mergeProgress(laptop, phone, { ignoreEpoch: true })]) {
+          expect(m.q.x).toMatchObject({ note: 'mine', bookmarked: true, u: 200 })
+          expect(m.attempts).toHaveLength(2)
+        }
+      }
+    }
+  })
+
+  it('works revision out again when each device answered without the other: a wrong answer stays in the queue', () => {
+    const t0 = Date.UTC(2026, 11, 20, 10)
+    const wrong = att('x', t0, { correct: false, confidence: 'sure' })
+    const right = att('x', t0 + 3_600_000, { correct: true, confidence: 'sure' })
+    const phone = prog({ q: { x: { srs: { box: 0, due: 20_808, hot: true }, u: wrong.t, at: { srs: wrong.t } } }, attempts: [wrong] })
+    const laptop = prog({ q: { x: { u: right.t, at: { srs: right.t } } }, attempts: [right] })
+    const m = mergeProgress(laptop, phone, { ignoreEpoch: true })
+    expect(m.q.x.srs).toEqual(replaySrs([wrong, right]).srs)
+    expect(m.q.x.srs).toMatchObject({ box: 0, hot: true })
+    expect(mergeProgress(phone, laptop, { ignoreEpoch: true }).q.x.srs).toEqual(m.q.x.srs)
+    // a device that knew of both answers is right as it is
+    const both = prog({ q: { x: { srs: { box: 3, due: 20_900 }, u: right.t, at: { srs: right.t } } }, attempts: [wrong, right] })
+    expect(mergeProgress(both, phone).q.x.srs).toEqual({ box: 3, due: 20_900 })
+    expect(mergeProgress(phone, both).q.x.srs).toEqual({ box: 3, due: 20_900 })
+  })
+
+  it('merging a backup keeps two different notes, once each; between tabs the newer one stands', () => {
+    const here = prog({ q: { x: { note: 'CRR is kept as cash', u: 200, at: { note: 200 } }, y: { u: 300, at: { note: 300 } } } })
+    const file = prog({ q: { x: { note: 'SLR: gold too', u: 100, at: { note: 100 } }, y: { note: 'removed here since', u: 100, at: { note: 100 } } } })
+    const m = mergeProgress(here, file, { ignoreEpoch: true })
+    expect(m.q.x.note).toBe('CRR is kept as cash\n\nSLR: gold too')
+    expect(mergeProgress(m, file, { ignoreEpoch: true }).q.x.note).toBe(m.q.x.note)
+    expect(mergeProgress(m, here, { ignoreEpoch: true }).q.x.note).toBe(m.q.x.note)
+    expect(m.q.y.note).toBeUndefined()
+    expect(mergeProgress(here, file).q.x.note).toBe('CRR is kept as cash')
+    // another open tab takes the joined note
+    expect(hasMore(m, here)).toBe(true)
+  })
+
+  it('whatever two devices did and in whatever order, a merge loses nothing and both end up the same', () => {
+    let s = 7
+    const rnd = (n: number) => (s = (s * 48_271) % 2_147_483_647) % n
+    for (let round = 0; round < 300; round++) {
+      const make = (parity: number) => {
+        const p = prog({ q: {}, attempts: [] })
+        for (let k = 0; k < 8; k++) {
+          const id = 'q' + rnd(3)
+          const t = 20_000 * 86_400_000 + rnd(40) * 86_400_000 + k * 2 + parity
+          const was = p.q[id] ?? {}
+          const what = rnd(5)
+          const at = { ...was.at }
+          if (what === 0) p.q[id] = { ...was, note: 'n' + t, at: { ...at, note: t }, u: Math.max(was.u ?? 0, t) }
+          else if (what === 1) p.q[id] = { ...was, bookmarked: true, at: { ...at, bookmarked: t }, u: Math.max(was.u ?? 0, t) }
+          else if (what === 2) {
+            p.q[id] = { ...was, at: { ...at, bookmarked: t }, u: Math.max(was.u ?? 0, t) }
+            delete p.q[id].bookmarked
+          } else {
+            p.attempts.push(att(id, t, { correct: what === 3, confidence: 'sure' }))
+            p.attempts.sort((x, y) => x.t - y.t)
+            const { srs } = replaySrs(p.attempts.filter((x) => x.qid === id))
+            p.q[id] = { ...was, srs, at: { ...at, srs: t }, u: Math.max(was.u ?? 0, t) }
+            if (!srs) delete p.q[id].srs
+          }
+        }
+        return p
+      }
+      const a = make(0)
+      const b = make(1)
+      const ab = mergeProgress(a, b)
+      const ba = mergeProgress(b, a)
+      expect(ab.q).toEqual(ba.q)
+      expect(ab.attempts).toEqual(ba.attempts)
+      for (const one of [a, b]) {
+        expect(hasMore(one, ab)).toBe(false)
+        expect(mergeProgress(ab, one).q).toEqual(ab.q)
+        for (const [id, rec] of Object.entries(one.q)) {
+          if (rec.note) expect(ab.q[id].note).toBeDefined()
+          // the revision state of a question follows from all its answers
+          const all = ab.attempts.filter((x) => x.qid === id)
+          if (all.length) expect(ab.q[id].srs).toEqual(replaySrs(all).srs)
+        }
+      }
+    }
   })
 
   it('does not bring back a deleted mock or its answers', () => {
@@ -351,5 +441,17 @@ describe('one mock filed in two places', () => {
         ['q2', 'a', true],
       ])
     }
+  })
+})
+
+describe('an answer that was only shown', () => {
+  it('shows in the print of a copy, and leaves the print of a copy without any as it always was', () => {
+    const p = prog({ attempts: [att('x', 5)], q: { x: { note: 'n', u: 7 } } })
+    // the value the version of 21 December 2026 gave: an undo copy saved by it must still fit
+    expect(workPrint(p)).toBe('2.1yax548.1vp2inu')
+    const seen = att('y', 6, { choice: null, correct: null, confidence: null, seen: true })
+    const { seen: _, ...unmarked } = seen
+    expect(workPrint({ ...p, attempts: [...p.attempts, seen] })).not.toBe(workPrint({ ...p, attempts: [...p.attempts, unmarked] }))
+    expect(cleanProgress({ ...p, attempts: [...p.attempts, seen] })!.attempts[1].seen).toBe(true)
   })
 })

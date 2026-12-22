@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import { buildBank } from '../../scripts/build-bank.mjs'
 import type { Mark, StatementSet } from '../types'
-import { attemptAdvice, guessValue, possibleOptions } from './statements'
+import { attemptAdvice, guessValue, possibleOptions, splitStem } from './statements'
+
+const { bank } = buildBank()
 
 const coded: StatementSet = {
   kind: 'statements',
@@ -70,5 +72,30 @@ describe('the real data', () => {
   it('no reason starts mid-word or says the opposite because a leading "No" was cut', () => {
     const items = bank.questions.flatMap((q) => q.statements?.items ?? [])
     expect(items.filter((i) => /^(t |n-|rmally|[,:;])/.test(i.why)).map((i) => i.why.slice(0, 20))).toEqual([])
+  })
+})
+
+describe('the question cut at its statements', () => {
+  const plain = (s: string) => s.replace(/<[^>]+>/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim().toLowerCase()
+
+  it('works for every statement question of the bank, and loses no word', () => {
+    const list = bank.questions.filter((q) => q.statements && q.statements.kind !== 'pairs')
+    expect(list.length).toBeGreaterThan(600)
+    for (const q of list) {
+      const parts = splitStem(q)
+      expect(parts, q.id).not.toBeNull()
+      expect(parts!.items.map(plain), q.id).toEqual(q.statements!.items.map((i) => plain(i.text)))
+      const kept = plain([parts!.before, ...parts!.items, parts!.after].join(' ')).split(' ').length
+      // what is gone is each statement's number, and the word "Statement" before it where it is printed
+      const labels = q.statements!.items.length * (q.statements!.kind === 'sr' ? 2 : 1)
+      expect(plain(q.stem).split(' ').length - kept, q.id).toBe(labels)
+    }
+  })
+
+  it('leaves alone a table of pairs, and a text that does not match its statements', () => {
+    expect(splitStem(bank.questions.find((q) => q.statements?.kind === 'pairs')!)).toBeNull()
+    const q = bank.questions.find((x) => x.statements?.kind === 'statements')!
+    const st = q.statements!
+    expect(splitStem({ ...q, statements: { ...st, items: st.items.map((i, n) => (n ? i : { ...i, text: 'something else' })) } })).toBeNull()
   })
 })

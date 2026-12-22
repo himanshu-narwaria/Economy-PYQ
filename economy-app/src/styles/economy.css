@@ -8,6 +8,10 @@
   grid-column: 1 / -1;
   background: var(--accent-soft);
 }
+/* the quiet text stays readable on the tinted card, in the dark theme too */
+.test-card.is-mixed .muted {
+  color: var(--ink-2);
+}
 .test-card.is-pillar {
   border-left: 4px solid var(--subj-edge);
 }

@@ -2,6 +2,7 @@ import { useEffect, useRef, type KeyboardEvent, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { QUESTION_HEADING, useQuestionFocus } from '../lib/a11y'
 import { sourceLabel, useBank } from '../lib/bank'
+import { splitStem } from '../lib/statements'
 import { CHOICES, type Choice, type Question } from '../types'
 import { Markdown } from './Markdown'
 import { HeatChip, SubjectChip } from './Visuals'
@@ -17,7 +18,7 @@ interface Props {
   onShowOptions?: () => void
   /** options the student's statement marks rule out: shown struck through, still clickable */
   ruledOut?: Set<Choice>
-  /** shown between the question and the options (the statement judge) */
+  /** the statement judge: in the place of the question's statements, or below the question if they cannot be cut out */
   between?: ReactNode
   /**
    * What a screen reader hears when this question comes up, e.g. "Question 3 of 20". It is a heading
@@ -72,6 +73,7 @@ export function QuestionBody({ q, selected, revealed, onSelect, hideOptions, onS
     if (active.dataset.choice !== selected) radio(selected)?.focus()
   }, [selected, revealed])
   const tabStop = selected ?? CHOICES[0]
+  const parts = between ? splitStem(q) : null
   // "Show options" pressed from the keyboard: the button goes away, so focus moves on to the options
   const shownByKey = useRef(false)
   useEffect(() => {
@@ -87,8 +89,18 @@ export function QuestionBody({ q, selected, revealed, onSelect, hideOptions, onS
           {heading}
         </h2>
       )}
-      <Markdown className="q-stem" text={q.stem} />
-      {between}
+      {parts ? (
+        <>
+          <Markdown className="q-stem" text={parts.before} />
+          {between}
+          {parts.after && <Markdown className="q-stem" text={parts.after} />}
+        </>
+      ) : (
+        <>
+          <Markdown className="q-stem" text={q.stem} />
+          {between}
+        </>
+      )}
       {hideOptions ? (
         <div className="recall-gate">
           <p>

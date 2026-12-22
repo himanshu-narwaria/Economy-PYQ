@@ -1,4 +1,4 @@
-import type { Confidence, QState } from '../types'
+import type { Attempt, Confidence, Mode, QState } from '../types'
 
 /**
  * Days to wait after each successful recall. Clearing the last step retires the question; the
@@ -53,6 +53,28 @@ export function nextSrs(
   const box = cur.box + 1
   if (box >= INTERVALS.length) return { srs: undefined, mastered: true }
   return { srs: { box, due: today + INTERVALS[box] }, mastered: false }
+}
+
+/**
+ * The confidence that counts for the ladder. Right but "Fairly sure" in a test is not queued for the
+ * week-later check that practice gives it: a test would add too many at once, on top of its mistakes.
+ */
+export function queueAs(state: QState, mode: Mode, correct: boolean, confidence: Confidence | null): Confidence | null {
+  return mode === 'mock' && correct && confidence === 'fair' && !state.srs ? null : confidence
+}
+
+/**
+ * A question's revision state worked out again from all its answers, oldest first. Used when the saved state
+ * no longer follows from them: a test was discarded, an answer key was corrected, or two devices each answered
+ * the question without knowing of the other's answer.
+ */
+export function replaySrs(answers: Attempt[]): Pick<QState, 'srs' | 'mastered'> {
+  let state: Pick<QState, 'srs' | 'mastered'> = { srs: undefined, mastered: undefined }
+  for (const a of [...answers].sort((x, y) => x.t - y.t)) {
+    if (a.correct === null) continue
+    state = nextSrs(state, a.correct, queueAs(state, a.mode, a.correct, a.confidence), dayNumber(a.t))
+  }
+  return state
 }
 
 export function isDue(state: QState | undefined, today: number = dayNumber()): boolean {

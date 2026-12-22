@@ -6,6 +6,8 @@ export interface Session {
   title: string
   ids: string[]
   index: number
+  /** where it was opened: a list can be opened at any of its questions */
+  start?: number
   /** answers given in this session (pre-filled for a mock review) */
   answered: Record<string, { choice: Choice | null; confidence: Confidence | null; marks?: Record<string, Mark> }>
   /** where "Exit" goes back to */
@@ -16,11 +18,20 @@ export interface Session {
 
 const KEY = 'eco-session'
 
+/**
+ * Two copies: one for this tab, so that a reload brings back this tab's own set and not one opened in another
+ * tab since; and one for the browser, so that the last set can be continued after the tab was closed.
+ */
+const copies: (() => Storage)[] = [() => sessionStorage, () => localStorage]
+
 export function saveSession(s: Session) {
-  try {
-    localStorage.setItem(KEY, JSON.stringify(s))
-  } catch {
-    /* the session then lasts until the page is closed */
+  const raw = JSON.stringify(s)
+  for (const copy of copies) {
+    try {
+      copy().setItem(KEY, raw)
+    } catch {
+      /* the session then lasts until the page is closed */
+    }
   }
   current = s
 }
@@ -28,18 +39,20 @@ export function saveSession(s: Session) {
 let current: Session | null = null
 
 export function loadSession(): Session | null {
-  if (current) return current
-  try {
-    const raw = localStorage.getItem(KEY)
-    if (raw) current = JSON.parse(raw) as Session
-  } catch {
-    /* ignore */
+  for (const copy of copies) {
+    if (current) return current
+    try {
+      const raw = copy().getItem(KEY)
+      if (raw) current = JSON.parse(raw) as Session
+    } catch {
+      /* ignore */
+    }
   }
   return current
 }
 
 export function startSession(s: Omit<Session, 'index' | 'answered'> & Partial<Pick<Session, 'index' | 'answered'>>) {
-  saveSession({ index: 0, answered: {}, ...s })
+  saveSession({ answered: {}, ...s, index: s.index ?? 0, start: s.index ?? 0 })
 }
 
 /**
@@ -49,7 +62,7 @@ export function startSession(s: Omit<Session, 'index' | 'answered'> & Partial<Pi
 export function okToReplace(): boolean {
   const s = loadSession()
   if (!s || s.kind === 'review' || !Array.isArray(s.ids)) return true
-  const started = s.index > 0 || Object.keys(s.answered ?? {}).length > 0
+  const started = s.index !== (s.start ?? 0) || Object.keys(s.answered ?? {}).length > 0
   if (!started || s.index >= s.ids.length) return true
   if (typeof window === 'undefined' || typeof window.confirm !== 'function') return true
   return window.confirm(
@@ -58,11 +71,15 @@ export function okToReplace(): boolean {
 }
 
 export function clearSession() {
+  const mine = current && JSON.stringify(current)
   current = null
-  try {
-    localStorage.removeItem(KEY)
-  } catch {
-    /* ignore */
+  for (const copy of copies) {
+    try {
+      // the browser's copy may by now be the set of another tab: that one stays
+      if (copy === copies[0] || !mine || copy().getItem(KEY) === mine) copy().removeItem(KEY)
+    } catch {
+      /* ignore */
+    }
   }
 }
 

@@ -5,6 +5,7 @@ import { focusOn, LIVE_REGION_ID } from './lib/a11y'
 import { useBank } from './lib/bank'
 import { dueQuestions } from './lib/filters'
 import { useProgress } from './lib/store'
+import { useToday } from './lib/useToday'
 import Bank from './pages/Bank'
 import Home from './pages/Home'
 import Me from './pages/Me'
@@ -43,7 +44,9 @@ function Shell() {
   const { pathname } = useLocation()
   const bank = useBank()
   const progress = useProgress()
-  const due = dueQuestions(bank.questions, progress).length
+  // a new day draws every screen again: what is due, the streak and the day's goal all follow from it
+  const today = useToday()
+  const due = dueQuestions(bank.questions, progress, today).length
   const main = useRef<HTMLElement>(null)
 
   // a new screen starts at its top, and the browser tab says which screen it is

@@ -12,9 +12,38 @@ export function downloadJson(name: string, data: unknown) {
   setTimeout(() => URL.revokeObjectURL(url), 1000)
 }
 
+/** Written into every backup, so that a backup of another app can be told apart. */
+export const APP = 'economy-practice'
+
+/** The local date as 2026-12-22, for file names. */
+export function dateStamp(d: Date = new Date()): string {
+  const two = (n: number) => String(n).padStart(2, '0')
+  return `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}`
+}
+
+/**
+ * Whether a file is the backup of another app. The Prelims PYQ app saves its progress in the same form and
+ * shares the UPSC questions, but not their numbers alone: it also has papers and questions that are not here.
+ * Backups made here before December 2026 do not name the app, so those are judged by what they hold.
+ */
+export function isFromOtherApp(file: unknown, inBank: (id: string) => boolean): boolean {
+  if (!file || typeof file !== 'object') return false
+  const f = file as { app?: unknown; attempts?: unknown; q?: unknown; mocks?: unknown; drill?: unknown }
+  if (typeof f.app === 'string') return f.app !== APP
+  if (f.drill && typeof f.drill === 'object') return true
+  const ids = [
+    ...(Array.isArray(f.attempts) ? f.attempts.map((a: { qid?: unknown } | null) => a?.qid) : []),
+    ...(f.q && typeof f.q === 'object' ? Object.keys(f.q) : []),
+  ]
+  // a new question that has since been replaced is not in the bank any more, but its number is of this app
+  if (ids.some((id) => typeof id === 'string' && !inBank(id) && !/^n\d+[A-Z]?-\d+$/.test(id))) return true
+  // every test of this app names its questions; a full paper of the other app does not
+  return Array.isArray(f.mocks) && f.mocks.some((m: { ids?: unknown } | null) => !!m && !Array.isArray(m.ids))
+}
+
 /** Save a backup file and remember when, for the reminder. */
 export function exportProgress(progress: Progress) {
-  downloadJson(`economy-practice-progress-${new Date().toISOString().slice(0, 10)}.json`, progress)
+  downloadJson(`economy-practice-progress-${dateStamp()}.json`, { app: APP, ...progress })
   actions.setSettings({ lastBackup: Date.now() })
 }
 

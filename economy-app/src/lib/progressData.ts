@@ -1,5 +1,5 @@
-import type { Attempt, Choice, Confidence, Mark, MockSession, Mode, Progress, QState, Settings, WhyWrong } from '../types'
-import { INTERVALS } from './srs'
+import type { Attempt, Choice, Confidence, Mark, MockSession, Mode, Progress, QPart, QState, Settings, WhyWrong } from '../types'
+import { INTERVALS, replaySrs } from './srs'
 
 /**
  * Pure helpers for the saved progress: cleaning untrusted data (storage, imported files) and merging
@@ -41,6 +41,7 @@ function cleanAttempt(v: unknown): Attempt | null {
     if (Object.keys(marks).length) a.marks = marks
   }
   if (v.skipped === true) a.skipped = true
+  if (v.seen === true && a.choice === null) a.seen = true
   if (typeof v.why === 'string' && WHYS.has(v.why)) a.why = v.why as WhyWrong
   if (num(v.wu) !== undefined) a.wu = v.wu as number
   return a
@@ -89,7 +90,66 @@ function cleanQState(v: unknown, today?: number, pull = false): QState | null {
   }
   if (v.mastered === true) s.mastered = true
   if (num(v.u) !== undefined) s.u = v.u as number
+  if (isObj(v.at)) {
+    const at: QState['at'] = {}
+    for (const part of Q_PARTS) if (num(v.at[part]) !== undefined) at[part] = v.at[part] as number
+    if (Object.keys(at).length) s.at = at
+  }
   return s
+}
+
+// ---------------------------------------------------------------- the parts of a question's record
+
+export const Q_PARTS: QPart[] = ['note', 'bookmarked', 'flag', 'srs']
+
+/** When a part of a record last changed; -1 when nothing is known of it. */
+export function partStamp(s: QState | undefined, part: QPart): number {
+  if (!s) return -1
+  const own = s.at?.[part]
+  if (own !== undefined) return own
+  // a record from before the parts had their own stamps: `u` stands for what it holds. A note that is not
+  // there may have been removed or may never have been written; not knowing which, it does not remove one.
+  if (part === 'srs') return s.at ? -1 : (s.u ?? 0)
+  return s[part] === undefined ? -1 : (s.u ?? 0)
+}
+
+const sameRevision = (x: QState, y: QState) =>
+  x.srs?.box === y.srs?.box && x.srs?.due === y.srs?.due && !!x.srs?.hot === !!y.srs?.hot && !!x.mastered === !!y.mastered
+
+/**
+ * Two copies of one question's record as one, each part from the copy that changed it last. `revision` says how
+ * to settle two different revision states. With `joinNotes` (a backup is being merged in) two different notes
+ * are both kept, one under the other.
+ */
+function mergeRecord(x: QState, y: QState, revision: () => Pick<QState, 'srs' | 'mastered'>, joinNotes: boolean): QState {
+  const out: QState = {}
+  const stamps: Partial<Record<QPart, number>> = {}
+  const newer = (part: QPart) => (partStamp(y, part) >= partStamp(x, part) ? y : x)
+  for (const part of Q_PARTS) stamps[part] = Math.max(partStamp(x, part), partStamp(y, part))
+
+  const from = newer('note')
+  if (from.note !== undefined) out.note = from.note
+  const other = (from === y ? x : y).note
+  if (joinNotes && from.note !== undefined && other !== undefined && !from.note.includes(other.trim())) {
+    out.note = other.includes(from.note.trim()) ? other : `${from.note.trimEnd()}\n\n${other}`
+    // newer than both, so that other open tabs take it
+    stamps.note = stamps.note! + 1
+  }
+  if (newer('bookmarked').bookmarked) out.bookmarked = true
+  const flag = newer('flag').flag
+  if (flag) out.flag = flag
+  const { srs, mastered } = sameRevision(x, y) ? y : revision()
+  if (srs) out.srs = srs
+  if (mastered) out.mastered = true
+  if (x.u !== undefined || y.u !== undefined) out.u = Math.max(x.u ?? 0, y.u ?? 0)
+
+  // only the stamps that `u` does not already say
+  const at: QState['at'] = {}
+  if (x.at || y.at || Q_PARTS.some((part) => partStamp(out, part) !== stamps[part])) {
+    for (const part of Q_PARTS) if (stamps[part]! >= 0) at[part] = stamps[part]
+  }
+  if (Object.keys(at).length) out.at = at
+  return out
 }
 
 function cleanChoiceMap<T extends string>(v: unknown, allowed: Set<string>): Record<string, T> {
@@ -216,8 +276,10 @@ function mergeMock(x: MockSession, y: MockSession): MockSession {
 /**
  * Combine two copies of progress without losing work from either.
  * - Different epochs (one side was reset or replaced by an import): the later epoch wins outright.
- * - Same epoch: answers are a union, each question record keeps its newer version, mocks are a union
- *   minus deleted ones, and the newer settings win.
+ * - Same epoch: answers are a union, each part of a question's record (note, bookmark, flag, revision) comes
+ *   from the copy that changed it last, mocks are a union minus deleted ones, and the newer settings win.
+ * - A question answered in both copies, each without the other's answer: its revision state is worked out
+ *   again from all the answers.
  * Used when another tab has saved, when loading the two stored copies, and for "Import and merge".
  */
 export function mergeProgress(a: Progress, b: Progress, opts: { ignoreEpoch?: boolean } = {}): Progress {
@@ -257,10 +319,27 @@ export function mergeProgress(a: Progress, b: Progress, opts: { ignoreEpoch?: bo
     if (x.marks === undefined) delete x.marks
   }
 
+  // How many of a question's answers each copy holds, counted only if two revision states differ. A copy that
+  // still has answers of a deleted test does not count as complete: those moved its revision state too.
+  const answersOf = (list: Attempt[]) => {
+    const m = new Map<string, Attempt[]>()
+    for (const x of list) if (x.choice) m.set(x.qid, [...(m.get(x.qid) ?? []), x])
+    return m
+  }
+  let known: { a: Map<string, Attempt[]>; b: Map<string, Attempt[]>; all: Map<string, Attempt[]> } | undefined
+  const settle = (id: string, x: QState, y: QState): Pick<QState, 'srs' | 'mastered'> => {
+    known ??= { a: answersOf(a.attempts), b: answersOf(b.attempts), all: answersOf(attempts) }
+    const all = known.all.get(id) ?? []
+    const complete = (own: Attempt[] = []) => own.length === all.length && !own.some((o) => o.mockId && deleted.has(o.mockId))
+    const inA = complete(known.a.get(id))
+    const inB = complete(known.b.get(id))
+    if (inA && inB) return partStamp(y, 'srs') >= partStamp(x, 'srs') ? y : x
+    return inA ? x : inB ? y : replaySrs(all)
+  }
   const q: Record<string, QState> = { ...a.q }
   for (const [k, v] of Object.entries(b.q)) {
     const cur = q[k]
-    if (!cur || (v.u ?? 0) >= (cur.u ?? 0)) q[k] = v
+    q[k] = cur ? mergeRecord(cur, v, () => settle(k, cur, v), !!opts.ignoreEpoch) : v
   }
 
   const newerSettings = (b.settingsAt ?? 0) > (a.settingsAt ?? 0) ? b : a
@@ -278,12 +357,15 @@ export function mergeProgress(a: Progress, b: Progress, opts: { ignoreEpoch?: bo
   return out
 }
 
+/** How many answers a copy holds: skips and questions that were only looked at are not answers. */
+export const answerCount = (p: Progress): number => p.attempts.filter((x) => x.choice).length
+
 /** Everything in the copy that is not also in the base: how much an import or merge brings in. */
 export function countNew(base: Progress, incoming: Progress): { attempts: number; mocks: number } {
   const have = new Set(base.attempts.map(attemptKey))
   const mocks = new Set(base.mocks.map((m) => m.id))
   return {
-    attempts: incoming.attempts.filter((x) => !have.has(attemptKey(x))).length,
+    attempts: incoming.attempts.filter((x) => x.choice && !have.has(attemptKey(x))).length,
     mocks: incoming.mocks.filter((m) => !mocks.has(m.id)).length,
   }
 }
@@ -332,6 +414,8 @@ export function workPrint(p: Progress): string {
   const out = printer()
   for (const a of p.attempts) {
     out.add('a', a.qid, a.t, a.mode, a.mockId ?? '', a.choice, a.correct, a.confidence, !!a.skipped, a.why ?? '', a.wu ?? 0, pairs(a.marks))
+    // on its own, so that a copy without any prints as it did before these were kept: an undo saved then still fits
+    if (a.seen) out.add('seen', a.qid, a.t)
   }
   for (const [id, s] of Object.entries(p.q)) {
     const srs = s.srs ? [s.srs.box, s.srs.due, !!s.srs.hot] : null
@@ -369,7 +453,7 @@ export function hasMore(mine: Progress, theirs: Progress): boolean {
 
   for (const [id, s] of Object.entries(mine.q)) {
     const o = theirs.q[id]
-    if (!o || (s.u ?? 0) > (o.u ?? 0)) return true
+    if (!o || Q_PARTS.some((part) => partStamp(s, part) > partStamp(o, part))) return true
   }
 
   const mocks = new Map(theirs.mocks.map((m) => [m.id, m]))

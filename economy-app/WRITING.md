@@ -16,6 +16,7 @@ Prelims student who knows simple English and no jargon. A wrong fact is worse th
 7. **Blind check**: `node scripts/blind-set.mjs <work folder>/questions <other folder>` makes `blind.md` (no answers). A
    second AI solves that first. Then it gets `full.json` and checks every fact and link.
 8. **Add** the set with `node scripts/add-questions.mjs <work folder>/questions`, then build and test the app.
+   A number that is already used stops it; `--replace` puts a better version in the place of an old question.
 
 ## The mix, per 25 questions
 
