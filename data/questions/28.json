@@ -952,5 +952,84 @@
     "basis": "PRS Legislative Research, The Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) Bill, 2025: https://prsindia.org/billtrack/the-viksit-bharat-%E2%80%93-guarantee-for-rozgar-and-ajeevika-mission-gramin-vb-%E2%80%93-g-ram-g-bill-2025"
    }
   ]
+ },
+ {
+  "id": "n28-15",
+  "point": "28.11",
+  "asOf": "2026-12-22",
+  "stem": "With reference to schemes of the Central Government that are carried out in the States, consider the following statements:\n\n1. The States pay 40 per cent of the cost of a Central Sector Scheme.\n\n2. In most Centrally Sponsored Schemes, Assam pays a smaller share than Bihar.\n\n3. The States have no choice about which Centrally Sponsored Schemes they take up.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In a **Central Sector Scheme**, the Centre pays for everything. In a **Centrally Sponsored Scheme**, the Centre and the State share the cost, and the State carries out the work.\n\n- **Statement 1: not correct.** The Centre pays the **whole** cost of such a scheme. A share of 40 per cent is usual in a Centrally Sponsored Scheme.\n- **Statement 2: correct.** Assam is in the North-East, so it pays 10 per cent. Bihar pays 40 per cent.\n- **Statement 3: not correct.** Some of these schemes are **optional**, and a State is free to choose among them.\n\nThe usual pattern for the main (\"core\") schemes is 60:40. It is **90:10** for the North-Eastern and Himalayan States, which find it hard to raise their own money. For Union Territories without a legislature, the Centre pays all. In the optional schemes, most States pay half. These shares were decided in 2016. A few schemes for the weakest groups, called \"core of the core\", were then allowed to keep their older patterns.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to schemes of the Central Government that are carried out in the States, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The States pay 40 per cent of the cost of a Central Sector Scheme.",
+     "truth": false,
+     "why": "The Centre pays the **whole** cost of such a scheme. A share of 40 per cent is usual in a Centrally Sponsored Scheme."
+    },
+    {
+     "label": "2",
+     "text": "In most Centrally Sponsored Schemes, Assam pays a smaller share than Bihar.",
+     "truth": true,
+     "why": "Assam is in the North-East, so it pays 10 per cent. Bihar pays 40 per cent."
+    },
+    {
+     "label": "3",
+     "text": "The States have no choice about which Centrally Sponsored Schemes they take up.",
+     "truth": false,
+     "why": "Some of these schemes are **optional**, and a State is free to choose among them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Core Schemes: 90:10 for 8 North Eastern States and 3 Himalayan States, 60:40 for other States, 100 per cent by the Centre for Union Territories without Legislature; Optional Schemes: 80:20 and 50:50; States would be free to choose the Optional Schemes they wish to implement; the existing funding pattern of the Core of the Core Schemes would continue.",
+    "basis": "PMO, Cabinet approves recommendations of the Sub-Group of Chief Ministers on rationalisation of Centrally Sponsored Schemes, 3 August 2016: https://www.pmindia.gov.in/en/news_updates/cabinet-approves-recommendations-of-the-sub-group-of-chief-minsters-on-rationalisation-of-centrally-sponsored-schemes/"
+   },
+   {
+    "claim": "In August 2026 the Centre kept 60:40 for general States and 90:10 for the North-Eastern and Himalayan States in the rural employment scheme and said this matches the standard structure.",
+    "basis": "Outlook Business, Centre retains 60:40 funding formula: https://www.outlookbusiness.com/economy-and-policy/no-relief-for-states-centre-retains-6040-funding-formula-for-rural-employment-scheme"
+   },
+   {
+    "claim": "Central Sector Schemes are funded wholly by the Centre.",
+    "basis": "Same fact as in n28-13 of this set"
+   }
+  ]
  }
 ]

@@ -145,7 +145,7 @@
  {
   "id": "n16-3",
   "point": "16.4",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "stem": "With reference to an initial public offering (IPO) of shares in India, consider the following statements:\n\n1. Under the ASBA facility, the application money stays in the investor's own bank account until the allotment of shares is decided.\n\n2. In an offer for sale, the company itself gets the money paid for the shares.\n\n3. Rules changed in 2026 allow the largest companies to offer a smaller part of their shares to the public than before.\n\nWhich of the statements given above is/are correct?",
   "options": {
    "a": "1 only",
@@ -262,7 +262,7 @@
  {
   "id": "n16-5",
   "point": "16.5",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "stem": "With reference to the settlement of share trades in India, consider the following statements:\n\n1. Same-day (T+0) settlement has replaced T+1 settlement for all listed shares.\n\n2. Under T+1 settlement, a trade is settled on the working day after the day of the trade.\n\n3. In December 2024, SEBI decided to move from same-day settlement to instant settlement of each trade.\n\nWhich of the statements given above is/are correct?",
   "options": {
    "a": "1 only",
@@ -349,7 +349,7 @@
  {
   "id": "n16-6",
   "point": "16.5",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen the National Stock Exchange (NSE) listed its own shares in September 2026, they were listed on BSE and not on NSE.\n\n**Statement II:**  \nSEBI's rules ask stockbrokers to hold, among themselves, at least 51 per cent of the shares of a stock exchange.\n\nWhich one of the following is correct in respect of the above statements?",
   "options": {
    "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
@@ -403,11 +403,11 @@
   "facts": [
    {
     "claim": "A recognised stock exchange may apply for listing of its securities on any recognised stock exchange other than itself and its associated stock exchange (regulation 45).",
-    "basis": "SEBI, Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) Regulations, 2018, regulations 2, 17 and 45: https://www.sebi.gov.in/sebi_data/attachdocs/feb-2025/1740630187164.pdf"
+    "basis": "SEBI, Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) Regulations, 2018, last amended on 22 November 2025, regulations 2, 17 and 45: https://www.sebi.gov.in/legal/regulations/nov-2025/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-regulations-2018-last-amended-on-november-22-2025-_98205.html"
    },
    {
     "claim": "The public holding in a recognised stock exchange shall not be less than fifty-one per cent of its paid-up equity share capital (regulation 17); \"public\" does not include any trading member or clearing member or their associates and agents (regulation 2).",
-    "basis": "SEBI, Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) Regulations, 2018, regulations 2, 17 and 45: https://www.sebi.gov.in/sebi_data/attachdocs/feb-2025/1740630187164.pdf"
+    "basis": "SEBI, Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) Regulations, 2018, last amended on 22 November 2025, regulations 2, 17 and 45: https://www.sebi.gov.in/legal/regulations/nov-2025/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-regulations-2018-last-amended-on-november-22-2025-_98205.html"
    },
    {
     "claim": "NSE shares were listed on BSE on Thursday, 24 September 2026; the issue was entirely an offer for sale by existing shareholders, with no fresh shares.",
@@ -1963,7 +1963,7 @@
  {
   "id": "n16-31",
   "point": "16.28",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "stem": "With reference to Participatory Notes (P-notes) on Indian securities, consider the following statements:\n\n1. They are issued outside India by a registered foreign portfolio investor against Indian securities that it holds.\n\n2. The holder of a P-note is free to sell it to any other foreign investor.\n\n3. The issuer cannot base a new P-note on derivatives.\n\nWhich of the statements given above is/are correct?",
   "options": {
    "a": "1 only",
@@ -2034,7 +2034,7 @@
     "basis": "SEBI, Foreign Portfolio Investors Regulations, 2019, last amended on July 07, 2026: https://www.sebi.gov.in/legal/regulations/jul-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-regulations-2019-last-amended-on-july-07-2026-_102902.html"
    },
    {
-    "claim": "P-notes let foreign funds invest in Indian securities without registering onshore; large ODI subscribers face granular disclosure.",
+    "claim": "P-notes let foreign funds invest in Indian securities without registering onshore.",
     "basis": "Business Standard, Sebi mandates granular disclosures for ODIs, 17 December 2024: https://www.business-standard.com/markets/news/sebi-mandates-granular-disclosures-for-odis-restricts-derivatives-124121701237_1.html"
    },
    {
@@ -2843,6 +2843,1419 @@
    {
     "claim": "An acquirer who gets twenty-five per cent or more of the voting rights has to make an open offer for at least twenty-six per cent of the total shares of the target company.",
     "basis": "SEBI, Substantial Acquisition of Shares and Takeovers Regulations, 2011, last amended on December 5, 2025: https://www.sebi.gov.in/legal/regulations/dec-2025/securities-and-exchange-board-of-india-substantial-acquisition-of-shares-and-takeovers-regulations-2011-last-amended-on-december-5-2025-_98643.html"
+   }
+  ]
+ },
+ {
+  "id": "n16-42",
+  "point": "16.25",
+  "stem": "With reference to forward and futures contracts, consider the following statements:\n\n1. The risk that the other side will not pay is higher in a futures contract than in a forward contract.\n\n2. A forward contract can be shaped to the needs of the two sides, while a futures contract has standard terms.\n\n3. In a futures contract, gains and losses are settled every day.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Both fix today the price of a deal to be done later. The difference is **where** they are made: a forward privately between two sides, a futures contract on an exchange.\n\n- **Statement 1: not correct.** It is **lower**. A clearing house stands between the two sides and guarantees the deal.\n- **Statement 2: correct.** A forward is a private deal, so its quantity and date can be anything the two sides agree on.\n- **Statement 3: correct.** This is called marking to market. The side that loses pays from its margin, the money kept as security.\n\nIn both, the two sides are **bound** to carry out the deal. In an option, the buyer has the right but not the duty.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to forward and futures contracts, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The risk that the other side will not pay is higher in a futures contract than in a forward contract.",
+     "truth": false,
+     "why": "It is **lower**. A clearing house stands between the two sides and guarantees the deal."
+    },
+    {
+     "label": "2",
+     "text": "A forward contract can be shaped to the needs of the two sides, while a futures contract has standard terms.",
+     "truth": true,
+     "why": "A forward is a private deal, so its quantity and date can be anything the two sides agree on."
+    },
+    {
+     "label": "3",
+     "text": "In a futures contract, gains and losses are settled every day.",
+     "truth": true,
+     "why": "This is called marking to market. The side that loses pays from its margin, the money kept as security."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Forward contracts are traded over the counter and can be privately negotiated; futures are standardised, traded on exchanges and guaranteed by the clearing house, which minimises the risk of default; an option gives the right but not the obligation.",
+    "basis": "SEBI, Financial Education Booklet, November 2020: https://investor.sebi.gov.in/pdf/downloadable-documents/Financial%20Education%20Booklet%20-%20English.pdf"
+   },
+   {
+    "claim": "Forwards are not centrally cleared and have a higher rate of default risk; futures have exchange-specified terms.",
+    "basis": "CME Group, Futures Contracts Compared to Forwards: https://www.cmegroup.com/education/courses/introduction-to-futures/futures-contracts-compared-to-forwards.html"
+   },
+   {
+    "claim": "In futures markets the losers pay the winners every day through daily mark-to-market and margin adjustment.",
+    "basis": "CME Group, Mark-to-Market: https://www.cmegroup.com/education/courses/introduction-to-futures/mark-to-market.html"
+   }
+  ]
+ },
+ {
+  "id": "n16-43",
+  "point": "16.15",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | What is done | Name |\n| --- | --- | --- |\n| 1. | A broker buys shares just before placing a client's very large order | Front running |\n| 2. | A director sells shares before the company's bad results are made public | Insider trading |\n| 3. | A group trades the same shares among its own members to show heavy activity | Circular trading |\n| 4. | A person spreads false good news and then sells at the higher price | Short selling |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "In each case, ask **what the wrongdoer uses**: a client's order, secret news of the company, fake trades or false news.\n\n- **Pair 1: correct.** The broker gains when the large order pushes the price up.\n- **Pair 2: correct.** The director uses price-sensitive information that the public does not have.\n- **Pair 3: correct.** The trades are real on paper, but they are meant to fool others into buying.\n- **Pair 4: not correct.** This is **pump and dump**. Short selling means selling shares that one does not own, and it is legal within the rules.\n\nThe Securities and Exchange Board of India (SEBI) punishes insider trading under its rules of 2015, and the other frauds under its rules of 2003 on fraudulent and unfair trade practices.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A broker buys shares just before placing a client's very large order – Front running",
+     "truth": true,
+     "why": "The broker gains when the large order pushes the price up."
+    },
+    {
+     "label": "2",
+     "text": "A director sells shares before the company's bad results are made public – Insider trading",
+     "truth": true,
+     "why": "The director uses price-sensitive information that the public does not have."
+    },
+    {
+     "label": "3",
+     "text": "A group trades the same shares among its own members to show heavy activity – Circular trading",
+     "truth": true,
+     "why": "The trades are real on paper, but they are meant to fool others into buying."
+    },
+    {
+     "label": "4",
+     "text": "A person spreads false good news and then sells at the higher price – Short selling",
+     "truth": false,
+     "why": "This is **pump and dump**. Short selling means selling shares that one does not own, and it is legal within the rules."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    }
+   },
+   "columns": [
+    "What is done",
+    "Name"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Pump and dump: inflating prices by false information and then selling; insider trading: trading on non-public, price-sensitive information; front running: trading ahead of large client orders.",
+    "basis": "NSE, Securities Market Level 3 (investor education), September 2026: https://nsearchives.nseindia.com//web/mediaattachment/2026-09/Securities_Market_Level_3_-_English_20260907155056.pdf"
+   },
+   {
+    "claim": "The SEBI regulations of 2003 on fraudulent and unfair trade practices list circular transactions meant to give a false appearance of trading, and orders placed with non-public knowledge of a substantial impending transaction.",
+    "basis": "SEBI, Prohibition of Fraudulent and Unfair Trade Practices relating to Securities Market Regulations, 2003, amended up to 5 December 2025, regulation 4(2)(n) and (q): https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795081607947.pdf"
+   },
+   {
+    "claim": "SEBI issued revised FAQs on the Prohibition of Insider Trading Regulations, 2015 in November 2026.",
+    "basis": "DPNC, SEBI's revised FAQs on the Prohibition of Insider Trading Regulations: https://www.dpncindia.com/sebis-revised-faqs-on-the-prohibition-of-insider-trading-regulations"
+   },
+   {
+    "claim": "Short selling is selling a stock that the seller does not own at the time of the trade; retail and institutional investors are permitted to do it.",
+    "basis": "SEBI circular, Framework for Short Selling, 5 January 2024 (copy on CDSL): https://www.cdslindia.com/downloads/Publications/Communique/DP-71-SEBI-CIR-Framework-for-Short-Selling.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-44",
+  "point": "16.19",
+  "asOf": "2026-12-22",
+  "stem": "With reference to mutual funds in India, consider the following statements:\n\n1. Of two funds that hold the same shares in the same proportion, the one with the lower net asset value (NAV) gives a higher return.\n\n2. An investor can leave a close-ended scheme before its end by selling the units on a stock exchange.\n\n3. If the shares held by a scheme fall in value, its investors bear the loss.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 and 3 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The NAV is **the value of one unit**. It tells what a unit is worth today, not whether the fund is cheap or good.\n\n- **Statement 1: not correct.** Both give the **same** return, if their costs are equal. If the shares rise by 10 per cent, a NAV of ₹10 becomes ₹11 and a NAV of ₹100 becomes ₹110.\n- **Statement 2: correct.** The fund itself does not buy the units back before the end. So such schemes have to be listed on an exchange.\n- **Statement 3: correct.** The fund company only manages the money for a fee. The gains and the losses both belong to the investors.\n\nIn an open-ended scheme, investors can normally sell their units back to the fund on any working day. The tax-saving equity scheme (ELSS) is different: its money is locked in for three years.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to mutual funds in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Of two funds that hold the same shares in the same proportion, the one with the lower net asset value (NAV) gives a higher return.",
+     "truth": false,
+     "why": "Both give the **same** return, if their costs are equal. If the shares rise by 10 per cent, a NAV of ₹10 becomes ₹11 and a NAV of ₹100 becomes ₹110."
+    },
+    {
+     "label": "2",
+     "text": "An investor can leave a close-ended scheme before its end by selling the units on a stock exchange.",
+     "truth": true,
+     "why": "The fund itself does not buy the units back before the end. So such schemes have to be listed on an exchange."
+    },
+    {
+     "label": "3",
+     "text": "If the shares held by a scheme fall in value, its investors bear the loss.",
+     "truth": true,
+     "why": "The fund company only manages the money for a fee. The gains and the losses both belong to the investors."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Units of a close-ended scheme are not repurchased before maturity; every scheme in which daily investment and redemption is not available has to be listed on a recognised stock exchange, and so does every exchange traded fund.",
+    "basis": "SEBI, Mutual Funds Regulations, 2026, last amended on October 10, 2026, regulations 29 and 30: https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-mutual-funds-regulations-2026-last-amended-on-october-10-2026-_105356.html"
+   },
+   {
+    "claim": "A lower NAV only means that a given amount buys more units; the return depends on the percentage change in the value of the portfolio.",
+    "basis": "Tata Mutual Fund, Does a lower NAV mean a cheaper fund: https://www.tatamutualfund.com/blogs/mutual-fund-nav-rs20-and-another-rs500-does-lower-nav-mean-cheaper-fund"
+   },
+   {
+    "claim": "Money put in an equity linked savings scheme is locked in for three years and cannot be withdrawn in this period.",
+    "basis": "SEBI, Investor website, ELSS: https://investor.sebi.gov.in/elss.html"
+   }
+  ]
+ },
+ {
+  "id": "n16-45",
+  "point": "16.12",
+  "stem": "An investor holds the shares of 40 companies from different industries. Consider the following risks:\n\n1. A fire destroys the factory of one company.\n\n2. Interest rates rise sharply.\n\n3. The founder of one company is caught in a fraud.\n\n4. A war raises the price of oil across the world.\n\nWhich of the above risks does holding 40 shares protect the investor from?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 4 only",
+   "c": "1 and 3 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Spreading money, or diversification, protects against trouble in **one company**. It cannot protect against trouble in **the whole market**.\n\n- **Item 1: protected.** It hurts only one of the 40 shares.\n- **Item 2: not protected.** Costlier loans affect almost every company at the same time.\n- **Item 3: protected.** This too is trouble inside one company.\n- **Item 4: not protected.** It pushes up costs in the whole economy, so most shares can fall together.\n\nThe first kind is called unsystematic risk and the second systematic risk or market risk. **Beta** measures the second kind: a share with a beta of 1.5 tends to move one and a half times as much as the market.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "An investor holds the shares of 40 companies from different industries. Consider the following risks:",
+   "ask": "Which of the above risks does holding 40 shares protect the investor from?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A fire destroys the factory of one company.",
+     "truth": true,
+     "why": "It hurts only one of the 40 shares."
+    },
+    {
+     "label": "2",
+     "text": "Interest rates rise sharply.",
+     "truth": false,
+     "why": "Costlier loans affect almost every company at the same time."
+    },
+    {
+     "label": "3",
+     "text": "The founder of one company is caught in a fraud.",
+     "truth": true,
+     "why": "This too is trouble inside one company."
+    },
+    {
+     "label": "4",
+     "text": "A war raises the price of oil across the world.",
+     "truth": false,
+     "why": "It pushes up costs in the whole economy, so most shares can fall together."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Systematic or market risk comes from factors affecting the overall performance of the markets and macroeconomic factors; unsystematic risk is inherent in a particular company or industry.",
+    "basis": "SEBI, Financial Education Booklet, November 2020: https://investor.sebi.gov.in/pdf/downloadable-documents/Financial%20Education%20Booklet%20-%20English.pdf"
+   },
+   {
+    "claim": "Certain risks cannot be diversified away, such as market-wide price volatility.",
+    "basis": "NISM, How to manage investment risks: https://www.nism.ac.in/investor-educations/how-to-manage-investment-risks"
+   },
+   {
+    "claim": "Beta represents the sensitivity of a portfolio to market movements.",
+    "basis": "CFA Institute, Let's Not Forget Treynor and Jensen: https://rpc.cfainstitute.org/-/media/documents/code/gips/measures-risk-adjusted-return.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-46",
+  "point": "16.13",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Body or product | Regulator |\n| --- | --- | --- |\n| 1. | Real estate investment trust (REIT) | Securities and Exchange Board of India (SEBI) |\n| 2. | Asset reconstruction company (ARC) | Insolvency and Bankruptcy Board of India (IBBI) |\n| 3. | Peer-to-peer lending platform | Reserve Bank of India (RBI) |\n| 4. | Unit linked insurance plan (ULIP) | SEBI |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Look at **what is being sold**: units of a trust, bad loans, a loan or an insurance policy. The regulator follows from that.\n\n- **Pair 1: correct.** It collects money from investors and its units are traded on stock exchanges.\n- **Pair 2: not correct.** It buys bad loans from banks, and it has to register with the **Reserve Bank of India (RBI)**.\n- **Pair 3: correct.** It is a kind of non-banking financial company. It brings lenders and borrowers together but cannot lend its own money.\n- **Pair 4: not correct.** It is an insurance policy, so it comes under the **insurance regulator, IRDAI**.\n\nSEBI once tried to control ULIPs because a part of the premium is invested in the market. A law of 2010 settled the matter: a ULIP is insurance and not a security.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Real estate investment trust (REIT) – Securities and Exchange Board of India (SEBI)",
+     "truth": true,
+     "why": "It collects money from investors and its units are traded on stock exchanges."
+    },
+    {
+     "label": "2",
+     "text": "Asset reconstruction company (ARC) – Insolvency and Bankruptcy Board of India (IBBI)",
+     "truth": false,
+     "why": "It buys bad loans from banks, and it has to register with the **Reserve Bank of India (RBI)**."
+    },
+    {
+     "label": "3",
+     "text": "Peer-to-peer lending platform – Reserve Bank of India (RBI)",
+     "truth": true,
+     "why": "It is a kind of non-banking financial company. It brings lenders and borrowers together but cannot lend its own money."
+    },
+    {
+     "label": "4",
+     "text": "Unit linked insurance plan (ULIP) – SEBI",
+     "truth": false,
+     "why": "It is an insurance policy, so it comes under the **insurance regulator, IRDAI**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Body or product",
+    "Regulator"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The SEBI (Real Estate Investment Trusts) Regulations lay down the framework for registration and regulation of REITs.",
+    "basis": "SEBI, Real Estate Investment Trusts Regulations, 2014, as amended in October 2026: https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792669152772.pdf"
+   },
+   {
+    "claim": "An ARC has to obtain a certificate of registration from the RBI under section 3 of the SARFAESI Act before it starts its business.",
+    "basis": "RBI (Asset Reconstruction Companies) Directions, 2025: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12930&Mode=0"
+   },
+   {
+    "claim": "A peer-to-peer lending platform is a non-banking financial company registered with the RBI and cannot lend on its own.",
+    "basis": "RBI (Non-Banking Financial Companies – Peer to Peer Lending Platform) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12934"
+   },
+   {
+    "claim": "Unit linked insurance policies are covered by the Insurance Act, 1938 and are not securities.",
+    "basis": "PRS, Securities and Insurance Laws (Amendment and Validation) Bill, 2010, summary: https://prsindia.org/files/bills_acts/bills_parliament/2010/Security_and_Insurance_Laws_Bill_Summary.pdf"
+   },
+   {
+    "claim": "In April 2010 SEBI ordered insurance companies to register with it before introducing ULIPs, because it held them to be securities; the ordinance of June 2010 nullified this order.",
+    "basis": "India Business Law Journal, The final verdict on ULIPs: https://law.asia/the-final-verdict-on-ulips-has-sebi-lost/"
+   }
+  ]
+ },
+ {
+  "id": "n16-47",
+  "point": "16.33",
+  "stem": "In January 2014, a committee on financial services for small businesses and low-income households proposed a new kind of bank meant only for deposits and payments. Who headed this committee?",
+  "options": {
+   "a": "Raghuram Rajan",
+   "b": "Uday Kotak",
+   "c": "Bimal Jalan",
+   "d": "Nachiket Mor"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The committee of **Nachiket Mor**, set up by the Reserve Bank of India (RBI) in September 2013, proposed **payments banks**. It also wanted every adult Indian to have a bank account.\n\n- **(a)** Raghuram Rajan headed the committee on financial sector reforms, whose report is called *A Hundred Small Steps*. It proposed small finance banks.\n- **(b)** Uday Kotak headed the committee of the Securities and Exchange Board of India (SEBI) on **corporate governance**, which reported in October 2017.\n- **(c)** Bimal Jalan headed the committee on how much capital the RBI should keep and how much surplus it should pass to the Government, which reported in August 2019.\n\nThe Mor committee also proposed wholesale banks, which would lend to companies and take only very large deposits.",
+  "facts": [
+   {
+    "claim": "The committee, set up in September 2013 under Dr. Nachiket Mor, recommended payments banks for deposits and payments, wholesale banks, and a bank account for all Indians above eighteen.",
+    "basis": "RBI press release, 7 January 2014: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=30353"
+   },
+   {
+    "claim": "Wholesale banks would lend to corporates and accept only deposits larger than ₹5 crore.",
+    "basis": "PRS, summary of the Nachiket Mor committee report, January 2014: https://prsindia.org/files/policy/policy_committee_reports/1389355167_Nachiket%20Mor%20Comm%20Report.pdf"
+   },
+   {
+    "claim": "A Hundred Small Steps, the report of the Committee on Financial Sector Reforms headed by Raghuram Rajan, proposed small finance banks.",
+    "basis": "Planning Commission, A Hundred Small Steps: https://www.ibbi.gov.in/uploads/resources/September%202008,%20Raghuram%20G.%20Rajan%20Committe%20Report%20on%20Financial%20Sector%20Reforms.pdf"
+   },
+   {
+    "claim": "The SEBI committee on corporate governance under Uday Kotak submitted its report on 5 October 2017.",
+    "basis": "SEBI, Report of the Committee on Corporate Governance, 5 October 2017: https://www.nfcg.in/KOTAKCOMMITTEREPORT.pdf"
+   },
+   {
+    "claim": "The Expert Committee to Review the Extant Economic Capital Framework of the RBI was chaired by Dr. Bimal Jalan and its report was released in August 2019.",
+    "basis": "RBI, report released on 27 August 2019: https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=939"
+   }
+  ]
+ },
+ {
+  "id": "n16-48",
+  "point": "16.8",
+  "stem": "The shares of X and Y both trade at ₹100. X has 100 crore shares, 80 per cent of them with its promoters. Y has 50 crore shares, 20 per cent of them with its promoters. Consider the following statements:\n\n1. The total market value of X is twice that of Y.\n\n2. Y has a greater weight than X in an index based on free float.\n\n3. If the promoters of X sell half of their shares to the public, the weight of X falls.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "**Free float** counts only the shares that the public can trade. The promoters' shares are left out.\n\n- **Statement 1: correct.** X is worth ₹10,000 crore (100 crore × ₹100) and Y ₹5,000 crore.\n- **Statement 2: correct.** The public holds 20 crore shares of X, worth ₹2,000 crore, and 40 crore shares of Y, worth ₹4,000 crore.\n- **Statement 3: not correct.** It **rises**. The public would then hold 60 crore shares of X, worth ₹6,000 crore at the same price.\n\nSo a very large company can have a small weight if its promoters, or the Government as its owner, hold most of the shares. The Nifty 50 is based on free float.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The shares of X and Y both trade at ₹100. X has 100 crore shares, 80 per cent of them with its promoters. Y has 50 crore shares, 20 per cent of them with its promoters. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The total market value of X is twice that of Y.",
+     "truth": true,
+     "why": "X is worth ₹10,000 crore (100 crore × ₹100) and Y ₹5,000 crore."
+    },
+    {
+     "label": "2",
+     "text": "Y has a greater weight than X in an index based on free float.",
+     "truth": true,
+     "why": "The public holds 20 crore shares of X, worth ₹2,000 crore, and 40 crore shares of Y, worth ₹4,000 crore."
+    },
+    {
+     "label": "3",
+     "text": "If the promoters of X sell half of their shares to the public, the weight of X falls.",
+     "truth": false,
+     "why": "It **rises**. The public would then hold 60 crore shares of X, worth ₹6,000 crore at the same price."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The investible weight factor leaves out the shares of promoters, and of the Government where it holds a stake, because they are not available for trading.",
+    "basis": "NSE, Guideline on Investible Weight Factor: https://nsearchives.nseindia.com/web/sites/default/files/inline-files/Guideline_Investible_Weight_Factor.pdf"
+   },
+   {
+    "claim": "The Nifty 50 is computed by the free float market capitalisation method.",
+    "basis": "NSE Indices, Nifty 50 factsheet, 30 November 2026: https://archives.nseindia.com/content/indices/ind_nifty50.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-49",
+  "point": "16.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to buying shares in India, consider the following statements:\n\n1. An investor opens a demat account directly with a depository.\n\n2. If one side of a trade fails, the clearing corporation still settles it.\n\n3. The registrar to an issue decides the price of the new shares.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Many bodies stand behind one purchase of shares, and each has **one clear job**: to keep the shares, to settle the trade, or to manage the issue.\n\n- **Statement 1: not correct.** The account is opened through a **depository participant**, such as a bank or a broker, which acts as the agent of the depository.\n- **Statement 2: correct.** It guarantees that the buyer gets the shares and the seller gets the money. If the shares cannot be found, the buyer is paid in cash instead.\n- **Statement 3: not correct.** The company fixes the price with its merchant banker. The registrar handles the applications and the allotment.\n\nIndia has two depositories: National Securities Depository Limited (NSDL) and Central Depository Services (India) Limited (CDSL). They hold shares in electronic form.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to buying shares in India, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An investor opens a demat account directly with a depository.",
+     "truth": false,
+     "why": "The account is opened through a **depository participant**, such as a bank or a broker, which acts as the agent of the depository."
+    },
+    {
+     "label": "2",
+     "text": "If one side of a trade fails, the clearing corporation still settles it.",
+     "truth": true,
+     "why": "It guarantees that the buyer gets the shares and the seller gets the money. If the shares cannot be found, the buyer is paid in cash instead."
+    },
+    {
+     "label": "3",
+     "text": "The registrar to an issue decides the price of the new shares.",
+     "truth": false,
+     "why": "The company fixes the price with its merchant banker. The registrar handles the applications and the allotment."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Any person, through a participant, may enter into an agreement with a depository for its services; the participant is the agent of the depository.",
+    "basis": "Depositories Act, 1996, sections 4 and 5: https://www.sebi.gov.in/acts/act03a3.html"
+   },
+   {
+    "claim": "The main function of clearing corporations is to guarantee the settlement of trades; NSDL and CDSL are the two depositories.",
+    "basis": "Metropolitan Stock Exchange, Booklet on Securities Market: https://www.msei.in/SX-Content/common/Investors/MSEIPFCommonBooklet.pdf"
+   },
+   {
+    "claim": "The close-out rate is the rate at which members are paid if they do not receive the securities.",
+    "basis": "NSE Clearing, FAQs on auction and close-out: https://nsearchives.nseindia.com/content/circulars/CMPT71441.pdf"
+   },
+   {
+    "claim": "The issuer, with the book running lead managers, sets the price; the price is found by book building.",
+    "basis": "SEBI, Guide to understand an Offer Document: https://www.sebi.gov.in/sebi_data/docfiles/20612_t.html"
+   },
+   {
+    "claim": "A registrar to an issue keeps the records of the applications received, the basis of allotment and the lists of allottees.",
+    "basis": "SEBI, Registrars to an Issue and Share Transfer Agents Regulations, 2025: https://www.sebi.gov.in/legal/regulations/dec-2025/securities-and-exchange-board-of-india-registrars-to-an-issue-and-share-transfer-agents-regulations-2025_98477.html"
+   }
+  ]
+ },
+ {
+  "id": "n16-50",
+  "point": "16.25",
+  "asOf": "2026-12-22",
+  "stem": "Short selling is selling shares that one does not own at the time. With reference to it in India, consider the following statements:\n\n1. The seller gains if the share price falls.\n\n2. Large institutions are allowed to do it without delivering the shares.\n\n3. The seller cannot lose more than the sale price.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A short seller **sells first and buys later**. So the usual rule is turned around: a fall in the price brings a gain, and a rise brings a loss.\n\n- **Statement 1: correct.** The seller buys the shares back later at the lower price and keeps the difference.\n- **Statement 2: not correct.** This is **naked short selling**, and it is not allowed. Whoever is still short at settlement has to deliver the shares, and can borrow them for this.\n- **Statement 3: not correct.** If shares sold at ₹100 rise to ₹300, the seller loses ₹200 on each. A price can keep rising, so the loss has no upper limit.\n\nAn ordinary buyer can lose only the money put in, because a price cannot go below zero. Institutions have two more limits: they cannot buy the shares back on the same day, and they have to say at the time of the order that it is a short sale.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Short selling is selling shares that one does not own at the time. With reference to it in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The seller gains if the share price falls.",
+     "truth": true,
+     "why": "The seller buys the shares back later at the lower price and keeps the difference."
+    },
+    {
+     "label": "2",
+     "text": "Large institutions are allowed to do it without delivering the shares.",
+     "truth": false,
+     "why": "This is **naked short selling**, and it is not allowed. Whoever is still short at settlement has to deliver the shares, and can borrow them for this."
+    },
+    {
+     "label": "3",
+     "text": "The seller cannot lose more than the sale price.",
+     "truth": false,
+     "why": "If shares sold at ₹100 rise to ₹300, the seller loses ₹200 on each. A price can keep rising, so the loss has no upper limit."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Short selling is selling a stock that the seller does not own at the time of the trade; naked short selling is not permitted and all investors must deliver the securities at settlement; institutional investors may not square off within the day and must disclose upfront that the order is a short sale.",
+    "basis": "SEBI circular, Framework for Short Selling, 5 January 2024 (copy on CDSL): https://www.cdslindia.com/downloads/Publications/Communique/DP-71-SEBI-CIR-Framework-for-Short-Selling.pdf"
+   },
+   {
+    "claim": "A scheme of securities lending and borrowing gives short sellers the shares to deliver.",
+    "basis": "SEBI circular, Framework for Short Selling, 5 January 2024 (copy on CDSL): https://www.cdslindia.com/downloads/Publications/Communique/DP-71-SEBI-CIR-Framework-for-Short-Selling.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-51",
+  "point": "16.4",
+  "stem": "With reference to preference shares of a public company in India, consider the following statements:\n\n1. The company has to pay the dividend on them even when it has no profits to pay from.\n\n2. If the dividend on them is not paid for two years or more, their holders can vote on every resolution.\n\n3. The company can issue them on the condition that it will never pay the money back.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Preference shareholders come **before** equity shareholders for the dividend, and for getting their money back when the company closes. In return, they usually have little say in running it.\n\n- **Statement 1: not correct.** A dividend can be paid only out of **profits**, of this year or of earlier years. Interest on a loan is different: it is due even in a bad year.\n- **Statement 2: correct.** In normal times, they vote only on a few matters, such as those that directly affect their own rights.\n- **Statement 3: not correct.** The law bans preference shares that cannot be **redeemed**, that is, paid back. The usual limit is 20 years.\n\nEquity shares are the reverse. They normally carry full voting rights, but their holders are paid last. If the shares are **cumulative**, a dividend missed in one year is added to the next. Shares issued for infrastructure projects can run for more than 20 years.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to preference shares of a public company in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The company has to pay the dividend on them even when it has no profits to pay from.",
+     "truth": false,
+     "why": "A dividend can be paid only out of **profits**, of this year or of earlier years. Interest on a loan is different: it is due even in a bad year."
+    },
+    {
+     "label": "2",
+     "text": "If the dividend on them is not paid for two years or more, their holders can vote on every resolution.",
+     "truth": true,
+     "why": "In normal times, they vote only on a few matters, such as those that directly affect their own rights."
+    },
+    {
+     "label": "3",
+     "text": "The company can issue them on the condition that it will never pay the money back.",
+     "truth": false,
+     "why": "The law bans preference shares that cannot be **redeemed**, that is, paid back. The usual limit is 20 years."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No dividend shall be paid except out of the profits of the company for that year or for any previous financial year, after providing for depreciation.",
+    "basis": "Companies Act, 2013, section 123: https://ca2013.com/declaration-of-dividend/"
+   },
+   {
+    "claim": "Preference shareholders vote only on resolutions which directly affect their rights, and on winding up and on repayment or reduction of capital; where their dividend has not been paid for two years or more they may vote on all resolutions.",
+    "basis": "Companies Act, 2013, section 47: https://ca2013.com/voting-rights/"
+   },
+   {
+    "claim": "No company limited by shares shall issue irredeemable preference shares; they must be redeemed within twenty years, except for infrastructure projects.",
+    "basis": "Companies Act, 2013, section 55: https://ca2013.com/issue-and-redemption-of-preference-shares/"
+   },
+   {
+    "claim": "Preference share capital carries a preferential right to dividend and to repayment of capital in a winding up.",
+    "basis": "Companies Act, 2013, section 43: https://ca2013.com/kinds-of-share-capital/"
+   },
+   {
+    "claim": "Cumulative preference shares accumulate unpaid dividends in future years.",
+    "basis": "NCERT, Business Studies, Class 11, chapter 8, Sources of Business Finance (reprint 2026-27): https://ncert.nic.in/textbook/pdf/kebs108.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-52",
+  "point": "16.3",
+  "asOf": "2026-12-22",
+  "stem": "A company has 10 crore shares and earns a profit of ₹120 crore in a year. It then buys back 2 crore of its shares. If its profit in the next year is again ₹120 crore, what will be its earnings per share in that year?",
+  "options": {
+   "a": "₹10",
+   "b": "₹12",
+   "c": "₹14.40",
+   "d": "₹15"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Earnings per share means **the profit divided by the number of equity shares**. Shares that are bought back are cancelled, so fewer shares are left.\n\n- Before the buy-back: ₹120 crore ÷ 10 crore shares = ₹12\n- After the buy-back: ₹120 crore ÷ 8 crore shares = **₹15**\n\nSo earnings per share went up although the company did not earn more.\n\n₹10 would be right if 2 crore **new** shares had been issued. ₹14.40 comes from adding 20 per cent to ₹12. But when the number of shares falls by 20 per cent, the figure rises by 25 per cent.\n\nOther steps work in other ways. A **bonus issue** or a **share split** adds shares and brings in no money. A **rights issue** adds shares and also brings in money. A buy-back takes money out of the company, so the law sets a limit. As a rule, it is 25 per cent of the money paid in by shareholders and the free reserves (profits kept in the company) taken together.",
+  "facts": [
+   {
+    "claim": "Earnings per share = profit available for equity shareholders divided by the number of equity shares.",
+    "basis": "NCERT, Accountancy Part II, Class 12, chapter 5, Accounting Ratios: https://ncert.nic.in/textbook/pdf/leac205.pdf"
+   },
+   {
+    "claim": "Shares bought back must be extinguished and destroyed; a buy-back must be twenty-five per cent or less of the aggregate of paid-up capital and free reserves.",
+    "basis": "Companies Act, 2013, section 68: https://ca2013.com/power-of-company-to-purchase-its-own-securities/"
+   },
+   {
+    "claim": "A company may issue fully paid-up bonus shares to its members out of its free reserves, the securities premium account or the capital redemption reserve account.",
+    "basis": "Companies Act, 2013, section 63: https://ca2013.com/issue-of-bonus-shares/"
+   }
+  ]
+ },
+ {
+  "id": "n16-53",
+  "point": "16.4",
+  "stem": "A company whose shares are already listed wants to raise fresh money. It wants to sell new shares only to large investors such as mutual funds and insurance companies, and not to the general public. Which one of the following routes is made for this?",
+  "options": {
+   "a": "Follow-on public offer",
+   "b": "Qualified institutions placement",
+   "c": "Rights issue",
+   "d": "Offer for sale by the promoters"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The routes differ in **who is invited to buy**. A **qualified institutions placement (QIP)** is open only to large institutions, such as mutual funds, banks and insurance companies. They are expected to judge the risk for themselves. The public cannot take part.\n\n- **(a)** A follow-on public offer is also made by a listed company, but the **general public** can buy.\n- **(c)** A rights issue is offered first to the **existing shareholders**, in proportion to the shares they hold.\n- **(d)** In an offer for sale, the promoters, who started or control the company, sell shares that they already own. The money goes to **them**, not to the company.\n\nA **preferential issue** is close to a QIP. It too is not open to the public, but the shares go to a few chosen persons, who need not be institutions. Both are forms of private placement.",
+  "facts": [
+   {
+    "claim": "In a fresh issue the company issues new securities, while in an offer for sale existing securities are offered for sale.",
+    "basis": "SEBI and stock exchanges, How to invest in Initial Public Offer: https://investor.sebi.gov.in/pdf/reference-material/ppt/PPT-3%20How%20to%20invest%20in%20Intial%20Public%20Offer%20Updated%2030%20Sep%202022.pdf"
+   },
+   {
+    "claim": "A follow-on offer is made to the public by an already listed company; a QIP is an issue by a listed company to qualified institutional buyers; a preferential issue is made to a select group of persons; both are private placements.",
+    "basis": "SEBI and stock exchanges, How to invest in Initial Public Offer: https://investor.sebi.gov.in/pdf/reference-material/ppt/PPT-3%20How%20to%20invest%20in%20Intial%20Public%20Offer%20Updated%2030%20Sep%202022.pdf"
+   },
+   {
+    "claim": "Further shares are offered to the holders of equity shares in proportion to the paid-up share capital on those shares.",
+    "basis": "Companies Act, 2013, section 62: https://ca2013.com/further-issue-of-share-capital/"
+   },
+   {
+    "claim": "QIP is an alternative mechanism for listed companies to raise funds from qualified institutional buyers.",
+    "basis": "SEBI Annual Report 2025-26, chapter 3: https://www.sebi.gov.in/reports-and-statistics/publications/aug-2026/Chapter%2003.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-54",
+  "point": "16.19",
+  "asOf": "2026-12-22",
+  "stem": "With reference to Real Estate Investment Trusts (REITs) and Infrastructure Investment Trusts (InvITs) in India, consider the following statements:\n\n1. A Small and Medium REIT can run several schemes, each with its own buildings and its own investors.\n\n2. Each scheme of a Small and Medium REIT needs assets of at least ₹500 crore.\n\n3. For a mutual fund, money put in an InvIT now counts as an investment in equity.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "All of these pool money from many people. They differ in **what they own**. A REIT owns buildings that earn rent, such as offices. An InvIT owns projects such as roads and power lines. A mutual fund mostly owns shares and bonds.\n\n- **Statement 1: correct.** In this, it works like a mutual fund. A normal REIT has only one pool, and every investor has a share in all its buildings.\n- **Statement 2: not correct.** The minimum is **₹50 crore**. ₹500 crore is the minimum for a normal REIT.\n- **Statement 3: not correct.** This is true of a **REIT**, since 1 January 2026. An InvIT is still counted as a hybrid, that is, partly like a loan and partly like a share.\n\nA scheme of a small REIT must also have assets **below** ₹500 crore and at least 200 investors. The REIT as a whole can still go above ₹500 crore, because there is no limit on the total of its schemes.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Real Estate Investment Trusts (REITs) and Infrastructure Investment Trusts (InvITs) in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Small and Medium REIT can run several schemes, each with its own buildings and its own investors.",
+     "truth": true,
+     "why": "In this, it works like a mutual fund. A normal REIT has only one pool, and every investor has a share in all its buildings."
+    },
+    {
+     "label": "2",
+     "text": "Each scheme of a Small and Medium REIT needs assets of at least ₹500 crore.",
+     "truth": false,
+     "why": "The minimum is **₹50 crore**. ₹500 crore is the minimum for a normal REIT."
+    },
+    {
+     "label": "3",
+     "text": "For a mutual fund, money put in an InvIT now counts as an investment in equity.",
+     "truth": false,
+     "why": "This is true of a **REIT**, since 1 January 2026. An InvIT is still counted as a hybrid, that is, partly like a loan and partly like a share."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A single SM REIT can launch multiple schemes, each with its own set of unitholders; an existing REIT is a single pool with assets of at least ₹500 crore; a scheme of an SM REIT must have assets of at least ₹50 crore and less than ₹500 crore, with a minimum of 200 investors; there is no cap on the collective value of all schemes.",
+    "basis": "SEBI, FAQs on the framework for Small and Medium REITs, 18 June 2024: https://www.sebi.gov.in/sebi_data/faqfiles/sep-2024/1726209828599.pdf"
+   },
+   {
+    "claim": "From 1 January 2026, investment by mutual funds in REITs is considered investment in equity related instruments; InvITs continue to be classified as hybrid instruments.",
+    "basis": "SEBI circular on reclassification of REITs as equity related instruments, 28 November 2025: https://nsearchives.nseindia.com//web/circular/2025-12/SEBI_Circular_28112025_11_20251202164335.pdf"
+   },
+   {
+    "claim": "REITs were reclassified as equity; the investment limit earlier shared by REITs and InvITs is now available only for InvITs.",
+    "basis": "SEBI Annual Report 2025-26, chapter 5: https://www.sebi.gov.in/reports-and-statistics/publications/aug-2026/Chapter%2005.pdf"
+   },
+   {
+    "claim": "InvITs cover infrastructure assets such as power transmission and roads; REITs own income generating real estate.",
+    "basis": "NSE and SEBI, Introduction to REITs and InvITs: https://nsearchives.nseindia.com/web/sites/default/files/inline-files/REITs_InvITs_Presentaion.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-55",
+  "point": "16.7",
+  "asOf": "2026-12-22",
+  "stem": "With reference to 'accredited investors' in India, consider the following statements:\n\n1. An angel fund registered today can take money from anyone who puts in ₹25 lakh.\n\n2. A person can be accredited on yearly income alone.\n\n3. The usual minimum investment of ₹1 crore in an Alternative Investment Fund does not apply to them.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An accredited investor is one who is taken to be **able to understand risk and to bear a loss**. So the Securities and Exchange Board of India (SEBI) lets such a person enter riskier products with fewer safeguards.\n\n- **Statement 1: not correct.** Apart from the people who run the fund, it can take money only from **accredited investors**. The size of the investment does not make a person accredited.\n- **Statement 2: correct.** An income of at least ₹2 crore a year is enough. A person can also qualify on wealth, on income and wealth together, or by holding shares and other securities worth ₹5 crore.\n- **Statement 3: correct.** This is one of the main benefits of being accredited.\n\nAn **angel fund** puts money in very young firms, many of which fail. The rule on accredited investors came in September 2025. Angel funds that were already registered have until 31 March 2027 to follow it. Since November 2026, the manager of a fund can also accredit an investor. Earlier only separate agencies did so.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to 'accredited investors' in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An angel fund registered today can take money from anyone who puts in ₹25 lakh.",
+     "truth": false,
+     "why": "Apart from the people who run the fund, it can take money only from **accredited investors**. The size of the investment does not make a person accredited."
+    },
+    {
+     "label": "2",
+     "text": "A person can be accredited on yearly income alone.",
+     "truth": true,
+     "why": "An income of at least ₹2 crore a year is enough. A person can also qualify on wealth, on income and wealth together, or by holding shares and other securities worth ₹5 crore."
+    },
+    {
+     "label": "3",
+     "text": "The usual minimum investment of ₹1 crore in an Alternative Investment Fund does not apply to them.",
+     "truth": true,
+     "why": "This is one of the main benefits of being accredited."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Angel Funds shall raise funds only from Accredited Investors; funds registered after the circular of 10 September 2025 shall on-board Accredited Investors only.",
+    "basis": "SEBI circular, Revised regulatory framework for Angel Funds, 10 September 2025: https://taxguru.in/sebi/sebi-evised-regulatory-framework-angel-funds-aif-regulations.html"
+   },
+   {
+    "claim": "Angel Funds registered on or before 10 September 2025 have until 31 March 2027 to implement the mandate.",
+    "basis": "SEBI circular on the timeline for Angel Funds, 7 September 2026: https://taxguru.in/sebi/sebi-extends-accredited-investor-compliance-timeline-angel-funds-march-31-2027.html"
+   },
+   {
+    "claim": "An individual qualifies with an annual income of at least ₹2 crore, or a net worth of at least ₹7.5 crore, or an income of ₹1 crore with a net worth of ₹5 crore; the minimum commitment of ₹1 crore in an AIF does not apply to Accredited Investors.",
+    "basis": "SEBI Board memorandum, Proposals to review the Accredited Investor framework, 2026: https://www.sebi.gov.in/sebi_data/meetingfiles/oct-2026/1791434641117_1.pdf"
+   },
+   {
+    "claim": "Under the rules as amended in October 2026 and the circular of 5 November 2026, an eligible manager can also determine accreditation; the income and net worth tests continue and a securities market exposure of ₹5 crore or more also qualifies; key managerial personnel of an angel fund or its manager are an exception to the accredited investor rule.",
+    "basis": "Legal500, SEBI's Accredited Investor Framework 2026 (rules amended on 15 October 2026, circular of 5 November 2026): https://www.legal500.com/intelligence/india/corporate-commercial-law/sebis-accredited-investor-framework-2026-widening-access-to-private-capital"
+   },
+   {
+    "claim": "Key Management Personnel of the Angel Fund and its manager may also invest in the Angel Fund, even if they are not Accredited Investors.",
+    "basis": "SEBI Board memorandum, July 2025, paragraph 6.10: https://www.sebi.gov.in/sebi_data/meetingfiles/jul-2025/1751371728036_1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-56",
+  "point": "16.33",
+  "asOf": "2026-12-22",
+  "stem": "A company is building a school as its Corporate Social Responsibility (CSR) project. The work will go on for two more years, and a part of the CSR money for this year is unspent. What does the Companies Act, 2013 require the company to do with this money?",
+  "options": {
+   "a": "Give it to the Prime Minister's National Relief Fund within six months",
+   "b": "Add it to the profits kept in the company",
+   "c": "Return it to the shareholders as dividend",
+   "d": "Move it to a special bank account and spend it within three years"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The law looks at **why** the money is unspent. If it belongs to a project that is still going on, it goes to a separate account called the **Unspent CSR Account**. The company must then spend it on CSR within three financial years. Whatever is left after that goes to a fund named in Schedule VII of the Act.\n\n- **(a)** Six months is the limit for money that is **not** tied to a running project. That money has to go to a fund named in Schedule VII.\n- **(b), (c)** The company cannot keep CSR money or hand it to its owners.\n\nThe money must reach the special account within **30 days** of the end of the year. A Bill of March 2026 proposes 90 days instead, but it was not yet law on 22 December 2026. A company that spends more than it has to can count the extra amount towards later years.",
+  "facts": [
+   {
+    "claim": "Any amount remaining unspent for an ongoing project shall be transferred within thirty days from the end of the financial year to the Unspent Corporate Social Responsibility Account in a scheduled bank and spent within three financial years, failing which it goes to a Fund specified in Schedule VII; other unspent money goes to such a Fund within six months; excess spending may be set off.",
+    "basis": "Companies Act, 2013, section 135: https://ca2013.com/135-corporate-social-responsibility/"
+   },
+   {
+    "claim": "The Corporate Laws (Amendment) Bill, 2026 was introduced on 23 March 2026; the Joint Parliamentary Committee reported on 3 August 2026; it proposes changes to the CSR provisions.",
+    "basis": "PRS Legislative Research, The Corporate Laws (Amendment) Bill, 2026: https://prsindia.org/billtrack/the-corporate-laws-amendment-bill-2026"
+   },
+   {
+    "claim": "The Bill proposes to extend the time for moving unspent CSR money of ongoing projects to the Unspent CSR Account from 30 days to 90 days.",
+    "basis": "Cyril Amarchand Mangaldas, client alert, 31 March 2026: https://www.cyrilshroff.com/wp-content/uploads/2026/03/Client-Alert-The-Corporate-Laws-Amendment-Bill-2026.pdf"
+   },
+   {
+    "claim": "The Bill is listed for consideration and passing in the Winter Session of 2026.",
+    "basis": "PRS Legislative Research, Session Alert, Winter Session 2026: https://prsindia.org/sessiontrack/winter-session-2026/session-alert"
+   }
+  ]
+ },
+ {
+  "id": "n16-57",
+  "point": "16.33",
+  "asOf": "2026-12-22",
+  "stem": "With reference to green finance in India, consider the following statements:\n\n1. A firm in India that rates listed Indian companies on environmental, social and governance (ESG) matters for investors here has to register with the Securities and Exchange Board of India (SEBI).\n\n2. A good ESG rating does not mean that the company is likely to repay its loans on time.\n\n3. When a bank takes green deposits, an independent outside agency has to check each year how the money was used.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The common worry here is **greenwashing**, which means calling something green when it is not. Each regulator looks after its own area: SEBI for ratings and listed companies, and the RBI for banks.\n\n- **Statement 1: correct.** This rule came in July 2023.\n- **Statement 2: correct.** That is what a **credit rating** tells. A company can be clean and well run and still be deep in debt.\n- **Statement 3: correct.** The Reserve Bank of India (RBI) made this rule so that the word \"green\" is not misused.\n\nFalse green claims in advertisements are looked at by a third body, the **Central Consumer Protection Authority**. In December 2026, SEBI proposed separate and simpler rules for ESG rating firms. These are still a proposal.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to green finance in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A firm in India that rates listed Indian companies on environmental, social and governance (ESG) matters for investors here has to register with the Securities and Exchange Board of India (SEBI).",
+     "truth": true,
+     "why": "This rule came in July 2023."
+    },
+    {
+     "label": "2",
+     "text": "A good ESG rating does not mean that the company is likely to repay its loans on time.",
+     "truth": true,
+     "why": "That is what a **credit rating** tells. A company can be clean and well run and still be deep in debt."
+    },
+    {
+     "label": "3",
+     "text": "When a bank takes green deposits, an independent outside agency has to check each year how the money was used.",
+     "truth": true,
+     "why": "The Reserve Bank of India (RBI) made this rule so that the word \"green\" is not misused."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "ESG rating providers are regulated under Chapter IVA of the SEBI (Credit Rating Agencies) Regulations, 1999, with effect from 4 July 2023; credit ratings assess creditworthiness and the probability of default, while ESG ratings are multi-dimensional assessments; standalone regulations are proposed.",
+    "basis": "SEBI, Consultation paper on ESG Rating Providers, 10 December 2026: https://taxguru.in/sebi/sebi-proposes-standalone-esg-rating-providers-regulations-simplified-regulatory-framework.html"
+   },
+   {
+    "claim": "The regulations apply to a rating provider in India that rates Indian securities for users in India; it must hold a certificate from SEBI.",
+    "basis": "SEBI, FAQs on ESG Rating Providers: https://www.sebi.gov.in/sebi_data/faqfiles/jan-2025/1737114577492.pdf"
+   },
+   {
+    "claim": "The allocation of funds raised through green deposits during a financial year shall be subject to an annual independent third-party verification; greenwashing means marketing products as green when they do not meet the requirements.",
+    "basis": "RBI (Commercial Banks – Climate Finance and Management of Climate Change Risks) Directions, 2025, paragraph 15: https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=13138"
+   },
+   {
+    "claim": "The Central Consumer Protection Authority issued guidelines against greenwashing and misleading environmental claims.",
+    "basis": "PIB, 15 October 2024: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2064963"
+   }
+  ]
+ },
+ {
+  "id": "n16-58",
+  "point": "16.35",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Competition Act, 2002, consider the following statements:\n\n1. It is an offence under the Act for one company to dominate a market.\n\n2. An agreement among rival companies to fix prices is presumed to harm competition.\n\n3. A member of a cartel can get a lower penalty by giving full and true information about it.\n\n4. A merger above the limits set in the Act has, as a rule, to be notified before it takes effect.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 and 3 only",
+   "b": "2, 3 and 4 only",
+   "c": "1 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act deals with three things: **agreements** that harm competition, **abuse** of a dominant position, and **mergers** that would leave too little competition.\n\n- **Statement 1: not correct.** Being large is not wrong. Only the **abuse** of a dominant position is banned, for example, selling below cost to drive out rivals.\n- **Statement 2: correct.** Such a group is called a **cartel**. The harm is presumed, so it does not have to be proved first.\n- **Statement 3: correct.** Cartels are secret, so the law gives a member a reason to speak up. The information must also be **vital**, that is, of real use.\n- **Statement 4: correct.** The Competition Commission of India (CCI) checks whether it would harm competition.\n\n**What changed after the book:** since 10 September 2024, the price of the deal counts too. A deal above ₹2,000 crore needs approval if the company being bought has large operations in India, even if its assets and sales are small. This helps the CCI to look at deals for young digital firms. If the CCI passes no order in 150 days, the deal is taken as approved.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Competition Act, 2002, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is an offence under the Act for one company to dominate a market.",
+     "truth": false,
+     "why": "Being large is not wrong. Only the **abuse** of a dominant position is banned, for example, selling below cost to drive out rivals."
+    },
+    {
+     "label": "2",
+     "text": "An agreement among rival companies to fix prices is presumed to harm competition.",
+     "truth": true,
+     "why": "Such a group is called a **cartel**. The harm is presumed, so it does not have to be proved first."
+    },
+    {
+     "label": "3",
+     "text": "A member of a cartel can get a lower penalty by giving full and true information about it.",
+     "truth": true,
+     "why": "Cartels are secret, so the law gives a member a reason to speak up. The information must also be **vital**, that is, of real use."
+    },
+    {
+     "label": "4",
+     "text": "A merger above the limits set in the Act has, as a rule, to be notified before it takes effect.",
+     "truth": true,
+     "why": "The Competition Commission of India (CCI) checks whether it would harm competition."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Agreements between enterprises in similar trade, including cartels, that determine prices are presumed to have an appreciable adverse effect on competition; no enterprise shall abuse its dominant position; abuse includes predatory prices.",
+    "basis": "Competition Act, 2002, sections 3 and 4: https://www.cci.gov.in/images/legalframeworkact/en/the-competition-act-20021652103427.pdf"
+   },
+   {
+    "claim": "Section 46, as substituted in 2023: a lesser penalty may be imposed on a member of a cartel who has made a full and true disclosure that is vital.",
+    "basis": "Competition (Amendment) Act, 2023: https://prsindia.org/files/bills_acts/acts_parliament/2023/The%20Competition%20(Amendment)%20Act,%202023.pdf"
+   },
+   {
+    "claim": "A transaction whose value exceeds ₹2,000 crore is covered if the enterprise being acquired has substantial business operations in India; if no order is passed within 150 days, the combination is deemed to have been approved.",
+    "basis": "Competition (Amendment) Act, 2023: https://prsindia.org/files/bills_acts/acts_parliament/2023/The%20Competition%20(Amendment)%20Act,%202023.pdf"
+   },
+   {
+    "claim": "The deal value threshold came into force on 10 September 2024.",
+    "basis": "Business Standard, 11 September 2024: https://business-standard.com/industry/news/cci-tightens-oversight-on-digital-mergers-mandates-clearance-for-big-deals-124091100149_1.html"
+   }
+  ]
+ },
+ {
+  "id": "n16-59",
+  "point": "16.3",
+  "stem": "In a year, a company sells goods for ₹100 lakh that had cost it ₹70 lakh. It takes a loan of ₹50 lakh, pays ₹5 lakh as interest on it and buys land for ₹40 lakh. There are no other items. What is the result for the year?",
+  "options": {
+   "a": "A loss of ₹15 lakh",
+   "b": "A profit of ₹25 lakh",
+   "c": "A profit of ₹35 lakh",
+   "d": "A profit of ₹75 lakh"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Only **income and expenses** of the year go into the profit and loss account. What the company **owns and owes** goes into the balance sheet.\n\n- Sales: ₹100 lakh\n- Less the cost of the goods: ₹70 lakh\n- Less interest: ₹5 lakh\n- Profit: **₹25 lakh**\n\nThe loan is not income, because it has to be paid back. It is a **liability**. The land is not an expense, because the company still has it. It is an **asset**.\n\n- **(a)** treats the land as an expense.\n- **(c)** counts both the loan and the land.\n- **(d)** treats the loan as income.\n\nThis is why a company can make a profit and still run short of cash. The **cash flow statement** shows the money that came in and went out. There, the loan and the land are both counted. Land also differs from a machine: a machine wears out, so a part of its cost is charged each year as depreciation.",
+  "facts": [
+   {
+    "claim": "Revenue items form part of the trading and profit and loss account and capital items help in the preparation of the balance sheet; expenditure to acquire fixed assets is capital expenditure.",
+    "basis": "NCERT, Accountancy Part II, Class 11, chapter 8, Financial Statements I (reprint 2026-27): https://ncert.nic.in/textbook/pdf/keac201.pdf"
+   },
+   {
+    "claim": "The financial statement of a company includes a balance sheet, a profit and loss account and a cash flow statement.",
+    "basis": "Companies Act, 2013, section 2: https://ca2013.com/definitions/"
+   },
+   {
+    "claim": "The cash flow statement classifies flows under operating, investing and financing activities; purchase of fixed assets is an investing activity and borrowing is a financing activity.",
+    "basis": "NCERT, Accountancy Part II, Class 12, chapter 6, Cash Flow Statement: https://ncert.nic.in/textbook/pdf/leac206.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-60",
+  "point": "16.34",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the types of companies in India, consider the following statements:\n\n1. A Section 8 company, set up for charity or a similar aim, is not allowed to make a profit.\n\n2. A producer company shares its extra earnings among members mainly in proportion to the shares they hold.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The type of company decides **what happens to the profit**. An ordinary company can pay it out to its shareholders as dividend. These two types are different.\n\n- **Statement 1: not correct.** It can earn a profit, but it must use the money for its **aims**. It is not allowed to pay a dividend to its members.\n- **Statement 2: not correct.** It shares them in proportion to the **business** each member did with it, such as the crop each supplied. On the shares, members get only a limited return.\n\nA **producer company** is owned by primary producers, such as farmers. It works like a cooperative but is registered as a company. Its share of extra earnings is called a **patronage bonus** and can be paid in cash or in shares. A Section 8 company gets a licence and can leave the word \"Limited\" out of its name.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the types of companies in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Section 8 company, set up for charity or a similar aim, is not allowed to make a profit.",
+     "truth": false,
+     "why": "It can earn a profit, but it must use the money for its **aims**. It is not allowed to pay a dividend to its members."
+    },
+    {
+     "label": "2",
+     "text": "A producer company shares its extra earnings among members mainly in proportion to the shares they hold.",
+     "truth": false,
+     "why": "It shares them in proportion to the **business** each member did with it, such as the crop each supplied. On the shares, members get only a limited return."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A company registered under section 8 intends to apply its profits, if any, in promoting its objects and prohibits the payment of any dividend to its members; it is registered without the word Limited.",
+    "basis": "Companies Act, 2013, section 8: https://ca2013.com/formation-of-companies-with-charitable-objects-etc/"
+   },
+   {
+    "claim": "Every member of a Producer Company shall receive only a limited return on share capital; the surplus may be disbursed as patronage bonus in proportion to participation in the business, in cash or by allotment of equity shares.",
+    "basis": "Companies Act, 2013, section 378E: https://ca2013.com/section-378e/"
+   },
+   {
+    "claim": "The objects of a Producer Company relate to the primary produce of its members, and it shall deal primarily with the produce of its active members.",
+    "basis": "Companies Act, 2013, section 378B: https://ca2013.com/section-378b/"
+   }
+  ]
+ },
+ {
+  "id": "n16-61",
+  "point": "16.24",
+  "stem": "A business person puts a part of her own savings into a new firm that is just starting to sell its product. She takes shares in return and also guides the founders. She is best described as",
+  "options": {
+   "a": "an angel investor",
+   "b": "a venture capital fund",
+   "c": "a private equity fund",
+   "d": "a debenture holder"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "An **angel investor** is a person who puts **his or her own money** into a young firm in return for shares. The firm is new and has little to show, so a bank may not lend to it. Many angels also share their experience and contacts.\n\n- **(b)** A **venture capital** fund also buys shares in young firms, but it invests money that it has collected from **other people**. It usually comes in when the product is already gaining customers.\n- **(c)** A **private equity** fund also uses pooled money, but usually looks for larger and older firms with a steady record.\n- **(d)** A debenture holder **lends** money to a company and gets interest. She does not become an owner.\n\nA firm often meets the first three in this order as it grows, and may end with a **public issue** of shares. Early investors can then sell their shares. In **crowdfunding**, a large number of people each give a small amount, mostly through a website.",
+  "facts": [
+   {
+    "claim": "Angel investors are individuals who invest their money into high potential startups in return for equity; crowdfunding refers to raising money from a large number of people who each contribute a relatively small amount; venture capital funds are professionally managed investment funds that take equity in startups; private equity firms generally do not fund startups except fast-growing late-stage ones; an IPO can be an exit opportunity.",
+    "basis": "Startup India, Stages of startups and sources of funding: https://www.startupindia.gov.in/content/sih/en/reources/looking_for_funding.html"
+   },
+   {
+    "claim": "Debenture holders are creditors of the company and are paid interest.",
+    "basis": "NCERT, Business Studies, Class 11, chapter 8, Sources of Business Finance (reprint 2026-27): https://ncert.nic.in/textbook/pdf/kebs108.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n16-62",
+  "point": "16.26",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen households shift their savings from bank deposits to mutual funds, it can become costlier for banks to raise money.\n\n**Statement II:**  \nThe money that is shifted in this way goes out of the banking system.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A bank pays little on savings accounts, and families do not move this money often. When it goes to a mutual fund, it comes back to banks as the deposit of a fund or a company. These depositors ask for more interest and can take the money out quickly.\n\n- **Statement I: correct.** Banks lose cheap and steady deposits of families and have to depend more on **costlier** deposits and on short-term borrowing.\n- **Statement II: not correct.** The fund buys shares or bonds with it, and the seller gets the money in a **bank account**. The money only changes hands.\n\nSo the total money with banks may not change, but the **kind of deposit** does. This cuts the gap between what banks earn and what they pay. The Reserve Bank of India (RBI) said in June 2026 that a growing part of the money with banks comes from costlier fixed deposits, and less from current and savings accounts. When savings move from banks to markets on a large scale, it is a part of what is called **financialisation**.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When households shift their savings from bank deposits to mutual funds, it can become costlier for banks to raise money.",
+     "truth": true,
+     "why": "Banks lose cheap and steady deposits of families and have to depend more on **costlier** deposits and on short-term borrowing."
+    },
+    {
+     "label": "2",
+     "text": "The money that is shifted in this way goes out of the banking system.",
+     "truth": false,
+     "why": "The fund buys shares or bonds with it, and the seller gets the money in a **bank account**. The money only changes hands."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The movement of household savings beyond bank deposits towards capital market assets may not alter the aggregate funding available for banks, but it may change the character of deposits, having implications for the cost of funds and margins of banks.",
+    "basis": "RBI, speech of Deputy Governor M. Rajeshwar Rao, January 2025: https://www.rbi.org.in/Scripts/BS_SpeechesView.aspx?Id=1493"
+   },
+   {
+    "claim": "The liability profile of banks is shifting from low-cost current and savings accounts to higher-cost term deposits and certificates of deposit, as savers turn to equities and mutual funds; this alters the composition of deposits towards those that attract higher run-offs.",
+    "basis": "RBI, Financial Stability Report, June 2026, chapter I, paragraph 1.47: https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=1324"
    }
   ]
  }

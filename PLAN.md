@@ -5,8 +5,9 @@ that looks and works like the UPSC app (`../UPSC/pyq-app`). Built in 32 short st
 something you can open and use.
 
 Written 21 December 2026. **All 32 steps are done** (steps 16 to 32 on 22 December 2026): 753 new questions, the 222 UPSC
-questions and the timed tests are in the app. Open `Open Economy Practice.html`. What is left is one more check of the
-dated facts, about April 2027.
+questions and the timed tests are in the app. From 22 to 24 December 2026, 150 more questions were added on pillars 1
+and 2, which makes **903**. Open `Open Economy Practice.html`. What is left is one more check of the dated facts, about
+April 2027.
 
 ## What the index shows
 
@@ -14,14 +15,16 @@ The pillar is hidden in the chapter number: its first digit is the pillar.
 
 | Pillar | Chapters | Topics to cover | Topics that can change | UPSC questions 2016-2026 | New questions |
 |---|---|---|---|---|---|
-| 1. Money, Banking, Finance, Insurance | 10-19 | 182 | 82 | 84 | 225 |
-| 2. Budget, Tax, Finance Commission, GST, FRBM | 20-28 | 108 | 41 | 21 | 125 |
+| 1. Money, Banking, Finance, Insurance | 10-19 | 182 | 82 | 84 | 325 |
+| 2. Budget, Tax, Finance Commission, GST, FRBM | 20-28 | 108 | 41 | 21 | 175 |
 | 3. International Trade and BoP | 30-36 | 79 | 45 | 38 | 100 |
 | 4. Sectors, GDP, Inflation, Microeconomics | 40-49 | 122 | 69 | 45 | 150 |
 | 5. Infrastructure | 50-59 | 69 | 54 | 27 | 75 |
 | 6. HRD and Social Sector | 60-68 | 78 | 55 | 7 | 78 |
-| **Total** | **55** | **638** | **346** | **222** | **753** |
+| **Total** | **55** | **638** | **346** | **222** | **903** |
 
+- The 32 steps wrote 753 questions (225 on pillar 1 and 125 on pillar 2). The other 150 came later: 100 on pillar 1 and
+  50 on pillar 2. They follow the ideas UPSC asks, not the index, and are described under "The steps" below.
 - The index has 646 numbered topics. Eight are not question material (disclaimers, "Mains Answer Writing", "What
   next?"), which leaves 638.
 - The UPSC column counts only questions the UPSC app labels Economy. Step 1 read all 222 and put each in one chapter
@@ -269,6 +272,19 @@ Each question step is 25 questions and takes me about 15 to 20 minutes, writing 
 
 **After the steps, 22 December 2026:** a review of the whole app, and fixes from it. On a phone each statement is now printed once and in full, with its ✓ and ✗ beside it. Merging two devices keeps the notes, bookmarks and revision of both; a typed note is saved by itself; a corrected answer key marks the old answers again; discarding a test also undoes what it did to revision; and about ten smaller ones. Each fix has a test. Two explanations were corrected from the official texts: n62-14 (no upper limit on the loan; full interest help up to ₹4.5 lakh of income) and n66-3 (trainees of 16 or above in mines). Then the first 100 explanations, n10-1 to n14-13, were compared with their sources: no wrong fact was found, and two were made more exact, n10-13 (card details kept on file) and n10-18 (wallets that work at one company only). The second 100, n14-14 to n18-8, were compared in the same way: again no wrong fact, and four were made more exact, n16-10 (no trading halt for a move of 10 per cent after 2:30 p.m.), n17-2 (whole life plans that also pay at age 100), n18-2 (the share of the Central Government in the pension fund) and n18-3 (salary limit of ₹1 lakh). The other 553, n18-9 to n68-3, were compared the same way: every answer key was right, and twelve questions were corrected. One had a wrong fact: n34-1 (India also got a few IDA credits after it graduated in 2014). Four were out of date: n40B-9 (rice fortification paused since February 2026), n43-7 (name of the wage rules), n43-12 (Shram Suvidha 2.0) and n53-2 (new title of the Director-General). Seven were made more exact: n30-30 (exceptions for foreign companies that sell their own goods online), n32-20 (rupee settlement of non-deliverable forwards), n40B-6 (pulses bought up to 100 per cent), n40B-15 (basic duty and total duty), n42-3 (new section 4 of the Patents Act, not yet in force), n44-4 (the MSMED amendment of 2026), n51-5 (share of future losses under UDAY). All 753 have now been checked.
 
+**More questions on pillars 1 and 2, 22 to 24 December 2026:** 150 questions on the ideas UPSC asks most, in six steps of 25.
+The brief is in `PILLARS-1-2-PROMPT.md` and the list of ideas in `PILLARS-1-2-IDEAS.md`. Each step was written from opened
+sources, then solved blind and checked by a second AI, and corrected from its points. No old question was changed.
+
+| Step | What | Questions |
+|---|---|---|
+| A | Bonds and markets | n15-19 to n15-34, n16-42 to n16-50 |
+| B | Money and monetary policy | n10-26 to n10-33, n11-10 to n11-15, n12-27 to n12-34, n14-30 to n14-32 |
+| C | Banks and bad loans | n13-28 to n13-36, n14-33 to n14-44, n15-35, n19-17 to n19-19 |
+| D | Companies, insurance and pensions | n14-45, n14-46, n16-51 to n16-62, n17-18 to n17-22, n18-18 to n18-20, n19-20 to n19-22 |
+| E | Budget, deficits and States | n20-11 to n20-20, n23-9 to n23-12, n25-8, n26-6, n26-7, n27-26 to n27-32, n28-15 |
+| F | Taxes and black money | n21-16 to n21-25, n22-26 to n22-33, n24-18 to n24-24 |
+
 Before Prelims 2027, about April, the dated facts need one more check, because Budget 2027 will change some of them.
 
 **Pillar 1: likely to change first**
@@ -282,6 +298,13 @@ Before Prelims 2027, about April, the dated facts need one more check, because B
 | National Social Assistance Programme: new guidelines are due | n18-12, n18-13 |
 | Futures in seven farm goods are stopped until 31 March 2027 | n16-33 |
 | Tax rates in Budget 2027 | n16-32 |
+| Corporate Laws (Amendment) Bill, 2026, listed for passing in the Winter Session: a time limit and the buy-back limit | n16-56, n16-52 |
+| SEBI's review of short selling; ESG rating rules (comments open till 24 January 2027) | n16-50, n16-57 |
+| Cheque clearing: phase 2 of fast clearing is on hold | n10-31 |
+| Bank profit figure, when the Trend and Progress report for 2025-26 comes | n14-45 |
+| Project Nexus going live (target 2027); final Directions on wallets (draft of April 2026) | n10-32, n10-30 |
+| New rules from about April 2027: business correspondents, expected-loss provisions, leverage ratio; angel funds deadline of 31 March 2027 | n19-17, n14-34, n14-43, n16-55 |
+| More of the IBC (Amendment) Act, 2026 brought into force | n14-40, n14-41 |
 
 **Pillar 2: likely to change first**
 
@@ -295,6 +318,15 @@ Before Prelims 2027, about April, the dated facts need one more check, because B
 | Petrol and diesel under GST; taxes on tobacco and pan masala | n22-25, n22-4 |
 | Supreme Court: Kerala's case on borrowing; the case on "freebies" | n27-21, n27-23 |
 | 8th Pay Commission: report due by May 2027 | n25-5 |
+| Budget of 1 February 2027: rupee figures, Contingency Fund, three-year targets, debt of the Centre, cost sharing in centrally sponsored schemes | n20-18, n20-11, n20-16, n27-31, n28-15 |
+| Electricity (Amendment) Bill (a draft in 2025); new limits for Maharatna status | n25-8, n26-7 |
+| Export duties on diesel, petrol and aviation fuel: revised every fortnight, next about 1 January 2027 | n22-31 |
+| Excise duty on petrol and diesel (₹11.90 and ₹7.80 a litre since 27 March 2026) | n22-30 |
+| Safeguard duty on steel: 11.5% until 20 April 2027, then 11% | n22-29 |
+| GST Council's next meeting: rates; refunds under the inverted duty structure | n22-32, n22-27 |
+| Budget 2027: tax and GDP figures, cess, customs surcharge, tax on crypto assets, STT | n21-17, n22-33, n21-20, n22-26, n21-23, n21-25 |
+| Limits and counts in tax rules: country-by-country report (₹6,400 crore), significant economic presence (₹2 crore, 3 lakh users), advance pricing agreements signed | n24-20, n24-21, n24-19 |
+| Tax treaties: the Mauritius protocol is in force since 10 August 2026; other treaties may follow | n24-18 |
 
 **Pillar 3: likely to change first**
 
@@ -400,8 +432,9 @@ Before Prelims 2027, about April, the dated facts need one more check, because B
 ## Choices made for you (say so if you want any changed)
 
 - **A separate app** in this folder, not a new section in the live UPSC app. It can be moved in later.
-- **753 questions**: every topic covered at least once, with more where UPSC asks more. The first plan said 750;
-  pillar 6 has 78 topics, so it gets 78 questions and not 75.
+- **903 questions**: the first 753 cover every topic at least once, with more where UPSC asks more. The first plan said
+  750; pillar 6 has 78 topics, so it gets 78 questions and not 75. The other 150 are on pillars 1 and 2, which you asked
+  for on 22 December 2026.
 - **English**, like the UPSC app.
 - **Index order**, so practice follows your reading. Pillar 1 comes first and is also the one UPSC asks most.
 - **Nothing goes online** unless you ask. You asked for the code to be kept at

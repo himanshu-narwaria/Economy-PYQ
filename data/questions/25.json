@@ -494,5 +494,92 @@
     "basis": "Statements of Fiscal Policy as required under the FRBM Act, 2003, Ministry of Finance (Budget Division), February 2026: https://www.indiabudget.gov.in/doc/frbm1.pdf"
    }
   ]
+ },
+ {
+  "id": "n25-8",
+  "point": "25.1",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following:\n\n1. The Government pays gas companies so that poor families can buy a cooking gas cylinder for less.\n\n2. The Railways uses its earnings from goods trains to cover the loss on passenger trains.\n\n3. A Government college charges a fee below its cost, and tax money covers the rest.\n\nWhich of the above is/are an example of cross-subsidy?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A low price always has to be paid for by someone. Ask **who pays**. In an open or a hidden subsidy it is the taxpayer. In a cross-subsidy it is **another customer** of the same service.\n\n- **Case 1: not a cross-subsidy.** This is an **open** (explicit) subsidy. It is shown in the Budget as a payment.\n- **Case 2: cross-subsidy.** One group of users pays more so that **another group** can pay less.\n- **Case 3: not a cross-subsidy.** This is a **hidden** (implicit) subsidy. The service is sold below its cost.\n\nElectricity is the other well-known case. Factories and offices usually pay a higher price so that farmers and households can pay less. This raises the costs of the factories. The Electricity Act, 2003 therefore asks the regulators to **reduce** cross-subsidies. If a State Government wants to help a group of users, it has to pay the power company for it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "Which of the above is/are an example of cross-subsidy?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Government pays gas companies so that poor families can buy a cooking gas cylinder for less.",
+     "truth": false,
+     "why": "This is an **open** (explicit) subsidy. It is shown in the Budget as a payment."
+    },
+    {
+     "label": "2",
+     "text": "The Railways uses its earnings from goods trains to cover the loss on passenger trains.",
+     "truth": true,
+     "why": "One group of users pays more so that **another group** can pay less."
+    },
+    {
+     "label": "3",
+     "text": "A Government college charges a fee below its cost, and tax money covers the rest.",
+     "truth": false,
+     "why": "This is a **hidden** (implicit) subsidy. The service is sold below its cost."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Freight revenue cross-subsidises passenger services.",
+    "basis": "PRS Legislative Research, Demand for Grants 2026-27 Analysis, Railways: https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-railways"
+   },
+   {
+    "claim": "The government provides implicit subsidies through under-pricing of services like education and health, and extends subsidies explicitly on items such as food and fertilisers.",
+    "basis": "NCERT, Introductory Macroeconomics, Class 12, chapter 5, Government Budget and the Economy (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   },
+   {
+    "claim": "Cross-subsidy is a tariff mechanism where some consumer categories pay a higher price to subsidise others; typically, industrial and commercial consumers cross-subsidise residential and agricultural consumers; higher prices may make industries uncompetitive.",
+    "basis": "PRS Legislative Research, Discussion Paper, Power Distribution Sector: https://prsindia.org/billtrack/prs-products/discussion-paper-power-distribution-sector"
+   },
+   {
+    "claim": "The tariff should progressively reflect the cost of supply of electricity and reduce cross-subsidies.",
+    "basis": "Electricity Act, 2003, section 61: https://www.advocatekhoj.com/library/bareacts/electricity/61.php"
+   },
+   {
+    "claim": "If the State Government requires the grant of any subsidy to any class of consumers, it shall pay the amount to compensate the person affected.",
+    "basis": "Electricity Act, 2003, section 65: https://www.advocatekhoj.com/library/bareacts/electricity/65.php"
+   }
+  ]
  }
 ]

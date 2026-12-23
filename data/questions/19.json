@@ -1057,5 +1057,457 @@
     "basis": "RBI press release, 1 December 2025: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=61712"
    }
   ]
+ },
+ {
+  "id": "n19-17",
+  "point": "19.1",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements about the new rules on banks' business correspondents, in force from April 2027:\n\n1. The bank is not responsible to the customer for the mistakes of its correspondent.\n\n2. The same individual can be a correspondent of several banks at one time.\n\n3. An individual, such as a shopkeeper, can be a correspondent.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "3 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A business correspondent gives basic bank services **on behalf of a bank**, often in places with no bank branch nearby. For the customer, it is the bank that is serving.\n\n- **Statement 1: not correct.** The bank stays **fully responsible**. This must be written in its contract with the customer.\n- **Statement 2: not correct.** An individual must serve **one bank only**. A company that works through agents can serve more than one bank.\n- **Statement 3: correct.** It can be a person who is not an employee of the bank, or a body such as a company.\n\n**What changed after the book:** the Reserve Bank of India issued these rules on 15 December 2026. There will be two kinds of points. A banking outlet must open for at least four hours a day, five days a week. A banking touchpoint gives a short list of services, such as cash deposit and withdrawal, through a fully digital process. The separate class of business facilitators will end.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about the new rules on banks' business correspondents, in force from April 2027:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The bank is not responsible to the customer for the mistakes of its correspondent.",
+     "truth": false,
+     "why": "The bank stays **fully responsible**. This must be written in its contract with the customer."
+    },
+    {
+     "label": "2",
+     "text": "The same individual can be a correspondent of several banks at one time.",
+     "truth": false,
+     "why": "An individual must serve **one bank only**. A company that works through agents can serve more than one bank."
+    },
+    {
+     "label": "3",
+     "text": "An individual, such as a shopkeeper, can be a correspondent.",
+     "truth": true,
+     "why": "It can be a person who is not an employee of the bank, or a body such as a company."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Directions come into force on 1 April 2027. A bank may engage a natural person other than its own employee, or a juridical person; every natural person shall provide services exclusively on behalf of that bank; a juridical correspondent may serve one or more banks; engagement does not diminish the responsibility of the bank, and its responsibility for acts of omission and commission is part of contracts with the customer.",
+    "basis": "RBI (Commercial Banks – Branch Authorisation) Amendment Directions, 2026, 15 December 2026, paragraphs 87A to 87U: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0"
+   },
+   {
+    "claim": "A BC-BO provides services for at least four hours a day for at least five days a week; a BC-BT delivers only listed services, including cash deposits and withdrawals, through an end-to-end digital process; there shall be no separate category of business facilitator.",
+    "basis": "RBI (Commercial Banks – Branch Authorisation) Amendment Directions, 2026, 15 December 2026, paragraphs 87A to 87U: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0"
+   }
+  ]
+ },
+ {
+  "id": "n19-18",
+  "point": "19.1",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Lead Bank Scheme, consider the following statements:\n\n1. The lead bank of a district coordinates the work of banks and Government agencies there.\n\n2. In a district, only the lead bank can give priority sector loans.\n\n3. The scheme was already working when 14 banks were nationalised in July 1969.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The scheme follows an **area approach**. Each district is given to one bank, which finds the gaps in banking there and brings the others together to fill them.\n\n- **Statement 1: correct.** The aim is to widen access to banking and to raise lending to the priority sectors, such as farming and small business.\n- **Statement 2: not correct.** All banks there do so. The lead bank only **leads the planning**.\n- **Statement 3: not correct.** It began a few months **later**, in December 1969.\n\n**What changed after the book:** the Reserve Bank of India revised the scheme on 19 June 2026. In each of its districts, a lead bank must now have a Lead District Manager who works only on this scheme. The committees at the block, district and State levels continue.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Lead Bank Scheme, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The lead bank of a district coordinates the work of banks and Government agencies there.",
+     "truth": true,
+     "why": "The aim is to widen access to banking and to raise lending to the priority sectors, such as farming and small business."
+    },
+    {
+     "label": "2",
+     "text": "In a district, only the lead bank can give priority sector loans.",
+     "truth": false,
+     "why": "All banks there do so. The lead bank only **leads the planning**."
+    },
+    {
+     "label": "3",
+     "text": "The scheme was already working when 14 banks were nationalised in July 1969.",
+     "truth": false,
+     "why": "It began a few months **later**, in December 1969."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A Lead Bank in every district will coordinate the efforts of banks, government agencies and other institutions to improve credit flow to the priority sectors and promote financial inclusion; every Lead Bank shall appoint a Lead District Manager in each district where it has lead bank responsibility, to exclusively oversee the scheme; the scheme functions through a three-tier structure of block, district and State committees; it was introduced in December 1969.",
+    "basis": "RBI circular on the Lead Bank Scheme, RBI/2026-27/150, 19 June 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13521&Mode=0"
+   },
+   {
+    "claim": "The revised circular on the Lead Bank Scheme was issued on 19 June 2026.",
+    "basis": "RBI press release 2026-2027/502, 19 June 2026: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62980"
+   },
+   {
+    "claim": "The Lead Bank Scheme, with an area approach to banking, was introduced in December 1969; 14 banks were nationalised on 19 July 1969.",
+    "basis": "RBI History, chronology 1968 to 1985: https://rbi.org.in/scripts/chro_1968.aspx"
+   }
+  ]
+ },
+ {
+  "id": "n19-19",
+  "point": "19.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to self-help groups (SHGs) and joint liability groups (JLGs), consider the following statements:\n\n1. An SHG can open a savings account in a bank even if it is not registered.\n\n2. The bank loan to an SHG is linked to its savings.\n\n3. In a JLG, each member is liable if another member does not repay.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An SHG is first a **savings** group, and the loan comes later. A JLG is formed mainly to get a **loan**.\n\n- **Statement 1: correct.** It must be a group that encourages its members to save.\n- **Statement 2: correct.** A bank may lend from one to **four times** the savings, and more to a mature group.\n- **Statement 3: correct.** The members give a **joint guarantee**, which takes the place of security.\n\nA JLG usually has 4 to 10 members who do similar work, such as tenant farmers without papers for their land. The size of its loan depends on what the members need, not on how much they have saved.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to self-help groups (SHGs) and joint liability groups (JLGs), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An SHG can open a savings account in a bank even if it is not registered.",
+     "truth": true,
+     "why": "It must be a group that encourages its members to save."
+    },
+    {
+     "label": "2",
+     "text": "The bank loan to an SHG is linked to its savings.",
+     "truth": true,
+     "why": "A bank may lend from one to **four times** the savings, and more to a mature group."
+    },
+    {
+     "label": "3",
+     "text": "In a JLG, each member is liable if another member does not repay.",
+     "truth": true,
+     "why": "The members give a **joint guarantee**, which takes the place of security."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "SHGs, registered or unregistered, which promote the savings habit are eligible to open savings bank accounts; savings linked loans may vary from a ratio of 1:1 to 1:4, and beyond four times for matured SHGs.",
+    "basis": "RBI, Master Circular on SHG-Bank Linkage Programme, 1 April 2025: https://rbi.org.in/SCRIPTS/BS_CircularIndexDisplay.aspx?Id=12805"
+   },
+   {
+    "claim": "A JLG is an informal group of 4 to 10 individuals who come together for a bank loan against mutual guarantee; all members are jointly and severally liable; the loan should be related to credit needs and not to the quantum of saving.",
+    "basis": "RBI circular with NABARD guidelines on Joint Liability Groups, 13 November 2014: https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=9336"
+   },
+   {
+    "claim": "JLGs are groups of small, marginal and tenant farmers and the asset-less poor who do not have proper title to their farmland.",
+    "basis": "NABARD, micro credit programmes: https://www.nabard.org/content.aspx?id=477"
+   }
+  ]
+ },
+ {
+  "id": "n19-20",
+  "point": "19.11",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following reports:\n\n1. Economic Survey\n\n2. Financial Stability Report\n\n3. Report on Trend and Progress of Banking in India\n\n4. Report on Currency and Finance\n\nHow many of the above are brought out by the Reserve Bank of India (RBI)?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The RBI looks after money and banks, so reports on **banks and the financial system** come from it. The yearly report on the **whole economy** comes from the Government.\n\n- **Report 1: not brought out by the RBI.** It comes from the **Ministry of Finance** and is placed before Parliament.\n- **Report 2: brought out by the RBI.** It looks at the risks to the whole financial system.\n- **Report 3: brought out by the RBI.** The Banking Regulation Act, 1949 requires this report.\n- **Report 4: brought out by the RBI.** It takes up one theme at a time. The theme for 2023-24 was the digital revolution in India.\n\nTwo names are easy to mix up. The Financial Stability Report is Indian. The **Global** Financial Stability Report comes from the International Monetary Fund (IMF). The Indian report gives the joint view of a sub-committee of the Financial Stability and Development Council.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following reports:",
+   "ask": "How many of the above are brought out by the Reserve Bank of India (RBI)?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Economic Survey",
+     "truth": false,
+     "why": "It comes from the **Ministry of Finance** and is placed before Parliament."
+    },
+    {
+     "label": "2",
+     "text": "Financial Stability Report",
+     "truth": true,
+     "why": "It looks at the risks to the whole financial system."
+    },
+    {
+     "label": "3",
+     "text": "Report on Trend and Progress of Banking in India",
+     "truth": true,
+     "why": "The Banking Regulation Act, 1949 requires this report."
+    },
+    {
+     "label": "4",
+     "text": "Report on Currency and Finance",
+     "truth": true,
+     "why": "It takes up one theme at a time. The theme for 2023-24 was the digital revolution in India."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Economic Survey 2025-26 was tabled in Parliament by the Union Finance Minister; it is a release of the Ministry of Finance.",
+    "basis": "PIB, Highlights: Economic Survey 2025-26, 29 January 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219907"
+   },
+   {
+    "claim": "The RBI released the Financial Stability Report, June 2026, which reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council.",
+    "basis": "RBI press release, 30 June 2026: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63050"
+   },
+   {
+    "claim": "The RBI released the Report on Trend and Progress of Banking in India 2024-25 in compliance with section 36(2) of the Banking Regulation Act, 1949.",
+    "basis": "RBI press release, 29 December 2025: https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=61902"
+   },
+   {
+    "claim": "The RBI released the Report on Currency and Finance for 2023-24, with the theme India's Digital Revolution.",
+    "basis": "RBI press release, 29 July 2024: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58384"
+   },
+   {
+    "claim": "The Global Financial Stability Report is a report of the International Monetary Fund.",
+    "basis": "RBI, Financial Stability Report, June 2026, chapter I, notes 2 and 5: https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=1324"
+   }
+  ]
+ },
+ {
+  "id": "n19-21",
+  "point": "19.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Stand-Up India scheme, consider the following statements:\n\n1. Its loans are for setting up a new enterprise, not for expanding an old one.\n\n2. The Union Cabinet has approved its continuation up to March 2031.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The scheme helps **women, Scheduled Castes and Scheduled Tribes** to start a business with a bank loan. The loan is above ₹10 lakh and up to ₹1 crore, and can cover up to 85 per cent of the cost of the project.\n\n- **Statement 1: correct.** Such an enterprise is called a **greenfield** enterprise. It can be in manufacturing, services, trading or activities allied to farming.\n- **Statement 2: correct.** The approval came on 11 November 2026.\n\n**What changed after the book:** the scheme began in April 2016, and its earlier period ended in March 2025. It has now been continued, with a target of 2.5 lakh more borrowers. A **credit guarantee** covers 85 per cent of the loan, so the bank loses less if the borrower fails. Under the MUDRA scheme, loans go up to ₹20 lakh, but the last ₹10 lakh is only for those who have repaid an earlier loan of the Tarun type.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Stand-Up India scheme, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its loans are for setting up a new enterprise, not for expanding an old one.",
+     "truth": true,
+     "why": "Such an enterprise is called a **greenfield** enterprise. It can be in manufacturing, services, trading or activities allied to farming."
+    },
+    {
+     "label": "2",
+     "text": "The Union Cabinet has approved its continuation up to March 2031.",
+     "truth": true,
+     "why": "The approval came on 11 November 2026."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Union Cabinet approved the continuation of the Stand-Up India Scheme for 5 years up to 31.03.2031; eligible borrowers are women, SC and ST entrepreneurs setting up new or greenfield enterprises; loans are above ₹10 lakh and up to ₹1 crore, up to 85 per cent of the project cost; guarantee coverage is 85 per cent; the target is an additional 2.5 lakh entrepreneurs; the scheme was launched in April 2016.",
+    "basis": "PIB, Cabinet approves Continuation of Stand-Up India Scheme, 11 November 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334978"
+   },
+   {
+    "claim": "The scheme was launched in April 2016 and came to an end in March 2025.",
+    "basis": "Akashvani News, reply of the Finance Minister in the Lok Sabha, 16 March 2026: https://www.newsonair.gov.in/fm-nirmala-sitharaman-announces-revamped-stand-up-india-scheme-for-sc-st-and-women-entrepreneurs"
+   },
+   {
+    "claim": "The new Tarun Plus category gives loans above ₹10 lakh and up to ₹20 lakh to those who have availed and successfully repaid loans under the Tarun category.",
+    "basis": "PIB, MUDRA loan limit doubled: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2069170"
+   }
+  ]
+ },
+ {
+  "id": "n19-22",
+  "point": "19.9",
+  "asOf": "2026-12-22",
+  "stem": "A person has not used a savings account in a commercial bank for more than ten years. With reference to the money in it, consider the following statements:\n\n1. It has become the income of the bank.\n\n2. The person can still get it back with interest.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The money in a bank account belongs to the depositor, even if it is forgotten. Moving it to the Fund changes **who holds it**, not who owns it.\n\n- **Statement 1: not correct.** The bank must send it to the **Depositor Education and Awareness Fund**, which is kept by the Reserve Bank of India (RBI).\n- **Statement 2: correct.** There is **no last date** for a claim. The person asks the bank, the bank pays, and the bank then gets the amount from the Fund.\n\nThe legal heirs can claim the money of a depositor who has died. A fixed deposit is moved ten years after it falls due and is not claimed. The Fund now pays interest at 3 per cent a year on accounts that earn interest. The Fund also pays for teaching depositors and protecting their interests.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A person has not used a savings account in a commercial bank for more than ten years. With reference to the money in it, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It has become the income of the bank.",
+     "truth": false,
+     "why": "The bank must send it to the **Depositor Education and Awareness Fund**, which is kept by the Reserve Bank of India (RBI)."
+    },
+    {
+     "label": "2",
+     "text": "The person can still get it back with interest.",
+     "truth": true,
+     "why": "There is **no last date** for a claim. The person asks the bank, the bank pays, and the bank then gets the amount from the Fund."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A bank shall credit to the Fund the balance in any deposit account which has not been operated upon for ten years or more, or any amount remaining unclaimed for ten years or more; on demand the bank shall repay the depositor or legal heirs with interest, if applicable, and claim a refund from the Fund; the interest rate is 3 per cent from 11 May 2021; expenditure on depositors' education, awareness and interests is charged to the Fund.",
+    "basis": "RBI (Commercial Banks – Miscellaneous) Directions, 2025, chapter III: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13136"
+   },
+   {
+    "claim": "There is no specific time limit for claiming a refund.",
+    "basis": "RBI, FAQs on the Depositor Education and Awareness Fund Scheme, 2014: https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQonDEAFundScheme2014_05032024.pdf"
+   }
+  ]
  }
 ]

@@ -1231,5 +1231,369 @@
     "basis": "IRDAI press release, 15 December 2026, Bima Sugam commences insurance transactions: https://irdai.gov.in/press-releases/-/document_library/TEkaJIufHX2N/view_file/10139400"
    }
   ]
+ },
+ {
+  "id": "n17-18",
+  "point": "17.6",
+  "stem": "Consider the following pairs:\n\n|  | Principle of insurance | Case |\n| --- | --- | --- |\n| 1. | Insurable interest | A bank insures a house that is mortgaged to it |\n| 2. | Indemnity | A shop insured for ₹5 lakh has a fire loss of ₹3 lakh and gets ₹5 lakh |\n| 3. | Subrogation | After paying for a stolen car, the insurer gets the right to it |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 only",
+   "b": "3 only",
+   "c": "1 and 2 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "The aim of these rules is that insurance should **make good a loss and not give a gain**. If people could gain from a fire, some would start one.\n\n- **Pair 1: correct.** The bank does not own the house, but it would **lose money** if the house were destroyed.\n- **Pair 2: not correct.** Under this principle, only the **actual loss** is paid, which is ₹3 lakh here. ₹5 lakh is the upper limit.\n- **Pair 3: correct.** The insurer steps into the place of the owner. So if the car is found, it belongs to the insurer.\n\nIndemnity does **not** apply to life insurance, because a life cannot be valued in money. So the sum is fixed in advance. A fourth principle is **utmost good faith**: the buyer must tell the insurer all important facts, such as an old illness. If the buyer hides one, the insurer can cancel the contract.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Insurable interest – A bank insures a house that is mortgaged to it",
+     "truth": true,
+     "why": "The bank does not own the house, but it would **lose money** if the house were destroyed."
+    },
+    {
+     "label": "2",
+     "text": "Indemnity – A shop insured for ₹5 lakh has a fire loss of ₹3 lakh and gets ₹5 lakh",
+     "truth": false,
+     "why": "Under this principle, only the **actual loss** is paid, which is ₹3 lakh here. ₹5 lakh is the upper limit."
+    },
+    {
+     "label": "3",
+     "text": "Subrogation – After paying for a stolen car, the insurer gets the right to it",
+     "truth": true,
+     "why": "The insurer steps into the place of the owner. So if the car is found, it belongs to the insurer."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   },
+   "columns": [
+    "Principle of insurance",
+    "Case"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The insured must have a pecuniary interest in the subject matter and need not be its owner; under indemnity the insured is put in the same position as before the loss and recovers the actual loss within the sum insured; under subrogation the insurer stands in the place of the insured after settling the claim, including for lost property being recovered; indemnity does not apply to life insurance; failure to disclose material facts makes the contract voidable by the insurer.",
+    "basis": "NCERT, Business Studies, Class 11, chapter 4, Business Services (reprint 2026-27): https://ncert.nic.in/textbook/pdf/kebs104.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n17-19",
+  "point": "17.9",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following risks:\n\n1. Damage to a person's own car in an accident\n\n2. Harm to the public from a factory that handles a listed hazardous chemical\n\n3. Loss of deposits when a co-operative bank fails\n\n4. Loss of the crop of a farmer who has taken a crop loan\n\nHow many of the above must be insured against under the law in India?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The law steps in when **other people** can be hurt, such as people on the road, neighbours of a factory or depositors. It mostly leaves people free to decide about their own property.\n\n- **Risk 1: not compulsory.** The law only wants cover for harm to **others**, called third-party insurance. Cover for one's own car is a choice.\n- **Risk 2: compulsory.** The **Public Liability Insurance Act, 1991** makes the owner take a policy before the work starts.\n- **Risk 3: compulsory.** No bank can leave deposit insurance. It covers up to ₹5 lakh for each depositor in a bank, and the bank pays the premium.\n- **Risk 4: not compulsory.** The Pradhan Mantri Fasal Bima Yojana is **voluntary** for all farmers.\n\nThe policy for a vehicle must cover death or injury of other people and damage to their property. The Public Liability Insurance Act came after the Bhopal gas disaster of 1984. Under it, the victims get relief without having to prove that anyone was at fault.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following risks:",
+   "ask": "How many of the above must be insured against under the law in India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Damage to a person's own car in an accident",
+     "truth": false,
+     "why": "The law only wants cover for harm to **others**, called third-party insurance. Cover for one's own car is a choice."
+    },
+    {
+     "label": "2",
+     "text": "Harm to the public from a factory that handles a listed hazardous chemical",
+     "truth": true,
+     "why": "The **Public Liability Insurance Act, 1991** makes the owner take a policy before the work starts."
+    },
+    {
+     "label": "3",
+     "text": "Loss of deposits when a co-operative bank fails",
+     "truth": true,
+     "why": "No bank can leave deposit insurance. It covers up to ₹5 lakh for each depositor in a bank, and the bank pays the premium."
+    },
+    {
+     "label": "4",
+     "text": "Loss of the crop of a farmer who has taken a crop loan",
+     "truth": false,
+     "why": "The Pradhan Mantri Fasal Bima Yojana is **voluntary** for all farmers."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No person shall use a motor vehicle in a public place unless there is a policy against third party risks; the policy must insure against liability for death or bodily injury to any person or damage to any property of a third party.",
+    "basis": "Motor Vehicles Act, 1988, sections 146 and 147, in the words of the Motor Vehicles (Amendment) Bill, 2019 that replaced them: https://prsindia.org/files/bills_acts/bills_parliament/2019/Motor%20Vehicles%20(Amendment)%20Bill,%202019.pdf"
+   },
+   {
+    "claim": "Every owner shall take out, before he starts handling any hazardous substance, one or more insurance policies against liability to give relief.",
+    "basis": "Public Liability Insurance Act, 1991, section 4: https://www.advocatekhoj.com/library/bareacts/publicliabilityinsurance/4.php"
+   },
+   {
+    "claim": "In a claim for relief the claimant is not required to establish that the harm was due to any wrongful act, neglect or default of any person.",
+    "basis": "Public Liability Insurance Act, 1991, section 3: https://www.advocatekhoj.com/library/bareacts/publicliabilityinsurance/3.php"
+   },
+   {
+    "claim": "Regulation of toxic substances in India is largely a response to the Bhopal gas tragedy of December 1984, which underscored the need for a simple compensation regime; the Public Liability Insurance Act, 1991 followed.",
+    "basis": "Ministry of Environment, Forest and Climate Change, affidavit before the National Green Tribunal in OA No. 86 of 2020: https://www.greentribunal.gov.in/sites/default/files/news_updates/AFFFIDAVIT%20BY%20MOEF%20&%20CC%20IN%20OA%20NO.%2086%20of%202020%20(EARLIER%20I.A.%20No.%20154%20of%202020%20IN%20OA%20No.%2073%20of%202020)%20GYAN%20PRAKASH%20VS%20MOEF%20&%20CC.pdf"
+   },
+   {
+    "claim": "The deposit insurance scheme is compulsory and no bank can withdraw from it; all co-operative banks are covered; each depositor in a bank is insured up to a maximum of ₹5 lakh; the insured bank bears the premium.",
+    "basis": "DICGC, FAQs: https://dicgc.org.in/FAQs"
+   },
+   {
+    "claim": "The Pradhan Mantri Fasal Bima Yojana is voluntary for the States as well as farmers.",
+    "basis": "PIB, New risks covered under Pradhan Mantri Fasal Bima Yojana, 22 December 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353221"
+   }
+  ]
+ },
+ {
+  "id": "n17-20",
+  "point": "17.9",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Insurance cover | What it pays for |\n| --- | --- | --- |\n| 1. | Fidelity guarantee insurance | Loss when an employee steals or cheats |\n| 2. | Key person insurance | Injury to any worker of a factory |\n| 3. | Trade credit insurance | Loss when a buyer does not pay for goods sold on credit |\n| 4. | Freight insurance | Loss of the goods carried by a ship |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "To know what a cover pays for, ask **who loses money, and why**. In three of these covers it is an employer, a seller or a shipping company. In key person insurance it is the business.\n\n- **Pair 1: correct.** \"Fidelity\" means being faithful. The policy covers **dishonest staff**.\n- **Pair 2: not correct.** It pays the business when **a person it depends on**, such as a founder or a chief scientist, dies.\n- **Pair 3: correct.** It helps a seller to give buyers time to pay.\n- **Pair 4: not correct.** That is **cargo** insurance. Freight is the charge for carrying goods, which the shipping company loses if the goods do not arrive.\n\nIn a **surety bond**, an insurer promises to pay the owner of a project if the contractor does not finish the work. Government buyers can accept it in place of a bank guarantee. In marine insurance, the cover for the ship itself is called **hull** insurance.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Fidelity guarantee insurance – Loss when an employee steals or cheats",
+     "truth": true,
+     "why": "\"Fidelity\" means being faithful. The policy covers **dishonest staff**."
+    },
+    {
+     "label": "2",
+     "text": "Key person insurance – Injury to any worker of a factory",
+     "truth": false,
+     "why": "It pays the business when **a person it depends on**, such as a founder or a chief scientist, dies."
+    },
+    {
+     "label": "3",
+     "text": "Trade credit insurance – Loss when a buyer does not pay for goods sold on credit",
+     "truth": true,
+     "why": "It helps a seller to give buyers time to pay."
+    },
+    {
+     "label": "4",
+     "text": "Freight insurance – Loss of the goods carried by a ship",
+     "truth": false,
+     "why": "That is **cargo** insurance. Freight is the charge for carrying goods, which the shipping company loses if the goods do not arrive."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Insurance cover",
+    "What it pays for"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The policy covers the employer in respect of any direct financial loss as a result of employees' dishonesty.",
+    "basis": "New India Assurance, Fidelity Guarantee Insurance: https://newindia.co.in/fidelity-guarantee-insurance"
+   },
+   {
+    "claim": "If the insured key person dies during the policy term, the insurer pays the policy benefit to the business.",
+    "basis": "Tata AIA Life Insurance, Keyman insurance: https://www.tataaia.com/blogs/life-insurance/what-are-the-advantages-of-keyman-insurance-policy.html"
+   },
+   {
+    "claim": "Trade credit insurance protects businesses against the risk of non-payment for goods and services by buyers.",
+    "basis": "IRDAI (Trade Credit Insurance) Guidelines, 2021: https://taxguru.in/?p=786100"
+   },
+   {
+    "claim": "Marine insurance covers the ship or hull, the cargo and the freight; freight insurance reimburses the shipping company for the loss of freight.",
+    "basis": "NCERT, Business Studies, Class 11, chapter 4, Business Services (reprint 2026-27): https://ncert.nic.in/textbook/pdf/kebs104.pdf"
+   },
+   {
+    "claim": "Insurance Surety Bonds were added to the forms in which bid security and performance security may be accepted in government purchases.",
+    "basis": "Department of Expenditure, office memorandum of 2 February 2022: https://www.staffnews.in/2022/02/amendment-to-general-financial-rules-gfr-2017.html"
+   },
+   {
+    "claim": "A performance bond protects the obligee if the contractor fails to perform the bonded contract.",
+    "basis": "IRDAI (Surety Insurance Contracts) Guidelines, 2022: https://taxguru.in/?p=800363"
+   }
+  ]
+ },
+ {
+  "id": "n17-21",
+  "point": "17.10",
+  "stem": "Insurer A has insured a factory for ₹100 crore and has passed on 60 per cent of the risk to reinsurer B. A fire causes a loss of ₹50 crore, which the policy fully covers. If B has failed and cannot pay, how much must A pay the factory?",
+  "options": {
+   "a": "₹20 crore",
+   "b": "₹30 crore",
+   "c": "₹50 crore",
+   "d": "₹100 crore"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**Reinsurance** is insurance for insurers. A pays B to share the risk. But there are **two separate contracts**: one between the factory and A, and the other between A and B. The factory has no contract with B. So A must pay the full loss of **₹50 crore**.\n\n- **(a)** ₹20 crore is what A would bear **in the end** if B paid its share of ₹30 crore.\n- **(b)** ₹30 crore is the share of B, which is 60 per cent of ₹50 crore. A can ask B for it, but that is not the concern of the factory.\n- **(d)** ₹100 crore is the sum insured. An insurer pays only the actual loss.\n\nAn insurer buys reinsurance so that one big disaster does not ruin it. But as this case shows, reinsurance helps only if the reinsurer itself is strong. A reinsurer can also pass on a part of its own risk. This is called **retrocession**.",
+  "facts": [
+   {
+    "claim": "With reinsurance, the original risk remains with the insurer, who is liable for any claims arising from the original policy; no obligations to the insured under the primary contract are transferred to the reinsurers; a reinsurer may retrocede part of the risk.",
+    "basis": "UK Government, HMRC manual, Types of insurance: reinsurance: https://www.gov.uk/hmrc-internal-manuals/vat-insurance/vatins3220"
+   },
+   {
+    "claim": "In fire insurance the insured can recover only the actual amount of loss, subject to the maximum amount for which the subject matter is insured.",
+    "basis": "NCERT, Business Studies, Class 11, chapter 4, Business Services (reprint 2026-27): https://ncert.nic.in/textbook/pdf/kebs104.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n17-22",
+  "point": "17.9",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Pradhan Mantri Fasal Bima Yojana (PMFBY), consider the following statements:\n\n1. When there is a drought, the loss is measured separately on each farm.\n\n2. When hail damages a crop, the loss is measured on the farm that was insured.\n\n3. A State is free not to take part in the scheme.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The scheme works mainly on an **area approach**. The actual yield of an area is compared with its normal level, called the threshold yield. If it is lower, every insured farmer there gets a payment.\n\n- **Statement 1: not correct.** A drought hits a wide region, so the loss is worked out for a whole **area**, such as a village panchayat. All insured farmers in it are treated alike.\n- **Statement 2: correct.** Hail can damage one farm but not the next. The same rule applies to a landslide or a cloudburst (very heavy rain in a short time).\n- **Statement 3: correct.** It is voluntary for the States as well as for farmers. Some States left it and came back later.\n\nThis saves the cost of visiting lakhs of fields. The weakness is that a farmer with a bad crop in a good area may get nothing. The yield is found by **crop cutting experiments**, in which the crop on small sample plots is cut and weighed. Data from satellites is now used as well.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Pradhan Mantri Fasal Bima Yojana (PMFBY), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When there is a drought, the loss is measured separately on each farm.",
+     "truth": false,
+     "why": "A drought hits a wide region, so the loss is worked out for a whole **area**, such as a village panchayat. All insured farmers in it are treated alike."
+    },
+    {
+     "label": "2",
+     "text": "When hail damages a crop, the loss is measured on the farm that was insured.",
+     "truth": true,
+     "why": "Hail can damage one farm but not the next. The same rule applies to a landslide or a cloudburst (very heavy rain in a short time)."
+    },
+    {
+     "label": "3",
+     "text": "A State is free not to take part in the scheme.",
+     "truth": true,
+     "why": "It is voluntary for the States as well as for farmers. Some States left it and came back later."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The scheme is mainly implemented on an area approach, with claims based on the shortfall in actual yield against threshold yield, using crop cutting experiments and technology based yield estimates; losses due to hailstorm, landslide, inundation, cloudburst and natural fire are calculated on individual insured farm basis.",
+    "basis": "PIB, Climate risk and crop insurance, 24 July 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289028"
+   },
+   {
+    "claim": "The scheme is voluntary for the States as well as farmers.",
+    "basis": "PIB, New risks covered under Pradhan Mantri Fasal Bima Yojana, 22 December 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353221"
+   },
+   {
+    "claim": "States should notify the village, village panchayat or an equivalent unit as the insurance unit for major crops.",
+    "basis": "Ministry of Agriculture, Revised Operational Guidelines of PMFBY, paragraph 7.2.1: https://pmfby.gov.in/pdf/Revised_Operational_Guidelines.pdf"
+   },
+   {
+    "claim": "Andhra Pradesh, Jharkhand, West Bengal and Bihar rejoined or decided to rejoin the scheme.",
+    "basis": "PIB, Pradhan Mantri Fasal Bima Yojana: Affordable crop insurance for every farmer, 29 August 2026: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9735_20260829_18493301.pdf"
+   }
+  ]
  }
 ]

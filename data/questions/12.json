@@ -1743,5 +1743,485 @@
     "basis": "PTI in Deccan Herald, 12 December 2022: https://www.deccanherald.com/business/government-not-to-make-public-rbi-report-stating-reasons-for-breach-of-inflation-target-for-3-quarters-1170992.html; Business Today, 12 December 2022: https://www.businesstoday.in/latest/economy/story/rbis-report-on-breach-of-inflation-target-for-three-straight-quarters-not-to-be-made-public-govt-356070-2022-12-12"
    }
   ]
+ },
+ {
+  "id": "n12-27",
+  "point": "12.3",
+  "stem": "Consider the following:\n\n1. Companies pay advance tax to the Government.\n\n2. People take out cash before Diwali.\n\n3. The Government pays salaries and pensions.\n\n4. Banks buy new government bonds at an auction.\n\nHow many of the above reduce the liquidity of the banking system, other things remaining the same?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Liquidity here means the spare funds of banks. It falls when money goes **to the Government or into the pockets of people**, and rises when it comes back.\n\n- **Item 1: reduces it.** The money leaves the banks and goes to the account of the Government with the Reserve Bank of India (RBI).\n- **Item 2: reduces it.** Banks have to hand over notes, so their funds go down.\n- **Item 3: increases it.** Money comes **into** the bank accounts of the people.\n- **Item 4: reduces it.** The banks pay the Government, whose account is with the RBI.\n\nSuch gaps are often seasonal. The RBI meets a short gap by lending to banks for a few days, for example through repo auctions in which banks bid the interest rate they will pay.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "How many of the above reduce the liquidity of the banking system, other things remaining the same?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Companies pay advance tax to the Government.",
+     "truth": true,
+     "why": "The money leaves the banks and goes to the account of the Government with the Reserve Bank of India (RBI)."
+    },
+    {
+     "label": "2",
+     "text": "People take out cash before Diwali.",
+     "truth": true,
+     "why": "Banks have to hand over notes, so their funds go down."
+    },
+    {
+     "label": "3",
+     "text": "The Government pays salaries and pensions.",
+     "truth": false,
+     "why": "Money comes **into** the bank accounts of the people."
+    },
+    {
+     "label": "4",
+     "text": "Banks buy new government bonds at an auction.",
+     "truth": true,
+     "why": "The banks pay the Government, whose account is with the RBI."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Liquidity tightened on account of the build-up of government cash balances due to advance tax and GST payments and festival-related currency outgo; government spending augmented surplus liquidity; the RBI conducted variable rate repo operations to ease the stress.",
+    "basis": "RBI Annual Report 2023-24, chapter III, paragraphs III.2 and III.17 to III.20: https://rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1403"
+   },
+   {
+    "claim": "The RBI accepts money for the account of the Central Government and makes payments up to the amount standing to its credit.",
+    "basis": "Reserve Bank of India Act, 1934, section 20: https://www.advocatekhoj.com/library/bareacts/reservebankofindia/20.php"
+   }
+  ]
+ },
+ {
+  "id": "n12-28",
+  "point": "12.6",
+  "stem": "In one year, a central bank raises its policy rate from 5 to 6 per cent, while expected inflation rises from 3 to 5 per cent. Which one of the following is correct?",
+  "options": {
+   "a": "The real policy rate has risen, so policy has become tighter",
+   "b": "The real policy rate has fallen, so policy has become looser",
+   "c": "The real policy rate has not changed, as both have risen",
+   "d": "The real policy rate has become negative, so savers lose"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The real rate is the policy rate **minus inflation**.\n\n- **Before:** 5 − 3 = 2 per cent.\n- **After:** 6 − 5 = 1 per cent.\n\nInflation rose by more than the policy rate. So the rate went up on paper, but in real terms it **came down**, and borrowing became cheaper.\n\nThis is why a central bank that wants to control inflation has to raise its rate, over time, by **more** than the lasting rise in inflation.\n\nOption (d) would be right if expected inflation were above 6 per cent. Savers then lose, because prices rise faster than their savings, and borrowers gain.",
+  "facts": [
+   {
+    "claim": "Real interest rate = nominal interest rate − inflation; with a nominal rate of 2.5 per cent and inflation of 3 per cent, the real return is −0.5 per cent.",
+    "basis": "European Central Bank, What is the difference between nominal and real interest rates?: https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/nominal_and_real_interest_rates.en.html"
+   },
+   {
+    "claim": "The central bank should raise the policy interest rate, over time, by more than one-for-one in response to a persistent increase in inflation.",
+    "basis": "US Federal Reserve, Principles for the Conduct of Monetary Policy: https://www.federalreserve.gov/monetarypolicy/principles-for-the-conduct-of-monetary-policy.htm"
+   },
+   {
+    "claim": "5 − 3 = 2 and 6 − 5 = 1.",
+    "basis": "Same formula applied to the figures of the question: https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/nominal_and_real_interest_rates.en.html"
+   }
+  ]
+ },
+ {
+  "id": "n12-29",
+  "point": "12.9",
+  "stem": "Consider the following pairs:\n\n|  | Step | What the central bank does |\n| --- | --- | --- |\n| 1. | Quantitative easing | Buys a large amount of bonds with new money |\n| 2. | Yield curve control | Buys enough bonds to hold a longer-term yield at its target |\n| 3. | Forward guidance | Tells the public what it intends to do with its policy |\n| 4. | Helicopter money | Lends to banks at a low rate for a few years |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Central banks usually turn to such steps when the policy rate is **already close to zero** and cannot be cut much more.\n\n- **Pair 1: correct.** This pushes up bond prices and brings down long-term interest rates.\n- **Pair 2: correct.** Here the **yield** is fixed. In quantitative easing, the **amount** is fixed.\n- **Pair 3: correct.** If people believe that rates will stay low, long-term rates fall today.\n- **Pair 4: not correct.** It means creating money **for good** to pay for government spending or for cash given to people. Nobody has to return it.\n\nThe Bank of Japan began yield curve control in 2016 and ended it in March 2024. A paper of the Bank of Canada noted in 2020 that no advanced economy had tried helicopter money.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Quantitative easing – Buys a large amount of bonds with new money",
+     "truth": true,
+     "why": "This pushes up bond prices and brings down long-term interest rates."
+    },
+    {
+     "label": "2",
+     "text": "Yield curve control – Buys enough bonds to hold a longer-term yield at its target",
+     "truth": true,
+     "why": "Here the **yield** is fixed. In quantitative easing, the **amount** is fixed."
+    },
+    {
+     "label": "3",
+     "text": "Forward guidance – Tells the public what it intends to do with its policy",
+     "truth": true,
+     "why": "If people believe that rates will stay low, long-term rates fall today."
+    },
+    {
+     "label": "4",
+     "text": "Helicopter money – Lends to banks at a low rate for a few years",
+     "truth": false,
+     "why": "It means creating money **for good** to pay for government spending or for cash given to people. Nobody has to return it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Step",
+    "What the central bank does"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Quantitative easing involves buying bonds with digitally created central bank reserves to push up their prices and bring down long-term interest rates.",
+    "basis": "Bank of England, Quantitative easing: https://www.bankofengland.co.uk/monetary-policy/quantitative-easing"
+   },
+   {
+    "claim": "Under yield curve control, a central bank targets a longer-term rate and buys enough bonds to keep to it; quantitative easing deals in quantities and yield curve control in prices of bonds; the Bank of Japan committed in 2016 to peg the 10-year yield around zero.",
+    "basis": "Brookings, \"What is yield curve control?\": https://www.brookings.edu/articles/what-is-yield-curve-control/"
+   },
+   {
+    "claim": "Forward guidance is providing information about future monetary policy intentions.",
+    "basis": "European Central Bank, What is forward guidance?: https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-forward_guidance.en.html"
+   },
+   {
+    "claim": "Helicopter money is an increase in the government deficit financed by a permanent increase in non-interest-bearing central bank money; up to 2020, no advanced economy had launched such a programme.",
+    "basis": "Bank of Canada, Staff Discussion Paper 2020-16, section 2.4: https://www.bankofcanada.ca/wp-content/uploads/2020/12/sdp2020-16.pdf"
+   },
+   {
+    "claim": "In March 2024 the Bank of Japan ended the framework of yield curve control.",
+    "basis": "Bank of Japan, Changes in the Monetary Policy Framework, 19 March 2024: https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2024/k240319a.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n12-30",
+  "point": "12.15",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the three outside members of the Monetary Policy Committee (MPC), consider the following statements:\n\n1. A committee headed by the Governor of the Reserve Bank of India (RBI) recommends them.\n\n2. Their term is four years, and they cannot be appointed again.\n\n3. A Member of Parliament cannot be one of them.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 and 3 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Central Government appoints these members, but the law limits **who** can be chosen and **for how long**.\n\n- **Statement 1: not correct.** The **Cabinet Secretary** heads this committee, and the Governor is only a member of it. The Central Government then appoints the people it recommends.\n- **Statement 2: correct.** All three are usually appointed together, so they may also leave together. A report of the RBI has suggested that they join at different times.\n- **Statement 3: correct.** A member of a State Legislature or a public servant is also barred.\n\nThe other three members come from the RBI: the Governor, the Deputy Governor in charge of monetary policy, and one officer chosen by its Central Board. An outside member must be below 70 years of age when appointed.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the three outside members of the Monetary Policy Committee (MPC), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A committee headed by the Governor of the Reserve Bank of India (RBI) recommends them.",
+     "truth": false,
+     "why": "The **Cabinet Secretary** heads this committee, and the Governor is only a member of it. The Central Government then appoints the people it recommends."
+    },
+    {
+     "label": "2",
+     "text": "Their term is four years, and they cannot be appointed again.",
+     "truth": true,
+     "why": "All three are usually appointed together, so they may also leave together. A report of the RBI has suggested that they join at different times."
+    },
+    {
+     "label": "3",
+     "text": "A Member of Parliament cannot be one of them.",
+     "truth": true,
+     "why": "A member of a State Legislature or a public servant is also barred."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "External members hold office for four years and are not eligible for re-appointment; they must be below 70 at the time of appointment; they are appointed on the recommendation of a search-cum-selection committee; an external member cannot be a public servant, a Member of Parliament or of a State Legislature; the report recommends staggered onboarding.",
+    "basis": "RBI, Report on Currency and Finance 2020-21, chapter III, paragraphs III.49 and III.54 and annex: https://rbi.org.in/scripts/PublicationsView.aspx?id=20344"
+   },
+   {
+    "claim": "The Search-cum-Selection Committee consists of the Cabinet Secretary as Chairperson, the Governor of the RBI or his representative, the Secretary of the Department of Economic Affairs and three experts; the outside members hold office for four years and shall not be eligible for re-appointment.",
+    "basis": "Reserve Bank of India Act, 1934, sections 45ZC and 45ZD: https://www.thc.nic.in/Central%20Governmental%20Acts/Revenue%20bank%20of%20India%20Act,%201934.pdf"
+   },
+   {
+    "claim": "The Government appointed three new external members together in October 2024.",
+    "basis": "Business Standard, 1 October 2024: https://www.business-standard.com/amp/economy/news/govt-picks-three-new-members-to-join-rbi-s-monetary-policy-committee-124100101339_1.html"
+   }
+  ]
+ },
+ {
+  "id": "n12-31",
+  "point": "12.21",
+  "stem": "With reference to monetary policy and government debt, consider the following statements:\n\n1. Keeping interest rates low mainly to reduce the Government's interest bill is a case of fiscal dominance.\n\n2. Making banks hold government bonds at a return below the market rate is a case of financial repression.\n\n3. Unexpected inflation raises the real value of old government debt.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Both terms describe ways in which **a heavy government debt affects the financial system**. The first is about the central bank, and the second is about banks and savers.\n\n- **Statement 1: correct.** The needs of the budget then come before the control of inflation.\n- **Statement 2: correct.** The Government borrows cheaply, and savers bear the cost through lower returns.\n- **Statement 3: not correct.** It **lowers** it. The Government repays the same rupees, but they buy less.\n\nA study of 17 advanced economies, published in 2026, found that financial repression was highest around the Second World War. It fell when controls on interest rates and capital were removed, and it rose again after the global financial crisis of 2008.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to monetary policy and government debt, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Keeping interest rates low mainly to reduce the Government's interest bill is a case of fiscal dominance.",
+     "truth": true,
+     "why": "The needs of the budget then come before the control of inflation."
+    },
+    {
+     "label": "2",
+     "text": "Making banks hold government bonds at a return below the market rate is a case of financial repression.",
+     "truth": true,
+     "why": "The Government borrows cheaply, and savers bear the cost through lower returns."
+    },
+    {
+     "label": "3",
+     "text": "Unexpected inflation raises the real value of old government debt.",
+     "truth": false,
+     "why": "It **lowers** it. The Government repays the same rupees, but they buy less."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Fiscal dominance is an extreme case in which monetary policy becomes subordinate to accommodating the government's fiscal needs.",
+    "basis": "De Nederlandsche Bank, analysis, Fiscal space and monetary policy: https://www.dnb.nl/media/qwqdrhzx/dnb-analysis-fiscal-space-and-monetary-policy.pdf"
+   },
+   {
+    "claim": "Financial repression is the use of regulation to compel financial institutions to hold government liabilities at below-market returns, lowering the government's borrowing costs and implicitly taxing savers; surprise inflation erodes the real value of nominal debt.",
+    "basis": "SUERF Policy Brief 1627, on financial repression, December 2026: https://www.suerf.org/wp-content/uploads/2026/12/SUERF-Policy-Brief-1627_Bolhuis-Koosakul-Shenai-Yang-.pdf"
+   },
+   {
+    "claim": "Repression in 17 advanced economies peaked around World War II, receded as interest rate and capital controls were dismantled and rose again after the Global Financial Crisis.",
+    "basis": "SUERF Policy Brief 1627, on financial repression, December 2026: https://www.suerf.org/wp-content/uploads/2026/12/SUERF-Policy-Brief-1627_Bolhuis-Koosakul-Shenai-Yang-.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n12-32",
+  "point": "12.14",
+  "asOf": "2026-12-22",
+  "stem": "With reference to India's call, notice and term money markets, consider the following statements:\n\n1. A manufacturing company can lend its spare cash in the call money market.\n\n2. A payments bank can lend in the call money market but cannot borrow in it.\n\n3. A housing finance company can borrow in the term money market.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Loans in all three markets are **unsecured**. Call money is for one night, notice money is for up to 14 days, and term money is for more than 14 days and up to one year. The shortest loans are kept for banks and primary dealers, which are firms that deal in government bonds.\n\n- **Statement 1: not correct.** A company can lend only in the **term** money market.\n- **Statement 2: not correct.** It can do **both** in the call and notice money markets. In the term money market, it can only borrow.\n- **Statement 3: correct.** It can also lend there, but it cannot enter the call or the notice money market.\n\n**What changed after the book:** the Reserve Bank of India issued new Directions on 30 November 2026. The larger non-banking financial companies can now borrow and lend in the term money market. Other companies can only lend there.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to India's call, notice and term money markets, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A manufacturing company can lend its spare cash in the call money market.",
+     "truth": false,
+     "why": "A company can lend only in the **term** money market."
+    },
+    {
+     "label": "2",
+     "text": "A payments bank can lend in the call money market but cannot borrow in it.",
+     "truth": false,
+     "why": "It can do **both** in the call and notice money markets. In the term money market, it can only borrow."
+    },
+    {
+     "label": "3",
+     "text": "A housing finance company can borrow in the term money market.",
+     "truth": true,
+     "why": "It can also lend there, but it cannot enter the call or the notice money market."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Commercial, small finance, regional rural and co-operative banks and standalone primary dealers may borrow and lend in all three markets; payments banks may borrow and lend in call and notice money and only borrow in term money; all-India financial institutions and NBFCs, including housing finance companies but excluding the base layer, may borrow and lend in term money; companies may lend in term money.",
+    "basis": "RBI (Call, Notice and Term Money Markets) Directions, 2026, paragraphs 3 and 4, 30 November 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13769&Mode=0"
+   },
+   {
+    "claim": "Call money is unsecured and overnight; notice money is up to 14 days; term money exceeds 14 days and goes up to one year.",
+    "basis": "RBI (Call, Notice and Term Money Markets) Directions, 2026, paragraphs 3 and 4, 30 November 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13769&Mode=0"
+   },
+   {
+    "claim": "A housing finance company is placed in the middle or the upper layer and not in the base layer.",
+    "basis": "RBI (Housing Finance Companies) Directions, 2025, paragraph 9: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12939"
+   },
+   {
+    "claim": "The Directions of November 2026 allow a wider set of financial institutions and companies in the term money market.",
+    "basis": "The Tribune (ANI), 30 November 2026: https://www.tribuneindia.com/news/business/rbi-issues-new-directions-for-call-notice-and-term-money-markets-widens-access-for-financial-institutions/"
+   }
+  ]
+ },
+ {
+  "id": "n12-33",
+  "point": "12.12",
+  "asOf": "2026-12-22",
+  "stem": "A bank misses its overall target for lending to the priority sector and is told to put money in the Rural Infrastructure Development Fund (RIDF). What interest does the bank earn on this money?",
+  "options": {
+   "a": "The repo rate, whatever the size of the shortfall",
+   "b": "More than the Bank Rate, to support rural projects",
+   "c": "Less than the Bank Rate, and lower for a larger shortfall",
+   "d": "No interest, as with money kept under the cash reserve ratio"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The deposit works like a **mild penalty**, because the bank earns a low rate on it. The bigger the shortfall, the lower the interest:\n\n- **Below 5 percentage points:** Bank Rate minus 2 percentage points.\n- **From 5 to below 10:** Bank Rate minus 3.\n- **10 or more:** Bank Rate minus 4.\n\nThe low rate gives banks a reason to lend directly to farmers, small firms and other priority borrowers.\n\nIf a bank meets the overall target but misses a **sub-target**, such as that for small and marginal farmers, it earns the Bank Rate minus 2 percentage points. The shortfall is worked out as the average of the four quarters of the year.",
+  "facts": [
+   {
+    "claim": "Banks with a shortfall are allocated amounts for RIDF and other funds with NABARD, NHB, SIDBI and MUDRA; interest is the Bank Rate minus 2 percentage points for a shortfall of less than 5 percentage points, minus 3 for 5 to below 10, and minus 4 for 10 and above.",
+    "basis": "RBI, Priority Sector Lending – Targets and Classification Directions, 2025 (updated 11 September 2026), paragraph 29: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12799&Mode=0"
+   },
+   {
+    "claim": "If only a sub-target is missed, the rate is the Bank Rate minus 2 percentage points; a simple average of all quarters is used to compute the shortfall.",
+    "basis": "RBI, Priority Sector Lending – Targets and Classification Directions, 2025 (updated 11 September 2026), paragraph 29: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12799&Mode=0"
+   }
+  ]
+ },
+ {
+  "id": "n12-34",
+  "point": "12.8",
+  "stem": "The Reserve Bank of India (RBI) buys US dollars worth ₹10,000 crore from banks. On the same day, it sells them government bonds worth ₹10,000 crore. What is the combined effect of the two steps?",
+  "options": {
+   "a": "The total assets of the RBI rise, and reserve money rises too",
+   "b": "The total assets of the RBI and reserve money both stay the same",
+   "c": "The total assets of the RBI rise, but reserve money stays the same",
+   "d": "The total assets of the RBI stay the same, but reserve money falls"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Follow the rupees in two steps.\n\n1. **Buying dollars:** the RBI gets a foreign asset and pays ₹10,000 crore to the banks. Its assets and reserve money both rise.\n2. **Selling bonds:** the RBI gives up a domestic asset and takes ₹10,000 crore back. Its assets and reserve money both fall.\n\nThe two steps cancel out. Only the **mix** changes: the RBI now holds more dollars and fewer government bonds.\n\nSelling bonds to cancel the effect of buying dollars is called **sterilisation**. Option (a) is the result of the first step alone.\n\nThe RBI can go on doing this only as long as it has bonds to sell. When its stock ran low in 2004, the Market Stabilisation Scheme was started, under which the Government issues securities for this purpose.",
+  "facts": [
+   {
+    "claim": "Net foreign exchange assets became a key driver of reserve money; sterilisation through outright open market sales of Government of India securities has been a key instrument of managing capital flows; the finite stock of securities with the RBI showed its limits, and the Market Stabilisation Scheme was introduced in April 2004.",
+    "basis": "RBI, Report on Currency and Finance, chapter IV \"Monetary Policy in an Open Economy\", paragraphs 4.54 to 4.63: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=10807"
+   },
+   {
+    "claim": "Reserve money rises with net RBI credit to the Government and with its net foreign assets, and falls when they fall.",
+    "basis": "RBI, Manual on Financial and Banking Statistics, March 2007, chapter I \"Monetary Statistics\", Table 1.1 and notes: https://rbi.org.in/Scripts/PublicationsView.aspx?id=9455"
+   }
+  ]
  }
 ]

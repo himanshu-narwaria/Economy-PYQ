@@ -1077,5 +1077,763 @@
     "basis": "The Constitution of India, as on 1st May, 2024, Legislative Department, article 268: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
    }
   ]
+ },
+ {
+  "id": "n21-16",
+  "point": "21.2",
+  "stem": "Three people pay a tax as follows:\n\n- A earns ₹2 lakh a year and pays ₹20,000.\n- B earns ₹10 lakh a year and pays ₹80,000.\n- C earns ₹50 lakh a year and pays ₹3 lakh.\n\nWhat kind of tax is this?",
+  "options": {
+   "a": "Regressive",
+   "b": "Proportional",
+   "c": "Progressive",
+   "d": "It cannot be said, as the rate in the law is not given"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Look at the **share of income** that each person pays, and not at the rupees.\n\n- A: 20,000 out of 2,00,000 = 10 per cent\n- B: 80,000 out of 10,00,000 = 8 per cent\n- C: 3,00,000 out of 50,00,000 = 6 per cent\n\nThe share **falls** as income rises. So the tax is **regressive**, although the richest person pays the most rupees.\n\nIn a **progressive** tax the share rises with income, as in an income tax with slabs. In a **proportional** tax everyone pays the same share.\n\nA tax on goods has one rate for all buyers, but it can work like a regressive tax. The same tax on a purchase is a larger part of a small income than of a large one.",
+  "facts": [
+   {
+    "claim": "A progressive tax takes a larger percentage of income from high-income groups than from low-income groups; a proportional tax takes the same percentage of income from all income groups; a regressive tax takes a larger percentage of income from low-income groups than from high-income groups.",
+    "basis": "Internal Revenue Service (United States), Understanding Taxes, glossary: https://apps.irs.gov/app/understandingTaxes/student/glossary.jsp"
+   },
+   {
+    "claim": "In a regressive tax, people with higher incomes pay a smaller share of their income in tax.",
+    "basis": "OpenStax, Principles of Economics 3e, section 30.2, Taxation: https://openstax.org/books/principles-economics-3e/pages/30-2-taxation"
+   },
+   {
+    "claim": "The sales tax is an example of a proportional tax because all consumers pay the same fixed rate; although individuals are taxed at the same rate, flat taxes can be considered regressive because a larger portion of income is taken from those with lower incomes.",
+    "basis": "Internal Revenue Service (United States), Understanding Taxes, lesson on regressive taxes: https://apps.irs.gov/app/understandingTaxes/student/whys_thm03_les04.jsp"
+   }
+  ]
+ },
+ {
+  "id": "n21-17",
+  "point": "21.11",
+  "asOf": "2026-12-24",
+  "stem": "In a year, a country's GDP at current prices grows by 10 per cent and its tax revenue by 12 per cent. A part of this rise in revenue came from higher tax rates. What is the tax buoyancy, and how does the tax elasticity compare with it?",
+  "options": {
+   "a": "0.83, and the elasticity is lower",
+   "b": "0.83, and the elasticity is higher",
+   "c": "1.2, and the elasticity is higher",
+   "d": "1.2, and the elasticity is lower"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**Tax buoyancy** = percentage change in tax revenue ÷ percentage change in GDP at current prices = 12 ÷ 10 = **1.2**. It counts the whole rise in revenue, whatever its cause.\n\n**Tax elasticity** asks a narrower question: how much would revenue have grown if the tax rates and rules had stayed the same? Here a part of the 12 per cent came from higher rates. Without them the revenue would have grown by less, so the elasticity is **below 1.2**.\n\nThe figure 0.83 comes from dividing the wrong way round (10 ÷ 12).\n\nA buoyancy above 1 means that taxes grow faster than the economy. The Budget for 2026-27 expects gross tax revenue to grow by 8 per cent and nominal GDP by 10 per cent, which gives a buoyancy of 0.8.",
+  "facts": [
+   {
+    "claim": "Tax buoyancy = per cent change in tax revenue (non-adjusted for policy or rate changes) ÷ per cent change in GDP; a buoyancy value above 1 implies that tax revenue grows faster than GDP.",
+    "basis": "Economic Survey 2025-26, chapter 2: https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap02.pdf"
+   },
+   {
+    "claim": "Tax elasticity measures an isolated response of tax revenues to changes in economic growth, assuming everything else, including tax policy, remains constant; buoyancy measures the total response, both to automatic changes and to discretionary changes in tax policy.",
+    "basis": "World Bank, note on tax buoyancy, May 2025: https://openknowledge.worldbank.org/bitstreams/83f71380-1b16-4332-9437-a62019834166/download"
+   },
+   {
+    "claim": "In BE 2026-27, gross tax revenue is estimated to grow by 8.0 per cent over RE 2025-26, and nominal GDP by 10.0 per cent.",
+    "basis": "Ministry of Finance, Statements of Fiscal Policy under the FRBM Act, February 2026: https://www.indiabudget.gov.in/doc/frbm1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-18",
+  "point": "21.11",
+  "asOf": "2026-12-24",
+  "stem": "With reference to the Laffer curve, which relates a tax rate to the revenue that it brings, consider the following statements:\n\n1. If a tax rate is well below the rate that brings the most revenue, a cut in the rate will raise the revenue.\n\n2. The same amount of revenue can be collected at two different rates, one low and one high.\n\n3. On this curve, a tax rate of 100 per cent brings no revenue.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The curve is shaped like a hill. At a rate of zero the government gets nothing. At 100 per cent it also gets nothing, because nobody has a reason to earn or to show income. **Somewhere in between, the revenue is the highest.**\n\n- **Statement 1: not correct.** A cut raises revenue only when the rate was **above** the peak, in what is called the prohibitive range. Below the peak, a lower rate simply brings in less.\n- **Statement 2: correct.** Each level of revenue below the peak is reached twice: once on the way up and once on the way down.\n- **Statement 3: correct.** This is the usual assumption behind the curve.\n\nThe curve is named after the economist Arthur Laffer and is used to argue for lower tax rates. Its weakness is that nobody knows for sure where the peak lies. A government whose rates are already moderate can lose revenue by cutting them.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Laffer curve, which relates a tax rate to the revenue that it brings, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If a tax rate is well below the rate that brings the most revenue, a cut in the rate will raise the revenue.",
+     "truth": false,
+     "why": "A cut raises revenue only when the rate was **above** the peak, in what is called the prohibitive range. Below the peak, a lower rate simply brings in less."
+    },
+    {
+     "label": "2",
+     "text": "The same amount of revenue can be collected at two different rates, one low and one high.",
+     "truth": true,
+     "why": "Each level of revenue below the peak is reached twice: once on the way up and once on the way down."
+    },
+    {
+     "label": "3",
+     "text": "On this curve, a tax rate of 100 per cent brings no revenue.",
+     "truth": true,
+     "why": "This is the usual assumption behind the curve."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Arthur Laffer and other supply-side advocates plot the Laffer curve, a relationship between tax revenue and a tax rate, with an upward-sloping segment called the normal range and a downward-sloping segment called the prohibitive range, where high tax rates stifle economic activity; a given revenue can be obtained with either of two tax rates.",
+    "basis": "United States Treasury, Office of Tax Analysis, Paper 41 on the Laffer curve, 1980: https://home.treasury.gov/system/files/131/WP-41.pdf"
+   },
+   {
+    "claim": "At a rate of 0 per cent or 100 per cent the revenue is zero; there is some rate that maximises tax revenues; if the tax rate is above that rate, cutting taxes raises revenue.",
+    "basis": "Kent State University, Lectures in Macroeconomics, The Laffer Curve: https://www.personal.kent.edu/~cupton/Lectures%20in%20Macroeconomics/powerpointslides/MBA%20PDF/The%20Laffer%20Curve.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-19",
+  "point": "21.2",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen a tax is put on a good that buyers cannot easily do without, the sellers can usually pass most of the tax on to the buyers.\n\n**Statement II:**  \nWhen the price of such a good rises, the quantity that people buy falls very little.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Who hands a tax to the government and who really bears it are two different things. The burden falls more on the side that **cannot easily walk away**. Buyers of such a good go on buying at the higher price, so the sellers lose few sales when they raise it. Statement II is the reason for Statement I.\n\n- **Statement I: correct.** The price in the shop goes up by most of the tax.\n- **Statement II: correct.** Economists call this **inelastic demand**.\n\nThe question of who really bears a tax is called its **incidence**. Cigarettes and petrol are the usual examples. The reverse also holds. If the sellers are the ones who cannot adjust, as with a fixed number of hotel rooms on a beach, the sellers bear most of the tax.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When a tax is put on a good that buyers cannot easily do without, the sellers can usually pass most of the tax on to the buyers.",
+     "truth": true,
+     "why": "The price in the shop goes up by most of the tax."
+    },
+    {
+     "label": "2",
+     "text": "When the price of such a good rises, the quantity that people buy falls very little.",
+     "truth": true,
+     "why": "Economists call this **inelastic demand**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The tax burden falls on the most inelastic side of the market: if demand is more inelastic than supply, consumers bear most of the tax burden, and if supply is more inelastic than demand, sellers bear most of it; taxes on cigarettes are mainly passed along to consumers in the form of higher prices; with a fixed supply such as beachfront hotels, sellers bear the tax.",
+    "basis": "OpenStax, Principles of Economics 3e, section 5.3, Elasticity and Pricing: https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing"
+   },
+   {
+    "claim": "The equilibrium is independent of who statutorily pays the tax; the more inelastic factor bears more of the tax; an example of inelastic demand is the short-run demand for gasoline.",
+    "basis": "University of California, Berkeley, lecture slides on tax incidence: https://eml.berkeley.edu/~saez/course131/taxincidence_ch19_new.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-20",
+  "point": "21.3",
+  "asOf": "2026-12-24",
+  "stem": "Consider the following statements about a cess and a surcharge levied by the Union:\n\n1. The Health and Education Cess is worked out on income tax plus the surcharge on it.\n\n2. The law that levies a surcharge has to state what the money will be spent on.\n\n3. The Constitution allows no surcharge on the goods and services tax (GST).\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Both are extra levies of the Union, and neither is shared with the States. They differ in **purpose**. A **cess** is collected for a stated purpose, such as health and education. A **surcharge** is simply more money for the Union, which it can spend on anything.\n\n- **Statement 1: correct.** It is 4 per cent of the income tax including the surcharge. So the surcharge is added first.\n- **Statement 2: not correct.** This is true of a cess. A surcharge is \"for purposes of the Union\" in general.\n- **Statement 3: correct.** Article 271 lets Parliament add a surcharge to other Union taxes, but it leaves out GST in clear words.\n\nThe money from a cess first goes into the **Consolidated Fund of India**. Parliament then has to approve its transfer to the fund kept for that purpose. The Comptroller and Auditor General found that ₹9,222 crore was not transferred in this way in 2024-25. In that year, cesses and surcharges made up about 14 per cent of the gross tax revenue.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about a cess and a surcharge levied by the Union:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Health and Education Cess is worked out on income tax plus the surcharge on it.",
+     "truth": true,
+     "why": "It is 4 per cent of the income tax including the surcharge. So the surcharge is added first."
+    },
+    {
+     "label": "2",
+     "text": "The law that levies a surcharge has to state what the money will be spent on.",
+     "truth": false,
+     "why": "This is true of a cess. A surcharge is \"for purposes of the Union\" in general."
+    },
+    {
+     "label": "3",
+     "text": "The Constitution allows no surcharge on the goods and services tax (GST).",
+     "truth": true,
+     "why": "Article 271 lets Parliament add a surcharge to other Union taxes, but it leaves out GST in clear words."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The income-tax, as increased by the applicable surcharge, is further increased by the \"Health and Education Cess on income-tax\", calculated at the rate of 4 per cent of such income-tax and surcharge.",
+    "basis": "Finance Act, 2026 (No. 4 of 2026), Gazette of India, 30 March 2026, section 3(15): https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+   },
+   {
+    "claim": "Parliament may increase the duties or taxes referred to in Articles 269 and 270, except the goods and services tax under Article 246A, by a surcharge for purposes of the Union, and the whole proceeds form part of the Consolidated Fund of India; a surcharge and any cess levied for specific purposes under a law made by Parliament are kept out of the distribution between the Union and the States.",
+    "basis": "Constitution of India, Articles 270 and 271: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "A cess, on collection, is credited into the Consolidated Fund of India and transferred to the specified Reserve Funds with Parliament's approval; there was a short transfer of ₹9,222 crore to four designated Reserve Funds during 2024-25.",
+    "basis": "Comptroller and Auditor General, Report No. 6 of 2026, Accounts of the Union Government 2024-25: https://cag.gov.in/webroot/uploads/download_audit_report/2026/6of2026UGEng-069ce496f1158e0.22682438.pdf"
+   },
+   {
+    "claim": "Collections from cess and surcharge accounted for 13.94 per cent of the gross tax revenue in 2024-25.",
+    "basis": "Comptroller and Auditor General, Report No. 6 of 2026, Accounts of the Union Government 2024-25: https://cag.gov.in/webroot/uploads/download_audit_report/2026/6of2026UGEng-069ce496f1158e0.22682438.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-21",
+  "point": "21.3",
+  "asOf": "2026-12-24",
+  "stem": "Consider the following pairs:\n\n|  | Tax levied by the Union | Who gets the money |\n| --- | --- | --- |\n| 1. | Stamp duty on insurance policies | The States |\n| 2. | Tax, other than GST, on sale of goods between States | The States |\n| 3. | Integrated GST on supplies between States | The Union and the States |\n| 4. | Customs duty | The Union alone |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The Union does not keep every tax that it levies. Articles 268 to 270 of the Constitution sort the taxes by **who levies them, who collects them and who gets the money**.\n\n- **Pair 1: correct.** Article 268: the Union levies these stamp duties, but each State collects them and keeps the money.\n- **Pair 2: correct.** Article 269: the Union levies this tax, and the money is assigned to the States.\n- **Pair 3: correct.** Article 269A: the Union levies and collects it. Parliament divides it by law between the Union and the States, on the advice of the GST Council.\n- **Pair 4: not correct.** Article 270: customs duty is a part of the Union taxes that are **shared** with the States.\n\nTwo kinds of Union tax money stay out of the sharing under Article 270: a **cess** for a stated purpose and a **surcharge**. Under Article 269A, GST on **imports** is treated like GST on a supply between States, so the Union collects that too.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Stamp duty on insurance policies – The States",
+     "truth": true,
+     "why": "Article 268: the Union levies these stamp duties, but each State collects them and keeps the money."
+    },
+    {
+     "label": "2",
+     "text": "Tax, other than GST, on sale of goods between States – The States",
+     "truth": true,
+     "why": "Article 269: the Union levies this tax, and the money is assigned to the States."
+    },
+    {
+     "label": "3",
+     "text": "Integrated GST on supplies between States – The Union and the States",
+     "truth": true,
+     "why": "Article 269A: the Union levies and collects it. Parliament divides it by law between the Union and the States, on the advice of the GST Council."
+    },
+    {
+     "label": "4",
+     "text": "Customs duty – The Union alone",
+     "truth": false,
+     "why": "Article 270: customs duty is a part of the Union taxes that are **shared** with the States."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Tax levied by the Union",
+    "Who gets the money"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Such stamp duties as are mentioned in the Union List shall be levied by the Government of India but shall be collected by the States, and the proceeds shall be assigned to that State; the Union List covers the rates of stamp duty on bills of exchange, cheques, promissory notes, bills of lading, letters of credit, policies of insurance, transfer of shares, debentures, proxies and receipts.",
+    "basis": "Constitution of India, Article 268 and Union List, entry 91: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "Taxes on the sale or purchase of goods and taxes on the consignment of goods, except as provided in Article 269A, shall be levied and collected by the Government of India but shall be assigned to the States; this covers sale or purchase in the course of inter-State trade or commerce.",
+    "basis": "Constitution of India, Article 269: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "Goods and services tax on supplies in the course of inter-State trade shall be levied and collected by the Government of India and apportioned between the Union and the States as provided by Parliament by law on the recommendations of the Goods and Services Tax Council; supply in the course of import is deemed to be inter-State supply.",
+    "basis": "Constitution of India, Article 269A: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "All taxes and duties referred to in the Union List, except those in Articles 268, 269 and 269A, surcharges and any cess levied for specific purposes, shall be levied and collected by the Government of India and distributed between the Union and the States.",
+    "basis": "Constitution of India, Article 270: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-22",
+  "point": "21.10",
+  "asOf": "2026-12-24",
+  "stem": "Consider the following statements about \"agricultural income\" under India's income-tax law:\n\n1. Rent from a tenant who farms the owner's land in India is agricultural income.\n\n2. Income from saplings grown in a nursery is agricultural income.\n\n3. A large agricultural income can raise the income tax a person pays on salary.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Parliament cannot tax agricultural income, as the Constitution leaves this to the States. So the income-tax law defines it with care and then exempts it. The definition starts from **land in India that is used for farming**.\n\n- **Statement 1: correct.** The law covers the rent from farm land as well as the income of the person who farms it.\n- **Statement 2: correct.** The law names this income separately, so there is no doubt about it.\n- **Statement 3: correct.** The farm income itself stays free of tax. But it is added to the salary to find the **rate**, so the salary is taxed in a higher slab.\n\nThe method in Statement 3 is called **partial integration**. It is used when the agricultural income is above ₹5,000 and the other income is above the exemption limit. Some things are not agricultural income: a dividend from a tea company, income from farm land abroad, and income from selling milk. For tea grown and made by the seller, 60 per cent of the income counts as agricultural.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about \"agricultural income\" under India's income-tax law:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Rent from a tenant who farms the owner's land in India is agricultural income.",
+     "truth": true,
+     "why": "The law covers the rent from farm land as well as the income of the person who farms it."
+    },
+    {
+     "label": "2",
+     "text": "Income from saplings grown in a nursery is agricultural income.",
+     "truth": true,
+     "why": "The law names this income separately, so there is no doubt about it."
+    },
+    {
+     "label": "3",
+     "text": "A large agricultural income can raise the income tax a person pays on salary.",
+     "truth": true,
+     "why": "The farm income itself stays free of tax. But it is added to the salary to find the **rate**, so the salary is taxed in a higher slab."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Agricultural income means any rent or revenue derived from land which is situated in India and is used for agricultural purposes; any income derived from such land by agriculture or by a process ordinarily employed by a cultivator to render the produce fit to be taken to market; and any income derived from saplings or seedlings grown in a nursery.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 2(5): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "Agricultural income is exempt (Schedule II, Table, serial number 1).",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, Schedule II: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "If the net agricultural income exceeds ₹5,000 and the total income exceeds the maximum amount not chargeable to tax, the net agricultural income is taken into account only for the purpose of charging income-tax in respect of the total income; the table of limits includes a person whose income is chargeable to tax under section 202 (the new regime).",
+    "basis": "Finance Act, 2026 (No. 4 of 2026), Gazette of India, 30 March 2026, section 3(2): https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+   },
+   {
+    "claim": "The tax is worked out on the agricultural and the other income together, and the tax on the agricultural income plus the exemption limit is taken away from it.",
+    "basis": "Income Tax Department, FAQs on agricultural income: https://www.incometaxindia.gov.in/documents/d/guest/faqs-on-agricultural-income"
+   },
+   {
+    "claim": "Taxes on agricultural income are in the State List (entry 46); the Union List has taxes on income other than agricultural income (entry 82).",
+    "basis": "Constitution of India, Seventh Schedule: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "A dividend paid by a tea company is not agricultural income in the hands of the shareholder.",
+    "basis": "Supreme Court, Bacha F. Guzdar v. Commissioner of Income Tax, 28 October 1954: https://indiankanoon.org/doc/1873699/"
+   },
+   {
+    "claim": "Milk is a dairy product, and the income from it is not income derived from agricultural land.",
+    "basis": "Comptroller and Auditor General, Report No. 9 of 2019 (Direct Taxes), chapter 5: https://cag.gov.in/uploads/download_audit_report/2019/Chapter_5_Assessments_relating_to_Agricultural_Income_of_Report_No_9_of_2019_Compliance_Audit_of_Union_Government_Department_of_Revenue_Direct_Taxes.pdf"
+   },
+   {
+    "claim": "For income from the sale of tea grown and manufactured by the seller in India, 60 per cent is regarded as agricultural income.",
+    "basis": "Finance Act, 2026 (No. 4 of 2026), Gazette of India, 30 March 2026, First Schedule, Part IV, rule 4: https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+   },
+   {
+    "claim": "For tea grown and manufactured by the seller in India, 40 per cent of the income is treated as business income.",
+    "basis": "Income-tax Rules, 2026 (Notification 22/2026, 20 March 2026), rule 271: https://www.incometaxindia.gov.in/documents/81799/11848482/En-Notified-IT-Rules-2026-20-03-2026.pdf/a332bf2a-da14-8b94-dde2-5a2ea1428318?t=1773990110473"
+   }
+  ]
+ },
+ {
+  "id": "n21-23",
+  "point": "21.15",
+  "asOf": "2026-12-24",
+  "stem": "With reference to the income tax on crypto assets (virtual digital assets) in India, consider the following statements:\n\n1. From the sale price, the seller can deduct what the asset had cost, but not other expenses such as fees.\n\n2. A tax of 1 per cent is deducted at source on a sale, which helps the tax department to know of such trades.\n\n3. A crypto asset worth ₹2 lakh, received as a gift from a friend, is free of income tax for the receiver.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Crypto assets are not legal tender in India: nobody has to accept them as payment. But the gain from them is **taxed hard and tracked**: a flat 30 per cent, with almost nothing allowed against it.\n\n- **Statement 1: correct.** The cost of acquisition is the one deduction that the law allows.\n- **Statement 2: correct.** The Budget speech of 2022 gave this reason: to capture the details of the transactions. Small amounts in a year are left out.\n- **Statement 3: not correct.** It is taxed as the **income of the receiver**, as its value is above ₹50,000. Gifts from relatives are exempt.\n\nA loss on one crypto asset cannot even be set off against (deducted from) a gain on another. The term \"virtual digital asset\" also covers **non-fungible tokens** (NFTs). **What changed after the book:** crypto exchanges now have to report the trades of their users to the tax department, and the Finance Act, 2026 added a penalty of ₹200 a day for delay.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the income tax on crypto assets (virtual digital assets) in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "From the sale price, the seller can deduct what the asset had cost, but not other expenses such as fees.",
+     "truth": true,
+     "why": "The cost of acquisition is the one deduction that the law allows."
+    },
+    {
+     "label": "2",
+     "text": "A tax of 1 per cent is deducted at source on a sale, which helps the tax department to know of such trades.",
+     "truth": true,
+     "why": "The Budget speech of 2022 gave this reason: to capture the details of the transactions. Small amounts in a year are left out."
+    },
+    {
+     "label": "3",
+     "text": "A crypto asset worth ₹2 lakh, received as a gift from a friend, is free of income tax for the receiver.",
+     "truth": false,
+     "why": "It is taxed as the **income of the receiver**, as its value is above ₹50,000. Gifts from relatives are exempt."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Income from the transfer of a virtual digital asset is taxed at 30 per cent; no deduction in respect of any expenditure (other than cost of acquisition) or allowance or set-off of any loss is allowed, and the loss cannot be carried forward.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 194: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "Tax is deducted at 1 per cent on the consideration for the transfer of a virtual digital asset paid to a resident; no deduction up to ₹50,000 a year for specified persons or ₹10,000 for others.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 393: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "In order to capture the transaction details, TDS at 1 per cent is provided on payments for the transfer of a virtual digital asset; the gift of a virtual digital asset is taxed in the hands of the recipient.",
+    "basis": "Budget Speech 2022-23, paragraph 131: https://www.indiabudget.gov.in/budget2022-23/doc/Budget_Speech.pdf"
+   },
+   {
+    "claim": "A virtual digital asset received without consideration is income of the receiver where the value exceeds ₹50,000; gifts from relatives are excluded.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 92: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "Virtual digital asset includes a non-fungible token and any crypto-asset.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 2(111): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "A loss on one virtual digital asset cannot be set off against the income from another.",
+    "basis": "Lok Sabha, Unstarred Question 2800, answered on 21 March 2022: https://taxguru.in/?p=810526"
+   },
+   {
+    "claim": "A reporting entity has to furnish information on transactions in crypto-assets.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 509: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "A reporting crypto-asset service provider is one that, as a business, effects exchange transactions for customers, including by making available a trading platform.",
+    "basis": "Income-tax Rules, 2026 (Notification 22/2026, 20 March 2026), rule 241: https://www.incometaxindia.gov.in/documents/81799/11848482/En-Notified-IT-Rules-2026-20-03-2026.pdf/a332bf2a-da14-8b94-dde2-5a2ea1428318?t=1773990110473"
+   },
+   {
+    "claim": "Penalty of ₹200 for every day of delay in furnishing the statement on crypto-asset transactions, and ₹50,000 for inaccurate information that is not corrected.",
+    "basis": "Finance Act, 2026 (No. 4 of 2026), Gazette of India, 30 March 2026, section 101: https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+   },
+   {
+    "claim": "The Government does not consider crypto-currencies legal tender or coin.",
+    "basis": "Budget Speech 2018-19, paragraph 112: https://www.indiabudget.gov.in/budget2018-2019/ub2018-19/bs/bs.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-24",
+  "point": "21.15",
+  "asOf": "2026-12-24",
+  "stem": "Consider the following taxes:\n\n1. Tax on professions and employments\n\n2. Tax on land and buildings\n\n3. Tax on transactions in stock exchanges\n\n4. Tax on the consumption or sale of electricity\n\nHow many of the above can be levied under a law made by a State legislature?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Seventh Schedule gives each tax to **one** level of government. Taxes tied to a place, such as those on land, buildings and local work, are mostly with the States. Taxes on markets that cover the whole country are with the Union.\n\n- **Tax 1: a State can levy it.** It is in the State List. Article 276 caps what one person pays to the State, or to any one local body, at ₹2,500 a year.\n- **Tax 2: a State can levy it.** This is the property tax. It is in the State List.\n- **Tax 3: a State cannot levy it.** It is in the **Union List**. The securities transaction tax is such a tax.\n- **Tax 4: a State can levy it.** This is the electricity duty of the States.\n\nThe cap on the profession tax was ₹250 until 1988, and raising it needs an amendment of the Constitution. Stamp duty is divided: the Union fixes the rates for a few documents, such as cheques, insurance policies and share transfers, and the States fix the rest.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following taxes:",
+   "ask": "How many of the above can be levied under a law made by a State legislature?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Tax on professions and employments",
+     "truth": true,
+     "why": "It is in the State List. Article 276 caps what one person pays to the State, or to any one local body, at ₹2,500 a year."
+    },
+    {
+     "label": "2",
+     "text": "Tax on land and buildings",
+     "truth": true,
+     "why": "This is the property tax. It is in the State List."
+    },
+    {
+     "label": "3",
+     "text": "Tax on transactions in stock exchanges",
+     "truth": false,
+     "why": "It is in the **Union List**. The securities transaction tax is such a tax."
+    },
+    {
+     "label": "4",
+     "text": "Tax on the consumption or sale of electricity",
+     "truth": true,
+     "why": "This is the electricity duty of the States."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "State List: entry 49, taxes on lands and buildings; entry 53, taxes on the consumption or sale of electricity; entry 60, taxes on professions, trades, callings and employments; entry 63, rates of stamp duty in respect of documents other than those specified in List I.",
+    "basis": "Constitution of India, Seventh Schedule, List II: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "Union List: entry 90, taxes other than stamp duties on transactions in stock exchanges and futures markets; entry 91, rates of stamp duty on bills of exchange, cheques, policies of insurance, transfer of shares and some other documents.",
+    "basis": "Constitution of India, Seventh Schedule, List I: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "The total amount payable in respect of any one person to the State or to any one municipality or other local authority by way of taxes on professions, trades, callings and employments shall not exceed ₹2,500 per annum; the limit was ₹250 before 1988.",
+    "basis": "Constitution of India, Article 276: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "Taking a cue from entry 90 of the Union List, the Budget of 2004 proposed a small tax on transactions in securities on stock exchanges.",
+    "basis": "Budget Speech 2004-05: https://www.indiabudget.gov.in/doc/bspeech/bs200405.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-25",
+  "point": "21.15",
+  "asOf": "2026-12-24",
+  "stem": "Consider the following taxes:\n\n1. Estate duty, on the property left by a person who has died\n\n2. Wealth tax\n\n3. Securities transaction tax\n\n4. Gift tax, paid by the person who gives the gift\n\nHow many of the above are levied by the Union at present?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "India has dropped taxes that brought in very little money. The taxes on **holding wealth and passing it on** have gone. The taxes on **income and on trades** remain.\n\n- **Tax 1: not levied.** It was abolished for deaths on or after 16 March 1985.\n- **Tax 2: not levied.** The Budget of 2015 abolished it. In its place came an extra surcharge of 2 per cent on people with a taxable income above ₹1 crore.\n- **Tax 3: levied.** It is still collected on trades in shares and derivatives. The Budget of 2026 raised its rate on futures.\n- **Tax 4: not levied.** It ended for gifts made after 30 September 1998. Today a gift of more than ₹50,000 from a person who is not a relative is taxed as the **income of the receiver**.\n\nTwo other taxes have gone too: the fringe benefit tax, which employers paid on perks given to staff (2009), and the dividend distribution tax, which companies paid on their dividends (2020). The commodities transaction tax, on futures of non-farm commodities, is still levied.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following taxes:",
+   "ask": "How many of the above are levied by the Union at present?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Estate duty, on the property left by a person who has died",
+     "truth": false,
+     "why": "It was abolished for deaths on or after 16 March 1985."
+    },
+    {
+     "label": "2",
+     "text": "Wealth tax",
+     "truth": false,
+     "why": "The Budget of 2015 abolished it. In its place came an extra surcharge of 2 per cent on people with a taxable income above ₹1 crore."
+    },
+    {
+     "label": "3",
+     "text": "Securities transaction tax",
+     "truth": true,
+     "why": "It is still collected on trades in shares and derivatives. The Budget of 2026 raised its rate on futures."
+    },
+    {
+     "label": "4",
+     "text": "Gift tax, paid by the person who gives the gift",
+     "truth": false,
+     "why": "It ended for gifts made after 30 September 1998. Today a gift of more than ₹50,000 from a person who is not a relative is taxed as the **income of the receiver**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Estate duty was abolished in respect of estates passing on deaths occurring on or after 16 March 1985; its yield was only about ₹20 crore and its cost of administration relatively high.",
+    "basis": "Budget Speech 1985-86: https://www.indiabudget.gov.in/doc/bspeech/bs198586.pdf"
+   },
+   {
+    "claim": "The levy of gift-tax was discontinued on gifts made after 30 September 1998; its revenue yield had been insignificant.",
+    "basis": "Budget Speech 1998-99: https://www.indiabudget.gov.in/doc/bspeech/bs199899.pdf"
+   },
+   {
+    "claim": "The wealth tax, which led to a high cost of collection and a low yield, was abolished and replaced with an additional surcharge of 2 per cent on the super-rich with a taxable income of over ₹1 crore.",
+    "basis": "Budget Speech 2015-16: https://www.indiabudget.gov.in/doc/bspeech/bs201516.pdf"
+   },
+   {
+    "claim": "The Budget of 2026-27 raised the securities transaction tax on futures to 0.05 per cent from 0.02 per cent.",
+    "basis": "Budget Speech 2026-27: https://www.indiabudget.gov.in/doc/budget_speech.pdf"
+   },
+   {
+    "claim": "Any sum of money received without consideration, the total of which exceeds ₹50,000, is income of the receiver; sums received from any relative are exempt.",
+    "basis": "Income-tax Act, 2025, section 92: https://www.incometaxindia.gov.in/documents/20117/42998/Section-92_2026-01-06_03-24-20_a363cf_en.pdf/e30f7f0c-9021-cac3-1d59-18d52f47ac97"
+   },
+   {
+    "claim": "The Finance Act, 2005 introduced the Fringe Benefit Tax on the value of certain fringe benefits provided by employers to their employees; the Budget of July 2009 abolished it.",
+    "basis": "Budget Speech 2009-10 (July 2009): https://www.indiabudget.gov.in/budget_archive/ub2009-10/bs/speecha.htm"
+   },
+   {
+    "claim": "The Budget of 2020 removed the dividend distribution tax: companies would not be required to pay it, and the dividend is taxed only in the hands of the recipients.",
+    "basis": "Budget Speech 2020-21: https://www.indiabudget.gov.in/doc/bspeech/bs202021.pdf"
+   },
+   {
+    "claim": "The Budget of 2013 proposed to levy the commodities transaction tax on non-agricultural commodities futures contracts.",
+    "basis": "Budget Speech 2013-14: https://www.indiabudget.gov.in/doc/bspeech/bs201314.pdf"
+   },
+   {
+    "claim": "The commodities transaction tax brought in ₹1,098.83 crore in 2024-25.",
+    "basis": "Receipt Budget 2026-27: https://www.indiabudget.gov.in/doc/rec/allrec.pdf"
+   }
+  ]
  }
 ]

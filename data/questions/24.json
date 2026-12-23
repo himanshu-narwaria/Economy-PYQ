@@ -1141,5 +1141,533 @@
     "basis": "Receipt Budget, 2026-2027: https://www.indiabudget.gov.in/doc/rec/allrec.pdf"
    }
   ]
+ },
+ {
+  "id": "n24-18",
+  "point": "24.13",
+  "asOf": "2026-12-24",
+  "stem": "A company that is resident in India earns ₹100 crore in country X and pays a tax of 15 per cent on it there. India taxes such income at 25 per cent. The tax treaty between the two countries gives relief by the **credit method**. How much tax does the company pay in India on this income?",
+  "options": {
+   "a": "Nil",
+   "b": "₹10 crore",
+   "c": "₹15 crore",
+   "d": "₹25 crore"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Under the **credit method**, India works out its own tax on the income and then takes away the tax already paid abroad.\n\n- Indian tax: 25 per cent of ₹100 crore = ₹25 crore\n- Less the tax paid in country X: ₹15 crore\n- Tax to pay in India: **₹10 crore**\n\nIn all the company pays ₹25 crore, the same as on income earned at home.\n\nUnder the **exemption method**, India would not tax this income at all, which is option (a). With no relief, India would take the full ₹25 crore, option (d).\n\nThe credit can never be more than the Indian tax on that income. If country X had charged 30 per cent, the company would pay nothing in India, but it would get no refund.\n\n**Treaty shopping** means that a person from a third country uses a company in a treaty country only to get the benefits of that treaty. Since August 2026, India's treaty with Mauritius has a test under which the benefit can then be refused.",
+  "facts": [
+   {
+    "claim": "Credit method (Article 23B): the State of residence allows as a deduction from its tax an amount equal to the income tax paid in the other State, not exceeding the part of its own tax attributable to that income; exemption method (Article 23A): the State of residence exempts the income from tax.",
+    "basis": "United Nations Model Double Taxation Convention, 2017, with commentary: https://www.un.org/esa/ffd/wp-content/uploads/2018/05/MDT_2017.pdf"
+   },
+   {
+    "claim": "The Central Government may enter into an agreement with another country for relief from double taxation; where there is no agreement, relief is given at the Indian rate of tax or the rate of the other country, whichever is lower.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, sections 159 and 160: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "The credit is the lower of the tax payable under the Act on such income and the foreign tax paid on it.",
+    "basis": "Income-tax Rules, 2026 (Notification 22/2026, 20 March 2026), rule 76: https://www.incometaxindia.gov.in/documents/81799/11848482/En-Notified-IT-Rules-2026-20-03-2026.pdf/a332bf2a-da14-8b94-dde2-5a2ea1428318?t=1773990110473"
+   },
+   {
+    "claim": "Treaty shopping refers to arrangements through which persons who are not entitled to the benefits of a tax treaty use other persons who are entitled to such benefits in order to indirectly access these benefits.",
+    "basis": "United Nations Model Double Taxation Convention, 2017, with commentary: https://www.un.org/esa/ffd/wp-content/uploads/2018/05/MDT_2017.pdf"
+   },
+   {
+    "claim": "The Protocol to the India-Mauritius treaty, signed on 7 March 2024, entered into force on 10 August 2026; a benefit is not granted if obtaining it was one of the principal purposes of an arrangement or transaction.",
+    "basis": "Central Board of Direct Taxes, Notification No. 135/2026, 13 October 2026: https://www.incometaxindia.gov.in/documents/d/guest/notification-no-135-2026-pdf"
+   }
+  ]
+ },
+ {
+  "id": "n24-19",
+  "point": "24.5",
+  "asOf": "2026-12-24",
+  "stem": "An Indian company sells a product to its parent company abroad at ₹60 a unit. It sells the same product to unrelated buyers abroad at ₹100 a unit. Consider the following statements:\n\n1. An advance pricing agreement is an agreement between the Indian company and its parent on the price that they will use.\n\n2. The tax officer can compute the income of the Indian company as if it had charged its parent ₹100.\n\n3. An advance pricing agreement can be made for up to five tax years ahead.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two companies of the same group can trade with each other at any price they like. A low price moves profit out of India to a country with a lower tax. So the law taxes such deals at the **arm's length price**: the price that unrelated parties would have agreed on.\n\n- **Statement 1: not correct.** It is signed between the company and the **tax department** (the Central Board of Direct Taxes). It settles the price, or the method to find it, before the deals take place.\n- **Statement 2: correct.** The sales to unrelated buyers show what the arm's length price is.\n- **Statement 3: correct.** It can also be applied to up to four earlier years, which is called roll-back.\n\nFixing prices inside a group is called **transfer pricing**. The rule applies between \"associated enterprises\", such as a parent and its subsidiary. An agreement gives the company certainty and saves both sides long disputes. In 2025-26 the Board signed a record 219 such agreements. A bilateral agreement also involves the tax authority of the other country.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "An Indian company sells a product to its parent company abroad at ₹60 a unit. It sells the same product to unrelated buyers abroad at ₹100 a unit. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An advance pricing agreement is an agreement between the Indian company and its parent on the price that they will use.",
+     "truth": false,
+     "why": "It is signed between the company and the **tax department** (the Central Board of Direct Taxes). It settles the price, or the method to find it, before the deals take place."
+    },
+    {
+     "label": "2",
+     "text": "The tax officer can compute the income of the Indian company as if it had charged its parent ₹100.",
+     "truth": true,
+     "why": "The sales to unrelated buyers show what the arm's length price is."
+    },
+    {
+     "label": "3",
+     "text": "An advance pricing agreement can be made for up to five tax years ahead.",
+     "truth": true,
+     "why": "It can also be applied to up to four earlier years, which is called roll-back."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Arm's length price means a price which is applied or proposed to be applied in a transaction between persons other than associated enterprises, in uncontrolled conditions; income from an international transaction is computed having regard to it.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, sections 161 and 173: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "An international transaction is a transaction between two or more associated enterprises, one of which is a non-resident; an enterprise is associated when it participates in the management, control or capital of the other.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, sections 162 and 163: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "The Assessing Officer may compute the total income of the assessee having regard to the arm's length price so determined.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 165: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "The Board, with the approval of the Central Government, may enter into an advance pricing agreement with any person, determining the arm's length price or specifying the manner in which it is to be determined; it is valid for a period not exceeding five consecutive tax years and may be rolled back for not more than four preceding tax years.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 168: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "A record 219 advance pricing agreements were signed in 2025-26, 84 of them bilateral.",
+    "basis": "Central Board of Direct Taxes, press release, 31 March 2026: https://www.incometaxindia.gov.in/documents/d/guest/cbdt-signs-219-advance-pricing-agreements-in-fy-2025-26-pdf"
+   },
+   {
+    "claim": "A bilateral agreement follows an agreement between the competent authorities of the two countries.",
+    "basis": "Income-tax Rules, 2026 (Notification 22/2026, 20 March 2026), rule 103: https://www.incometaxindia.gov.in/documents/81799/11848482/En-Notified-IT-Rules-2026-20-03-2026.pdf/a332bf2a-da14-8b94-dde2-5a2ea1428318?t=1773990110473"
+   }
+  ]
+ },
+ {
+  "id": "n24-20",
+  "point": "24.13",
+  "asOf": "2026-12-24",
+  "stem": "With reference to the steps taken against the shifting of profits by multinational companies, consider the following statements:\n\n1. The Multilateral Instrument (MLI) cancels the bilateral tax treaties of the countries that join it and puts one common treaty in their place.\n\n2. An Indian company has to file a country-by-country report as soon as it has a subsidiary abroad, whatever its size.\n\n3. India has signed and ratified the MLI.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "3 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The OECD and the G20 drew up 15 actions against **base erosion and profit shifting** (BEPS), which means moving profits to places with little or no tax. Two of the tools are tested here.\n\n- **Statement 1: not correct.** It does not replace them. It is applied **alongside** a treaty and changes how it works, once both countries have ratified the MLI. So countries need not renegotiate their treaties one by one.\n- **Statement 2: not correct.** Only very large groups file it. In India the limit is a group revenue of ₹6,400 crore in a year.\n- **Statement 3: correct.** India signed it in Paris in June 2017. It came into force for India on 1 October 2019.\n\nA **country-by-country report** shows, for each country where the group works, its revenue, profit, tax paid and number of employees. Tax officers can then see whether profits are booked where little real work is done. The MLI also brings in the **principal purpose test**: a treaty benefit can be refused if getting it was one of the main aims of an arrangement.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the steps taken against the shifting of profits by multinational companies, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Multilateral Instrument (MLI) cancels the bilateral tax treaties of the countries that join it and puts one common treaty in their place.",
+     "truth": false,
+     "why": "It does not replace them. It is applied **alongside** a treaty and changes how it works, once both countries have ratified the MLI. So countries need not renegotiate their treaties one by one."
+    },
+    {
+     "label": "2",
+     "text": "An Indian company has to file a country-by-country report as soon as it has a subsidiary abroad, whatever its size.",
+     "truth": false,
+     "why": "Only very large groups file it. In India the limit is a group revenue of ₹6,400 crore in a year."
+    },
+    {
+     "label": "3",
+     "text": "India has signed and ratified the MLI.",
+     "truth": true,
+     "why": "India signed it in Paris in June 2017. It came into force for India on 1 October 2019."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The BEPS Project identified 15 actions; the Convention will not function in the same way as an amending protocol to a single existing treaty: it will be applied alongside existing tax treaties, modifying their application.",
+    "basis": "PIB, Cabinet approves ratification of the Multilateral Convention, 12 June 2019: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1574096&reg=3&lang=1"
+   },
+   {
+    "claim": "India signed the Multilateral Convention to Implement Tax Treaty Related Measures to Prevent Base Erosion and Profit Shifting at Paris on 7 June 2017, deposited its instrument of ratification on 25 June 2019, and the Convention entered into force for India on 1 October 2019.",
+    "basis": "PIB, India deposits the instrument of ratification of the Multilateral Convention, 2 July 2019: https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=191125"
+   },
+   {
+    "claim": "The report of an international group gives, for each country, the revenue, profit or loss before income-tax, income-tax paid and accrued, stated capital, accumulated earnings, number of employees and tangible assets.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 511: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "The report is required where the consolidated group revenue is ₹6,400 crore or more.",
+    "basis": "Income-tax Rules, 2026 (Notification 22/2026, 20 March 2026), rule 124: https://www.incometaxindia.gov.in/documents/81799/11848482/En-Notified-IT-Rules-2026-20-03-2026.pdf/a332bf2a-da14-8b94-dde2-5a2ea1428318?t=1773990110473"
+   },
+   {
+    "claim": "A treaty benefit is not granted if obtaining that benefit was one of the principal purposes of any arrangement or transaction.",
+    "basis": "Central Board of Direct Taxes, synthesised text of the India-UAE tax treaty and the Multilateral Instrument: https://www.incometaxindia.gov.in/documents/20117/6715095/Synthesized-text-India-UAE-DTAA.pdf/25244922-8e6a-1569-81f3-04f9fcc29015"
+   }
+  ]
+ },
+ {
+  "id": "n24-21",
+  "point": "24.5",
+  "asOf": "2026-12-24",
+  "stem": "A foreign company sells software subscriptions through its website to lakhs of users in India. It has no office, staff or agent in India. Consider the following statements:\n\n1. India's income-tax law can treat this as a \"significant economic presence\" in India, though the company has no office here.\n\n2. If its country has the usual kind of tax treaty with India, India can still tax its business profits on this ground.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "India can tax the business profit of a foreign company only if the business has a link with India. The old rules looked for a **physical presence**. Digital companies can earn a lot here without one, so India added a new test to its law. It applies from 2022.\n\n- **Statement 1: correct.** The test looks at the **revenue** from India (above ₹2 crore) or at the **number of users** here (3 lakh or more). A place of business in India is not needed.\n- **Statement 2: not correct.** Such a treaty lets India tax the profits only if the company has a **permanent establishment** here, which means a fixed place of business. Where the treaty is better for the taxpayer, the treaty applies.\n\nSo this test works mainly against companies from countries that have no tax treaty with India. A change made in 2025 says that a foreign company that only buys goods in India for export does not come under it. The equalisation levy, which was another way to reach digital companies, has ended.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A foreign company sells software subscriptions through its website to lakhs of users in India. It has no office, staff or agent in India. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "India's income-tax law can treat this as a \"significant economic presence\" in India, though the company has no office here.",
+     "truth": true,
+     "why": "The test looks at the **revenue** from India (above ₹2 crore) or at the **number of users** here (3 lakh or more). A place of business in India is not needed."
+    },
+    {
+     "label": "2",
+     "text": "If its country has the usual kind of tax treaty with India, India can still tax its business profits on this ground.",
+     "truth": false,
+     "why": "Such a treaty lets India tax the profits only if the company has a **permanent establishment** here, which means a fixed place of business. Where the treaty is better for the taxpayer, the treaty applies."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Significant economic presence, which counts as a business connection in India, means transactions with any person in India, including the download of data or software, above a set amount, or systematic and continuous soliciting of business or interaction with a set number of users in India, whether or not the non-resident has a place of business in India.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 9(9): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "The limits are ₹2 crore of payments and 3,00,000 users.",
+    "basis": "Income-tax Rules, 2026 (Notification 22/2026, 20 March 2026), rule 13: https://www.incometaxindia.gov.in/documents/81799/11848482/En-Notified-IT-Rules-2026-20-03-2026.pdf/a332bf2a-da14-8b94-dde2-5a2ea1428318?t=1773990110473"
+   },
+   {
+    "claim": "The provision on significant economic presence applies from the assessment year 2022-23.",
+    "basis": "Memorandum explaining the provisions in the Finance Bill, 2020: https://www.indiabudget.gov.in/budget2020-21/doc/memo.pdf"
+   },
+   {
+    "claim": "It does not apply to transactions or activities which are confined to the purchase of goods in India for the purpose of export.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 9(9): https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "This exclusion was proposed in the Finance Bill, 2025.",
+    "basis": "Memorandum explaining the provisions in the Finance Bill, 2025: https://www.indiabudget.gov.in/budget2025-26/doc/memo.pdf"
+   },
+   {
+    "claim": "Where a tax treaty applies, the provisions of the Act apply to the extent they are more beneficial to the assessee.",
+    "basis": "Income-tax Act, 2025 (No. 30 of 2025), Gazette of India, 21 August 2025, section 159: https://egazette.gov.in/WriteReadData/2025/265620.pdf"
+   },
+   {
+    "claim": "A permanent establishment is a fixed place of business through which the business of an enterprise is wholly or partly carried on; business profits are taxable only in the home State unless the enterprise carries on business in the other State through a permanent establishment.",
+    "basis": "Central Board of Direct Taxes, synthesised text of the India-UAE tax treaty and the Multilateral Instrument: https://www.incometaxindia.gov.in/documents/20117/6715095/Synthesized-text-India-UAE-DTAA.pdf/25244922-8e6a-1569-81f3-04f9fcc29015"
+   },
+   {
+    "claim": "Unless corresponding modifications to the rules on permanent establishment are made in the tax treaties, cross-border business profits will continue to be taxed as per the existing treaty rules.",
+    "basis": "Memorandum explaining the provisions in the Finance Bill, 2018: https://www.indiabudget.gov.in/budget2018-2019/ub2018-19/memo/memo.pdf"
+   },
+   {
+    "claim": "The equalisation levy of 2 per cent on e-commerce supply was removed from 1 August 2024, and that of 6 per cent on specified services from 1 April 2025.",
+    "basis": "Ministry of Finance, Statements of Fiscal Policy under the FRBM Act, February 2026: https://www.indiabudget.gov.in/doc/frbm1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n24-22",
+  "point": "24.3",
+  "stem": "A gang has ₹5 crore in cash from a crime. Its men first put the cash into banks in small amounts. Then the money is sent again and again through shell companies (companies that exist only on paper) and accounts in several countries, so that nobody can trace where it came from. What is this second step called?",
+  "options": {
+   "a": "Placement",
+   "b": "Layering",
+   "c": "Integration",
+   "d": "Smurfing"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Money laundering is usually described in three stages.\n\n- **Placement:** the cash is moved away from the crime and put into the financial system, for example into bank accounts.\n- **Layering:** it is moved through many accounts and companies to hide the trail.\n- **Integration:** it comes back to the criminal looking like legal money, for example through the purchase of a building or of shares.\n\nThe second step in the question is **layering**.\n\nThe first step, in which cash goes into banks in small amounts, is called **smurfing**. It is a way to do the placement without drawing attention. The three stages are not always separate, and some of them can be combined. In India, money laundering is an offence under the Prevention of Money Laundering Act, 2002.",
+  "facts": [
+   {
+    "claim": "Money laundering has three stages: placement (moving the funds from direct association with the crime), layering (disguising the trail to foil pursuit) and integration (making the money available to the criminal from what seem to be legitimate sources); some stages could be combined.",
+    "basis": "United Nations Office on Drugs and Crime, Money laundering, overview: https://www.unodc.org/unodc/en/money-laundering/overview.html"
+   },
+   {
+    "claim": "Placement is the placement of illegally derived funds into the financial system, for example by depositing cash, with large amounts broken into smaller, less conspicuous amounts; in layering, funds may be transferred to a shell corporation; integration can be the purchase of assets such as real estate, securities or luxury goods.",
+    "basis": "World Bank, Reference Guide to Anti-Money Laundering and Combating the Financing of Terrorism, 2006: https://documents1.worldbank.org/curated/en/558401468134391014/pdf/350520Referenc1Money01OFFICIAL0USE1.pdf"
+   },
+   {
+    "claim": "Smurfing is a technique used for the placement of illicit revenues.",
+    "basis": "United Nations, World Drug Report 1997, chapter 4.6: https://www.unodc.org/pdf/world_drug_report_1997/CH4/4.6.pdf"
+   },
+   {
+    "claim": "Whoever is involved in any process or activity connected with the proceeds of crime, including its concealment, possession, acquisition or use and projecting or claiming it as untainted property, is guilty of the offence of money-laundering.",
+    "basis": "Prevention of Money-laundering Act, 2002, section 3, text of the Financial Intelligence Unit-India: https://fiuindia.gov.in/files/AML_Legislation/pmla_2002.html"
+   }
+  ]
+ },
+ {
+  "id": "n24-23",
+  "point": "24.2",
+  "asOf": "2026-12-24",
+  "stem": "Consider the following pairs:\n\n|  | Case | Term |\n| --- | --- | --- |\n| 1. | Money is taken out of India in a hidden way and comes back as \"foreign investment\" | Round-tripping |\n| 2. | A person pays an agent in Dubai, and the agent's partner in India pays out the same sum, with no transfer through a bank | Layering |\n| 3. | A company exists on paper, with no active business or real assets | Shell company |\n| 4. | A country has very low taxes and gives out little information about the money held there | Tax haven |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "All four are used to **hide money or its real owner**. Each term answers a different question: how the money travels, where it rests, and in whose name it stands.\n\n- **Pair 1: correct.** The money makes a round trip and returns as if a foreigner had invested it.\n- **Pair 2: not correct.** This is **hawala**, an informal way to move money through agents called hawaladars. Layering is a stage of money laundering.\n- **Pair 3: correct.** The Companies Act does not define the term. This is how the Government describes it.\n- **Pair 4: correct.** Such a place is also marked by a lack of transparency.\n\nA shell company is used in some cases for tax evasion, money laundering or hiding the owner. Hawala is also used to send honest money, as it is cheap and fast. But it leaves little record, which is why criminals like it. The White Paper on Black Money of 2012 noted that the term \"tax haven\" has no precise definition.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Money is taken out of India in a hidden way and comes back as \"foreign investment\" – Round-tripping",
+     "truth": true,
+     "why": "The money makes a round trip and returns as if a foreigner had invested it."
+    },
+    {
+     "label": "2",
+     "text": "A person pays an agent in Dubai, and the agent's partner in India pays out the same sum, with no transfer through a bank – Layering",
+     "truth": false,
+     "why": "This is **hawala**, an informal way to move money through agents called hawaladars. Layering is a stage of money laundering."
+    },
+    {
+     "label": "3",
+     "text": "A company exists on paper, with no active business or real assets – Shell company",
+     "truth": true,
+     "why": "The Companies Act does not define the term. This is how the Government describes it."
+    },
+    {
+     "label": "4",
+     "text": "A country has very low taxes and gives out little information about the money held there – Tax haven",
+     "truth": true,
+     "why": "Such a place is also marked by a lack of transparency."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Case",
+    "Term"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Outward transfers of illicit capital could come back to a country through a process known as round tripping; the ultimate investors could be Indian residents who have invested in their own companies.",
+    "basis": "Ministry of Finance, White Paper on Black Money, May 2012: https://dor.gov.in/sites/default/files/inline-documents/FinalBlackMoney.pdf"
+   },
+   {
+    "claim": "There is no definition of the term \"shell company\" in the Companies Act, 2013; it normally refers to a company without active business operation or significant assets, which in some cases is used for illegal purposes such as tax evasion, money laundering, obscuring ownership and benami properties.",
+    "basis": "PIB, Ministry of Corporate Affairs, 9 March 2021: https://pib.gov.in/PressReleasePage.aspx?PRID=1703455&reg=48&lang=1"
+   },
+   {
+    "claim": "The hawala system is an informal channel for transferring funds from one location to another through service providers known as hawaladars; it is used for the legitimate transfer of funds, is less expensive and swifter, and its anonymity and minimal documentation have made it vulnerable to abuse.",
+    "basis": "International Monetary Fund, Finance and Development, December 2002, Hawala: https://www.imf.org/external/pubs/ft/fandd/2002/12/elqorchi.htm"
+   },
+   {
+    "claim": "There is no precise definition of a tax haven; the OECD initially defined tax havens as characterised by no or very low taxes, lack of effective exchange of information and lack of transparency.",
+    "basis": "Ministry of Finance, White Paper on Black Money, May 2012: https://dor.gov.in/sites/default/files/inline-documents/FinalBlackMoney.pdf"
+   },
+   {
+    "claim": "Layering is the stage of money laundering that disguises the trail.",
+    "basis": "United Nations Office on Drugs and Crime, Money laundering, overview: https://www.unodc.org/unodc/en/money-laundering/overview.html"
+   }
+  ]
+ },
+ {
+  "id": "n24-24",
+  "point": "24.3",
+  "asOf": "2026-12-24",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA contravention of the Foreign Exchange Management Act, 1999 (FEMA) is, as a rule, punished with a money penalty and not with a jail term.\n\n**Statement II:**  \nFEMA is a criminal law, like the Prevention of Money Laundering Act, 2002 (PMLA).\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The Enforcement Directorate works under both laws, but they are of different kinds. **FEMA** is about dealings in foreign exchange, and breaking it is mostly a civil wrong. The **PMLA** is about hiding money earned from crime, and that is a crime in itself.\n\n- **Statement I: correct.** The penalty can be up to three times the sum involved. Many cases can also be settled by paying a sum, which is called compounding.\n- **Statement II: not correct.** FEMA is a **civil** law. Only the PMLA is a criminal law: a person guilty of money laundering faces rigorous imprisonment of three to seven years, and up to ten years in a drugs case.\n\nFEMA has two exceptions. A person who does not pay the penalty can be sent to civil prison. And since 2015, holding foreign assets worth more than ₹1 crore against the law can bring up to five years in jail. FEMA came into force on 1 June 2000 and repealed the Foreign Exchange Regulation Act, 1973. A case under the PMLA needs \"proceeds of crime\" from an offence listed in its Schedule.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A contravention of the Foreign Exchange Management Act, 1999 (FEMA) is, as a rule, punished with a money penalty and not with a jail term.",
+     "truth": true,
+     "why": "The penalty can be up to three times the sum involved. Many cases can also be settled by paying a sum, which is called compounding."
+    },
+    {
+     "label": "2",
+     "text": "FEMA is a criminal law, like the Prevention of Money Laundering Act, 2002 (PMLA).",
+     "truth": false,
+     "why": "FEMA is a **civil** law. Only the PMLA is a criminal law: a person guilty of money laundering faces rigorous imprisonment of three to seven years, and up to ten years in a drugs case."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A person who contravenes the Act is, upon adjudication, liable to a penalty up to thrice the sum involved, or up to ₹2 lakh where the amount is not quantifiable; a contravention may be compounded.",
+    "basis": "Foreign Exchange Management Act, 1999, sections 13 and 15: https://indiacode.gov.in/items/a972a617-5989-4b2c-a84f-617792137a57"
+   },
+   {
+    "claim": "If the penalty is not paid within ninety days, the person is liable to civil imprisonment; for foreign exchange, foreign security or immovable property held outside India above the prescribed limit, the punishment can be imprisonment up to five years with fine (inserted with effect from 9 September 2015).",
+    "basis": "Foreign Exchange Management Act, 1999, sections 13 and 14: https://indiacode.gov.in/items/a972a617-5989-4b2c-a84f-617792137a57"
+   },
+   {
+    "claim": "The limit for these cases is ₹1 crore.",
+    "basis": "Notification G.S.R. 701(E), 16 September 2015: https://taxguru.in/rbi/asset-seizure-india-asset-acquired-india-breach-fema-1-crore.html"
+   },
+   {
+    "claim": "The PMLA is a criminal law enacted to prevent money laundering; FEMA is a civil law.",
+    "basis": "Directorate of Enforcement, What we do: https://enforcementdirectorate.gov.in/about-us/what-we-do/"
+   },
+   {
+    "claim": "FEMA came into force on 1 June 2000, and the Foreign Exchange Regulation Act, 1973 was repealed.",
+    "basis": "Foreign Exchange Management Act, 1999, section 49: https://indiacode.gov.in/items/a972a617-5989-4b2c-a84f-617792137a57"
+   },
+   {
+    "claim": "Money-laundering is punishable with rigorous imprisonment of not less than three years, which may extend to seven years, and fine; up to ten years where the proceeds of crime relate to an offence under the Narcotic Drugs and Psychotropic Substances Act, 1985.",
+    "basis": "Prevention of Money-laundering Act, 2002, section 4, text of the Financial Intelligence Unit-India: https://fiuindia.gov.in/files/AML_Legislation/pmla_2002.html"
+   },
+   {
+    "claim": "Proceeds of crime means property derived from criminal activity relating to a scheduled offence.",
+    "basis": "Prevention of Money-laundering Act, 2002, section 2, text of the Financial Intelligence Unit-India: https://fiuindia.gov.in/files/AML_Legislation/pmla_2002.html"
+   }
+  ]
  }
 ]

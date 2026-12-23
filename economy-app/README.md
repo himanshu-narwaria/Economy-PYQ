@@ -6,8 +6,9 @@ folder and needs no server.
 **Open it:** double-click `Open Economy Practice.html` in the folder above this one. In a fresh copy from GitHub, build the app
 once first (`npm install`, then `npm run build`, below), because the built app is not kept there.
 
-**What is in it:** the 222 Economy questions of UPSC Prelims GS Paper 1, 2016 to 2026, each in one chapter, and 753 new
-practice questions: at least one on each of the 638 topics of the index that can have a question. How they were made, and
+**What is in it:** the 222 Economy questions of UPSC Prelims GS Paper 1, 2016 to 2026, each in one chapter, and 903 new
+practice questions: at least one on each of the 638 topics of the index that can have a question, and 150 more on the
+ideas UPSC asks most in pillars 1 and 2. How they were made, and
 which facts will change first, is in `../PLAN.md`.
 The new questions are written by an AI and checked by a second AI, with the source under each one. They are not UPSC
 questions, and "Asked N×" counts UPSC questions only.

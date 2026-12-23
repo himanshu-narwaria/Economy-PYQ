@@ -350,5 +350,171 @@
     "basis": "PRS Legislative Research, Union Budget 2026-27 Analysis, 1 February 2026: https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
    }
   ]
+ },
+ {
+  "id": "n26-6",
+  "point": "26.2",
+  "asOf": "2026-12-22",
+  "stem": "The Central Government holds 70 per cent of the shares of a company. Consider the following statements:\n\n1. If it sells shares to the public and still holds 55 per cent, the company remains a government company.\n\n2. If it sells 30 per cent to a private firm and hands over the control, the company remains a government company.\n\n3. If the company leases its pipelines to a private firm for 20 years, this is also called disinvestment.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Ask two things: **are shares sold**, and **does the control change hands**? Disinvestment is the wide term for the sale of the Government's shares. If the control goes too, it is called **strategic** disinvestment.\n\n- **Statement 1: correct.** The law asks for at least **51 per cent**. This is a sale of a minority stake, and the control does not change.\n- **Statement 2: not correct.** The Government is left with 40 per cent, which is not enough. As a private firm gets the control, this is **privatisation**.\n- **Statement 3: not correct.** No shares are sold. This is **monetisation**. The private firm earns from the pipelines for some years, and then gives them back.\n\nIf the control goes to **another government company**, it is strategic disinvestment but not privatisation. All of these bring in money without a loan. The money from selling shares is a capital receipt, because the Government gives up an asset.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Central Government holds 70 per cent of the shares of a company. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If it sells shares to the public and still holds 55 per cent, the company remains a government company.",
+     "truth": true,
+     "why": "The law asks for at least **51 per cent**. This is a sale of a minority stake, and the control does not change."
+    },
+    {
+     "label": "2",
+     "text": "If it sells 30 per cent to a private firm and hands over the control, the company remains a government company.",
+     "truth": false,
+     "why": "The Government is left with 40 per cent, which is not enough. As a private firm gets the control, this is **privatisation**."
+    },
+    {
+     "label": "3",
+     "text": "If the company leases its pipelines to a private firm for 20 years, this is also called disinvestment.",
+     "truth": false,
+     "why": "No shares are sold. This is **monetisation**. The private firm earns from the pipelines for some years, and then gives them back."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Government company means any company in which not less than fifty-one per cent of the paid-up share capital is held by the Central Government, or by any State Government or Governments.",
+    "basis": "Companies Act, 2013, section 2(45): https://ca2013.com/definitions/"
+   },
+   {
+    "claim": "Strategic disinvestment implies the entire or substantial sale of Government shareholding along with transfer of management control; privatisation is a sub-set in which control goes to a private strategic buyer; in other cases it goes to another CPSE; the other form is a minority stake sale.",
+    "basis": "Department of Investment and Public Asset Management, FAQs: https://dipam.gov.in/dipam-faq"
+   },
+   {
+    "claim": "Under asset monetisation the primary ownership of the assets continues to be with the Government, and the assets are handed back at the end of the transaction life.",
+    "basis": "PIB, National Monetisation Pipeline, 23 August 2021: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1748297"
+   },
+   {
+    "claim": "Borrowings and disinvestment are capital receipts.",
+    "basis": "Same fact as in the UPSC question 2025-gs-010"
+   }
+  ]
+ },
+ {
+  "id": "n26-7",
+  "point": "26.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Maharatna status given to some public sector companies in India, consider the following statements:\n\n1. The Government stands guarantee for the loans of a Maharatna company.\n\n2. A company must already be a Navratna to get this status.\n\n3. Up to a limit, its board can invest in a joint venture without the approval of the Government.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Maharatna, Navratna and Miniratna are **levels of freedom**, and not awards or kinds of ownership. A public sector company that does well can decide more things on its own. The Government still owns it.\n\n- **Statement 1: not correct.** A Maharatna company is expected **not** to depend on Government guarantees or on money from the Budget.\n- **Statement 2: correct.** It must also be listed on a stock exchange in India and have large sales and profits.\n- **Statement 3: correct.** The limit for one project is 15 per cent of its net worth, and not more than ₹5,000 crore.\n\nThe status can be lost. In June 2026, it was reported that BHEL and SAIL had been put under review for a year, as their average profit was below the required ₹5,000 crore. The Department of Public Enterprises, which looks after these rules, is now a part of the **Ministry of Finance**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Maharatna status given to some public sector companies in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Government stands guarantee for the loans of a Maharatna company.",
+     "truth": false,
+     "why": "A Maharatna company is expected **not** to depend on Government guarantees or on money from the Budget."
+    },
+    {
+     "label": "2",
+     "text": "A company must already be a Navratna to get this status.",
+     "truth": true,
+     "why": "It must also be listed on a stock exchange in India and have large sales and profits."
+    },
+    {
+     "label": "3",
+     "text": "Up to a limit, its board can invest in a joint venture without the approval of the Government.",
+     "truth": true,
+     "why": "The limit for one project is 15 per cent of its net worth, and not more than ₹5,000 crore."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Eligibility for Maharatna status: having Navratna status; listed on an Indian stock exchange; average annual turnover of more than ₹25,000 crore, net worth of more than ₹15,000 crore and net profit of more than ₹5,000 crore during the last 3 years; significant global presence.",
+    "basis": "Department of Public Enterprises, Guidelines on the grant of Maharatna status: https://www.dpe.gov.in/static/uploads/2025/07/e84c4373ddbc800665aff0679475ac53.pdf"
+   },
+   {
+    "claim": "Equity investment in joint ventures and wholly owned subsidiaries is subject to a ceiling of 15% of the net worth, limited to ₹5,000 crore in one project; no financial support or contingent liability on the part of the Government should be involved; these CPSEs shall not depend upon budgetary support or Government guarantees.",
+    "basis": "Department of Public Enterprises, Guidelines on the grant of Maharatna status: https://www.dpe.gov.in/static/uploads/2025/07/e84c4373ddbc800665aff0679475ac53.pdf"
+   },
+   {
+    "claim": "BHEL and SAIL have been placed under a one-year review period after failing to meet the profitability criterion for Maharatna status.",
+    "basis": "Outlook Business, 6 June 2026: https://www.outlookbusiness.com/corporate/bhel-sail-put-on-notice-over-maharatna-status-downgrade-to-navratna-possible"
+   },
+   {
+    "claim": "The Department of Public Enterprises is in the Ministry of Finance.",
+    "basis": "PIB, Year end review of the Department of Public Enterprises, Ministry of Finance: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2089038"
+   }
+  ]
  }
 ]

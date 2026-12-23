@@ -1348,5 +1348,1020 @@
     "basis": "Companies (Share Capital and Debentures) Rules, 2014, rule 18: https://ca2013.com/rule-18-companies-share-capital-and-debentures-rules-2014/"
    }
   ]
+ },
+ {
+  "id": "n15-19",
+  "point": "15.8",
+  "stem": "A bond with a face value of ₹100 pays interest of ₹8 a year. An investor buys it for ₹94 and keeps it until it is repaid. Which one of the following shows the three rates of return in the correct order, from the lowest to the highest?",
+  "options": {
+   "a": "Current yield – coupon rate – yield to maturity",
+   "b": "Coupon rate – current yield – yield to maturity",
+   "c": "Yield to maturity – current yield – coupon rate",
+   "d": "Coupon rate – yield to maturity – current yield"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "When a bond is bought **below its face value**, the same interest is earned on a smaller price, and there is a gain at the end as well.\n\n- **Coupon rate:** interest on the face value. ₹8 on ₹100 is 8 per cent.\n- **Current yield:** the same interest on the price paid. ₹8 on ₹94 is about 8.5 per cent.\n- **Yield to maturity (YTM):** it also counts the ₹6 gained at the end, because ₹100 is repaid on a price of ₹94. So it is the highest.\n\nOption (c) would be right for a bond bought **above** its face value, because the buyer then loses a part of the price at the end. If the price is exactly ₹100, all three rates are equal.",
+  "facts": [
+   {
+    "claim": "Coupon yield is the coupon as a percentage of the face value; current yield is the coupon as a percentage of the purchase price; yield to maturity is the expected return if the bond is held until maturity.",
+    "basis": "RBI, FAQs, Government Securities Market in India – A Primer: https://www.rbi.org.in/scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "When a bond sells at a discount, YTM is above the coupon yield; at a premium it is below; at par they are equal.",
+    "basis": "RBI, FAQs, Government Securities Market in India – A Primer: https://www.rbi.org.in/scripts/FAQView.aspx?Id=79"
+   }
+  ]
+ },
+ {
+  "id": "n15-20",
+  "point": "15.8",
+  "stem": "Consider the following:\n\n1. The Government borrows much more from the market than was expected.\n\n2. The Reserve Bank of India (RBI) buys a large amount of government bonds.\n\n3. The price of crude oil rises sharply.\n\nWhich of the above would tend to raise the yields on Indian government bonds?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The yield of a bond moves **against its price**. Whatever makes buyers pay less for a bond raises its yield.\n\n- **Item 1: raises yields.** More bonds come up for sale, so buyers ask for a better return.\n- **Item 2: lowers yields.** Heavy buying pushes the prices of bonds up and their yields **down**.\n- **Item 3: raises yields.** India imports most of its oil. Costly oil makes people expect higher inflation and higher interest rates, so buyers ask for a higher yield.\n\nIn the second half of 2018-19, yields in India came down for the opposite reasons: the RBI bought bonds on a large scale and oil became cheaper.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "Which of the above would tend to raise the yields on Indian government bonds?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Government borrows much more from the market than was expected.",
+     "truth": true,
+     "why": "More bonds come up for sale, so buyers ask for a better return."
+    },
+    {
+     "label": "2",
+     "text": "The Reserve Bank of India (RBI) buys a large amount of government bonds.",
+     "truth": false,
+     "why": "Heavy buying pushes the prices of bonds up and their yields **down**."
+    },
+    {
+     "label": "3",
+     "text": "The price of crude oil rises sharply.",
+     "truth": true,
+     "why": "India imports most of its oil. Costly oil makes people expect higher inflation and higher interest rates, so buyers ask for a higher yield."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Yields hardened from the second half of 2017-18 due to increased market borrowings, higher crude oil prices and rising US yields; they moderated in the second half of 2018-19 on large-scale OMO purchases by the RBI, easing crude oil prices and lower US yields.",
+    "basis": "RBI Bulletin, \"Government Borrowing and G-Sec Yields – An Analytical Enquiry\", December 2023: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22257"
+   },
+   {
+    "claim": "The yield of a bond is inversely related to its price.",
+    "basis": "RBI, FAQs, Government Securities Market in India – A Primer: https://www.rbi.org.in/scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "India imported 88.6 per cent of the crude oil it needed in 2025-26.",
+    "basis": "PPAC, Snapshot of India's Oil & Gas data, November 2026: https://ppac.gov.in/download.php?file=rep_studies/1795591196_1795087072_Final_Snapshot_of_Indias_Oil_Gas_data_Oct_2026_V2_A5%20(1).pdf"
+   }
+  ]
+ },
+ {
+  "id": "n15-21",
+  "point": "15.8",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen a central bank raises its policy rate sharply, the yield curve often becomes flatter.\n\n**Statement II:**  \nA change in the policy rate usually moves short-term yields more than long-term yields.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A yield curve is flat when short-term and long-term yields are **close to each other**. So ask which end moves more.\n\n- **Statement I: correct.** The curve shows the yields of similar bonds from the shortest period to the longest. When the short end rises more than the long end, the gap between them shrinks.\n- **Statement II: correct.** Short-term yields stay close to the policy rate. Long-term yields also depend on the rates and the inflation expected over many years, so they move less.\n\nStatement II is the reason for Statement I. The opposite happened in India in 2020: the Reserve Bank of India (RBI) cut rates during the pandemic, short-term yields fell the most, and the curve became steeper.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When a central bank raises its policy rate sharply, the yield curve often becomes flatter.",
+     "truth": true,
+     "why": "The curve shows the yields of similar bonds from the shortest period to the longest. When the short end rises more than the long end, the gap between them shrinks."
+    },
+    {
+     "label": "2",
+     "text": "A change in the policy rate usually moves short-term yields more than long-term yields.",
+     "truth": true,
+     "why": "Short-term yields stay close to the policy rate. Long-term yields also depend on the rates and the inflation expected over many years, so they move less."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Short-term rates plummeted after the measures of March 2020 and the yield curve steepened; this trend reversed in the later phase of policy tightening.",
+    "basis": "RBI Bulletin, \"What is the Yield Curve Telling Us About the Economy?\", 16 June 2022: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=21066"
+   },
+   {
+    "claim": "Monetary policy shocks account for a significant part of the movement of the yield curve, especially at shorter maturities.",
+    "basis": "RBI Bulletin, \"Impact of G-Sec Yield Movements on Bank Profitability in India\", 19 October 2023: https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22125"
+   }
+  ]
+ },
+ {
+  "id": "n15-22",
+  "point": "15.14",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the perpetual bonds that banks in India issue as Additional Tier 1 (AT1) capital, consider the following statements:\n\n1. An investor can ask the bank to repay the money after five years.\n\n2. The bank can skip an interest payment without being treated as a defaulter.\n\n3. The investor's money can be written down if the bank's equity capital falls below a set level.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "AT1 bonds are meant to **absorb a bank's losses while it is still running**. So the rules favour the bank, and the investor gets higher interest for the higher risk.\n\n- **Statement 1: not correct.** The investor has no such right, because the bond has no end date. Only the **bank** may choose to repay, after at least five years and with the approval of the Reserve Bank of India (RBI).\n- **Statement 2: correct.** The bank has full freedom to cancel the interest at any time.\n- **Statement 3: correct.** The level is at least 6.125 per cent of the risk-weighted assets of the bank. The bonds may also be turned into shares.\n\nIn the order of repayment, these investors stand after the depositors and the other lenders of the bank, and just before its shareholders.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the perpetual bonds that banks in India issue as Additional Tier 1 (AT1) capital, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An investor can ask the bank to repay the money after five years.",
+     "truth": false,
+     "why": "The investor has no such right, because the bond has no end date. Only the **bank** may choose to repay, after at least five years and with the approval of the Reserve Bank of India (RBI)."
+    },
+    {
+     "label": "2",
+     "text": "The bank can skip an interest payment without being treated as a defaulter.",
+     "truth": true,
+     "why": "The bank has full freedom to cancel the interest at any time."
+    },
+    {
+     "label": "3",
+     "text": "The investor's money can be written down if the bank's equity capital falls below a set level.",
+     "truth": true,
+     "why": "The level is at least 6.125 per cent of the risk-weighted assets of the bank. The bonds may also be turned into shares."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Perpetual debt instruments in AT1 have no maturity date and no put option; a call option is allowed after at least five years with prior approval of the RBI.",
+    "basis": "RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025, paragraphs 20 and 26: https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+   },
+   {
+    "claim": "The bank has full discretion at all times to cancel distributions, and cancellation is not an event of default.",
+    "basis": "RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025, paragraphs 20 and 26: https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+   },
+   {
+    "claim": "AT1 instruments must absorb losses by conversion or write-down at a trigger of at least CET1 capital of 6.125 per cent of risk-weighted assets.",
+    "basis": "RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025, paragraphs 20 and 26: https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+   },
+   {
+    "claim": "The claims of these investors are superior to equity shares and perpetual non-cumulative preference shares, and below depositors, general creditors and subordinated debt.",
+    "basis": "RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025, paragraphs 20 and 26: https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+   }
+  ]
+ },
+ {
+  "id": "n15-23",
+  "point": "15.12",
+  "asOf": "2026-12-22",
+  "stem": "With reference to bonds linked to the environment, consider the following statements:\n\n1. The issuer of a sustainability-linked bond can use the money for its general business purposes.\n\n2. 'Greenium' means that investors accept a lower yield on a green bond than on a similar ordinary bond.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Ask what the bond ties down: **the use of the money** or **the result**.\n\n- **Statement 1: correct.** This bond is tied to a **target**, such as cutting emissions by a certain year, and not to a project. If the target is missed, the terms change. Most often, the interest rate changes.\n- **Statement 2: correct.** Investors pay a little more for the green label. So the issuer borrows at a slightly lower cost.\n\nIn a green bond, a social bond or a sustainability bond, the use of the money is fixed. A sustainability bond pays for a mix of green and social projects. The Securities and Exchange Board of India (SEBI) issued a framework for social, sustainability and sustainability-linked bonds in June 2025.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to bonds linked to the environment, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The issuer of a sustainability-linked bond can use the money for its general business purposes.",
+     "truth": true,
+     "why": "This bond is tied to a **target**, such as cutting emissions by a certain year, and not to a project. If the target is missed, the terms change. Most often, the interest rate changes."
+    },
+    {
+     "label": "2",
+     "text": "'Greenium' means that investors accept a lower yield on a green bond than on a similar ordinary bond.",
+     "truth": true,
+     "why": "Investors pay a little more for the green label. So the issuer borrows at a slightly lower cost."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The proceeds of sustainability-linked bonds are intended to be used for general purposes; the variation of the coupon is the most common way in which their terms change.",
+    "basis": "ICMA, Sustainability-Linked Bond Principles, June 2024: https://www.icmagroup.org/assets/documents/Sustainable-finance/2024-updates/Sustainability-Linked-Bond-Principles-June-2024.pdf"
+   },
+   {
+    "claim": "SEBI defines social bonds, sustainability bonds (a mix of green and social projects) and sustainability-linked bonds (terms linked to predefined targets).",
+    "basis": "SEBI circular, Framework for ESG Debt Securities (other than green debt securities), 5 June 2025: https://www.sebi.gov.in/legal/circulars/jun-2025/framework-for-environment-social-and-governance-esg-debt-securities-other-than-green-debt-securities-_94424.html"
+   },
+   {
+    "claim": "Greenium is the premium at which a green bond may trade against a similar ordinary bond, which gives the issuer cheaper funding.",
+    "basis": "European Central Bank, Working Paper 2728, \"Pricing of green bonds: drivers and dynamics of the greenium\": https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2728~7baba8097e.en.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n15-24",
+  "point": "15.12",
+  "asOf": "2026-12-22",
+  "stem": "A person puts ₹5,000 in a zero coupon zero principal instrument issued by a non-profit organisation on the Social Stock Exchange. What will this person get back when its term ends?",
+  "options": {
+   "a": "₹5,000, but no interest on it",
+   "b": "₹5,000 with interest, if the project meets its target",
+   "c": "Shares of the organisation worth ₹5,000",
+   "d": "Neither interest nor the ₹5,000"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The name gives the answer. **Zero coupon** means no interest, and **zero principal** means that the money itself is not repaid. It is a donation made in the form of a security, for a stated project.\n\n- **(a)** This describes an ordinary interest-free loan.\n- **(b)** This is closer to a social impact bond, where payment depends on the result.\n- **(c)** The instrument does not give any share in the ownership of the organisation.\n\nThe smallest amount that a person can put in was cut from ₹10,000 to **₹1,000** in March 2025. The instrument cannot be passed on to anyone else before its term ends.",
+  "facts": [
+   {
+    "claim": "Investment in a zero coupon zero principal instrument provides a social return but no financial return nor return of principal.",
+    "basis": "SEBI, board meeting paper on the Social Stock Exchange, December 2023: https://www.sebi.gov.in/sebi_data/meetingfiles/dec-2023/1702354103824_1.pdf"
+   },
+   {
+    "claim": "The minimum application size is ₹1,000, and the instrument is not transferable until its tenure ends.",
+    "basis": "NSE, Norms for listing of ZCZP on the Social Stock Exchange, August 2026: https://nsearchives.nseindia.com//web/mediaattachment/2026-08/Norms_Listing_of_ZCZP_SSE_revised_20260826173936.pdf"
+   },
+   {
+    "claim": "SEBI reduced the minimum from ₹10,000 to ₹1,000 in March 2025; these are instruments for donating money to non-profit organisations.",
+    "basis": "Outlook Business, 19 March 2025: https://www.outlookbusiness.com/markets/sebi-cuts-minimum-investment-in-social-stock-exchange-instruments-to-rs-1000"
+   }
+  ]
+ },
+ {
+  "id": "n15-25",
+  "point": "15.11",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the bonds issued by State Governments in India, consider the following statements:\n\n1. The Reserve Bank of India (RBI) conducts their auctions.\n\n2. A State generally pays less interest on them than the Centre pays for the same period.\n\n3. Banks can count them towards their statutory liquidity ratio (SLR).\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "State bonds are sold and used **much like the bonds of the Centre**. The main difference is the price: lenders ask a State for a little more.\n\n- **Statement 1: correct.** The RBI manages the borrowing of the States as well as that of the Centre.\n- **Statement 2: not correct.** It generally pays **more**. In 2025-26 the gap was 50 basis points, or half a percentage point, on average.\n- **Statement 3: correct.** They count in the same way as the bonds of the Centre.\n\nThese bonds are called State Government Securities, and earlier State Development Loans (SDLs). States pay the interest on them every six months.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the bonds issued by State Governments in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Reserve Bank of India (RBI) conducts their auctions.",
+     "truth": true,
+     "why": "The RBI manages the borrowing of the States as well as that of the Centre."
+    },
+    {
+     "label": "2",
+     "text": "A State generally pays less interest on them than the Centre pays for the same period.",
+     "truth": false,
+     "why": "It generally pays **more**. In 2025-26 the gap was 50 basis points, or half a percentage point, on average."
+    },
+    {
+     "label": "3",
+     "text": "Banks can count them towards their statutory liquidity ratio (SLR).",
+     "truth": true,
+     "why": "They count in the same way as the bonds of the Centre."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "SDLs are dated securities sold through auctions like those of the Central Government; interest is paid half-yearly; they qualify for SLR and can be used as collateral.",
+    "basis": "RBI, FAQs, Government Securities Market in India – A Primer: https://www.rbi.org.in/scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "The RBI managed the market borrowing programmes of the central and state governments; the weighted average spread of State Government Securities over comparable central securities was 50 basis points in 2025-26, against 30 a year earlier.",
+    "basis": "RBI Annual Report 2025-26, chapter VII, paragraph VII.20: https://rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1467"
+   }
+  ]
+ },
+ {
+  "id": "n15-26",
+  "point": "15.5",
+  "stem": "A Treasury bill with a face value of ₹100 and a term of 182 days is sold at ₹96. Which one of the following is closest to its yield for a full year?",
+  "options": {
+   "a": "4.0 per cent",
+   "b": "4.2 per cent",
+   "c": "8.0 per cent",
+   "d": "8.4 per cent"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A Treasury bill pays no interest. The gain is the gap between the price paid and the face value, measured **on the price paid**.\n\n1. The gain is ₹100 − ₹96 = ₹4.\n2. ₹4 on ₹96 is about 4.17 per cent for 182 days.\n3. For a full year, multiply by 365 ÷ 182. This gives about **8.4 per cent**.\n\n- **(a)** Measures the gain on ₹100 and forgets the full year.\n- **(b)** Uses the right base but stops at 182 days.\n- **(c)** Doubles the gain on the face value, though the buyer paid only ₹96.\n\nThe Government of India now sells these bills for 91, 182 and 364 days.",
+  "facts": [
+   {
+    "claim": "Treasury bills are zero coupon securities issued at a discount and redeemed at face value, in three tenors of 91, 182 and 364 days.",
+    "basis": "RBI, FAQs, Government Securities Market in India – A Primer: https://www.rbi.org.in/scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "The money market in India uses the actual/365 day count, which applies to Treasury bills.",
+    "basis": "RBI, FAQs, Government Securities Market in India – A Primer: https://www.rbi.org.in/scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "(100 − 96) ÷ 96 × 365 ÷ 182 = 0.0836, or 8.36 per cent.",
+    "basis": "Same primer, question 26, formula for the yield of a Treasury bill: https://www.rbi.org.in/scripts/FAQView.aspx?Id=79"
+   }
+  ]
+ },
+ {
+  "id": "n15-27",
+  "point": "15.5",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following:\n\n1. Commercial paper\n\n2. Certificate of deposit\n\n3. Treasury bill\n\n4. Non-convertible debentures\n\nWhich of the above can a large non-banking financial company (NBFC) issue to raise money for nine months?",
+  "options": {
+   "a": "1 and 4 only",
+   "b": "1, 2 and 4 only",
+   "c": "2 and 3 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Each paper of the money market has **its own issuer**. So match the paper with who is borrowing.\n\n- **Item 1: yes.** Companies and NBFCs can issue it for seven days to one year.\n- **Item 2: no.** Only banks and some all-India financial institutions can issue it, because it stands for money **deposited** with them.\n- **Item 3: no.** Only the Government of India issues it.\n- **Item 4: yes.** Companies and NBFCs can issue them for as short a period as 90 days.\n\nCommercial paper is unsecured: nothing is pledged behind it. A short-term debenture has to be secured by the assets of the company.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "Which of the above can a large non-banking financial company (NBFC) issue to raise money for nine months?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Commercial paper",
+     "truth": true,
+     "why": "Companies and NBFCs can issue it for seven days to one year."
+    },
+    {
+     "label": "2",
+     "text": "Certificate of deposit",
+     "truth": false,
+     "why": "Only banks and some all-India financial institutions can issue it, because it stands for money **deposited** with them."
+    },
+    {
+     "label": "3",
+     "text": "Treasury bill",
+     "truth": false,
+     "why": "Only the Government of India issues it."
+    },
+    {
+     "label": "4",
+     "text": "Non-convertible debentures",
+     "truth": true,
+     "why": "Companies and NBFCs can issue them for as short a period as 90 days."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Companies and NBFCs, including housing finance companies, may issue commercial paper (7 days to one year, unsecured) and non-convertible debentures (90 days to one year, secured).",
+    "basis": "RBI, Commercial Paper and Non-Convertible Debentures of original or initial maturity upto one year Directions, 2024: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12592&Mode=0"
+   },
+   {
+    "claim": "Certificates of deposit may be issued by scheduled commercial banks, regional rural banks, small finance banks and all-India financial institutions.",
+    "basis": "RBI, Certificate of Deposit Directions, 2021: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12108"
+   },
+   {
+    "claim": "Treasury bills are issued by the Government of India.",
+    "basis": "RBI, FAQs, Government Securities Market in India – A Primer: https://www.rbi.org.in/scripts/FAQView.aspx?Id=79"
+   }
+  ]
+ },
+ {
+  "id": "n15-28",
+  "point": "15.3",
+  "asOf": "2026-12-22",
+  "stem": "A bank moves a pool of its home loans to a separate entity, which sells securities backed by these loans. Consider the following statements:\n\n1. The bank gets money now instead of waiting years for the borrowers to repay.\n\n2. The rules of the Reserve Bank of India (RBI) make the bank keep a part of the risk.\n\n3. If many of the borrowers stop paying, the buyers of the securities can lose money.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "This is **securitisation**: loans that cannot be sold easily are turned into securities that can be. The bank gets money, and a large part of the risk passes to the investors.\n\n- **Statement 1: correct.** It can use this money to give new loans.\n- **Statement 2: correct.** It has to keep at least 5 per cent of a pool of home loans. This gives the bank a reason to choose good borrowers.\n- **Statement 3: correct.** They are paid out of the instalments of the borrowers. The securities are neither insured nor deposits of the bank.\n\nFor most other loans that run longer than two years, the bank has to keep 10 per cent.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A bank moves a pool of its home loans to a separate entity, which sells securities backed by these loans. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The bank gets money now instead of waiting years for the borrowers to repay.",
+     "truth": true,
+     "why": "It can use this money to give new loans."
+    },
+    {
+     "label": "2",
+     "text": "The rules of the Reserve Bank of India (RBI) make the bank keep a part of the risk.",
+     "truth": true,
+     "why": "It has to keep at least 5 per cent of a pool of home loans. This gives the bank a reason to choose good borrowers."
+    },
+    {
+     "label": "3",
+     "text": "If many of the borrowers stop paying, the buyers of the securities can lose money.",
+     "truth": true,
+     "why": "They are paid out of the instalments of the borrowers. The securities are neither insured nor deposits of the bank."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Securitisation is a structure in which a pool of assets is transferred to a special purpose entity and the cash flow from the pool services the securities.",
+    "basis": "RBI (Commercial Banks – Securitisation Transactions) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13150"
+   },
+   {
+    "claim": "Minimum Retention Requirement: 5 per cent for loans of 24 months or less, 10 per cent for longer loans, and 5 per cent for residential mortgage backed securities whatever the maturity; it gives originators a continuing stake.",
+    "basis": "RBI (Commercial Banks – Securitisation Transactions) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13150"
+   },
+   {
+    "claim": "The entity must make it clear to investors that the notes are not insured and are not deposit liabilities of the originator.",
+    "basis": "RBI (Commercial Banks – Securitisation Transactions) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13150"
+   }
+  ]
+ },
+ {
+  "id": "n15-29",
+  "point": "15.14",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen a bank issues a covered bond, the loans that back it normally leave the bank's balance sheet.\n\n**Statement II:**  \nThe holder of a covered bond has a claim on the bank as well as on the loans behind the bond.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A covered bond is still **the bank's own debt**, with a pool of good loans kept as extra safety.\n\n- **Statement I: not correct.** They normally **stay** there. They are only set apart so that the holders of the bond are paid from them first.\n- **Statement II: correct.** If the bank fails, the holder is paid from these loans. If they are not enough, the holder claims the rest from the bank like its other lenders.\n\nThis double claim is called dual recourse. In securitisation, the loans are moved to a separate entity, and investors depend mainly on the loans. So the holder of a covered bond is usually better protected.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When a bank issues a covered bond, the loans that back it normally leave the bank's balance sheet.",
+     "truth": false,
+     "why": "They normally **stay** there. They are only set apart so that the holders of the bond are paid from them first."
+    },
+    {
+     "label": "2",
+     "text": "The holder of a covered bond has a claim on the bank as well as on the loans behind the bond.",
+     "truth": true,
+     "why": "If the bank fails, the holder is paid from these loans. If they are not enough, the holder claims the rest from the bank like its other lenders."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Covered bonds are secured by a pool of high-quality assets on the issuer's balance sheet; holders have a preferential claim on the pool and an unsecured claim on the issuer for any shortfall, known as dual recourse; dual recourse and the replacement of bad assets in the pool leave these investors better placed than holders of asset-backed securities.",
+    "basis": "Reserve Bank of Australia, Financial Stability Review, March 2011, Box A: https://rba.gov.au/publications/fsr/2011/mar/box-a.html"
+   },
+   {
+    "claim": "The cover pool loans stay recognised on the balance sheet of the issuer, even where they are transferred to a special purpose vehicle, because the issuer keeps the risks and rewards.",
+    "basis": "European Central Bank, AnaCredit question 2020/0008: https://www.ecb.europa.eu/stats/ecb_statistics/anacredit/questions/html/ecb.anaq.200131.0008.en.html"
+   }
+  ]
+ },
+ {
+  "id": "n15-30",
+  "point": "15.11",
+  "asOf": "2026-12-22",
+  "stem": "Some global bond indices now include India's government bonds. Consider the following statements:\n\n1. Funds that follow such an index tend to buy the Indian bonds in it.\n\n2. The Government of India therefore has to borrow in foreign currency.\n\n3. The bonds included are those that foreign investors can buy without any limit.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Joining an index changes **who buys** the bonds. It does not change the currency in which the Government borrows.\n\n- **Statement 1: correct.** A passive fund copies its index. So when a country is added, money flows in.\n- **Statement 2: not correct.** The bonds are in **rupees**. The foreign investor, and not the Government, bears the risk of a fall in the rupee.\n- **Statement 3: correct.** They come under the Fully Accessible Route (FAR), which the Reserve Bank of India (RBI) opened in 2020.\n\nThe indices of J.P. Morgan, Bloomberg and FTSE for emerging markets include these bonds. Bloomberg put off their entry into its much larger Global Aggregate Index in January 2026, and again in July 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Some global bond indices now include India's government bonds. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Funds that follow such an index tend to buy the Indian bonds in it.",
+     "truth": true,
+     "why": "A passive fund copies its index. So when a country is added, money flows in."
+    },
+    {
+     "label": "2",
+     "text": "The Government of India therefore has to borrow in foreign currency.",
+     "truth": false,
+     "why": "The bonds are in **rupees**. The foreign investor, and not the Government, bears the risk of a fall in the rupee."
+    },
+    {
+     "label": "3",
+     "text": "The bonds included are those that foreign investors can buy without any limit.",
+     "truth": true,
+     "why": "They come under the Fully Accessible Route (FAR), which the Reserve Bank of India (RBI) opened in 2020."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Government securities under the Fully Accessible Route are included in J.P. Morgan's GBI-EM, the Bloomberg EM Local Currency Government Index and the FTSE Emerging Markets Government Bond Index; index inclusion brings passive demand; Bloomberg deferred its Global Aggregate decision in January and July 2026.",
+    "basis": "Invesco, \"India government bonds: Why Bloomberg Global Aggregate Index inclusion matters\", 2026: https://www.invesco.com/apac/en/institutional/insights/fixed-income/why-bloomberg-global-aggregate-index-inclusion-matters.html"
+   },
+   {
+    "claim": "Investment by foreign portfolio investors in specified securities under the Fully Accessible Route is not subject to any investment limit.",
+    "basis": "RBI (Non-resident Investment in Debt Instruments) Directions, 2026, paragraph 15, 4 December 2026: https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13779"
+   },
+   {
+    "claim": "The Fully Accessible Route was introduced in 2020 (this circular has since been replaced by the Directions of 2026).",
+    "basis": "RBI circular, Fully Accessible Route for investment by non-residents in Government securities, 30 March 2020: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11849&Mode=0"
+   }
+  ]
+ },
+ {
+  "id": "n15-31",
+  "point": "15.6",
+  "asOf": "2026-12-22",
+  "stem": "An Indian company exports machines on three years' credit. It sells the foreign buyer's promissory notes to a bank at a discount and gets cash at once. If the buyer does not pay, the bank cannot ask the exporter for the money. What is this called?",
+  "options": {
+   "a": "Reverse factoring",
+   "b": "Letter of credit",
+   "c": "Forfaiting",
+   "d": "Factoring with recourse"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Two clues give the answer: the credit runs for **years**, and the bank buys the notes **without recourse**. Recourse means the right to go back to the seller for the money. This is **forfaiting**.\n\n- **(a)** Reverse factoring: the **buyer** of the goods starts the process, so that its suppliers are paid early.\n- **(b)** Letter of credit: a promise by the buyer's bank to pay once the goods are shipped and the papers are in order.\n- **(d)** Factoring with recourse: if the buyer does not pay, the seller has to return the money.\n\nThe time also differs. Factoring usually covers bills of up to 180 days, and forfaiting covers longer periods.",
+  "facts": [
+   {
+    "claim": "Forfaiting lets exporters obtain cash by selling their medium and long-term foreign receivables at a discount on a without recourse basis; it generally works with bills of exchange, promissory notes or a letter of credit.",
+    "basis": "US International Trade Administration, Trade Forfaiting: https://legacy.export.gov/article?id=Trade-Forfaiting"
+   },
+   {
+    "claim": "Factoring can be with or without recourse to the seller; forfaiting is a without-recourse purchase; credit terms of up to 180 days suit factoring and longer ones suit forfaiting.",
+    "basis": "ICC Academy, Factoring vs Forfaiting: https://academy.iccwbo.org/trade-finance/article/factoring-vs-forfaiting-how-do-you-select-the-right-working-capital-tool/"
+   },
+   {
+    "claim": "When the buyer creates the factoring unit, it is called reverse factoring.",
+    "basis": "RBI, FAQs on the Trade Receivables Discounting System: https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=132"
+   },
+   {
+    "claim": "A letter of credit is a commitment by the buyer's bank to pay once the goods are shipped and the documents presented.",
+    "basis": "US International Trade Administration, Letter of Credit: https://www.trade.gov/letter-credit"
+   }
+  ]
+ },
+ {
+  "id": "n15-32",
+  "point": "15.14",
+  "stem": "Interest rates in the market rise sharply. Which one of the following bonds is likely to lose the least of its price?",
+  "options": {
+   "a": "A fixed-rate bond with 30 years left",
+   "b": "A floating-rate bond reset every six months",
+   "c": "A fixed-rate bond with five years left",
+   "d": "A zero coupon bond with 10 years left"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The price of an old bond falls when new bonds pay more than it does. The interest on a **floating-rate bond** soon rises with the market. So buyers have little reason to pay less for it.\n\n- **(a) and (c)** Their interest is fixed, so their prices fall. The longer the time left, the bigger the fall.\n- **(d)** A zero coupon bond pays everything on the last day. None of its money comes back early to be lent again at the higher rate, so its price falls more than that of a 10-year bond that pays interest.\n\nThe measure of how much a price moves with interest rates is called **duration**. When rates are expected to **fall**, investors like long bonds, because their prices rise the most.",
+  "facts": [
+   {
+    "claim": "Floating rate bonds have a variable coupon re-set at pre-announced intervals, such as every six months.",
+    "basis": "RBI, FAQs, Government Securities Market in India – A Primer: https://www.rbi.org.in/scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "If market interest rates rise, the price of a bond falls; normally the higher the maturity, the higher the interest rate risk.",
+    "basis": "RBI, FAQs, Government Securities Market in India – A Primer: https://www.rbi.org.in/scripts/FAQView.aspx?Id=79"
+   },
+   {
+    "claim": "Duration measures the sensitivity of the price of a bond to interest rates and is worked out from the timing of its cash flows.",
+    "basis": "RBI, FAQs, Government Securities Market in India – A Primer: https://www.rbi.org.in/scripts/FAQView.aspx?Id=79"
+   }
+  ]
+ },
+ {
+  "id": "n15-33",
+  "point": "15.9",
+  "asOf": "2026-12-22",
+  "stem": "With reference to three ways of putting money in gold, consider the following statements:\n\n1. A gold exchange-traded fund (ETF) pays a fixed rate of interest every year.\n\n2. If gold becomes costlier, the Government has to pay more to redeem a Sovereign Gold Bond.\n\n3. Under the Gold Monetisation Scheme, a depositor gets back the same ornaments at the end.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Ask **who carries the risk** of the gold price, and in what form the money comes back.\n\n- **Statement 1: not correct.** It only follows the price of gold. The Sovereign Gold Bond is the one with fixed interest, usually 2.5 per cent a year.\n- **Statement 2: correct.** The bond is counted in grams of gold and is repaid at the market price of that time.\n- **Statement 3: not correct.** The ornaments are melted to test them. The depositor gets back gold or its value in rupees.\n\n**What changed after the book:** no new Sovereign Gold Bonds have been sold since February 2024. The rise in the price of gold had made them a costly way for the Government to borrow. The medium and long-term deposits of the Gold Monetisation Scheme were closed on 26 March 2025. Banks may still offer the short-term deposit of one to three years.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to three ways of putting money in gold, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A gold exchange-traded fund (ETF) pays a fixed rate of interest every year.",
+     "truth": false,
+     "why": "It only follows the price of gold. The Sovereign Gold Bond is the one with fixed interest, usually 2.5 per cent a year."
+    },
+    {
+     "label": "2",
+     "text": "If gold becomes costlier, the Government has to pay more to redeem a Sovereign Gold Bond.",
+     "truth": true,
+     "why": "The bond is counted in grams of gold and is repaid at the market price of that time."
+    },
+    {
+     "label": "3",
+     "text": "Under the Gold Monetisation Scheme, a depositor gets back the same ornaments at the end.",
+     "truth": false,
+     "why": "The ornaments are melted to test them. The depositor gets back gold or its value in rupees."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Sovereign Gold Bonds are government securities denominated in grams of gold, carry interest of 2.50 per cent a year and are redeemed in rupees at the market price.",
+    "basis": "RBI, FAQs on Sovereign Gold Bonds: https://www.rbi.org.in/scripts/FAQView.aspx?Id=109"
+   },
+   {
+    "claim": "Under the Gold Monetisation Scheme the jewellery is melted for the fire assay and the principal is redeemed in gold or rupees; the medium and long-term deposits were discontinued from 26 March 2025, while the short-term bank deposit of 1-3 years continues.",
+    "basis": "RBI, FAQs on the Gold Monetisation Scheme: https://www.rbi.org.in/scripts/FAQView.aspx?Id=110"
+   },
+   {
+    "claim": "A gold ETF invests in gold bullion and aims to track the price of gold.",
+    "basis": "NISM, Understanding Gold ETFs and Silver ETFs: https://www.nism.ac.in/investor-educations/understanding-gold-etfs-and-silver-etfs"
+   },
+   {
+    "claim": "The Government told Parliament that this form of borrowing had become relatively expensive and that no resources were raised through Sovereign Gold Bonds in 2024-25.",
+    "basis": "Outlook Money (PTI), 2 April 2025: https://www.outlookmoney.com/invest/government-issues-67-tranches-of-sovereign-gold-bonds-till-fy25"
+   },
+   {
+    "claim": "The last tranche, 2023-24 Series IV, was issued in February 2024 and no new tranche is available.",
+    "basis": "Business Today, 21 January 2026: https://www.businesstoday.in/personal-finance/investment/story/budget-2026-with-gold-prices-rising-is-bringing-back-sovereign-gold-bonds-feasible-for-the-government-512106-2026-01-21"
+   }
+  ]
+ },
+ {
+  "id": "n15-34",
+  "point": "15.2",
+  "stem": "Consider the following:\n\n1. A newly built flat bought by a family\n\n2. Shares of a listed company bought by a family\n\n3. A rise in the unsold stock of a car maker\n\n4. A new machine imported by a factory\n\nHow many of the above are counted as investment when India's national income is measured?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "In economics, investment means **an addition to the stock of capital**: machines, buildings and stocks of goods. Buying a financial asset is not investment in this sense, though we call it so in daily life.\n\n- **Item 1: counted.** New houses add to the capital of the country.\n- **Item 2: not counted.** The shares only change hands. Nothing new is produced.\n- **Item 3: counted.** Goods made but not yet sold are counted as an addition to stocks, even if the company did not plan it.\n- **Item 4: counted.** It adds to the capital of the country. Its value is also subtracted under imports, because it was not made here.\n\nIf wear and tear, or depreciation, is taken away from gross investment, what is left is net investment.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "How many of the above are counted as investment when India's national income is measured?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A newly built flat bought by a family",
+     "truth": true,
+     "why": "New houses add to the capital of the country."
+    },
+    {
+     "label": "2",
+     "text": "Shares of a listed company bought by a family",
+     "truth": false,
+     "why": "The shares only change hands. Nothing new is produced."
+    },
+    {
+     "label": "3",
+     "text": "A rise in the unsold stock of a car maker",
+     "truth": true,
+     "why": "Goods made but not yet sold are counted as an addition to stocks, even if the company did not plan it."
+    },
+    {
+     "label": "4",
+     "text": "A new machine imported by a factory",
+     "truth": true,
+     "why": "It adds to the capital of the country. Its value is also subtracted under imports, because it was not made here."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Economists define investment as capital formation, an addition to capital stock; buying shares or an insurance policy is not investment in this sense.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 2: https://ncert.nic.in/textbook/pdf/leec102.pdf"
+   },
+   {
+    "claim": "The three major categories of investment are the rise in inventories, fixed business investment and residential investment; unplanned accumulation of inventories is also counted; net investment = gross investment − depreciation; the part of investment spent on imports is included in total imports, which are subtracted.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 2: https://ncert.nic.in/textbook/pdf/leec102.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n15-35",
+  "point": "15.5",
+  "stem": "A trader sells cloth worth ₹2 lakh on credit for three months. The trader writes an order that tells the buyer to pay the sum after three months, and the buyer signs to accept it. What is this paper called?",
+  "options": {
+   "a": "A promissory note",
+   "b": "A bill of exchange",
+   "c": "A cheque",
+   "d": "A debenture"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A bill of exchange is a written and signed **order to pay**. Here the seller gives the order, and the buyer accepts it.\n\n- **(a)** A promissory note is a **promise** to pay. The person who owes the money writes it.\n- **(c)** A cheque is also a bill of exchange, but it is drawn on a **bank** and is payable only on demand.\n- **(d)** A debenture is a paper given by a company for a loan that it has taken.\n\nThe trader need not wait for three months. A bank may buy the bill at once for a little less than ₹2 lakh. This is called **discounting** the bill.",
+  "facts": [
+   {
+    "claim": "A promissory note contains an unconditional undertaking signed by the maker to pay a certain sum of money.",
+    "basis": "Negotiable Instruments Act, 1881, section 4: https://www.advocatekhoj.com/library/bareacts/negotiableinstruments/4.php"
+   },
+   {
+    "claim": "A bill of exchange contains an unconditional order, signed by the maker, directing a certain person to pay a certain sum of money.",
+    "basis": "Negotiable Instruments Act, 1881, section 5: https://www.advocatekhoj.com/library/bareacts/negotiableinstruments/5.php"
+   },
+   {
+    "claim": "A cheque is a bill of exchange drawn on a specified banker and not expressed to be payable otherwise than on demand.",
+    "basis": "Negotiable Instruments Act, 1881, section 6: https://www.advocatekhoj.com/library/bareacts/negotiableinstruments/6.php"
+   }
+  ]
  }
 ]

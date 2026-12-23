@@ -7,11 +7,12 @@
  *
  * It fails on a broken format, more than one possible key, a statement that says one thing in the question and
  * another in the "judge each" data, a fact without a source, a guessable answer pattern, and wording close to a UPSC
- * question, to a "From the options" question of the UPSC app, or to another question here.
+ * question, to a "From the options" or mock paper question of the UPSC app, or to another question here.
  */
 import fs from 'node:fs'
 import path from 'node:path'
 import { buildBank } from './build-bank.mjs'
+import { mockQuestions } from './mock-questions.mjs'
 import { countOptions, readCode } from './question-kit.mjs'
 
 const root = path.join(import.meta.dirname, '..', '..')
@@ -92,8 +93,10 @@ const bagOf = (text) => {
 const full = (q) => q.stem + ' ' + (/direct/.test(q.format) ? Object.values(q.options).join(' ') : '')
 const optionFile = path.join(root, '..', 'UPSC', 'pyq-app', 'public', 'data', 'options-bank.json')
 const optionQs = fs.existsSync(optionFile) ? JSON.parse(fs.readFileSync(optionFile, 'utf8')).questions : []
+const mockQs = mockQuestions()
+if (!mockQs.length) note.push('the mock papers of the UPSC app were not found, so their questions were not compared')
 if (!optionQs.length) note.push('the UPSC app folder was not found, so the "From the options" questions were not compared')
-const pool = [...bank.questions, ...optionQs].map((q) => ({ id: q.id, bag: bagOf(full(q)) }))
+const pool = [...bank.questions, ...optionQs, ...mockQs].map((q) => ({ id: q.id, bag: bagOf(full(q)) }))
 const df = new Map()
 for (const p of pool) for (const w of p.bag) df.set(w, (df.get(w) ?? 0) + 1)
 const weight = (w) => Math.log(pool.length / (df.get(w) ?? 1))

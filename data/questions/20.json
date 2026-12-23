@@ -733,5 +733,665 @@
     "basis": "The Constitution of India, as on 1st May, 2024, Legislative Department, article 265: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
    }
   ]
+ },
+ {
+  "id": "n20-11",
+  "point": "20.2",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following payments by the Central Government:\n\n1. Giving back the provident fund savings of a government employee who has retired\n\n2. Buying fighter aircraft for the Air Force\n\n3. Meeting a sudden need out of the Contingency Fund of India\n\n4. Giving back the money of a person whose small savings deposit has matured\n\nHow many of the above need the approval of Parliament before the money is paid?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Government money is kept in three parts. Ask **whose money it is**. If it belongs to the Government, Parliament has to approve the spending. If the Government holds it for someone else, it only has to be given back.\n\n- **Payment 1: approval not needed first.** These savings lie in the **Public Account**. The money belongs to the employee, and the Government only holds it in trust.\n- **Payment 2: approval needed first.** This is paid from the **Consolidated Fund of India**. No money can leave it without a law passed by Parliament.\n- **Payment 3: approval not needed first.** This Fund exists for needs that cannot wait. The approval of Parliament is taken **afterwards**.\n- **Payment 4: approval not needed first.** Small savings are also kept in the Public Account.\n\nTaxes, loans raised by the Government and loans repaid to it all go into the Consolidated Fund. When money is spent from the Contingency Fund, an equal amount is later put back from the Consolidated Fund. The size of the Contingency Fund is ₹30,000 crore at present.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following payments by the Central Government:",
+   "ask": "How many of the above need the approval of Parliament before the money is paid?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Giving back the provident fund savings of a government employee who has retired",
+     "truth": false,
+     "why": "These savings lie in the **Public Account**. The money belongs to the employee, and the Government only holds it in trust."
+    },
+    {
+     "label": "2",
+     "text": "Buying fighter aircraft for the Air Force",
+     "truth": true,
+     "why": "This is paid from the **Consolidated Fund of India**. No money can leave it without a law passed by Parliament."
+    },
+    {
+     "label": "3",
+     "text": "Meeting a sudden need out of the Contingency Fund of India",
+     "truth": false,
+     "why": "This Fund exists for needs that cannot wait. The approval of Parliament is taken **afterwards**."
+    },
+    {
+     "label": "4",
+     "text": "Giving back the money of a person whose small savings deposit has matured",
+     "truth": false,
+     "why": "Small savings are also kept in the Public Account."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Provident Funds and Small Savings collections are examples of moneys kept in the Public Account; these funds do not belong to Government and have to be paid back; Parliamentary authorisation for payments from the Public Account is not required; the corpus of the Contingency Fund is ₹30,000 crore and approval is ex-post-facto.",
+    "basis": "Ministry of Finance, Key to Budget Documents, 2026-27: https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf"
+   },
+   {
+    "claim": "All revenues, loans raised and moneys received in repayment of loans form the Consolidated Fund of India; no money shall be withdrawn from it except under appropriation made by law.",
+    "basis": "Constitution of India, Articles 114, 266 and 267: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n20-12",
+  "point": "20.3",
+  "stem": "Consider the following items of expenditure:\n\n1. Interest on the loans taken by the Union Government\n\n2. Salaries of the judges of the High Courts\n\n3. Money that an arbitral tribunal has ordered the Union Government to pay\n\nWhich of the above is/are 'charged' on the Consolidated Fund of India?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Most spending has to be **voted** by the Lok Sabha. Some spending is **charged**, which means that it is not put to the vote. This protects payments that must be made whatever the House thinks, such as the pay of the judges of the Supreme Court.\n\n- **Item 1: charged.** All costs of its debt are charged, so lenders can be sure of being paid.\n- **Item 2: not charged.** These salaries are charged on the Consolidated Fund of the **State**. The **pensions** of these judges, however, are charged on the Consolidated Fund of India.\n- **Item 3: charged.** The same is true of the orders of a court. The Government has to obey them.\n\nCharged spending can still be **discussed** in both Houses. The list also has the pay of the President, of the Comptroller and Auditor General, and of the presiding officers of the two Houses, such as the Speaker. The pay of ministers is not on it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following items of expenditure:",
+   "ask": "Which of the above is/are 'charged' on the Consolidated Fund of India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Interest on the loans taken by the Union Government",
+     "truth": true,
+     "why": "All costs of its debt are charged, so lenders can be sure of being paid."
+    },
+    {
+     "label": "2",
+     "text": "Salaries of the judges of the High Courts",
+     "truth": false,
+     "why": "These salaries are charged on the Consolidated Fund of the **State**. The **pensions** of these judges, however, are charged on the Consolidated Fund of India."
+    },
+    {
+     "label": "3",
+     "text": "Money that an arbitral tribunal has ordered the Union Government to pay",
+     "truth": true,
+     "why": "The same is true of the orders of a court. The Government has to obey them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Expenditure charged on the Consolidated Fund of India includes debt charges including interest, pensions of the judges of High Courts, salaries of the judges of the Supreme Court, the emoluments of the President, the Chairman, Deputy Chairman, Speaker and Deputy Speaker and the Comptroller and Auditor-General, and sums required to satisfy any judgment, decree or award of any court or arbitral tribunal; it is not submitted to the vote but can be discussed.",
+    "basis": "Constitution of India, Articles 112(3) and 113(1): https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "The salaries and allowances of the judges of any High Court are charged on the Consolidated Fund of the State.",
+    "basis": "Constitution of India, Article 202(3)(d): https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n20-13",
+  "point": "20.3",
+  "asOf": "2026-12-22",
+  "stem": "A Finance Bill is introduced in the Lok Sabha on 1 February. It raises the customs duty on a product and declares that the increase should take effect at once. Parliament passes the Bill in the last week of March. From when can the higher duty be collected?",
+  "options": {
+   "a": "2 February",
+   "b": "1 April",
+   "c": "The day on which the Lok Sabha passes the Bill",
+   "d": "The day on which the President gives assent to the Bill"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "If people knew weeks in advance that a duty was going up, traders would rush to import goods at the old rate. So the **Provisional Collection of Taxes Act, 2023** lets the higher duty start as soon as **the day on which the Bill is introduced comes to an end**, that is, from midnight.\n\nThis is meant for **customs and excise duties** only, and the Bill has to carry a declaration. The power is also for a short time. If the Bill does not become law within **75 days**, the higher duty ends, and the extra money that was collected is given back. If Parliament passes a smaller increase, the difference is given back.\n\nThe Budget of 1 February 2026 used this power for a few goods, such as umbrellas. The Act of 2023 took the place of a law of 1931.",
+  "facts": [
+   {
+    "claim": "Changes in the customs duty on umbrellas took effect from 2 February 2026 through a declaration under the Provisional Collection of Taxes Act, 2023.",
+    "basis": "Ministry of Finance, Memorandum Explaining the Provisions in the Finance Bill, 2026: https://www.indiabudget.gov.in/doc/memo.pdf"
+   },
+   {
+    "claim": "Where a Bill provides for the imposition or increase of a duty of customs or excise, it may carry a declaration; a declared provision has the force of law immediately on the expiry of the day on which the Bill is introduced; it ceases on the expiry of the seventy-fifth day if not enacted; refunds are made; the Act of 1931 is repealed.",
+    "basis": "Provisional Collection of Taxes Act, 2023, sections 3 to 5: https://taxguru.in/custom-duty/provisional-collection-taxes-act-2023.html"
+   }
+  ]
+ },
+ {
+  "id": "n20-14",
+  "point": "20.3",
+  "stem": "With reference to the Appropriation Bill in Parliament, consider the following statements:\n\n1. A member can move an amendment to it to shift money from the grant of one ministry to another.\n\n2. It covers expenditure on which the Lok Sabha does not vote.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "When the Lok Sabha votes a grant, it agrees to the spending. The money can still not be taken out. For that, Parliament has to pass a law, which is the **Appropriation Act**. The amounts are already settled, so the Bill only puts them into law.\n\n- **Statement 1: not correct.** No amendment is allowed that changes the **amount** of a grant or the **purpose** for which it was given.\n- **Statement 2: correct.** It covers both the grants voted by the Lok Sabha and the expenditure **charged** on the Consolidated Fund of India, such as interest.\n\nThe time for changes is **earlier**, when the demands are voted. At that stage, a member can ask for a cut. If a ministry needs more money later in the year, a supplementary grant is voted, and it needs another Appropriation Act. The **Finance Bill** is different: it deals mainly with taxes.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Appropriation Bill in Parliament, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A member can move an amendment to it to shift money from the grant of one ministry to another.",
+     "truth": false,
+     "why": "No amendment is allowed that changes the **amount** of a grant or the **purpose** for which it was given."
+    },
+    {
+     "label": "2",
+     "text": "It covers expenditure on which the Lok Sabha does not vote.",
+     "truth": true,
+     "why": "It covers both the grants voted by the Lok Sabha and the expenditure **charged** on the Consolidated Fund of India, such as interest."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No amendment shall be proposed to an Appropriation Bill which will vary the amount or alter the destination of any grant or vary the amount of any expenditure charged on the Consolidated Fund of India; the Bill provides for the grants made by the House of the People and the charged expenditure; no money shall be withdrawn except under appropriation made by law.",
+    "basis": "Constitution of India, Article 114: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "The same procedure applies to supplementary, additional and excess grants.",
+    "basis": "Constitution of India, Article 115: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "The Finance Bill gives effect to the proposals on the imposition, abolition, remission, alteration or regulation of taxes.",
+    "basis": "Ministry of Finance, Key to Budget Documents, 2026-27: https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n20-15",
+  "point": "20.3",
+  "stem": "Consider the following pairs:\n\n|  | Motion on a demand for a grant in the Lok Sabha | What the member wants to say |\n| --- | --- | --- |\n| 1. | That it be reduced to one rupee | One particular matter was handled badly |\n| 2. | That it be reduced by ₹100 | The policy behind the demand is wrong |\n| 3. | That it be reduced by ₹50 crore | The policy behind the demand is wrong |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "All three pairs",
+   "d": "None of the pairs"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The three cut motions can be told apart by **the size of the cut**. A cut to one rupee rejects the whole idea, a cut of ₹100 is only a sign, and a stated amount means a real saving.\n\n- **Pair 1: not correct.** This is a **policy cut**. It says that the policy behind the demand is wrong.\n- **Pair 2: not correct.** This is a **token cut**. The sum is tiny because the aim is to raise one particular complaint.\n- **Pair 3: not correct.** This is an **economy cut**. The member names a real amount that can be saved.\n\nA member who moves a policy cut can also suggest a different policy. A cut motion is not allowed on expenditure that is **charged** on the Consolidated Fund of India, because the House does not vote on it. The Rajya Sabha has no such motions, as the demands are put to the vote of the Lok Sabha alone.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "That it be reduced to one rupee – One particular matter was handled badly",
+     "truth": false,
+     "why": "This is a **policy cut**. It says that the policy behind the demand is wrong."
+    },
+    {
+     "label": "2",
+     "text": "That it be reduced by ₹100 – The policy behind the demand is wrong",
+     "truth": false,
+     "why": "This is a **token cut**. The sum is tiny because the aim is to raise one particular complaint."
+    },
+    {
+     "label": "3",
+     "text": "That it be reduced by ₹50 crore – The policy behind the demand is wrong",
+     "truth": false,
+     "why": "This is an **economy cut**. The member names a real amount that can be saved."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Motion on a demand for a grant in the Lok Sabha",
+    "What the member wants to say"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Disapproval of Policy Cut: that the amount of the demand be reduced to Re. 1; Economy Cut: reduced by a specified amount, representing the economy that can be effected; Token Cut: reduced by Rs. 100, to ventilate a specific grievance; on a policy cut it is open to members to advocate an alternative policy.",
+    "basis": "Rules of Procedure and Conduct of Business in Lok Sabha, rule 209: https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf"
+   },
+   {
+    "claim": "A cut motion shall not relate to expenditure charged on the Consolidated Fund of India.",
+    "basis": "Rules of Procedure and Conduct of Business in Lok Sabha, rule 210: https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf"
+   },
+   {
+    "claim": "Estimates other than charged expenditure are submitted in the form of demands for grants to the House of the People.",
+    "basis": "Constitution of India, Article 113(2): https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n20-16",
+  "point": "20.2",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following documents presented with the Union Budget:\n\n1. Demands for Grants\n\n2. Medium-Term Fiscal Policy cum Fiscal Policy Strategy Statement\n\n3. Annual Financial Statement\n\n4. Expenditure Profile\n\nHow many of the above are required by the Constitution of India?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Budget papers fall into three groups: those required by the **Constitution**, those required by the **FRBM Act**, and those that only **explain** the first two.\n\n- **Document 1: required by the Constitution.** **Article 113** asks for them. In them, the ministries ask the Lok Sabha for money.\n- **Document 2: not required by it.** It is required by the **Fiscal Responsibility and Budget Management (FRBM) Act, 2003**. The Act asks for targets for three years in it, though the statement for 2026-27 does not give them for the later years.\n- **Document 3: required by the Constitution.** **Article 112** asks for it. It shows the expected receipts and spending of the year, and is the main Budget paper.\n- **Document 4: not required by it.** It is only an **explanatory** paper, which puts the spending figures together in one place.\n\nThe tax proposals come in the **Finance Bill**. The FRBM Act also asks for the Macro-Economic Framework Statement, which looks at how the economy is expected to grow. Papers such as Budget at a Glance are there to help the reader.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following documents presented with the Union Budget:",
+   "ask": "How many of the above are required by the Constitution of India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Demands for Grants",
+     "truth": true,
+     "why": "**Article 113** asks for them. In them, the ministries ask the Lok Sabha for money."
+    },
+    {
+     "label": "2",
+     "text": "Medium-Term Fiscal Policy cum Fiscal Policy Strategy Statement",
+     "truth": false,
+     "why": "It is required by the **Fiscal Responsibility and Budget Management (FRBM) Act, 2003**. The Act asks for targets for three years in it, though the statement for 2026-27 does not give them for the later years."
+    },
+    {
+     "label": "3",
+     "text": "Annual Financial Statement",
+     "truth": true,
+     "why": "**Article 112** asks for it. It shows the expected receipts and spending of the year, and is the main Budget paper."
+    },
+    {
+     "label": "4",
+     "text": "Expenditure Profile",
+     "truth": false,
+     "why": "It is only an **explanatory** paper, which puts the spending figures together in one place."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Annual Financial Statement, the Demands for Grants and the Finance Bill are mandated by Articles 112, 113 and 110(a) of the Constitution; the Macro-Economic Framework Statement and the Medium-Term Fiscal Policy cum Fiscal Policy Strategy Statement are presented as per the FRBM Act, 2003; the Expenditure Profile, Budget at a Glance and others are explanatory statements.",
+    "basis": "Ministry of Finance, Key to Budget Documents, 2026-27: https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf"
+   },
+   {
+    "claim": "The Medium-term Fiscal Policy Statement shall set forth a three-year rolling target for prescribed fiscal indicators.",
+    "basis": "Fiscal Responsibility and Budget Management Act, 2003, as amended, sections 2, 4 and 5: https://mail.hridc.co.in/pdf/FRBM-ACT.pdf"
+   },
+   {
+    "claim": "Rolling targets for the next two years have not been provided in the statement for 2026-27.",
+    "basis": "Ministry of Finance, Statements of Fiscal Policy under the FRBM Act, February 2026: https://www.indiabudget.gov.in/doc/frbm1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n20-17",
+  "point": "20.3",
+  "stem": "In a financial year, a ministry spent ₹40 crore more than Parliament had granted to it. Consider the following steps:\n\n1. The Lok Sabha votes an excess grant.\n\n2. The Comptroller and Auditor General (CAG) reports on the accounts of the year.\n\n3. The Public Accounts Committee examines why the excess took place.\n\nIn which order do these steps take place?",
+  "options": {
+   "a": "1 – 2 – 3",
+   "b": "2 – 1 – 3",
+   "c": "2 – 3 – 1",
+   "d": "3 – 2 – 1"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Nobody can approve the excess until it is known **how much** it was and **why** it happened. So the order is: first the audit, then the examination, then the vote.\n\n- The **CAG** compares what was spent with what was granted. The report goes to the President, who has it laid before Parliament.\n- The **Public Accounts Committee** looks into the reasons and makes a recommendation.\n- The **Lok Sabha** then votes the excess grant, and an Appropriation Act is passed.\n\nAn excess grant is therefore different from a **supplementary grant**, which is asked for during the year, before the extra money is spent. An excess grant puts right what has already been done. It is needed because no money can be taken out of the Consolidated Fund without the authority of law.",
+  "facts": [
+   {
+    "claim": "If any money has been spent on any service during a financial year in excess of the amount granted, the Committee on Public Accounts shall examine the circumstances leading to the excess and make such recommendation as it may deem fit.",
+    "basis": "Rules of Procedure and Conduct of Business in Lok Sabha, rule 308(4): https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf"
+   },
+   {
+    "claim": "The statement of excess expenditure is prepared on receipt of the report of the Committee on Public Accounts, to be laid before the legislature.",
+    "basis": "Government of Goa, Budget Manual, paragraph 7.8: https://goabudget.gov.in/assets/documents/Budget_Manual%20final.pdf"
+   },
+   {
+    "claim": "The regularisation of excess expenditure is done after the completion of discussion of the Appropriation Accounts by the Public Accounts Committee.",
+    "basis": "Comptroller and Auditor General, State Finances Audit Report for the year ended 31 March 2023, chapter 3: https://cag.gov.in/uploads/download_audit_report/2024/Chapter-3-0673ae89137f786.30246721.pdf"
+   },
+   {
+    "claim": "The reports of the Comptroller and Auditor-General on the accounts of the Union are submitted to the President, who causes them to be laid before each House; a demand for the excess is presented to the House of the People and Article 114 applies to it.",
+    "basis": "Constitution of India, Articles 115 and 151: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n20-18",
+  "point": "20.2",
+  "asOf": "2026-12-22",
+  "stem": "The Union Budget for 2026-27 shows where each rupee comes from and where it goes. In these figures, the States' share of taxes is counted as spending. Consider the following statements:\n\n1. Interest payments are the largest item of spending.\n\n2. Income tax brings in more than corporation tax.\n\n3. Borrowing brings in more than any single tax.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "These figures show how much of every rupee comes from, or goes to, each item. Remember the **order** and not the exact paise. Nearly a quarter of the money is borrowed. About a fifth goes to pay interest on earlier borrowing.\n\n- **Statement 1: not correct.** The largest item is the **States' share of taxes**, 22 paise. Interest comes next, with 20 paise.\n- **Statement 2: correct.** Income tax brings 21 paise and corporation tax 18 paise.\n- **Statement 3: correct.** It brings 24 paise.\n\nAfter these come the Goods and Services Tax (GST) and other taxes, 15 paise, on the side of receipts. On the side of spending, Central Sector Schemes take 17 paise and defence 11 paise. In this Budget, **income tax** brings in more than any other tax. The States' share is large because the Centre has to pass on 41 per cent of the net proceeds of its taxes to them.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Union Budget for 2026-27 shows where each rupee comes from and where it goes. In these figures, the States' share of taxes is counted as spending. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Interest payments are the largest item of spending.",
+     "truth": false,
+     "why": "The largest item is the **States' share of taxes**, 22 paise. Interest comes next, with 20 paise."
+    },
+    {
+     "label": "2",
+     "text": "Income tax brings in more than corporation tax.",
+     "truth": true,
+     "why": "Income tax brings 21 paise and corporation tax 18 paise."
+    },
+    {
+     "label": "3",
+     "text": "Borrowing brings in more than any single tax.",
+     "truth": true,
+     "why": "It brings 24 paise."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Rupee comes from (2026-27): borrowings and other liabilities 24 paise, income tax 21, corporation tax 18, GST and other taxes 15; rupee goes to: States' share of taxes 22 paise, interest payments 20, Central Sector Schemes 17, defence 11; total receipts are inclusive of the States' share of taxes.",
+    "basis": "Ministry of Finance, Budget at a Glance, 2026-27: https://www.indiabudget.gov.in/doc/Budget_at_Glance/budget_at_a_glance.pdf"
+   },
+   {
+    "claim": "The States' share is 41 per cent of the net proceeds of Union taxes.",
+    "basis": "Explanatory Memorandum on the action taken on the Report of the Sixteenth Finance Commission: https://www.indiabudget.gov.in/doc/16fc.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n20-19",
+  "point": "20.1",
+  "stem": "Consider the following pairs:\n\n|  | Good or service | Type of good in economics |\n| --- | --- | --- |\n| 1. | Fish in the open sea | Common good |\n| 2. | Television channels on subscription | Private good |\n| 3. | Defence of the country | Public good |\n| 4. | Seat in a train run by the Government | Public good |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 4 only",
+   "c": "1 and 3 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Two questions settle the type. **Can a person who does not pay be kept out?** And **does the use by one person leave less for others?** For a public good, the answer to both is no. For a private good, the answer to both is yes.\n\n- **Pair 1: correct.** Nobody can be kept out, but a fish caught by one boat is **lost to the others**.\n- **Pair 2: not correct.** This is a **club good**. Those who do not pay are kept out, but one viewer takes nothing away from another.\n- **Pair 3: correct.** Nobody in the country can be left out, and protecting one person leaves no less for another.\n- **Pair 4: not correct.** This is a **private good**. Only a person with a ticket gets the seat, and then nobody else can use it.\n\nSo a good is not a public good just because **the Government** supplies it. A public good is hard to sell, as people can enjoy it without paying. Such people are called **free riders**. This is why it is paid for out of taxes.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Fish in the open sea – Common good",
+     "truth": true,
+     "why": "Nobody can be kept out, but a fish caught by one boat is **lost to the others**."
+    },
+    {
+     "label": "2",
+     "text": "Television channels on subscription – Private good",
+     "truth": false,
+     "why": "This is a **club good**. Those who do not pay are kept out, but one viewer takes nothing away from another."
+    },
+    {
+     "label": "3",
+     "text": "Defence of the country – Public good",
+     "truth": true,
+     "why": "Nobody in the country can be left out, and protecting one person leaves no less for another."
+    },
+    {
+     "label": "4",
+     "text": "Seat in a train run by the Government – Public good",
+     "truth": false,
+     "why": "This is a **private good**. Only a person with a ticket gets the seat, and then nobody else can use it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Good or service",
+    "Type of good in economics"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "A good that is non-rival and non-excludable is a public good, rival and excludable a private good, rival but non-excludable a common pool, and non-rival but excludable a club good; a common pool can be exhausted very quickly.",
+    "basis": "Pennsylvania State University, Public Goods and Common Pools: https://courses.ems.psu.edu/ebf200/node/143"
+   },
+   {
+    "claim": "Subscriptions to cable TV are an example of a club good.",
+    "basis": "Pennsylvania State University, Public and Private Goods, The Tragedy of the Commons: https://courses.ems.psu.edu/geog432/book/export/html/277"
+   },
+   {
+    "claim": "National defence is an example of a public good; non-paying users are free riders; public provision means financing through the budget.",
+    "basis": "NCERT, Introductory Macroeconomics, Class 12, chapter 5, Government Budget and the Economy (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n20-20",
+  "point": "20.1",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA vaccine that the Government gives free of cost is a public good in the economic sense.\n\n**Statement II:**  \nWhen a disease spreads from person to person, vaccinating some people also gives some protection to others.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The price of a good does not decide its type. The reason for giving vaccines free is different: they bring a **benefit to others**, called a positive externality. A buyer thinks mostly of his or her own benefit. So if everyone had to pay the full price, too few people would take the vaccine.\n\n- **Statement I: not correct.** A dose given to one person **cannot be given to another**, and a person can be refused a dose. So it is a private good, even when it is free.\n- **Statement II: correct.** A vaccinated person is less likely to **pass on the disease**.\n\nGoods that society wants people to use more than they would on their own are called **merit goods**. Education and health care are the usual examples. Private firms can sell them too, but the Government adds to the supply or lowers the price. The opposite case is a **negative externality**, such as smoke from a factory, which harms others.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A vaccine that the Government gives free of cost is a public good in the economic sense.",
+     "truth": false,
+     "why": "A dose given to one person **cannot be given to another**, and a person can be refused a dose. So it is a private good, even when it is free."
+    },
+    {
+     "label": "2",
+     "text": "When a disease spreads from person to person, vaccinating some people also gives some protection to others.",
+     "truth": true,
+     "why": "A vaccinated person is less likely to **pass on the disease**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The benefits of public goods are available to all and there is no feasible way of excluding anyone; the consumption of a private good by one person makes it unavailable to others.",
+    "basis": "NCERT, Introductory Macroeconomics, Class 12, chapter 5, Government Budget and the Economy (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   },
+   {
+    "claim": "Vaccines have positive externalities, which are the basis for subsidies.",
+    "basis": "Goodkin-Gold, Kremer, Snyder and Williams, Optimal vaccine subsidies for epidemic diseases: https://sites.dartmouth.edu/csnyder/files/2022/04/epidemic17.pdf"
+   },
+   {
+    "claim": "Merit goods are private goods in the sense that their consumption is rival and exclusion is easy; Musgrave identified education and health care as examples; their satisfaction is provided for through the public budget over and above what the market provides.",
+    "basis": "International Encyclopedia of the Social Sciences, Merit Goods: https://encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/merit-goods"
+   }
+  ]
  }
 ]

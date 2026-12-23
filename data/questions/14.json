@@ -2025,5 +2025,1069 @@
     "basis": "RBI press release \"623rd Meeting of Central Board of the Reserve Bank of India\", 22 May 2026: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62789"
    }
   ]
+ },
+ {
+  "id": "n14-30",
+  "point": "14.22",
+  "stem": "Consider the following:\n\n1. A person drives less carefully after buying car insurance.\n\n2. People who are already ill are the most eager to buy health insurance.\n\n3. A large bank takes bigger risks because it expects the Government to rescue it.\n\nWhich of the above are examples of moral hazard?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "**Moral hazard** is a change in behaviour **after** a person is protected from loss. **Adverse selection** is about **who comes forward** in the first place.\n\n- **Item 1: moral hazard.** The person takes more risk because the insurer will pay.\n- **Item 2: not moral hazard.** This is **adverse selection**. The problem arises before the contract is signed, because the insurer does not know who is ill.\n- **Item 3: moral hazard.** The bank keeps the gains, and others bear a part of the losses.\n\nDeposit insurance can face both. Weak banks are the most eager to join a voluntary scheme, so the law may make it compulsory. Once insured, a bank may lend more carelessly. Supervision, and a higher premium for riskier banks, help to control this.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "Which of the above are examples of moral hazard?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A person drives less carefully after buying car insurance.",
+     "truth": true,
+     "why": "The person takes more risk because the insurer will pay."
+    },
+    {
+     "label": "2",
+     "text": "People who are already ill are the most eager to buy health insurance.",
+     "truth": false,
+     "why": "This is **adverse selection**. The problem arises before the contract is signed, because the insurer does not know who is ill."
+    },
+    {
+     "label": "3",
+     "text": "A large bank takes bigger risks because it expects the Government to rescue it.",
+     "truth": true,
+     "why": "The bank keeps the gains, and others bear a part of the losses."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Driving recklessly because one is covered is a phenomenon that economists call moral hazard; insurance premiums and deductibles are used to reduce it.",
+    "basis": "Federal Reserve Bank of St. Louis, \"Deposit Insurance Reform: Is It Déjà Vu All Over Again?\", October 2002: https://www.stlouisfed.org/publications/regional-economist/october-2002/deposit-insurance-reform-is-it-dj-vu-all-over-again"
+   },
+   {
+    "claim": "Risky banks were eager to join state deposit insurance systems, while conservative banks had little interest; this is adverse selection, and compulsory coverage was used to combat it.",
+    "basis": "Federal Reserve Bank of St. Louis, \"Deposit Insurance Reform: Is It Déjà Vu All Over Again?\", October 2002: https://www.stlouisfed.org/publications/regional-economist/october-2002/deposit-insurance-reform-is-it-dj-vu-all-over-again"
+   },
+   {
+    "claim": "The moral hazard problem is particularly severe in banking, and the protection of large banks leaves the door open for it.",
+    "basis": "Federal Reserve Bank of Minneapolis, The Too-Big-to-Fail Problem, 1997: https://www.minneapolisfed.org/article/1997/the-too-big-to-fail-problem"
+   }
+  ]
+ },
+ {
+  "id": "n14-31",
+  "point": "14.22",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA bank whose loans are sound can still fail if too many depositors want their money at once.\n\n**Statement II:**  \nA bank lends for long periods, but many of its depositors can take out their money at any time.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A bank can be **illiquid** without being **insolvent**. Illiquid means that it is short of cash today. Insolvent means that it owes more than all its assets are worth.\n\n- **Statement I: correct.** It may have to sell its assets in a hurry at low prices. These losses can bring down even a healthy bank.\n- **Statement II: correct.** Using short-term deposits to give long-term loans is called **maturity transformation**. It is the normal work of a bank, and also its weak point.\n\nStatement II is the reason for Statement I. A central bank helps by lending to a sound bank that is short of cash, and deposit insurance gives small depositors less reason to rush. In India it covers up to ₹5 lakh for each depositor in a bank. Ben Bernanke, Douglas Diamond and Philip Dybvig won the Nobel Prize in Economics in 2022 for their work on banks and financial crises.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A bank whose loans are sound can still fail if too many depositors want their money at once.",
+     "truth": true,
+     "why": "It may have to sell its assets in a hurry at low prices. These losses can bring down even a healthy bank."
+    },
+    {
+     "label": "2",
+     "text": "A bank lends for long periods, but many of its depositors can take out their money at any time.",
+     "truth": true,
+     "why": "Using short-term deposits to give long-term loans is called **maturity transformation**. It is the normal work of a bank, and also its weak point."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Banks' assets have a long maturity and their liabilities a short one, which is called maturity transformation; a rumour can start a run, and forced early recovery of loans and fire sales of assets may cause the bank to collapse.",
+    "basis": "Nobel Prize, Economic Sciences 2022, popular information: https://www.nobelprize.org/prizes/economic-sciences/2022/popular-information/"
+   },
+   {
+    "claim": "Deposit insurance means that depositors no longer need to rush to the bank as soon as rumours start.",
+    "basis": "Nobel Prize, Economic Sciences 2022, popular information: https://www.nobelprize.org/prizes/economic-sciences/2022/popular-information/"
+   },
+   {
+    "claim": "Each depositor in a bank is insured up to a maximum of ₹5,00,000 for principal and interest.",
+    "basis": "DICGC, Frequently Asked Questions: https://www.dicgc.org.in/faqs"
+   },
+   {
+    "claim": "The central bank is ready to lend to banks at all times and is therefore called the lender of last resort.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n14-32",
+  "point": "14.14",
+  "asOf": "2026-12-22",
+  "stem": "A bank has capital of ₹80 crore and risk-weighted assets of ₹1,000 crore. The risk weight is 100 per cent for its company loans, and zero for Government of India bonds and for balances with the Reserve Bank of India (RBI). Which one of the following raises its capital ratio to 10 per cent?",
+  "options": {
+   "a": "Moving ₹200 crore from company loans to these bonds",
+   "b": "Taking ₹200 crore of new deposits to buy these bonds",
+   "c": "Moving ₹200 crore from company loans to loans with a 50 per cent risk weight",
+   "d": "Selling ₹200 crore of these bonds and keeping the money with the RBI"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The ratio is **capital ÷ risk-weighted assets**. At present it is 80 ÷ 1,000, or 8 per cent. With the same ₹80 crore, the ratio becomes 10 per cent only if the risk-weighted assets fall to **₹800 crore**.\n\n- **(a)** ₹200 crore moves from a weight of 100 per cent to zero. The total falls to ₹800 crore, and the ratio is **10 per cent**.\n\n- **(b)** and **(d)** Government of India bonds and balances with the RBI both have a weight of zero, so nothing changes. The ratio stays at 8 per cent.\n- **(c)** The total falls only by ₹100 crore, to ₹900 crore. The ratio is about 8.9 per cent.\n\nSo a bank that is short of capital may cut down its loans to companies. In India, a commercial bank needs a ratio of at least 9 per cent. It also needs 2.5 per cent more as a cushion for bad times.",
+  "facts": [
+   {
+    "claim": "Claims on the Central Government attract zero risk weight, and the same applies to claims on the Reserve Bank.",
+    "basis": "RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025: https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+   },
+   {
+    "claim": "The minimum total capital is 9 per cent of risk-weighted assets, and the capital conservation buffer is 2.5 per cent.",
+    "basis": "RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025: https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+   },
+   {
+    "claim": "80 ÷ 1,000 = 8 per cent; 80 ÷ 800 = 10 per cent; 80 ÷ 900 = 8.9 per cent.",
+    "basis": "Same Directions, definition of the capital ratio applied to the figures of the question: https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+   }
+  ]
+ },
+ {
+  "id": "n14-33",
+  "point": "14.11",
+  "asOf": "2026-12-22",
+  "stem": "With reference to a commercial bank in India that is close to failure, consider the following statements:\n\n1. The Reserve Bank of India (RBI) can prepare a scheme to merge it only during a moratorium.\n\n2. Its shareholders can lose all their share capital in the merger.\n\n3. It goes through the same insolvency process as any other company.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "When a bank is in trouble, the first aim is to **protect the depositors** and keep the bank running. The shareholders come last.\n\n- **Statement 1: not correct.** Since a change made in 2020, the RBI can do so during a moratorium **or at any other time**. The scheme needs the approval of the Central Government.\n- **Statement 2: correct.** This happened when Lakshmi Vilas Bank was merged with DBS Bank India in November 2020. The whole share capital was written off.\n- **Statement 3: not correct.** The Insolvency and Bankruptcy Code leaves out **financial service providers**, unless the Government brings a class of them in by a separate notification.\n\nA moratorium is a period in which the bank stops most payments and nobody can sue it. It can last for six months at most. The 2020 change helps to avoid it, so that depositors are not cut off from their money.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a commercial bank in India that is close to failure, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Reserve Bank of India (RBI) can prepare a scheme to merge it only during a moratorium.",
+     "truth": false,
+     "why": "Since a change made in 2020, the RBI can do so during a moratorium **or at any other time**. The scheme needs the approval of the Central Government."
+    },
+    {
+     "label": "2",
+     "text": "Its shareholders can lose all their share capital in the merger.",
+     "truth": true,
+     "why": "This happened when Lakshmi Vilas Bank was merged with DBS Bank India in November 2020. The whole share capital was written off."
+    },
+    {
+     "label": "3",
+     "text": "It goes through the same insolvency process as any other company.",
+     "truth": false,
+     "why": "The Insolvency and Bankruptcy Code leaves out **financial service providers**, unless the Government brings a class of them in by a separate notification."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The RBI may prepare a scheme of reconstruction or amalgamation; the total period of moratorium shall not exceed six months.",
+    "basis": "Banking Regulation Act, 1949, section 45: https://www.advocatekhoj.com/library/bareacts/bankingregulation/45.php"
+   },
+   {
+    "claim": "In section 45(4), after the words \"During the period of moratorium\", the words \"or at any other time\" were inserted.",
+    "basis": "Banking Regulation (Amendment) Act, 2020: https://prsindia.org/files/bills_acts/acts_parliament/2020/Banking%20Regulation%20(Amendment)%20Act,%202020.pdf"
+   },
+   {
+    "claim": "On and from the appointed date, the entire amount of the paid-up share capital and reserves and surplus of the transferor bank shall stand written off.",
+    "basis": "Lakshmi Vilas Bank Limited (Amalgamation with DBS Bank India Limited) Scheme, 2020, notified on 25 November 2020: https://www.bseindia.com/xml-data/corpfiling/AttachHis/719eccd4-f275-448f-9154-39d390e60aa8.pdf"
+   },
+   {
+    "claim": "\"Corporate person\" shall not include any financial service provider (section 3); the Central Government may notify categories of financial service providers for insolvency proceedings (section 227).",
+    "basis": "Insolvency and Bankruptcy Code, 2016 (text as amended up to 12 August 2021): https://ibbi.gov.in/uploads/legalframwork/2022-04-28-181717-r28jw-af0143991dbbd963f47def187e86517f.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n14-34",
+  "point": "14.2",
+  "asOf": "2026-12-22",
+  "stem": "A company stopped repaying its term loan from a commercial bank. The instalment due on 1 January 2025 and all later ones are unpaid. There is no fraud, and the property pledged for the loan has kept its value. How will the loan be classified on 1 July 2026?",
+  "options": {
+   "a": "Special mention account",
+   "b": "Sub-standard asset",
+   "c": "Doubtful asset",
+   "d": "Loss asset"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Count the time in **two steps**. The loan becomes a non-performing asset (NPA) when it has been overdue for more than 90 days, which is about the start of April 2025. It stays sub-standard for up to 12 months from then. After about April 2026 it is **doubtful**.\n\n- **(a)** A special mention account is an early warning, for loans overdue by up to 90 days.\n- **(b)** This was right only up to about the start of April 2026.\n- **(d)** A loss asset is one where the bank, its auditors or the inspectors of the Reserve Bank of India (RBI) have identified the loss. Age alone does not make a loan a loss asset.\n\nIn general, the older the bad loan, the more the bank must set aside for it. **A change is coming:** from 1 April 2027, most commercial banks must set money aside for the loss they expect, even before a loan goes bad.",
+  "facts": [
+   {
+    "claim": "A substandard asset has remained NPA for a period less than or equal to twelve months; a doubtful asset has remained in the substandard category for twelve months; a loss asset is one where loss has been identified by the bank, auditors or the RBI inspection. An account due on 31 March 2021 becomes NPA on 29 June 2021.",
+    "basis": "RBI (Commercial Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (updated as on October 01, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13146"
+   },
+   {
+    "claim": "Loans overdue up to 30 days are SMA-0, more than 30 and up to 60 days SMA-1, and more than 60 and up to 90 days SMA-2.",
+    "basis": "RBI (Commercial Banks – Resolution of Stressed Assets) Directions, 2025, paragraph 15: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13145"
+   },
+   {
+    "claim": "The expected credit loss rules come into force on 1 April 2027; small finance banks, payment banks and local area banks are excluded.",
+    "basis": "RBI (Commercial Banks - Asset Classification, Provisioning and Income Recognition) Directions, 2026, 27 April 2026: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13400"
+   }
+  ]
+ },
+ {
+  "id": "n14-35",
+  "point": "14.2",
+  "asOf": "2026-12-22",
+  "stem": "A bank has gross non-performing assets (NPAs) of ₹50 crore and has set aside provisions of ₹30 crore against them. It now writes off NPAs of ₹20 crore, for which it had made full provision. What happens to its NPAs?",
+  "options": {
+   "a": "Both gross and net NPAs fall.",
+   "b": "Gross NPAs stay the same and net NPAs fall.",
+   "c": "Both gross and net NPAs stay the same.",
+   "d": "Gross NPAs fall and net NPAs stay the same."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Net NPA is gross NPA **minus the provisions** held against it. The write-off removes ₹20 crore from both.\n\n| | Before | After |\n| --- | --- | --- |\n| Gross NPA | ₹50 crore | ₹30 crore |\n| Provisions | ₹30 crore | ₹10 crore |\n| Net NPA | ₹20 crore | ₹20 crore |\n\nSo a lower gross NPA figure does not always mean that borrowers have paid. It may only mean that old loans were written off. The **provision coverage ratio**, which is provisions as a share of gross NPA, falls here from 60 per cent to about 33 per cent.\n\nThe borrower still owes the ₹20 crore, and the bank can go on trying to recover it.",
+  "facts": [
+   {
+    "claim": "Provisions for NPAs may be netted off from gross NPAs to arrive at net NPAs.",
+    "basis": "RBI (Commercial Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025 (updated as on October 01, 2026): https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13146"
+   },
+   {
+    "claim": "A technical write-off is made by a bank only for accounting purposes, without any waiver of claims against the borrower and without prejudice to recovery.",
+    "basis": "RBI (Commercial Banks – Resolution of Stressed Assets) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13145"
+   }
+  ]
+ },
+ {
+  "id": "n14-36",
+  "point": "14.2",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Step taken on a loan | What it means |\n| --- | --- | --- |\n| 1. | Write-off | The borrower still has to repay |\n| 2. | Waiver | The lender gives up its claim to that money |\n| 3. | Moratorium | The instalments of those months are cancelled |\n| 4. | Haircut | The lender settles for less than the full claim |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Ask whether **the claim of the lender** survives. It survives a write-off and a moratorium. It is given up in a waiver, and partly in a haircut.\n\n- **Pair 1: correct.** The bank only removes the bad loan from its books.\n- **Pair 2: correct.** The borrower need not pay it. In a farm loan waiver, the Government usually pays the bank.\n- **Pair 3: not correct.** They are only **put off** to a later date. Interest usually keeps adding up.\n- **Pair 4: correct.** The word is common when a company that cannot pay its debts is sold or revived.\n\nIf lenders with claims of ₹100 crore get ₹35 crore under a plan to revive the company, the haircut is 65 per cent. A part of the claim may be interest that the banks had never counted as income.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Write-off – The borrower still has to repay",
+     "truth": true,
+     "why": "The bank only removes the bad loan from its books."
+    },
+    {
+     "label": "2",
+     "text": "Waiver – The lender gives up its claim to that money",
+     "truth": true,
+     "why": "The borrower need not pay it. In a farm loan waiver, the Government usually pays the bank."
+    },
+    {
+     "label": "3",
+     "text": "Moratorium – The instalments of those months are cancelled",
+     "truth": false,
+     "why": "They are only **put off** to a later date. Interest usually keeps adding up."
+    },
+    {
+     "label": "4",
+     "text": "Haircut – The lender settles for less than the full claim",
+     "truth": true,
+     "why": "The word is common when a company that cannot pay its debts is sold or revived."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Step taken on a loan",
+    "What it means"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "A technical write-off is made only for accounting purposes, without any waiver of claims against the borrower and without prejudice to recovery.",
+    "basis": "RBI (Commercial Banks – Resolution of Stressed Assets) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13145"
+   },
+   {
+    "claim": "A haircut refers to the shortfall in recovery of the creditors in comparison to their claims in the insolvency resolution process; the claims include notional interest that the lender had not recognised in its balance sheet.",
+    "basis": "IBBI website, article \"The haircut that never was\": https://ibbi.gov.in/uploads/resources/cf9e3f8a658e837ba704fc8594670a68.pdf"
+   },
+   {
+    "claim": "In the moratorium of 2020 the repayment schedule was shifted, and interest continued to accrue.",
+    "basis": "RBI, COVID-19 – Regulatory Package, 27 March 2020: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11835&Mode=0"
+   },
+   {
+    "claim": "Debt relief schemes of State Governments entail waiver of the debt of a segment of borrowers against fiscal support.",
+    "basis": "RBI (Commercial Banks – Resolution of Stressed Assets) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13145"
+   }
+  ]
+ },
+ {
+  "id": "n14-37",
+  "point": "14.2",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nEvergreening of loans raises the non-performing assets (NPAs) that a bank reports.\n\n**Statement II:**  \nIn evergreening, a bank may give a weak borrower a new loan so that the borrower can repay an old one.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Evergreening keeps a bad loan **looking fresh**. The debt does not go away, and it often grows.\n\n- **Statement I: not correct.** It **hides** bad loans, so the reported figure looks lower than the truth.\n- **Statement II: correct.** The old loan then looks as if it had been paid on time, though no new income was earned to repay it.\n\nIn 2023 the Governor of the Reserve Bank of India (RBI) warned bank directors about other forms of it. Two lenders may sell each other their weak loans and buy them back. A healthy borrower may be drawn into a deal that hides the trouble of a weak one.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Evergreening of loans raises the non-performing assets (NPAs) that a bank reports.",
+     "truth": false,
+     "why": "It **hides** bad loans, so the reported figure looks lower than the truth."
+    },
+    {
+     "label": "2",
+     "text": "In evergreening, a bank may give a weak borrower a new loan so that the borrower can repay an old one.",
+     "truth": true,
+     "why": "The old loan then looks as if it had been paid on time, though no new income was earned to repay it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Methods to conceal the real status of stressed loans include two lenders evergreening each other's loans by sale and buyback, good borrowers entering structured deals with a stressed borrower, and new or additional loans to the stressed borrower closer to the repayment date of earlier loans.",
+    "basis": "RBI, speech of the Governor to directors of banks, May 2023, paragraph 22: https://www.rbi.org.in/Scripts/BS_SpeechesView.aspx?Id=1364"
+   }
+  ]
+ },
+ {
+  "id": "n14-38",
+  "point": "14.22",
+  "stem": "Which one of the following is an example of the 'bail-in' of a failing bank?",
+  "options": {
+   "a": "Bonds issued by the bank are turned into its shares.",
+   "b": "The Government buys new shares of the bank with tax money.",
+   "c": "The central bank gives it a short-term loan against securities.",
+   "d": "The deposit insurer pays its depositors up to a limit."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "In a bail-**in**, the loss is met from **inside** the bank, by its shareholders and by those who lent to it. When bonds become shares, the bank no longer has to repay them, and its capital goes up.\n\n- **(b)** This is a bail-**out**. The money comes from outside, from the taxpayer.\n- **(c)** Here the central bank acts as the lender of last resort: it lends when nobody else will.\n- **(d)** This is deposit insurance.\n\nAfter the crisis of 2008, several countries made special rules for failing banks, so that taxpayers do not have to pay. India proposed bail-in in the Financial Resolution and Deposit Insurance Bill, 2017. The Bill was **withdrawn in August 2018**.",
+  "facts": [
+   {
+    "claim": "In a bail-in the rescue is paid for by the shareholders and creditors, part of the bank's debts being converted into shares; in a bail-out the government uses taxpayers' money.",
+    "basis": "De Nederlandsche Bank, Resolution tools for banks: https://dnb.nl/en/sector-information/resolution-and-guarantee-schemes/resolution-sector/resolution-of-banks/resolution-tool-for-banks"
+   },
+   {
+    "claim": "The Bill of 2017 listed bail-in among the methods of resolution and was withdrawn on 7 August 2018; after the crisis of 2008 several countries developed specialised resolution capabilities.",
+    "basis": "PRS Legislative Research, Financial Resolution and Deposit Insurance Bill, 2017: https://prsindia.org/billtrack/the-financial-resolution-and-deposit-insurance-bill-2017"
+   }
+  ]
+ },
+ {
+  "id": "n14-39",
+  "point": "14.12",
+  "asOf": "2026-12-22",
+  "stem": "With reference to asset reconstruction companies (ARCs), which buy bad loans from banks, consider the following statements:\n\n1. Once a bank sells a loan to an ARC, the borrower does not have to repay it.\n\n2. An ARC must invest its own money in a part of the security receipts that it issues.\n\n3. Security receipts can be issued only to qualified buyers.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A **security receipt** gives its holder a share in whatever the ARC recovers from the bad loan. So the holder may get less, or much later, than hoped.\n\n- **Statement 1: not correct.** The ARC **becomes the lender** and gets all the rights of the bank against the borrower.\n- **Statement 2: correct.** This gives it a reason to recover as much as it can.\n- **Statement 3: correct.** These are mainly institutions, such as banks, insurance companies and mutual funds. They can pass the receipts on only to other qualified buyers.\n\nThere is a minimum that the ARC must hold. It is 15 per cent of what the selling bank holds in the receipts or 2.5 per cent of all the receipts, whichever is higher. The Reserve Bank of India registers and regulates ARCs under the law of 2002 known as the SARFAESI Act.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to asset reconstruction companies (ARCs), which buy bad loans from banks, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Once a bank sells a loan to an ARC, the borrower does not have to repay it.",
+     "truth": false,
+     "why": "The ARC **becomes the lender** and gets all the rights of the bank against the borrower."
+    },
+    {
+     "label": "2",
+     "text": "An ARC must invest its own money in a part of the security receipts that it issues.",
+     "truth": true,
+     "why": "This gives it a reason to recover as much as it can."
+    },
+    {
+     "label": "3",
+     "text": "Security receipts can be issued only to qualified buyers.",
+     "truth": true,
+     "why": "These are mainly institutions, such as banks, insurance companies and mutual funds. They can pass the receipts on only to other qualified buyers."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "On acquisition the reconstruction company shall be deemed to be the lender and all the rights of the bank shall vest in it.",
+    "basis": "SARFAESI Act, 2002, section 5: https://www.advocatekhoj.com/library/bareacts/securitisation/5.php"
+   },
+   {
+    "claim": "The trusts shall issue security receipts only to qualified buyers, and they are transferable only to other qualified buyers; an ARC shall invest a minimum of 15 per cent of the transferors' investment or 2.5 per cent of the total security receipts issued, whichever is higher.",
+    "basis": "RBI (Asset Reconstruction Companies) Directions, 2025, paragraphs 79 and 81: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12930&Mode=0"
+   },
+   {
+    "claim": "A qualified buyer means a financial institution, insurance company, bank, or an asset management company investing on behalf of a mutual fund, among others (this copy of the Act still uses the older term, qualified institutional buyer).",
+    "basis": "SARFAESI Act, 2002, section 2: https://www.advocatekhoj.com/library/bareacts/securitisation/2.php"
+   }
+  ]
+ },
+ {
+  "id": "n14-40",
+  "point": "14.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the pre-packaged insolvency process under the Insolvency and Bankruptcy Code, consider the following statements:\n\n1. The directors of the company continue to run it during the process.\n\n2. A company of any size can use it.\n\n3. The company needs the consent of its lenders before it applies.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In a \"pre-pack\", the company and its lenders **agree on a plan first** and then go to the tribunal. This saves time and keeps the business running.\n\n- **Statement 1: correct.** In the usual process, a **resolution professional** takes charge of the company.\n- **Statement 2: not correct.** It is only for **micro, small and medium enterprises**. The amendment of 2026 did not change this.\n- **Statement 3: correct.** Among the lenders not related to the company, those with at least **51 per cent** of the debt owed to such lenders must agree.\n\n**What changed after the book:** the share needed to apply was 66 per cent. An amendment cut it to 51 per cent from 26 May 2026. The final plan still needs 66 per cent of the votes of the committee of creditors. The process has to end within 120 days, while the usual one gets 180 days at first.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the pre-packaged insolvency process under the Insolvency and Bankruptcy Code, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The directors of the company continue to run it during the process.",
+     "truth": true,
+     "why": "In the usual process, a **resolution professional** takes charge of the company."
+    },
+    {
+     "label": "2",
+     "text": "A company of any size can use it.",
+     "truth": false,
+     "why": "It is only for **micro, small and medium enterprises**. The amendment of 2026 did not change this."
+    },
+    {
+     "label": "3",
+     "text": "The company needs the consent of its lenders before it applies.",
+     "truth": true,
+     "why": "Among the lenders not related to the company, those with at least **51 per cent** of the debt owed to such lenders must agree."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An application may be made in respect of a corporate debtor classified as a micro, small or medium enterprise (section 54A); the process shall be completed within 120 days (section 54D); management continues to vest in the Board of Directors (section 54H); the plan needs a vote of not less than 66 per cent (section 54K); the usual process has 180 days (section 12).",
+    "basis": "Insolvency and Bankruptcy Code, 2016 (text as amended up to 12 August 2021): https://ibbi.gov.in/uploads/legalframwork/2022-04-28-181717-r28jw-af0143991dbbd963f47def187e86517f.pdf"
+   },
+   {
+    "claim": "In section 54A(2)(e) and (3), \"sixty-six per cent.\" was replaced by \"fifty-one per cent.\"",
+    "basis": "Insolvency and Bankruptcy Code (Amendment) Act, 2026 (No. 6 of 2026): https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf"
+   },
+   {
+    "claim": "These changes in section 54A came into force on 26 May 2026.",
+    "basis": "Ministry of Corporate Affairs notification S.O. 2625(E), 22 May 2026: https://ibbi.gov.in/uploads/legalframwork/d31669ba7f826ee9ebefe58e85d652ec.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n14-41",
+  "point": "14.6",
+  "asOf": "2026-12-22",
+  "stem": "A real estate company is in the corporate insolvency process. It owes money to the following:\n\n1. A bank that gave it a term loan\n\n2. Buyers who paid in advance for flats that were not built\n\n3. A supplier who was not paid for cement\n\n4. One of its own directors, who gave it a loan\n\nHow many of the above can vote in the committee of creditors?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The committee is made up of **financial creditors**, those who lent to the company or whose claim the law treats as a loan. It decides whether to accept a plan to revive the company.\n\n- **Creditor 1: can vote.** A lender is a financial creditor.\n- **Creditor 2: can vote.** Since 2018 the law treats them as **financial creditors**. They vote through a representative.\n- **Creditor 3: cannot vote.** This is an **operational creditor**, who is owed money for goods or services.\n- **Creditor 4: cannot vote.** A director is a **related party** and gets no vote, even after giving a loan.\n\nVotes go by the amount of the debt, not one vote for each person. Some companies have no financial creditor, or only related ones. A committee of the largest operational creditors is then formed.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A real estate company is in the corporate insolvency process. It owes money to the following:",
+   "ask": "How many of the above can vote in the committee of creditors?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A bank that gave it a term loan",
+     "truth": true,
+     "why": "A lender is a financial creditor."
+    },
+    {
+     "label": "2",
+     "text": "Buyers who paid in advance for flats that were not built",
+     "truth": true,
+     "why": "Since 2018 the law treats them as **financial creditors**. They vote through a representative."
+    },
+    {
+     "label": "3",
+     "text": "A supplier who was not paid for cement",
+     "truth": false,
+     "why": "This is an **operational creditor**, who is owed money for goods or services."
+    },
+    {
+     "label": "4",
+     "text": "One of its own directors, who gave it a loan",
+     "truth": false,
+     "why": "A director is a **related party** and gets no vote, even after giving a loan."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The committee shall comprise all financial creditors; a financial creditor who is a related party shall not have any right of representation, participation or voting (section 21); an amount raised from an allottee under a real estate project is a financial debt (section 5(8)); a director is a related party (section 5(24)).",
+    "basis": "Insolvency and Bankruptcy Code, 2016 (text as amended up to 12 August 2021): https://ibbi.gov.in/uploads/legalframwork/2022-04-28-181717-r28jw-af0143991dbbd963f47def187e86517f.pdf"
+   },
+   {
+    "claim": "Where there are no financial creditors, or all are related parties, the committee is formed of the largest operational creditors by value.",
+    "basis": "IBBI (Insolvency Resolution Process for Corporate Persons) Regulations, 2016, regulation 16, as amended in June 2026: https://ca2013.com/section-21-committee-creditors/"
+   },
+   {
+    "claim": "The Amendment Act of 2026 added only sub-section (11) to section 21, on supervising liquidation.",
+    "basis": "Insolvency and Bankruptcy Code (Amendment) Act, 2026 (No. 6 of 2026): https://ibbi.gov.in/uploads/legalframwork/2026-04-07-115842-i5nsk-7ed69ef2a4d23a8b0d472cc0fcd55e79.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n14-42",
+  "point": "14.14",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Basel Committee on Banking Supervision, consider the following statements:\n\n1. Its standards become law in a member country as soon as the Committee adopts them.\n\n2. A member country cannot ask its banks for more capital than the Basel minimum.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Committee sets **common minimum standards**, and its members promise to follow them. It has no power to punish a country.\n\n- **Statement 1: not correct.** Its decisions have **no legal force**. Each country has to bring them in through its own rules. In India the Reserve Bank of India (RBI) does this.\n- **Statement 2: not correct.** The standards are a **minimum**. A country is free to be stricter.\n\nThe Committee began in 1974 and works from the Bank for International Settlements in Basel, Switzerland. It has 45 members from 28 countries and other areas, and the RBI is one of them. Its framework stands on three pillars: minimum capital, review by the supervisor, and market discipline, which means that banks publish facts about their risks so that the market can judge them.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Basel Committee on Banking Supervision, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its standards become law in a member country as soon as the Committee adopts them.",
+     "truth": false,
+     "why": "Its decisions have **no legal force**. Each country has to bring them in through its own rules. In India the Reserve Bank of India (RBI) does this."
+    },
+    {
+     "label": "2",
+     "text": "A member country cannot ask its banks for more capital than the Basel minimum.",
+     "truth": false,
+     "why": "The standards are a **minimum**. A country is free to be stricter."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The BCBS does not possess any formal supranational authority. Its decisions do not have legal force. It relies on the commitments of its members.",
+    "basis": "Basel Committee, Charter: https://www.bis.org/bcbs/charter.htm"
+   },
+   {
+    "claim": "Jurisdictions have the discretion to adopt standards more stringent than the Basel minima.",
+    "basis": "BIS, Basel III: https://www.bis.org/bcbs/basel3.htm"
+   },
+   {
+    "claim": "The Committee comprises 45 members from 28 jurisdictions, including the Reserve Bank of India.",
+    "basis": "BIS, Basel Committee membership: https://www.bis.org/bcbs/membership.htm"
+   },
+   {
+    "claim": "It was established at the end of 1974; Basel II comprised three pillars, which Basel III revised and strengthened.",
+    "basis": "BIS, History of the Basel Committee: https://www.bis.org/bcbs/history.htm"
+   }
+  ]
+ },
+ {
+  "id": "n14-43",
+  "point": "14.14",
+  "asOf": "2026-12-22",
+  "stem": "Banks P and Q each have ₹80 crore of capital, all of it Tier 1, and total assets of ₹1,000 crore. P holds mainly bonds of the Central Government, while Q has mainly lent to companies. Neither has commitments outside its balance sheet. Which one of the following is correct?",
+  "options": {
+   "a": "Both have the same leverage ratio, but P has a higher capital adequacy ratio.",
+   "b": "Both have the same leverage ratio, but Q has a higher capital adequacy ratio.",
+   "c": "P has a higher leverage ratio, but both have the same capital adequacy ratio.",
+   "d": "Both the leverage ratio and the capital adequacy ratio are the same."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The **leverage ratio** ignores risk. It is Tier 1 capital, the best kind of capital, divided by total assets and other commitments. So it is 80 ÷ 1,000, or 8 per cent, for both.\n\nThe **capital adequacy ratio** divides capital by assets weighted for risk. Bonds of the Central Government have a risk weight of zero, while loans to companies have a higher one. Suppose P has ₹200 crore and Q has ₹800 crore of company loans with a risk weight of 100 per cent, and the rest in such bonds. The ratio is then 40 per cent for P and 10 per cent for Q.\n\nThe leverage ratio is a **second line of safety**. It stops a bank from growing too large on little capital just because its assets look safe. The minimum in India is 4 per cent for domestic systemically important banks, whose failure would hurt the whole system, and 3.5 per cent for most others.",
+  "facts": [
+   {
+    "claim": "The leverage ratio is the capital measure (Tier 1) divided by the exposure measure; the minimum is 4 per cent for domestic systemically important banks and 3.5 per cent for other banks; claims on the Central Government attract zero risk weight; claims on corporates are risk weighted according to ratings.",
+    "basis": "RBI (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13159"
+   },
+   {
+    "claim": "The leverage ratio is a minimum amount of loss-absorbing capital relative to all assets and off-balance sheet exposures, regardless of risk weighting.",
+    "basis": "BIS, History of the Basel Committee: https://www.bis.org/bcbs/history.htm"
+   }
+  ]
+ },
+ {
+  "id": "n14-44",
+  "point": "14.14",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Liquidity Coverage Ratio (LCR) and the Net Stable Funding Ratio (NSFR), consider the following statements:\n\n1. The LCR checks whether a bank could survive 30 days of heavy outflow of money.\n\n2. A bank can improve its NSFR by replacing overnight loans from other banks with three-year bonds.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A bank borrows for a short time and lends for a long time. The LCR guards against **a sudden rush**. The NSFR guards against a **weak pattern of funding** over a year.\n\n- **Statement 1: correct.** The bank must hold enough assets that can be turned into cash quickly, such as Government bonds.\n- **Statement 2: correct.** Money that will stay for a year or more counts in full as stable funding. An overnight loan from another bank counts as **zero**.\n\nBoth ratios must be at least 100 per cent. **What changed after the book:** deposits of ordinary people that have internet or mobile banking can leave very fast. So, from 1 April 2026, banks must assume that a larger share of them will go, by 2.5 percentage points.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Liquidity Coverage Ratio (LCR) and the Net Stable Funding Ratio (NSFR), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The LCR checks whether a bank could survive 30 days of heavy outflow of money.",
+     "truth": true,
+     "why": "The bank must hold enough assets that can be turned into cash quickly, such as Government bonds."
+    },
+    {
+     "label": "2",
+     "text": "A bank can improve its NSFR by replacing overnight loans from other banks with three-year bonds.",
+     "truth": true,
+     "why": "Money that will stay for a year or more counts in full as stable funding. An overnight loan from another bank counts as **zero**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The LCR ensures that a bank has sufficient high-quality liquid assets to survive a stress scenario lasting 30 calendar days, and shall be at a minimum of 100 per cent; from 1 April 2026 an additional 2.5 per cent run-off factor applies to retail deposits enabled with internet and mobile banking.",
+    "basis": "RBI (Commercial Banks – Asset Liability Management) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13147"
+   },
+   {
+    "claim": "The NSFR is available stable funding relative to required stable funding over a horizon of one year; borrowings with effective residual maturity of one year or more receive a 100 per cent factor; funding of less than six months from financial institutions receives zero.",
+    "basis": "RBI (Commercial Banks – Asset Liability Management) Directions, 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13147"
+   }
+  ]
+ },
+ {
+  "id": "n14-45",
+  "point": "14.17",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following changes:\n\n1. Market interest rates fall while a bank is holding bonds for trading.\n\n2. A bank recovers part of a loan that it had fully written off.\n\n3. Customers move their money from savings accounts to fixed deposits in the same bank.\n\nWhich of the above would tend to raise the profit of the bank?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A bank earns interest and other income. From this it pays interest and running costs, and sets aside **provisions**, which is money kept for expected losses. Profit is what is left.\n\n- **Change 1: raises profit.** The price of an old bond rises when interest rates fall. Bonds held for trading are valued every day, and the gain is added to the profit.\n- **Change 2: raises profit.** The loan had already been taken as a loss. So the money that comes back is **income**.\n- **Change 3: lowers profit.** The bank keeps the money but has to pay **more interest** on it. So its profit falls.\n\nIf a bank means to hold a bond until it is repaid, it keeps the bond at cost in its books. A change in the market price then does not touch the profit. In 2024-25, scheduled commercial banks earned a profit of ₹1.40 on every ₹100 of their assets.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following changes:",
+   "ask": "Which of the above would tend to raise the profit of the bank?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Market interest rates fall while a bank is holding bonds for trading.",
+     "truth": true,
+     "why": "The price of an old bond rises when interest rates fall. Bonds held for trading are valued every day, and the gain is added to the profit."
+    },
+    {
+     "label": "2",
+     "text": "A bank recovers part of a loan that it had fully written off.",
+     "truth": true,
+     "why": "The loan had already been taken as a loss. So the money that comes back is **income**."
+    },
+    {
+     "label": "3",
+     "text": "Customers move their money from savings accounts to fixed deposits in the same bank.",
+     "truth": false,
+     "why": "The bank keeps the money but has to pay **more interest** on it. So its profit falls."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Securities held for trading are fair valued daily and the net gain or loss is credited or debited to the Profit and Loss Account; securities held to maturity are carried at cost and not marked to market.",
+    "basis": "RBI (Commercial Banks – Classification, Valuation and Operation of Investment Portfolio) Directions, 2025, paragraphs 48 and 56: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13148"
+   },
+   {
+    "claim": "The amount a bank receives against previously written off assets is non-operating income.",
+    "basis": "RBI, Definition of data elements related to profit and loss account items: https://rbi.org.in/Scripts/ProfitandLossAccountItems.aspx"
+   },
+   {
+    "claim": "A shift from low-cost current and savings accounts to higher-cost term deposits pushes up the marginal cost of funds of banks.",
+    "basis": "RBI, Financial Stability Report, June 2026, chapter I, paragraph 1.47: https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=1324"
+   },
+   {
+    "claim": "The return on assets of scheduled commercial banks was 1.4 per cent in 2024-25.",
+    "basis": "RBI, Report on Trend and Progress of Banking in India 2024-25, chapter IV: https://rbi.org.in/scripts/PublicationsView.aspx?Id=23639"
+   }
+  ]
+ },
+ {
+  "id": "n14-46",
+  "point": "14.5",
+  "asOf": "2026-12-22",
+  "stem": "A bank gave a home loan of ₹15 lakh against a mortgage of the house. The loan is now a non-performing asset, with ₹12 lakh due. Consider the following ways to recover it:\n\n1. Selling the house under the SARFAESI Act, 2002, without going to court\n\n2. Applying to a Debts Recovery Tribunal\n\n3. Settling the dispute before a Lok Adalat\n\nWhich of the above can the bank use?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The right way depends on the **amount due** and on whether the bank holds **security**. Here the amount is small, but the mortgage makes the house the security for the loan. A loan is a **non-performing asset** when a payment is overdue for more than 90 days.\n\n- **Way 1: open to the bank.** The Act lets a bank take over and sell the security on its own, after a notice of 60 days.\n- **Way 2: not open to the bank.** A bank can apply there only when at least **₹20 lakh** is due.\n- **Way 3: open to the bank.** A Lok Adalat helps the two sides to reach a **settlement**. Loan disputes of up to ₹20 lakh can be sent to one held by a civil court.\n\nThe award of a Lok Adalat has the force of an order of a civil court, and **nobody can appeal** against it. If the two sides do not agree, there is no award, and a court has to decide the matter. The SARFAESI Act cannot be used for farm land or for a loan of up to ₹1 lakh.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A bank gave a home loan of ₹15 lakh against a mortgage of the house. The loan is now a non-performing asset, with ₹12 lakh due. Consider the following ways to recover it:",
+   "ask": "Which of the above can the bank use?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Selling the house under the SARFAESI Act, 2002, without going to court",
+     "truth": true,
+     "why": "The Act lets a bank take over and sell the security on its own, after a notice of 60 days."
+    },
+    {
+     "label": "2",
+     "text": "Applying to a Debts Recovery Tribunal",
+     "truth": false,
+     "why": "A bank can apply there only when at least **₹20 lakh** is due."
+    },
+    {
+     "label": "3",
+     "text": "Settling the dispute before a Lok Adalat",
+     "truth": true,
+     "why": "A Lok Adalat helps the two sides to reach a **settlement**. Loan disputes of up to ₹20 lakh can be sent to one held by a civil court."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A security interest may be enforced without the intervention of the court or tribunal; the borrower gets a notice of sixty days after the account is classified as a non-performing asset.",
+    "basis": "SARFAESI Act, 2002, section 13: https://www.advocatekhoj.com/library/bareacts/securitisation/13.php"
+   },
+   {
+    "claim": "The Act does not apply to a security interest in agricultural land, to a financial asset not exceeding one lakh rupees, or where the amount due is less than twenty per cent of the principal and interest.",
+    "basis": "SARFAESI Act, 2002, section 31: https://www.advocatekhoj.com/library/bareacts/securitisation/31.php"
+   },
+   {
+    "claim": "The law on Debts Recovery Tribunals does not apply where the debt due to a bank is less than twenty lakh rupees.",
+    "basis": "Ministry of Finance notification, 6 September 2018: https://taxguru.in/corporate-law/monetary-limit-raised-filing-application-debts-recovery-tribunals.html"
+   },
+   {
+    "claim": "The monetary ceiling of the cases to be referred to the Lok Adalats organised by civil courts shall be ₹20 lakh.",
+    "basis": "RBI (Commercial Banks – Resolution of Stressed Assets) Directions, 2025, paragraph 102: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13145"
+   },
+   {
+    "claim": "A loan is a non-performing asset when interest or an instalment of principal remains overdue for more than 90 days.",
+    "basis": "Same fact as in n14-2"
+   },
+   {
+    "claim": "An award of a Lok Adalat is deemed to be a decree of a civil court and no appeal lies against it; where no settlement is reached, the case is returned to the court.",
+    "basis": "Supreme Court, judgment of 3 February 2022 in Civil Appeal No. 901 of 2022, quoting sections 20 and 21 of the Legal Services Authorities Act, 1987: https://api.sci.gov.in/supremecourt/2020/16850/16850_2020_40_1501_33121_Judgement_03-Feb-2022.pdf"
+   }
+  ]
  }
 ]

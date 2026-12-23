@@ -1647,5 +1647,633 @@
     "basis": "Federal Reserve Bank of St. Louis, Page One Economics, April 2026: https://www.stlouisfed.org/publications/page-one-economics/2026/apr/how-mental-accounting-shapes-our-financial-choices"
    }
   ]
+ },
+ {
+  "id": "n10-26",
+  "point": "10.5",
+  "stem": "With reference to the forms of money, consider the following statements:\n\n1. A ₹500 note is representative money, as it can be exchanged for gold.\n\n2. Commodity money has some value even when it is not used as money.\n\n3. A certificate that can be exchanged for gold in a vault is representative money.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Ask **where the value comes from**: the thing itself, a promise to hand over a valuable thing, or the law and trust.\n\n- **Statement 1: not correct.** It is **fiat money**. Its value comes from the law and from the guarantee behind it. The Reserve Bank of India (RBI) does not give a fixed weight of gold for it.\n- **Statement 2: correct.** A gold coin can be melted and sold as gold.\n- **Statement 3: correct.** The paper stands for the gold, and it is easier and safer to carry.\n\nA banknote is legal tender anywhere in India and is guaranteed by the Central Government, unless this status has been withdrawn, as it was for the old ₹500 and ₹1,000 notes in 2016. A cheque is not legal tender, so a person can refuse it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the forms of money, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A ₹500 note is representative money, as it can be exchanged for gold.",
+     "truth": false,
+     "why": "It is **fiat money**. Its value comes from the law and from the guarantee behind it. The Reserve Bank of India (RBI) does not give a fixed weight of gold for it."
+    },
+    {
+     "label": "2",
+     "text": "Commodity money has some value even when it is not used as money.",
+     "truth": true,
+     "why": "A gold coin can be melted and sold as gold."
+    },
+    {
+     "label": "3",
+     "text": "A certificate that can be exchanged for gold in a vault is representative money.",
+     "truth": true,
+     "why": "The paper stands for the gold, and it is easier and safer to carry."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Commodity money has value because it is made of a substance that has value; representative money can be exchanged for the underlying commodity; fiat money has no intrinsic value and its value comes from being declared legal tender.",
+    "basis": "Federal Reserve Bank of St. Louis, Functions of Money: https://www.stlouisfed.org/education/economic-lowdown-podcast-series/episode-9-functions-of-money"
+   },
+   {
+    "claim": "Currency notes and coins in India are fiat money, without intrinsic value like a gold or silver coin; cheques can be refused by anyone as a mode of payment.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   },
+   {
+    "claim": "A bank note is legal tender at any place in India and is guaranteed by the Central Government, but the Government may declare that a series of notes shall cease to be legal tender.",
+    "basis": "Reserve Bank of India Act, 1934, section 26: https://www.advocatekhoj.com/library/bareacts/reservebankofindia/26.php"
+   },
+   {
+    "claim": "The old ₹500 and ₹1,000 notes ceased to be legal tender in November 2016.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n10-27",
+  "point": "10.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the assets that back the banknotes of the Reserve Bank of India (RBI), consider the following statements:\n\n1. Every note must be backed by gold or foreign securities of the same value.\n\n2. The law fixes the least amount of gold in rupees, not as a share of the notes.\n\n3. Government of India securities can be a part of the backing.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The notes need **full backing**, but only a small, fixed part of it must be gold and foreign securities. So the issue of notes is not tied to the stock of gold.\n\n- **Statement 1: not correct.** The law asks for only **₹200 crore** in gold and foreign securities together.\n- **Statement 2: correct.** The amount is ₹115 crore. It does not rise when more notes are issued.\n- **Statement 3: correct.** The rest of the backing can be in rupee coins, rupee securities of the Government and some bills.\n\nIn practice the RBI holds far more gold and foreign securities than the law asks for. On 31 March 2026, foreign securities, gold and a small amount of rupee coin backed all the notes in circulation. No Government of India securities were used.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the assets that back the banknotes of the Reserve Bank of India (RBI), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Every note must be backed by gold or foreign securities of the same value.",
+     "truth": false,
+     "why": "The law asks for only **₹200 crore** in gold and foreign securities together."
+    },
+    {
+     "label": "2",
+     "text": "The law fixes the least amount of gold in rupees, not as a share of the notes.",
+     "truth": true,
+     "why": "The amount is ₹115 crore. It does not rise when more notes are issued."
+    },
+    {
+     "label": "3",
+     "text": "Government of India securities can be a part of the backing.",
+     "truth": true,
+     "why": "The rest of the backing can be in rupee coins, rupee securities of the Government and some bills."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The assets of the issue department shall not be less than its liabilities; gold coin, gold bullion and foreign securities together shall not be less than ₹200 crore, of which gold not less than ₹115 crore; the remainder in rupee coin, Government of India rupee securities and eligible bills.",
+    "basis": "Reserve Bank of India Act, 1934, section 33: https://www.advocatekhoj.com/library/bareacts/reservebankofindia/33.php"
+   },
+   {
+    "claim": "On 31 March 2026, notes issued of ₹41,24,766.88 crore were backed by gold of ₹3,88,147.13 crore, rupee coin of ₹468.22 crore and foreign investments of ₹37,36,151.53 crore; domestic investments were nil.",
+    "basis": "RBI Annual Report 2025-26, chapter XII, The Reserve Bank's Accounts for 2025-26: https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1472"
+   }
+  ]
+ },
+ {
+  "id": "n10-28",
+  "point": "10.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the notes and coins of India, consider the following statements:\n\n1. The design of a banknote has to be approved by the Central Government.\n\n2. The law does not allow a banknote of a value higher than ₹2,000.\n\n3. The Reserve Bank of India designs the coins and gets them minted.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "For a **note**, the RBI proposes and the Government approves. For a **coin**, the Government does everything except the distribution.\n\n- **Statement 1: correct.** The Central Board of the Reserve Bank of India (RBI) recommends a design, and the Government approves it.\n- **Statement 2: not correct.** The law allows banknotes of up to **₹10,000**.\n- **Statement 3: not correct.** The **Government of India** does this under the Coinage Act, 2011. The RBI only puts the coins into circulation.\n\nIndia has had ₹10,000 notes twice. They were first printed in 1938, and again in 1954. They lost their legal tender status in 1946 and in 1978.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the notes and coins of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The design of a banknote has to be approved by the Central Government.",
+     "truth": true,
+     "why": "The Central Board of the Reserve Bank of India (RBI) recommends a design, and the Government approves it."
+    },
+    {
+     "label": "2",
+     "text": "The law does not allow a banknote of a value higher than ₹2,000.",
+     "truth": false,
+     "why": "The law allows banknotes of up to **₹10,000**."
+    },
+    {
+     "label": "3",
+     "text": "The Reserve Bank of India designs the coins and gets them minted.",
+     "truth": false,
+     "why": "The **Government of India** does this under the Coinage Act, 2011. The RBI only puts the coins into circulation."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The design, form and material of bank notes shall be such as may be approved by the Central Government after consideration of the recommendations made by the Central Board.",
+    "basis": "Reserve Bank of India Act, 1934, section 25: https://www.advocatekhoj.com/library/bareacts/reservebankofindia/25.php"
+   },
+   {
+    "claim": "Bank notes may be of values not exceeding ten thousand rupees, as the Central Government may specify on the recommendation of the Central Board.",
+    "basis": "Reserve Bank of India Act, 1934, section 24: https://www.advocatekhoj.com/library/bareacts/reservebankofindia/24.php"
+   },
+   {
+    "claim": "The role of the RBI in coins is limited to distribution; the Government of India designs and mints coins under the Coinage Act, 2011. The ₹10,000 note was printed in 1938, demonetised in January 1946, introduced again in 1954 and demonetised in 1978.",
+    "basis": "RBI, FAQs, Indian Currency: https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3158"
+   }
+  ]
+ },
+ {
+  "id": "n10-29",
+  "point": "10.8",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | What a person holds | Who owes the money |\n| --- | --- | --- |\n| 1. | A ₹500 note | Reserve Bank of India (RBI) |\n| 2. | Digital rupee in the app of a bank | That bank |\n| 3. | Wallet balance with a non-bank company | That company |\n| 4. | Savings account in a commercial bank | RBI |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Each of these four is **a claim on somebody**. If the one who owes the money fails, the holder may lose. So it matters who that is.\n\n- **Pair 1: correct.** Notes in circulation are a liability of the RBI.\n- **Pair 2: not correct.** The digital rupee is a banknote in digital form. So the **RBI** owes it, and the bank only provides the app.\n- **Pair 3: correct.** The company has taken the money in advance and must honour the payments.\n- **Pair 4: not correct.** A deposit is a liability of the **commercial bank**.\n\nCoins are different again. They are a liability of the Government of India to the public, not of the RBI.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A ₹500 note – Reserve Bank of India (RBI)",
+     "truth": true,
+     "why": "Notes in circulation are a liability of the RBI."
+    },
+    {
+     "label": "2",
+     "text": "Digital rupee in the app of a bank – That bank",
+     "truth": false,
+     "why": "The digital rupee is a banknote in digital form. So the **RBI** owes it, and the bank only provides the app."
+    },
+    {
+     "label": "3",
+     "text": "Wallet balance with a non-bank company – That company",
+     "truth": true,
+     "why": "The company has taken the money in advance and must honour the payments."
+    },
+    {
+     "label": "4",
+     "text": "Savings account in a commercial bank – RBI",
+     "truth": false,
+     "why": "A deposit is a liability of the **commercial bank**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    }
+   },
+   "columns": [
+    "What a person holds",
+    "Who owes the money"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Notes issued are the liabilities of the Issue Department of the RBI, and they include bank notes in digital form (e₹-Retail and e₹-Wholesale).",
+    "basis": "RBI Annual Report 2025-26, chapter XII, The Reserve Bank's Accounts for 2025-26: https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1472"
+   },
+   {
+    "claim": "A non-bank issuer of prepaid payment instruments must keep in escrow a balance not lower than the value of the outstanding instruments and the payments due to merchants.",
+    "basis": "RBI, Master Directions on Prepaid Payment Instruments (updated as on 30 September 2026), paragraph 12: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12156"
+   },
+   {
+    "claim": "For a bank, the main liability is the deposits which people keep with it.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   },
+   {
+    "claim": "Rupee coins and small coins are the Government's currency liabilities to the public.",
+    "basis": "RBI, Manual on Financial and Banking Statistics, March 2007, chapter I \"Monetary Statistics\", Table 1.1 and notes: https://rbi.org.in/Scripts/PublicationsView.aspx?id=9455"
+   }
+  ]
+ },
+ {
+  "id": "n10-30",
+  "point": "10.20",
+  "asOf": "2026-12-22",
+  "stem": "With reference to digital payments in India, consider the following statements:\n\n1. A non-bank payment aggregator must keep the money collected for shops in an escrow account.\n\n2. A bank needs a separate authorisation to work as a payment aggregator.\n\n3. A non-bank wallet company must keep in escrow at least the total balance of its customers' wallets.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The rules keep **the money of customers and shops apart** from the money of the company. So the company cannot spend it on its own business.\n\n- **Statement 1: correct.** An escrow account is kept apart for a fixed purpose. It must be with a scheduled commercial bank.\n- **Statement 2: not correct.** Only a **non-bank** company has to get this from the Reserve Bank of India (RBI).\n- **Statement 3: correct.** It must also cover what is due to the shops. The escrow balance must be enough at the end of each day.\n\nThe bank pays no interest on such a wallet escrow account, except on a stable part of it called the core portion. A payment gateway needs no escrow account, because it never holds the money.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to digital payments in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A non-bank payment aggregator must keep the money collected for shops in an escrow account.",
+     "truth": true,
+     "why": "An escrow account is kept apart for a fixed purpose. It must be with a scheduled commercial bank."
+    },
+    {
+     "label": "2",
+     "text": "A bank needs a separate authorisation to work as a payment aggregator.",
+     "truth": false,
+     "why": "Only a **non-bank** company has to get this from the Reserve Bank of India (RBI)."
+    },
+    {
+     "label": "3",
+     "text": "A non-bank wallet company must keep in escrow at least the total balance of its customers' wallets.",
+     "truth": true,
+     "why": "It must also cover what is due to the shops. The escrow balance must be enough at the end of each day."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A non-bank payment aggregator shall maintain the funds collected on behalf of its merchants in a separate escrow account with a scheduled commercial bank; a bank does not require authorisation to carry out this business; a payment gateway has no involvement in the handling of funds.",
+    "basis": "RBI (Regulation of Payment Aggregators) Directions, 2025, 15 September 2025: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12896"
+   },
+   {
+    "claim": "The balance in the escrow account shall not, at the end of the day, be lower than the value of outstanding prepaid instruments and payments due to merchants; no interest is payable on it, except on the core portion.",
+    "basis": "RBI, Master Directions on Prepaid Payment Instruments (updated as on 30 September 2026), paragraph 12: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12156"
+   }
+  ]
+ },
+ {
+  "id": "n10-31",
+  "point": "10.9",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the clearing of cheques in India, consider the following statements:\n\n1. The paper cheque has to reach the branch of the person who wrote it.\n\n2. If the paying bank does not reply before the deadline, the cheque is treated as approved.\n\n3. Under Positive Pay, the writer of every cheque must confirm its details to the bank.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two changes matter here. Clearing has become **faster**, and Positive Pay makes large cheques **safer**.\n\n- **Statement 1: not correct.** The bank sends an **image** of the cheque and its details, and the paper stays behind. This is the Cheque Truncation System.\n- **Statement 2: correct.** At present the deadline is 7 pm on the same day.\n- **Statement 3: not correct.** Banks have to offer it for cheques of **₹50,000 and above**, and the customer may choose. A bank may make it compulsory from ₹5 lakh.\n\n**What changed after the book:** since 4 October 2025, cheques are sent for clearing all through the session and not in batches. A second phase, with a limit of three hours, was to begin on 3 January 2026. The Reserve Bank of India has put it off until further notice.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the clearing of cheques in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The paper cheque has to reach the branch of the person who wrote it.",
+     "truth": false,
+     "why": "The bank sends an **image** of the cheque and its details, and the paper stays behind. This is the Cheque Truncation System."
+    },
+    {
+     "label": "2",
+     "text": "If the paying bank does not reply before the deadline, the cheque is treated as approved.",
+     "truth": true,
+     "why": "At present the deadline is 7 pm on the same day."
+    },
+    {
+     "label": "3",
+     "text": "Under Positive Pay, the writer of every cheque must confirm its details to the bank.",
+     "truth": false,
+     "why": "Banks have to offer it for cheques of **₹50,000 and above**, and the customer may choose. A bank may make it compulsory from ₹5 lakh."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Cheques are scanned and their images released to drawee banks continuously; in phase 1, from 4 October 2025, cheques not confirmed by 7 pm are deemed to have been approved; phase 2 sets a limit of three clear hours.",
+    "basis": "RBI circular, Continuous Clearing and Settlement on Realisation in Cheque Truncation System, 13 August 2025: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12891"
+   },
+   {
+    "claim": "In the Cheque Truncation System, the presenting bank sends the data of the cheques and their electronic images in place of the paper cheques.",
+    "basis": "RBI, FAQs, Cheque Truncation System: https://rbi.org.in/scripts/FS_FAQs.aspx?Id=175&fn=9"
+   },
+   {
+    "claim": "Implementation of phase 2 is postponed until further notice.",
+    "basis": "RBI circular, 24 December 2025: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13232&Mode=0"
+   },
+   {
+    "claim": "Banks shall enable Positive Pay for all account holders issuing cheques of ₹50,000 and above; availing of it is at the discretion of the account holder; banks may consider making it mandatory for ₹5,00,000 and above.",
+    "basis": "RBI circular, Positive Pay System, 25 September 2020: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11969&Mode=0"
+   }
+  ]
+ },
+ {
+  "id": "n10-32",
+  "point": "10.19",
+  "asOf": "2026-12-22",
+  "stem": "With reference to Project Nexus, which aims to make payments between countries faster, consider the following statements:\n\n1. It works through a digital currency issued jointly by the central banks of its members.\n\n2. Each member has to build a separate link with the payment system of every other member.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Think of Nexus as **one common junction**. A link like that between UPI and PayNow of Singapore joins only two systems. With many countries, such links would become too many.\n\n- **Statement 1: not correct.** It connects the **instant payment systems** that countries already have, such as UPI in India. No new currency is issued.\n- **Statement 2: not correct.** Each system connects **once**, to a common platform, and can then reach all the others.\n\nThe Bank for International Settlements (BIS) began the project. The central banks of India, Malaysia, the Philippines, Singapore and Thailand set up a company, Nexus Global Payments, in 2025 to run it. Indonesia joined in 2026. The system is not working yet, and the target is 2027.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Project Nexus, which aims to make payments between countries faster, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It works through a digital currency issued jointly by the central banks of its members.",
+     "truth": false,
+     "why": "It connects the **instant payment systems** that countries already have, such as UPI in India. No new currency is issued."
+    },
+    {
+     "label": "2",
+     "text": "Each member has to build a separate link with the payment system of every other member.",
+     "truth": false,
+     "why": "Each system connects **once**, to a common platform, and can then reach all the others."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Nexus connects domestic instant payment systems; an operator makes one connection to a single platform instead of building custom connections for every new country; the BIS has handed over the project to Nexus Global Payments.",
+    "basis": "BIS Innovation Hub, Project Nexus: https://www.bis.org/about/bisih/topics/fmis/nexus.htm"
+   },
+   {
+    "claim": "Nexus Global Payments was established in 2025 by the central banks of India, Malaysia, the Philippines, Singapore and Thailand; Indonesia joined in 2026 as the sixth country.",
+    "basis": "Nexus Global Payments, About Nexus: https://www.nexusglobalpayments.org/about"
+   },
+   {
+    "claim": "The go-live of Nexus is targeted for 2027.",
+    "basis": "Nexus Global Payments, press release, 9 February 2026: https://www.nasdaq.com/press-release/nexus-global-payments-appoints-technical-operator-2026-02-09"
+   },
+   {
+    "claim": "The bilateral link of UPI with PayNow has worked since February 2023; the multilateral project under Nexus is also ongoing.",
+    "basis": "RBI Annual Report 2025-26, chapter IX, paragraph IX.20: https://rbi.org.in/scripts/AnnualReportPublications.aspx?Id=1469"
+   }
+  ]
+ },
+ {
+  "id": "n10-33",
+  "point": "10.23",
+  "stem": "With reference to smart contracts, which are programs stored on a blockchain, consider the following statements:\n\n1. A smart contract that pays a farmer when frost occurs needs data from outside the blockchain.\n\n2. A weakness in its code can lead to a loss even if the blockchain works properly.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A smart contract removes the need to trust the other party to **carry out** the deal. It does not remove the need to trust **the data and the code**.\n\n- **Statement 1: correct.** The blockchain does not know the weather. An outside source of such data is called an **oracle**.\n- **Statement 2: correct.** The program does what is written in it, even when what is written is wrong.\n\nThe Bank for International Settlements (BIS) calls the need for outside data the oracle problem. An outside source brings a trusted party back into a system that was meant to work without one. Also, a smart contract may not be a legally binding contract.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to smart contracts, which are programs stored on a blockchain, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A smart contract that pays a farmer when frost occurs needs data from outside the blockchain.",
+     "truth": true,
+     "why": "The blockchain does not know the weather. An outside source of such data is called an **oracle**."
+    },
+    {
+     "label": "2",
+     "text": "A weakness in its code can lead to a loss even if the blockchain works properly.",
+     "truth": true,
+     "why": "The program does what is written in it, even when what is written is wrong."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In a self-executing insurance contract against frost, the third party that supplies the weather data is known as an oracle; unintended software vulnerabilities are listed among the risks of smart contracts; a smart contract may not be a legally binding contract.",
+    "basis": "US Commodity Futures Trading Commission, A Primer on Smart Contracts, November 2018: https://www.cftc.gov/sites/default/files/2018-11/LabCFTC_PrimerSmartContracts112718.pdf"
+   },
+   {
+    "claim": "Decentralised finance uses oracles to import real-world data into blockchains for smart contracts; centralisation in oracles means adding trusted parties to a system designed to be trustless.",
+    "basis": "BIS Bulletin 76, The oracle problem and the future of DeFi, September 2023: https://www.bis.org/publ/bisbull76.htm"
+   }
+  ]
  }
 ]

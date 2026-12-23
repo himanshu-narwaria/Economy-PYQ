@@ -1137,5 +1137,244 @@
     "basis": "Government of the United Kingdom, UK and India: new social security agreement: https://www.gov.uk/government/publications/social-security-agreement-between-the-uk-and-india/uk-and-india-new-social-security-agreement"
    }
   ]
+ },
+ {
+  "id": "n18-18",
+  "point": "18.3",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA long fall in share prices can reduce the pension of a government employee under the National Pension System (NPS), but not of one under the Old Pension Scheme.\n\n**Statement II:**  \nFor a government employee, the NPS fixes only the contribution, while the Old Pension Scheme fixes the pension as a share of the last pay.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The question to ask of any pension is: **what is promised?** If only the contribution is fixed, the **member** bears the risk of poor returns. If the pension is fixed, **the one who promised it** bears the risk. So Statement II explains Statement I.\n\n- **Statement I: correct.** NPS savings are invested in the market. The old pension is paid by the Government.\n- **Statement II: correct.** In the NPS, a Central Government employee pays in 10 per cent of pay and the Government 14 per cent. Nobody promises how much the pension will be.\n\nTwo more schemes lie between them. In the **Unified Pension Scheme**, Central Government employees also contribute. After 25 years of service, they are assured half of their average basic pay of the last 12 months. The Government pays an extra 8.5 per cent into a common pool to support this. Under the **Employees' Pension Scheme, 2026**, the pension comes from a formula based on wages and years of service, not on market returns.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A long fall in share prices can reduce the pension of a government employee under the National Pension System (NPS), but not of one under the Old Pension Scheme.",
+     "truth": true,
+     "why": "NPS savings are invested in the market. The old pension is paid by the Government."
+    },
+    {
+     "label": "2",
+     "text": "For a government employee, the NPS fixes only the contribution, while the Old Pension Scheme fixes the pension as a share of the last pay.",
+     "truth": true,
+     "why": "In the NPS, a Central Government employee pays in 10 per cent of pay and the Government 14 per cent. Nobody promises how much the pension will be."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The defined benefit scheme, popularly known as OPS, assured a pension of 50 per cent of the last pay or average pay, was non-contributory for employees and relied on budgetary provisions; NPS is a market-linked investment scheme.",
+    "basis": "National Communications Academy-Finance, Unified Pension Scheme, Explainer Series II, 2025: https://nicf.gov.in/wp-content/uploads/2025/08/Explainer-Series-UPS.pdf"
+   },
+   {
+    "claim": "In the NPS for Central Government employees, the employee contributes 10 per cent and the Government 14 per cent of basic pay and dearness allowance.",
+    "basis": "PFRDA, Unified Pension Scheme: https://pfrda.org.in/web/pfrda/schemes/national-pension-system/unified-pension-scheme"
+   },
+   {
+    "claim": "NPS has no assured payout; under UPS the assured payout is 50 per cent of the average basic pay of the last 12 months after 25 years of service, with contributions of 10 per cent each and 8.5 per cent by the Government to a pool corpus.",
+    "basis": "PFRDA, Unified Pension Scheme: https://pfrda.org.in/web/pfrda/schemes/national-pension-system/unified-pension-scheme"
+   },
+   {
+    "claim": "Under the Employees' Pension Scheme, 2026, monthly pension is pensionable wages multiplied by pensionable service, divided by 70.",
+    "basis": "SCC Online, Employees' Pension Scheme, 2026, 5 July 2026: https://www.scconline.com/blog/post/2026/07/05/employees-pension-scheme-2026-key-changes/"
+   }
+  ]
+ },
+ {
+  "id": "n18-19",
+  "point": "18.7",
+  "asOf": "2026-12-22",
+  "stem": "With reference to three pension schemes, the Atal Pension Yojana (APY), the Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM) and the Pradhan Mantri Kisan Maan-dhan Yojana (PM-KMY), consider the following statements:\n\n1. In PM-SYM and PM-KMY, the Central Government puts in as much as the member does.\n\n2. A member can choose from five levels of pension in APY, but not in the other two.\n\n3. When a pensioner dies, the husband or wife gets the full pension in all three.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "All three are **voluntary**, are open from the age of 18 to 40, and pay from the age of 60. They differ in who can join and in who pays.\n\n- **Statement 1: correct.** The member pays ₹55 to ₹200 a month, depending on the age of joining, and the Centre adds an equal amount.\n- **Statement 2: correct.** APY gives ₹1,000 to ₹5,000 a month. The other two promise ₹3,000 a month.\n- **Statement 3: not correct.** This is true only of **APY**. In the other two, the husband or wife gets **half**.\n\nPM-SYM is for workers in the unorganised sector, such as street vendors and domestic workers, who earn up to ₹15,000 a month. PM-KMY is for small and marginal farmers with up to two hectares. A person who is already in PM-SYM cannot join PM-KMY. PM-SYM began in February 2019, so its first pensions will be paid only from 2039.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to three pension schemes, the Atal Pension Yojana (APY), the Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM) and the Pradhan Mantri Kisan Maan-dhan Yojana (PM-KMY), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In PM-SYM and PM-KMY, the Central Government puts in as much as the member does.",
+     "truth": true,
+     "why": "The member pays ₹55 to ₹200 a month, depending on the age of joining, and the Centre adds an equal amount."
+    },
+    {
+     "label": "2",
+     "text": "A member can choose from five levels of pension in APY, but not in the other two.",
+     "truth": true,
+     "why": "APY gives ₹1,000 to ₹5,000 a month. The other two promise ₹3,000 a month."
+    },
+    {
+     "label": "3",
+     "text": "When a pensioner dies, the husband or wife gets the full pension in all three.",
+     "truth": false,
+     "why": "This is true only of **APY**. In the other two, the husband or wife gets **half**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "PM-SYM: assured pension of ₹3,000 a month after 60; entry age 18 to 40; income of ₹15,000 or less; contribution of ₹55 to ₹200 with an equal matching contribution by the Central Government; pensions start not before February 2039.",
+    "basis": "PIB, 3 August 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2293891"
+   },
+   {
+    "claim": "PM-KMY: minimum assured pension of ₹3,000; farmers with up to two hectares; equal contribution by the Government; spouse gets 50 per cent; members of PM-SYM are excluded.",
+    "basis": "PIB, 7 Years of Pradhan Mantri Kisan Maandhan Yojana, 11 September 2026: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2309204"
+   },
+   {
+    "claim": "In PM-SYM the spouse of a deceased subscriber gets 50 per cent of the pension.",
+    "basis": "PIB, New pension schemes for unorganised sector: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1602068"
+   },
+   {
+    "claim": "In APY the guaranteed minimum pension is ₹1,000, ₹2,000, ₹3,000, ₹4,000 or ₹5,000 a month; entry age is 18 to 40; the spouse gets the same pension.",
+    "basis": "PFRDA, FAQs on Atal Pension Yojana: https://pfrda.org.in/w/faqs/atal-pension-yojana"
+   }
+  ]
+ },
+ {
+  "id": "n18-20",
+  "point": "18.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the Tier I and Tier II accounts of the National Pension System (NPS), for a person who does not work for the Government, consider the following statements:\n\n1. Money can be taken out of the Tier II account at any time.\n\n2. The Tier II account can be kept after the Tier I account is closed.\n\n3. If the person chooses the old tax regime, contributions to both accounts get the same tax relief.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Tier I is the **pension account**. Tier II is an optional **savings account** that a member can add to it. It works much like a mutual fund.\n\n- **Statement 1: correct.** There is no limit on when or how often. Tier I is meant for old age, so it has limits.\n- **Statement 2: not correct.** When Tier I is closed, Tier II is **closed along with it**, and the money is paid to the member.\n- **Statement 3: not correct.** The relief is for **Tier I**. Tier II does not have it.\n\nA member can move money from Tier II to Tier I, but not the other way. The two accounts can have different fund managers and different investment choices. Under the **new** tax regime, a member's own contribution gets no relief even in Tier I. Only the contribution of the employer does. Central Government employees can also open a special Tier II account with tax relief, but the money is locked in for three years.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Tier I and Tier II accounts of the National Pension System (NPS), for a person who does not work for the Government, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Money can be taken out of the Tier II account at any time.",
+     "truth": true,
+     "why": "There is no limit on when or how often. Tier I is meant for old age, so it has limits."
+    },
+    {
+     "label": "2",
+     "text": "The Tier II account can be kept after the Tier I account is closed.",
+     "truth": false,
+     "why": "When Tier I is closed, Tier II is **closed along with it**, and the money is paid to the member."
+    },
+    {
+     "label": "3",
+     "text": "If the person chooses the old tax regime, contributions to both accounts get the same tax relief.",
+     "truth": false,
+     "why": "The relief is for **Tier I**. Tier II does not have it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Tier I is the default pension account having all the tax incentives; Tier II is an optional investment account available to a subscriber having an active Tier I account, with no withdrawal restrictions and no tax benefits; funds may be transferred from Tier II to Tier I as a one-way switch; on closure of Tier I the Tier II balance is withdrawn simultaneously; different Pension Funds and investment options may be selected for the two accounts.",
+    "basis": "PFRDA, FAQs on NPS All Citizen Model: https://pfrda.org.in/w/faqs/nps-all-citizen-model"
+   },
+   {
+    "claim": "Under the new tax regime, deductions of Chapter VIII are not allowed, except those of section 124(1) and (2) and a few others.",
+    "basis": "Income-tax Act, 2025, section 202: https://www.incometaxindia.gov.in/w/section-202-78"
+   },
+   {
+    "claim": "Section 124(1) and (2) deal with the contribution of the employer to the NPS.",
+    "basis": "Taxguru, New tax regime under the Income-tax Act, 2025: https://taxguru.in/?p=1031693"
+   },
+   {
+    "claim": "Withdrawal from the Tier II Tax Saver Scheme account is not permitted before a lock-in period of three years.",
+    "basis": "PFRDA, FAQs on Exits and Withdrawals for the Central Government sector, March 2026: https://pfrda.org.in/documents/33652/676426/Exits+and+Withdrawals+under+NPS+for+Government+Sector+(CG++CAB).pdf"
+   }
+  ]
  }
 ]

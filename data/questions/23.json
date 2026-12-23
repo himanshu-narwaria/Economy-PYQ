@@ -613,5 +613,257 @@
     "basis": "Explanatory Memorandum as to the Action Taken on the Recommendations Made by the Sixteenth Finance Commission, February 2026: https://www.indiabudget.gov.in/doc/16fc.pdf"
    }
   ]
+ },
+ {
+  "id": "n23-9",
+  "point": "23.1",
+  "stem": "With reference to grants from the Centre to the States under the Constitution of India, consider the following statements:\n\n1. The Lok Sabha does not vote on grants given under Article 275.\n\n2. Under Article 275, one State can be given a larger sum than another.\n\n3. A grant under Article 282 can be for a purpose on which Parliament has no power to make laws.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Both Articles let the Centre give money to a State, but in different ways. Grants under **Article 275** are fixed by law, and the Finance Commission advises on the principles. Grants under **Article 282** are left to the choice of the government that gives them.\n\n- **Statement 1: correct.** They are **charged** on the Consolidated Fund of India, so they are not put to the vote.\n- **Statement 2: correct.** These grants are for States that **need help**, so different sums can be fixed for different States.\n- **Statement 3: correct.** It only has to be a **public purpose**. So the Centre can use it for subjects of the States.\n\nArticle 275 also provides for money to promote the welfare of the **Scheduled Tribes** and to improve the administration of the Scheduled Areas. Article 282 works both ways: a **State** can also use it to give a grant for a public purpose outside its own subjects.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to grants from the Centre to the States under the Constitution of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Lok Sabha does not vote on grants given under Article 275.",
+     "truth": true,
+     "why": "They are **charged** on the Consolidated Fund of India, so they are not put to the vote."
+    },
+    {
+     "label": "2",
+     "text": "Under Article 275, one State can be given a larger sum than another.",
+     "truth": true,
+     "why": "These grants are for States that **need help**, so different sums can be fixed for different States."
+    },
+    {
+     "label": "3",
+     "text": "A grant under Article 282 can be for a purpose on which Parliament has no power to make laws.",
+     "truth": true,
+     "why": "It only has to be a **public purpose**. So the Centre can use it for subjects of the States."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Such sums as Parliament may by law provide shall be charged on the Consolidated Fund of India in each year as grants-in-aid of the revenues of such States as Parliament may determine to be in need of assistance, and different sums may be fixed for different States; there is a provision for schemes for the welfare of the Scheduled Tribes and the administration of the Scheduled Areas.",
+    "basis": "Constitution of India, Article 275(1): https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "The Union or a State may make any grants for any public purpose, notwithstanding that the purpose is not one with respect to which Parliament or the Legislature of the State may make laws.",
+    "basis": "Constitution of India, Article 282: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "The Finance Commission recommends the principles which should govern the grants-in-aid of the revenues of the States out of the Consolidated Fund of India.",
+    "basis": "Constitution of India, Article 280(3)(b): https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n23-10",
+  "point": "23.3",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the grants to Panchayats and Municipalities for 2026-31 recommended by the Sixteenth Finance Commission, consider the following statements:\n\n1. A State has to set up its own State Finance Commission on time to get them.\n\n2. The accounts of the local bodies have to be put online.\n\n3. A part of the money can be used only for sanitation, waste and water.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Commission uses the grants to push for **better local government**. A State that wants the money has to hold up its side: elected local bodies, open accounts and a State Finance Commission.\n\n- **Statement 1: correct.** Within six months of getting its report, the State must also tell its legislature what **action** it has taken.\n- **Statement 2: correct.** This means the provisional accounts of the last year and the audited accounts of the year before it.\n- **Statement 3: correct.** Half of the basic grant is **tied** in this way.\n\nThe total is about ₹7.91 lakh crore for five years. Most of it comes as a **basic** grant and a **performance** grant, in the ratio of 80:20. Villages and towns share these two in the ratio of 60:40. Towns also get special grants, for example for infrastructure. A State has to pass the money on within ten working days, or pay interest for the delay. The Union Government has accepted these recommendations.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the grants to Panchayats and Municipalities for 2026-31 recommended by the Sixteenth Finance Commission, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A State has to set up its own State Finance Commission on time to get them.",
+     "truth": true,
+     "why": "Within six months of getting its report, the State must also tell its legislature what **action** it has taken."
+    },
+    {
+     "label": "2",
+     "text": "The accounts of the local bodies have to be put online.",
+     "truth": true,
+     "why": "This means the provisional accounts of the last year and the audited accounts of the year before it."
+    },
+    {
+     "label": "3",
+     "text": "A part of the money can be used only for sanitation, waste and water.",
+     "truth": true,
+     "why": "Half of the basic grant is **tied** in this way."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Three entry-level conditions: duly constituted local bodies; online availability of audited accounts for year T-2 and provisional accounts for T-1; regular constitution of State Finance Commissions and laying of the Action Taken Report within 6 months.",
+    "basis": "Report of the Sixteenth Finance Commission, volume I: https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+   },
+   {
+    "claim": "Total grants of ₹7,91,493 crore for 2026-27 to 2030-31; basic and performance components in the ratio 80:20; the two put together are divided 60:40 between rural and urban local bodies; urban local bodies also get special infrastructure and urbanisation premium components; 50 per cent of the basic component is tied to sanitation and solid waste management and/or water management; transfer within ten working days, or with interest; the Government has accepted the recommendations.",
+    "basis": "Explanatory Memorandum on the action taken on the Report of the Sixteenth Finance Commission: https://www.indiabudget.gov.in/doc/16fc.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n23-11",
+  "point": "23.1",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the State Finance Commission in India, consider the following statements:\n\n1. The Constitution requires the State Government to accept its recommendations.\n\n2. The same Commission looks at the finances of both Panchayats and Municipalities.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Union Finance Commission shares money between the Centre and the States. The State Finance Commission does the same **one level below**, between the State and its local bodies. The Governor sets it up every five years.\n\n- **Statement 1: not correct.** The Governor only has to place them before the State legislature, with a note on the **action taken**.\n- **Statement 2: correct.** It is set up under the Article on Panchayats, and another Article gives it the same work for Municipalities.\n\nThe two are linked. The Union Commission has to suggest ways to add to the funds of a State for its local bodies **on the basis of** what the State Commission has recommended. The Sixteenth Finance Commission found this hard to do. Many States set up their commissions late, and the reports differed too much from each other.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the State Finance Commission in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Constitution requires the State Government to accept its recommendations.",
+     "truth": false,
+     "why": "The Governor only has to place them before the State legislature, with a note on the **action taken**."
+    },
+    {
+     "label": "2",
+     "text": "The same Commission looks at the finances of both Panchayats and Municipalities.",
+     "truth": true,
+     "why": "It is set up under the Article on Panchayats, and another Article gives it the same work for Municipalities."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Governor shall constitute a Finance Commission at the expiration of every fifth year to review the financial position of the Panchayats; it shall also review the financial position of the Municipalities; every recommendation together with an explanatory memorandum as to the action taken is laid before the Legislature of the State.",
+    "basis": "Constitution of India, Articles 243I and 243Y: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "The Finance Commission recommends the measures needed to augment the Consolidated Fund of a State to supplement the resources of the Panchayats and Municipalities on the basis of the recommendations made by the Finance Commission of the State.",
+    "basis": "Constitution of India, Article 280(3)(bb) and (c): https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "Many States fail to appoint State Finance Commissions in a timely fashion, and the available reports are heterogeneous in their approach, methodology and coverage.",
+    "basis": "Report of the Sixteenth Finance Commission, volume I: https://www.indiabudget.gov.in/doc/16fcvol1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n23-12",
+  "point": "23.4",
+  "asOf": "2026-12-22",
+  "stem": "In a year, the Centre collects ₹1,250 crore from a tax. This includes a surcharge of ₹200 crore, and the cost of collection is ₹50 crore. If the States' share is 41 per cent, how much of this money goes to the States?",
+  "options": {
+   "a": "₹410 crore",
+   "b": "₹430.5 crore",
+   "c": "₹492 crore",
+   "d": "₹512.5 crore"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The States get a share of the **net proceeds**, and not of all the money collected. Two things are taken out first: the **cost of collection**, and the **surcharge**. A surcharge is an extra charge on top of a tax, and the Centre keeps all of it.\n\n- Total: ₹1,250 crore\n- Less the surcharge: ₹200 crore\n- Less the cost of collection: ₹50 crore\n- Net proceeds: ₹1,000 crore\n- 41 per cent of this: **₹410 crore**\n\n- **(b)** forgets to take out the cost of collection.\n- **(c)** forgets to take out the surcharge.\n- **(d)** takes 41 per cent of the total.\n\nA **cess**, which is collected for one stated purpose, is not shared either. The net proceeds are certified by the **Comptroller and Auditor General**, whose word is final. The Sixteenth Finance Commission kept the share at 41 per cent for 2026-31. It also asked the Centre to publish the certified figures every year.",
+  "facts": [
+   {
+    "claim": "Net proceeds means the proceeds of a tax reduced by the cost of collection, ascertained and certified by the Comptroller and Auditor-General of India, whose certificate shall be final.",
+    "basis": "Constitution of India, Article 279: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "Taxes in the Union List are distributed between the Union and the States except surcharges and any cess levied for specific purposes.",
+    "basis": "Constitution of India, Articles 270 and 271: https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   },
+   {
+    "claim": "The Commission has recommended to retain the States' share at 41 per cent of the net proceeds and that the Union Government disclose the net proceeds as certified by the CAG every year; the Government has accepted this.",
+    "basis": "Explanatory Memorandum on the action taken on the Report of the Sixteenth Finance Commission: https://www.indiabudget.gov.in/doc/16fc.pdf"
+   }
+  ]
  }
 ]

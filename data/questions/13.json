@@ -1828,5 +1828,659 @@
     "basis": "RBI FAQ, All you wanted to know about NBFCs: https://www.rbi.org.in/Scripts/FAQView.aspx?Id=92"
    }
   ]
+ },
+ {
+  "id": "n13-28",
+  "point": "13.1",
+  "stem": "With reference to the Central Board of the Reserve Bank of India (RBI), consider the following statements:\n\n1. A Deputy Governor can vote at each meeting of the Board.\n\n2. The Board has to meet at least once in every quarter.\n\n3. The members of the Local Boards are elected by the banks of each area.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Central Government appoints or nominates **every** director of the RBI. Nobody on the Board is elected.\n\n- **Statement 1: not correct.** A Deputy Governor can attend and speak, but has **no vote**. The exception is when the Governor is absent and has authorised a Deputy Governor in writing to vote.\n- **Statement 2: correct.** It must also meet at least six times a year.\n- **Statement 3: not correct.** The **Central Government** appoints the five members of each Local Board.\n\nThere are four Local Boards. One director from each sits on the Central Board. Ten more directors are nominated by the Government from various fields. Two Government officials also sit on the Board. They can take part, but cannot vote.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Central Board of the Reserve Bank of India (RBI), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Deputy Governor can vote at each meeting of the Board.",
+     "truth": false,
+     "why": "A Deputy Governor can attend and speak, but has **no vote**. The exception is when the Governor is absent and has authorised a Deputy Governor in writing to vote."
+    },
+    {
+     "label": "2",
+     "text": "The Board has to meet at least once in every quarter.",
+     "truth": true,
+     "why": "It must also meet at least six times a year."
+    },
+    {
+     "label": "3",
+     "text": "The members of the Local Boards are elected by the banks of each area.",
+     "truth": false,
+     "why": "The **Central Government** appoints the five members of each Local Board."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Central Government appoints the Governor and Deputy Governors and nominates one director from each of the four Local Boards, and ten other directors; a Deputy Governor and a Government official on the Board may attend but shall not be entitled to vote, except a Deputy Governor authorised in writing when the Governor is unable to attend.",
+    "basis": "Reserve Bank of India Act, 1934, section 8: https://www.advocatekhoj.com/library/bareacts/reservebankofindia/8.php"
+   },
+   {
+    "claim": "Each Local Board consists of five members appointed by the Central Government.",
+    "basis": "Reserve Bank of India Act, 1934, section 9: https://www.advocatekhoj.com/library/bareacts/reservebankofindia/9.php"
+   },
+   {
+    "claim": "Meetings shall be convened at least six times in each year and at least once in each quarter.",
+    "basis": "Reserve Bank of India Act, 1934, section 13: https://www.advocatekhoj.com/library/bareacts/reservebankofindia/13.php"
+   },
+   {
+    "claim": "The Government nominates ten directors from various fields and two government officials; four directors come one each from the four Local Boards.",
+    "basis": "RBI, About us: https://www.rbi.org.in/Scripts/AboutusDisplay.aspx"
+   }
+  ]
+ },
+ {
+  "id": "n13-29",
+  "point": "13.1",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following institutions:\n\n1. Deposit Insurance and Credit Guarantee Corporation (DICGC)\n\n2. Bharatiya Reserve Bank Note Mudran Private Limited\n\n3. National Housing Bank (NHB)\n\n4. Reserve Bank Information Technology Private Limited (ReBIT)\n\nHow many of the above are fully owned by the Reserve Bank of India (RBI)?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The companies that the RBI owns **help it do its own work**. It no longer owns the National Housing Bank, a lending institution that it regulates.\n\n- **Institution 1: owned by the RBI.** It insures bank deposits.\n- **Institution 2: owned by the RBI.** It prints banknotes.\n- **Institution 3: not owned by the RBI.** The RBI sold its full stake to the **Central Government** in March 2019.\n- **Institution 4: owned by the RBI.** It works on information technology for the RBI.\n\nThe RBI also fully owns Indian Financial Technology and Allied Services (IFTAS) and the Reserve Bank Innovation Hub. The National Bank for Agriculture and Rural Development (NABARD) is not on the list either: the RBI sold its last shares in it in February 2019.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following institutions:",
+   "ask": "How many of the above are fully owned by the Reserve Bank of India (RBI)?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Deposit Insurance and Credit Guarantee Corporation (DICGC)",
+     "truth": true,
+     "why": "It insures bank deposits."
+    },
+    {
+     "label": "2",
+     "text": "Bharatiya Reserve Bank Note Mudran Private Limited",
+     "truth": true,
+     "why": "It prints banknotes."
+    },
+    {
+     "label": "3",
+     "text": "National Housing Bank (NHB)",
+     "truth": false,
+     "why": "The RBI sold its full stake to the **Central Government** in March 2019."
+    },
+    {
+     "label": "4",
+     "text": "Reserve Bank Information Technology Private Limited (ReBIT)",
+     "truth": true,
+     "why": "It works on information technology for the RBI."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Fully owned subsidiaries of the RBI: DICGC, BRBNMPL, ReBIT, IFTAS and RBIH.",
+    "basis": "RBI, About us: https://www.rbi.org.in/Scripts/AboutusDisplay.aspx"
+   },
+   {
+    "claim": "The RBI divested its entire stake in NABARD on 26 February 2019 and in NHB on 19 March 2019; the Government of India now holds 100 per cent of both.",
+    "basis": "RBI press release, \"Reserve Bank of India divests its share in NABARD and NHB\", 24 April 2019: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=46885"
+   }
+  ]
+ },
+ {
+  "id": "n13-30",
+  "point": "13.13",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the National Bank for Agriculture and Rural Development (NABARD), consider the following statements:\n\n1. It inspects regional rural banks.\n\n2. The Reserve Bank of India holds most of its shares.\n\n3. It gives refinance to rural banks.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "NABARD mainly stands **behind** the rural lenders. It gives them funds and inspects them, while they deal with the farmer.\n\n- **Statement 1: correct.** It also inspects State and District Central Cooperative Banks. The rules for these banks come from the Reserve Bank of India (RBI).\n- **Statement 2: not correct.** The **Government of India** owns all of it. The RBI sold its last shares in 2019.\n- **Statement 3: correct.** Refinance is money lent to a bank to support the loans that the bank gives.\n\nNABARD was set up in 1982. It took over the farm credit work of the RBI and the work of the Agricultural Refinance and Development Corporation. A primary agricultural credit society does not come under its compulsory inspection.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Bank for Agriculture and Rural Development (NABARD), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It inspects regional rural banks.",
+     "truth": true,
+     "why": "It also inspects State and District Central Cooperative Banks. The rules for these banks come from the Reserve Bank of India (RBI)."
+    },
+    {
+     "label": "2",
+     "text": "The Reserve Bank of India holds most of its shares.",
+     "truth": false,
+     "why": "The **Government of India** owns all of it. The RBI sold its last shares in 2019."
+    },
+    {
+     "label": "3",
+     "text": "It gives refinance to rural banks.",
+     "truth": true,
+     "why": "Refinance is money lent to a bank to support the loans that the bank gives."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Regional rural banks and rural cooperative banks are regulated by the RBI and supervised by NABARD under the Banking Regulation Act; PACS, PCARDBs and SCARDBs do not figure among statutorily supervised entities.",
+    "basis": "NABARD Annual Report, Supervisory Role of NABARD: https://www.nabard.org/annual-report/supervisory-role-of-nabard.html"
+   },
+   {
+    "claim": "The Government of India now holds 100 per cent of NABARD.",
+    "basis": "RBI press release, \"Reserve Bank of India divests its share in NABARD and NHB\", 24 April 2019: https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=46885"
+   },
+   {
+    "claim": "NABARD gives refinance support and supervises cooperative banks and regional rural banks.",
+    "basis": "NABARD, What we do: https://www.nabard.org/content1.aspx?id=8&catid=8&mid=8"
+   },
+   {
+    "claim": "The agricultural credit functions of the RBI and the refinance functions of the ARDC were transferred to NABARD, which was dedicated to the nation on 5 November 1982; it is a fully owned Government of India entity.",
+    "basis": "NABARD, About us: https://www.nabard.org/content.aspx?id=2"
+   }
+  ]
+ },
+ {
+  "id": "n13-31",
+  "point": "13.13",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following pairs:\n\n|  | Need | Institution that serves it |\n| --- | --- | --- |\n| 1. | Long-term money to build an expressway | National Bank for Financing Infrastructure and Development (NaBFID) |\n| 2. | Refinance to rural banks for loans to farmers | Small Industries Development Bank of India (SIDBI) |\n| 3. | A line of credit to a foreign government to buy Indian goods | Exim Bank |\n| 4. | Refinance to housing finance companies | National Housing Bank (NHB) |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Each of these development banks has **one sector** to serve. The name of the bank usually tells you which one.\n\n- **Pair 1: correct.** It was set up by an Act of 2021 for long-term infrastructure finance.\n- **Pair 2: not correct.** This is the work of the **National Bank for Agriculture and Rural Development (NABARD)**. SIDBI serves micro, small and medium enterprises.\n- **Pair 3: correct.** A line of credit is a loan that can be drawn when needed. The foreign buyer pays later, and the Indian exporter does not carry the risk of non-payment.\n- **Pair 4: correct.** Refinance means funds given to a lender to support its own loans, here home loans.\n\nThe Reserve Bank of India regulates and supervises all five as All-India Financial Institutions. NABARD was the largest in March 2025, with about half of their total assets.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Long-term money to build an expressway – National Bank for Financing Infrastructure and Development (NaBFID)",
+     "truth": true,
+     "why": "It was set up by an Act of 2021 for long-term infrastructure finance."
+    },
+    {
+     "label": "2",
+     "text": "Refinance to rural banks for loans to farmers – Small Industries Development Bank of India (SIDBI)",
+     "truth": false,
+     "why": "This is the work of the **National Bank for Agriculture and Rural Development (NABARD)**. SIDBI serves micro, small and medium enterprises."
+    },
+    {
+     "label": "3",
+     "text": "A line of credit to a foreign government to buy Indian goods – Exim Bank",
+     "truth": true,
+     "why": "A line of credit is a loan that can be drawn when needed. The foreign buyer pays later, and the Indian exporter does not carry the risk of non-payment."
+    },
+    {
+     "label": "4",
+     "text": "Refinance to housing finance companies – National Housing Bank (NHB)",
+     "truth": true,
+     "why": "Refinance means funds given to a lender to support its own loans, here home loans."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Need",
+    "Institution that serves it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "NABARD, SIDBI, NHB, EXIM Bank and NaBFID are regulated and supervised by the Reserve Bank; NABARD accounts for half of the aggregate assets and supports agriculture and rural development; SIDBI focuses on MSMEs; NHB supports housing finance; NaBFID supports infrastructure.",
+    "basis": "RBI, Report on Trend and Progress of Banking in India 2024-25: https://www.fidcindia.org.in/wp-content/uploads/2026/01/Report-on-Trend-and-Progress-of-Banking-in-India-2024-25.pdf"
+   },
+   {
+    "claim": "Lines of credit are extended to overseas financial institutions, sovereign governments and others to enable buyers to import goods and services from India on deferred credit terms, without payment risk for the exporter.",
+    "basis": "Exim Bank, Lines of Credit: https://www.eximbankindia.in/lines-of-credit"
+   },
+   {
+    "claim": "NaBFID was set up in 2021 by an Act of Parliament to address gaps in long-term finance for infrastructure.",
+    "basis": "NaBFID, About us: https://nabfid.org/about-us"
+   },
+   {
+    "claim": "NHB extends refinance to primary lending institutions, including housing finance companies, to provide them with long-term funds.",
+    "basis": "National Housing Bank, Refinance: https://nhb.org.in/en/refinance/"
+   }
+  ]
+ },
+ {
+  "id": "n13-32",
+  "point": "13.4",
+  "asOf": "2026-12-22",
+  "stem": "With reference to regional rural banks (RRBs) in India, consider the following statements:\n\n1. After the mergers of 2025, no State has more than one RRB.\n\n2. The State Government concerned holds a part of the share capital.\n\n3. They are outside the deposit insurance scheme.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An RRB is a **bank with three owners**: the Centre, the State and a sponsor bank. It was created to lend to small farmers, farm workers and other weaker sections.\n\n- **Statement 1: correct.** The policy is called **One State-One RRB**. The number fell from 43 to 28 on 1 May 2025.\n- **Statement 2: correct.** The usual shares are 15 per cent for the State, 50 per cent for the Central Government and 35 per cent for the sponsor bank.\n- **Statement 3: not correct.** The Deposit Insurance and Credit Guarantee Corporation (DICGC) insures them like other commercial banks.\n\nThere were 196 RRBs in 2004-05. Mergers were done in four rounds to cut costs and make the banks stronger. In 2025-26 the RRBs together made a record net profit of ₹10,176 crore.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to regional rural banks (RRBs) in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "After the mergers of 2025, no State has more than one RRB.",
+     "truth": true,
+     "why": "The policy is called **One State-One RRB**. The number fell from 43 to 28 on 1 May 2025."
+    },
+    {
+     "label": "2",
+     "text": "The State Government concerned holds a part of the share capital.",
+     "truth": true,
+     "why": "The usual shares are 15 per cent for the State, 50 per cent for the Central Government and 35 per cent for the sponsor bank."
+    },
+    {
+     "label": "3",
+     "text": "They are outside the deposit insurance scheme.",
+     "truth": false,
+     "why": "The Deposit Insurance and Credit Guarantee Corporation (DICGC) insures them like other commercial banks."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Guided by the principle of One State-One RRB, the fourth phase of amalgamation reduced the number of RRBs from 43 to 28 with effect from 1 May 2025; the earlier three rounds had reduced it from 196 in 2004-05 to 43 in 2020-21.",
+    "basis": "RBI, Report on Trend and Progress of Banking in India 2024-25: https://www.fidcindia.org.in/wp-content/uploads/2026/01/Report-on-Trend-and-Progress-of-Banking-in-India-2024-25.pdf"
+   },
+   {
+    "claim": "Of the issued capital, fifty per cent is subscribed by the Central Government, fifteen per cent by the State Government and thirty-five per cent by the sponsor bank.",
+    "basis": "Regional Rural Banks Act, 1976, section 6: https://www.advocatekhoj.com/library/bareacts/regionalrural/6.php"
+   },
+   {
+    "claim": "All commercial banks, including local area banks and regional rural banks, are insured by the DICGC.",
+    "basis": "DICGC, Frequently Asked Questions: https://www.dicgc.org.in/FAQs"
+   },
+   {
+    "claim": "28 RRBs operate in 26 States and 3 Union Territories; their net profit was ₹10,176 crore in 2025-26.",
+    "basis": "PIB, review meeting of Regional Rural Banks, 25 August 2026: https://pib.gov.in/PressReleasePage.aspx?PRID=2303172"
+   }
+  ]
+ },
+ {
+  "id": "n13-33",
+  "point": "13.6",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the nationalisation of banks in India, consider the following statements:\n\n1. The banks taken over in July 1969 were chosen by the size of their deposits.\n\n2. The Supreme Court struck down the Act of 1969 that took over 14 banks.\n\n3. More private banks were taken over in 1980.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The aim was to take bank credit **beyond big industry and big cities**, to farmers, small businesses and unbanked areas.\n\n- **Statement 1: correct.** The 14 banks had deposits of more than **₹50 crore** each.\n- **Statement 2: correct.** In February 1970 the Court held that the Act discriminated against the 14 banks and did not give fair compensation. A new ordinance and then a new Act of 1970 followed.\n- **Statement 3: correct.** Six banks with deposits and similar liabilities above ₹200 crore were nationalised on 15 April 1980.\n\nA milder step came first, in December 1967. It was called **social control**. Banks stayed private, but most of their directors had to be people who knew fields such as farming, small industry, law or finance.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the nationalisation of banks in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The banks taken over in July 1969 were chosen by the size of their deposits.",
+     "truth": true,
+     "why": "The 14 banks had deposits of more than **₹50 crore** each."
+    },
+    {
+     "label": "2",
+     "text": "The Supreme Court struck down the Act of 1969 that took over 14 banks.",
+     "truth": true,
+     "why": "In February 1970 the Court held that the Act discriminated against the 14 banks and did not give fair compensation. A new ordinance and then a new Act of 1970 followed."
+    },
+    {
+     "label": "3",
+     "text": "More private banks were taken over in 1980.",
+     "truth": true,
+     "why": "Six banks with deposits and similar liabilities above ₹200 crore were nationalised on 15 April 1980."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "On 19 July 1969, 14 major banks with deposits of over ₹50 crore were nationalised; on 10 February 1970 the Supreme Court held the Act void as it was discriminatory and the compensation was not fair; a fresh ordinance on 14 February was replaced by an Act of 1970; six private sector banks were nationalised on 15 April 1980.",
+    "basis": "RBI History, chronology 1968 to 1985: https://rbi.org.in/scripts/chro_1968.aspx"
+   },
+   {
+    "claim": "Six banks with demand and time liabilities greater than ₹200 crore were nationalised in 1980; under social control from December 1967, not less than 51 per cent of the directors had to have special knowledge or practical experience.",
+    "basis": "RBI, Report on Currency and Finance 2006-08, chapter III, Evolution of Banking in India: https://www.rbi.org.in/scripts/publicationsview.aspx?id=10487"
+   }
+  ]
+ },
+ {
+  "id": "n13-34",
+  "point": "13.13",
+  "stem": "Which one of the following companies is carrying on 'banking' as defined in the Banking Regulation Act, 1949?",
+  "options": {
+   "a": "A cement company that takes deposits from the public to run its own factory",
+   "b": "A company that takes deposits from the public, repays them on demand and lends the money",
+   "c": "A company that gives gold loans out of the money of its shareholders",
+   "d": "A company that collects money from investors and buys shares for them"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Banking has **two halves**. The company accepts deposits of money from the public, and it does so in order to lend or invest that money. The deposits can be withdrawn by cheque, draft, order or in some other way.\n\n- **(a)** The Act says that a manufacturer or trader who takes deposits only to finance its own business is not doing banking.\n- **(c)** It lends, but takes no deposits from the public.\n- **(d)** This is what a mutual fund does. The investor buys units and shares the gain or loss. It is not a deposit that must be repaid.\n\nA company that carries on banking must use the word \"bank\", \"banker\" or \"banking\" in its name. Other companies are not allowed to use these words in their names, with a few exceptions.",
+  "facts": [
+   {
+    "claim": "Banking means the accepting, for the purpose of lending or investment, of deposits of money from the public, repayable on demand or otherwise, and withdrawable by cheque, draft, order or otherwise; a manufacturer or trader accepting deposits merely to finance its own business is not deemed to transact banking.",
+    "basis": "Banking Regulation Act, 1949, section 5: https://www.advocatekhoj.com/library/bareacts/bankingregulation/5.php"
+   },
+   {
+    "claim": "No company other than a banking company shall use the words bank, banker or banking as part of its name, and a company carrying on banking must use at least one of them; there are exceptions, such as certain subsidiaries.",
+    "basis": "Banking Regulation Act, 1949, section 7: https://www.advocatekhoj.com/library/bareacts/bankingregulation/7.php"
+   }
+  ]
+ },
+ {
+  "id": "n13-35",
+  "point": "13.16",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA loan given through a peer-to-peer lending platform is not an asset of the company that runs the platform.\n\n**Statement II:**  \nThe platform is a go-between for lenders and borrowers and is not allowed to lend on its own.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A bank gives a loan in its own name and carries the risk. A peer-to-peer platform is more like **a marketplace**. As it does not lend, the loan cannot be its asset. So Statement II explains Statement I.\n\n- **Statement I: correct.** The loan is an asset of the **person who lent the money**.\n- **Statement II: correct.** This is a rule of the Reserve Bank of India (RBI). The platform also checks the borrowers and helps in recovery, but it does not give the money.\n\nIt follows that the **lender bears the whole loss** if the borrower does not repay. The platform is not allowed to guarantee the loan or to take deposits. Only loans without security are allowed on it.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A loan given through a peer-to-peer lending platform is not an asset of the company that runs the platform.",
+     "truth": true,
+     "why": "The loan is an asset of the **person who lent the money**."
+    },
+    {
+     "label": "2",
+     "text": "The platform is a go-between for lenders and borrowers and is not allowed to lend on its own.",
+     "truth": true,
+     "why": "This is a rule of the Reserve Bank of India (RBI). The platform also checks the borrowers and helps in recovery, but it does not give the money."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An NBFC-P2P shall act as an intermediary; it shall not raise deposits, not lend on its own, not provide any credit guarantee, not permit secured lending, and not hold lenders' funds on its own balance sheet; the entire loss is borne by the lenders; it assesses the credit of borrowers and gives services for recovery.",
+    "basis": "RBI (Non-Banking Financial Companies – Peer to Peer Lending Platform) Directions, 2025, paragraphs 22 and 23: https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12934"
+   }
+  ]
+ },
+ {
+  "id": "n13-36",
+  "point": "13.11",
+  "asOf": "2026-12-22",
+  "stem": "With reference to rural cooperative credit in India, consider the following statements:\n\n1. In every State, short-term loans pass through three levels of cooperatives.\n\n2. Long-term cooperative banks depend more on borrowing than on deposits.\n\n3. Long-term cooperative banks give loans for needs such as farm machines and land development.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "There are **two separate chains**. One gives short-term loans, mainly for crops. The other gives long-term loans for investment.\n\n- **Statement 1: not correct.** Many States have three levels, but some, mainly in the **North-East**, have only two. There, the State Cooperative Bank works without district banks.\n- **Statement 2: correct.** At the State level they borrow mainly from the National Bank for Agriculture and Rural Development (NABARD).\n- **Statement 3: correct.** Such spending takes years to pay back.\n\nThe three levels of the short-term chain are the State Cooperative Bank, the District Central Cooperative Bank and the primary agricultural credit society in the village. The long-term banks are called cooperative agriculture and rural development banks. They worked in only 13 States and Union Territories in March 2024.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to rural cooperative credit in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In every State, short-term loans pass through three levels of cooperatives.",
+     "truth": false,
+     "why": "Many States have three levels, but some, mainly in the **North-East**, have only two. There, the State Cooperative Bank works without district banks."
+    },
+    {
+     "label": "2",
+     "text": "Long-term cooperative banks depend more on borrowing than on deposits.",
+     "truth": true,
+     "why": "At the State level they borrow mainly from the National Bank for Agriculture and Rural Development (NABARD)."
+    },
+    {
+     "label": "3",
+     "text": "Long-term cooperative banks give loans for needs such as farm machines and land development.",
+     "truth": true,
+     "why": "Such spending takes years to pay back."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The short-term structure operates in two, three or mixed-tier formats; two-tier systems are largely prevalent in the north-eastern States.",
+    "basis": "RBI, Report on Trend and Progress of Banking in India 2024-25: https://www.fidcindia.org.in/wp-content/uploads/2026/01/Report-on-Trend-and-Progress-of-Banking-in-India-2024-25.pdf"
+   },
+   {
+    "claim": "The long-term structure consists of SCARDBs at the State level and PCARDBs at the district or taluka level; their business model depends on borrowings, and SCARDBs primarily borrow from NABARD; they cater to needs such as land development and farm mechanisation; at end-March 2024 they were functional in 13 States and Union Territories.",
+    "basis": "RBI, Report on Trend and Progress of Banking in India 2024-25: https://www.fidcindia.org.in/wp-content/uploads/2026/01/Report-on-Trend-and-Progress-of-Banking-in-India-2024-25.pdf"
+   }
+  ]
  }
 ]

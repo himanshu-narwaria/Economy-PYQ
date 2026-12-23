@@ -517,5 +517,356 @@
     "basis": "RBI notification to primary dealers: https://rbi.org.in/scripts/NotificationUser.aspx?Id=2804&Mode=0"
    }
   ]
+ },
+ {
+  "id": "n11-10",
+  "point": "11.1",
+  "stem": "Consider the following:\n\n1. Real incomes rise\n\n2. Banks raise the interest rate on fixed deposits\n\n3. The general price level rises\n\nWhich of the above would make people want to hold more cash, other things remaining the same?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "People hold money mainly **to make purchases**. The cost of holding it is **the interest given up**.\n\n- **Item 1: more cash.** People buy more, so they need more money for these purchases.\n- **Item 2: less cash.** Holding cash now means giving up **more interest**, so people hold less of it.\n- **Item 3: more cash.** The same purchases now need more rupees.\n\nPeople also hold money because of what they expect from bond prices. When interest rates are very high, most people expect them to fall and bond prices to rise. So they move from money to bonds.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "Which of the above would make people want to hold more cash, other things remaining the same?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Real incomes rise",
+     "truth": true,
+     "why": "People buy more, so they need more money for these purchases."
+    },
+    {
+     "label": "2",
+     "text": "Banks raise the interest rate on fixed deposits",
+     "truth": false,
+     "why": "Holding cash now means giving up **more interest**, so people hold less of it."
+    },
+    {
+     "label": "3",
+     "text": "The general price level rises",
+     "truth": true,
+     "why": "The same purchases now need more rupees."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The transaction demand for money is positively related to the real income of an economy and to its average price level.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   },
+   {
+    "claim": "When interest rates go up, people become less interested in holding money, since holding it means less of interest-earning deposits.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   },
+   {
+    "claim": "When the interest rate is very high, everyone expects it to fall and anticipates capital gains from bonds, so the speculative demand for money is low.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n11-11",
+  "point": "11.1",
+  "stem": "An economy has ₹500 crore of money. In a year, each rupee is spent 4 times and 100 crore units of goods are sold. The next year, it has ₹550 crore of money and sells 110 crore units, and each rupee is again spent 4 times. What happens to the average price of a unit?",
+  "options": {
+   "a": "It rises from ₹20 to ₹22",
+   "b": "It rises from ₹5 to ₹5.50",
+   "c": "It stays at ₹20",
+   "d": "It falls from ₹20 to about ₹18"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Total spending is the **money in the economy × the number of times each rupee is spent**. Divide it by the goods sold to get the average price.\n\n1. First year: ₹500 crore × 4 = ₹2,000 crore. For 100 crore units, the price is **₹20**.\n2. Next year: ₹550 crore × 4 = ₹2,200 crore. For 110 crore units, the price is again **₹20**.\n\nMoney and goods both grew by 10 per cent, so prices did not change.\n\n- **(a)** Forgets that more goods were sold.\n- **(b)** Forgets that each rupee is spent 4 times, and also that more goods were sold.\n- **(d)** Forgets that there is more money.\n\nThe number of times a rupee changes hands in a year is called the **velocity of circulation**.",
+  "facts": [
+   {
+    "claim": "The number of times a unit of money changes hands during the unit period is called the velocity of circulation of money; money stock multiplied by velocity equals the total value of transactions.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   },
+   {
+    "claim": "500 × 4 ÷ 100 = 20 and 550 × 4 ÷ 110 = 20.",
+    "basis": "Same chapter, equation 3.2 applied to the figures of the question: https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n11-12",
+  "point": "11.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the balance sheet of the Reserve Bank of India (RBI), consider the following:\n\n1. Money that banks keep with the RBI under the cash reserve ratio\n\n2. Money that the RBI has lent to banks through repo\n\n3. The cash balance of the Central Government with the RBI\n\n4. Foreign government bonds held in the foreign exchange reserves\n\nHow many of the above are liabilities of the RBI?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Ask **who has to pay whom**. What the RBI owes is a liability, and what others owe to it or what it owns is an asset. So the same balance is an asset for a bank and a liability for the RBI.\n\n- **Item 1: liability.** It belongs to the banks, so the RBI **owes** it to them.\n- **Item 2: asset.** The banks have to return it, so it is an **asset** of the RBI.\n- **Item 3: liability.** The RBI is the banker of the Government. This balance is a deposit with it.\n- **Item 4: asset.** The RBI owns them, so they are an **asset**.\n\nNotes in circulation are the largest single liability of the RBI. On 31 March 2026 they made up about 45 per cent of its balance sheet.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the balance sheet of the Reserve Bank of India (RBI), consider the following:",
+   "ask": "How many of the above are liabilities of the RBI?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Money that banks keep with the RBI under the cash reserve ratio",
+     "truth": true,
+     "why": "It belongs to the banks, so the RBI **owes** it to them."
+    },
+    {
+     "label": "2",
+     "text": "Money that the RBI has lent to banks through repo",
+     "truth": false,
+     "why": "The banks have to return it, so it is an **asset** of the RBI."
+    },
+    {
+     "label": "3",
+     "text": "The cash balance of the Central Government with the RBI",
+     "truth": true,
+     "why": "The RBI is the banker of the Government. This balance is a deposit with it."
+    },
+    {
+     "label": "4",
+     "text": "Foreign government bonds held in the foreign exchange reserves",
+     "truth": false,
+     "why": "The RBI owns them, so they are an **asset**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The balance sheet of the RBI shows notes issued and deposits (of the Government, banks and others) as liabilities, and loans and advances, gold and foreign and domestic investments as assets.",
+    "basis": "RBI Annual Report 2025-26, chapter XII, The Reserve Bank's Accounts for 2025-26: https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1472"
+   },
+   {
+    "claim": "Notes issued were ₹41,24,766.88 crore out of total liabilities of ₹91,97,121.08 crore on 31 March 2026, or 44.8 per cent.",
+    "basis": "RBI Annual Report 2025-26, chapter XII, The Reserve Bank's Accounts for 2025-26: https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1472"
+   },
+   {
+    "claim": "Foreign currency assets include investments in foreign Treasury bills and securities.",
+    "basis": "RBI Annual Report 2025-26, chapter XII, The Reserve Bank's Accounts for 2025-26: https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1472"
+   }
+  ]
+ },
+ {
+  "id": "n11-13",
+  "point": "11.5",
+  "stem": "With reference to reserve money (M0) in India, consider the following:\n\n1. Net credit of the Reserve Bank of India (RBI) to the Government\n\n2. Net foreign assets of the RBI\n\n3. Coins of the Government held by the public\n\nWhich of the above add to reserve money when they rise, other things remaining the same?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Reserve money can be counted in two ways: by **who holds it**, or by **how it came into being**. This list is about how it came into being.\n\n- **Item 1: adds to it.** It is what the RBI has lent to the Government, including the government bonds it holds, less the deposits of the Government with it.\n- **Item 2: adds to it.** The RBI pays for foreign currency and gold with new rupees.\n- **Item 3: adds to it.** Coins are issued by the Government, but they too are a part of the currency in circulation.\n\nLoans of the RBI to banks and to the commercial sector are the other sources. One item is **subtracted**: the net non-monetary liabilities of the RBI, such as its own capital and reserves.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to reserve money (M0) in India, consider the following:",
+   "ask": "Which of the above add to reserve money when they rise, other things remaining the same?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Net credit of the Reserve Bank of India (RBI) to the Government",
+     "truth": true,
+     "why": "It is what the RBI has lent to the Government, including the government bonds it holds, less the deposits of the Government with it."
+    },
+    {
+     "label": "2",
+     "text": "Net foreign assets of the RBI",
+     "truth": true,
+     "why": "The RBI pays for foreign currency and gold with new rupees."
+    },
+    {
+     "label": "3",
+     "text": "Coins of the Government held by the public",
+     "truth": true,
+     "why": "Coins are issued by the Government, but they too are a part of the currency in circulation."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Reserve money = net RBI credit to the Government + RBI credit to the commercial sector + RBI's claims on banks + RBI's net foreign assets + Government's currency liabilities to the public − RBI's net non-monetary liabilities.",
+    "basis": "RBI, Manual on Financial and Banking Statistics, March 2007, chapter I \"Monetary Statistics\", Table 1.1 and notes: https://rbi.org.in/Scripts/PublicationsView.aspx?id=9455"
+   },
+   {
+    "claim": "Net RBI credit to Government includes the holdings of Government securities and is reckoned after deducting the deposits of the Government with the RBI; net non-monetary liabilities include the paid-up capital and reserves of the RBI.",
+    "basis": "RBI, Manual on Financial and Banking Statistics, March 2007, chapter I \"Monetary Statistics\", Table 1.1 and notes: https://rbi.org.in/Scripts/PublicationsView.aspx?id=9455"
+   }
+  ]
+ },
+ {
+  "id": "n11-14",
+  "point": "11.3",
+  "stem": "A bank gives a farmer a loan of ₹10 lakh by adding this amount to the deposit account of the farmer. What is the immediate effect?",
+  "options": {
+   "a": "Broad money (M3) rises, but reserve money (M0) does not change",
+   "b": "Reserve money (M0) rises, but broad money (M3) does not change",
+   "c": "Both reserve money (M0) and broad money (M3) rise",
+   "d": "Neither reserve money (M0) nor broad money (M3) changes"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A bank does not need to take ₹10 lakh from another account to give this loan. It writes a **new deposit**, and deposits of the public are a part of M3. So M3 rises by ₹10 lakh.\n\nReserve money is currency and the balances that banks keep with the Reserve Bank of India (RBI). No new note is issued, and the RBI has done nothing. So M0 is unchanged.\n\nThe opposite happens when the farmer **repays** the loan from the account: the deposit disappears and M3 falls.\n\nA bank cannot do this without limit. It must keep reserves and enough capital, and it needs borrowers who can repay.",
+  "facts": [
+   {
+    "claim": "When a bank makes a loan, it simultaneously creates a matching deposit in the borrower's account and thereby new money; the repayment of bank loans destroys money.",
+    "basis": "Bank of England, Quarterly Bulletin 2014 Q1, \"Money creation in the modern economy\": https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf"
+   },
+   {
+    "claim": "M3 is currency with the public, demand deposits, other deposits with the RBI and time deposits; reserve money is currency in circulation, bankers' deposits with the RBI and other deposits with the RBI.",
+    "basis": "RBI, Manual on Financial and Banking Statistics, March 2007, chapter I \"Monetary Statistics\", Table 1.1 and notes: https://rbi.org.in/Scripts/PublicationsView.aspx?id=9455"
+   },
+   {
+    "claim": "The required reserve ratio acts as a limit to money creation.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n11-15",
+  "point": "11.3",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen people pay income tax from their bank accounts, the money supply (M3) stays the same.\n\n**Statement II:**  \nThe money that the Government keeps with the Reserve Bank of India (RBI) is not counted in M3.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Tax does not merely move money from one account to another. It moves money **out of the hands of the public**, and so out of the money supply.\n\n- **Statement I: not correct.** It **falls**. The deposits of the public go down, and the money goes to the account of the Government.\n- **Statement II: correct.** M3 counts the money held by **the public**. The Government is not a part of the public here.\n\nM3 rises again when the Government spends this money on salaries, pensions or purchases. Reserve money moves in the same way: it falls when the tax is paid, because banks pay the Government out of their balances with the RBI.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When people pay income tax from their bank accounts, the money supply (M3) stays the same.",
+     "truth": false,
+     "why": "It **falls**. The deposits of the public go down, and the money goes to the account of the Government."
+    },
+    {
+     "label": "2",
+     "text": "The money that the Government keeps with the Reserve Bank of India (RBI) is not counted in M3.",
+     "truth": true,
+     "why": "M3 counts the money held by **the public**. The Government is not a part of the public here."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "'Other' deposits with the RBI that count as money are those of foreign central banks, multilateral institutions, financial institutions and sundry deposits; deposits of the Government with the RBI are instead deducted from RBI credit to the Government.",
+    "basis": "RBI, Manual on Financial and Banking Statistics, March 2007, chapter I \"Monetary Statistics\", Table 1.1 and notes: https://rbi.org.in/Scripts/PublicationsView.aspx?id=9455"
+   },
+   {
+    "claim": "The money supply is the total stock of money in circulation among the public.",
+    "basis": "NCERT, Class XII, Introductory Macroeconomics, chapter 3 \"Money and Banking\" (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec103.pdf"
+   },
+   {
+    "claim": "The build-up of government cash balances due to advance tax collections and GST payments tightened liquidity, and government spending augmented it.",
+    "basis": "RBI Annual Report 2023-24, chapter III, paragraphs III.2 and III.17 to III.20: https://rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1403"
+   }
+  ]
  }
 ]

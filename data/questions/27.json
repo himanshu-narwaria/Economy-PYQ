@@ -1620,5 +1620,394 @@
     "basis": "Budget Speech 2026-27, paragraph 94: https://www.indiabudget.gov.in/doc/budget_speech.pdf"
    }
   ]
+ },
+ {
+  "id": "n27-26",
+  "point": "27.2",
+  "stem": "A government cuts ₹10,000 crore from subsidies and spends the same amount on building roads. Its receipts and its interest payments do not change. What happens to its deficits?",
+  "options": {
+   "a": "The revenue deficit and the fiscal deficit both fall by ₹10,000 crore",
+   "b": "Only the revenue deficit falls, by ₹10,000 crore",
+   "c": "Only the fiscal deficit falls, by ₹10,000 crore",
+   "d": "The primary deficit rises by ₹10,000 crore"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Subsidies are **revenue** expenditure, while roads are **capital** expenditure. So revenue expenditure falls, and the revenue deficit falls with it. But the **total** spending is the same, so the government has to borrow as much as before. The fiscal deficit does not move.\n\nTake an example, in thousand crore rupees. Revenue receipts are 60, subsidies and other revenue spending 80, roads 20, and interest is 25 out of the 80.\n\n- **Before:** revenue deficit 80 − 60 = 20; fiscal deficit 100 − 60 = 40; primary deficit 40 − 25 = 15\n- **After:** revenue deficit 70 − 60 = **10**; fiscal deficit 100 − 60 = 40; primary deficit 40 − 25 = 15\n\nThis is called a better **quality** of spending. The government borrows the same amount, but more of the loan now builds something that lasts.",
+  "facts": [
+   {
+    "claim": "Revenue deficit is the excess of revenue expenditure over revenue receipts; fiscal deficit is the difference between total expenditure and total receipts excluding borrowing; primary deficit is the fiscal deficit less interest payments.",
+    "basis": "Ministry of Finance, Key to Budget Documents, 2026-27: https://www.indiabudget.gov.in/doc/Key_to_Budget_Document_2026.pdf"
+   },
+   {
+    "claim": "Subsidies are revenue expenditure; expenditure which results in the creation of physical or financial assets is capital expenditure.",
+    "basis": "NCERT, Introductory Macroeconomics, Class 12, chapter 5, Government Budget and the Economy (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-27",
+  "point": "27.9",
+  "asOf": "2026-12-22",
+  "stem": "The Reserve Bank of India (RBI) can come to hold bonds of the Central Government in two ways: straight from the Government, or by buying old bonds in the market. Consider the following statements:\n\n1. When the RBI buys old bonds from banks, the money goes to the Government.\n\n2. As a rule, the law does not let the RBI buy new bonds straight from the Government.\n\n3. Both ways can add to the reserve money in the economy.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "What differs is **who gets the new money first, and who decides**. If the RBI buys straight from the Government, the new money pays for the deficit. If the RBI buys in the market, it does so by its own choice, to manage the money that banks have. **Reserve money** means the currency in use and the deposits that banks keep with the RBI.\n\n- **Statement 1: not correct.** The money goes to the **banks** that sold the bonds. The Government got its money when it first issued them.\n- **Statement 2: correct.** The Fiscal Responsibility and Budget Management (FRBM) Act, 2003 stops it, except at times such as war or a national calamity.\n- **Statement 3: correct.** In both cases, the RBI pays with **new money**. It reaches the banks at once when they sell bonds, or later, when the Government spends it.\n\nThe FRBM Act lets the RBI buy and sell government bonds in the market. These are called **open market operations**. The Government can also take a short loan from the RBI, called Ways and Means Advances. It has to be repaid within three months.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Reserve Bank of India (RBI) can come to hold bonds of the Central Government in two ways: straight from the Government, or by buying old bonds in the market. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When the RBI buys old bonds from banks, the money goes to the Government.",
+     "truth": false,
+     "why": "The money goes to the **banks** that sold the bonds. The Government got its money when it first issued them."
+    },
+    {
+     "label": "2",
+     "text": "As a rule, the law does not let the RBI buy new bonds straight from the Government.",
+     "truth": true,
+     "why": "The Fiscal Responsibility and Budget Management (FRBM) Act, 2003 stops it, except at times such as war or a national calamity."
+    },
+    {
+     "label": "3",
+     "text": "Both ways can add to the reserve money in the economy.",
+     "truth": true,
+     "why": "In both cases, the RBI pays with **new money**. It reaches the banks at once when they sell bonds, or later, when the Government spends it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Central Government shall not borrow from the Reserve Bank, except by way of advances for temporary excess of cash disbursement over receipts; the Reserve Bank may subscribe to the primary issues on the grounds specified in section 4(2); it may buy and sell Central Government securities in the secondary market.",
+    "basis": "Fiscal Responsibility and Budget Management Act, 2003, as amended, sections 2, 4 and 5: https://mail.hridc.co.in/pdf/FRBM-ACT.pdf"
+   },
+   {
+    "claim": "The grounds are national security, act of war, national calamity, collapse of agriculture, structural reforms and a sharp decline in real output growth.",
+    "basis": "Fiscal Responsibility and Budget Management Act, 2003, as amended, sections 2, 4 and 5: https://mail.hridc.co.in/pdf/FRBM-ACT.pdf"
+   },
+   {
+    "claim": "Purchases of securities by the RBI create reserves with banks and add to reserve money; when the RBI lends to the Government, the spending of the Government credits the banks and generates reserves with them.",
+    "basis": "RBI Working Paper 14/2012, Determinants of Liquidity and the Relationship between Liquidity and Money: https://rbi.org.in/scripts/PublicationsView.aspx?id=14331"
+   },
+   {
+    "claim": "Reserve money is currency in circulation, the deposits of banks with the RBI and other deposits with the RBI.",
+    "basis": "Same fact as in n11-7 of this set"
+   },
+   {
+    "claim": "Advances to the Central Government are repayable not later than three months from the date of the making of the advance.",
+    "basis": "Reserve Bank of India Act, 1934, section 17(5): https://www.advocatekhoj.com/library/bareacts/reservebankofindia/17.php"
+   }
+  ]
+ },
+ {
+  "id": "n27-28",
+  "point": "27.6",
+  "stem": "A government cuts taxes by ₹1 lakh crore and borrows this amount instead. Its own spending stays the same. According to the idea of 'Ricardian equivalence', what will people do with the extra ₹1 lakh crore?",
+  "options": {
+   "a": "Spend all of it, because their income has gone up",
+   "b": "Save all of it, because they expect higher taxes later",
+   "c": "Spend half of it and save the other half",
+   "d": "Send it abroad, because they expect the rupee to fall"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "People look **ahead**. They know that the loan will have to be repaid with interest, and that taxes will go up for this. So they save the money today to pay the tax later. A tax cut paid for by a loan then does not raise their spending at all.\n\nThe government saves ₹1 lakh crore less, and the people save ₹1 lakh crore more. So the saving of the **country** does not change. This is why the idea is called \"equivalence\": to pay for spending by a tax or by a loan comes to the same thing.\n\nThe older view is that people **spend more** when a tax is cut. In this view, many people do not think so far ahead, or they expect the later tax to fall on the **next generation**. The idea is named after the economist David Ricardo.",
+  "facts": [
+   {
+    "claim": "Consumers are forward-looking and will understand that borrowing today means higher taxes in the future; they would increase savings now, which will fully offset the increased government dissaving so that national savings do not change; taxation and borrowing are equivalent means of financing expenditure; the view is named after David Ricardo; the traditional view is that consumers spend more, as they may be short-sighted or may expect the future taxes to fall on future generations.",
+    "basis": "NCERT, Introductory Macroeconomics, Class 12, chapter 5, Government Budget and the Economy (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-29",
+  "point": "27.9",
+  "asOf": "2026-12-22",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nWhen a State Government gives a guarantee for a loan of its power company, the guarantee does not by itself raise the fiscal deficit of the State in that year.\n\n**Statement II:**  \nA guarantee is a promise to pay only if the borrower does not pay.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A debt has to be paid in any case. A guarantee has to be paid **only if something goes wrong**. It is called a **contingent liability**. As no money goes out when it is given, the deficit does not change. So Statement II explains Statement I.\n\n- **Statement I: correct.** The company takes the loan, and the State has **not spent** anything yet.\n- **Statement II: correct.** If the company repays the loan, the State never has to pay.\n\nThe risk is real, though. If the company fails to pay, the State has to pay the lender. Its spending, deficit and debt then all go up. So the Centre may not give new guarantees of more than **0.5 per cent of GDP** in a year under the FRBM Act. A State legislature can also fix a limit by law. An RBI working group has advised States to charge a **fee** for each guarantee.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When a State Government gives a guarantee for a loan of its power company, the guarantee does not by itself raise the fiscal deficit of the State in that year.",
+     "truth": true,
+     "why": "The company takes the loan, and the State has **not spent** anything yet."
+    },
+    {
+     "label": "2",
+     "text": "A guarantee is a promise to pay only if the borrower does not pay.",
+     "truth": true,
+     "why": "If the company repays the loan, the State never has to pay."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A guarantee is a potential future liability that is contingent on an unforeseen future event; if it gets crystallised it may lead to an increase in expenditure, deficit and debt levels of the State Government; a minimum guarantee fee of 0.25 per cent per annum may be considered.",
+    "basis": "RBI, Report of the Working Group on State Government Guarantees, January 2024: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=1261"
+   },
+   {
+    "claim": "The Central Government shall not give additional guarantees with respect to any loan on the security of the Consolidated Fund of India in excess of one-half per cent of GDP in any financial year.",
+    "basis": "Fiscal Responsibility and Budget Management Act, 2003, as amended, sections 2, 4 and 5: https://mail.hridc.co.in/pdf/FRBM-ACT.pdf"
+   },
+   {
+    "claim": "The executive power of a State extends to the giving of guarantees within such limits, if any, as may be fixed by the Legislature of the State by law.",
+    "basis": "Constitution of India, Article 293(1): https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-30",
+  "point": "27.5",
+  "asOf": "2026-12-22",
+  "stem": "With reference to the debt of the Government of India, consider the following statements:\n\n1. When the Government repays a loan to its own citizens, the money stays within the country.\n\n2. If the rupee becomes weaker, it takes more rupees to repay a loan taken in dollars.\n\n3. If a foreign investor holds a rupee bond of the Government, a weaker rupee brings a loss to the investor and not to the Government.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two questions matter for any public debt: **to whom** it is owed, and **in which currency**. Money owed to foreigners leaves the country when it is repaid. A loan in a foreign currency adds the risk of the exchange rate.\n\n- **Statement 1: correct.** It moves from those who pay taxes to those who hold the bonds.\n- **Statement 2: correct.** If a dollar goes from ₹80 to ₹90, a loan of $1 billion costs ₹9,000 crore in place of ₹8,000 crore.\n- **Statement 3: correct.** The Government owes a **fixed number of rupees**. The investor gets fewer dollars for them.\n\nThis is why it is sometimes said that a debt at home does not matter \"because we owe it to ourselves\". But it still has costs. The taxpayers and the bondholders are different people, and the Government's borrowing leaves less for private firms. Most of the debt of the Government of India is owed **at home**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the debt of the Government of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When the Government repays a loan to its own citizens, the money stays within the country.",
+     "truth": true,
+     "why": "It moves from those who pay taxes to those who hold the bonds."
+    },
+    {
+     "label": "2",
+     "text": "If the rupee becomes weaker, it takes more rupees to repay a loan taken in dollars.",
+     "truth": true,
+     "why": "If a dollar goes from ₹80 to ₹90, a loan of $1 billion costs ₹9,000 crore in place of ₹8,000 crore."
+    },
+    {
+     "label": "3",
+     "text": "If a foreign investor holds a rupee bond of the Government, a weaker rupee brings a loss to the investor and not to the Government.",
+     "truth": true,
+     "why": "The Government owes a **fixed number of rupees**. The investor gets fewer dollars for them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "It has often been argued that debt does not matter because we owe it to ourselves, as purchasing power remains within the nation; any debt owed to foreigners involves a burden since we have to send goods abroad corresponding to the interest payments; borrowing reduces the savings available to the private sector.",
+    "basis": "NCERT, Introductory Macroeconomics, Class 12, chapter 5, Government Budget and the Economy (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   },
+   {
+    "claim": "Where foreigners hold bonds in the local currency of the borrower, the currency mismatch has migrated from the balance sheets of borrowers to those of investors.",
+    "basis": "BIS, speech on currency mismatch and original sin redux, November 2021: https://www.bis.org/speeches/sp211111.pdf"
+   },
+   {
+    "claim": "Most of the liabilities of the Union Government are domestic.",
+    "basis": "Same fact as in n27-6 of this set"
+   }
+  ]
+ },
+ {
+  "id": "n27-31",
+  "point": "27.5",
+  "asOf": "2026-12-22",
+  "stem": "Suppose the Central Government owes ₹180 lakh crore. The State Governments together owe ₹90 lakh crore, of which ₹10 lakh crore is owed to the Centre. What is the general government debt?",
+  "options": {
+   "a": "₹170 lakh crore",
+   "b": "₹250 lakh crore",
+   "c": "₹260 lakh crore",
+   "d": "₹270 lakh crore"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**General government** means the Centre and the States taken together, as if they were one. What one of them owes to the other is not a debt to the outside world. So it is taken out, but **only once**.\n\n- Centre: ₹180 lakh crore\n- States, without the loans from the Centre: 90 − 10 = ₹80 lakh crore\n- Total: **₹260 lakh crore**\n\nOption (d) counts the ₹10 lakh crore twice: the Centre borrowed it from the market, and then lent it to the States. Option (b) takes it away twice.\n\nPublic sector companies are **not** a part of general government. A loan of such a company is counted only if the Government has to repay it. The FRBM Act asks the Centre to try to keep general government debt within **60 per cent of GDP**, and its own debt within 40 per cent. The date given for this was the end of 2024-25, but the Budget of February 2026 still put the debt of the Centre alone at about 56 per cent of GDP.",
+  "facts": [
+   {
+    "claim": "General Government debt means the sum total of the debt of the Central Government and the State Governments, excluding inter-Governmental liabilities.",
+    "basis": "Fiscal Responsibility and Budget Management Act, 2003, as amended, sections 2, 4 and 5: https://mail.hridc.co.in/pdf/FRBM-ACT.pdf"
+   },
+   {
+    "claim": "The Central Government shall endeavour to ensure that the general Government debt does not exceed sixty per cent and the Central Government debt does not exceed forty per cent of GDP by the end of financial year 2024-2025.",
+    "basis": "Fiscal Responsibility and Budget Management Act, 2003, as amended, sections 2, 4 and 5: https://mail.hridc.co.in/pdf/FRBM-ACT.pdf"
+   },
+   {
+    "claim": "The debt of the Central Government is 56.1 per cent of GDP in the revised estimates of 2025-26 and 55.6 per cent in the budget estimates of 2026-27.",
+    "basis": "Ministry of Finance, Statements of Fiscal Policy under the FRBM Act, February 2026: https://www.indiabudget.gov.in/doc/frbm1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-32",
+  "point": "27.6",
+  "stem": "A government starts to borrow much more than before, while the savings of the people stay the same. Consider the following effects:\n\n1. Interest rates tend to rise.\n\n2. Private companies tend to invest less.\n\n3. The country tends to need less money from abroad.\n\nWhich of the above is/are likely?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Think of the savings of a country as **one pool**. The government and the companies both draw from it. If the government takes more, less is left for the others, unless the pool grows or money comes in from abroad.\n\n- **Effect 1: likely.** More borrowers now compete for the same savings.\n- **Effect 2: likely.** Loans are costlier, and a smaller part of the savings is left for them.\n- **Effect 3: not likely.** It tends to need **more**. If the savings at home are not enough, the rest has to come from outside.\n\nThe second effect is called **crowding out**. When more money is needed from abroad, a bigger fiscal deficit can go with a bigger current account deficit. The two together are called **twin deficits**. Neither effect is certain. When factories stand idle, government spending can raise incomes, and then savings rise too. If the money is spent on roads and power, it can even bring in more private investment.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A government starts to borrow much more than before, while the savings of the people stay the same. Consider the following effects:",
+   "ask": "Which of the above is/are likely?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Interest rates tend to rise.",
+     "truth": true,
+     "why": "More borrowers now compete for the same savings."
+    },
+    {
+     "label": "2",
+     "text": "Private companies tend to invest less.",
+     "truth": true,
+     "why": "Loans are costlier, and a smaller part of the savings is left for them."
+    },
+    {
+     "label": "3",
+     "text": "The country tends to need less money from abroad.",
+     "truth": false,
+     "why": "It tends to need **more**. If the savings at home are not enough, the rest has to come from outside."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "If the government borrows from citizens, its bonds compete with corporate bonds for the available supply of funds, and some private borrowers will get crowded out; but the flow of savings is not really fixed: if deficits raise production, there will be more income and more saving.",
+    "basis": "NCERT, Introductory Macroeconomics, Class 12, chapter 5, Government Budget and the Economy (reprint 2026-27): https://ncert.nic.in/textbook/pdf/leec105.pdf"
+   },
+   {
+    "claim": "Crowding out: government borrowing leads to higher interest rates, which reduces private investment; crowding in: public investment in roads and power raises private investment.",
+    "basis": "Same fact as in the UPSC question 2026-gs-094"
+   },
+   {
+    "claim": "The twin-deficit hypothesis argues that a larger fiscal deficit, through its effect on national saving, leads to an expanded current account deficit; the observed link is weak.",
+    "basis": "Federal Reserve Bank of New York, Twin Deficits, Twenty Years Later, October 2006: https://www.newyorkfed.org/medialibrary/media/research/current_issues/ci12-7.pdf"
+   }
+  ]
  }
 ]
