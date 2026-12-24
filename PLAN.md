@@ -295,7 +295,6 @@ Before Prelims 2027, about April, the dated facts need one more check, because B
 
 | What to look for | Questions |
 |---|---|
-| SEBI's board meeting of 22 December 2026 | n16-3, n16-5, n16-6, n16-31 |
 | Corporate Laws (Amendment) Bill, 2026: it would raise the small-company limits | n16-37 |
 | Securities Markets Code, 2025: not passed yet | n16-14, n16-15, n16-33 |
 | EPFO: the shorter wait for withdrawal is approved but not notified | n18-1 |
@@ -305,7 +304,7 @@ Before Prelims 2027, about April, the dated facts need one more check, because B
 | Corporate Laws (Amendment) Bill, 2026, listed for passing in the Winter Session: a time limit and the buy-back limit | n16-56, n16-52 |
 | SEBI's review of short selling; ESG rating rules (comments open till 24 January 2027) | n16-50, n16-57 |
 | India's ratings from S&P, Moody's and Fitch: an upgrade or downgrade changes statement 3 or the explanation | n15-36 |
-| SEBI's review of the price band, allotment and lock-in rules for IPOs (group set up on 16 November 2026) | n16-63 |
+| SEBI's review of the price band, allotment and lock-in rules for IPOs (group set up on 16 November 2026); its changes for IPOs of small companies, decided on 22 December 2026, once notified | n16-63 |
 | Cheque clearing: phase 2 of fast clearing is on hold | n10-31 |
 | Bank profit figure, when the Trend and Progress report for 2025-26 comes | n14-45 |
 | Project Nexus going live (target 2027); final Directions on wallets (draft of April 2026) | n10-32, n10-30 |
