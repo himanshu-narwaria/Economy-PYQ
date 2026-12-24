@@ -32,7 +32,8 @@ const plain = (t) => t.replace(/[*_|]/g, ' ').replace(/\s+/g, ' ').trim()
 const ENDS = {
   'statements-code': /(is\/are correct\?|Which of the (above|statements).*\?)$/s,
   'statements-how-many': /How many of the .*\?$/s,
-  'pairs-code': /Which of the pairs given above (is\/)?are correctly matched\?$/,
+  // the second ending is the one UPSC used in 2026 for a table of three columns (2026-gs-098)
+  'pairs-code': /(Which of the pairs given above (is\/)?are correctly matched\?|In which of the above rows are all the details correctly matched\?)$/,
   'pairs-how-many': /How many of the above pairs are correctly matched\?$/,
   'statement-reason': /Which one of the following is correct in respect of the above statements\?$/,
 }

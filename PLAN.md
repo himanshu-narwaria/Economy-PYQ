@@ -5,8 +5,8 @@ that looks and works like the UPSC app (`../UPSC/pyq-app`). Built in 32 short st
 something you can open and use.
 
 Written 21 December 2026. **All 32 steps are done** (steps 16 to 32 on 22 December 2026): 753 new questions, the 222 UPSC
-questions and the timed tests are in the app. From 22 to 24 December 2026, 150 more questions were added on pillars 1
-and 2, which makes **903**. Open `Open Economy Practice.html`. What is left is one more check of the dated facts, about
+questions and the timed tests are in the app. From 22 to 24 December 2026, 154 more questions were added on pillars 1
+and 2, which makes **907**. Open `Open Economy Practice.html`. What is left is one more check of the dated facts, about
 April 2027.
 
 ## What the index shows
@@ -15,15 +15,15 @@ The pillar is hidden in the chapter number: its first digit is the pillar.
 
 | Pillar | Chapters | Topics to cover | Topics that can change | UPSC questions 2016-2026 | New questions |
 |---|---|---|---|---|---|
-| 1. Money, Banking, Finance, Insurance | 10-19 | 182 | 82 | 84 | 325 |
+| 1. Money, Banking, Finance, Insurance | 10-19 | 182 | 82 | 84 | 329 |
 | 2. Budget, Tax, Finance Commission, GST, FRBM | 20-28 | 108 | 41 | 21 | 175 |
 | 3. International Trade and BoP | 30-36 | 79 | 45 | 38 | 100 |
 | 4. Sectors, GDP, Inflation, Microeconomics | 40-49 | 122 | 69 | 45 | 150 |
 | 5. Infrastructure | 50-59 | 69 | 54 | 27 | 75 |
 | 6. HRD and Social Sector | 60-68 | 78 | 55 | 7 | 78 |
-| **Total** | **55** | **638** | **346** | **222** | **903** |
+| **Total** | **55** | **638** | **346** | **222** | **907** |
 
-- The 32 steps wrote 753 questions (225 on pillar 1 and 125 on pillar 2). The other 150 came later: 100 on pillar 1 and
+- The 32 steps wrote 753 questions (225 on pillar 1 and 125 on pillar 2). The other 154 came later: 104 on pillar 1 and
   50 on pillar 2. They follow the ideas UPSC asks, not the index, and are described under "The steps" below.
 - The index has 646 numbered topics. Eight are not question material (disclaimers, "Mains Answer Writing", "What
   next?"), which leaves 638.
@@ -284,6 +284,10 @@ sources, then solved blind and checked by a second AI, and corrected from its po
 | D | Companies, insurance and pensions | n14-45, n14-46, n16-51 to n16-62, n17-18 to n17-22, n18-18 to n18-20, n19-20 to n19-22 |
 | E | Budget, deficits and States | n20-11 to n20-20, n23-9 to n23-12, n25-8, n26-6, n26-7, n27-26 to n27-32, n28-15 |
 | F | Taxes and black money | n21-16 to n21-25, n22-26 to n22-33, n24-18 to n24-24 |
+| After a check for gaps | The impossible trinity, committees on finance, sovereign credit rating, price of shares in an IPO | n12-35, n14-47, n15-36, n16-63 |
+
+The check for gaps, on 24 December 2026, compared all UPSC questions and ideas on pillars 1 and 2 with the questions here.
+It found no other idea worth adding for now. The next time to look is after Budget 2027.
 
 Before Prelims 2027, about April, the dated facts need one more check, because Budget 2027 will change some of them.
 
@@ -300,6 +304,8 @@ Before Prelims 2027, about April, the dated facts need one more check, because B
 | Tax rates in Budget 2027 | n16-32 |
 | Corporate Laws (Amendment) Bill, 2026, listed for passing in the Winter Session: a time limit and the buy-back limit | n16-56, n16-52 |
 | SEBI's review of short selling; ESG rating rules (comments open till 24 January 2027) | n16-50, n16-57 |
+| India's ratings from S&P, Moody's and Fitch: an upgrade or downgrade changes statement 3 or the explanation | n15-36 |
+| SEBI's review of the price band, allotment and lock-in rules for IPOs (group set up on 16 November 2026) | n16-63 |
 | Cheque clearing: phase 2 of fast clearing is on hold | n10-31 |
 | Bank profit figure, when the Trend and Progress report for 2025-26 comes | n14-45 |
 | Project Nexus going live (target 2027); final Directions on wallets (draft of April 2026) | n10-32, n10-30 |
@@ -432,9 +438,9 @@ Before Prelims 2027, about April, the dated facts need one more check, because B
 ## Choices made for you (say so if you want any changed)
 
 - **A separate app** in this folder, not a new section in the live UPSC app. It can be moved in later.
-- **903 questions**: the first 753 cover every topic at least once, with more where UPSC asks more. The first plan said
-  750; pillar 6 has 78 topics, so it gets 78 questions and not 75. The other 150 are on pillars 1 and 2, which you asked
-  for on 22 December 2026.
+- **907 questions**: the first 753 cover every topic at least once, with more where UPSC asks more. The first plan said
+  750; pillar 6 has 78 topics, so it gets 78 questions and not 75. The other 154 are on pillars 1 and 2, which you asked
+  for on 22 and 24 December 2026.
 - **English**, like the UPSC app.
 - **Index order**, so practice follows your reading. Pillar 1 comes first and is also the one UPSC asks most.
 - **Nothing goes online** unless you ask. You asked for the code to be kept at

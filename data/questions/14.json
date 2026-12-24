@@ -3089,5 +3089,135 @@
     "basis": "Supreme Court, judgment of 3 February 2022 in Civil Appeal No. 901 of 2022, quoting sections 20 and 21 of the Legal Services Authorities Act, 1987: https://api.sci.gov.in/supremecourt/2020/16850/16850_2020_40_1501_33121_Judgement_03-Feb-2022.pdf"
    }
   ]
+ },
+ {
+  "id": "n14-47",
+  "point": "14.19",
+  "asOf": "2026-12-24",
+  "stem": "Consider the following details of committees on finance in India:\n\n| Sl. No. | Chairman | Subject | Set up by |\n| --- | --- | --- | --- |\n| 1. | M. Narasimham | Reform of the financial system | Reserve Bank of India |\n| 2. | S.S. Tarapore | Capital account convertibility | Reserve Bank of India |\n| 3. | P.J. Nayak | Governance of the boards of banks | Reserve Bank of India |\n| 4. | Raghuram Rajan | Reforms in the financial sector | Ministry of Finance |\n\nIn which of the above rows are all the details correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 and 4 only",
+   "d": "1, 2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "The trap is in the last column: **who set the committee up**. The Reserve Bank of India (RBI) did not set up every committee on banking.\n\n- **Row 1: not correct.** The **Government of India** set up the Committee on the Financial System under M. Narasimham in August 1991. Its report that November opened the way for new private banks.\n- **Row 2: correct.** The RBI appointed both of his committees on it, in 1997 and 2006. Capital account convertibility means freedom to convert local financial assets into foreign ones, and back, at market rates.\n- **Row 3: correct.** The RBI set it up, and it reported in May 2014. It proposed a bureau for top appointments in public sector banks. The Government set up the Banks Board Bureau in 2016; since July 2022 the Financial Services Institutions Bureau has done that work.\n- **Row 4: not correct.** The **Planning Commission** set it up in August 2007. Its report, *A Hundred Small Steps*, is from September 2008.\n\nThe Government also set up the second Narasimham committee, on banking sector reforms. It reported in 1998 and favoured mergers between strong banks.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following details of committees on finance in India:",
+   "ask": "In which of the above rows are all the details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "M. Narasimham – Reform of the financial system – Reserve Bank of India",
+     "truth": false,
+     "why": "The **Government of India** set up the Committee on the Financial System under M. Narasimham in August 1991. Its report that November opened the way for new private banks."
+    },
+    {
+     "label": "2",
+     "text": "S.S. Tarapore – Capital account convertibility – Reserve Bank of India",
+     "truth": true,
+     "why": "The RBI appointed both of his committees on it, in 1997 and 2006. Capital account convertibility means freedom to convert local financial assets into foreign ones, and back, at market rates."
+    },
+    {
+     "label": "3",
+     "text": "P.J. Nayak – Governance of the boards of banks – Reserve Bank of India",
+     "truth": true,
+     "why": "The RBI set it up, and it reported in May 2014. It proposed a bureau for top appointments in public sector banks. The Government set up the Banks Board Bureau in 2016; since July 2022 the Financial Services Institutions Bureau has done that work."
+    },
+    {
+     "label": "4",
+     "text": "Raghuram Rajan – Reforms in the financial sector – Ministry of Finance",
+     "truth": false,
+     "why": "The **Planning Commission** set it up in August 2007. Its report, *A Hundred Small Steps*, is from September 2008."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    }
+   },
+   "columns": [
+    "Chairman",
+    "Subject",
+    "Set up by"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "A high-powered Committee on the Financial System was constituted by the Government of India in August 1991 (Chairman: Shri M. Narasimham); it submitted its report in November 1991 and its recommendations formed the basis of financial sector reforms.",
+    "basis": "RBI, Report on Currency and Finance 2006-08, Evolution of Banking in India: https://www.rbi.org.in/scripts/PublicationsView.aspx?id=10487"
+   },
+   {
+    "claim": "The Narasimham Committee of 1991 recommended opening up of the banking sector to private entrepreneurs, paving the way for licensing of new commercial banks in the private sector.",
+    "basis": "RBI, speech of Executive Director B. Mahapatra, 28 September 2013: https://www.rbi.org.in/Scripts/BS_SpeechesView.aspx?Id=838"
+   },
+   {
+    "claim": "The Committee on Capital Account Convertibility (Chairman: S.S. Tarapore) was appointed by the Reserve Bank on 28 February 1997 and submitted its report on 30 May 1997.",
+    "basis": "RBI, press release of 3 June 1997: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=18533"
+   },
+   {
+    "claim": "In consultation with the Government of India, the Reserve Bank of India has appointed a committee to set out the framework for fuller capital account convertibility; its chairman is Shri S.S. Tarapore.",
+    "basis": "RBI, press release of 20 March 2006: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=14478"
+   },
+   {
+    "claim": "Paragraph 1.7: CAC refers to the freedom to convert local financial assets into foreign financial assets and vice versa at market determined rates of exchange.",
+    "basis": "RBI, Report of the Committee on Capital Account Convertibility, chapter 1: https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=170"
+   },
+   {
+    "claim": "The Reserve Bank of India had constituted an Expert Committee to Review Governance of Boards of Banks in India (press release of 20 January 2014); its report was placed on the website on 13 May 2014.",
+    "basis": "RBI, press release of 13 May 2014: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=31191"
+   },
+   {
+    "claim": "Recommendation 5.1: it would be desirable to entrust the selection of the top management of public sector banks during Phase 1 to a newly constituted Bank Boards Bureau (BBB).",
+    "basis": "RBI, Report of the Committee to Review Governance of Boards of Banks in India, 13 May 2014: https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=784"
+   },
+   {
+    "claim": "The Government constituted the Banks Board Bureau to improve the governance of public sector banks.",
+    "basis": "PIB, Ministry of Finance, 28 February 2016: https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=136968"
+   },
+   {
+    "claim": "The Central Government, by its Resolution dated 1 July 2022, announced the constitution of the Financial Services Institutions Bureau (FSIB); the functions which were earlier carried out by the Banks Board Bureau shall henceforth be carried out by the newly formed FSIB.",
+    "basis": "Financial Services Institutions Bureau, Constitution of Financial Services Institutions Bureau wef July 01, 2022: https://fsib.org.in/whatsnew/constitution-of-financial-services-institutions-bureau-wef-july-01-2022/"
+   },
+   {
+    "claim": "Planning Commission order of 17 August 2007: constitution of a High Level Committee on Financial Sector Reforms; the chairman signed its report, titled \"A Hundred Small Steps\", on 12 September 2008; it was published as a book in 2009.",
+    "basis": "Planning Commission, Report of the Committee on Financial Sector Reforms, copy on the website of the Insolvency and Bankruptcy Board of India: https://www.ibbi.gov.in/uploads/resources/September%202008,%20Raghuram%20G.%20Rajan%20Committe%20Report%20on%20Financial%20Sector%20Reforms.pdf"
+   },
+   {
+    "claim": "The Committee on Banking Sector Reforms, set up by the Government of India in December 1997 under the chairmanship of Shri M. Narasimham, submitted its report in April 1998.",
+    "basis": "RBI, discussion paper, 28 January 1999: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=225"
+   },
+   {
+    "claim": "Mergers between strong banks and financial institutions would make for greater economic and commercial sense.",
+    "basis": "RBI Bulletin, 3 July 1998, summary of the Report of the Committee on Banking Sector Reforms: https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=23"
+   }
+  ]
  }
 ]

@@ -2223,5 +2223,67 @@
     "basis": "RBI, Manual on Financial and Banking Statistics, March 2007, chapter I \"Monetary Statistics\", Table 1.1 and notes: https://rbi.org.in/Scripts/PublicationsView.aspx?id=9455"
    }
   ]
+ },
+ {
+  "id": "n12-35",
+  "point": "12.21",
+  "asOf": "2026-12-24",
+  "stem": "A country keeps its currency firmly fixed to the US dollar. It also lets capital move freely in and out. Which one of the following does it have to give up?",
+  "options": {
+   "a": "A surplus in its foreign trade",
+   "b": "A currency of its own",
+   "c": "An independent fiscal policy",
+   "d": "An independent monetary policy"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A country can choose **at most two of three things**: a fixed exchange rate, free movement of capital, and an independent monetary policy. This is the **impossible trinity**, or trilemma. This country has chosen the first two, so it gives up the third: its interest rates have to follow those abroad, whatever its own economy needs.\n\nHong Kong is an example. Since 1983 it has held its dollar at about 7.8 to one US dollar. A peg (a fixed rate) keeps the country's own currency; the members of the euro area went a step further and gave theirs up. The trinity says nothing against a trade surplus or a fiscal policy (taxes and spending) of one's own. The big currency areas (dollar, euro, yen) choose differently: they let the market set the exchange rate and keep the other two.\n\nIndia has taken a **middle path**. The Reserve Bank of India (RBI) does not target a level for the rupee: the market sets it, and the RBI steps in to curb sharp swings. Capital is only partly free to move, and some freedom of monetary policy is given up.",
+  "facts": [
+   {
+    "claim": "The \"trilemma\" is the observation that a country can choose no more than two of the following three features of its policy regime: free capital mobility across borders, a fixed exchange rate, and an independent monetary policy; among the major industrial regions, a regime has been chosen that gives up fixed exchange rates in favour of the other two elements; the world's three key currencies are the euro, the yen and the dollar.",
+    "basis": "United States Federal Reserve Board, speech of Governor Ben S. Bernanke, 14 October 2004: https://www.federalreserve.gov/boarddocs/speeches/2004/20041014/default.htm"
+   },
+   {
+    "claim": "Mundell's \"impossible trinity\" asserts that a country cannot simultaneously maintain all three policy goals of free capital flows, a fixed exchange rate and an independent monetary policy; the most common case, typical across advanced economies, is to give up on a fixed exchange rate; economies that adopt a hard peg give up on independence of monetary policy, and examples include the currency boards set up by Hong Kong and, for a time, Argentina.",
+    "basis": "RBI, speech of Governor D. Subbarao, 1 February 2012: https://www.rbi.org.in/Scripts/BS_SpeechesView.aspx?Id=662"
+   },
+   {
+    "claim": "Policies of full international capital mobility and fixed exchange rate will lead to arbitrage opportunities, unless domestic and international interest rates are equal; thus, in this case an independent monetary policy is not possible.",
+    "basis": "European Central Bank, speech of Otmar Issing, 24 February 2006: https://www.ecb.europa.eu/press/key/date/2006/html/sp060224_1.en.html"
+   },
+   {
+    "claim": "The members of the Economic and Monetary Union have given up monetary policy independence and have also eliminated exchange rates by substituting national currencies with the euro; they still have control over a wide spectrum of policy tools, for example fiscal policy.",
+    "basis": "European Central Bank, speech of Otmar Issing, 24 February 2006: https://www.ecb.europa.eu/press/key/date/2006/html/sp060224_1.en.html"
+   },
+   {
+    "claim": "The Linked Exchange Rate System has been implemented in Hong Kong since 17 October 1983; through a Currency Board system, it ensures that the Hong Kong dollar exchange rate remains stable within a band of HK$7.75-7.85 to one US dollar.",
+    "basis": "Hong Kong Monetary Authority, Linked Exchange Rate System (page revised 27 June 2024): https://www.hkma.gov.hk/eng/key-functions/money/linked-exchange-rate-system/"
+   },
+   {
+    "claim": "India has opted for a middle solution on the impossible trinity: the exchange rate is largely market determined, with intervention to smooth excess volatility; the capital account is only partly open; some monetary policy independence is forfeited.",
+    "basis": "RBI, speech of Governor D. Subbarao, 17 July 2013: https://www.rbi.org.in/Scripts/BS_SpeechesView.aspx?Id=822"
+   },
+   {
+    "claim": "Paragraph 29: \"our exchange rate policy remains unchanged. We do not target any specific level or band; instead, we allow the exchange rate to be determined by market forces\"; \"we will curb excessive volatility and prevent disorderly market movements.\"",
+    "basis": "RBI, Governor's Statement, 5 June 2026: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62864"
+   },
+   {
+    "claim": "Portfolio flows into equities in India are virtually unrestricted, while access to debt markets is subject to macro caps and other macroprudential limits; the exchange rate is market determined.",
+    "basis": "RBI, speech of Deputy Governor T. Rabi Sankar, 14 October 2021: https://www.rbi.org.in/Scripts/BS_SpeechesView.aspx?Id=1133"
+   },
+   {
+    "claim": "India's exchange rate, which was pegged until 1991, is increasingly market driven; India has slowly but surely liberalised its capital account.",
+    "basis": "RBI, speech of Deputy Governor Poonam Gupta, 29 October 2025: https://www.rbi.org.in/Scripts/BS_SpeechesView.aspx?Id=1528"
+   },
+   {
+    "claim": "India's trade and capital account regimes remain relatively restricted; India follows an incremental approach to capital account liberalization.",
+    "basis": "IMF, External Sector Report 2026, chapter 2, table on India: https://www.imf.org/-/media/files/publications/esr/2026/english/ch2.pdf"
+   },
+   {
+    "claim": "The RBI has to confront the classic conundrum of the Mundell-Fleming trilemma or impossible trinity: maintain an open capital account, a stable exchange rate, and still conduct independent monetary policy.",
+    "basis": "Economic Survey 2020-21, Volume 2, chapter 3: https://www.indiabudget.gov.in/budget2021-22/economicsurvey/doc/vol2chapter/echap03_vol2.pdf"
+   }
+  ]
  }
 ]

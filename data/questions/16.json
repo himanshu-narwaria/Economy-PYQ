@@ -4258,5 +4258,128 @@
     "basis": "RBI, Financial Stability Report, June 2026, chapter I, paragraph 1.47: https://rbi.org.in/scripts/PublicationReportDetails.aspx?ID=1324"
    }
   ]
+ },
+ {
+  "id": "n16-63",
+  "point": "16.4",
+  "asOf": "2026-12-24",
+  "stem": "Consider the following statements about an initial public offering (IPO) made through book building in India:\n\n1. A retail individual investor may bid at the \"cut-off price\" instead of naming a price.\n\n2. The Securities and Exchange Board of India (SEBI) approves the price band before the issue opens.\n\n3. Anchor investors are institutional investors whose bidding opens one day before the issue opens.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A fixed price issue names one price. In **book building**, the company announces a **price band** (or only a floor price, the lowest price). Investors bid within it, and the final price is based on the demand at each price.\n\n- **Statement 1: correct.** A cut-off bid means paying whatever price is found. A retail individual investor bids for up to ₹2 lakh. Qualified institutional buyers (like mutual funds and banks) cannot bid this way.\n- **Statement 2: not correct.** SEBI plays no role in fixing the price. The company decides the band and the price with its lead managers, the merchant bankers who run the issue.\n- **Statement 3: correct.** An anchor investor is a qualified institutional buyer that applies for at least ₹10 crore (₹2 crore in issues by small and medium firms). Its bidding opens a day before the issue. Half of its shares cannot be sold for 90 days, and the rest for 30.\n\nThe top of the band can be at most 20 per cent above the floor price. A **green shoe option** lets some extra shares be allotted, to steady the price after listing.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about an initial public offering (IPO) made through book building in India:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A retail individual investor may bid at the \"cut-off price\" instead of naming a price.",
+     "truth": true,
+     "why": "A cut-off bid means paying whatever price is found. A retail individual investor bids for up to ₹2 lakh. Qualified institutional buyers (like mutual funds and banks) cannot bid this way."
+    },
+    {
+     "label": "2",
+     "text": "The Securities and Exchange Board of India (SEBI) approves the price band before the issue opens.",
+     "truth": false,
+     "why": "SEBI plays no role in fixing the price. The company decides the band and the price with its lead managers, the merchant bankers who run the issue."
+    },
+    {
+     "label": "3",
+     "text": "Anchor investors are institutional investors whose bidding opens one day before the issue opens.",
+     "truth": true,
+     "why": "An anchor investor is a qualified institutional buyer that applies for at least ₹10 crore (₹2 crore in issues by small and medium firms). Its bidding opens a day before the issue. Half of its shares cannot be sold for 90 days, and the rest for 30."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "\"Book building\" means a process undertaken to elicit demand and to assess the price for determination of the quantum or value of specified securities.",
+    "basis": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, amended up to 21 March 2026, regulation 2(1)(g): https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774592300989.pdf"
+   },
+   {
+    "claim": "Fixed price issue: the issuer at the outset decides the issue price and mentions it in the offer document. Book built issue: the price is discovered on the basis of demand received from the prospective investors at various price levels.",
+    "basis": "SEBI, Frequently Asked Questions on the Issue of Capital and Disclosure Requirements Regulations, updated to 15 May 2025: https://www.sebi.gov.in/sebi_data/faqfiles/may-2025/1747290561386.pdf"
+   },
+   {
+    "claim": "SEBI does not play any role in price fixation; the issuer in consultation with the merchant banker decides the price on the basis of market demand.",
+    "basis": "SEBI, Frequently Asked Questions on the Issue of Capital and Disclosure Requirements Regulations, updated to 15 May 2025: https://www.sebi.gov.in/sebi_data/faqfiles/may-2025/1747290561386.pdf"
+   },
+   {
+    "claim": "Every offer document of a book built issue must state: \"The price band/floor price/issue price has been determined by the issuer in consultation with the lead manager(s), on the basis of book-building.\"",
+    "basis": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, amended up to 21 March 2026, Schedule VI, Part A: https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774592300989.pdf"
+   },
+   {
+    "claim": "\"Lead manager\" means a merchant banker registered with the Board and appointed by the issuer to manage the issue.",
+    "basis": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, amended up to 21 March 2026, regulation 2(1)(cc): https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774592300989.pdf"
+   },
+   {
+    "claim": "The issuer shall, in consultation with the lead manager(s), determine the final issue price based on the bids received.",
+    "basis": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, amended up to 21 March 2026, Schedule XIII, Part A, paragraph 13: https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774592300989.pdf"
+   },
+   {
+    "claim": "The cap on the price band shall be less than or equal to 120 per cent of the floor price, and at least 105 per cent of it; the issuer shall announce the floor price or the price band at least two working days before the opening of the issue.",
+    "basis": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, amended up to 21 March 2026, regulation 29: https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774592300989.pdf"
+   },
+   {
+    "claim": "The retail individual investors may bid at the \"cut off\" price instead of a specific bid price.",
+    "basis": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, amended up to 21 March 2026, Schedule XIII, Part A, paragraph 12: https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774592300989.pdf"
+   },
+   {
+    "claim": "\"Retail individual investor\" means an individual investor who applies or bids for specified securities for a value of not more than two lakhs rupees.",
+    "basis": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, amended up to 21 March 2026, regulation 2(1)(vv): https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774592300989.pdf"
+   },
+   {
+    "claim": "Bidding at the cut-off price shows agreement to buy at the price determined at the end of the book building process; it is prohibited for qualified institutional buyers and non-institutional investors.",
+    "basis": "SEBI, General Information Document for investing in public issues, March 2020: https://www.sebi.gov.in/sebi_data/commondocs/mar-2020/Annexure%20PO_p.pdf"
+   },
+   {
+    "claim": "\"Qualified institutional buyer\" includes a mutual fund, a foreign portfolio investor other than individuals, corporate bodies and family offices, a public financial institution, a scheduled commercial bank and an insurance company registered with the Insurance Regulatory and Development Authority of India.",
+    "basis": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, amended up to 21 March 2026, regulation 2(1)(ss): https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774592300989.pdf"
+   },
+   {
+    "claim": "\"Anchor investor\" means a qualified institutional buyer who makes an application for a value of at least ten crore rupees in a public issue on the main board made through the book building process, or of at least two crore rupees for an issue made in accordance with Chapter IX (issues by small and medium enterprises).",
+    "basis": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, amended up to 21 March 2026, regulation 2(1)(c): https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774592300989.pdf"
+   },
+   {
+    "claim": "The bidding for anchor investors shall open one day before the issue opening date; there is a lock-in of 90 days on fifty per cent of the shares allotted to the anchor investors from the date of allotment, and of 30 days on the remaining fifty per cent.",
+    "basis": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, amended up to 21 March 2026, Schedule XIII, Part A, paragraph 10: https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774592300989.pdf"
+   },
+   {
+    "claim": "\"Green shoe option\" means an option of allotting equity shares in excess of the equity shares offered in the public issue as a post-listing price stabilizing mechanism.",
+    "basis": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, amended up to 21 March 2026, regulation 2(1)(s): https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774592300989.pdf"
+   }
+  ]
  }
 ]

@@ -2363,5 +2363,116 @@
     "basis": "Negotiable Instruments Act, 1881, section 6: https://www.advocatekhoj.com/library/bareacts/negotiableinstruments/6.php"
    }
   ]
+ },
+ {
+  "id": "n15-36",
+  "point": "15.11",
+  "asOf": "2026-12-24",
+  "stem": "Consider the following statements about sovereign credit ratings:\n\n1. A sovereign credit rating is an opinion on how able and willing a government is to repay its debt on time.\n\n2. A rating of BBB- from S&P Global Ratings (S&P) is the lowest rating in \"investment grade\".\n\n3. At present, S&P rates India at the lowest step of investment grade.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A sovereign credit rating is a **grade for a government as a borrower**, given by rating agencies such as S&P, Moody's and Fitch. A better grade means a lower risk of default (failing to repay), so lenders accept a lower rate of interest.\n\n- **Statement 1: correct.** Both count: having the means to pay, and choosing to pay.\n- **Statement 2: correct.** Investment grade means the better ratings, down to BBB-. For Moody's, this lowest step is called Baa3. Ratings below it are called speculative grade, or \"junk\".\n- **Statement 3: not correct.** **What changed after the book:** in August 2025, S&P raised India one step, from BBB- to BBB, its first upgrade of India in 18 years. Fitch (BBB-, August 2026) and Moody's (Baa3, November 2026) still keep India on the lowest step.\n\nA lower rating for a government usually makes borrowing abroad costlier for its companies too, because its rating tends to act as a ceiling on theirs. The Economic Survey of 2020-21 argued that the lowest step did not reflect India's strengths, and pointed out that India has never defaulted on its sovereign debt.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about sovereign credit ratings:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A sovereign credit rating is an opinion on how able and willing a government is to repay its debt on time.",
+     "truth": true,
+     "why": "Both count: having the means to pay, and choosing to pay."
+    },
+    {
+     "label": "2",
+     "text": "A rating of BBB- from S&P Global Ratings (S&P) is the lowest rating in \"investment grade\".",
+     "truth": true,
+     "why": "Investment grade means the better ratings, down to BBB-. For Moody's, this lowest step is called Baa3. Ratings below it are called speculative grade, or \"junk\"."
+    },
+    {
+     "label": "3",
+     "text": "At present, S&P rates India at the lowest step of investment grade.",
+     "truth": false,
+     "why": "**What changed after the book:** in August 2025, S&P raised India one step, from BBB- to BBB, its first upgrade of India in 18 years. Fitch (BBB-, August 2026) and Moody's (Baa3, November 2026) still keep India on the lowest step."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Sovereign credit ratings are a condensed assessment of a government's ability and willingness to repay its public debt both in principal and in interests on time; the three main international rating agencies are Standard and Poor's, Moody's and Fitch Ratings.",
+    "basis": "European Central Bank, Working Paper No. 711, January 2007: https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp711.pdf"
+   },
+   {
+    "claim": "The rating agencies assess the risk of default by analysing solvency factors that affect the capacity to repay the debt, but also socio-political factors that might affect the willingness to pay of the borrower (section 2.2).",
+    "basis": "European Central Bank, Working Paper No. 711, January 2007: https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp711.pdf"
+   },
+   {
+    "claim": "Sovereign ratings are a key determinant of the interest rates a country faces in the international financial market and therefore of its borrowing costs; the sovereign rating may have a constraining impact on the ratings assigned to domestic banks or companies; some institutional investors have lower bounds for the risk they can assume.",
+    "basis": "European Central Bank, Working Paper No. 711, January 2007: https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp711.pdf"
+   },
+   {
+    "claim": "Credit ratings map the probability of default and therefore reflect the willingness and ability of the borrower to meet its obligations; sovereign credit ratings broadly rate countries as either investment grade or speculative grade; the threshold of investment grade is considered to be BBB- for S&P and Fitch and Baa3 for Moody's.",
+    "basis": "Economic Survey 2020-21, Volume 1, chapter 3: https://www.indiabudget.gov.in/budget2021-22/economicsurvey/doc/vol1chapter/echap03_vol1.pdf"
+   },
+   {
+    "claim": "When a credit rating agency downgrades a country's sovereign debt, all debt instruments in that country may have to be downgraded accordingly because of the sovereign ceiling doctrine.",
+    "basis": "Economic Survey 2020-21, Volume 1, chapter 3: https://www.indiabudget.gov.in/budget2021-22/economicsurvey/doc/vol1chapter/echap03_vol1.pdf"
+   },
+   {
+    "claim": "Never in the history of sovereign credit ratings has the fifth largest economy in the world been rated as the lowest rung of the investment grade (BBB-/Baa3); India's willingness to pay is demonstrated through its zero sovereign default history.",
+    "basis": "Economic Survey 2020-21, Volume 1, chapter 3: https://www.indiabudget.gov.in/budget2021-22/economicsurvey/doc/vol1chapter/echap03_vol1.pdf"
+   },
+   {
+    "claim": "A high-yield bond, or junk bond, is a bond rated Ba or below by Moody's, or BB or below by S&P and Fitch.",
+    "basis": "United States Securities and Exchange Commission, Investor.gov glossary: https://www.investor.gov/introduction-investing/investing-basics/glossary/high-yield-bond-or-junk-bond"
+   },
+   {
+    "claim": "Standard & Poor's (S&P) Global Ratings upgraded India's long-term sovereign credit rating to BBB from BBB-, with a stable outlook; it was the first sovereign upgrade by S&P in 18 years.",
+    "basis": "PIB, Ministry of Finance, 14 August 2025: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2156501&reg=48&lang=1"
+   },
+   {
+    "claim": "In August 2026, S&P Global Ratings affirmed India's BBB/A-2 sovereign ratings with a stable outlook.",
+    "basis": "PIB, factsheet of 1 September 2026: https://www.pib.gov.in/FactsheetDetails.aspx?Id=150991&lang=1&reg=3"
+   },
+   {
+    "claim": "Fitch Ratings affirmed India's sovereign rating at BBB- with a stable outlook in August 2026.",
+    "basis": "News On AIR, 11 August 2026 (the headline drops the minus sign; the text of the report says BBB-): https://newsonair.gov.in/fitch-affirms-indias-sovereign-rating-at-bbb-with-stable-outlook/"
+   },
+   {
+    "claim": "Moody's lists India as Baa3 with a stable outlook.",
+    "basis": "Moody's, 2027-28 Global Macro outlook, 16 November 2026: https://www.moodys.com/web/en/us/insights/credit-risk/outlooks/2027-28-global-macro-steady-expansion-in-a-high-risk-environment.html"
+   }
+  ]
  }
 ]
