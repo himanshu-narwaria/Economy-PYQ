@@ -1,0 +1,2030 @@
+[
+ {
+  "id": "n31-1",
+  "point": "31.3",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the maximum size of legislatures after the Constitution (One Hundred and Seventh Amendment) Act, 2026, consider the following statements:\n\n1. A Legislative Assembly may now have up to 650 members, and the minimum was raised from 60 to 90.\n\n2. The Lok Sabha may now have up to 815 members from the States and up to 35 from the Union territories.\n\n3. The maximum strength of the Rajya Sabha was raised in the same proportion.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The amendment raised the **upper limits** of the two directly elected Houses only: the Lok Sabha and the Legislative Assemblies.\n\n- **Statement 1: not correct.** Article 170 raised only the upper limit, from 500 to 650. The lower limit is still 60.\n- **Statement 2: correct.** Article 81 now has these two limits, 850 in all.\n- **Statement 3: not correct.** Article 80 was not touched. The Rajya Sabha can still have at most 250 members.\n\nA limit is not a number of seats. The Lok Sabha still has 543 elected seats, until a new delimitation has been made and the present House has ended.\n\n**What changed after the book:** the old limits were 530 and 20 for the Lok Sabha and 500 for an Assembly.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the maximum size of legislatures after the Constitution (One Hundred and Seventh Amendment) Act, 2026, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Legislative Assembly may now have up to 650 members, and the minimum was raised from 60 to 90.",
+     "truth": false,
+     "why": "Article 170 raised only the upper limit, from 500 to 650. The lower limit is still 60."
+    },
+    {
+     "label": "2",
+     "text": "The Lok Sabha may now have up to 815 members from the States and up to 35 from the Union territories.",
+     "truth": true,
+     "why": "Article 81 now has these two limits, 850 in all."
+    },
+    {
+     "label": "3",
+     "text": "The maximum strength of the Rajya Sabha was raised in the same proportion.",
+     "truth": false,
+     "why": "Article 80 was not touched. The Rajya Sabha can still have at most 250 members."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 81(1): \"five hundred and thirty\" became \"eight hundred and fifteen\", \"twenty\" became \"thirty-five\".",
+    "basis": "Constitution (One Hundred and Seventh Amendment) Act, 2026, https://egazette.gov.in/WriteReadData/2026/278682.pdf , section 4"
+   },
+   {
+    "claim": "Article 170(1): \"five hundred\" became \"six hundred and fifty\"; \"not less than sixty\" stays.",
+    "basis": "Constitution (One Hundred and Seventh Amendment) Act, 2026, https://egazette.gov.in/WriteReadData/2026/278682.pdf , section 6"
+   },
+   {
+    "claim": "The Lok Sabha has 543 seats now; the Rajya Sabha is not changed.",
+    "basis": "PRS, https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"
+   },
+   {
+    "claim": "The Council of States: twelve nominated members and not more than 238 representatives.",
+    "basis": "Constitution of India (legislative.gov.in), Article 80",
+    "quote": "not more than two hundred and thirty-eight representatives of"
+   }
+  ]
+ },
+ {
+  "id": "n31-2",
+  "point": "31.3",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the reservation of seats for women under Article 334A, as it stands since December 2026, consider the following statements:\n\n1. Seats in the present Lok Sabha will not be affected, even if the delimitation is completed during its term.\n\n2. The reservation will last for fifteen years from the first election held with reserved seats.\n\n3. Parliament can extend the period of reservation by law.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Three dates must be kept apart: the reservation is **in the Constitution** since April 2026, it **starts** after the first delimitation made after the 107th Amendment, and it **ends** fifteen years after the 106th Amendment came into force.\n\n- **Statement 1: correct.** Clause (4) protects the existing House until it is dissolved.\n- **Statement 2: not correct.** The fifteen years run from the commencement of the 106th Amendment Act, which was 16 April 2026, although no seat was reserved on that day.\n- **Statement 3: correct.** Clause (2) says so. No new amendment of the Constitution is needed for that.\n\n**What changed after the book:** as passed in 2023, the reservation had to wait for the first census taken after the amendment. That condition is gone.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the reservation of seats for women under Article 334A, as it stands since December 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Seats in the present Lok Sabha will not be affected, even if the delimitation is completed during its term.",
+     "truth": true,
+     "why": "Clause (4) protects the existing House until it is dissolved."
+    },
+    {
+     "label": "2",
+     "text": "The reservation will last for fifteen years from the first election held with reserved seats.",
+     "truth": false,
+     "why": "The fifteen years run from the commencement of the 106th Amendment Act, which was 16 April 2026, although no seat was reserved on that day."
+    },
+    {
+     "label": "3",
+     "text": "Parliament can extend the period of reservation by law.",
+     "truth": true,
+     "why": "Clause (2) says so. No new amendment of the Constitution is needed for that."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 334A(1), (2) and (4) as replaced.",
+    "basis": "Constitution (One Hundred and Seventh Amendment) Act, 2026, https://egazette.gov.in/WriteReadData/2026/278682.pdf , section 9"
+   },
+   {
+    "claim": "The 106th Amendment came into force on 16 April 2026 by S.O. 1922(E).",
+    "basis": "Notification S.O. 1922(E) of 16 April 2026, https://egazette.gov.in/WriteReadData/2026/271834.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n31-3",
+  "point": "31.3",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Delimitation Commission under the Delimitation Act, 2026, consider the following statements:\n\n1. Its Chairperson is appointed by the Chief Justice of India from among the sitting Judges of the Supreme Court.\n\n2. The State Election Commissioner of the State concerned is one of its members by virtue of office.\n\n3. Its orders take effect only after the Lok Sabha has approved them.\n\n4. It must place every Assembly constituency wholly within one Lok Sabha constituency.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 4 only",
+   "d": "2 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act keeps the legislature out of the final decision. Members of Parliament and of the Assembly only assist, as associate members without a vote.\n\n- **Statement 1: not correct.** The Central Government appoints the Chairperson, who may be a present or a former Judge of the Supreme Court.\n- **Statement 2: correct.** Section 3 names three members: the Chairperson; the Chief Election Commissioner or an Election Commissioner named by him; and the State Election Commissioner of the State concerned. For Meghalaya and Nagaland a person nominated by the Governor takes that place.\n- **Statement 3: not correct.** An order has the force of law once it is published in the Gazette of India. After that it is only to be laid before the Lok Sabha and the Assemblies concerned.\n- **Statement 4: correct.** Section 9 makes this a rule for drawing the boundaries.\n\n**What changed after the book:** this Act replaced the Delimitation Act of 2002 on 12 December 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Delimitation Commission under the Delimitation Act, 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its Chairperson is appointed by the Chief Justice of India from among the sitting Judges of the Supreme Court.",
+     "truth": false,
+     "why": "The Central Government appoints the Chairperson, who may be a present or a former Judge of the Supreme Court."
+    },
+    {
+     "label": "2",
+     "text": "The State Election Commissioner of the State concerned is one of its members by virtue of office.",
+     "truth": true,
+     "why": "Section 3 names three members: the Chairperson; the Chief Election Commissioner or an Election Commissioner named by him; and the State Election Commissioner of the State concerned. For Meghalaya and Nagaland a person nominated by the Governor takes that place."
+    },
+    {
+     "label": "3",
+     "text": "Its orders take effect only after the Lok Sabha has approved them.",
+     "truth": false,
+     "why": "An order has the force of law once it is published in the Gazette of India. After that it is only to be laid before the Lok Sabha and the Assemblies concerned."
+    },
+    {
+     "label": "4",
+     "text": "It must place every Assembly constituency wholly within one Lok Sabha constituency.",
+     "truth": true,
+     "why": "Section 9 makes this a rule for drawing the boundaries."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Composition of the Commission; for Meghalaya and Nagaland a person nominated by the Governor.",
+    "basis": "Delimitation Act, 2026, https://egazette.gov.in/WriteReadData/2026/278681.pdf , section 3(2) with its Explanation"
+   },
+   {
+    "claim": "Associate members have no right to vote or to sign any decision.",
+    "basis": "Delimitation Act, 2026, https://egazette.gov.in/WriteReadData/2026/278681.pdf , section 5(4)"
+   },
+   {
+    "claim": "Every Assembly constituency falls wholly within one Parliamentary constituency.",
+    "basis": "Delimitation Act, 2026, https://egazette.gov.in/WriteReadData/2026/278681.pdf , section 9(1)(b)"
+   },
+   {
+    "claim": "Orders have the force of law on publication in the Gazette of India; they shall be laid before the House of the People and the Assemblies.",
+    "basis": "Delimitation Act, 2026, https://egazette.gov.in/WriteReadData/2026/278681.pdf , section 11(2) and (3)"
+   },
+   {
+    "claim": "The Act of 2002 is repealed.",
+    "basis": "Delimitation Act, 2026, https://egazette.gov.in/WriteReadData/2026/278681.pdf , section 14"
+   }
+  ]
+ },
+ {
+  "id": "n31-4",
+  "point": "31.3",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the census figures that the Constitution uses since the 107th Amendment, consider the following statements:\n\n1. The new constituencies inside a State can be drawn only when the figures of the census of 2027 have been published.\n\n2. To compare the shares of the States in the Lok Sabha, population means that of the 1971 census until the year 2051.\n\n3. The number of Lok Sabha seats for the Scheduled Castes is worked out on the latest census figures that had been published when the amendment came into force.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Two different questions use two different censuses. **Between** the States it is 1971. **Inside** a State, also for the reserved seats of the Scheduled Castes and Tribes, it is the latest census published by December 2026.\n\n- **Statement 1: not correct.** Article 81 takes the latest census figures that were published when the amendment came into force, on 12 December 2026. Those are the figures of 2011.\n- **Statement 2: correct.** The proviso to Article 81(3) keeps the census of 1971 for this purpose. In the coming delimitation every State gets the same rise of 50 per cent, so the shares stay almost the same.\n- **Statement 3: correct.** The proviso to the Explanation of Article 330 says so, until the year 2051. Before the amendment this was the census of 2001.\n\n**What changed after the book:** the old text froze all this until the figures of the first census after 2026 were published. The words are now \"until the year 2051\".",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the census figures that the Constitution uses since the 107th Amendment, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The new constituencies inside a State can be drawn only when the figures of the census of 2027 have been published.",
+     "truth": false,
+     "why": "Article 81 takes the latest census figures that were published when the amendment came into force, on 12 December 2026. Those are the figures of 2011."
+    },
+    {
+     "label": "2",
+     "text": "To compare the shares of the States in the Lok Sabha, population means that of the 1971 census until the year 2051.",
+     "truth": true,
+     "why": "The proviso to Article 81(3) keeps the census of 1971 for this purpose. In the coming delimitation every State gets the same rise of 50 per cent, so the shares stay almost the same."
+    },
+    {
+     "label": "3",
+     "text": "The number of Lok Sabha seats for the Scheduled Castes is worked out on the latest census figures that had been published when the amendment came into force.",
+     "truth": true,
+     "why": "The proviso to the Explanation of Article 330 says so, until the year 2051. Before the amendment this was the census of 2001."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 81(3), proviso: 1971 census for clause (2)(a); latest published figures available on the date of commencement for clause (2)(b); until the year 2051.",
+    "basis": "Constitution (One Hundred and Seventh Amendment) Act, 2026, https://egazette.gov.in/WriteReadData/2026/278682.pdf , section 4"
+   },
+   {
+    "claim": "Article 330, proviso to the Explanation: until the year 2051, the latest published census figures available on the date of commencement of the amendment.",
+    "basis": "Constitution (One Hundred and Seventh Amendment) Act, 2026, https://egazette.gov.in/WriteReadData/2026/278682.pdf , section 7"
+   },
+   {
+    "claim": "The older text of the proviso referred to the 2001 census.",
+    "basis": "Constitution of India (legislative.gov.in), Article 330, Explanation, proviso, as printed before December 2026"
+   },
+   {
+    "claim": "Within a State the delimitation will use the 2011 census.",
+    "basis": "PRS, https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"
+   },
+   {
+    "claim": "The seats of each State and Union territory in the House of the People rise by fifty per cent.",
+    "basis": "Constitution (One Hundred and Seventh Amendment) Act, 2026, https://egazette.gov.in/WriteReadData/2026/278682.pdf , section 9"
+   }
+  ]
+ },
+ {
+  "id": "n31-5",
+  "point": "31.3",
+  "asOf": "2026-12-26",
+  "stem": "The Constitution (One Hundred and Seventh Amendment) Bill needed the approval of the legislatures of at least half of the States. Which one of the following changes, **even if it had been made alone**, would have needed this approval?",
+  "options": {
+   "a": "Raising the maximum number of members of a State Legislative Assembly from 500 to 650",
+   "b": "Counting the Union territory of Jammu and Kashmir as a State when the President is elected",
+   "c": "Changing the census on which the seats of the Scheduled Tribes in an Assembly are worked out",
+   "d": "Changing the date on which the reservation of Assembly seats for women comes to an end"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The proviso to Article 368(2) lists what needs the approval of the States. The **election of the President (Articles 54 and 55)** stands first in that list. Jammu and Kashmir was added to the Explanation of Article 54.\n\nOption (a) is in Article 170. Option (c) is in the Explanation of Article 330, which also applies to the Assembly seats of Article 332. Option (d) is in Article 334A. None of these Articles is in the list. The list does speak of the representation of States **in Parliament**, but not of seats in an Assembly. A special majority in each House would have been enough.",
+  "facts": [
+   {
+    "claim": "Ratification by the legislatures of not less than one-half of the States is needed for a change in Article 54 or 55 or in the representation of States in Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368",
+    "quote": "ratified by the Legislatures of not less"
+   },
+   {
+    "claim": "Article 54, Explanation: \"State\" includes the Union territory of Jammu and Kashmir.",
+    "basis": "Constitution (One Hundred and Seventh Amendment) Act, 2026, https://egazette.gov.in/WriteReadData/2026/278682.pdf , section 2"
+   },
+   {
+    "claim": "The Explanation of Article 330 fixes the meaning of \"population\" for Article 332 as well.",
+    "basis": "Constitution of India (legislative.gov.in), Article 330",
+    "quote": "In this article and in article 332, the expression"
+   },
+   {
+    "claim": "The changes in Articles 170, 330 and 334A.",
+    "basis": "Constitution (One Hundred and Seventh Amendment) Act, 2026, https://egazette.gov.in/WriteReadData/2026/278682.pdf , sections 6, 7 and 9"
+   }
+  ]
+ },
+ {
+  "id": "n31-6",
+  "point": "31.1",
+  "asOf": "2026-12-26",
+  "stem": "With reference to simultaneous elections as proposed in the Constitution (One Hundred and Twenty-Ninth Amendment) Bill, 2024, consider the following statements:\n\n1. Elections to Panchayats and Municipalities would be held together with those to the Lok Sabha and the State Assemblies.\n\n2. If the Lok Sabha is dissolved early, the next House would serve only for the rest of the five years.\n\n3. If an Assembly election cannot be held together with the general election, the Election Commission would fix a later date by its own order.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Bill ties the life of every Assembly to the life of the Lok Sabha. A House elected in between gets no fresh five years.\n\n- **Statement 1: not correct.** The Bill deals only with the Lok Sabha and the Legislative Assemblies. It would insert Article 82A and change Articles 83, 172 and 327.\n- **Statement 2: correct.** The Bill calls this a mid-term election for the **unexpired term**. The same rule is proposed for the Assemblies.\n- **Statement 3: not correct.** The Commission could only make a recommendation. The President would declare by order that the election may be held later.\n\nIt is only a Bill, introduced on 17 December 2024. In December 2026 it was still before a Joint Committee of Parliament.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to simultaneous elections as proposed in the Constitution (One Hundred and Twenty-Ninth Amendment) Bill, 2024, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Elections to Panchayats and Municipalities would be held together with those to the Lok Sabha and the State Assemblies.",
+     "truth": false,
+     "why": "The Bill deals only with the Lok Sabha and the Legislative Assemblies. It would insert Article 82A and change Articles 83, 172 and 327."
+    },
+    {
+     "label": "2",
+     "text": "If the Lok Sabha is dissolved early, the next House would serve only for the rest of the five years.",
+     "truth": true,
+     "why": "The Bill calls this a mid-term election for the **unexpired term**. The same rule is proposed for the Assemblies."
+    },
+    {
+     "label": "3",
+     "text": "If an Assembly election cannot be held together with the general election, the Election Commission would fix a later date by its own order.",
+     "truth": false,
+     "why": "The Commission could only make a recommendation. The President would declare by order that the election may be held later."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "New Article 82A(1) to (5); changes in Articles 83, 172 and 327.",
+    "basis": "Text of the Constitution (129th Amendment) Bill, 2024, https://prsindia.org/files/bills_acts/bills_parliament/2024/Constitution_(One_Hundred_and_Twenty-Ninth_Amendment)_Bill,_2024.pdf"
+   },
+   {
+    "claim": "Clause (5) of Article 82A: the Election Commission may recommend to the President to declare by an order that the Assembly election be held later.",
+    "basis": "Text of the Constitution (129th Amendment) Bill, 2024, https://prsindia.org/files/bills_acts/bills_parliament/2024/Constitution_(One_Hundred_and_Twenty-Ninth_Amendment)_Bill,_2024.pdf"
+   },
+   {
+    "claim": "The Bill is pending before a Joint Committee.",
+    "basis": "PRS, https://prsindia.org/billtrack/the-constitution-one-hundred-and-twenty-ninth-amendment-bill-2024"
+   }
+  ]
+ },
+ {
+  "id": "n31-7",
+  "point": "31.2",
+  "asOf": "2026-12-26",
+  "stem": "'M' is a Minister in the government of a State. He is arrested on the allegation of an offence for which the punishment may extend to seven years. The trial has not begun, and he has now been in custody for thirty days in a row. The Chief Minister does not want to lose him and sends no advice to the Governor.\n\nIf the Constitution (One Hundred and Thirtieth Amendment) Bill, 2025 were law in the form in which it was introduced, what would follow?",
+  "options": {
+   "a": "M would cease to be a Minister after the thirty-first day, even without that advice.",
+   "b": "M would remain a Minister, because the Governor can act only on the advice of the Chief Minister.",
+   "c": "M would remain a Minister until a court convicted him and sentenced him to two years or more in prison.",
+   "d": "M would cease to be a Minister and could not be appointed again until a court had acquitted him."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Bill provides for two steps. The Governor removes the Minister on the advice of the Chief Minister, given by the thirty-first day. If no advice comes, the Minister **ceases to hold office** from the next day. The test is thirty days in custody for an offence punishable with five years or more, not a conviction.\n\nOption (b) misses the second step. Option (c) is the idea behind the disqualification of members under the Representation of the People Act, 1951. Option (d) is wrong because the Bill allows the person to be appointed again on release from custody.\n\nThis is a proposal, not the law. The Bill was introduced on 20 August 2025 and was still before a Joint Committee in December 2026.",
+  "facts": [
+   {
+    "claim": "Proposed Article 164(4A) with its provisos.",
+    "basis": "Text of the Constitution (130th Amendment) Bill, 2025, https://prsindia.org/files/bills_acts/bills_parliament/2025/Constitution_(130th_Amendment)_Bill,2025.pdf , clause 3"
+   },
+   {
+    "claim": "The Bill is pending.",
+    "basis": "PRS, https://prsindia.org/billtrack/the-constitution-one-hundred-and-thirtieth-amendment-bill-2025"
+   },
+   {
+    "claim": "Conviction and a sentence of two years or more disqualify a member.",
+    "basis": "Representation of the People Act, 1951, section 8(3)"
+   }
+  ]
+ },
+ {
+  "id": "n31-8",
+  "point": "31.4",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the opinion of the Supreme Court of November 2025 on assent to State Bills, consider the following statements:\n\n1. A Governor who withholds assent to a Bill that is not a Money Bill must return it to the legislature with his comments.\n\n2. When the legislature passes a returned Bill again, the Governor may still reserve it for the President.\n\n3. If the President does not decide on a reserved Bill within three months, the Bill is treated as having received assent.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "At first the Governor has three choices: assent, reserve, or withhold **and return**. The Court found that he has discretion here and is not bound by the advice of the Council of Ministers.\n\n- **Statement 1: correct.** The Court read the first proviso to Article 200 together with the power to withhold. Simply withholding is not a fourth choice.\n- **Statement 2: correct.** The proviso only says that he shall not \"withhold\" assent at this stage. He can assent or reserve.\n- **Statement 3: not correct.** The Court said that courts cannot fix time limits for the Governor or the President, and that the Constitution knows no \"deemed assent\".\n\n**What changed after the book:** a judgment of April 2025 had set time limits and treated ten Bills of Tamil Nadu as assented to. The opinion of five judges, given under Article 143, takes the opposite view on both points.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the opinion of the Supreme Court of November 2025 on assent to State Bills, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Governor who withholds assent to a Bill that is not a Money Bill must return it to the legislature with his comments.",
+     "truth": true,
+     "why": "The Court read the first proviso to Article 200 together with the power to withhold. Simply withholding is not a fourth choice."
+    },
+    {
+     "label": "2",
+     "text": "When the legislature passes a returned Bill again, the Governor may still reserve it for the President.",
+     "truth": true,
+     "why": "The proviso only says that he shall not \"withhold\" assent at this stage. He can assent or reserve."
+    },
+    {
+     "label": "3",
+     "text": "If the President does not decide on a reserved Bill within three months, the Bill is treated as having received assent.",
+     "truth": false,
+     "why": "The Court said that courts cannot fix time limits for the Governor or the President, and that the Constitution knows no \"deemed assent\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Three options; the third is to withhold and return with comments and is not available for a Money Bill; discretion; no time limits; no deemed assent.",
+    "basis": "In re: Assent, Withholding or Reservation of Bills (20 November 2025), https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf , paragraph 165"
+   },
+   {
+    "claim": "After a Bill is returned to him the Governor may assent or refer it to the President.",
+    "basis": "In re: Assent, Withholding or Reservation of Bills (20 November 2025), https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf , paragraph 99"
+   },
+   {
+    "claim": "Text of the first proviso.",
+    "basis": "Constitution of India (legislative.gov.in), Article 200",
+    "quote": "Governor shall not withhold assent therefrom"
+   },
+   {
+    "claim": "The judgment of April 2025: time limit of three months and ten Bills treated as assented to.",
+    "basis": "Akashvani News, https://newsonair.gov.in/supreme-court-sets-3-month-deadline-for-president-to-decide-on-bills-referred-by-governor/ ; Supreme Court Observer, https://www.scobserver.in/reports/governor-and-presidents-powers-judgement-summary-special-reference-2025-advisory-opinion/"
+   }
+  ]
+ },
+ {
+  "id": "n31-9",
+  "point": "31.4",
+  "asOf": "2026-12-26",
+  "stem": "The Assembly of State 'X' passes a Bill, which is not a Money Bill, and sends it to the Governor. Fourteen months later he has not assented to it, not returned it and not reserved it for the President. He gives no reason. The State goes to the Supreme Court.\n\nIf the Court follows its opinion of November 2025 on Articles 200 and 201, what can it do?",
+  "options": {
+   "a": "Declare that the Bill has become law, because the silence of the Governor amounts to assent",
+   "b": "Direct the Governor to act within a reasonable time, without saying what he should decide",
+   "c": "Examine whether the Bill is valid and, if it is, give the assent in place of the Governor under Article 142",
+   "d": "Nothing, because Article 361 keeps every act and every failure to act of a Governor out of the courts"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Court does not judge **what** the Governor decides on a Bill. But when he does nothing for a long and indefinite time and does not explain it, the Court can give a **limited direction** to perform his function within a reasonable time.\n\nOption (a) is \"deemed assent\", which the opinion rejects. Option (c) fails twice: courts do not examine a Bill before it becomes law, and Article 142 cannot be used to replace an order of the Governor. Option (d) goes too far: Article 361 protects the Governor personally, but his office remains subject to this limited review.",
+  "facts": [
+   {
+    "claim": "Limited mandamus in cases of prolonged, unexplained and indefinite inaction; Article 361; no review of a Bill before it is law; Article 142; no deemed assent.",
+    "basis": "In re: Assent, Withholding or Reservation of Bills (20 November 2025), https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf , paragraph 165"
+   },
+   {
+    "claim": "Personal protection of the Governor.",
+    "basis": "Constitution of India (legislative.gov.in), Article 361",
+    "quote": "shall not be answerable to any court for the exercise and"
+   }
+  ]
+ },
+ {
+  "id": "n31-10",
+  "point": "31.5",
+  "asOf": "2026-12-26",
+  "stem": "The Supreme Court decided in May 2026 on the special intensive revision of electoral rolls. With reference to this judgment, consider the following statements:\n\n1. The Election Commission may look into the citizenship of a person in order to decide whether the name can be on the roll.\n\n2. When a name is struck off because the Commission is not satisfied about citizenship, this does not decide that the person is not a citizen.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The enquiry of the Commission has effect **for the electoral roll only**. Citizenship itself is decided under the Citizenship Act.\n\n- **Statement 1: correct.** Only a citizen can be on the roll (Article 326 and section 16 of the Representation of the People Act, 1950), so the Commission may make a limited enquiry for this purpose.\n- **Statement 2: correct.** The Court said that it is no declaration about citizenship. The Commission must refer the case to the authority under the Citizenship Act, 1955, and the deletion depends on what that authority decides.\n\nThe Court found the power for such a revision in Article 324 read with section 21(3) of the Representation of the People Act, 1950.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Supreme Court decided in May 2026 on the special intensive revision of electoral rolls. With reference to this judgment, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Election Commission may look into the citizenship of a person in order to decide whether the name can be on the roll.",
+     "truth": true,
+     "why": "Only a citizen can be on the roll (Article 326 and section 16 of the Representation of the People Act, 1950), so the Commission may make a limited enquiry for this purpose."
+    },
+    {
+     "label": "2",
+     "text": "When a name is struck off because the Commission is not satisfied about citizenship, this does not decide that the person is not a citizen.",
+     "truth": true,
+     "why": "The Court said that it is no declaration about citizenship. The Commission must refer the case to the authority under the Citizenship Act, 1955, and the deletion depends on what that authority decides."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Limited enquiry into citizenship; no determination of citizenship in the strict sense; referral to the competent authority; source of power.",
+    "basis": "Association for Democratic Reforms v. Election Commission of India (27 May 2026), https://api.sci.gov.in/supremecourt/2025/35785/35785_2025_1_1501_71617_Judgement_27-May-2026.pdf , paragraphs 176 to 178 and 186"
+   },
+   {
+    "claim": "Elections to the Lok Sabha and the Assemblies are on the basis of adult suffrage: every citizen of 18.",
+    "basis": "Constitution of India (legislative.gov.in), Article 326",
+    "quote": "every person who is a citizen of India and who is"
+   },
+   {
+    "claim": "A person who is not a citizen is disqualified for registration.",
+    "basis": "Representation of the People Act, 1950, section 16(1)(a)"
+   }
+  ]
+ },
+ {
+  "id": "n31-11",
+  "point": "31.7",
+  "asOf": "2026-12-26",
+  "stem": "In February 2026 the Collegium of the Supreme Court approved the names of retired Judges who would sit in the Allahabad High Court. With reference to Article 224A, which makes this possible, consider the following statements:\n\n1. Such a request needs the previous consent of the President.\n\n2. The retired Judge may have served in that High Court or in any other High Court.\n\n3. While sitting, such a person has all the powers of a Judge of that High Court.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that are statements 1 and 3.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Article 224A lets a High Court call back retired Judges for a time. They do not become its regular Judges.\n\n- **Statement 1: correct.** The Chief Justice of the High Court makes the request, but only with this consent.\n- **Statement 2: correct.** The Article speaks of a person who has held the office of a Judge \"of that Court or of any other High Court\".\n- **Statement 3: correct.** He has all the jurisdiction, powers and privileges of a Judge while he sits. For other purposes he is not deemed to be a Judge of that High Court.\n\nNo one can be made to sit: the retired Judge must consent. Article 128 is the similar rule for the Supreme Court, which UPSC asked in 2021.\n\n**What changed after the book:** in January 2025 the Supreme Court relaxed its own condition of 2021 that more than 20 per cent of the posts must be vacant.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In February 2026 the Collegium of the Supreme Court approved the names of retired Judges who would sit in the Allahabad High Court. With reference to Article 224A, which makes this possible, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Such a request needs the previous consent of the President.",
+     "truth": true,
+     "why": "The Chief Justice of the High Court makes the request, but only with this consent."
+    },
+    {
+     "label": "2",
+     "text": "The retired Judge may have served in that High Court or in any other High Court.",
+     "truth": true,
+     "why": "The Article speaks of a person who has held the office of a Judge \"of that Court or of any other High Court\"."
+    },
+    {
+     "label": "3",
+     "text": "While sitting, such a person has all the powers of a Judge of that High Court.",
+     "truth": true,
+     "why": "He has all the jurisdiction, powers and privileges of a Judge while he sits. For other purposes he is not deemed to be a Judge of that High Court."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A person who has held the office of a Judge of that Court or of any other High Court may be requested to sit, with the previous consent of the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 224A",
+    "quote": "of a Judge of that Court or of any other High Court to"
+   },
+   {
+    "claim": "Jurisdiction, powers and privileges; not otherwise deemed to be a Judge.",
+    "basis": "Constitution of India (legislative.gov.in), Article 224A",
+    "quote": "but shall not otherwise be deemed to be"
+   },
+   {
+    "claim": "Consent of the retired Judge.",
+    "basis": "Constitution of India (legislative.gov.in), Article 224A",
+    "quote": "to sit and act as a Judge of that High Court unless he"
+   },
+   {
+    "claim": "Collegium decision of February 2026; relaxation of January 2025; the request is made by the Chief Justice of the High Court.",
+    "basis": "LiveLaw, https://www.livelaw.in/top-stories/sc-collegium-approves-appointment-of-6-retired-judges-as-ad-hoc-judges-of-allahabad-high-court-under-article-224a-521737"
+   }
+  ]
+ },
+ {
+  "id": "n31-12",
+  "point": "31.8",
+  "asOf": "2026-12-26",
+  "stem": "Groups in Ladakh have asked for protection under the Sixth Schedule to the Constitution. With reference to this Schedule, consider the following statements:\n\n1. Its table names tribal areas in Assam, Meghalaya, Tripura and Manipur.\n\n2. Parliament can change it by a law that does not count as an amendment under Article 368.\n\n3. The eastern districts of Nagaland, for which a separate territorial authority was agreed in 2026, are among the tribal areas named in it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Sixth Schedule works for a list of named areas in four States: Assam, Meghalaya, Tripura and Mizoram. A body for any other area must rest on another law, for example an Act of the State.\n\n- **Statement 1: not correct.** The fourth State is **Mizoram**. For the Hill Areas of Manipur, Article 371C provides another way: a committee of the Legislative Assembly.\n- **Statement 2: correct.** Paragraph 21 says so. Such a law needs no special majority.\n- **Statement 3: not correct.** The table names no area in Nagaland. The Frontier Nagaland Territorial Authority rests on an Act of the State legislature, not on this Schedule.\n\nUp to December 2026 Ladakh was not in the Schedule. The offer of the Centre was a separate provision for Ladakh.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Groups in Ladakh have asked for protection under the Sixth Schedule to the Constitution. With reference to this Schedule, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its table names tribal areas in Assam, Meghalaya, Tripura and Manipur.",
+     "truth": false,
+     "why": "The fourth State is **Mizoram**. For the Hill Areas of Manipur, Article 371C provides another way: a committee of the Legislative Assembly."
+    },
+    {
+     "label": "2",
+     "text": "Parliament can change it by a law that does not count as an amendment under Article 368.",
+     "truth": true,
+     "why": "Paragraph 21 says so. Such a law needs no special majority."
+    },
+    {
+     "label": "3",
+     "text": "The eastern districts of Nagaland, for which a separate territorial authority was agreed in 2026, are among the tribal areas named in it.",
+     "truth": false,
+     "why": "The table names no area in Nagaland. The Frontier Nagaland Territorial Authority rests on an Act of the State legislature, not on this Schedule."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Tribal areas within the States of Assam, Meghalaya, Tripura and Mizoram.",
+    "basis": "Constitution of India (legislative.gov.in), Sixth Schedule, paragraph 20",
+    "quote": "shall respectively be the tribal areas within the State of"
+   },
+   {
+    "claim": "Parliament may by law amend the Schedule.",
+    "basis": "Constitution of India (legislative.gov.in), Sixth Schedule, paragraph 21",
+    "quote": "by way of addition, variation or repeal any of the provisions of this Schedule"
+   },
+   {
+    "claim": "A committee of the Legislative Assembly for the Hill Areas of Manipur.",
+    "basis": "Constitution of India (legislative.gov.in), Article 371C",
+    "quote": "that Assembly elected from the Hill Areas of that State"
+   },
+   {
+    "claim": "Background: the law on the Frontier Nagaland Territorial Authority was passed by the Nagaland Legislative Assembly and has the assent of the President.",
+    "basis": "Akashvani News, https://newsonair.gov.in/president-murmu-gives-assent-to-frontier-nagaland-territorial-authority-bill-2026/ ; Morung Express, https://morungexpress.com/nagaland-fnta-bill-gets-presidential-assent-implementation-notification-awaited"
+   },
+   {
+    "claim": "The demand in Ladakh and the offer of a separate Article.",
+    "basis": "Business Standard (23 October 2026), https://www.business-standard.com/india-news/ladakh-s-article-371-k-proposal-what-it-means-and-how-it-could-work-126102300969_1.html"
+   }
+  ]
+ },
+ {
+  "id": "n31-13",
+  "point": "31.8",
+  "asOf": "2026-12-26",
+  "stem": "With reference to changes made in 2026, consider the following information:\n\n|  | State or Union territory | Change | How it was made |\n| --- | --- | --- | --- |\n| 1. | Andhra Pradesh | Amaravati named in law as the capital | Act of Parliament that amended the reorganisation Act of 2014 |\n| 2. | Ladakh | Judges of the High Court allowed to sit in Ladakh also | Regulation made by the President |\n| 3. | Puducherry | More nominated members in the Assembly after the next delimitation | Act of Parliament |\n| 4. | Manipur | President's Rule brought to an end | Resolution of both Houses of Parliament |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "Only three rows",
+   "d": "All four rows"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Ask who made each change: **Parliament** by an Act, or the **President** by a Regulation or a Proclamation. The two Houses approve that President's Rule begins or goes on, not that it ends.\n\n- **Row 1: correct.** Section 5 of the Andhra Pradesh Reorganisation Act, 2014 had only said that there shall be a new capital.\n- **Row 2: correct.** Ladakh is a Union territory without a legislature. It gets no High Court of its own. The Regulation lets the Judges of the High Court of Jammu and Kashmir and Ladakh sit there too, at a place chosen by the Chief Justice with the approval of the Lieutenant Governor. It starts on a date to be notified.\n- **Row 3: correct.** The Union Territories Laws (Amendment) Act, 2026 raises their number to five, two of them women, once the new constituencies take effect.\n- **Row 4: not correct.** The President ended it on 4 February 2026. Article 356(2) lets him revoke a Proclamation by another **Proclamation**, and this one needs no approval by Parliament.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "With reference to changes made in 2026, consider the following information:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Andhra Pradesh – Amaravati named in law as the capital – Act of Parliament that amended the reorganisation Act of 2014",
+     "truth": true,
+     "why": "Section 5 of the Andhra Pradesh Reorganisation Act, 2014 had only said that there shall be a new capital."
+    },
+    {
+     "label": "2",
+     "text": "Ladakh – Judges of the High Court allowed to sit in Ladakh also – Regulation made by the President",
+     "truth": true,
+     "why": "Ladakh is a Union territory without a legislature. It gets no High Court of its own. The Regulation lets the Judges of the High Court of Jammu and Kashmir and Ladakh sit there too, at a place chosen by the Chief Justice with the approval of the Lieutenant Governor. It starts on a date to be notified."
+    },
+    {
+     "label": "3",
+     "text": "Puducherry – More nominated members in the Assembly after the next delimitation – Act of Parliament",
+     "truth": true,
+     "why": "The Union Territories Laws (Amendment) Act, 2026 raises their number to five, two of them women, once the new constituencies take effect."
+    },
+    {
+     "label": "4",
+     "text": "Manipur – President's Rule brought to an end – Resolution of both Houses of Parliament",
+     "truth": false,
+     "why": "The President ended it on 4 February 2026. Article 356(2) lets him revoke a Proclamation by another **Proclamation**, and this one needs no approval by Parliament."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "State or Union territory",
+    "Change",
+    "How it was made"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "\"Amaravati shall be the new capital\".",
+    "basis": "Andhra Pradesh Reorganisation (Amendment) Act, 2026, section 2, https://egazette.gov.in/WriteReadData/2026/271593.pdf"
+   },
+   {
+    "claim": "Regulation No. 10 of 2026, made by the President under Article 240 read with section 58(2) of the Act of 2019: the Judges may also sit in Ladakh at a place that the Chief Justice appoints with the approval of the Lieutenant Governor.",
+    "basis": "Union Territory of Ladakh (Sitting of Bench of the High Court of Jammu and Kashmir, and Ladakh in Ladakh) Regulation, 2026 (No. 10 of 2026), Gazette of India, 27 August 2026, https://egazette.gov.in/WriteReadData/2026/275842.pdf , section 2"
+   },
+   {
+    "claim": "Ladakh is a Union territory without a legislature.",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019, section 3 (indiacode.gov.in)"
+   },
+   {
+    "claim": "Nominated members increased to five, two of them women, only after readjustment.",
+    "basis": "Union Territories Laws (Amendment) Act, 2026, https://egazette.gov.in/WriteReadData/2026/278680.pdf , section 6"
+   },
+   {
+    "claim": "A Proclamation under Article 356 may be revoked by a subsequent Proclamation.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(2)",
+    "quote": "Any such Proclamation may be revoked or varied by a subsequent Proclamation"
+   },
+   {
+    "claim": "A Proclamation that revokes an earlier one does not need approval by resolutions of both Houses.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(3)",
+    "quote": "except where it is a Proclamation revoking a previous Proclamation"
+   },
+   {
+    "claim": "President's Rule in Manipur was revoked on 4 February 2026.",
+    "basis": "Newsonair, 4 February 2026, https://newsonair.gov.in/presidents-rule-revoked-in-manipur/"
+   }
+  ]
+ },
+ {
+  "id": "n31-14",
+  "point": "31.9",
+  "asOf": "2026-12-26",
+  "stem": "In 2025 Parliament made new laws on sports bodies, on online money games and on foreigners. With reference to the Seventh Schedule to the Constitution, consider the following pairs:\n\n|  | Subject | List that names it |\n| --- | --- | --- |\n| 1. | Sports | State List |\n| 2. | Lotteries organised by the Government of a State | State List |\n| 3. | Admission into India, passports and visas | Union List |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "For every new law ask first which list names its subject. A national law on a subject does not mean that the subject is in the Union List.\n\n- **Pair 1: correct.** Entry 33 of the State List names sports, entertainments and amusements.\n- **Pair 2: not correct.** Entry 40 of the **Union List** names lotteries organised by the Government of India or of a State. Betting and gambling in general are in the State List, entry 34.\n- **Pair 3: correct.** Entry 19 of the Union List. Citizenship and aliens stand there too, in entry 17.\n\nParliament can make law on a matter of the State List in some cases, for example to carry out an international agreement (Article 253).",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "In 2025 Parliament made new laws on sports bodies, on online money games and on foreigners. With reference to the Seventh Schedule to the Constitution, consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Sports – State List",
+     "truth": true,
+     "why": "Entry 33 of the State List names sports, entertainments and amusements."
+    },
+    {
+     "label": "2",
+     "text": "Lotteries organised by the Government of a State – State List",
+     "truth": false,
+     "why": "Entry 40 of the **Union List** names lotteries organised by the Government of India or of a State. Betting and gambling in general are in the State List, entry 34."
+    },
+    {
+     "label": "3",
+     "text": "Admission into India, passports and visas – Union List",
+     "truth": true,
+     "why": "Entry 19 of the Union List. Citizenship and aliens stand there too, in entry 17."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   },
+   "columns": [
+    "Subject",
+    "List that names it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "State List, entry 33.",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, List II, entry 33",
+    "quote": "of entry 60 of List I; sports, entertainments and amusements"
+   },
+   {
+    "claim": "Union List, entry 40.",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, List I, entry 40",
+    "quote": "Lotteries organised by the Government of India or the Government of"
+   },
+   {
+    "claim": "State List, entry 34.",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, List II, entry 34",
+    "quote": "Betting and gambling"
+   },
+   {
+    "claim": "Union List, entries 17 and 19.",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, List I, entries 17 and 19",
+    "quote": "Admission into, and emigration and expulsion from, India"
+   },
+   {
+    "claim": "Article 253.",
+    "basis": "Constitution of India (legislative.gov.in), Article 253",
+    "quote": "for implementing any treaty, agreement or convention with any other"
+   },
+   {
+    "claim": "The three laws of 2025.",
+    "basis": "National Sports Governance Act, 2025, https://indiacode.gov.in/server/api/core/bitstreams/caac00a9-8ae6-4772-af50-a3ae01238bbd/content , long title; Promotion and Regulation of Online Gaming Act, 2025, https://indiacode.gov.in/server/api/core/bitstreams/c39f46f8-689e-4de5-ab32-5f827499a04c/content ; Immigration and Foreigners Act, 2025, section 36, https://indiacode.gov.in/server/api/core/bitstreams/ccbf18a5-5732-4247-a376-fb0355bee5ed/content"
+   }
+  ]
+ },
+ {
+  "id": "n31-15",
+  "point": "31.9",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following pairs:\n\n|  | Act of 2025 | What it provides |\n| --- | --- | --- |\n| 1. | Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act | Guarantees 100 days of wage work a year to a rural household |\n| 2. | Immigration and Foreigners Act | Replaced four older laws, among them the Foreigners Act of 1946 |\n| 3. | National Sports Governance Act | Appeals from the National Sports Tribunal go, as a rule, to the Supreme Court |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "For each new Act learn one thing: what it replaced, or who decides under it.\n\n- **Pair 1: not correct.** The Act guarantees not less than **125 days** in a financial year. The 100 days belonged to the old Act of 2005 (MGNREGA), which it replaced.\n- **Pair 2: correct.** It also replaced the Passport (Entry into India) Act, 1920, the Registration of Foreigners Act, 1939 and the Immigration (Carriers' Liability) Act, 2000.\n- **Pair 3: correct.** The exception is a matter that international rules send to the Court of Arbitration for Sport.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act – Guarantees 100 days of wage work a year to a rural household",
+     "truth": false,
+     "why": "The Act guarantees not less than **125 days** in a financial year. The 100 days belonged to the old Act of 2005 (MGNREGA), which it replaced."
+    },
+    {
+     "label": "2",
+     "text": "Immigration and Foreigners Act – Replaced four older laws, among them the Foreigners Act of 1946",
+     "truth": true,
+     "why": "It also replaced the Passport (Entry into India) Act, 1920, the Registration of Foreigners Act, 1939 and the Immigration (Carriers' Liability) Act, 2000."
+    },
+    {
+     "label": "3",
+     "text": "National Sports Governance Act – Appeals from the National Sports Tribunal go, as a rule, to the Supreme Court",
+     "truth": true,
+     "why": "The exception is a matter that international rules send to the Court of Arbitration for Sport."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   },
+   "columns": [
+    "Act of 2025",
+    "What it provides"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Not less than one hundred and twenty-five days; the Act replaced that of 2005, which gave 100 days.",
+    "basis": "Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, https://indiacode.gov.in/server/api/core/bitstreams/0e53763d-6f7a-44f4-8184-3b1bf3374768/content , sections 5 and 37; PRS, Monthly Policy Review, July 2026, https://prsindia.org/files/policy/policy_annual_policy_review/Monthly%20Policy%20Review/2026-07-01/July_2026.pdf ; PRS, https://prsindia.org/billtrack/the-viksit-bharat-%E2%80%93-guarantee-for-rozgar-and-ajeevika-mission-gramin-vb-%E2%80%93-g-ram-g-bill-2025"
+   },
+   {
+    "claim": "Repeal of the four Acts.",
+    "basis": "Immigration and Foreigners Act, 2025, section 36, https://indiacode.gov.in/server/api/core/bitstreams/ccbf18a5-5732-4247-a376-fb0355bee5ed/content"
+   },
+   {
+    "claim": "Appeal to the Supreme Court unless the international charters provide for appeal to the Court of Arbitration for Sport.",
+    "basis": "National Sports Governance Act, 2025, https://indiacode.gov.in/server/api/core/bitstreams/caac00a9-8ae6-4772-af50-a3ae01238bbd/content , section 25"
+   }
+  ]
+ },
+ {
+  "id": "n31-16",
+  "point": "31.6",
+  "asOf": "2026-12-26",
+  "stem": "In March 2026 notices of a motion to remove the Chief Election Commissioner were given in both Houses of Parliament. Each had more signatures than the law asks for. In April the Speaker of the Lok Sabha and the Chairman of the Rajya Sabha refused to admit them.\n\nGoing by the law on such a removal, which one of the following is correct?",
+  "options": {
+   "a": "The refusals had no effect, because a notice with enough signatures has to be admitted.",
+   "b": "The notices ended there, because no inquiry and no vote can follow without an admitted motion.",
+   "c": "The charges went on to a committee of three members, which can overrule the two refusals.",
+   "d": "The charges went on to the Supreme Court, which holds the inquiry on a reference by the President."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article 324(5) lets the Chief Election Commissioner be removed only **in like manner as a Judge of the Supreme Court**. The steps are in the Judges (Inquiry) Act, 1968. After the notice, nothing can follow until the Speaker or the Chairman **admits the motion**.\n\nThe number of signatures, 100 in the Lok Sabha or 50 in the Rajya Sabha, only makes the notice valid. Section 3 then leaves it to the Speaker or the Chairman to admit the motion or to refuse, after looking at the material (a). The committee of three is formed only after an admission. It inquires into the charges and does not review a refusal (c). An inquiry by the Supreme Court on a reference by the President is the way for a member of a Public Service Commission, under Article 317 (d).\n\nThe refusal ended only these notices. On 24 April 2026 members of the Rajya Sabha gave a fresh one, so check the news for its result.",
+  "facts": [
+   {
+    "claim": "The Chief Election Commissioner is removed only in like manner and on the like grounds as a Judge of the Supreme Court.",
+    "basis": "Constitution of India (legislative.gov.in), Article 324(5)",
+    "quote": "shall not be removed from his office except in like manner and on the like grounds as a Judge of the Supreme Court"
+   },
+   {
+    "claim": "With 100 signatures in the House of the People or 50 in the Council of States, the Speaker or the Chairman may either admit the motion or refuse to admit it.",
+    "basis": "Judges (Inquiry) Act, 1968, section 3(1)"
+   },
+   {
+    "claim": "A committee of three members is constituted only if the motion is admitted.",
+    "basis": "Judges (Inquiry) Act, 1968, section 3(2)"
+   },
+   {
+    "claim": "Notices of 12 March 2026, signed by 130 members of the Lok Sabha and 63 of the Rajya Sabha; refused on 6 April 2026.",
+    "basis": "Business Standard/PTI, 6 April 2026, https://www.business-standard.com/india-news/oppn-notices-on-motion-to-remove-cec-rejected-by-rs-chairman-ls-speaker-126040601190_1.html"
+   },
+   {
+    "claim": "A fresh notice, signed by 73 members of the Rajya Sabha, was given on 24 April 2026. No report of its result was found up to 26 December 2026.",
+    "basis": "Scroll, 24 April 2026, https://scroll.in/latest/1092361/scroll_in"
+   },
+   {
+    "claim": "A member of a Public Service Commission is removed after an inquiry by the Supreme Court on a reference by the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 317(1)",
+    "quote": "after the Supreme Court, on reference being made to it by the President, has, on inquiry held"
+   }
+  ]
+ },
+ {
+  "id": "n31-17",
+  "point": "31.10",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the recommendations of the Sixteenth Finance Commission for the five years from April 2026, consider the following statements:\n\n1. What a State contributes to the gross domestic product (GDP) is one of the measures for dividing the taxes among the States.\n\n2. The share of all the States together in the divisible pool of taxes was raised above that of the five years before.\n\n3. The Union is bound by the Constitution to pay the grants that the Commission has recommended.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two things decide here: what was new in the report, and what a recommendation is. The Finance Commission is a constitutional body, but it gives **advice**.\n\n- **Statement 1: correct.** This measure is new. It took the place of the tax and fiscal efforts of a State, which the Fifteenth Commission had used.\n- **Statement 2: not correct.** It stays at **41 per cent**, the figure that the Fifteenth Commission had recommended.\n- **Statement 3: not correct.** The Commission only **recommends**. Under Article 275 it is Parliament that provides the grants by law, and Article 281 asks for a memorandum on the action taken.\n\nThe grants it recommended are for local bodies and for disaster management. It recommended none to cover the revenue deficit of a State.\n\n**What changed after the book:** the recommendations of the Fifteenth Commission were in use until 31 March 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the recommendations of the Sixteenth Finance Commission for the five years from April 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "What a State contributes to the gross domestic product (GDP) is one of the measures for dividing the taxes among the States.",
+     "truth": true,
+     "why": "This measure is new. It took the place of the tax and fiscal efforts of a State, which the Fifteenth Commission had used."
+    },
+    {
+     "label": "2",
+     "text": "The share of all the States together in the divisible pool of taxes was raised above that of the five years before.",
+     "truth": false,
+     "why": "It stays at **41 per cent**, the figure that the Fifteenth Commission had recommended."
+    },
+    {
+     "label": "3",
+     "text": "The Union is bound by the Constitution to pay the grants that the Commission has recommended.",
+     "truth": false,
+     "why": "The Commission only **recommends**. Under Article 275 it is Parliament that provides the grants by law, and Article 281 asks for a memorandum on the action taken."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Share of the States 41 per cent, the same as before; contribution to GDP is a new criterion in place of tax and fiscal efforts; grants only for local bodies and disaster management; no revenue deficit grants.",
+    "basis": "PRS, https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31"
+   },
+   {
+    "claim": "The recommendations are applied for the financial year 2026-27, for example in the borrowing limits of the States.",
+    "basis": "PIB, 17 December 2026, https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351009&reg=3&lang=1"
+   },
+   {
+    "claim": "It is the duty of the Commission to make recommendations to the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 280(3)",
+    "quote": "It shall be the duty of the Commission to make recommendations to the President"
+   },
+   {
+    "claim": "Grants to States in need are such sums as Parliament may by law provide.",
+    "basis": "Constitution of India (legislative.gov.in), Article 275(1)",
+    "quote": "Such sums as Parliament may by law provide shall be charged on the Consolidated Fund of India"
+   },
+   {
+    "claim": "Every recommendation is laid before Parliament with a memorandum on the action taken.",
+    "basis": "Constitution of India (legislative.gov.in), Article 281",
+    "quote": "together with an explanatory memorandum as to the action taken thereon"
+   }
+  ]
+ },
+ {
+  "id": "n31-101",
+  "round": 2,
+  "point": "31.9",
+  "plan": "p31-109",
+  "idea": "The rural jobs law of 2025 moved a risk to the States: the Centre fixes the amount for each State, and what goes beyond it falls on the State alone.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to who bears the cost under the rural jobs law of 2025, the Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, consider the following statements:\n\n1. The Central Government fixes for every financial year how much is allotted to each State.\n\n2. If a State spends more than its allotment, the Centre and the State share the extra cost in the usual ratio.\n\n3. In a Union territory without a legislature, the Centre bears the whole cost.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The law shares the cost only **up to an amount that the Centre has fixed**.\n\n- **Statement 1: correct.** Section 4 calls this the **normative allocation**. It has to rest on objective criteria that the Central Government lays down in rules.\n- **Statement 2: not correct.** What goes beyond the allotment is borne by the **State** alone.\n- **Statement 3: correct.** Section 22 says so. The sharing between two governments applies only to the States and to the Union territories with a legislature.\n\n**What changed after the book:** this Act has taken the place of the old law of 2005 (MGNREGA). Within the allotment the Centre pays 60 per cent and the State 40 per cent. In the north-eastern and the Himalayan States and in Jammu and Kashmir the ratio is 90 to 10.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to who bears the cost under the rural jobs law of 2025, the Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Central Government fixes for every financial year how much is allotted to each State.",
+     "truth": true,
+     "why": "Section 4 calls this the **normative allocation**. It has to rest on objective criteria that the Central Government lays down in rules."
+    },
+    {
+     "label": "2",
+     "text": "If a State spends more than its allotment, the Centre and the State share the extra cost in the usual ratio.",
+     "truth": false,
+     "why": "What goes beyond the allotment is borne by the **State** alone."
+    },
+    {
+     "label": "3",
+     "text": "In a Union territory without a legislature, the Centre bears the whole cost.",
+     "truth": true,
+     "why": "Section 22 says so. The sharing between two governments applies only to the States and to the Union territories with a legislature."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Normative allocation fixed by the Central Government on objective parameters; expenditure in excess borne by the State Government",
+    "basis": "Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, https://indiacode.gov.in/server/api/core/bitstreams/0e53763d-6f7a-44f4-8184-3b1bf3374768/content, section 4(5) and (6)"
+   },
+   {
+    "claim": "60:40, 90:10, and the whole cost in Union territories without legislature",
+    "basis": "Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, https://indiacode.gov.in/server/api/core/bitstreams/0e53763d-6f7a-44f4-8184-3b1bf3374768/content, section 22(2) and (3)"
+   }
+  ]
+ },
+ {
+  "id": "n31-102",
+  "round": 2,
+  "point": "31.3",
+  "plan": "p31-103",
+  "idea": "A larger Lok Sabha beside an unchanged Rajya Sabha moves the balance only where the votes of both Houses are added up; where each House decides for itself nothing changes.",
+  "note": "k31-1",
+  "asOf": "2026-12-26",
+  "stem": "The coming delimitation is to make the Lok Sabha larger. The Rajya Sabha keeps its size. Consider the following decisions:\n\n1. Passing an ordinary Bill at a joint sitting of the two Houses\n\n2. Electing the Vice-President\n\n3. Passing a Bill to amend the Constitution\n\nWhich of the above will give the members of the Rajya Sabha less weight than they have today?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The size of the other House matters only where the votes are **counted together**.\n\n- **Decision 1: less weight.** The votes of both Houses are **added up** (Article 108). The more members the Lok Sabha has, the smaller is the share of the Rajya Sabha.\n- **Decision 2: less weight.** The members of both Houses form **one** electoral college (Article 66), and each of them has one vote.\n- **Decision 3: the same weight.** Under Article 368 **each House** has to pass the Bill by itself. The Rajya Sabha can still stop it, however large the Lok Sabha is.\n\n**What changed after the book:** under the 107th Amendment (2026) the first delimitation is to add half as many seats again for every State and Union territory in the Lok Sabha. Until then the Lok Sabha keeps its 543 elected seats.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The coming delimitation is to make the Lok Sabha larger. The Rajya Sabha keeps its size. Consider the following decisions:",
+   "ask": "Which of the above will give the members of the Rajya Sabha less weight than they have today?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Passing an ordinary Bill at a joint sitting of the two Houses",
+     "truth": true,
+     "why": "The votes of both Houses are **added up** (Article 108). The more members the Lok Sabha has, the smaller is the share of the Rajya Sabha."
+    },
+    {
+     "label": "2",
+     "text": "Electing the Vice-President",
+     "truth": true,
+     "why": "The members of both Houses form **one** electoral college (Article 66), and each of them has one vote."
+    },
+    {
+     "label": "3",
+     "text": "Passing a Bill to amend the Constitution",
+     "truth": false,
+     "why": "Under Article 368 **each House** has to pass the Bill by itself. The Rajya Sabha can still stop it, however large the Lok Sabha is."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A larger Lok Sabha lowers the share of the Rajya Sabha in the election of the Vice-President and at a joint sitting; the Rajya Sabha is unchanged",
+    "basis": "PRS, Legislative Brief on the 132nd Amendment Bill, 2026, https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"
+   },
+   {
+    "claim": "Joint sitting",
+    "basis": "Constitution of India (legislative.gov.in), Article 108(4)",
+    "quote": "passed by a majority of the total number of members of both Houses present and voting"
+   },
+   {
+    "claim": "Vice-President",
+    "basis": "Constitution of India (legislative.gov.in), Article 66(1)",
+    "quote": "members of an electoral college consisting of the members of both Houses of Parliament"
+   },
+   {
+    "claim": "Amendment of the Constitution",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2)",
+    "quote": "when the Bill is passed in each House by a majority of the total membership of that House"
+   },
+   {
+    "claim": "Fifty per cent more seats",
+    "basis": "Constitution of India as amended by the Constitution (One Hundred and Seventh Amendment) Act, 2026, Article 334A(1), proviso",
+    "quote": "the delimitation so undertaken shall provide for an increase of fifty per cent"
+   }
+  ]
+ },
+ {
+  "id": "n31-103",
+  "round": 2,
+  "point": "31.4",
+  "plan": "p31-104",
+  "idea": "A Bill is not yet a law, so a court does not examine it: its validity can be tested only when it is in force. Only the President can put a Bill before the Supreme Court earlier, and he need not do so.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to a Bill of a State Legislature that the Governor has reserved for the consideration of the President, consider the following statements:\n\n1. While the Bill is waiting, the Supreme Court can declare it unconstitutional on the petition of a citizen.\n\n2. If the President thinks that the Bill is unconstitutional, he must ask the Supreme Court for its opinion before he withholds assent.\n\n3. Even if the President assents to the Bill, a court can later strike down the law.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Courts judge **laws**, not Bills.\n\n- **Statement 1: not correct.** A Bill is **not yet a law**. Courts do not decide on its contents before it has come into force.\n- **Statement 2: not correct.** He **may** ask for an opinion under Article 143, but he need not. His own satisfaction is enough.\n- **Statement 3: correct.** The assent makes the Bill a law. It does not protect this law against **judicial review**.\n\n**What changed after the book:** the first two points were made clear by the Supreme Court in its opinion of 20 November 2025. An opinion under Article 143 is advice to the President and no judgment on the Bill.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a Bill of a State Legislature that the Governor has reserved for the consideration of the President, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "While the Bill is waiting, the Supreme Court can declare it unconstitutional on the petition of a citizen.",
+     "truth": false,
+     "why": "A Bill is **not yet a law**. Courts do not decide on its contents before it has come into force."
+    },
+    {
+     "label": "2",
+     "text": "If the President thinks that the Bill is unconstitutional, he must ask the Supreme Court for its opinion before he withholds assent.",
+     "truth": false,
+     "why": "He **may** ask for an opinion under Article 143, but he need not. His own satisfaction is enough."
+    },
+    {
+     "label": "3",
+     "text": "Even if the President assents to the Bill, a court can later strike down the law.",
+     "truth": true,
+     "why": "The assent makes the Bill a law. It does not protect this law against **judicial review**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Decisions under Articles 200 and 201 are not justiciable before the law is in force; no adjudication over the contents of a Bill; the role under Article 143 is not judicial adjudication",
+    "basis": "In re: Assent, Withholding or Reservation of Bills by the Governor and the President of India (opinion of 20 November 2025, 2025 INSC 1333), https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf, paragraph 165.12"
+   },
+   {
+    "claim": "The President need not seek the advice of the Court every time; his subjective satisfaction is sufficient; he may refer a Bill",
+    "basis": "In re: Assent, Withholding or Reservation of Bills by the Governor and the President of India (opinion of 20 November 2025, 2025 INSC 1333), https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf, paragraphs 165.9 to 165.11"
+   },
+   {
+    "claim": "The President may refer a question",
+    "basis": "Constitution of India (legislative.gov.in), Article 143(1)",
+    "quote": "he may refer the question to that Court for consideration"
+   },
+   {
+    "claim": "A law that violates a Fundamental Right is void",
+    "basis": "Constitution of India (legislative.gov.in), Article 13(2)",
+    "quote": "any law made in contravention of this clause shall, to the extent of the contravention, be void"
+   }
+  ]
+ },
+ {
+  "id": "n31-104",
+  "round": 2,
+  "point": "31.10",
+  "plan": "p31-107",
+  "idea": "The Sixteenth Finance Commission recommended money for local bodies only where the State has kept the promises of the Constitution to them: elected bodies, open accounts, and a State Finance Commission in time.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "For the years 2026 to 2031 the Sixteenth Finance Commission recommended grants for Panchayats and Municipalities. Some conditions are to be fulfilled before any of these grants is given. Consider the following:\n\n1. The local bodies have been duly constituted, as the Constitution requires.\n\n2. The accounts of the local bodies are open to the public on the Internet.\n\n3. The local bodies have raised more money of their own than before.\n\n4. The State constitutes its State Finance Commission regularly and reports to its Legislature on the action taken.\n\nHow many of the above are such conditions?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The conditions for entry ask the States to do what the **Constitution** already demands from them, and to keep the accounts open.\n\n- **Item 1: such a condition.** Parts IX and IXA ask for elected bodies in time. Without them there is no grant.\n- **Item 2: such a condition.** This was already asked for by the Commission before it. The audited accounts and the newer, provisional ones have to be there.\n- **Item 3: not such a condition.** This is asked for only within the smaller part of the grant, the **performance** part of 20 per cent. The basic part of 80 per cent does not depend on it.\n- **Item 4: such a condition.** The next State Finance Commission is due after five years. The report on the action taken has to be laid within six months.\n\nThe Union Finance Commission recommends such grants under Article 280(3)(bb) and (c). The State Finance Commission is constituted by the Governor under Article 243-I.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "For the years 2026 to 2031 the Sixteenth Finance Commission recommended grants for Panchayats and Municipalities. Some conditions are to be fulfilled before any of these grants is given. Consider the following:",
+   "ask": "How many of the above are such conditions?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The local bodies have been duly constituted, as the Constitution requires.",
+     "truth": true,
+     "why": "Parts IX and IXA ask for elected bodies in time. Without them there is no grant."
+    },
+    {
+     "label": "2",
+     "text": "The accounts of the local bodies are open to the public on the Internet.",
+     "truth": true,
+     "why": "This was already asked for by the Commission before it. The audited accounts and the newer, provisional ones have to be there."
+    },
+    {
+     "label": "3",
+     "text": "The local bodies have raised more money of their own than before.",
+     "truth": false,
+     "why": "This is asked for only within the smaller part of the grant, the **performance** part of 20 per cent. The basic part of 80 per cent does not depend on it."
+    },
+    {
+     "label": "4",
+     "text": "The State constitutes its State Finance Commission regularly and reports to its Legislature on the action taken.",
+     "truth": true,
+     "why": "The next State Finance Commission is due after five years. The report on the action taken has to be laid within six months."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Three entry level conditions: duly constituted body; provisional and audited accounts online; State Finance Commission every five years and action taken report within six months",
+    "basis": "Report of the Sixteenth Finance Commission, volume 1, https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/reports/Vol1-Main-Report.pdf, paragraphs 10.92 to 10.95"
+   },
+   {
+    "claim": "Basic component 80 per cent on the three entry level conditions; performance component 20 per cent; own revenue of Gram Panchayats belongs to the performance component",
+    "basis": "Report of the Sixteenth Finance Commission, volume 1, https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/reports/Vol1-Main-Report.pdf, paragraphs 10.96 to 10.99 and the summary of recommendations of chapter 10"
+   },
+   {
+    "claim": "The State Finance Commission",
+    "basis": "Constitution of India (legislative.gov.in), Article 243-I(1)",
+    "quote": "at the expiration of every fifth year, constitute a Finance Commission"
+   },
+   {
+    "claim": "Grants for local bodies",
+    "basis": "Constitution of India (legislative.gov.in), Article 280(3)(bb)",
+    "quote": "to supplement the resources of the Panchayats in the State"
+   }
+  ]
+ },
+ {
+  "id": "n31-105",
+  "round": 2,
+  "point": "31.3",
+  "plan": "p31-110",
+  "idea": "The freeze until 2051 does not cancel the rule that seats follow population; it only fixes which population is meant. So a State that grew fast since 1971 has more people for each member than one that grew slowly.",
+  "note": "k31-5",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the shares of the States in the Lok Sabha after the Constitution (One Hundred and Seventh Amendment) Act, 2026, consider the following statements:\n\n1. The Constitution no longer asks that the ratio between seats and population be the same for the States.\n\n2. A State that has grown fast since 1971 has, as a rule, more people for each member than a State that has grown slowly.\n\n3. When the first delimitation adds half as many seats again, the States that have grown fast get a larger share of the House.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There are two correct statements, that are statements 2 and 3.",
+   "d": "There is only one correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The rule stands. What is frozen is the **census** that it uses.\n\n- **Statement 1: not correct.** Article 81(2)(a) still asks for it, as far as practicable. Only States with up to six million people are left out. But until 2051 \"population\" here means the population at the census of **1971**.\n- **Statement 2: correct.** The seats follow the old figures, while the people of today are not counted for this purpose.\n- **Statement 3: not correct.** Every State gets the **same** increase of fifty per cent. The number of seats grows, but the shares stay practically as they were.\n\n**What changed after the book:** the freeze was to end with the first census after 2026. Since 12 December 2026 the text says \"until the year 2051\". Inside a State the constituencies are drawn by a later census.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the shares of the States in the Lok Sabha after the Constitution (One Hundred and Seventh Amendment) Act, 2026, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Constitution no longer asks that the ratio between seats and population be the same for the States.",
+     "truth": false,
+     "why": "Article 81(2)(a) still asks for it, as far as practicable. Only States with up to six million people are left out. But until 2051 \"population\" here means the population at the census of **1971**."
+    },
+    {
+     "label": "2",
+     "text": "A State that has grown fast since 1971 has, as a rule, more people for each member than a State that has grown slowly.",
+     "truth": true,
+     "why": "The seats follow the old figures, while the people of today are not counted for this purpose."
+    },
+    {
+     "label": "3",
+     "text": "When the first delimitation adds half as many seats again, the States that have grown fast get a larger share of the House.",
+     "truth": false,
+     "why": "Every State gets the **same** increase of fifty per cent. The number of seats grows, but the shares stay practically as they were."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "2": true,
+     "3": true,
+     "count": 2
+    },
+    "d": {
+     "count": 1
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Same ratio for all States as far as practicable",
+    "basis": "Constitution of India (legislative.gov.in), Article 81(2)(a)",
+    "quote": "the ratio between that number and the population of the State is, so far as practicable, the same for all States"
+   },
+   {
+    "claim": "Small States are left out of this rule",
+    "basis": "Constitution of India (legislative.gov.in), Article 81(2), proviso",
+    "quote": "so long as the population of that State does not exceed six millions"
+   },
+   {
+    "claim": "1971 census until the year 2051 for the shares of the States; the latest published census for the constituencies",
+    "basis": "Constitution of India as amended by the Constitution (One Hundred and Seventh Amendment) Act, 2026, Article 81(3), proviso, and Article 82, third proviso",
+    "quote": "until the year 2051"
+   },
+   {
+    "claim": "Fifty per cent more seats for each State and Union territory",
+    "basis": "Constitution of India as amended by the Constitution (One Hundred and Seventh Amendment) Act, 2026, Article 334A(1), proviso",
+    "quote": "the number of seats allocated to each State and Union territory in the House of the People"
+   }
+  ]
+ },
+ {
+  "id": "n31-106",
+  "round": 2,
+  "point": "31.8",
+  "plan": "p31-106",
+  "idea": "What people called President's Rule in the Union territory of Jammu and Kashmir, up to 13 October 2024, did not rest on Article 356 but on the Act of 2019, which has other rules.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Until 13 October 2024 the Union territory of Jammu and Kashmir was under the rule of the President. With reference to this rule, consider the following statements:\n\n1. It rested on the Jammu and Kashmir Reorganisation Act, 2019, and not on Article 356.\n\n2. Under this Act the President could act even without a report of the Lieutenant Governor.\n\n3. Under this Act both Houses of Parliament had to approve the order again after six months.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The name was the same as in a State, but the **legal basis** was different.\n\n- **Statement 1: correct.** Article 356 is about a **State**. For this Union territory section 73 of the Act allows the President to suspend provisions of the Act.\n- **Statement 2: correct.** The section says: on a report of the Lieutenant Governor \"**or otherwise**\". Article 356 has the same words for a report of the Governor.\n- **Statement 3: not correct.** This is the rule of **Article 356**. Section 73 names no approval. The order holds for as long as the President thinks fit.\n\n**What changed after the book:** the rule of the President ended after the first election to the Assembly of the Union territory. For Delhi the rule on a failure of the constitutional machinery stands in the Constitution itself, in Article 239AB.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Until 13 October 2024 the Union territory of Jammu and Kashmir was under the rule of the President. With reference to this rule, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It rested on the Jammu and Kashmir Reorganisation Act, 2019, and not on Article 356.",
+     "truth": true,
+     "why": "Article 356 is about a **State**. For this Union territory section 73 of the Act allows the President to suspend provisions of the Act."
+    },
+    {
+     "label": "2",
+     "text": "Under this Act the President could act even without a report of the Lieutenant Governor.",
+     "truth": true,
+     "why": "The section says: on a report of the Lieutenant Governor \"**or otherwise**\". Article 356 has the same words for a report of the Governor."
+    },
+    {
+     "label": "3",
+     "text": "Under this Act both Houses of Parliament had to approve the order again after six months.",
+     "truth": false,
+     "why": "This is the rule of **Article 356**. Section 73 names no approval. The order holds for as long as the President thinks fit."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The President acts on a report of the Lieutenant Governor or otherwise and may suspend provisions of the Act for such period as he thinks fit; no approval is named",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019, section 73"
+   },
+   {
+    "claim": "President's rule ended on 13 October 2024; first elected government of the Union territory",
+    "basis": "All India Radio News, https://newsonair.gov.in/centre-revokes-presidents-rule-in-j-omar-abdullah-stakes-claim-to-form-government/"
+   },
+   {
+    "claim": "Article 356 speaks of a State",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(1)",
+    "quote": "a situation has arisen in which the Government of the State cannot be carried on"
+   },
+   {
+    "claim": "Delhi",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AB",
+    "quote": "Provision in case of failure of constitutional machinery"
+   }
+  ]
+ },
+ {
+  "id": "n31-107",
+  "round": 2,
+  "point": "31.1",
+  "plan": "p31-102",
+  "idea": "Even without any amendment some elections can be brought together: the law lets the notification come up to six months before a House ends, and an Assembly may be dissolved early. Nobody but an amendment can make a House live longer in normal times.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The election to a State Assembly is to be held together with the election to the Lok Sabha, without any amendment of the Constitution. Consider the following statements:\n\n1. If the term of the Assembly ends four months after that of the Lok Sabha, both elections can be called together.\n\n2. If the term of the Assembly has two years left, the Governor can dissolve it early on the advice of a Ministry that has a majority.\n\n3. If the term of the Assembly ends a year too early, Parliament can make it longer by a law, even if there is no National Emergency.\n\n4. The Election Commission can end the term of the Assembly early by an order of its own.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Without an amendment the life of a House can be made **shorter**, but in normal times not **longer**.\n\n- **Statement 1: correct.** The Representation of the People Act, 1951 lets the notification for an election be issued up to **six months** before the term of the House ends.\n- **Statement 2: correct.** An Assembly lasts five years \"unless sooner dissolved\" (Article 172). The Governor dissolves it under Article 174.\n- **Statement 3: not correct.** Five years \"and no longer\", says Article 172. A law can extend the term **only during a National Emergency**.\n- **Statement 4: not correct.** It recommends the dates and conducts the elections. It has **no power** to end the life of a House.\n\nThis is one reason why the Bill of 2024 on holding all elections together is a Bill to **amend the Constitution**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The election to a State Assembly is to be held together with the election to the Lok Sabha, without any amendment of the Constitution. Consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If the term of the Assembly ends four months after that of the Lok Sabha, both elections can be called together.",
+     "truth": true,
+     "why": "The Representation of the People Act, 1951 lets the notification for an election be issued up to **six months** before the term of the House ends."
+    },
+    {
+     "label": "2",
+     "text": "If the term of the Assembly has two years left, the Governor can dissolve it early on the advice of a Ministry that has a majority.",
+     "truth": true,
+     "why": "An Assembly lasts five years \"unless sooner dissolved\" (Article 172). The Governor dissolves it under Article 174."
+    },
+    {
+     "label": "3",
+     "text": "If the term of the Assembly ends a year too early, Parliament can make it longer by a law, even if there is no National Emergency.",
+     "truth": false,
+     "why": "Five years \"and no longer\", says Article 172. A law can extend the term **only during a National Emergency**."
+    },
+    {
+     "label": "4",
+     "text": "The Election Commission can end the term of the Assembly early by an order of its own.",
+     "truth": false,
+     "why": "It recommends the dates and conducts the elections. It has **no power** to end the life of a House."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No notification earlier than six months before the term of the House ends; dates recommended by the Election Commission",
+    "basis": "Representation of the People Act, 1951, sections 14(2) and 15(2) with their provisos"
+   },
+   {
+    "claim": "Five years and no longer; extension only during a Proclamation of Emergency",
+    "basis": "Constitution of India (legislative.gov.in), Article 172(1)",
+    "quote": "unless sooner dissolved, shall continue for five years from the date appointed for its first meeting and no longer"
+   },
+   {
+    "claim": "Extension by law",
+    "basis": "Constitution of India (legislative.gov.in), Article 172(1), proviso",
+    "quote": "while a Proclamation of Emergency is in operation, be extended by Parliament by law"
+   },
+   {
+    "claim": "Dissolution by the Governor",
+    "basis": "Constitution of India (legislative.gov.in), Article 174(2)(b)",
+    "quote": "dissolve the Legislative Assembly"
+   }
+  ]
+ },
+ {
+  "id": "n31-108",
+  "round": 2,
+  "point": "31.9",
+  "plan": "p31-115",
+  "idea": "To make an offence a civil wrong does not make the act lawful: in the law of 2026 on many central Acts prison and fine by a court often give way to a money penalty, sometimes after an advice and a warning.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The Jan Vishwas (Amendment of Provisions) Act, 2026 changed the punishments in many central Acts. With reference to this Act, consider the following statements:\n\n1. For some breaches it provides first a written advice, then a warning, and a penalty only for later breaches.\n\n2. Where a penalty takes the place of imprisonment, the act itself becomes lawful.\n\n3. It left no imprisonment in the provisions that it changed.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "To take an act out of the **criminal law** does not mean to **allow** it.\n\n- **Statement 1: correct.** The amended Apprentices Act, 1961 is an example. An employer who breaks certain duties first gets an **advisory** and thirty days to comply.\n- **Statement 2: not correct.** It stays **forbidden**. Only the consequence changes: an officer imposes a sum of money, and there is no criminal trial.\n- **Statement 3: not correct.** Imprisonment remains in some of them. An example is **fraud** in the sale of court-fee stamps under the Court-fees Act, 1870: up to six months.\n\n**What changed after the book:** the first law of this kind is of 2023. The Act of 2026 comes into force part by part. The changes in the Apprentices Act apply since 22 June 2026, those in the Court-fees Act since 8 July 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Jan Vishwas (Amendment of Provisions) Act, 2026 changed the punishments in many central Acts. With reference to this Act, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "For some breaches it provides first a written advice, then a warning, and a penalty only for later breaches.",
+     "truth": true,
+     "why": "The amended Apprentices Act, 1961 is an example. An employer who breaks certain duties first gets an **advisory** and thirty days to comply."
+    },
+    {
+     "label": "2",
+     "text": "Where a penalty takes the place of imprisonment, the act itself becomes lawful.",
+     "truth": false,
+     "why": "It stays **forbidden**. Only the consequence changes: an officer imposes a sum of money, and there is no criminal trial."
+    },
+    {
+     "label": "3",
+     "text": "It left no imprisonment in the provisions that it changed.",
+     "truth": false,
+     "why": "Imprisonment remains in some of them. An example is **fraud** in the sale of court-fee stamps under the Court-fees Act, 1870: up to six months."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Apprentices Act: advisory for the first contravention, warning for the second, penalty for every subsequent one",
+    "basis": "Jan Vishwas (Amendment of Provisions) Act, 2026, https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf, Schedule, item 29"
+   },
+   {
+    "claim": "Court-fees Act: imprisonment up to six months for fraudulent intent, a penalty imposed by an adjudicating officer without it",
+    "basis": "Jan Vishwas (Amendment of Provisions) Act, 2026, https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf, Schedule, item 1"
+   },
+   {
+    "claim": "Different dates may be appointed for different Acts",
+    "basis": "Jan Vishwas (Amendment of Provisions) Act, 2026, https://prsindia.org/files/bills_acts/bills_parliament/2026/Jan_Vishwas_Act_2026.pdf, section 1(2)"
+   },
+   {
+    "claim": "The changes in the Apprentices Act in force since 22 June 2026",
+    "basis": "Notification S.O. 3185(E) of 17 June 2026, https://egazette.gov.in/WriteReadData/2026/273574.pdf"
+   },
+   {
+    "claim": "The changes in the Court-fees Act in force since 8 July 2026",
+    "basis": "Notification S.O. 3347(E), https://egazette.gov.in/WriteReadData/2026/273748.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n31-109",
+  "round": 2,
+  "point": "31.1",
+  "plan": "p31-111",
+  "idea": "The Bill of 2024 on simultaneous elections works slowly: nothing happens until a new Lok Sabha meets and the President names the day; and a House elected in between is a new House, not the old one going on.",
+  "note": "t31-2",
+  "asOf": "2026-12-26",
+  "stem": "The Constitution (One Hundred and Twenty-ninth Amendment) Bill, 2024 is about holding the elections to the Lok Sabha and to all Legislative Assemblies together. With reference to the Bill as introduced in the Lok Sabha on 17 December 2024, consider the following statements:\n\n1. All Legislative Assemblies would be dissolved on the day on which the amendment comes into force.\n\n2. An Assembly elected after the appointed date would end when the full term of the Lok Sabha ends, even if it had not completed five years.\n\n3. If the Lok Sabha were dissolved early, the next one would count as the old House going on, so that its pending Bills would not lapse.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Bill shortens the **later** Assemblies. It does not cut off those that sit when it begins to apply.\n\n- **Statement 1: not correct.** The new rule begins on an **appointed date**. The President may name it on the day on which a newly elected Lok Sabha first sits. The Bill does not dissolve any sitting Assembly on that day.\n- **Statement 2: correct.** This is how the terms would be brought into line: the later Assemblies get a **shorter term**. An early dissolution of the Lok Sabha would not end them.\n- **Statement 3: not correct.** The new House would serve only the rest of the term. But the Bill says that it is **no continuation** of the old House, and that all consequences of a dissolution apply.\n\nIn December 2026 the Bill is still with a Joint Committee of Parliament. It is not law.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Constitution (One Hundred and Twenty-ninth Amendment) Bill, 2024 is about holding the elections to the Lok Sabha and to all Legislative Assemblies together. With reference to the Bill as introduced in the Lok Sabha on 17 December 2024, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "All Legislative Assemblies would be dissolved on the day on which the amendment comes into force.",
+     "truth": false,
+     "why": "The new rule begins on an **appointed date**. The President may name it on the day on which a newly elected Lok Sabha first sits. The Bill does not dissolve any sitting Assembly on that day."
+    },
+    {
+     "label": "2",
+     "text": "An Assembly elected after the appointed date would end when the full term of the Lok Sabha ends, even if it had not completed five years.",
+     "truth": true,
+     "why": "This is how the terms would be brought into line: the later Assemblies get a **shorter term**. An early dissolution of the Lok Sabha would not end them."
+    },
+    {
+     "label": "3",
+     "text": "If the Lok Sabha were dissolved early, the next one would count as the old House going on, so that its pending Bills would not lapse.",
+     "truth": false,
+     "why": "The new House would serve only the rest of the term. But the Bill says that it is **no continuation** of the old House, and that all consequences of a dissolution apply."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Appointed date by notification on the first sitting after a general election; Assemblies elected after it end on the expiry of the full term of the Lok Sabha",
+    "basis": "Constitution (One Hundred and Twenty-ninth Amendment) Bill, 2024, as introduced on 17 December 2024, https://prsindia.org/billtrack/the-constitution-one-hundred-and-twenty-ninth-amendment-bill-2024, clause 2, Article 82A(1) and (2)"
+   },
+   {
+    "claim": "A Lok Sabha elected for the unexpired term is no continuation; all consequences of dissolution apply",
+    "basis": "Constitution (One Hundred and Twenty-ninth Amendment) Bill, 2024, as introduced on 17 December 2024, https://prsindia.org/billtrack/the-constitution-one-hundred-and-twenty-ninth-amendment-bill-2024, clause 3, Article 83(5) and (6)"
+   },
+   {
+    "claim": "With a Joint Committee since 19 December 2024; page read on 26 December 2026",
+    "basis": "PRS, https://prsindia.org/billtrack/the-constitution-one-hundred-and-twenty-ninth-amendment-bill-2024"
+   }
+  ]
+ }
+]

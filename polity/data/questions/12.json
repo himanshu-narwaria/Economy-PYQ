@@ -1,0 +1,2540 @@
+[
+ {
+  "id": "n12-1",
+  "point": "12.1",
+  "stem": "With reference to a Proclamation of Emergency under Article 352 of the Constitution, consider the following statements:\n\n1. The President can issue it only after war, external aggression or armed rebellion has actually begun.\n\n2. A Proclamation can be issued on one ground while an earlier Proclamation on another ground is still in operation.\n\n3. If the Lok Sabha is dissolved and only the Rajya Sabha has approved the Proclamation, it can continue until thirty days after the new Lok Sabha first sits.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Article 352 lets the Union act early, but keeps the Proclamation under the control of Parliament.\n\n- **Statement 1: not correct.** The Explanation to Article 352(1) allows it before the actual occurrence, if the President is satisfied that there is \"imminent danger\".\n- **Statement 2: correct.** Article 352(9) allows different Proclamations on different grounds at the same time.\n- **Statement 3: correct.** This is the proviso to Article 352(4). To continue after these thirty days, the Proclamation needs the approval of the new Lok Sabha.\n\nIn all cases the Union Cabinet must first give its decision to the President in writing.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a Proclamation of Emergency under Article 352 of the Constitution, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The President can issue it only after war, external aggression or armed rebellion has actually begun.",
+     "truth": false,
+     "why": "The Explanation to Article 352(1) allows it before the actual occurrence, if the President is satisfied that there is \"imminent danger\"."
+    },
+    {
+     "label": "2",
+     "text": "A Proclamation can be issued on one ground while an earlier Proclamation on another ground is still in operation.",
+     "truth": true,
+     "why": "Article 352(9) allows different Proclamations on different grounds at the same time."
+    },
+    {
+     "label": "3",
+     "text": "If the Lok Sabha is dissolved and only the Rajya Sabha has approved the Proclamation, it can continue until thirty days after the new Lok Sabha first sits.",
+     "truth": true,
+     "why": "This is the proviso to Article 352(4). To continue after these thirty days, the Proclamation needs the approval of the new Lok Sabha."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A Proclamation can be made before the actual occurrence if there is imminent danger.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(1), Explanation",
+    "quote": "may be made before the actual occurrence of war or of any such aggression or rebellion"
+   },
+   {
+    "claim": "Different Proclamations can be issued on different grounds.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(9)",
+    "quote": "the power to issue different Proclamations on different grounds"
+   },
+   {
+    "claim": "If only the Rajya Sabha has approved it, it ceases thirty days after the new Lok Sabha first sits.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(4), proviso",
+    "quote": "shall cease to operate at the expiration of thirty days from the date on which the House of the People first sits after its reconstitution"
+   },
+   {
+    "claim": "The Cabinet's decision must be communicated in writing.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(3)",
+    "quote": "has been communicated to him in writing"
+   }
+  ]
+ },
+ {
+  "id": "n12-2",
+  "point": "12.2",
+  "stem": "With reference to the effects of a Proclamation of Emergency on the relations between the Union and the States, consider the following statements:\n\n1. The Union can give directions to a State on the manner in which its executive power is to be used.\n\n2. The President can by order change how the provisions of Articles 268 to 279 on the sharing of taxes apply.\n\n3. Such an order of the President cannot run beyond the end of the financial year in which the Proclamation ceases to operate.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A National Emergency touches three parts of federal life: law-making (Article 250), executive power (Article 353) and money (Article 354).\n\n- **Statement 1: correct.** Article 353(a) allows this. In normal times the Union can direct a State only on the matters named in the Constitution.\n- **Statement 2: correct.** Article 354 allows such exceptions and modifications. The order is to be laid before each House of Parliament.\n- **Statement 3: correct.** Article 354(1) sets this outer limit.\n\nThese Articles do not remove the Government of a State. They let the Union tell it how to use its power.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the effects of a Proclamation of Emergency on the relations between the Union and the States, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Union can give directions to a State on the manner in which its executive power is to be used.",
+     "truth": true,
+     "why": "Article 353(a) allows this. In normal times the Union can direct a State only on the matters named in the Constitution."
+    },
+    {
+     "label": "2",
+     "text": "The President can by order change how the provisions of Articles 268 to 279 on the sharing of taxes apply.",
+     "truth": true,
+     "why": "Article 354 allows such exceptions and modifications. The order is to be laid before each House of Parliament."
+    },
+    {
+     "label": "3",
+     "text": "Such an order of the President cannot run beyond the end of the financial year in which the Proclamation ceases to operate.",
+     "truth": true,
+     "why": "Article 354(1) sets this outer limit."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Union can direct any State on the manner of using its executive power.",
+    "basis": "Constitution of India (legislative.gov.in), Article 353(a)",
+    "quote": "as to the manner in which the executive power thereof is to be exercised"
+   },
+   {
+    "claim": "The President can modify Articles 268 to 279 by order.",
+    "basis": "Constitution of India (legislative.gov.in), Article 354(1)",
+    "quote": "all or any of the provisions of articles 268 to 279"
+   },
+   {
+    "claim": "The order cannot extend beyond the financial year in which the Proclamation ceases.",
+    "basis": "Constitution of India (legislative.gov.in), Article 354(1)",
+    "quote": "not extending in any case beyond the expiration of the financial year in which such Proclamation ceases to operate"
+   },
+   {
+    "claim": "The order is to be laid before each House of Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 354(2)",
+    "quote": "shall, as soon as may be after it is made, be laid before each House of Parliament"
+   },
+   {
+    "claim": "Parliament can make laws on the State List during such a Proclamation.",
+    "basis": "Constitution of India (legislative.gov.in), Article 250(1)",
+    "quote": "any of the matters enumerated in the State List"
+   }
+  ]
+ },
+ {
+  "id": "n12-3",
+  "point": "12.2",
+  "stem": "A Proclamation of Emergency is issued only on the ground of armed rebellion. Two lawyers discuss what happens to the freedoms in Article 19 of the Constitution.\n\n'X' says that the President may, by an order under Article 359, suspend the right to go to a court to enforce Article 19.\n\n'Y' says that no order is needed, because under Article 358 the Proclamation itself lifts the limits that Article 19 puts on the State.\n\nWho is right?",
+  "options": {
+   "a": "Only 'X'",
+   "b": "Only 'Y'",
+   "c": "Both 'X' and 'Y'",
+   "d": "Neither 'X' nor 'Y'"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The **ground** of the Proclamation decides this question. Article 358 works by itself, but since the 44th Amendment only when the threat is from **war or external aggression**. It does not work for armed rebellion, so 'Y' is wrong.\n\n'X' is right. Article 359 applies to a Proclamation on any ground. It lets the President, by order, suspend the right to move a court for the rights in Part III that the order names. Only Articles 20 and 21 are kept out of its reach, so the order can name Article 19. The order may cover the whole of India or a part, and it is to be laid before each House of Parliament.",
+  "facts": [
+   {
+    "claim": "Article 358 works only when the threat is from war or external aggression.",
+    "basis": "Constitution of India (legislative.gov.in), Article 358(1)",
+    "quote": "is threatened by war or by external aggression is in operation"
+   },
+   {
+    "claim": "An order under Article 359 can cover the rights in Part III except Articles 20 and 21.",
+    "basis": "Constitution of India (legislative.gov.in), Article 359(1)",
+    "quote": "the rights conferred by Part III (except articles 20 and 21)"
+   },
+   {
+    "claim": "The order can extend to the whole or any part of India.",
+    "basis": "Constitution of India (legislative.gov.in), Article 359(2)",
+    "quote": "may extend to the whole or any part of the territory of India"
+   },
+   {
+    "claim": "The order is to be laid before each House.",
+    "basis": "Constitution of India (legislative.gov.in), Article 359(3)",
+    "quote": "shall, as soon as may be after it is made, be laid before each House of Parliament"
+   },
+   {
+    "claim": "The words on war and external aggression came with the 44th Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 358, footnote",
+    "quote": "for \"While a Proclamation of Emergency is in operation\""
+   }
+  ]
+ },
+ {
+  "id": "n12-4",
+  "point": "12.7",
+  "stem": "Consider the following information:\n\n|  | Proclamation | Majority needed in each House to approve it | Effect on Article 19 |\n| --- | --- | --- | --- |\n| 1. | National Emergency on the ground of war (Article 352) | Special majority | Article 19 stops limiting the power of the State |\n| 2. | President's Rule (Article 356) | Simple majority | None |\n| 3. | Financial Emergency (Article 360) | Special majority | None |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Only a National Emergency needs a special majority for approval, and only a National Emergency can affect Fundamental Rights.\n\n- **Row 1: correct.** Article 352(6) asks for a majority of the total membership and two-thirds of the members present and voting. Under Article 358 the effect on Article 19 comes by itself.\n- **Row 2: correct.** Article 356 names no special majority, so a majority of the members present and voting is enough (Article 100). It does not touch Fundamental Rights.\n- **Row 3: not correct.** The last column is right. But Article 360(2) names no special majority, so a simple majority is enough here too.\n\nArticle 358 works only for war or external aggression, not for armed rebellion.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "National Emergency on the ground of war (Article 352) – Special majority – Article 19 stops limiting the power of the State",
+     "truth": true,
+     "why": "Article 352(6) asks for a majority of the total membership and two-thirds of the members present and voting. Under Article 358 the effect on Article 19 comes by itself."
+    },
+    {
+     "label": "2",
+     "text": "President's Rule (Article 356) – Simple majority – None",
+     "truth": true,
+     "why": "Article 356 names no special majority, so a majority of the members present and voting is enough (Article 100). It does not touch Fundamental Rights."
+    },
+    {
+     "label": "3",
+     "text": "Financial Emergency (Article 360) – Special majority – None",
+     "truth": false,
+     "why": "The last column is right. But Article 360(2) names no special majority, so a simple majority is enough here too."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Proclamation",
+    "Majority needed in each House to approve it",
+    "Effect on Article 19"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "A National Emergency needs a majority of the total membership and two-thirds of those present and voting.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(6)",
+    "quote": "only by a majority of the total membership of that House and by a majority of not less than two-thirds"
+   },
+   {
+    "claim": "During an Emergency on the ground of war or external aggression, Article 19 does not restrict the State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 358(1)",
+    "quote": "nothing in article 19 shall restrict the power of the State"
+   },
+   {
+    "claim": "Questions are decided by a majority of members present and voting unless the Constitution provides otherwise.",
+    "basis": "Constitution of India (legislative.gov.in), Article 100(1)",
+    "quote": "determined by a majority of votes of the members present and voting"
+   },
+   {
+    "claim": "President's Rule needs resolutions of both Houses; no special majority is named.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(3)",
+    "quote": "it has been approved by resolutions of both Houses"
+   },
+   {
+    "claim": "A Financial Emergency needs resolutions of both Houses; no special majority is named.",
+    "basis": "Constitution of India (legislative.gov.in), Article 360(2)(c)",
+    "quote": "approved by resolutions of both Houses of Parliament"
+   }
+  ]
+ },
+ {
+  "id": "n12-5",
+  "point": "12.3",
+  "asOf": "2026-12-26",
+  "stem": "President's Rule has continued in State 'P' for one year. No Proclamation of Emergency under Article 352 is in operation anywhere in India. The Election Commission certifies that elections to the Assembly cannot be held for the next six months. Can Parliament extend President's Rule under Article 356?",
+  "options": {
+   "a": "Yes, because the certificate of the Election Commission is enough",
+   "b": "Yes, if each House passes the resolution by a special majority",
+   "c": "No, because a Proclamation of Emergency must also be in operation",
+   "d": "No, because President's Rule can never go on for more than one year"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Beyond one year, Article 356(5) sets **two conditions, and both must be met**. First, a Proclamation of Emergency must be in operation in the whole of India, or in the whole or any part of the State. Second, the Election Commission must certify that President's Rule is necessary because of difficulties in holding elections to the Assembly. Here the first condition is missing.\n\nNo special majority can replace a missing condition, and Article 356 asks for none. One year is not the outer limit: if both conditions are met, President's Rule can be extended by six months at a time, up to three years in all. The Sarkaria Commission wanted the word \"and\" between the two conditions to become \"or\".",
+  "facts": [
+   {
+    "claim": "Beyond one year a Proclamation of Emergency must be in operation.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(5)(a)",
+    "quote": "a Proclamation of Emergency is in operation, in the whole of India or, as the case may be, in the whole or any part of the State"
+   },
+   {
+    "claim": "The Election Commission must also certify difficulties in holding elections.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(5)(b)",
+    "quote": "is necessary on account of difficulties in holding general elections to the Legislative Assembly"
+   },
+   {
+    "claim": "The outer limit is three years.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(4)",
+    "quote": "no such Proclamation shall in any case remain in force for more than three years"
+   },
+   {
+    "claim": "The Sarkaria Commission recommended \"or\" in place of \"and\".",
+    "basis": "Sarkaria Commission Report, chapter VI, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERVI.pdf (recommendation 6.8.12)"
+   }
+  ]
+ },
+ {
+  "id": "n12-6",
+  "point": "12.8",
+  "stem": "With reference to the ruling of the Supreme Court in S.R. Bommai v. Union of India (1994) on Article 356, consider the following statements:\n\n1. If the Court strikes down the Proclamation, it has the power to bring back the dismissed Government.\n\n2. Article 74(2) prevents the Court from asking the Union for the material on which the President acted.\n\n3. The Court will examine whether the material before the President was correct and adequate.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There are two correct statements, that include statement 1.",
+   "b": "There are two correct statements, that are statements 2 and 3.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Proclamation is open to judicial review, but the review has limits.\n\n- **Statement 1: correct.** The Court can restore the Government to office and revive the Legislative Assembly, even if it was dissolved.\n- **Statement 2: not correct.** Article 74(2) bars only the question of what advice the Ministers gave. The material on which the advice rested is not part of the advice.\n- **Statement 3: not correct.** The Court looks only at whether the material was relevant to the action. It does not go into its correctness or its adequacy.\n\nA Proclamation can be struck down if it is mala fide (made in bad faith) or based on wholly irrelevant grounds.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the ruling of the Supreme Court in S.R. Bommai v. Union of India (1994) on Article 356, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If the Court strikes down the Proclamation, it has the power to bring back the dismissed Government.",
+     "truth": true,
+     "why": "The Court can restore the Government to office and revive the Legislative Assembly, even if it was dissolved."
+    },
+    {
+     "label": "2",
+     "text": "Article 74(2) prevents the Court from asking the Union for the material on which the President acted.",
+     "truth": false,
+     "why": "Article 74(2) bars only the question of what advice the Ministers gave. The material on which the advice rested is not part of the advice."
+    },
+    {
+     "label": "3",
+     "text": "The Court will examine whether the material before the President was correct and adequate.",
+     "truth": false,
+     "why": "The Court looks only at whether the material was relevant to the action. It does not go into its correctness or its adequacy."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "count": 2
+    },
+    "b": {
+     "2": true,
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Court can restore the dismissed Government and revive the Assembly.",
+    "basis": "S.R. Bommai v. Union of India, 11 March 1994, https://indiankanoon.org/doc/60799/ (paragraph 434, conclusion 8)"
+   },
+   {
+    "claim": "Article 74(2) bars an inquiry into the advice, not into the material.",
+    "basis": "S.R. Bommai v. Union of India, 11 March 1994, https://indiankanoon.org/doc/60799/ (paragraph 434, conclusion 6)"
+   },
+   {
+    "claim": "The Court does not go into the correctness or adequacy of the material, only its relevance.",
+    "basis": "S.R. Bommai v. Union of India, 11 March 1994, https://indiankanoon.org/doc/60799/ (paragraph 434, conclusion 7)"
+   },
+   {
+    "claim": "The advice of Ministers cannot be inquired into in any court.",
+    "basis": "Constitution of India (legislative.gov.in), Article 74(2)",
+    "quote": "shall not be inquired into in any court"
+   }
+  ]
+ },
+ {
+  "id": "n12-7",
+  "point": "12.4",
+  "stem": "A Proclamation under Article 356 dismisses the Government of a State. Parliament does not approve it within two months, and it lapses. Going by S.R. Bommai v. Union of India (1994), consider the following statements:\n\n1. The dismissed Government comes back to office.\n\n2. The laws made under the Proclamation during these two months become void.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The approval of both Houses within two months decides the fate of the dismissed Government.\n\n- **Statement 1: correct.** It revives, and an Assembly that was kept in suspended animation becomes active again.\n- **Statement 2: not correct.** The Proclamation lapses but is not treated as invalid from its start. Laws made and acts done under it stay valid, but the State can review, repeal or change them.\n\nIf both Houses do approve the Proclamation, the old Government does not come back when President's Rule ends.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A Proclamation under Article 356 dismisses the Government of a State. Parliament does not approve it within two months, and it lapses. Going by S.R. Bommai v. Union of India (1994), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The dismissed Government comes back to office.",
+     "truth": true,
+     "why": "It revives, and an Assembly that was kept in suspended animation becomes active again."
+    },
+    {
+     "label": "2",
+     "text": "The laws made under the Proclamation during these two months become void.",
+     "truth": false,
+     "why": "The Proclamation lapses but is not treated as invalid from its start. Laws made and acts done under it stay valid, but the State can review, repeal or change them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "If the Proclamation is not approved, the dismissed Government revives and the suspended Assembly is reactivated.",
+    "basis": "S.R. Bommai v. Union of India, 11 March 1994, https://indiankanoon.org/doc/60799/ (paragraph 434, conclusion 5(a))"
+   },
+   {
+    "claim": "Acts done and laws passed in the two months do not become illegal or void.",
+    "basis": "S.R. Bommai v. Union of India, 11 March 1994, https://indiankanoon.org/doc/60799/ (paragraph 434, conclusion 5(a))"
+   },
+   {
+    "claim": "If both Houses approve it, the Government does not revive when the Proclamation ends.",
+    "basis": "S.R. Bommai v. Union of India, 11 March 1994, https://indiankanoon.org/doc/60799/ (paragraph 434, conclusion 5(b))"
+   },
+   {
+    "claim": "The Proclamation lapses after two months without approval.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(3)",
+    "quote": "cease to operate at the expiration of two months unless before the expiration of that period it has been approved"
+   }
+  ]
+ },
+ {
+  "id": "n12-8",
+  "point": "12.1",
+  "stem": "Consider the following features of Article 352 of the Constitution:\n\n1. The Proclamation may be limited to a part of India.\n\n2. The Union Cabinet must send its decision to the President in writing.\n\n3. Both Houses must approve the continuance of the Proclamation every six months.\n\n4. \"Armed rebellion\" is one of the grounds.\n\nWhich of the above were brought in by the Constitution (44th Amendment) Act, 1978?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2, 3 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The 44th Amendment came after the Emergency of 1975 to 1977. It added safeguards.\n\n- **Item 1: not brought in by it.** The 42nd Amendment (1976) added the words that allow this.\n- **Item 2: brought in by the 44th Amendment.** The 44th Amendment put this in clause (3). The Cabinet means the Prime Minister and the other Ministers of Cabinet rank.\n- **Item 3: brought in by the 44th Amendment.** The 44th Amendment put this in clause (5).\n- **Item 4: brought in by the 44th Amendment.** The 44th Amendment put these words in place of \"internal disturbance\".\n\nIt also gave the Lok Sabha the power to end the Proclamation by a resolution (clause 7).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following features of Article 352 of the Constitution:",
+   "ask": "Which of the above were brought in by the Constitution (44th Amendment) Act, 1978?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Proclamation may be limited to a part of India.",
+     "truth": false,
+     "why": "The 42nd Amendment (1976) added the words that allow this."
+    },
+    {
+     "label": "2",
+     "text": "The Union Cabinet must send its decision to the President in writing.",
+     "truth": true,
+     "why": "The 44th Amendment put this in clause (3). The Cabinet means the Prime Minister and the other Ministers of Cabinet rank."
+    },
+    {
+     "label": "3",
+     "text": "Both Houses must approve the continuance of the Proclamation every six months.",
+     "truth": true,
+     "why": "The 44th Amendment put this in clause (5)."
+    },
+    {
+     "label": "4",
+     "text": "\"Armed rebellion\" is one of the grounds.",
+     "truth": true,
+     "why": "The 44th Amendment put these words in place of \"internal disturbance\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The 42nd Amendment allowed a Proclamation for a part of India.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(1), footnote",
+    "quote": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 48"
+   },
+   {
+    "claim": "The Cabinet's decision must be in writing.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(3)",
+    "quote": "that such a Proclamation may be issued has been communicated to him in writing"
+   },
+   {
+    "claim": "The Proclamation continues for six months at a time.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(5)",
+    "quote": "continue in force for a further period of six months from the date on which it would otherwise have ceased to operate under this clause"
+   },
+   {
+    "claim": "Clauses (2) to (8) in their present form came from section 37 of the 44th Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352, footnote",
+    "quote": "ibid., for cls. (2), (2A) and (3)"
+   },
+   {
+    "claim": "\"Armed rebellion\" replaced \"internal disturbance\".",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(1), footnote",
+    "quote": "Subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 37, for \"internal disturbance\""
+   }
+  ]
+ },
+ {
+  "id": "n12-9",
+  "point": "12.3",
+  "asOf": "2026-12-26",
+  "stem": "With reference to what the Sarkaria Commission recommended on the use of Article 356, consider the following statements:\n\n1. The Legislative Assembly of the State should be dissolved along with the issue of the Proclamation.\n\n2. The State should normally be warned first, and its explanation should be taken into account.\n\n3. The report of the Governor should be kept confidential.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "3 only",
+   "c": "2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Commission treated Article 356 as a last resort, to be used very sparingly.\n\n- **Statement 1: not correct.** The Commission said that the Assembly should not be dissolved before the Proclamation has been laid before Parliament and Parliament has had an opportunity to consider it.\n- **Statement 2: correct.** The warning should say in specific terms that the State is not being governed as the Constitution requires. An exception is a situation so urgent that delay would be disastrous.\n- **Statement 3: not correct.** It should be a \"speaking document\" with all material facts and grounds, and it should be published in full in the media.\n\nIf external aggression or internal disturbance is the cause, the Union should first exhaust its other courses under Article 355.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to what the Sarkaria Commission recommended on the use of Article 356, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Legislative Assembly of the State should be dissolved along with the issue of the Proclamation.",
+     "truth": false,
+     "why": "The Commission said that the Assembly should not be dissolved before the Proclamation has been laid before Parliament and Parliament has had an opportunity to consider it."
+    },
+    {
+     "label": "2",
+     "text": "The State should normally be warned first, and its explanation should be taken into account.",
+     "truth": true,
+     "why": "The warning should say in specific terms that the State is not being governed as the Constitution requires. An exception is a situation so urgent that delay would be disastrous."
+    },
+    {
+     "label": "3",
+     "text": "The report of the Governor should be kept confidential.",
+     "truth": false,
+     "why": "It should be a \"speaking document\" with all material facts and grounds, and it should be published in full in the media."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Assembly should not be dissolved before Parliament has had an opportunity to consider the Proclamation.",
+    "basis": "Sarkaria Commission Report, chapter VI, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERVI.pdf (recommendation 6.8.06)"
+   },
+   {
+    "claim": "A warning should be issued to the errant State and its explanation taken into account.",
+    "basis": "Sarkaria Commission Report, chapter VI, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERVI.pdf (recommendation 6.8.02)"
+   },
+   {
+    "claim": "The Governor's report should be a speaking document and be given wide publicity in full.",
+    "basis": "Sarkaria Commission Report, chapter VI, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERVI.pdf (recommendations 6.8.09 and 6.8.10)"
+   },
+   {
+    "claim": "Article 356 should be used very sparingly; in a case of external aggression or internal disturbance the courses under Article 355 should be exhausted first.",
+    "basis": "Sarkaria Commission Report, chapter VI, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERVI.pdf (recommendations 6.8.01 and 6.8.03)"
+   }
+  ]
+ },
+ {
+  "id": "n12-10",
+  "point": "12.5",
+  "stem": "With reference to a Financial Emergency under Article 360 of the Constitution, consider the following statements:\n\n1. It can be proclaimed when the financial stability or credit of only a part of India is threatened.\n\n2. Once both Houses have approved the Proclamation, the Article fixes no period after which they must approve it again.\n\n3. The Union can direct that Money Bills passed by the Legislature of a State be reserved for the President.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that are statements 1 and 3.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Article 360 gives the Union control over the money matters of the States, and it is easier to keep in force than the other two Emergencies.\n\n- **Statement 1: correct.** Article 360(1) speaks of India \"or of any part of the territory thereof\".\n- **Statement 2: correct.** Unlike Articles 352 and 356, it has no six-monthly renewal and no outer limit. A later Proclamation can revoke it.\n- **Statement 3: correct.** Article 360(4) allows such a direction for all Money Bills and for other Bills to which Article 207 applies.\n\nThe first approval must come from both Houses within two months.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a Financial Emergency under Article 360 of the Constitution, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It can be proclaimed when the financial stability or credit of only a part of India is threatened.",
+     "truth": true,
+     "why": "Article 360(1) speaks of India \"or of any part of the territory thereof\"."
+    },
+    {
+     "label": "2",
+     "text": "Once both Houses have approved the Proclamation, the Article fixes no period after which they must approve it again.",
+     "truth": true,
+     "why": "Unlike Articles 352 and 356, it has no six-monthly renewal and no outer limit. A later Proclamation can revoke it."
+    },
+    {
+     "label": "3",
+     "text": "The Union can direct that Money Bills passed by the Legislature of a State be reserved for the President.",
+     "truth": true,
+     "why": "Article 360(4) allows such a direction for all Money Bills and for other Bills to which Article 207 applies."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The threat can be to the financial stability or credit of any part of India.",
+    "basis": "Constitution of India (legislative.gov.in), Article 360(1)",
+    "quote": "the financial stability or credit of India or of any part of the territory thereof is threatened"
+   },
+   {
+    "claim": "It can be revoked or varied by a later Proclamation.",
+    "basis": "Constitution of India (legislative.gov.in), Article 360(2)(a)",
+    "quote": "may be revoked or varied by a subsequent Proclamation"
+   },
+   {
+    "claim": "Money Bills of a State can be required to be reserved for the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 360(4)(a)(ii)",
+    "quote": "to be reserved for the consideration of the President after they are passed by the Legislature of the State"
+   },
+   {
+    "claim": "It lapses after two months unless both Houses approve it.",
+    "basis": "Constitution of India (legislative.gov.in), Article 360(2)(c)",
+    "quote": "shall cease to operate at the expiration of two months"
+   }
+  ]
+ },
+ {
+  "id": "n12-11",
+  "point": "12.2",
+  "stem": "With reference to the Legislatures of the States during a National Emergency, consider the following statements:\n\n1. The Legislative Assemblies of the States stand suspended.\n\n2. The State Legislatures lose the power to make laws on the subjects in the State List.\n\n3. The Proclamation by itself adds one year to the term of the Legislative Assemblies.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "A National Emergency gives Parliament and the Union Government more power. It does not close down the States.\n\n- **Statement 1: not correct.** Article 352 does not touch the State Governments or the Assemblies. Both can be put aside in a State under Article 356, not under Article 352.\n- **Statement 2: not correct.** Parliament gains this power too, but Article 251 says that Article 250 does not restrict the power of the State Legislatures.\n- **Statement 3: not correct.** An extension needs a law of Parliament. It is for not more than one year at a time, and it ends at the latest six months after the Proclamation ceases (Article 172).\n\nIf a State law conflicts with a law that Parliament makes under Article 250, the law of Parliament prevails.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Legislatures of the States during a National Emergency, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Legislative Assemblies of the States stand suspended.",
+     "truth": false,
+     "why": "Article 352 does not touch the State Governments or the Assemblies. Both can be put aside in a State under Article 356, not under Article 352."
+    },
+    {
+     "label": "2",
+     "text": "The State Legislatures lose the power to make laws on the subjects in the State List.",
+     "truth": false,
+     "why": "Parliament gains this power too, but Article 251 says that Article 250 does not restrict the power of the State Legislatures."
+    },
+    {
+     "label": "3",
+     "text": "The Proclamation by itself adds one year to the term of the Legislative Assemblies.",
+     "truth": false,
+     "why": "An extension needs a law of Parliament. It is for not more than one year at a time, and it ends at the latest six months after the Proclamation ceases (Article 172)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 250 does not restrict the power of a State Legislature to make laws.",
+    "basis": "Constitution of India (legislative.gov.in), Article 251",
+    "quote": "shall restrict the power of the Legislature of a State to make any law"
+   },
+   {
+    "claim": "The term of an Assembly can be extended by a law of Parliament, up to one year at a time.",
+    "basis": "Constitution of India (legislative.gov.in), Article 172(1), proviso",
+    "quote": "be extended by Parliament by law for a period not exceeding one year at a time"
+   },
+   {
+    "claim": "The extension cannot go beyond six months after the Proclamation has ceased.",
+    "basis": "Constitution of India (legislative.gov.in), Article 172(1), proviso",
+    "quote": "not extending in any case beyond a period of six months after the Proclamation has ceased to operate"
+   },
+   {
+    "claim": "Under Article 356 the powers of the State Legislature can be made exercisable by or under the authority of Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(1)(b)",
+    "quote": "declare that the powers of the Legislature of the State shall be exercisable by or under the authority of Parliament"
+   }
+  ]
+ },
+ {
+  "id": "n12-12",
+  "point": "12.4",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA law that Parliament makes for a State under President's Rule ceases to have effect six months after the Proclamation ends.\n\n**Statement II:**  \nA law on a State List subject that Parliament could make only because of a National Emergency ceases to have effect six months after the Proclamation ends.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The two Emergencies leave their laws behind in different ways. Do not carry the six-month rule from one to the other.\n\n- **Statement I: not correct.** Under Article 357(2) such a law continues in force until a competent Legislature or other authority alters, repeals or amends it.\n- **Statement II: correct.** Article 250(2) says so. Things done under the law before that date are saved.\n\nA law under Article 357 is made in exercise of the power of the State Legislature, so it stays like a law of that State. The 42nd Amendment gave Article 357(2) its present form.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A law that Parliament makes for a State under President's Rule ceases to have effect six months after the Proclamation ends.",
+     "truth": false,
+     "why": "Under Article 357(2) such a law continues in force until a competent Legislature or other authority alters, repeals or amends it."
+    },
+    {
+     "label": "2",
+     "text": "A law on a State List subject that Parliament could make only because of a National Emergency ceases to have effect six months after the Proclamation ends.",
+     "truth": true,
+     "why": "Article 250(2) says so. Things done under the law before that date are saved."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Laws made under President's Rule continue until altered, repealed or amended.",
+    "basis": "Constitution of India (legislative.gov.in), Article 357(2)",
+    "quote": "continue in force until altered or repealed or amended by a competent Legislature or other authority"
+   },
+   {
+    "claim": "Laws under Article 250 cease six months after the Proclamation has ceased.",
+    "basis": "Constitution of India (legislative.gov.in), Article 250(2)",
+    "quote": "cease to have effect on the expiration of a period of six months after the Proclamation has ceased to operate"
+   },
+   {
+    "claim": "The 42nd Amendment substituted Article 357(2).",
+    "basis": "Constitution of India (legislative.gov.in), Article 357, footnote",
+    "quote": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 51"
+   }
+  ]
+ },
+ {
+  "id": "n12-61",
+  "point": "12.4",
+  "stem": "State 'P' is under President's Rule and its Legislative Assembly has been dissolved. Consider the following statements:\n\n1. By the Proclamation the President can also take over the powers of the High Court of 'P'.\n\n2. All members whom the Assembly of 'P' elected to the Rajya Sabha keep their seats.\n\n3. The Panchayats of 'P' come to an end together with the Assembly.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There is only one correct statement.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There are two correct statements, that include statement 3.",
+   "d": "All three statements are correct."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "President's Rule replaces the **government** of the State, and the dissolution ends the **Assembly**. Neither of them ends the High Court, the Panchayats or the seats of the State in the Rajya Sabha.\n\n- **Statement 1: not correct.** Article 356 lets the President take over the powers of the Governor and the **government** of the State. Its proviso keeps the powers of the High Court out of his reach.\n- **Statement 2: correct.** They sit for a term of six years. The Rajya Sabha is not subject to dissolution, and no rule ties their seats to the life of the Assembly that elected them.\n- **Statement 3: not correct.** A Panchayat has its own term of five years under Article 243E. It ends earlier only if it is dissolved **under a law**.\n\nWho makes the laws does change: the Proclamation can give the powers of the Legislature to Parliament (Article 356), and Parliament can pass them on to the President (Article 357).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "State 'P' is under President's Rule and its Legislative Assembly has been dissolved. Consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "By the Proclamation the President can also take over the powers of the High Court of 'P'.",
+     "truth": false,
+     "why": "Article 356 lets the President take over the powers of the Governor and the **government** of the State. Its proviso keeps the powers of the High Court out of his reach."
+    },
+    {
+     "label": "2",
+     "text": "All members whom the Assembly of 'P' elected to the Rajya Sabha keep their seats.",
+     "truth": true,
+     "why": "They sit for a term of six years. The Rajya Sabha is not subject to dissolution, and no rule ties their seats to the life of the Assembly that elected them."
+    },
+    {
+     "label": "3",
+     "text": "The Panchayats of 'P' come to an end together with the Assembly.",
+     "truth": false,
+     "why": "A Panchayat has its own term of five years under Article 243E. It ends earlier only if it is dissolved **under a law**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "3": true,
+     "count": 2
+    },
+    "d": {
+     "count": 3
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The President cannot assume any of the powers vested in or exercisable by a High Court.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(1), proviso",
+    "quote": "any of the powers vested in or exercisable by a High Court"
+   },
+   {
+    "claim": "The Council of States is not subject to dissolution.",
+    "basis": "Constitution of India (legislative.gov.in), Article 83(1)",
+    "quote": "The Council of States shall not be subject to dissolution"
+   },
+   {
+    "claim": "The term of office of a member of the Council of States is six years.",
+    "basis": "Representation of the People Act, 1951 (indiacode.gov.in), section 154"
+   },
+   {
+    "claim": "Every Panchayat continues for five years unless sooner dissolved under a law.",
+    "basis": "Constitution of India (legislative.gov.in), Article 243E(1)",
+    "quote": "Every Panchayat, unless sooner dissolved under any law for the time being in force, shall continue for five years"
+   },
+   {
+    "claim": "The Proclamation may give the powers of the State Legislature to Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(1)(b)",
+    "quote": "declare that the powers of the Legislature of the State shall be exercisable by or under the authority of Parliament"
+   },
+   {
+    "claim": "Parliament can confer the law-making power of the State Legislature on the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 357(1)(a)",
+    "quote": "Parliament to confer on the President the power of the Legislature of the State to make laws"
+   }
+  ]
+ },
+ {
+  "id": "n12-101",
+  "round": 2,
+  "point": "12.8",
+  "plan": "p12-107",
+  "idea": "The Sarkaria Commission separated a failure of the constitutional machinery from bad government or a political defeat.",
+  "note": null,
+  "stem": "Consider the following situations in a State:\n\n1. After an election nobody can form a government that has the confidence of the Assembly, although the Governor has tried every possibility.\n\n2. The State is badly administered, but its Ministry has a majority in the Assembly.\n\n3. The ruling party of the State loses almost all seats of the State in an election to the Lok Sabha.\n\n4. The State Government, in spite of a warning, does not follow a direction that the Union has given under the Constitution.\n\nHow many of the above can, in the view of the Sarkaria Commission, be a failure of the constitutional machinery under Article 356?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Article 356 is for a State whose government **cannot be carried on in accordance with the Constitution**. It is not a remedy for a bad government or for one that has become unpopular.\n\n- **Situation 1: a failure.** This is a **political deadlock**. The Commission names it as one form of constitutional breakdown.\n- **Situation 2: not a failure.** The Commission calls the use of Article 356 here improper: the power was not given to secure good government.\n- **Situation 3: not a failure.** A massive defeat in a Lok Sabha election says nothing about the majority in the Assembly. As the sole ground it is improper.\n- **Situation 4: a failure.** The Commission lists non-compliance with constitutional directions of the Union as a form of breakdown. Article 365 supports this.\n\nThe other two forms the Commission names are internal subversion and physical breakdown.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following situations in a State:",
+   "ask": "How many of the above can, in the view of the Sarkaria Commission, be a failure of the constitutional machinery under Article 356?",
+   "items": [
+    {
+     "label": "1",
+     "text": "After an election nobody can form a government that has the confidence of the Assembly, although the Governor has tried every possibility.",
+     "truth": true,
+     "why": "This is a **political deadlock**. The Commission names it as one form of constitutional breakdown."
+    },
+    {
+     "label": "2",
+     "text": "The State is badly administered, but its Ministry has a majority in the Assembly.",
+     "truth": false,
+     "why": "The Commission calls the use of Article 356 here improper: the power was not given to secure good government."
+    },
+    {
+     "label": "3",
+     "text": "The ruling party of the State loses almost all seats of the State in an election to the Lok Sabha.",
+     "truth": false,
+     "why": "A massive defeat in a Lok Sabha election says nothing about the majority in the Assembly. As the sole ground it is improper."
+    },
+    {
+     "label": "4",
+     "text": "The State Government, in spite of a warning, does not follow a direction that the Union has given under the Constitution.",
+     "truth": true,
+     "why": "The Commission lists non-compliance with constitutional directions of the Union as a form of breakdown. Article 365 supports this."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A breakdown can come from a political crisis in which no government commanding the confidence of the Assembly can be formed.",
+    "basis": "Sarkaria Commission report, chapter VI, paragraph 6.4.02, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERVI.pdf"
+   },
+   {
+    "claim": "Non-compliance with constitutional directions of the Union is one of the four heads of breakdown.",
+    "basis": "Sarkaria Commission report, chapter VI, paragraphs 6.4.01 and 6.4.12, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERVI.pdf"
+   },
+   {
+    "claim": "Maladministration by a Ministry with a majority, and a massive defeat in the Lok Sabha election as the sole ground, are improper cases.",
+    "basis": "Sarkaria Commission report, chapter VI, paragraph 6.5.01 (i) and (iv), https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERVI.pdf"
+   },
+   {
+    "claim": "If a State does not comply with directions of the Union, the President may hold that such a situation has arisen.",
+    "basis": "Constitution of India (legislative.gov.in), Article 365",
+    "quote": "it shall be lawful for the President to hold that a situation has arisen"
+   }
+  ]
+ },
+ {
+  "id": "n12-102",
+  "round": 2,
+  "point": "12.2",
+  "plan": "p12-102",
+  "idea": "Even in a war Emergency Article 358 protects only a law that recites its relation to the Emergency and executive action taken under such a law; a bare order can be tested against Article 19.",
+  "note": null,
+  "stem": "A Proclamation of Emergency is in operation because of a war. The President has made no order under Article 359. A State officer orders a newspaper to stop printing. He names no law and says that the Emergency is enough. The editor goes to the High Court and relies on Article 19.\n\nWhich one of the following is correct?",
+  "options": {
+   "a": "The court cannot test the order, because a war Emergency frees every act of the State from Article 19.",
+   "b": "The court cannot hear the case, because cases on Fundamental Rights are suspended in every Emergency.",
+   "c": "The court can test the order, because Article 19 stays in force unchanged during a war Emergency.",
+   "d": "The court can test the order, because no law made for the Emergency stands behind it."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "In a war Emergency, Article 358 lifts the limits of Article 19, but not for everything. Since the 44th Amendment it covers only a **law that says it relates to the Emergency**, and executive action taken **under such a law**. This officer has no law behind him, so the court can test his order against Article 19.\n\nOption (a) leaves out this condition. Option (b) mixes up two Articles: cases on Fundamental Rights are suspended only when the President makes an **order under Article 359**, and only for the rights named in it. Option (c) goes too far the other way: a law that does refer to the Emergency could restrict the freedoms of Article 19 beyond the normal limits.",
+  "facts": [
+   {
+    "claim": "Article 358 does not cover a law without a recital that it is in relation to the Emergency.",
+    "basis": "Constitution of India (legislative.gov.in), Article 358(2)(a)",
+    "quote": "to any law which does not contain a recital to the effect that such law is in relation to the Proclamation of Emergency"
+   },
+   {
+    "claim": "It does not cover executive action taken otherwise than under such a law.",
+    "basis": "Constitution of India (legislative.gov.in), Article 358(2)(b)",
+    "quote": "to any executive action taken otherwise than under a law containing such a recital"
+   },
+   {
+    "claim": "These conditions came with the 44th Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 358, footnotes",
+    "quote": "Constitution (Forty-fourth Amendment) Act, 1978"
+   },
+   {
+    "claim": "The right to move a court is suspended by an order of the President that mentions the rights.",
+    "basis": "Constitution of India (legislative.gov.in), Article 359(1)",
+    "quote": "the President may by order declare that the right to move any court"
+   }
+  ]
+ },
+ {
+  "id": "n12-103",
+  "round": 2,
+  "point": "12.3",
+  "plan": "p12-104",
+  "idea": "Article 356 asks neither for a report of the Governor, nor for a written decision of the Cabinet, nor for an earlier vote of Parliament.",
+  "note": "x12-1",
+  "asOf": "2026-12-26",
+  "stem": "With reference to what Article 356 of the Constitution requires before a State comes under President's Rule, consider the following statements:\n\n1. The President can act only on a report of the Governor of the State.\n\n2. The decision of the Union Cabinet has to reach the President in writing.\n\n3. Both Houses of Parliament have to approve the Proclamation before it takes effect.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There is no correct statement.",
+   "d": "There is only one correct statement."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Article 356 asks for one thing before the Proclamation: the President must be **satisfied** that the government of the State cannot be carried on in accordance with the Constitution.\n\n- **Statement 1: not correct.** The President may be satisfied by such a report **or otherwise**, so another source of information is enough.\n- **Statement 2: not correct.** This condition stands in **Article 352**, for a National Emergency. Article 356 does not have it.\n- **Statement 3: not correct.** It takes effect first. It then **ceases** after two months unless both Houses have approved it.\n\nThis does not mean that he acts alone. As in his other functions, he acts on the advice of the Council of Ministers (Article 74).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to what Article 356 of the Constitution requires before a State comes under President's Rule, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The President can act only on a report of the Governor of the State.",
+     "truth": false,
+     "why": "The President may be satisfied by such a report **or otherwise**, so another source of information is enough."
+    },
+    {
+     "label": "2",
+     "text": "The decision of the Union Cabinet has to reach the President in writing.",
+     "truth": false,
+     "why": "This condition stands in **Article 352**, for a National Emergency. Article 356 does not have it."
+    },
+    {
+     "label": "3",
+     "text": "Both Houses of Parliament have to approve the Proclamation before it takes effect.",
+     "truth": false,
+     "why": "It takes effect first. It then **ceases** after two months unless both Houses have approved it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "count": 0
+    },
+    "d": {
+     "count": 1
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The President acts on a report from the Governor or otherwise.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(1)",
+    "quote": "of a State or otherwise, is satisfied that a situation has arisen"
+   },
+   {
+    "claim": "The written decision of the Union Cabinet is a condition of Article 352.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(3)",
+    "quote": "that such a Proclamation may be issued has been communicated to him in writing"
+   },
+   {
+    "claim": "The Proclamation ceases after two months unless both Houses approve it.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(3)",
+    "quote": "cease to operate at the expiration of two months unless before the expiration of that period it has been approved"
+   },
+   {
+    "claim": "The President acts in accordance with the advice of the Council of Ministers.",
+    "basis": "Constitution of India (legislative.gov.in), Article 74(1)",
+    "quote": "in the exercise of his functions, act in accordance with such advice"
+   }
+  ]
+ },
+ {
+  "id": "n12-105",
+  "round": 2,
+  "point": "12.2",
+  "plan": "p12-110",
+  "idea": "An order under Article 359 can be limited in rights, time and area, but it also stops the cases that are already in court.",
+  "note": "t12-2",
+  "stem": "With reference to an order of the President under Article 359 of the Constitution during a National Emergency, consider the following statements:\n\n1. The order can name some Fundamental Rights and leave the others untouched.\n\n2. Cases on the named rights that are already pending in a court go on to judgment.\n\n3. The order can be made for a period shorter than the Emergency.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An order under Article 359 works like a tool that can be measured: which rights, for how long, and in which part of India. For the rights it names, it closes the courts to new cases **and** halts old ones.\n\n- **Statement 1: correct.** Only the rights **mentioned in the order** are affected.\n- **Statement 2: not correct.** The Article says that **pending proceedings** for the named rights also stay suspended.\n- **Statement 3: correct.** It lasts as long as the Proclamation, or for a **shorter period** given in the order.\n\nThe order can never name Articles 20 and 21.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to an order of the President under Article 359 of the Constitution during a National Emergency, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The order can name some Fundamental Rights and leave the others untouched.",
+     "truth": true,
+     "why": "Only the rights **mentioned in the order** are affected."
+    },
+    {
+     "label": "2",
+     "text": "Cases on the named rights that are already pending in a court go on to judgment.",
+     "truth": false,
+     "why": "The Article says that **pending proceedings** for the named rights also stay suspended."
+    },
+    {
+     "label": "3",
+     "text": "The order can be made for a period shorter than the Emergency.",
+     "truth": true,
+     "why": "It lasts as long as the Proclamation, or for a **shorter period** given in the order."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The order covers the rights mentioned in it, but not Articles 20 and 21.",
+    "basis": "Constitution of India (legislative.gov.in), Article 359(1)",
+    "quote": "as may be mentioned in the order and all proceedings pending in any court"
+   },
+   {
+    "claim": "The proceedings and the right to move a court remain suspended for the Emergency or a shorter period.",
+    "basis": "Constitution of India (legislative.gov.in), Article 359(1)",
+    "quote": "for the period during which the Proclamation is in force or for such shorter period as may be specified in the order"
+   },
+   {
+    "claim": "The order can cover the whole or a part of India.",
+    "basis": "Constitution of India (legislative.gov.in), Article 359(2)",
+    "quote": "may extend to the whole or any part of the territory of India"
+   },
+   {
+    "claim": "Articles 20 and 21 are left out.",
+    "basis": "Constitution of India (legislative.gov.in), Article 359(1)",
+    "quote": "the rights conferred by Part III (except articles 20 and 21)"
+   }
+  ]
+ },
+ {
+  "id": "n12-106",
+  "round": 2,
+  "point": "12.4",
+  "plan": "p12-117",
+  "idea": "While a State has no Assembly, a vacant Rajya Sabha seat of the State cannot be filled, because the elected members of the Assembly are the voters.",
+  "note": null,
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIf a seat of a State in the Rajya Sabha falls vacant while its Legislative Assembly is dissolved under President's Rule, Parliament fills the seat, since it then has the powers of the State Legislature.\n\n**Statement II:**  \nThe representatives of a State in the Rajya Sabha are elected by the elected members of its Legislative Assembly.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The **voters** for these seats are the elected members of the Assembly. When the Assembly is dissolved, there are no voters, and nobody can vote in their place.\n\n- **Statement I: not correct.** Parliament then has the powers of the **Legislature**, for example to make its laws. The vote for the Rajya Sabha belongs to the elected **members** of the Assembly, and there are none now. The seat stays vacant until there is a new Assembly.\n- **Statement II: correct.** Article 80 says so. The election uses proportional representation by means of the single transferable vote.\n\nMembers of the Rajya Sabha who were elected earlier are not affected: they serve out their terms.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If a seat of a State in the Rajya Sabha falls vacant while its Legislative Assembly is dissolved under President's Rule, Parliament fills the seat, since it then has the powers of the State Legislature.",
+     "truth": false,
+     "why": "Parliament then has the powers of the **Legislature**, for example to make its laws. The vote for the Rajya Sabha belongs to the elected **members** of the Assembly, and there are none now. The seat stays vacant until there is a new Assembly."
+    },
+    {
+     "label": "2",
+     "text": "The representatives of a State in the Rajya Sabha are elected by the elected members of its Legislative Assembly.",
+     "truth": true,
+     "why": "Article 80 says so. The election uses proportional representation by means of the single transferable vote."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The representatives of a State are elected by the elected members of the Assembly.",
+    "basis": "Constitution of India (legislative.gov.in), Article 80(4)",
+    "quote": "be elected by the elected members of the Legislative Assembly of the State"
+   },
+   {
+    "claim": "President's Rule moves the powers of the State Legislature to Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(1)(b)",
+    "quote": "the powers of the Legislature of the State shall be exercisable by or under the authority of Parliament"
+   },
+   {
+    "claim": "The Rajya Sabha is not dissolved.",
+    "basis": "Constitution of India (legislative.gov.in), Article 83(1)",
+    "quote": "The Council of States shall not be subject to dissolution"
+   }
+  ]
+ },
+ {
+  "id": "n12-107",
+  "round": 2,
+  "point": "12.8",
+  "plan": "p12-113",
+  "idea": "Article 355 gives the Union a duty and, by implication, the power to send its forces even unasked, but it suspends no right.",
+  "note": "k12-8",
+  "stem": "With reference to Article 355 of the Constitution, consider the following statements:\n\n1. In the view of the Sarkaria Commission, the Union can use its armed forces against an internal disturbance only if the State asks for them.\n\n2. The Union has the duty to ensure that the government of every State is carried on in accordance with the Constitution.\n\n3. The Article by itself allows the Union to suspend Fundamental Rights in the State.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Article 355 states a **duty** of the Union. The Sarkaria Commission read into it the power to do what this duty needs, but not the special powers that come with a Proclamation under Article 352 or 356.\n\n- **Statement 1: not correct.** The Commission held that the Union may send them **on its own**, though it should first sound the State Government and seek its cooperation.\n- **Statement 2: correct.** This is the second half of the Article. The first half is protection against external aggression and internal disturbance.\n- **Statement 3: not correct.** The Commission noted that Article 355 permits neither this nor a change in the sharing of law-making powers.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Article 355 of the Constitution, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In the view of the Sarkaria Commission, the Union can use its armed forces against an internal disturbance only if the State asks for them.",
+     "truth": false,
+     "why": "The Commission held that the Union may send them **on its own**, though it should first sound the State Government and seek its cooperation."
+    },
+    {
+     "label": "2",
+     "text": "The Union has the duty to ensure that the government of every State is carried on in accordance with the Constitution.",
+     "truth": true,
+     "why": "This is the second half of the Article. The first half is protection against external aggression and internal disturbance."
+    },
+    {
+     "label": "3",
+     "text": "The Article by itself allows the Union to suspend Fundamental Rights in the State.",
+     "truth": false,
+     "why": "The Commission noted that Article 355 permits neither this nor a change in the sharing of law-making powers."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "It is the duty of the Union to protect every State and to ensure that its government follows the Constitution.",
+    "basis": "Constitution of India (legislative.gov.in), Article 355",
+    "quote": "to ensure that the Government of every State is carried on in accordance with the provisions of this Constitution"
+   },
+   {
+    "claim": "The Union can deploy its forces of its own motion; in practice it should sound the State first.",
+    "basis": "Sarkaria Commission report, chapter VI, paragraphs 6.3.11, 6.3.12 and 6.3.16, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERVI.pdf"
+   },
+   {
+    "claim": "Article 355 does not permit suspension of Fundamental Rights or a change in the distribution of powers in Lists I and II.",
+    "basis": "Sarkaria Commission report, chapter VI, paragraph 6.3.10, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERVI.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n12-108",
+  "round": 2,
+  "point": "12.2",
+  "plan": "p12-105",
+  "idea": "Parliament can lengthen the life of an Assembly in a National Emergency, but the five years of Panchayats and Municipalities have no such exception.",
+  "note": null,
+  "stem": "A Proclamation of Emergency under Article 352 is in operation, and elections are difficult to hold. Consider the following bodies, whose five years are about to end:\n\n1. A Municipality\n\n2. A Panchayat at the district level\n\n3. The Legislative Assembly of a State\n\nHow many of the above can be kept in existence beyond five years by a law of Parliament?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Constitution allows a longer term in an Emergency only for the **Lok Sabha and the Legislative Assemblies**. For local bodies it makes no such exception.\n\n- **Body 1: its term cannot be extended.** Article 243U gives it five years \"and no longer\", with no exception for an Emergency.\n- **Body 2: its term cannot be extended.** Article 243E uses the same words for every Panchayat.\n- **Body 3: its term can be extended.** Article 172 lets Parliament extend its term by law, for not more than **one year at a time**, and not beyond six months after the Emergency has ended.\n\nThe Supreme Court has called the five-year rule for local bodies a constitutional mandate that is inviolable (Suresh Mahajan case, 2022).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A Proclamation of Emergency under Article 352 is in operation, and elections are difficult to hold. Consider the following bodies, whose five years are about to end:",
+   "ask": "How many of the above can be kept in existence beyond five years by a law of Parliament?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Municipality",
+     "truth": false,
+     "why": "Article 243U gives it five years \"and no longer\", with no exception for an Emergency."
+    },
+    {
+     "label": "2",
+     "text": "A Panchayat at the district level",
+     "truth": false,
+     "why": "Article 243E uses the same words for every Panchayat."
+    },
+    {
+     "label": "3",
+     "text": "The Legislative Assembly of a State",
+     "truth": true,
+     "why": "Article 172 lets Parliament extend its term by law, for not more than **one year at a time**, and not beyond six months after the Emergency has ended."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Parliament may by law extend the term of an Assembly in an Emergency, one year at a time.",
+    "basis": "Constitution of India (legislative.gov.in), Article 172(1), proviso",
+    "quote": "be extended by Parliament by law for a period not exceeding one year at a time"
+   },
+   {
+    "claim": "The term of the Lok Sabha can be extended in the same way.",
+    "basis": "Constitution of India (legislative.gov.in), Article 83(2), proviso",
+    "quote": "be extended by Parliament by law for a period not exceeding one year at a time"
+   },
+   {
+    "claim": "A Panchayat continues for five years and no longer.",
+    "basis": "Constitution of India (legislative.gov.in), Article 243E(1)",
+    "quote": "shall continue for five years from the date appointed for its first meeting and no longer"
+   },
+   {
+    "claim": "A Municipality continues for five years and no longer.",
+    "basis": "Constitution of India (legislative.gov.in), Article 243U(1)",
+    "quote": "Every Municipality, unless sooner dissolved under any law for the time being in force, shall continue for five years"
+   },
+   {
+    "claim": "The mandate is inviolable.",
+    "basis": "Suresh Mahajan v. State of Madhya Pradesh, Supreme Court, 10 May 2022, paragraphs 6 to 8, https://livelaw.in/pdf_upload/463-suresh-mahajan-v-state-of-madhya-pradesh-10-may-2022-417147.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n12-109",
+  "round": 2,
+  "point": "12.3",
+  "plan": "p12-101",
+  "idea": "The six months of an approved President's Rule run from the date of issue of the Proclamation, not from the second approving resolution as under Article 352.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The President issues a Proclamation under Article 356 for State 'P' on 10 January. The Lok Sabha approves it on 3 March and the Rajya Sabha on 5 March. Parliament passes no further resolution, and the President does not revoke the Proclamation. When does it cease to operate?",
+  "options": {
+   "a": "In March, two months after it was issued",
+   "b": "In July, six months after it was issued",
+   "c": "In September, six months after the second House approved it",
+   "d": "In January of the next year, one year after it was issued"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Under Article 356 the six months are counted from the **date of issue** of the Proclamation. The days that Parliament needed for its approval are part of them.\n\nOption (c) is the rule for a **National Emergency**: Article 352 counts from the passing of the second of the two resolutions. The two months of option (a) are only the time within which both Houses must approve. One year was the period between the 42nd and the 44th Amendments.\n\nA further resolution of both Houses adds another six months. For Manipur, placed under President's Rule on 13 February 2025, the extension ran from 13 August 2025.",
+  "facts": [
+   {
+    "claim": "An approved Proclamation ceases six months from its issue.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(4)",
+    "quote": "six months from the date of issue of the Proclamation"
+   },
+   {
+    "claim": "Under Article 352 the six months run from the second of the resolutions.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(5)",
+    "quote": "on the expiration of a period of six months from the date of the passing of the second of the resolutions approving the Proclamation"
+   },
+   {
+    "claim": "The 44th Amendment put \"six months from the date of issue\" in the place of one year.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(4), footnote 1",
+    "quote": "for \"one year from the date of the passing of the second of the resolutions"
+   },
+   {
+    "claim": "President's Rule in Manipur was extended by six months from 13 August 2025.",
+    "basis": "Newsonair, https://newsonair.gov.in/ls-gives-approval-to-statutory-resolution-regarding-extension-of-presidents-rule-in-manipur/"
+   }
+  ]
+ },
+ {
+  "id": "n12-110",
+  "round": 2,
+  "point": "12.6",
+  "plan": "p12-111",
+  "idea": "A Financial Emergency gives the Union a hold on State spending; it does not change tax sharing or take the State budget to Parliament.",
+  "note": "k12-9",
+  "stem": "A Financial Emergency under Article 360 is in operation. No other emergency has been proclaimed. Consider the following statements about its effects on the States:\n\n1. The President can by order change the way in which taxes are shared between the Union and the States.\n\n2. The yearly budget of each State has to be passed by Parliament.\n\n3. Besides rules of financial propriety, the Union can give a State other directions that the President finds necessary for the purpose.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 3.",
+   "c": "There is no correct statement.",
+   "d": "There is only one correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "A Financial Emergency works through **directions**: the Union tells the State how to handle its money, but the State Government and Legislature go on doing the work.\n\n- **Statement 1: not correct.** This power (Article 354) belongs to a **National Emergency**.\n- **Statement 2: not correct.** The State Legislature keeps its powers. They pass to Parliament only under **President's Rule**.\n- **Statement 3: correct.** Article 360 allows such **other directions** as the President deems necessary and adequate.\n\nA direction may ask the State to cut the salaries of its staff or to reserve its Money Bills for the President.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A Financial Emergency under Article 360 is in operation. No other emergency has been proclaimed. Consider the following statements about its effects on the States:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The President can by order change the way in which taxes are shared between the Union and the States.",
+     "truth": false,
+     "why": "This power (Article 354) belongs to a **National Emergency**."
+    },
+    {
+     "label": "2",
+     "text": "The yearly budget of each State has to be passed by Parliament.",
+     "truth": false,
+     "why": "The State Legislature keeps its powers. They pass to Parliament only under **President's Rule**."
+    },
+    {
+     "label": "3",
+     "text": "Besides rules of financial propriety, the Union can give a State other directions that the President finds necessary for the purpose.",
+     "truth": true,
+     "why": "Article 360 allows such **other directions** as the President deems necessary and adequate."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 0
+    },
+    "d": {
+     "count": 1
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Tax sharing can be changed by order while a Proclamation of Emergency is in operation.",
+    "basis": "Constitution of India (legislative.gov.in), Article 354(1)",
+    "quote": "by order direct that all or any of the provisions of articles 268 to 279"
+   },
+   {
+    "claim": "\"Proclamation of Emergency\" means one under Article 352.",
+    "basis": "Constitution of India (legislative.gov.in), Article 366(18)",
+    "quote": "means a Proclamation issued under clause (1) of article 352"
+   },
+   {
+    "claim": "The Union can direct States to observe canons of financial propriety and give other directions.",
+    "basis": "Constitution of India (legislative.gov.in), Article 360(3)",
+    "quote": "such other directions as the President may deem necessary and adequate for the purpose"
+   },
+   {
+    "claim": "The powers of the State Legislature pass to Parliament under Article 356.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(1)(b)",
+    "quote": "the powers of the Legislature of the State shall be exercisable by or under the authority of Parliament"
+   },
+   {
+    "claim": "Directions may include a cut in salaries.",
+    "basis": "Constitution of India (legislative.gov.in), Article 360(4)(a)(i)",
+    "quote": "a provision requiring the reduction of salaries and allowances"
+   }
+  ]
+ },
+ {
+  "id": "n12-111",
+  "round": 2,
+  "point": "12.1",
+  "plan": "p12-103",
+  "idea": "It is easier to end a National Emergency than to keep it: the resolution of the Lok Sabha needs only an ordinary majority.",
+  "note": "k12-5",
+  "stem": "With reference to how Parliament can bring a National Emergency to an end, consider the following statements:\n\n1. If the Lok Sabha is not in session, its members give their notice for a special sitting to the President.\n\n2. The resolution of the Lok Sabha needs a majority of its total membership and two-thirds of the members present and voting.\n\n3. A resolution passed by the Rajya Sabha alone has the same effect.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Since the 44th Amendment it is **hard to keep** an Emergency and **easy to end** it. To keep it, both Houses need a special majority. To end it, one House, the Lok Sabha, needs an ordinary majority.\n\n- **Statement 1: correct.** When the House is in session, the notice goes to the **Speaker**; when it is not, to the **President**.\n- **Statement 2: not correct.** This special majority is only for resolutions that **approve or continue** the Emergency. To disapprove it, the ordinary majority is enough.\n- **Statement 3: not correct.** Only a resolution of the **Lok Sabha** obliges the President to revoke the Proclamation.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to how Parliament can bring a National Emergency to an end, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If the Lok Sabha is not in session, its members give their notice for a special sitting to the President.",
+     "truth": true,
+     "why": "When the House is in session, the notice goes to the **Speaker**; when it is not, to the **President**."
+    },
+    {
+     "label": "2",
+     "text": "The resolution of the Lok Sabha needs a majority of its total membership and two-thirds of the members present and voting.",
+     "truth": false,
+     "why": "This special majority is only for resolutions that **approve or continue** the Emergency. To disapprove it, the ordinary majority is enough."
+    },
+    {
+     "label": "3",
+     "text": "A resolution passed by the Rajya Sabha alone has the same effect.",
+     "truth": false,
+     "why": "Only a resolution of the **Lok Sabha** obliges the President to revoke the Proclamation."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The notice goes to the Speaker if the House is in session, or to the President if it is not.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(8)",
+    "quote": "to the President, if the House is not in session"
+   },
+   {
+    "claim": "The special majority is for the purposes of clauses (4) and (5), approval and continuance.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(6)",
+    "quote": "For the purposes of clauses (4) and (5), a resolution may be passed"
+   },
+   {
+    "claim": "Questions in a House are otherwise decided by a majority of the members present and voting.",
+    "basis": "Constitution of India (legislative.gov.in), Article 100(1)",
+    "quote": "shall be determined by a majority of votes of the members present and voting"
+   },
+   {
+    "claim": "The President shall revoke the Proclamation if the Lok Sabha passes a resolution disapproving it.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(7)",
+    "quote": "if the House of the People passes a resolution disapproving"
+   }
+  ]
+ },
+ {
+  "id": "n12-112",
+  "round": 2,
+  "point": "12.8",
+  "plan": "p12-118",
+  "idea": "Dr. Ambedkar hoped that Article 356 would remain a dead letter and wanted a warning, then an election, before it.",
+  "note": null,
+  "stem": "In the Constituent Assembly, Dr. B.R. Ambedkar hoped that the Articles which let the Centre take over the administration of a province would remain 'a dead letter'. If they had to be used, which steps did he expect the President to try first?",
+  "options": {
+   "a": "A warning to the province, and then an election there",
+   "b": "A warning to the province, and then a new Ministry chosen by the Governor",
+   "c": "The dismissal of the Ministry, and then an election there",
+   "d": "The dismissal of the Ministry, and then direct rule by the Centre"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Ambedkar saw these Articles as a **last resort**. The President should first issue 'a mere warning' that things were not going as the Constitution intended. If that failed, he should order an election, so that 'the people of the province' could settle matters by themselves. Only when both remedies had failed should he use the Article.\n\nA dismissal (c and d) is no first step here: the two remedies come **before** the administration of the province is suspended. A Ministry chosen by the Governor (b) is not in his plan either; the people were to decide.\n\nThe Sarkaria Commission quoted this speech and advised that Article 356 be used very sparingly, as a last resort. It pointed out that the Article had been used at least 75 times in the first 37 years.",
+  "facts": [
+   {
+    "claim": "Ambedkar's words on the dead letter, the warning and the election.",
+    "basis": "Sarkaria Commission report, chapter VI, paragraph 6.2.13, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERVI.pdf"
+   },
+   {
+    "claim": "The framers expected the provisions to be used rarely, as a last resort; Article 356 had been used not less than 75 times in 37 years.",
+    "basis": "Sarkaria Commission report, chapter VI, paragraph 6.2.14, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERVI.pdf"
+   },
+   {
+    "claim": "The Commission: Article 356 should be used very sparingly, in extreme cases, as a measure of last resort.",
+    "basis": "Sarkaria Commission report, chapter VI, paragraph 6.8.01, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERVI.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n12-114",
+  "round": 2,
+  "point": "12.4",
+  "plan": "p12-121",
+  "idea": "An Assembly that was only suspended can support a new Ministry when President's Rule is revoked, so no election is needed.",
+  "note": "k12-1",
+  "asOf": "2026-12-26",
+  "stem": "President's Rule in Manipur was revoked in February 2026. A new Chief Minister took office on the same day, although no election to the Legislative Assembly had been held. What made this possible?",
+  "options": {
+   "a": "The Ministry of the year 2025 came back to office by itself when President's Rule ended.",
+   "b": "Parliament had extended the term of the Assembly while it exercised its powers.",
+   "c": "The Assembly had been suspended and not dissolved, so its members were still there.",
+   "d": "A Governor can appoint a Chief Minister for six months in a State without an Assembly."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "President's Rule does **not by itself dissolve** the Assembly. In Manipur the Assembly was kept in **suspended animation**: it could not work, but its members kept their seats. When the Proclamation was revoked, the Assembly was active again, and a new Ministry could rest on it.\n\nOption (a) is wrong because Article 356 brings back no Ministry when an approved Proclamation is revoked. Option (b) is wrong because Parliament can extend the life of an Assembly only during a **National Emergency**. Option (d) mixes up another rule: a Minister who is not a member of the Legislature has six months to become one, but the Council of Ministers is always responsible to an Assembly.",
+  "facts": [
+   {
+    "claim": "In Manipur President's Rule was revoked on 4 February 2026 and a new Chief Minister took office.",
+    "basis": "Newsonair, https://newsonair.gov.in/presidents-rule-revoked-in-manipur/"
+   },
+   {
+    "claim": "The Assembly was kept in suspended animation.",
+    "basis": "Newsonair, https://newsonair.gov.in/parliament-adopts-statutory-resolution-confirming-presidents-rule-in-manipur/"
+   },
+   {
+    "claim": "If the Proclamation was approved, the old Government does not come back when it ends.",
+    "basis": "S.R. Bommai v. Union of India, 11 March 1994, https://indiankanoon.org/doc/60799/ (paragraph 434, conclusion 5(b))"
+   },
+   {
+    "claim": "The term of an Assembly can be extended while a Proclamation of Emergency is in operation.",
+    "basis": "Constitution of India (legislative.gov.in), Article 172(1), proviso",
+    "quote": "while a Proclamation of Emergency is in operation, be extended by Parliament by law"
+   },
+   {
+    "claim": "The State Council of Ministers is responsible to the Assembly.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164(2)",
+    "quote": "collectively responsible to the Legislative Assembly of the State"
+   }
+  ]
+ },
+ {
+  "id": "n12-115",
+  "round": 2,
+  "point": "12.2",
+  "plan": "p12-109",
+  "idea": "An Emergency proclaimed for one part of India reaches beyond it: laws for the whole country and directions to other States.",
+  "note": null,
+  "stem": "A Proclamation of Emergency under Article 352 is in operation only in State 'A'. State 'B' lies outside the area of the Proclamation. Consider the following statements:\n\n1. Article 250 lets Parliament make a law on a State List subject for the whole of India.\n\n2. The President can never extend an order under Article 359 to State 'B'.\n\n3. The Union can give directions to State 'B' under Article 353, if activities in State 'A' threaten the security of India.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An Emergency can be proclaimed for a part of India, but a threat does not stop at a State border. The Constitution therefore lets some effects reach other States too.\n\n- **Statement 1: correct.** It speaks of laws for \"the whole or any part of the territory of India\", even if the Emergency covers only a part.\n- **Statement 2: not correct.** He can do so if the security of India is threatened by activities in the area of the Emergency **and** he considers the extension necessary.\n- **Statement 3: correct.** The proviso to Article 353 extends the power to other States **if and in so far as** there is such a threat.\n\nFor directions and for suspended rights in State 'B', the link with the danger in State 'A' must exist. For laws on the State List, Article 250 sets no such condition.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A Proclamation of Emergency under Article 352 is in operation only in State 'A'. State 'B' lies outside the area of the Proclamation. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Article 250 lets Parliament make a law on a State List subject for the whole of India.",
+     "truth": true,
+     "why": "It speaks of laws for \"the whole or any part of the territory of India\", even if the Emergency covers only a part."
+    },
+    {
+     "label": "2",
+     "text": "The President can never extend an order under Article 359 to State 'B'.",
+     "truth": false,
+     "why": "He can do so if the security of India is threatened by activities in the area of the Emergency **and** he considers the extension necessary."
+    },
+    {
+     "label": "3",
+     "text": "The Union can give directions to State 'B' under Article 353, if activities in State 'A' threaten the security of India.",
+     "truth": true,
+     "why": "The proviso to Article 353 extends the power to other States **if and in so far as** there is such a threat."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "During an Emergency Parliament can make State List laws for the whole or any part of India.",
+    "basis": "Constitution of India (legislative.gov.in), Article 250(1)",
+    "quote": "have power to make laws for the whole or any part of the territory of India"
+   },
+   {
+    "claim": "Directions can go to a State outside the area if the security of India is threatened by activities in the area.",
+    "basis": "Constitution of India (legislative.gov.in), Article 353, proviso",
+    "quote": "shall also extend to any State other than a State in which or in any part of which the Proclamation of Emergency is in operation"
+   },
+   {
+    "claim": "An order under Article 359 can be extended if the President considers it necessary.",
+    "basis": "Constitution of India (legislative.gov.in), Article 359(2), proviso",
+    "quote": "considers such extension to be necessary"
+   }
+  ]
+ },
+ {
+  "id": "n12-116",
+  "round": 2,
+  "point": "12.3",
+  "plan": "p12-112",
+  "idea": "After approval of President's Rule a resolution of the Lok Sabha against it does not oblige the President to revoke; that duty stands only in Article 352.",
+  "note": "k12-5",
+  "asOf": "2026-12-26",
+  "stem": "Both Houses of Parliament have approved President's Rule in State 'P'. In its fourth month the Lok Sabha passes a resolution that disapproves of it. What does the Constitution say about the effect of this resolution?",
+  "options": {
+   "a": "The Constitution does not oblige the President to revoke the Proclamation.",
+   "b": "The President has to revoke the Proclamation, as in a National Emergency.",
+   "c": "The Proclamation ends on the day of the resolution without any act of the President.",
+   "d": "The Proclamation ends as soon as the Rajya Sabha has passed the same resolution."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The rule that the President **shall revoke** a Proclamation when the Lok Sabha disapproves of it stands in Article 352, for a **National Emergency**. Article 356 has no such clause. There the control of Parliament lies in approval: without the approval of both Houses the Proclamation ends after two months, and later it ends if they do not extend it.\n\nOption (b) moves the rule of one Article to another. Options (c) and (d) describe effects that no Article gives.\n\nThe Sarkaria Commission saw the gap. It recommended that safeguards like those in clauses (7) and (8) of Article 352 be put into Article 356.",
+  "facts": [
+   {
+    "claim": "The President shall revoke a National Emergency if the Lok Sabha disapproves of it.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(7)",
+    "quote": "President shall revoke a Proclamation issued under clause (1)"
+   },
+   {
+    "claim": "A Proclamation of President's Rule may be revoked by a later Proclamation.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(2)",
+    "quote": "Any such Proclamation may be revoked or varied by a subsequent Proclamation"
+   },
+   {
+    "claim": "It ceases after two months without approval by both Houses.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(3)",
+    "quote": "cease to operate at the expiration of two months unless before the expiration of that period it has been approved"
+   },
+   {
+    "claim": "The Commission wanted safeguards like clauses (7) and (8) of Article 352 in Article 356.",
+    "basis": "Sarkaria Commission report, chapter VI, paragraph 6.8.07, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERVI.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n12-117",
+  "round": 2,
+  "point": "12.7",
+  "plan": "p12-120",
+  "idea": "Orders under Article 359 are only laid before the Houses; Proclamations, also those that vary an earlier one, need approval, except a revoking one.",
+  "note": null,
+  "stem": "In an emergency the President can issue different instruments. Consider the following:\n\n1. An order that suspends the right to move a court for certain Fundamental Rights\n\n2. A Proclamation that changes an earlier Proclamation of President's Rule\n\n3. A Proclamation that extends a National Emergency from one State to the whole of India\n\n4. A Proclamation of Financial Emergency\n\nHow many of the above cease to operate unless both Houses of Parliament approve them in time?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Two words decide: some instruments are only \"**laid before**\" Parliament, others must be \"**approved by resolutions of both Houses**\". A Proclamation that begins or changes an emergency needs approval. One that **ends** it does not.\n\n- **Instrument 1: needs no approval.** An order under Article 359 is only **laid before** each House. The Article asks for no approval.\n- **Instrument 2: needs approval.** **Every** Proclamation under Article 356 needs approval, except one that revokes an earlier one.\n- **Instrument 3: needs approval.** Article 352 treats a varying Proclamation like the first one: both Houses must approve it within a month.\n- **Instrument 4: needs approval.** It ceases after two months unless both Houses have approved it (Article 360).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In an emergency the President can issue different instruments. Consider the following:",
+   "ask": "How many of the above cease to operate unless both Houses of Parliament approve them in time?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An order that suspends the right to move a court for certain Fundamental Rights",
+     "truth": false,
+     "why": "An order under Article 359 is only **laid before** each House. The Article asks for no approval."
+    },
+    {
+     "label": "2",
+     "text": "A Proclamation that changes an earlier Proclamation of President's Rule",
+     "truth": true,
+     "why": "**Every** Proclamation under Article 356 needs approval, except one that revokes an earlier one."
+    },
+    {
+     "label": "3",
+     "text": "A Proclamation that extends a National Emergency from one State to the whole of India",
+     "truth": true,
+     "why": "Article 352 treats a varying Proclamation like the first one: both Houses must approve it within a month."
+    },
+    {
+     "label": "4",
+     "text": "A Proclamation of Financial Emergency",
+     "truth": true,
+     "why": "It ceases after two months unless both Houses have approved it (Article 360)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An order under Article 359 is laid before each House.",
+    "basis": "Constitution of India (legislative.gov.in), Article 359(3)",
+    "quote": "Every order made under clause (1) shall, as soon as may be after it is made, be laid before each House of Parliament"
+   },
+   {
+    "claim": "Every Proclamation under Article 356, except a revoking one, needs approval.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(3)",
+    "quote": "Every Proclamation under this article shall be laid before each House of Parliament and shall, except where it is a Proclamation revoking a previous Proclamation, cease to operate"
+   },
+   {
+    "claim": "The same holds for every Proclamation under Article 352, within one month.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(4)",
+    "quote": "cease to operate at the expiration of one month unless before the expiration of that period it has been approved"
+   },
+   {
+    "claim": "A Proclamation under Article 352 can be varied.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(2)",
+    "quote": "may be varied or revoked by a subsequent Proclamation"
+   },
+   {
+    "claim": "A Proclamation of Financial Emergency ceases after two months without approval.",
+    "basis": "Constitution of India (legislative.gov.in), Article 360(2)(c)",
+    "quote": "shall cease to operate at the expiration of two months, unless before the expiration of that period it has been approved"
+   }
+  ]
+ },
+ {
+  "id": "n12-118",
+  "round": 2,
+  "point": "12.8",
+  "plan": "p12-123",
+  "idea": "The Punchhi Commission's localised emergency under Article 355: the State Government goes on working and the Assembly is not dissolved.",
+  "note": null,
+  "stem": "The Punchhi Commission on Centre-State Relations proposed a 'localised emergency' for a grave crisis in one part of a State. Consider the following statements:\n\n1. Under the proposal the State Government would go on working and the Assembly would not have to be dissolved.\n\n2. The Commission based the proposal on the duty of the Union under Article 355.\n\n3. The Commission pointed out that Article 356 has an express provision for President's Rule in a part of a State.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The idea fills a gap between two extremes: doing nothing, and taking over the whole State under Article 356. The Union would act **for one area and for a limited time**, while the State Government stays in office.\n\n- **Statement 1: correct.** This was the main advantage the Commission saw: help from the Centre for one area, without ending democratic government in the State.\n- **Statement 2: correct.** It wanted a separate law under the umbrella of this Article.\n- **Statement 3: not correct.** It said the opposite: the Constitution has **no explicit provision** for this.\n\nIt remained a recommendation. The Commission named violence that threatens the unity of India or its secular fabric as examples of such a crisis.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Punchhi Commission on Centre-State Relations proposed a 'localised emergency' for a grave crisis in one part of a State. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the proposal the State Government would go on working and the Assembly would not have to be dissolved.",
+     "truth": true,
+     "why": "This was the main advantage the Commission saw: help from the Centre for one area, without ending democratic government in the State."
+    },
+    {
+     "label": "2",
+     "text": "The Commission based the proposal on the duty of the Union under Article 355.",
+     "truth": true,
+     "why": "It wanted a separate law under the umbrella of this Article."
+    },
+    {
+     "label": "3",
+     "text": "The Commission pointed out that Article 356 has an express provision for President's Rule in a part of a State.",
+     "truth": false,
+     "why": "It said the opposite: the Constitution has **no explicit provision** for this."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The State Government can continue to function, the Assembly would not have to be dissolved, and the Centre would have to leave when the situation is under control.",
+    "basis": "Commission on Centre-State Relations (Punchhi Commission), report, volume II, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/volume2.pdf , paragraph 5.4.03"
+   },
+   {
+    "claim": "It recommends separate legislation under the umbrella of Article 355.",
+    "basis": "Commission on Centre-State Relations (Punchhi Commission), report, volume II, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/volume2.pdf , paragraphs 5.4.05 and 5.4.22"
+   },
+   {
+    "claim": "No explicit provision exists for President's Rule or an emergency within a part of the territory of a State.",
+    "basis": "Commission on Centre-State Relations (Punchhi Commission), report, volume II, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/volume2.pdf , paragraph 5.4.01"
+   },
+   {
+    "claim": "Article 356 speaks of the Government of the State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(1)",
+    "quote": "Government of the State cannot be carried on in accordance with the provisions of this Constitution"
+   }
+  ]
+ },
+ {
+  "id": "n12-119",
+  "round": 2,
+  "point": "12.2",
+  "plan": "p12-114",
+  "idea": "A law that used the freedom of Article 358 or 359 ends at once with the Proclamation or the order, not six months later, but what was done under it stands.",
+  "note": null,
+  "stem": "During a war Emergency, Parliament makes a law which refers to the Emergency and which Article 19 would not allow in normal times. With reference to such laws, consider the following statements:\n\n1. The law stays in force for six months after the Proclamation has ceased to operate.\n\n2. What was done under the law while it was in force is not undone when the law ends.\n\n3. If a law is protected only by an order under Article 359, the protection ends with the order, even if the Emergency goes on.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two kinds of Emergency laws must be kept apart. A law on a **State List subject** that Parliament could make only because of the Emergency lives six months longer (Article 250). A law that **Fundamental Rights** would normally forbid has no such extra time.\n\n- **Statement 1: not correct.** To the extent that Article 19 forbids it, the law ends **as soon as** the Proclamation ceases to operate.\n- **Statement 2: correct.** Article 358 makes an exception for things done or omitted before the law ceased to have effect.\n- **Statement 3: correct.** Under Article 359 the life of the law is tied to the **order**, which can be shorter than the Emergency.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "During a war Emergency, Parliament makes a law which refers to the Emergency and which Article 19 would not allow in normal times. With reference to such laws, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The law stays in force for six months after the Proclamation has ceased to operate.",
+     "truth": false,
+     "why": "To the extent that Article 19 forbids it, the law ends **as soon as** the Proclamation ceases to operate."
+    },
+    {
+     "label": "2",
+     "text": "What was done under the law while it was in force is not undone when the law ends.",
+     "truth": true,
+     "why": "Article 358 makes an exception for things done or omitted before the law ceased to have effect."
+    },
+    {
+     "label": "3",
+     "text": "If a law is protected only by an order under Article 359, the protection ends with the order, even if the Emergency goes on.",
+     "truth": true,
+     "why": "Under Article 359 the life of the law is tied to the **order**, which can be shorter than the Emergency."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The law ceases, to the extent of the incompetency, as soon as the Proclamation ceases to operate.",
+    "basis": "Constitution of India (legislative.gov.in), Article 358(1)",
+    "quote": "cease to have effect as soon as the Proclamation ceases to operate"
+   },
+   {
+    "claim": "Things done or omitted before are excepted.",
+    "basis": "Constitution of India (legislative.gov.in), Article 358(1)",
+    "quote": "except as respects things done or omitted to be done before the law so ceases to have effect"
+   },
+   {
+    "claim": "Under Article 359 the law ceases as soon as the order ceases to operate.",
+    "basis": "Constitution of India (legislative.gov.in), Article 359(1A)",
+    "quote": "cease to have effect as soon as the order aforesaid ceases to operate"
+   },
+   {
+    "claim": "A State List law made because of the Emergency ends six months after it.",
+    "basis": "Constitution of India (legislative.gov.in), Article 250(2)",
+    "quote": "cease to have effect on the expiration of a period of six months after the Proclamation has ceased to operate"
+   }
+  ]
+ },
+ {
+  "id": "n12-120",
+  "round": 2,
+  "point": "12.3",
+  "plan": "p12-119",
+  "idea": "No resolution of Parliament can keep President's Rule in force beyond three years; only an amendment of the Constitution can.",
+  "note": "k12-2",
+  "asOf": "2026-12-26",
+  "stem": "A Proclamation under Article 356 has been in force in State 'P' for almost three years. The Election Commission certifies that elections to the Assembly still cannot be held. In what way can the same Proclamation be kept in force for another year?",
+  "options": {
+   "a": "By resolutions of both Houses of Parliament, passed by a special majority",
+   "b": "By resolutions of both Houses of Parliament, if a National Emergency is in operation",
+   "c": "By resolutions of both Houses of Parliament, ratified by at least half of the States",
+   "d": "By an amendment of the Constitution that allows a longer period"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article 356 says that no such Proclamation shall **in any case** remain in force for more than **three years**. Resolutions of Parliament cannot pass this limit, so only a change of the Constitution can. It was done for **Punjab**: amendments of 1990 and 1991 raised the limit for the Proclamation of May 1987 in the end to five years.\n\nOption (b) mixes up two limits. A National Emergency, together with the certificate of the Election Commission, is needed to go beyond **one** year. It does not help beyond three. Options (a) and (c) add steps that Article 356 does not know.",
+  "facts": [
+   {
+    "claim": "No such Proclamation shall in any case remain in force for more than three years.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(4), first proviso",
+    "quote": "no such Proclamation shall in any case remain in force for more than three years"
+   },
+   {
+    "claim": "For Punjab \"three years\" is read as \"five years\".",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(4), third proviso",
+    "quote": "the Proclamation issued under clause (1) on the 11th day of May, 1987 with respect to the State of Punjab"
+   },
+   {
+    "claim": "The change was made by the 64th, 67th and 68th Amendments of 1990 and 1991.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(4), footnotes",
+    "quote": "Constitution (Sixty-eighth Amendment) Act, 1991"
+   },
+   {
+    "claim": "Beyond one year a National Emergency and a certificate of the Election Commission are needed.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(5)",
+    "quote": "for any period beyond the expiration of one year from the date of issue of such Proclamation"
+   }
+  ]
+ },
+ {
+  "id": "n12-122",
+  "round": 2,
+  "point": "12.8",
+  "plan": "p12-115",
+  "idea": "Whether a Ministry has lost its majority is tested on the floor of the House, not by the Governor's or the President's own assessment (Bommai).",
+  "note": null,
+  "stem": "Nineteen members of the ruling party in State 'P' write to the Governor that they no longer support the Ministry. The Chief Minister says that he still has a majority. According to the judgment in S.R. Bommai v. Union of India (1994), what follows from the letters?",
+  "options": {
+   "a": "The Governor can dismiss the Ministry, because the letters prove the loss of the majority.",
+   "b": "The Governor can recommend President's Rule, because the constitutional machinery has failed.",
+   "c": "The President has to hear both sides and then decide whether there is still a majority.",
+   "d": "The strength of the Ministry has to be tested by a vote in the Assembly itself."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "In Bommai the Supreme Court held that the proper way to test the strength of a Ministry is a test **on the floor of the House**. Whether it has a majority is an objective fact. In the words of the judgment, it is 'not a matter of private opinion of any individual, be he the Governor or the President'.\n\nSo neither the Governor (a and b) nor the President (c) may put his own assessment in the place of a vote. The case had this very pattern: in Karnataka in 1989 the Governor relied on letters of 19 legislators, although seven of them had since taken theirs back, and reported to the President without a test in the House. The Court held the Proclamation unconstitutional.\n\nThe Court left room for a rare exception, for example when violence makes a free vote impossible. The Governor must then give the reasons in writing.",
+  "facts": [
+   {
+    "claim": "The proper course is a test on the floor of the House; the assessment is not a matter of private opinion of the Governor or the President.",
+    "basis": "S.R. Bommai v. Union of India, 11 March 1994, https://indiankanoon.org/doc/60799/ (paragraph 119)"
+   },
+   {
+    "claim": "Whether the Council of Ministers has lost the confidence of the House is to be determined on the floor of the House, except in an extraordinary situation such as all-pervasive violence.",
+    "basis": "S.R. Bommai v. Union of India, 11 March 1994, https://indiankanoon.org/doc/60799/ (paragraphs 391, 392 and 395, opinion of Justice B.P. Jeevan Reddy)"
+   },
+   {
+    "claim": "The Karnataka case: 19 legislators withdrew support by letters, and the Governor reported without a floor test.",
+    "basis": "S.R. Bommai v. Union of India, 11 March 1994, https://indiankanoon.org/doc/60799/ (paragraphs 118 to 120)"
+   }
+  ]
+ },
+ {
+  "id": "n12-123",
+  "round": 2,
+  "point": "12.4",
+  "plan": "p12-127",
+  "idea": "A Proclamation under Article 356 can be tailored: all or some functions, suspension of provisions on State bodies, later changes.",
+  "note": null,
+  "stem": "With reference to a Proclamation by which the President places a State under President's Rule, consider the following statements:\n\n1. By it the President can take over only some of the functions of the State Government.\n\n2. It can suspend provisions of the Constitution that relate to an authority in the State, but not those on the High Court.\n\n3. It can be changed later by another Proclamation.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A Proclamation under Article 356 is not a fixed package. The President can shape it to the needs of the State: how much he takes over, which provisions he suspends, and whether he changes it later.\n\n- **Statement 1: correct.** Article 356 says \"all **or any**\" of the functions.\n- **Statement 2: correct.** The President can suspend such provisions in whole or in part. The proviso keeps the **High Court** out of this.\n- **Statement 3: correct.** A later Proclamation can **vary** or revoke it.\n\nA Proclamation that varies an earlier one has to be approved by both Houses of Parliament, just like the first.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a Proclamation by which the President places a State under President's Rule, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "By it the President can take over only some of the functions of the State Government.",
+     "truth": true,
+     "why": "Article 356 says \"all **or any**\" of the functions."
+    },
+    {
+     "label": "2",
+     "text": "It can suspend provisions of the Constitution that relate to an authority in the State, but not those on the High Court.",
+     "truth": true,
+     "why": "The President can suspend such provisions in whole or in part. The proviso keeps the **High Court** out of this."
+    },
+    {
+     "label": "3",
+     "text": "It can be changed later by another Proclamation.",
+     "truth": true,
+     "why": "A later Proclamation can **vary** or revoke it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The President may assume all or any of the functions of the State Government.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(1)(a)",
+    "quote": "assume to himself all or any of the functions of the Government of the State"
+   },
+   {
+    "claim": "He may suspend provisions of the Constitution relating to a body or authority in the State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(1)(c)",
+    "quote": "suspending in whole or in part the operation of any provisions of this Constitution relating to any body or authority in the State"
+   },
+   {
+    "claim": "Not those relating to High Courts.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(1), proviso",
+    "quote": "or to suspend in whole or in part the operation of any provision of this Constitution relating to High Courts"
+   },
+   {
+    "claim": "It may be revoked or varied by a subsequent Proclamation.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(2)",
+    "quote": "Any such Proclamation may be revoked or varied by a subsequent Proclamation"
+   }
+  ]
+ },
+ {
+  "id": "n12-701",
+  "round": 2,
+  "point": "12.1",
+  "plan": "p12-701",
+  "idea": "In 1975 the Cabinet was told only after the Proclamation; the Shah Commission inquired into the Emergency; the amendment of 1978 drew the lesson.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the National Emergency that was proclaimed on 25 June 1975, consider the following statements:\n\n1. The Union Cabinet had decided on it before the President issued the Proclamation.\n\n2. The Shah Commission was set up in 1977 to inquire into what had been done during this Emergency.\n\n3. The Commission found that the administration and the police had become open to political pressure.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "1, 2 and 3",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In 1975 Article 352 did not yet speak of the **Cabinet**. In fact the Proclamation came first, and the Cabinet heard of it afterwards.\n\n- **Statement 1: not correct.** The President issued it in the night on the recommendation of the **Prime Minister**. The Cabinet was told at a special meeting at **6 a.m. on 26 June**.\n- **Statement 2: correct.** It was set up in May 1977. It looked, among other things, at the misuse of power, the **detentions** and the **censorship** of the press.\n- **Statement 3: correct.** NCERT gives this as a finding of the Commission's report, and adds that the two **could not work independently** during the Emergency.\n\nThe **44th Amendment, 1978** drew the lesson. The President can now issue such a Proclamation only when the decision of the Union Cabinet has been sent to him **in writing**. \"Armed rebellion\" took the place of \"internal disturbance\".",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Emergency that was proclaimed on 25 June 1975, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Union Cabinet had decided on it before the President issued the Proclamation.",
+     "truth": false,
+     "why": "The President issued it in the night on the recommendation of the **Prime Minister**. The Cabinet was told at a special meeting at **6 a.m. on 26 June**."
+    },
+    {
+     "label": "2",
+     "text": "The Shah Commission was set up in 1977 to inquire into what had been done during this Emergency.",
+     "truth": true,
+     "why": "It was set up in May 1977. It looked, among other things, at the misuse of power, the **detentions** and the **censorship** of the press."
+    },
+    {
+     "label": "3",
+     "text": "The Commission found that the administration and the police had become open to political pressure.",
+     "truth": true,
+     "why": "NCERT gives this as a finding of the Commission's report, and adds that the two **could not work independently** during the Emergency."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "On the night of 25 June 1975 the Prime Minister recommended the Emergency; the President issued the Proclamation immediately; the Cabinet was informed at a special meeting at 6 a.m. on 26 June",
+    "basis": "NCERT, class 12, Politics in India since Independence, chapter 6, https://ncert.nic.in/textbook/pdf/leps206.pdf"
+   },
+   {
+    "claim": "The Shah Commission was set up in May 1977 to examine abuses of power during the Emergency; it examined preventive detentions and press censorship",
+    "basis": "PIB factsheet on the Emergency, https://pib.gov.in/FactsheetDetails.aspx?Id=149224"
+   },
+   {
+    "claim": "According to its report, the administration and the police became vulnerable to political pressures; these institutions could not function independently",
+    "basis": "NCERT, class 12, Politics in India since Independence, chapter 6, https://ncert.nic.in/textbook/pdf/leps206.pdf"
+   },
+   {
+    "claim": "The President needs the decision of the Union Cabinet in writing",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(3)",
+    "quote": "has been communicated to him in writing"
+   }
+  ]
+ },
+ {
+  "id": "n12-901",
+  "round": 2,
+  "point": "12.1",
+  "plan": "p12-901",
+  "idea": "The courts may look at a Proclamation of National Emergency, but only at whether there was a real satisfaction of the President: bad faith or wholly irrelevant grounds count, a different view of the danger does not.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The President has issued a Proclamation of Emergency under Article 352 of the Constitution of India. A citizen asks the Supreme Court to declare it invalid. Going by the opinion of Justice Bhagwati in the *Minerva Mills* case (1980), on which one of the following grounds can the Court examine the Proclamation?",
+  "options": {
+   "a": "It was made in bad faith, for a purpose other than the security of India.",
+   "b": "The threat to the security of India was smaller than the Union Cabinet believed.",
+   "c": "The facts that the Union Cabinet had before it were not enough for such a step.",
+   "d": "On none, since Article 352 makes the satisfaction of the President final."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article 352 gives the power only if the President **is satisfied** that the security of India is threatened. If the satisfaction is in bad faith, or rests on wholly irrelevant grounds, there is **no satisfaction at all**, and so the power is missing. This much a court can examine.\n\nOptions (b) and (c) ask the Court to weigh the danger itself. That is largely a political judgment, which is left to the Executive. The Court does not put its own view in its place.\n\nOption (d) describes the past. The Thirty-eighth Amendment (1975) had put in a clause that made the satisfaction \"final and conclusive\". The Forty-fourth Amendment (1978) took this clause out.\n\nThe majority in this case did not deal with the point. In the view of Justice Bhagwati, bad faith could be examined even while that clause was in force. He added that a challenge would be difficult in most cases, because the facts behind the decision would not be known.",
+  "facts": [
+   {
+    "claim": "The President may proclaim an Emergency if he is satisfied that the security of India is threatened",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(1)",
+    "quote": "If the President is satisfied that"
+   },
+   {
+    "claim": "There is no bar to judicial review of the validity of a Proclamation under Article 352(1)",
+    "basis": "Minerva Mills v. Union of India (1980), Supreme Court, https://api.sci.gov.in/jonew/judis/4488.pdf, opinion of Justice Bhagwati, page 308"
+   },
+   {
+    "claim": "The court cannot go into the correctness or adequacy of the facts; it is largely a political judgment left to the Executive",
+    "basis": "Minerva Mills v. Union of India (1980), Supreme Court, https://api.sci.gov.in/jonew/judis/4488.pdf, opinion of Justice Bhagwati, page 309"
+   },
+   {
+    "claim": "If the satisfaction is mala fide or based on wholly extraneous and irrelevant ground, the court can examine it, because there would be no satisfaction",
+    "basis": "Minerva Mills v. Union of India (1980), Supreme Court, https://api.sci.gov.in/jonew/judis/4488.pdf, opinion of Justice Bhagwati, pages 309 and 310"
+   },
+   {
+    "claim": "Clause (5)(a) made the satisfaction final and conclusive; in most cases a challenge would be difficult because the facts and circumstances would not be known",
+    "basis": "Minerva Mills v. Union of India (1980), Supreme Court, https://api.sci.gov.in/jonew/judis/4488.pdf, opinion of Justice Bhagwati, page 310"
+   },
+   {
+    "claim": "The majority dealt only with sections 4 and 55 of the Forty-second Amendment",
+    "basis": "Minerva Mills v. Union of India (1980), Supreme Court, https://api.sci.gov.in/jonew/judis/4488.pdf, judgment of Chief Justice Chandrachud, at its beginning"
+   },
+   {
+    "claim": "Clause (5) was put in by the Thirty-eighth Amendment, 1975 and omitted by the Forty-fourth Amendment, 1978",
+    "basis": "Constitution of India (legislative.gov.in), Article 352, footnote on clauses (4) and (5)",
+    "quote": "cl. (5) omitted by"
+   }
+  ]
+ }
+]

@@ -1,0 +1,27 @@
+# installed packages (reinstall with `npm install`)
+node_modules/
+
+# made by `npm run build` in polity-app
+polity-app/dist/
+polity-app/public/data/bank.js
+*.tsbuildinfo
+
+# photos of the book's index: pages of someone else's book, so not for a public repository
+Index/
+
+# text of NCERT books, kept only to check facts against: not for a public repository either
+data/sources/ncert-*.txt
+data/sources/pdf/
+
+# scratch work
+smoke-shots/
+polity-app/shots/
+*.log
+
+# local tool and editor files
+.claude/settings.local.json
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*

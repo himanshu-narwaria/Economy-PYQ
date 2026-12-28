@@ -1,0 +1,3200 @@
+[
+ {
+  "id": "n26-1",
+  "point": "26.1",
+  "asOf": "2026-12-26",
+  "stem": "With reference to Article 309 of the Constitution, on recruitment to public services, consider the following statements:\n\n1. Until a law is made, the President, or a person whom he directs, may make rules on recruitment to the services of the Union.\n\n2. Rules that the President has made under this Article prevail over a later Act of Parliament on the same subject.\n\n3. An Act of a State Legislature may regulate the conditions of service of persons in the services of that State.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The order is **Constitution, then Act, then rules**. The rules of the President or the Governor stand only until the Legislature speaks.\n\n- **Statement 1: correct.** The proviso to Article 309 names \"the President or such person as he may direct\". For the services of a State it is the **Governor** or a person he directs.\n- **Statement 2: not correct.** The Article says that such rules \"shall have effect **subject to** the provisions of any such Act\". The rules only fill the gap.\n- **Statement 3: correct.** Article 309 gives the power to the \"**appropriate Legislature**\": Parliament for the Union, the State Legislature for the State.\n\nAll-India services are different: their rules are made by the Central Government under an Act of 1951, after consulting the States.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Article 309 of the Constitution, on recruitment to public services, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Until a law is made, the President, or a person whom he directs, may make rules on recruitment to the services of the Union.",
+     "truth": true,
+     "why": "The proviso to Article 309 names \"the President or such person as he may direct\". For the services of a State it is the **Governor** or a person he directs."
+    },
+    {
+     "label": "2",
+     "text": "Rules that the President has made under this Article prevail over a later Act of Parliament on the same subject.",
+     "truth": false,
+     "why": "The Article says that such rules \"shall have effect **subject to** the provisions of any such Act\". The rules only fill the gap."
+    },
+    {
+     "label": "3",
+     "text": "An Act of a State Legislature may regulate the conditions of service of persons in the services of that State.",
+     "truth": true,
+     "why": "Article 309 gives the power to the \"**appropriate Legislature**\": Parliament for the Union, the State Legislature for the State."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The President or a person he directs may make rules until an Act is made.",
+    "basis": "Constitution of India (legislative.gov.in), Article 309, proviso",
+    "quote": "it shall be competent for the President or such person as he"
+   },
+   {
+    "claim": "The rules are subject to the Act.",
+    "basis": "Constitution of India (legislative.gov.in), Article 309, proviso",
+    "quote": "so made shall have effect subject to the provisions of any such Act"
+   },
+   {
+    "claim": "The appropriate Legislature may regulate recruitment and conditions of service.",
+    "basis": "Constitution of India (legislative.gov.in), Article 309",
+    "quote": "appropriate Legislature may regulate the recruitment, and conditions of service"
+   },
+   {
+    "claim": "Rules for all-India services are made by the Central Government after consulting the State Governments concerned.",
+    "basis": "All-India Services Act, 1951 (India Code, https://indiacode.gov.in/handle/123456789/496167), section 3(1)"
+   }
+  ]
+ },
+ {
+  "id": "n26-2",
+  "point": "26.1",
+  "asOf": "2026-12-26",
+  "stem": "To get a person with special qualifications, the Union Government appoints an outside expert to a civil post for three years by a contract under the Constitution. She belongs to no service. After one year the post itself is abolished, through no fault of hers. What does the Constitution provide for such a case?",
+  "options": {
+   "a": "She has a right to stay in Government service, in another post, until the three years end.",
+   "b": "She can be sent away only after an inquiry by the Union Public Service Commission.",
+   "c": "She gets nothing, because every civil post is held during the pleasure of the President.",
+   "d": "The contract may provide for compensation to her, if the President thought it necessary."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article 310(2) softens the **doctrine of pleasure** for persons brought in by contract. The contract may promise **compensation** if the post is abolished early, or if the person must leave it for a reason not connected with misconduct.\n\n- **(a)** The Constitution gives no right to another post.\n- **(b)** No such inquiry is laid down. An inquiry under Article 311 is about a punishment, not about the end of a post.\n- **(c)** The post is held during the pleasure of the President, but Article 310(2) applies \"**notwithstanding**\" that.",
+  "facts": [
+   {
+    "claim": "A contract may provide for compensation if the post is abolished or the person has to vacate it for reasons not connected with misconduct.",
+    "basis": "Constitution of India (legislative.gov.in), Article 310(2)",
+    "quote": "provide for the payment to him of compensation, if before the"
+   },
+   {
+    "claim": "It applies to persons who are not members of a defence, all-India or civil service.",
+    "basis": "Constitution of India (legislative.gov.in), Article 310(2)",
+    "quote": "necessary in order to secure the services of a person having special"
+   },
+   {
+    "claim": "The rule applies even though the post is held during the pleasure of the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 310(2)",
+    "quote": "Notwithstanding that a person holding a civil post under the Union or"
+   }
+  ]
+ },
+ {
+  "id": "n26-3",
+  "point": "26.2",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the creation of a new all-India service under Article 312, consider the following statements:\n\n1. The Rajya Sabha must first pass a resolution supported by two-thirds of its total membership.\n\n2. After such a resolution, the service is created by a law of Parliament.\n\n3. If the new service is an all-India judicial service, the Constitution has to be amended under Article 368.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two steps, two actors: **Rajya Sabha resolves, Parliament makes the law**. The House of the States goes first because the service will work in the States.\n\n- **Statement 1: not correct.** The majority is two-thirds of the members **present and voting**, not of the total membership.\n- **Statement 2: correct.** The resolution only opens the way. The Article says that Parliament \"may **by law** provide for the creation\" of the service.\n- **Statement 3: not correct.** Article 312(4) says that no law creating it \"shall be deemed to be an **amendment**\" for the purposes of Article 368.\n\nAn all-India judicial service may not include a post below that of a district judge. No such service has been set up so far.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the creation of a new all-India service under Article 312, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Rajya Sabha must first pass a resolution supported by two-thirds of its total membership.",
+     "truth": false,
+     "why": "The majority is two-thirds of the members **present and voting**, not of the total membership."
+    },
+    {
+     "label": "2",
+     "text": "After such a resolution, the service is created by a law of Parliament.",
+     "truth": true,
+     "why": "The resolution only opens the way. The Article says that Parliament \"may **by law** provide for the creation\" of the service."
+    },
+    {
+     "label": "3",
+     "text": "If the new service is an all-India judicial service, the Constitution has to be amended under Article 368.",
+     "truth": false,
+     "why": "Article 312(4) says that no law creating it \"shall be deemed to be an **amendment**\" for the purposes of Article 368."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The resolution needs two-thirds of the members present and voting.",
+    "basis": "Constitution of India (legislative.gov.in), Article 312(1)",
+    "quote": "supported by not less than two-thirds of the members present and voting"
+   },
+   {
+    "claim": "Parliament may by law create the service.",
+    "basis": "Constitution of India (legislative.gov.in), Article 312(1)",
+    "quote": "law provide for the creation of one or more all India services"
+   },
+   {
+    "claim": "The law on the judicial service is not an amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 312(4)",
+    "quote": "shall be deemed to be an amendment of this Constitution for the"
+   },
+   {
+    "claim": "Such a service has not been set up as of December 2026.",
+    "basis": "LiveLaw, https://www.livelaw.in/top-stories/high-time-to-have-all-indian-judicial-service-cji-surya-kant-561940"
+   }
+  ]
+ },
+ {
+  "id": "n26-4",
+  "point": "26.2",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the all-India services, consider the following statements:\n\n1. The Indian Foreign Service is an all-India service under the All-India Services Act, 1951.\n\n2. The Indian Administrative Service was created by the All-India Services Act, 1951.\n\n3. The Central Government makes the rules on recruitment to these services after consulting the States concerned.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "All-India services are **common to the Union and the States**. That is why the States are consulted on their rules.\n\n- **Statement 1: not correct.** It is a service of the **Union** alone. The third service under the Act is the Indian **Forest** Service, which has the same short form.\n- **Statement 2: not correct.** It existed before the Act. Article 312(2) says that it and the Indian Police Service are **deemed** to be services created by Parliament.\n- **Statement 3: correct.** Section 3 of the Act says so. The rules must then be laid before each House of Parliament.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the all-India services, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Indian Foreign Service is an all-India service under the All-India Services Act, 1951.",
+     "truth": false,
+     "why": "It is a service of the **Union** alone. The third service under the Act is the Indian **Forest** Service, which has the same short form."
+    },
+    {
+     "label": "2",
+     "text": "The Indian Administrative Service was created by the All-India Services Act, 1951.",
+     "truth": false,
+     "why": "It existed before the Act. Article 312(2) says that it and the Indian Police Service are **deemed** to be services created by Parliament."
+    },
+    {
+     "label": "3",
+     "text": "The Central Government makes the rules on recruitment to these services after consulting the States concerned.",
+     "truth": true,
+     "why": "Section 3 of the Act says so. The rules must then be laid before each House of Parliament."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "All-India services: Indian Administrative Service, Indian Police Service, and those notified under section 2A, among them the Indian Forest Service.",
+    "basis": "All-India Services Act, 1951 (India Code, https://indiacode.gov.in/handle/123456789/496167), sections 2 and 2A"
+   },
+   {
+    "claim": "The two services known at the commencement of the Constitution are deemed to be created by Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 312(2)",
+    "quote": "Indian Administrative Service and the Indian Police Service shall be deemed to"
+   },
+   {
+    "claim": "The Central Government makes the rules after consultation with the State Governments concerned; they are to be laid before each House.",
+    "basis": "All-India Services Act, 1951 (India Code, https://indiacode.gov.in/handle/123456789/496167), section 3"
+   }
+  ]
+ },
+ {
+  "id": "n26-5",
+  "point": "26.3",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the protection of civil servants under Article 311 of the Constitution, consider the following statements:\n\n1. A civil servant can be dismissed only by the very authority that appointed him.\n\n2. Reduction in rank, like dismissal, needs an inquiry in which he is told of the charges and heard.\n\n3. Persons who work in an autonomous body financed by the Government have the same protection.\n\n4. After the inquiry he need not be given a second chance to speak against the punishment proposed.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 2 and 3 only",
+   "c": "2 and 4 only",
+   "d": "2, 3 and 4 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Article 311 gives two shields: **no dismissal by a junior authority**, and **no major punishment without an inquiry**.\n\n- **Statement 1: not correct.** The Article forbids dismissal by an authority **subordinate** to the one that appointed him. An authority of the same or a higher rank may do it.\n- **Statement 2: correct.** Article 311(2) covers three punishments: **dismissal, removal and reduction in rank**.\n- **Statement 3: not correct.** The Article protects members of a civil service of the Union or a State or of an all-India service, and holders of a **civil post** under them.\n- **Statement 4: correct.** The first proviso to Article 311(2) says so. It came with the **42nd Amendment**.\n\n**What changed after the book:** in April 2026 the Supreme Court held that staff of the Indian Council of Agricultural Research, an autonomous body, do not have this protection.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the protection of civil servants under Article 311 of the Constitution, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A civil servant can be dismissed only by the very authority that appointed him.",
+     "truth": false,
+     "why": "The Article forbids dismissal by an authority **subordinate** to the one that appointed him. An authority of the same or a higher rank may do it."
+    },
+    {
+     "label": "2",
+     "text": "Reduction in rank, like dismissal, needs an inquiry in which he is told of the charges and heard.",
+     "truth": true,
+     "why": "Article 311(2) covers three punishments: **dismissal, removal and reduction in rank**."
+    },
+    {
+     "label": "3",
+     "text": "Persons who work in an autonomous body financed by the Government have the same protection.",
+     "truth": false,
+     "why": "The Article protects members of a civil service of the Union or a State or of an all-India service, and holders of a **civil post** under them."
+    },
+    {
+     "label": "4",
+     "text": "After the inquiry he need not be given a second chance to speak against the punishment proposed.",
+     "truth": true,
+     "why": "The first proviso to Article 311(2) says so. It came with the **42nd Amendment**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No dismissal or removal by an authority subordinate to the appointing authority.",
+    "basis": "Constitution of India (legislative.gov.in), Article 311(1)",
+    "quote": "removed by an authority subordinate to that by which he was appointed"
+   },
+   {
+    "claim": "The inquiry is needed for dismissal, removal or reduction in rank.",
+    "basis": "Constitution of India (legislative.gov.in), Article 311(2)",
+    "quote": "reduced in rank except after an inquiry in which he has been informed of the"
+   },
+   {
+    "claim": "No opportunity to make a representation on the penalty proposed.",
+    "basis": "Constitution of India (legislative.gov.in), Article 311(2), first proviso",
+    "quote": "person any opportunity of making representation on the penalty proposed"
+   },
+   {
+    "claim": "Article 311 does not apply to employees of an autonomous body.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/supreme-court-observer-law-reports-scolr/sadachari-singh-tomar-v-union-of-india20135/"
+   }
+  ]
+ },
+ {
+  "id": "n26-6",
+  "point": "26.3",
+  "asOf": "2026-12-26",
+  "stem": "A criminal court convicts a clerk of a Union Ministry of taking a bribe. The authority that appointed him wants to dismiss him from service for the conduct that led to the conviction. He says that Article 311 entitles him to a departmental inquiry on the charges first. Which one of the following is the correct position under the Constitution?",
+  "options": {
+   "a": "No inquiry is needed, because the conduct has led to his conviction on a criminal charge.",
+   "b": "An inquiry is needed, because Article 311 allows no exception to the right to be heard.",
+   "c": "No inquiry is needed, but only the President can pass the order in such a case.",
+   "d": "An inquiry is needed, unless the authority records that it is not reasonably practicable."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article 311(2) has three exceptions. The first is **conduct which has led to conviction on a criminal charge**: a court has already heard him on the facts.\n\n- **(b)** There are three exceptions, not none.\n- **(c)** The authority that appointed him can dismiss him. The satisfaction of the President is needed only for the third exception, the **security of the State**.\n- **(d)** That is the second exception. The first one is enough here, so this reason is not needed.",
+  "facts": [
+   {
+    "claim": "No inquiry where the conduct has led to conviction on a criminal charge.",
+    "basis": "Constitution of India (legislative.gov.in), Article 311(2), second proviso (a)",
+    "quote": "the ground of conduct which has led to his conviction on a criminal"
+   },
+   {
+    "claim": "No inquiry where it is not reasonably practicable, for reasons recorded in writing.",
+    "basis": "Constitution of India (legislative.gov.in), Article 311(2), second proviso (b)",
+    "quote": "by that authority in writing, it is not reasonably practicable to hold such"
+   },
+   {
+    "claim": "No inquiry where the President or the Governor is satisfied in the interest of the security of the State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 311(2), second proviso (c)",
+    "quote": "satisfied that in the interest of the security of the State it is not expedient"
+   }
+  ]
+ },
+ {
+  "id": "n26-7",
+  "point": "26.3",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA member of the Indian Army cannot claim the protection of Article 311 when he is removed from service.\n\n**Statement II:**  \nEvery member of a defence service holds office during the pleasure of the President.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Statement II cannot be the reason. Members of the civil services of the Union also hold office during the **pleasure of the President**, and they do have the protection of Article 311.\n\n- **Statement I: correct.** Article 311 names the civil services of the Union and the States, the all-India services and civil posts. It **does not name the defence services**.\n- **Statement II: correct.** Article 310(1) says so.\n\nThe reason is in the words of Article 311 itself, whose heading speaks of persons employed \"in civil capacities\".",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A member of the Indian Army cannot claim the protection of Article 311 when he is removed from service.",
+     "truth": true,
+     "why": "Article 311 names the civil services of the Union and the States, the all-India services and civil posts. It **does not name the defence services**."
+    },
+    {
+     "label": "2",
+     "text": "Every member of a defence service holds office during the pleasure of the President.",
+     "truth": true,
+     "why": "Article 310(1) says so."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 311 covers civil services, all-India services and civil posts.",
+    "basis": "Constitution of India (legislative.gov.in), Article 311(1)",
+    "quote": "of a civil service of the Union or an all-India service or a civil service of a"
+   },
+   {
+    "claim": "Members of a defence service and of a civil service of the Union hold office during the pleasure of the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 310(1)",
+    "quote": "member of a defence service or of a civil service of the Union or of an"
+   }
+  ]
+ },
+ {
+  "id": "n26-8",
+  "point": "26.4",
+  "asOf": "2026-12-26",
+  "stem": "With reference to tribunals under Articles 323A and 323B of the Constitution, consider the following statements:\n\n1. Only Parliament can make a law under Article 323A.\n\n2. A State Legislature can make a law under Article 323B on a matter within its powers.\n\n3. A law under Article 323B may set up a hierarchy of tribunals.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that are statements 1 and 2.",
+   "c": "There are two correct statements, that are statements 1 and 3.",
+   "d": "There is only one correct statement."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "**323A: service disputes, Parliament alone. 323B: other matters, Parliament or the State Legislature.** Taxes, land reforms, elections, rent and industrial disputes are among the other matters.\n\n- **Statement 1: correct.** Article 323A says \"**Parliament may, by law**\", even for disputes about the services of a State.\n- **Statement 2: correct.** Article 323B gives the power to the \"**appropriate Legislature**\", which means Parliament or a State Legislature.\n- **Statement 3: correct.** Article 323B(3)(a) says so. Article 323A has no such words: it speaks of one tribunal for the Union and one for each State, or for two or more States.\n\nThe 42nd Amendment added both Articles, as Part XIVA.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to tribunals under Articles 323A and 323B of the Constitution, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Only Parliament can make a law under Article 323A.",
+     "truth": true,
+     "why": "Article 323A says \"**Parliament may, by law**\", even for disputes about the services of a State."
+    },
+    {
+     "label": "2",
+     "text": "A State Legislature can make a law under Article 323B on a matter within its powers.",
+     "truth": true,
+     "why": "Article 323B gives the power to the \"**appropriate Legislature**\", which means Parliament or a State Legislature."
+    },
+    {
+     "label": "3",
+     "text": "A law under Article 323B may set up a hierarchy of tribunals.",
+     "truth": true,
+     "why": "Article 323B(3)(a) says so. Article 323A has no such words: it speaks of one tribunal for the Union and one for each State, or for two or more States."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "count": 2
+    },
+    "c": {
+     "1": true,
+     "3": true,
+     "count": 2
+    },
+    "d": {
+     "count": 1
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Parliament may by law provide for administrative tribunals for service disputes of the Union or of any State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 323A(1)",
+    "quote": "Parliament may, by law, provide"
+   },
+   {
+    "claim": "The appropriate Legislature may do so under Article 323B.",
+    "basis": "Constitution of India (legislative.gov.in), Article 323B, Explanation",
+    "quote": "means Parliament or, as the case may be, a State Legislature competent"
+   },
+   {
+    "claim": "A hierarchy of tribunals under Article 323B.",
+    "basis": "Constitution of India (legislative.gov.in), Article 323B(3)(a)",
+    "quote": "provide for the establishment of a hierarchy of tribunals"
+   },
+   {
+    "claim": "One tribunal for the Union and one for each State or for two or more States.",
+    "basis": "Constitution of India (legislative.gov.in), Article 323A(2)(a)",
+    "quote": "Union and a separate administrative tribunal for each State or for two or"
+   }
+  ]
+ },
+ {
+  "id": "n26-9",
+  "point": "26.5",
+  "asOf": "2026-12-26",
+  "stem": "With reference to Mission Karmayogi, the programme for training civil servants that the Union Cabinet approved in 2020, consider the following statements:\n\n1. Its highest body, the Public Human Resources Council, is headed by the Cabinet Secretary.\n\n2. Its online platform, iGOT Karmayogi, is owned by the Union Public Service Commission.\n\n3. It aims to move the management of civil servants from a role-based system to a rule-based one.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Four parts: the **Prime Minister's Council** at the top, the **Capacity Building Commission** for standards and plans, the **company** for the platform, the **Cabinet Secretary's unit** for coordination.\n\n- **Statement 1: not correct.** The **Prime Minister** heads the Council. The Cabinet Secretary heads the Coordination Unit.\n- **Statement 2: not correct.** A **Government company** set up for the purpose owns and runs it: a not-for-profit company under section 8 of the Companies Act, 2013.\n- **Statement 3: not correct.** It is the other way round: from \"**rules based**\" to \"**roles based**\", which means matching the skills of the person to the needs of the post.\n\nThe Capacity Building Commission was set up in 2021. It also supervises the central training institutions.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Mission Karmayogi, the programme for training civil servants that the Union Cabinet approved in 2020, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its highest body, the Public Human Resources Council, is headed by the Cabinet Secretary.",
+     "truth": false,
+     "why": "The **Prime Minister** heads the Council. The Cabinet Secretary heads the Coordination Unit."
+    },
+    {
+     "label": "2",
+     "text": "Its online platform, iGOT Karmayogi, is owned by the Union Public Service Commission.",
+     "truth": false,
+     "why": "A **Government company** set up for the purpose owns and runs it: a not-for-profit company under section 8 of the Companies Act, 2013."
+    },
+    {
+     "label": "3",
+     "text": "It aims to move the management of civil servants from a role-based system to a rule-based one.",
+     "truth": false,
+     "why": "It is the other way round: from \"**rules based**\" to \"**roles based**\", which means matching the skills of the person to the needs of the post."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Public Human Resources Council is under the chairmanship of the Prime Minister; the Coordination Unit is headed by the Cabinet Secretary.",
+    "basis": "Cabinet decision of 2 September 2020 (PIB, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1650633)"
+   },
+   {
+    "claim": "A wholly owned special purpose vehicle under section 8 of the Companies Act, 2013, a not-for-profit company, owns and manages the iGOT-Karmayogi platform.",
+    "basis": "Cabinet decision of 2 September 2020 (PIB, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1650633)"
+   },
+   {
+    "claim": "Transition from rules based to roles based human resources management.",
+    "basis": "Cabinet decision of 2 September 2020 (PIB, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1650633)"
+   },
+   {
+    "claim": "The Capacity Building Commission was set up in 2021.",
+    "basis": "PIB, April 2026, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2248940"
+   }
+  ]
+ },
+ {
+  "id": "n26-10",
+  "point": "26.5",
+  "asOf": "2026-12-26",
+  "stem": "With reference to lateral entry, which means the appointment of outside experts to senior posts in the Union Government, consider the following statements:\n\n1. The Constitution reserves the post of Joint Secretary in the Union Government for members of the all-India services.\n\n2. The Government has recruited experts in this way since 2018, at the levels of Joint Secretary, Director and Deputy Secretary.\n\n3. In 2024 the Union Public Service Commission cancelled its notice for such posts after a dispute over the lack of reservation.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that are statements 1 and 2.",
+   "c": "There are two correct statements, that are statements 2 and 3.",
+   "d": "There is only one correct statement."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Lateral entry rests on **decisions of the Government**, not on a rule of the Constitution. The dispute of 2024 was about **reservation**.\n\n- **Statement 1: not correct.** The Constitution **reserves no such post** for any service. Article 309 leaves recruitment to laws and rules.\n- **Statement 2: correct.** They come on contract or deputation, for specific assignments, because of their special knowledge.\n- **Statement 3: correct.** It cancelled the notice for 45 posts within days, in **August 2024**, because the Government asked it to.\n\n**What changed after the book:** in December 2025 the Personnel Department said that it was still consulting the Ministries on the scheme.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to lateral entry, which means the appointment of outside experts to senior posts in the Union Government, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Constitution reserves the post of Joint Secretary in the Union Government for members of the all-India services.",
+     "truth": false,
+     "why": "The Constitution **reserves no such post** for any service. Article 309 leaves recruitment to laws and rules."
+    },
+    {
+     "label": "2",
+     "text": "The Government has recruited experts in this way since 2018, at the levels of Joint Secretary, Director and Deputy Secretary.",
+     "truth": true,
+     "why": "They come on contract or deputation, for specific assignments, because of their special knowledge."
+    },
+    {
+     "label": "3",
+     "text": "In 2024 the Union Public Service Commission cancelled its notice for such posts after a dispute over the lack of reservation.",
+     "truth": true,
+     "why": "It cancelled the notice for 45 posts within days, in **August 2024**, because the Government asked it to."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "count": 2
+    },
+    "c": {
+     "2": true,
+     "3": true,
+     "count": 2
+    },
+    "d": {
+     "count": 1
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Recruitment is regulated by Acts of the appropriate Legislature or by rules.",
+    "basis": "Constitution of India (legislative.gov.in), Article 309",
+    "quote": "appropriate Legislature may regulate the recruitment, and conditions of service"
+   },
+   {
+    "claim": "63 appointments at the level of Joint Secretary, Director and Deputy Secretary, on contract or deputation, through lateral entry since 2018, for specific assignments.",
+    "basis": "PIB, reply in Parliament, 18 March 2026, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241739"
+   },
+   {
+    "claim": "The Commission cancelled the notice for 45 posts after the Government asked it to; the Minister's letter gave the provisions of reservation as the reason.",
+    "basis": "Akashvani News, 20 August 2024, https://www.newsonair.gov.in/govt-asks-upsc-to-cancel-advertisement-related-to-lateral-entry-in-bureaucracy/"
+   },
+   {
+    "claim": "Notice of 17 August 2024 cancelled amid a row over the lack of a reservation provision; consultations going on in December 2025.",
+    "basis": "Business Standard, 30 December 2025, https://www.business-standard.com/india-news/govt-lateral-entry-requirements-and-future-impact-dopt-125123000754_1.html"
+   }
+  ]
+ },
+ {
+  "id": "n26-11",
+  "point": "26.6",
+  "asOf": "2026-12-26",
+  "stem": "A nurse in a district hospital gets daily orders from two officers, the hospital superintendent and the head of a health programme. The orders often clash, and both officers scold her. In the same district, two offices run separate campaigns with one aim, to vaccinate the same children. Each campaign has its own head and its own plan, and the work overlaps. Which principles of administration are ignored in the two cases, in that order?",
+  "options": {
+   "a": "Division of work, scalar chain",
+   "b": "Unity of direction, unity of command",
+   "c": "Scalar chain, unity of direction",
+   "d": "Unity of command, unity of direction"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**Unity of command** is about a person: one subordinate, one superior. **Unity of direction** is about activities: those with the same aim should have one head and one plan. The nurse has two superiors; the campaign has two heads and two plans.\n\n- **(a)** Division of work means giving each person a specialised task. Neither case is about that.\n- **(b)** The right names, in the wrong order.\n- **(c)** The scalar chain is the line of authority from the top to the bottom, along which orders and reports travel. The trouble of the nurse is not a broken line but **two lines** that meet at her desk.",
+  "facts": [
+   {
+    "claim": "Unity of command: one subordinate should receive orders from and be responsible to only one superior; it prevents dual subordination. Unity of direction: each group of activities having the same objective must have one head and one plan; it prevents overlapping.",
+    "basis": "NCERT, Business Studies I, Class XII, chapter 2, Principles of Management, https://ncert.nic.in/textbook/pdf/lebs102.pdf"
+   },
+   {
+    "claim": "Scalar chain is the formal line of authority from the highest to the lowest ranks; division of work means specialisation.",
+    "basis": "NCERT, Business Studies I, Class XII, chapter 2, Principles of Management, https://ncert.nic.in/textbook/pdf/lebs102.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n26-12",
+  "point": "26.6",
+  "asOf": "2026-12-26",
+  "stem": "After a flood, the Collector of a district gives the Tahsildars, by a written order, the power to sanction relief up to a fixed sum. In one tahsil, money goes to families that suffered no loss, and the State Government asks for an explanation. By the principles of delegation, consider the following statements:\n\n1. The Collector remains accountable to the State Government for the relief work in that tahsil.\n\n2. The Collector can take the power back from the Tahsildar and give it to another officer.\n\n3. The Tahsildar has nothing to answer for, because the power was only lent to him.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Authority flows **down** and accountability flows **up**. Each officer answers to the one above him, so delegation adds a person who must answer. It does not remove one.\n\n- **Statement 1: correct.** Delegation is **not abdication**. The superior stays accountable to the same extent as before he delegated.\n- **Statement 2: correct.** Authority that is delegated can be taken back and given to another person.\n- **Statement 3: not correct.** Whoever accepts delegated authority also takes on **responsibility** for the task. The Tahsildar answers to the Collector for it.\n\nA school rule of thumb: authority is delegated, responsibility is assumed, accountability is imposed.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "After a flood, the Collector of a district gives the Tahsildars, by a written order, the power to sanction relief up to a fixed sum. In one tahsil, money goes to families that suffered no loss, and the State Government asks for an explanation. By the principles of delegation, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Collector remains accountable to the State Government for the relief work in that tahsil.",
+     "truth": true,
+     "why": "Delegation is **not abdication**. The superior stays accountable to the same extent as before he delegated."
+    },
+    {
+     "label": "2",
+     "text": "The Collector can take the power back from the Tahsildar and give it to another officer.",
+     "truth": true,
+     "why": "Authority that is delegated can be taken back and given to another person."
+    },
+    {
+     "label": "3",
+     "text": "The Tahsildar has nothing to answer for, because the power was only lent to him.",
+     "truth": false,
+     "why": "Whoever accepts delegated authority also takes on **responsibility** for the task. The Tahsildar answers to the Collector for it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Delegation does not mean an abdication; the manager shall still be accountable to the same extent as before delegation; the authority granted can be taken back and redelegated.",
+    "basis": "NCERT, Business Studies I, Class XII, chapter 5, Organising, https://ncert.nic.in/textbook/pdf/lebs105.pdf"
+   },
+   {
+    "claim": "Responsibility and accountability flow upward from subordinate to superior; accountability cannot be delegated at all; authority is delegated, responsibility is assumed, accountability is imposed.",
+    "basis": "NCERT, Business Studies I, Class XII, chapter 5, Organising, https://ncert.nic.in/textbook/pdf/lebs105.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n26-13",
+  "point": "26.7",
+  "asOf": "2026-12-26",
+  "stem": "Ms. X, an officer of the Indian Administrative Service, heads a committee that will award a contract for school furniture. When the bids are opened, she sees that one of them is from a private company in which her husband works as a manager. No one else in the committee knows this. Consider the following steps:\n\n1. Stay in the chair, but take no part in the final vote\n\n2. Refer the matter to her official superior and act as he instructs\n\n3. Reject the bid of that company, so that no one can accuse her of favour\n\nWhich of the above is/are what the All India Services (Conduct) Rules, 1968 require of her?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "2 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The principle is **integrity**: declare a private interest and resolve the conflict in a way that protects the public interest. An honest intention is not enough, because the choice must also be seen to be fair.\n\n- **Step 1: not what the rules require.** Rule 4(3) says that she shall not **deal with** the matter at all. The chair shapes the result long before the vote.\n- **Step 2: required.** Rule 4(3) asks for exactly this. It moves the decision to a person who has no private interest in it.\n- **Step 3: not what the rules require.** That is also a decision in the matter. It would punish a bidder for **her** conflict of interest.\n\nIn these rules \"member of family\" includes the husband or wife, unless a court has separated the two. A son or daughter is included only if **wholly dependent** on the officer (rule 2(b)).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Ms. X, an officer of the Indian Administrative Service, heads a committee that will award a contract for school furniture. When the bids are opened, she sees that one of them is from a private company in which her husband works as a manager. No one else in the committee knows this. Consider the following steps:",
+   "ask": "Which of the above is/are what the All India Services (Conduct) Rules, 1968 require of her?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Stay in the chair, but take no part in the final vote",
+     "truth": false,
+     "why": "Rule 4(3) says that she shall not **deal with** the matter at all. The chair shapes the result long before the vote."
+    },
+    {
+     "label": "2",
+     "text": "Refer the matter to her official superior and act as he instructs",
+     "truth": true,
+     "why": "Rule 4(3) asks for exactly this. It moves the decision to a person who has no private interest in it."
+    },
+    {
+     "label": "3",
+     "text": "Reject the bid of that company, so that no one can accuse her of favour",
+     "truth": false,
+     "why": "That is also a decision in the matter. It would punish a bidder for **her** conflict of interest."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A member of the Service shall not deal with a matter relating to, or award a contract in favour of, a private undertaking in which a member of the family is employed; he shall refer the matter to his official superior, and it is disposed of according to the instructions of the superior.",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 4(3)"
+   },
+   {
+    "claim": "Duty to declare private interests relating to public duties and to resolve conflicts in a way that protects the public interest.",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(2B)(v)"
+   },
+   {
+    "claim": "Holders of public office must declare and resolve any interests and relationships (integrity).",
+    "basis": "Committee on Standards in Public Life, The Seven Principles of Public Life, https://www.gov.uk/government/publications/the-7-principles-of-public-life/the-7-principles-of-public-life--2"
+   },
+   {
+    "claim": "Members of the family: the husband or wife, living with the officer or not, but not one separated by the order of a court; a son or daughter wholly dependent on the officer, but not a child who is no longer in any way dependent.",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 2(b)"
+   }
+  ]
+ },
+ {
+  "id": "n26-14",
+  "point": "26.7",
+  "asOf": "2026-12-26",
+  "stem": "Mr. K, an officer of the Indian Administrative Service, is in charge of public works in a district. His superior tells him on the telephone to release the last payment to a contractor at once, although the quality report on the road has not come. The superior gives nothing in writing and ends the call. By the rules of conduct of his service, what should Mr. K do?",
+  "options": {
+   "a": "Release the payment, because the superior alone answers for an order that he gives.",
+   "b": "Inform a newspaper, because citizens have a right to know how public money is spent.",
+   "c": "Point out the missing report, and ask the superior to confirm the order in writing.",
+   "d": "Release the payment now, and write a note on the call if an objection is raised later."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The principle is **accountability**: a record must show who decided what. Rule 3(3) says that an officer who receives an oral direction **shall seek confirmation in writing** as early as possible, and that the superior must then give it.\n\n- **(a)** An order on the telephone leaves no proof of who gave it, and Mr. K has his own duty to decide solely in the public interest.\n- **(b)** Rule 9 forbids giving official information to persons who are not authorised to have it.\n- **(d)** A note written after an objection looks like an excuse. The rule wants the record at the start.",
+  "facts": [
+   {
+    "claim": "Directions of a superior shall ordinarily be in writing; an officer who has received an oral direction shall seek confirmation of it in writing as early as possible, and the superior has the duty to confirm it.",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(3)(ii) and (iii)"
+   },
+   {
+    "claim": "Duty to act in his best judgement except when acting under the direction of the superior.",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(3)(i)"
+   },
+   {
+    "claim": "Duty to take decisions solely in the public interest.",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(2B)(iv)"
+   },
+   {
+    "claim": "No unauthorised communication of information.",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 9"
+   }
+  ]
+ },
+ {
+  "id": "n26-15",
+  "point": "26.7",
+  "asOf": "2026-12-26",
+  "stem": "Mr. Z, an officer of the Indian Administrative Service, is in charge of relief after a cyclone. A village leader has given him a list of affected families. Mr. Z learns that a hamlet of poor migrant workers, who lost their huts, is not in it. The leader says that they are outsiders. Consider the following steps:\n\n1. Have the loss of every family checked by the same written standard, the hamlet included\n\n2. Pay the families in the list now, and pay the hamlet only if the village leader agrees to add it\n\n3. Put up the list and the standard in public, and allow a few days for objections\n\n4. Record the reason in writing whenever a family is left out\n\nWhich of the above keep his duties of impartiality and transparency under the All India Services (Conduct) Rules, 1968?",
+  "options": {
+   "a": "1, 3 and 4 only",
+   "b": "1 and 2 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Impartiality means **the same test for everyone**; transparency means that others can **see the test and the reasons**. An emergency does not suspend either duty.\n\n- **Step 1: keeps the duties.** Rule 3(2B) tells him to choose on **merit alone** and to act fairly and impartially. The test is the loss, not who a family knows.\n- **Step 2: breaks a duty.** The same rule forbids him to **discriminate** against anyone, \"particularly the poor\". Quick payment is good, but here only the hamlet needs the consent of the man who left it out.\n- **Step 3: keeps the duties.** This is **transparency**, a duty under rule 3(1A). People can test whether he was fair.\n- **Step 4: keeps the duties.** Rule 3(1A) names **accountability and transparency** together. A superior or a court can check a written reason.\n\nThe rules also ask him to be responsive to the public, \"particularly to the weaker section\".",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Mr. Z, an officer of the Indian Administrative Service, is in charge of relief after a cyclone. A village leader has given him a list of affected families. Mr. Z learns that a hamlet of poor migrant workers, who lost their huts, is not in it. The leader says that they are outsiders. Consider the following steps:",
+   "ask": "Which of the above keep his duties of impartiality and transparency under the All India Services (Conduct) Rules, 1968?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Have the loss of every family checked by the same written standard, the hamlet included",
+     "truth": true,
+     "why": "Rule 3(2B) tells him to choose on **merit alone** and to act fairly and impartially. The test is the loss, not who a family knows."
+    },
+    {
+     "label": "2",
+     "text": "Pay the families in the list now, and pay the hamlet only if the village leader agrees to add it",
+     "truth": false,
+     "why": "The same rule forbids him to **discriminate** against anyone, \"particularly the poor\". Quick payment is good, but here only the hamlet needs the consent of the man who left it out."
+    },
+    {
+     "label": "3",
+     "text": "Put up the list and the standard in public, and allow a few days for objections",
+     "truth": true,
+     "why": "This is **transparency**, a duty under rule 3(1A). People can test whether he was fair."
+    },
+    {
+     "label": "4",
+     "text": "Record the reason in writing whenever a family is left out",
+     "truth": true,
+     "why": "Rule 3(1A) names **accountability and transparency** together. A superior or a court can check a written reason."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Every member of the Service shall maintain merit, fairness and impartiality, accountability and transparency, and responsiveness to the weaker section.",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(1A)"
+   },
+   {
+    "claim": "Duty to act with fairness and impartiality and not discriminate against anyone, particularly the poor and the under-privileged; to make choices on merit alone.",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(2B)(viii) and (ix)"
+   },
+   {
+    "claim": "Objectivity: act and take decisions impartially, fairly and on merit, using the best evidence and without discrimination or bias. Openness and accountability.",
+    "basis": "Committee on Standards in Public Life, The Seven Principles of Public Life, https://www.gov.uk/government/publications/the-7-principles-of-public-life/the-7-principles-of-public-life--2"
+   }
+  ]
+ },
+ {
+  "id": "n26-16",
+  "point": "26.7",
+  "asOf": "2026-12-26",
+  "stem": "Ms. R, an officer of the Indian Administrative Service, works on a draft plan that shows where a new highway will pass. The plan is not yet public. A friend, who is a journalist, asks her for the draft. He says that openness is the duty of every officer and that he only wants to help farmers. Which response is in keeping with the rules of conduct of her service?",
+  "options": {
+   "a": "Give him the draft, because the rules ask every officer to maintain transparency.",
+   "b": "Decline, and tell him that he can apply under the Right to Information Act.",
+   "c": "Tell him the main points in words, without handing over any document.",
+   "d": "Give him the draft, on his promise not to publish it before the Government does."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Two principles seem to clash, **openness** and **confidentiality**. The rules settle it: information goes out through an **authorised** way, open to all, and not as a favour to a friend.\n\n- **(a)** Transparency binds the office. It gives no officer a right to choose whom to tell first.\n- **(c)** Rule 9 covers \"any official document **or part thereof or information**\", given directly or indirectly.\n- **(d)** A promise changes nothing. Whoever knows the route early can buy land before the farmers learn its value.",
+  "facts": [
+   {
+    "claim": "No member of the Service shall, except under an order of the Government or in the performance in good faith of duties, communicate directly or indirectly any official document or part thereof or information to a person to whom he is not authorised to communicate it.",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 9"
+   },
+   {
+    "claim": "Duty to maintain accountability and transparency.",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(1A)(iv)"
+   },
+   {
+    "claim": "A citizen may ask for information from the Public Information Officer.",
+    "basis": "Right to Information Act, 2005 (India Code, https://indiacode.gov.in/items/37520cf3-5c3f-4c0b-aa4a-5985e6f522bf), sections 3 and 6"
+   }
+  ]
+ },
+ {
+  "id": "n26-61",
+  "point": "26.4",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA person who loses before the Central Administrative Tribunal can go to a High Court, although the text of Article 323A allows a law that excludes all courts except the Supreme Court.\n\n**Statement II:**  \nThe power of judicial review that the High Courts have under Articles 226 and 227 is a part of the basic structure of the Constitution.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The words that exclude the High Courts came into the Constitution by an amendment, the 42nd of 1976. An amendment that damages the **basic structure** has no force, and the review power of the High Courts belongs to that structure.\n\n- **Statement I: correct.** In *L. Chandra Kumar* (1997) the Supreme Court struck down this part of Article 323A. All decisions of such tribunals can be examined by a Division Bench of the High Court.\n- **Statement II: correct.** The same judgment says so. Even an amendment of the Constitution cannot take the power away.\n\nSo Statement II is the reason for Statement I. The tribunals go on as courts of first instance in their field: a person must, as a rule, go there first and only then to the High Court.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A person who loses before the Central Administrative Tribunal can go to a High Court, although the text of Article 323A allows a law that excludes all courts except the Supreme Court.",
+     "truth": true,
+     "why": "In *L. Chandra Kumar* (1997) the Supreme Court struck down this part of Article 323A. All decisions of such tribunals can be examined by a Division Bench of the High Court."
+    },
+    {
+     "label": "2",
+     "text": "The power of judicial review that the High Courts have under Articles 226 and 227 is a part of the basic structure of the Constitution.",
+     "truth": true,
+     "why": "The same judgment says so. Even an amendment of the Constitution cannot take the power away."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A law under Article 323A may exclude the jurisdiction of all courts except that of the Supreme Court under Article 136.",
+    "basis": "Constitution of India (legislative.gov.in), Article 323A(2)(d)",
+    "quote": "exclude the jurisdiction of all courts, except the jurisdiction of the Supreme Court under article 136"
+   },
+   {
+    "claim": "Part XIVA (Articles 323A and 323B) was inserted in 1976.",
+    "basis": "Constitution (Forty-second Amendment) Act, 1976, section 46 (footnote to Part XIVA, legislative.gov.in)"
+   },
+   {
+    "claim": "The jurisdiction of the High Courts under Articles 226 and 227 is part of the basic structure; Article 323A(2)(d) is unconstitutional to that extent; decisions of tribunals go to a Division Bench of the High Court.",
+    "basis": "L. Chandra Kumar v. Union of India, 1997, Supreme Court (https://indiankanoon.org/doc/1152518/)"
+   }
+  ]
+ },
+ {
+  "id": "n26-101",
+  "round": 2,
+  "point": "26.3",
+  "plan": "p26-104",
+  "idea": "Leaving out the inquiry because it is 'not reasonably practicable' is the decision of the punishing authority itself. It needs no permission from above, but it needs a real reason, written down.",
+  "note": "k26-1",
+  "stem": "Under Article 311(2) of the Constitution, a civil servant can be dismissed without an inquiry if it is 'not reasonably practicable' to hold one. With reference to this exception, consider the following statements:\n\n1. The authority can use it only after the President or the Governor, as the case may be, has approved this.\n\n2. The authority has to record its reason in writing.\n\n3. It can be used where the evidence against the civil servant is too weak to stand in an inquiry.\n\n4. If a question arises whether an inquiry was practicable, the decision of the authority on it is final under the Article itself.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 3 only",
+   "c": "2 and 4 only",
+   "d": "1, 2 and 4 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The exception trusts the officer on the spot, and therefore it makes him **write down why**.\n\n- **Statement 1: not correct.** The clause names no higher office. The Supreme Court said that the authority that punishes judges this itself, because it is on the spot and knows what is happening. The satisfaction of the President or the Governor belongs to another exception, the one on the security of the State.\n- **Statement 2: correct.** The clause itself asks for it. The Supreme Court held in 1985 that an order without a written reason is void.\n- **Statement 3: not correct.** The Court said that an inquiry may not be left out because the case of the department \"is weak and must fail\".\n- **Statement 4: correct.** This is the text of clause (3).\n\nThe word \"final\" does not shut out the courts. In judicial review a court can still examine whether the reason was a real one (**Tulsiram Patel**, 1985).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Under Article 311(2) of the Constitution, a civil servant can be dismissed without an inquiry if it is 'not reasonably practicable' to hold one. With reference to this exception, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The authority can use it only after the President or the Governor, as the case may be, has approved this.",
+     "truth": false,
+     "why": "The clause names no higher office. The Supreme Court said that the authority that punishes judges this itself, because it is on the spot and knows what is happening. The satisfaction of the President or the Governor belongs to another exception, the one on the security of the State."
+    },
+    {
+     "label": "2",
+     "text": "The authority has to record its reason in writing.",
+     "truth": true,
+     "why": "The clause itself asks for it. The Supreme Court held in 1985 that an order without a written reason is void."
+    },
+    {
+     "label": "3",
+     "text": "It can be used where the evidence against the civil servant is too weak to stand in an inquiry.",
+     "truth": false,
+     "why": "The Court said that an inquiry may not be left out because the case of the department \"is weak and must fail\"."
+    },
+    {
+     "label": "4",
+     "text": "If a question arises whether an inquiry was practicable, the decision of the authority on it is final under the Article itself.",
+     "truth": true,
+     "why": "This is the text of clause (3)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The authority empowered to dismiss is itself satisfied, for a reason recorded in writing",
+    "basis": "Constitution of India (legislative.gov.in), Article 311(2), second proviso, clause (b)",
+    "quote": "for some reason, to be recorded by that authority in writing, it is not reasonably practicable to hold such inquiry"
+   },
+   {
+    "claim": "The decision of the authority on this question is final",
+    "basis": "Constitution of India (legislative.gov.in), Article 311(3)",
+    "quote": "the decision thereon of the authority empowered to dismiss or remove such person or to reduce him in rank shall be final"
+   },
+   {
+    "claim": "The disciplinary authority itself assesses whether an inquiry is reasonably practicable, because it is on the spot",
+    "basis": "Union of India v. Tulsiram Patel, Supreme Court, 11 July 1985 (https://api.sci.gov.in/jonew/judis/9242.pdf)"
+   },
+   {
+    "claim": "Without a recorded reason the order is void; a weak case is no reason; courts can still review",
+    "basis": "Union of India v. Tulsiram Patel, Supreme Court, 11 July 1985 (https://api.sci.gov.in/jonew/judis/9242.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n26-102",
+  "round": 2,
+  "point": "26.7",
+  "plan": "p26-111",
+  "idea": "To ask for approval that nobody needs is not caution. The conduct rules call it evading one's own responsibility.",
+  "note": null,
+  "stem": "Mr. V, an officer of the Indian Administrative Service, has full power under the law to decide on licences for small shops in his district. Still, he sends every file to his superior for approval before he signs. He says that two heads decide better than one. Work has become slow, but no decision has been wrong. How do the All India Services (Conduct) Rules, 1968 look at this practice?",
+  "options": {
+   "a": "As proper care, because the superior who approves shares the responsibility",
+   "b": "As proper, provided that the superior gives each approval in writing",
+   "c": "As a fault only if a decision turns out to be wrong, because the rules look at the result",
+   "d": "As a way to evade his own responsibility, because the approval is not necessary"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The rules tell an officer to act in **his own best judgment**, except when he is acting under the direction of his superior. An explanation in the rules then closes a door: he may not **evade his responsibilities** by asking for instructions or approval when these are **not necessary** under the way in which powers are distributed.\n\nWritten approval is the rule for a real direction of a superior. It does not turn a needless approval into a proper one. Nor does the approval share out the responsibility: the law gave the decision to Mr. V alone. It does not help him either that no decision was wrong, because the rule is about **who has to decide**. Asking for advice in a doubtful case is a different thing. Here **every** file goes up.",
+  "facts": [
+   {
+    "claim": "An officer acts in his own best judgment except under the direction of his superior",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(3)(i)",
+    "quote": "otherwise than in his own best judgment to be true and correct"
+   },
+   {
+    "claim": "He may not evade his responsibilities by seeking approval that is not necessary",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3, Explanation II",
+    "quote": "evade his responsibilities by seeking instructions from or approval of, a superior officer or authority when such instructions are not necessary"
+   }
+  ]
+ },
+ {
+  "id": "n26-103",
+  "round": 2,
+  "point": "26.2",
+  "plan": "p26-108",
+  "idea": "Between the Centre and a State, the posting of an officer needs three different degrees of agreement: consultation for the first allotment, concurrence for a change of cadre, and the last word of the Centre on deputation.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Indian Administrative Service (Cadre) Rules, 1954, consider the following statements:\n\n1. The Central Government allots an officer to the cadre of a State in consultation with the State Government concerned.\n\n2. After consulting the two States, the Central Government can move an officer from the cadre of one State to that of another even if the States do not agree.\n\n3. If a State does not agree to send an officer on deputation to the Centre, the view of the State prevails.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An officer of an all-India service belongs to a **State cadre** but is chosen by the Centre. The rules therefore say, step by step, how much each side has to agree.\n\n- **Statement 1: correct.** The first allotment needs **consultation**. The decision is that of the Centre.\n- **Statement 2: not correct.** A change of cadre needs the **concurrence** of the States concerned, which means their agreement.\n- **Statement 3: not correct.** Deputation starts with agreement. But if the two Governments disagree, **the Central Government decides** and the State has to give effect to it.\n\nKeep the three words apart: **consultation** (first allotment), **concurrence** (change of cadre), **last word of the Centre** (dispute on deputation).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Indian Administrative Service (Cadre) Rules, 1954, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Central Government allots an officer to the cadre of a State in consultation with the State Government concerned.",
+     "truth": true,
+     "why": "The first allotment needs **consultation**. The decision is that of the Centre."
+    },
+    {
+     "label": "2",
+     "text": "After consulting the two States, the Central Government can move an officer from the cadre of one State to that of another even if the States do not agree.",
+     "truth": false,
+     "why": "A change of cadre needs the **concurrence** of the States concerned, which means their agreement."
+    },
+    {
+     "label": "3",
+     "text": "If a State does not agree to send an officer on deputation to the Centre, the view of the State prevails.",
+     "truth": false,
+     "why": "Deputation starts with agreement. But if the two Governments disagree, **the Central Government decides** and the State has to give effect to it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Allotment by the Central Government in consultation with the State Government concerned",
+    "basis": "Indian Administrative Service (Cadre) Rules, 1954 (India Code, https://indiacode.gov.in/handle/123456789/509139), rule 5(1)",
+    "quote": "shall be made by the Central Government in consultation with the State Government"
+   },
+   {
+    "claim": "Transfer to another cadre needs the concurrence of the State Governments concerned",
+    "basis": "Indian Administrative Service (Cadre) Rules, 1954 (India Code, https://indiacode.gov.in/handle/123456789/509139), rule 5(2)",
+    "quote": "with the concurrence of the State Government"
+   },
+   {
+    "claim": "On a disagreement over deputation the Central Government decides",
+    "basis": "Indian Administrative Service (Cadre) Rules, 1954 (India Code, https://indiacode.gov.in/handle/123456789/509139), rule 6(1), proviso",
+    "quote": "in case of any disagreement, the matter shall be decided by the Central Government"
+   }
+  ]
+ },
+ {
+  "id": "n26-104",
+  "round": 2,
+  "point": "26.6",
+  "plan": "p26-131",
+  "idea": "Responsibility without the power to act is as faulty as power without responsibility.",
+  "note": null,
+  "stem": "A block education officer is made responsible for repairing the roofs of all schools before the rains. She has no power to spend money or to hire a mason, and the engineer need not follow her requests. The rains come, the roofs leak, and she is asked to explain. Which principle of management, as NCERT explains the principles of Henri Fayol, was ignored when she was given this task?",
+  "options": {
+   "a": "Unity of command",
+   "b": "Balance between authority and responsibility",
+   "c": "Scalar chain",
+   "d": "Subordination of individual interest to general interest"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**Authority** is the right to give orders. **Responsibility** is the duty that goes with it. NCERT says that there should be a **balance** between the two. She got the duty but not the power to carry it out. NCERT warns that this may make a person ineffective.\n\nThe other principles are not touched. **Unity of command** is broken when one person gets orders from two superiors. The **scalar chain** is the line of authority from the highest to the lowest rank, along which messages pass. The last principle would matter if she had put her own wish above the need of the schools.",
+  "facts": [
+   {
+    "claim": "There should be a balance between authority and responsibility",
+    "basis": "NCERT, Class XII, Business Studies, chapter 2, \"Principles of Management\" (https://ncert.nic.in/textbook/pdf/lebs102.pdf)"
+   },
+   {
+    "claim": "If responsibility is more than authority, it may make a person ineffective",
+    "basis": "NCERT, Class XII, Business Studies, chapter 5, \"Organising\" (https://ncert.nic.in/textbook/pdf/lebs105.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n26-105",
+  "round": 2,
+  "point": "26.3",
+  "plan": "p26-103",
+  "idea": "Two questions must be kept apart: at whose pleasure a person holds office, and whether Article 311 protects him.",
+  "note": "k26-6",
+  "stem": "Consider the following information:\n\n|  | Holder of the office | Holds it during the pleasure of | Protected by Article 311 |\n| --- | --- | --- | --- |\n| 1. | An officer of the Indian Administrative Service who works under a State | The Governor of the State | Yes |\n| 2. | A member of a civil service of a State | The Governor of the State | Yes |\n| 3. | The Comptroller and Auditor-General of India | The President | No |\n| 4. | A person who belongs to no service but holds a civil post under the Union | The President | Yes |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "Only three rows",
+   "d": "All four rows"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Article 310 makes service depend on the **pleasure** of the President or the Governor, except where the Constitution itself says otherwise. Article 311 then limits this pleasure for the **civil** side.\n\n- **Row 1: not correct.** He is protected, but a member of an all-India service holds office during the pleasure of the **President**, wherever he works.\n- **Row 2: correct.** Article 310 names the Governor for him, and Article 311 names him among the protected persons.\n- **Row 3: not correct.** It is true that Article 311 is not about him. But he does not serve at pleasure at all: he is removed only like a Judge of the Supreme Court.\n- **Row 4: correct.** Both Articles name such a person. A **civil post** is enough. Membership of a service is not needed.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An officer of the Indian Administrative Service who works under a State – The Governor of the State – Yes",
+     "truth": false,
+     "why": "He is protected, but a member of an all-India service holds office during the pleasure of the **President**, wherever he works."
+    },
+    {
+     "label": "2",
+     "text": "A member of a civil service of a State – The Governor of the State – Yes",
+     "truth": true,
+     "why": "Article 310 names the Governor for him, and Article 311 names him among the protected persons."
+    },
+    {
+     "label": "3",
+     "text": "The Comptroller and Auditor-General of India – The President – No",
+     "truth": false,
+     "why": "It is true that Article 311 is not about him. But he does not serve at pleasure at all: he is removed only like a Judge of the Supreme Court."
+    },
+    {
+     "label": "4",
+     "text": "A person who belongs to no service but holds a civil post under the Union – The President – Yes",
+     "truth": true,
+     "why": "Both Articles name such a person. A **civil post** is enough. Membership of a service is not needed."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Holder of the office",
+    "Holds it during the pleasure of",
+    "Protected by Article 311"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "All-India services and civil posts under the Union: pleasure of the President; civil services of a State: pleasure of the Governor",
+    "basis": "Constitution of India (legislative.gov.in), Article 310(1)",
+    "quote": "or of an all-India service or holds any post connected with defence or any civil post under the Union holds office during the pleasure of the President"
+   },
+   {
+    "claim": "Article 311 protects members of a civil service of the Union or a State, of an all-India service, and holders of a civil post",
+    "basis": "Constitution of India (legislative.gov.in), Article 311(1)",
+    "quote": "or holds a civil post under the Union or a State shall be dismissed or removed"
+   },
+   {
+    "claim": "The Comptroller and Auditor-General is removed only like a Judge of the Supreme Court",
+    "basis": "Constitution of India (legislative.gov.in), Article 148(1)",
+    "quote": "shall only be removed from office in like manner and on the like grounds as a Judge of the Supreme Court"
+   }
+  ]
+ },
+ {
+  "id": "n26-106",
+  "round": 2,
+  "point": "26.7",
+  "plan": "p26-117",
+  "idea": "Helping a weak citizen means making the rules easy to meet for her. It does not mean setting them aside for her.",
+  "note": null,
+  "stem": "Ms. A, an officer of the Indian Administrative Service, heads an office that grants pensions to widows. The rules of the scheme accept any one of three papers as proof, and they say that applications are decided in the order in which they come. A widow who cannot read has been sent back four times, each time for another paper. Ms. A considers the following steps:\n\n1. Tell the widow which papers the rules accept, and have a clerk help her to fill in the form\n\n2. Grant the pension today on the widow's own word, with a note in the file that her need is real\n\n3. Decide her application before the earlier ones, because she has already lost much time\n\n4. Put up a list of the accepted papers outside the office, in the local language and with pictures\n\nWhich of the above are in keeping with the rules of the scheme and of her service?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 3 and 4 only",
+   "c": "1 and 4 only",
+   "d": "2, 3 and 4 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Compassion works **through** the rules here: it explains them, simplifies the way to them and helps to meet them.\n\n- **Step 1: in keeping with the rules.** Officers must be **responsive** to the public, above all to the weaker section. This removes the barrier without touching the rule.\n- **Step 2: not in keeping with the rules.** The scheme asks for one paper as proof. A good reason in the file does not give an officer the power to leave out a condition of the scheme.\n- **Step 3: not in keeping with the rules.** The rules fix the order. Others who are waiting may be just as poor, and they would not even learn that they were passed over.\n- **Step 4: in keeping with the rules.** It prevents the same trouble for everybody who comes after her.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Ms. A, an officer of the Indian Administrative Service, heads an office that grants pensions to widows. The rules of the scheme accept any one of three papers as proof, and they say that applications are decided in the order in which they come. A widow who cannot read has been sent back four times, each time for another paper. Ms. A considers the following steps:",
+   "ask": "Which of the above are in keeping with the rules of the scheme and of her service?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Tell the widow which papers the rules accept, and have a clerk help her to fill in the form",
+     "truth": true,
+     "why": "Officers must be **responsive** to the public, above all to the weaker section. This removes the barrier without touching the rule."
+    },
+    {
+     "label": "2",
+     "text": "Grant the pension today on the widow's own word, with a note in the file that her need is real",
+     "truth": false,
+     "why": "The scheme asks for one paper as proof. A good reason in the file does not give an officer the power to leave out a condition of the scheme."
+    },
+    {
+     "label": "3",
+     "text": "Decide her application before the earlier ones, because she has already lost much time",
+     "truth": false,
+     "why": "The rules fix the order. Others who are waiting may be just as poor, and they would not even learn that they were passed over."
+    },
+    {
+     "label": "4",
+     "text": "Put up a list of the accepted papers outside the office, in the local language and with pictures",
+     "truth": true,
+     "why": "It prevents the same trouble for everybody who comes after her."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Every member of the service shall maintain responsiveness to the public, particularly to the weaker section",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(1A)(v)",
+    "quote": "responsiveness to the public, particularly to the weaker section"
+   },
+   {
+    "claim": "Fairness and impartiality",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(2B)(ix)",
+    "quote": "act with fairness and impartiality"
+   },
+   {
+    "claim": "Nothing may be done against rules",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(2B)(x)",
+    "quote": "refrain from doing anything which is or may be contrary to any law, rules, regulations"
+   }
+  ]
+ },
+ {
+  "id": "n26-107",
+  "round": 2,
+  "point": "26.5",
+  "plan": "p26-112",
+  "idea": "The Supreme Court tied stable tenure and written orders together: an officer who can be moved at any time and is told things only by word of mouth cannot be held to account.",
+  "note": "k26-3",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the judgment of the Supreme Court in T.S.R. Subramanian v. Union of India (2013) on the civil services, consider the following statements:\n\n1. It directed the Union, the States and the Union Territories to provide a minimum tenure for civil servants.\n\n2. An officer who acts on an oral order and does not record it runs the risk that he cannot later say that the decision was not his own.\n\n3. Oral orders that are not recorded can defeat the right to information.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The judgment protects officers from pressure in two ways: a **stable tenure** and **recorded orders**.\n\n- **Statement 1: correct.** The Court saw that frequent transfers harm good government. It fixed no length of its own.\n- **Statement 2: correct.** The Court asked him to record such directions in the file. The record fixes who is responsible.\n- **Statement 3: correct.** What is not in the file cannot be given to a citizen who asks for it.\n\nFor the all-India services the rule already existed. The conduct rules say that the direction of a superior shall ordinarily be in writing, and that an oral one is to be confirmed in writing. The Court wanted all States to have such a rule.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the judgment of the Supreme Court in T.S.R. Subramanian v. Union of India (2013) on the civil services, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It directed the Union, the States and the Union Territories to provide a minimum tenure for civil servants.",
+     "truth": true,
+     "why": "The Court saw that frequent transfers harm good government. It fixed no length of its own."
+    },
+    {
+     "label": "2",
+     "text": "An officer who acts on an oral order and does not record it runs the risk that he cannot later say that the decision was not his own.",
+     "truth": true,
+     "why": "The Court asked him to record such directions in the file. The record fixes who is responsible."
+    },
+    {
+     "label": "3",
+     "text": "Oral orders that are not recorded can defeat the right to information.",
+     "truth": true,
+     "why": "What is not in the file cannot be given to a citizen who asks for it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Direction to provide a minimum tenure",
+    "basis": "T.S.R. Subramanian v. Union of India, Supreme Court, 31 October 2013 (https://api.sci.gov.in/jonew/judis/40943.pdf), paragraph 31"
+   },
+   {
+    "claim": "Oral directions are to be recorded in the file; otherwise the officer cannot later say that the decision was not his own",
+    "basis": "T.S.R. Subramanian v. Union of India, Supreme Court, 31 October 2013 (https://api.sci.gov.in/jonew/judis/40943.pdf), paragraph 33"
+   },
+   {
+    "claim": "Oral directions that are not recorded could defeat the rights under the Right to Information Act",
+    "basis": "T.S.R. Subramanian v. Union of India, Supreme Court, 31 October 2013 (https://api.sci.gov.in/jonew/judis/40943.pdf), paragraph 34"
+   },
+   {
+    "claim": "Direction to the States and Union Territories to issue directions like rule 3(3) of the conduct rules",
+    "basis": "T.S.R. Subramanian v. Union of India, Supreme Court, 31 October 2013 (https://api.sci.gov.in/jonew/judis/40943.pdf), paragraph 35"
+   },
+   {
+    "claim": "Direction of the superior ordinarily in writing",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(3)(ii)",
+    "quote": "The direction of the official superior shall ordinarily be in writing"
+   }
+  ]
+ },
+ {
+  "id": "n26-108",
+  "round": 2,
+  "point": "26.2",
+  "plan": "p26-106",
+  "idea": "A State can hold the inquiry against an officer of an all-India service and punish him, but the three penalties that end his service need an order of the Centre.",
+  "note": null,
+  "stem": "Mr. D, an officer of the Indian Administrative Service, serves under a State Government. An inquiry held by the State Government proves serious misconduct in this work. The State Government now has to choose the penalty. How far can it go under the rules on discipline of the all-India services?",
+  "options": {
+   "a": "It can only send its findings to the Central Government, which alone can punish him.",
+   "b": "It can withhold his promotion, for example, but it cannot remove or dismiss him.",
+   "c": "It can order a penalty only after the Central Government has approved it, whatever the penalty is.",
+   "d": "It can order any penalty, dismissal included, if the Union Public Service Commission advises it."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The rules **share** the power. For misconduct in the affairs of a State, the State Government starts the proceedings and can punish. But **dismissal, removal and compulsory retirement** can be imposed only by an order of the **Central Government**.\n\nFor other penalties, such as censure or withholding of promotion, the State need not hand the case over or wait for an approval from the Centre. The rules do ask for the advice of the Union Public Service Commission, but this advice does not give the State a power that it lacks. The Centre comes in later: the officer can **appeal** to it against a penalty that the State has imposed.",
+  "facts": [
+   {
+    "claim": "The State Government can start proceedings and impose penalties for acts in connection with the affairs of the State",
+    "basis": "All India Services (Discipline and Appeal) Rules, 1969 (India Code, https://indiacode.gov.in/handle/123456789/509132), rule 7(1)(b)"
+   },
+   {
+    "claim": "Dismissal, removal or compulsory retirement only by an order of the Central Government",
+    "basis": "All India Services (Discipline and Appeal) Rules, 1969 (India Code, https://indiacode.gov.in/handle/123456789/509132), rule 7(2)",
+    "quote": "shall not be imposed on a member of the Service except by an order of the Central Government"
+   },
+   {
+    "claim": "Withholding of promotion and censure are minor penalties",
+    "basis": "All India Services (Discipline and Appeal) Rules, 1969 (India Code, https://indiacode.gov.in/handle/123456789/509132), rule 6(1)"
+   },
+   {
+    "claim": "Appeal to the Central Government against a penalty imposed by a State Government",
+    "basis": "All India Services (Discipline and Appeal) Rules, 1969 (India Code, https://indiacode.gov.in/handle/123456789/509132), rule 16"
+   }
+  ]
+ },
+ {
+  "id": "n26-109",
+  "round": 2,
+  "point": "26.6",
+  "plan": "p26-118",
+  "idea": "Natural justice asks two things of a decision: the judge has no part in the quarrel, and the person can answer before the decision. It does not promise that he will like the reasons.",
+  "note": null,
+  "stem": "Consider the following decisions of public officers:\n\n1. An officer complains that a contractor insulted him. He holds the inquiry into the matter himself and strikes the contractor off the list.\n\n2. A trader is told the charges and is heard. Then his licence is cancelled by an order whose reasons he finds weak.\n\n3. A family loses its housing plot because of an inspector's report. It gets the report together with the order.\n\nWhich of the above go against the two basic rules of natural justice?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The two rules are: **no one shall be a judge in his own cause**, and **the other side must be heard**. Both look at **how** a decision is made, not at whether the result pleases the person.\n\n- **Decision 1: against natural justice.** The officer is a party to the quarrel. No one should be a judge in his own cause.\n- **Decision 2: not against natural justice.** He knew the charges and could answer them. Weak reasons may help him in an appeal, but he was not denied a hearing.\n- **Decision 3: against natural justice.** The family could not answer the report **before** the decision. A hearing afterwards is not the same.\n\nArticle 311(2) writes the second rule into the Constitution for civil servants: they must be told the charges and be heard.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following decisions of public officers:",
+   "ask": "Which of the above go against the two basic rules of natural justice?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An officer complains that a contractor insulted him. He holds the inquiry into the matter himself and strikes the contractor off the list.",
+     "truth": true,
+     "why": "The officer is a party to the quarrel. No one should be a judge in his own cause."
+    },
+    {
+     "label": "2",
+     "text": "A trader is told the charges and is heard. Then his licence is cancelled by an order whose reasons he finds weak.",
+     "truth": false,
+     "why": "He knew the charges and could answer them. Weak reasons may help him in an appeal, but he was not denied a hearing."
+    },
+    {
+     "label": "3",
+     "text": "A family loses its housing plot because of an inspector's report. It gets the report together with the order.",
+     "truth": true,
+     "why": "The family could not answer the report **before** the decision. A hearing afterwards is not the same."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The two rules of natural justice; Article 311(2) embodies the second",
+    "basis": "Union of India v. Tulsiram Patel, Supreme Court, 11 July 1985 (https://api.sci.gov.in/jonew/judis/9242.pdf)"
+   },
+   {
+    "claim": "The civil servant is told the charges and heard",
+    "basis": "Constitution of India (legislative.gov.in), Article 311(2)",
+    "quote": "informed of the charges against him and given a reasonable opportunity of being heard"
+   }
+  ]
+ },
+ {
+  "id": "n26-111",
+  "round": 2,
+  "point": "26.7",
+  "plan": "p26-102",
+  "idea": "A conflict of interest exists as soon as a private interest could influence a public duty, even if the officer has done nothing wrong. An unpleasant duty is not a conflict of interest.",
+  "note": "k26-3",
+  "stem": "Consider the following officers of an all-India service:\n\n1. Ms. L sits on a board that will interview her brother for a post. She has decided to give him no extra marks.\n\n2. Mr. S fixes the charges that private hospitals may take, and he owns shares in a hospital company. Nobody has complained.\n\n3. Mr. N has to carry out a lawful policy that he had advised against in writing.\n\nHow many of the above officers have a conflict of interest that they must declare?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Ask one question: does the officer have a **private interest that relates to the public duty**? If yes, there is a conflict, even before anything wrong is done.\n\n- **Officer 1: conflict of interest.** Her honest plan does not remove the private interest. The rules want it **declared**, not only controlled in her own mind.\n- **Officer 2: conflict of interest.** The value of his shares can depend on his own decision. A conflict does not begin with a complaint.\n- **Officer 3: no conflict of interest.** He has an opinion, not a private interest. After the decision his duty is to carry out the lawful policy.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following officers of an all-India service:",
+   "ask": "How many of the above officers have a conflict of interest that they must declare?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Ms. L sits on a board that will interview her brother for a post. She has decided to give him no extra marks.",
+     "truth": true,
+     "why": "Her honest plan does not remove the private interest. The rules want it **declared**, not only controlled in her own mind."
+    },
+    {
+     "label": "2",
+     "text": "Mr. S fixes the charges that private hospitals may take, and he owns shares in a hospital company. Nobody has complained.",
+     "truth": true,
+     "why": "The value of his shares can depend on his own decision. A conflict does not begin with a complaint."
+    },
+    {
+     "label": "3",
+     "text": "Mr. N has to carry out a lawful policy that he had advised against in writing.",
+     "truth": false,
+     "why": "He has an opinion, not a private interest. After the decision his duty is to carry out the lawful policy."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Private interests relating to public duties are declared, and conflicts are resolved in a way that protects the public interest",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(2B)(v)",
+    "quote": "declare any private interests relating to his public duties and take steps to resolve any conflicts in a way that protects the public interest"
+   },
+   {
+    "claim": "No decision for the benefit of himself, his family or his friends",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(2B)(vii)"
+   },
+   {
+    "claim": "Lawful orders are to be implemented",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(2B)(xi)",
+    "quote": "implement the lawful orders duly communicated to him"
+   }
+  ]
+ },
+ {
+  "id": "n26-112",
+  "round": 2,
+  "point": "26.2",
+  "plan": "p26-107",
+  "idea": "A State can suspend an officer of an all-India service at once, but the Centre watches: the order lapses without early proceedings or confirmation, and the appeal goes to the Centre.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "A State Government suspends an officer of the Indian Administrative Service who serves under it. Disciplinary proceedings against her are planned, but have not started. With reference to the All India Services (Discipline and Appeal) Rules, 1969, consider the following statements:\n\n1. The order needs the previous consent of the Union Public Service Commission, because she was chosen through it.\n\n2. The order loses its validity if the proceedings are not started within the fixed time, unless the Central Government has confirmed it.\n\n3. She can appeal against the order to the Central Government.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that are statements 2 and 3.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The State has the **quick** power, because the officer works under it. The Centre has the **check**, because the service is common to both.\n\n- **Statement 1: not correct.** The rule gives the power to the Government under which she serves. It does not ask for the consent of the Commission.\n- **Statement 2: correct.** This stops a State from keeping an officer suspended without any charge.\n- **Statement 3: correct.** An order of suspension stands first in the list of orders open to appeal.\n\nSuspension only keeps her away from work while the matter is open. It is not in the list of penalties.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A State Government suspends an officer of the Indian Administrative Service who serves under it. Disciplinary proceedings against her are planned, but have not started. With reference to the All India Services (Discipline and Appeal) Rules, 1969, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The order needs the previous consent of the Union Public Service Commission, because she was chosen through it.",
+     "truth": false,
+     "why": "The rule gives the power to the Government under which she serves. It does not ask for the consent of the Commission."
+    },
+    {
+     "label": "2",
+     "text": "The order loses its validity if the proceedings are not started within the fixed time, unless the Central Government has confirmed it.",
+     "truth": true,
+     "why": "This stops a State from keeping an officer suspended without any charge."
+    },
+    {
+     "label": "3",
+     "text": "She can appeal against the order to the Central Government.",
+     "truth": true,
+     "why": "An order of suspension stands first in the list of orders open to appeal."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "2": true,
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Government under which the member serves can suspend him",
+    "basis": "All India Services (Discipline and Appeal) Rules, 1969 (India Code, https://indiacode.gov.in/handle/123456789/509132), rule 3(1)"
+   },
+   {
+    "claim": "The order is not valid unless proceedings are initiated within the period or the Central Government confirms it",
+    "basis": "All India Services (Discipline and Appeal) Rules, 1969 (India Code, https://indiacode.gov.in/handle/123456789/509132), rule 3(1), provisos",
+    "quote": "either disciplinary proceedings are initiated against him or the order of suspension is confirmed by the Central Government"
+   },
+   {
+    "claim": "Appeal to the Central Government against an order of suspension",
+    "basis": "All India Services (Discipline and Appeal) Rules, 1969 (India Code, https://indiacode.gov.in/handle/123456789/509132), rule 16(i)",
+    "quote": "an order of suspension made or deemed to have been made under rule 3"
+   },
+   {
+    "claim": "Suspension is not among the penalties",
+    "basis": "All India Services (Discipline and Appeal) Rules, 1969 (India Code, https://indiacode.gov.in/handle/123456789/509132), rule 6(1)"
+   }
+  ]
+ },
+ {
+  "id": "n26-113",
+  "round": 2,
+  "point": "26.4",
+  "plan": "p26-114",
+  "idea": "A State may use Article 323B only for a matter on the list of the Article that also lies within its own power to make laws.",
+  "note": "t26-1",
+  "stem": "Consider the following kinds of disputes:\n\n1. Disputes on import and export across customs frontiers\n\n2. Disputes between landlords and tenants on rent and its control\n\n3. Disputes on the recruitment and service conditions of the State's own employees\n\n4. Disputes on the ceiling on agricultural land\n\nWhich of the above can the Legislature of a State give to a tribunal set up under Article 323B by its own law?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 4 only",
+   "d": "2 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two tests have to be passed. Is the matter in the **list of Article 323B**? Does the **State Legislature** have power to make laws on it?\n\n- **Item 1: no.** Article 323B lists the matter, but the subject is in the **Union List**. Only Parliament can use the Article for it.\n- **Item 2: yes.** The Article lists rent and tenancy. The **State List** covers the relation of landlord and tenant and the collection of rents.\n- **Item 3: no.** These belong to Article **323A**, which only **Parliament** can use, for the States as well.\n- **Item 4: yes.** The Article names land reforms with this ceiling, and land is a **State** subject.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following kinds of disputes:",
+   "ask": "Which of the above can the Legislature of a State give to a tribunal set up under Article 323B by its own law?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Disputes on import and export across customs frontiers",
+     "truth": false,
+     "why": "Article 323B lists the matter, but the subject is in the **Union List**. Only Parliament can use the Article for it."
+    },
+    {
+     "label": "2",
+     "text": "Disputes between landlords and tenants on rent and its control",
+     "truth": true,
+     "why": "The Article lists rent and tenancy. The **State List** covers the relation of landlord and tenant and the collection of rents."
+    },
+    {
+     "label": "3",
+     "text": "Disputes on the recruitment and service conditions of the State's own employees",
+     "truth": false,
+     "why": "These belong to Article **323A**, which only **Parliament** can use, for the States as well."
+    },
+    {
+     "label": "4",
+     "text": "Disputes on the ceiling on agricultural land",
+     "truth": true,
+     "why": "The Article names land reforms with this ceiling, and land is a **State** subject."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Legislature must have power to make laws on the matter",
+    "basis": "Constitution of India (legislative.gov.in), Article 323B(1)",
+    "quote": "with respect to which such Legislature has power to make laws"
+   },
+   {
+    "claim": "The list contains import and export across customs frontiers",
+    "basis": "Constitution of India (legislative.gov.in), Article 323B(2)(b)",
+    "quote": "foreign exchange, import and export across customs frontiers"
+   },
+   {
+    "claim": "Import and export across customs frontiers is in the Union List",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, List I, entry 41",
+    "quote": "import and export across customs frontiers"
+   },
+   {
+    "claim": "Rent and tenancy are in the list",
+    "basis": "Constitution of India (legislative.gov.in), Article 323B(2)(h)",
+    "quote": "rent, its regulation and control and tenancy issues"
+   },
+   {
+    "claim": "Land, and the relation of landlord and tenant, are in the State List",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, List II, entry 18",
+    "quote": "the relation of landlord and tenant, and the collection of rents"
+   },
+   {
+    "claim": "Service disputes, also of the States, belong to Article 323A, which is for Parliament",
+    "basis": "Constitution of India (legislative.gov.in), Article 323A(1)",
+    "quote": "Parliament may, by law, provide for the adjudication or trial by administrative tribunals"
+   },
+   {
+    "claim": "Ceiling on agricultural land is in the list",
+    "basis": "Constitution of India (legislative.gov.in), Article 323B(2)(d)",
+    "quote": "by way of ceiling on agricultural land"
+   }
+  ]
+ },
+ {
+  "id": "n26-114",
+  "round": 2,
+  "point": "26.7",
+  "plan": "p26-130",
+  "idea": "An officer answers not only for his own honesty. The rules make the integrity of his staff a part of his duty.",
+  "note": null,
+  "stem": "Mr. B, an officer of the Indian Administrative Service, heads a land records office. For a year, people have told him that his clerks ask for money before they hand over copies. He answers that he himself has never taken a rupee, that bribery is a matter for the police, and that no one has given him a written complaint. What is his position under the All India Services (Conduct) Rules, 1968?",
+  "options": {
+   "a": "He did his duty, because bribery is an offence and an inquiry into it belongs to the police.",
+   "b": "He did his duty so far, because an officer can act against his staff only on a written complaint.",
+   "c": "He is himself guilty of bribery, because the head of an office answers for the offences of his staff.",
+   "d": "He failed in his duty, which includes the integrity of the staff under his control."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The rules ask more of an officer than clean hands. He \"shall take **all possible steps** to ensure integrity of, and devotion to duty by, all Government servants\" under his **control and authority**. A year of complaints without any step does not meet this.\n\nIt is right that the police can investigate a bribe. But this does not take away the duty of the head of the office, who can change the work of the clerks, check the counter or start an inquiry. The rule does not make his duty wait for a written complaint. And it blames him for his **own** failure to act. It does not make him guilty of the offence of his clerks.",
+  "facts": [
+   {
+    "claim": "Every member takes all possible steps to ensure the integrity of the Government servants under his control",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(2)",
+    "quote": "shall take all possible steps to ensure integrity of, and devotion to duty by, all Government servants for the time being under his control and authority"
+   }
+  ]
+ },
+ {
+  "id": "n26-115",
+  "round": 2,
+  "point": "26.1",
+  "plan": "p26-109",
+  "idea": "Article 309 is not the only door for service rules. The Constitution gives the staff of the courts and of the audit department rule-makers of their own.",
+  "note": null,
+  "stem": "The Constitution has special rules for the staff of some offices. Consider the following information about them:\n\n|  | Staff | Who makes the rules on their conditions of service | These rules are subject to a law made by |\n| --- | --- | --- | --- |\n| 1. | Indian Audit and Accounts Department | The Comptroller and Auditor-General | Parliament |\n| 2. | Officers and servants of a High Court | The Governor, after consulting the Chief Justice of the High Court | The Legislature of the State |\n| 3. | Officers and servants of the Supreme Court | The Chief Justice of India, or a Judge or officer whom he authorises | Parliament |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The two courts make the rules for **their own staff**, because this protects their independence. The audit department has no such power: there the President makes the rules.\n\n- **Row 1: not correct.** It is **the President** who makes the rules, after consulting the Comptroller and Auditor-General.\n- **Row 2: not correct.** It is **the Chief Justice** of the Court, or a Judge or officer whom he authorises. The Governor only approves rules on salaries, allowances, leave and pensions.\n- **Row 3: correct.** All three parts follow the text of Article 146.\n\nIn all three cases a **law of the Legislature** stands above the rules. The same order holds under Article 309.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "The Constitution has special rules for the staff of some offices. Consider the following information about them:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Indian Audit and Accounts Department – The Comptroller and Auditor-General – Parliament",
+     "truth": false,
+     "why": "It is **the President** who makes the rules, after consulting the Comptroller and Auditor-General."
+    },
+    {
+     "label": "2",
+     "text": "Officers and servants of a High Court – The Governor, after consulting the Chief Justice of the High Court – The Legislature of the State",
+     "truth": false,
+     "why": "It is **the Chief Justice** of the Court, or a Judge or officer whom he authorises. The Governor only approves rules on salaries, allowances, leave and pensions."
+    },
+    {
+     "label": "3",
+     "text": "Officers and servants of the Supreme Court – The Chief Justice of India, or a Judge or officer whom he authorises – Parliament",
+     "truth": true,
+     "why": "All three parts follow the text of Article 146."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Staff",
+    "Who makes the rules on their conditions of service",
+    "These rules are subject to a law made by"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Audit staff: rules by the President after consultation with the Comptroller and Auditor-General",
+    "basis": "Constitution of India (legislative.gov.in), Article 148(5)",
+    "quote": "such as may be prescribed by rules made by the President after consultation with the Comptroller and Auditor-General"
+   },
+   {
+    "claim": "High Court staff: rules by the Chief Justice or a Judge or officer authorised by him, subject to a law of the State Legislature",
+    "basis": "Constitution of India (legislative.gov.in), Article 229(2)",
+    "quote": "Subject to the provisions of any law made by the Legislature of the State"
+   },
+   {
+    "claim": "Supreme Court staff: rules by the Chief Justice of India or a Judge or officer authorised by him",
+    "basis": "Constitution of India (legislative.gov.in), Article 146(2)",
+    "quote": "rules made by the Chief Justice of India or by some other Judge or officer of the Court authorised by the Chief Justice of India"
+   }
+  ]
+ },
+ {
+  "id": "n26-116",
+  "round": 2,
+  "point": "26.7",
+  "plan": "p26-129",
+  "idea": "A person inside an office who reports corruption needs her name kept secret. The bills can be checked without her name.",
+  "note": null,
+  "stem": "Ms. T keeps the accounts in an office headed by Mr. J, a civil servant. She tells him in confidence that two officers pass false bills, and that she fears for her career. The Second Administrative Reforms Commission advised in its report \"Ethics in Governance\" (2007) how such persons, called whistleblowers, should be protected. Mr. J considers the following steps:\n\n1. Give the two officers her complaint with her name, because a person who is accused should know who accuses him\n\n2. Keep her name to himself, and have the bills checked by someone who has no link with the two officers\n\n3. Move her to another office, if she herself asks for this because she fears revenge\n\nWhich of the above are in keeping with what the Commission advised?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "2 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The advice has three parts: keep the **name secret**, prevent **harm to the career**, and prevent **bodily harm and harassment**.\n\n- **Step 1: not in keeping with the advice.** The Commission asked for **confidentiality and anonymity**. The two officers can later answer the evidence, which is the bills, without her name.\n- **Step 2: in keeping with the advice.** It keeps her name secret, and the check rests on papers, not on her word.\n- **Step 3: in keeping with the advice.** The Bill that the Commission supported lets the whistleblower **herself** ask for a transfer.\n\nA transfer against her will would be a different thing: it could itself be the revenge.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Ms. T keeps the accounts in an office headed by Mr. J, a civil servant. She tells him in confidence that two officers pass false bills, and that she fears for her career. The Second Administrative Reforms Commission advised in its report \"Ethics in Governance\" (2007) how such persons, called whistleblowers, should be protected. Mr. J considers the following steps:",
+   "ask": "Which of the above are in keeping with what the Commission advised?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Give the two officers her complaint with her name, because a person who is accused should know who accuses him",
+     "truth": false,
+     "why": "The Commission asked for **confidentiality and anonymity**. The two officers can later answer the evidence, which is the bills, without her name."
+    },
+    {
+     "label": "2",
+     "text": "Keep her name to himself, and have the bills checked by someone who has no link with the two officers",
+     "truth": true,
+     "why": "It keeps her name secret, and the check rests on papers, not on her word."
+    },
+    {
+     "label": "3",
+     "text": "Move her to another office, if she herself asks for this because she fears revenge",
+     "truth": true,
+     "why": "The Bill that the Commission supported lets the whistleblower **herself** ask for a transfer."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Whistleblowers should be protected by ensuring confidentiality and anonymity and protection from victimisation in career",
+    "basis": "Second Administrative Reforms Commission, 4th Report, \"Ethics in Governance\", January 2007 (https://web.archive.org/web/2016/http://arc.gov.in/4threport.pdf), paragraph 3.6.4"
+   },
+   {
+    "claim": "The Bill of the Law Commission lets the whistleblower himself seek a transfer",
+    "basis": "Second Administrative Reforms Commission, 4th Report, \"Ethics in Governance\", January 2007 (https://web.archive.org/web/2016/http://arc.gov.in/4threport.pdf), paragraph 3.6.3"
+   }
+  ]
+ },
+ {
+  "id": "n26-117",
+  "round": 2,
+  "point": "26.2",
+  "plan": "p26-121",
+  "idea": "The three all-India services are looked after by three different Ministries.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Consider the following information:\n\n|  | Service | Is it an all-India service? | Union Ministry in charge of it |\n| --- | --- | --- | --- |\n| 1. | Indian Administrative Service | Yes | Ministry of Personnel, Public Grievances and Pensions |\n| 2. | Indian Forest Service | Yes | Ministry of Agriculture and Farmers Welfare |\n| 3. | Indian Police Service | Yes | Ministry of Home Affairs |\n| 4. | Indian Foreign Service | No | Ministry of External Affairs |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "Only three rows",
+   "d": "All four rows"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "There are **three** all-India services, and each has a different Ministry: Personnel for the administrative service, Home for the police, Environment for the forests.\n\n- **Row 1: correct.** Its Department of Personnel and Training also looks after the rules under the All-India Services Act.\n- **Row 2: not correct.** It is an all-India service, but it is with the Ministry of **Environment, Forest and Climate Change**.\n- **Row 3: correct.** The rules on the business of the Government list it under this Ministry.\n- **Row 4: correct.** It serves the Union alone. The All-India Services Act does not name it.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Indian Administrative Service – Yes – Ministry of Personnel, Public Grievances and Pensions",
+     "truth": true,
+     "why": "Its Department of Personnel and Training also looks after the rules under the All-India Services Act."
+    },
+    {
+     "label": "2",
+     "text": "Indian Forest Service – Yes – Ministry of Agriculture and Farmers Welfare",
+     "truth": false,
+     "why": "It is an all-India service, but it is with the Ministry of **Environment, Forest and Climate Change**."
+    },
+    {
+     "label": "3",
+     "text": "Indian Police Service – Yes – Ministry of Home Affairs",
+     "truth": true,
+     "why": "The rules on the business of the Government list it under this Ministry."
+    },
+    {
+     "label": "4",
+     "text": "Indian Foreign Service – No – Ministry of External Affairs",
+     "truth": true,
+     "why": "It serves the Union alone. The All-India Services Act does not name it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Service",
+    "Is it an all-India service?",
+    "Union Ministry in charge of it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Department of Personnel and Training: Indian Administrative Service and rules under the All-India Services Act",
+    "basis": "Government of India (Allocation of Business) Rules, 1961, as amended up to 30 November 2026 (https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf), Second Schedule, Department of Personnel and Training"
+   },
+   {
+    "claim": "Ministry of Home Affairs: matters relating to the Indian Police Service",
+    "basis": "Government of India (Allocation of Business) Rules, 1961, as amended up to 30 November 2026 (https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf), Second Schedule, Ministry of Home Affairs"
+   },
+   {
+    "claim": "Ministry of Environment, Forest and Climate Change: Indian Forest Service",
+    "basis": "Government of India (Allocation of Business) Rules, 1961, as amended up to 30 November 2026 (https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf), Second Schedule, Ministry of Environment, Forest and Climate Change, item 17"
+   },
+   {
+    "claim": "Ministry of External Affairs: Indian Foreign Service",
+    "basis": "Government of India (Allocation of Business) Rules, 1961, as amended up to 30 November 2026 (https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf), Second Schedule, Ministry of External Affairs, item 19"
+   },
+   {
+    "claim": "The Act names the administrative, police and forest services, not the foreign service",
+    "basis": "All-India Services Act, 1951 (India Code, https://indiacode.gov.in/handle/123456789/496167), sections 2 and 2A"
+   }
+  ]
+ },
+ {
+  "id": "n26-118",
+  "round": 2,
+  "point": "26.6",
+  "plan": "p26-132",
+  "idea": "Delegation is something every manager has to do; decentralisation is a policy that an organisation chooses, and no organisation can choose it completely.",
+  "note": null,
+  "stem": "NCERT distinguishes two ways of sharing authority in an organisation: delegation, from one superior to a subordinate, and decentralisation, throughout the organisation. In this context, consider the following statements:\n\n1. Delegation is a matter of choice for an organisation, whereas no organisation can work without decentralisation.\n\n2. Decentralisation leaves the lower levels with more freedom to act than delegation does.\n\n3. If the top management trusts its staff, an organisation can be completely decentralised.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 2.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Delegation is a **part of the work** of every manager. Decentralisation is a **policy** that spreads authority down to the lower levels.\n\n- **Statement 1: not correct.** It is the other way round. **Delegation** is needed everywhere, because no one can do all the work alone. **Decentralisation** is an optional policy.\n- **Statement 2: correct.** With delegation the superior keeps more control. With decentralisation the lower level decides more on its own.\n- **Statement 3: not correct.** NCERT says that an organisation can never be completely centralised or completely decentralised. The top always keeps some decisions.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "NCERT distinguishes two ways of sharing authority in an organisation: delegation, from one superior to a subordinate, and decentralisation, throughout the organisation. In this context, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Delegation is a matter of choice for an organisation, whereas no organisation can work without decentralisation.",
+     "truth": false,
+     "why": "It is the other way round. **Delegation** is needed everywhere, because no one can do all the work alone. **Decentralisation** is an optional policy."
+    },
+    {
+     "label": "2",
+     "text": "Decentralisation leaves the lower levels with more freedom to act than delegation does.",
+     "truth": true,
+     "why": "With delegation the superior keeps more control. With decentralisation the lower level decides more on its own."
+    },
+    {
+     "label": "3",
+     "text": "If the top management trusts its staff, an organisation can be completely decentralised.",
+     "truth": false,
+     "why": "NCERT says that an organisation can never be completely centralised or completely decentralised. The top always keeps some decisions."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "2": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Delegation is a compulsory act; decentralisation is an optional policy decision",
+    "basis": "NCERT, Class XII, Business Studies, chapter 5, \"Organising\" (https://ncert.nic.in/textbook/pdf/lebs105.pdf)"
+   },
+   {
+    "claim": "More control by superiors under delegation, greater freedom of action under decentralisation",
+    "basis": "NCERT, Class XII, Business Studies, chapter 5, \"Organising\" (https://ncert.nic.in/textbook/pdf/lebs105.pdf)"
+   },
+   {
+    "claim": "An organisation can never be completely centralised or decentralised",
+    "basis": "NCERT, Class XII, Business Studies, chapter 5, \"Organising\" (https://ncert.nic.in/textbook/pdf/lebs105.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n26-119",
+  "round": 2,
+  "point": "26.3",
+  "plan": "p26-125",
+  "idea": "Removal and dismissal both end the service. The difference lies in the future: dismissal ordinarily shuts the door to Government employment.",
+  "note": null,
+  "stem": "Removal and dismissal both end the service of a member of an all-India service. What is the difference between the two under the All India Services (Discipline and Appeal) Rules, 1969?",
+  "options": {
+   "a": "Dismissal ordinarily bars him from future Government employment, but removal does not.",
+   "b": "Dismissal ordinarily needs an inquiry into the charges first, but removal can be ordered without one.",
+   "c": "Dismissal is ordered by the Central Government, but removal by the State under which he serves.",
+   "d": "Dismissal follows a conviction by a criminal court, but removal follows a departmental inquiry."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The list of penalties says it in so many words. **Removal** \"shall not be a disqualification for future employment under the Government\". **Dismissal** \"shall ordinarily be a disqualification\".\n\nIn the other points the two are alike. Article 311 asks for an inquiry before both. Only the Central Government can order either of them. A criminal conviction is not needed for dismissal. It only makes the departmental inquiry unnecessary.",
+  "facts": [
+   {
+    "claim": "Removal is no disqualification for future employment; dismissal ordinarily is one",
+    "basis": "All India Services (Discipline and Appeal) Rules, 1969 (India Code, https://indiacode.gov.in/handle/123456789/509132), rule 6(1)(viii) and (ix)",
+    "quote": "which shall ordinarily be a disqualification for future employment under the Government"
+   },
+   {
+    "claim": "Both only by an order of the Central Government",
+    "basis": "All India Services (Discipline and Appeal) Rules, 1969 (India Code, https://indiacode.gov.in/handle/123456789/509132), rule 7(2)"
+   },
+   {
+    "claim": "Both need an inquiry; none is needed for conduct that led to a conviction",
+    "basis": "Constitution of India (legislative.gov.in), Article 311(2)",
+    "quote": "shall be dismissed or removed or reduced in rank except after an inquiry"
+   }
+  ]
+ },
+ {
+  "id": "n26-120",
+  "round": 2,
+  "point": "26.7",
+  "plan": "p26-110",
+  "idea": "A civil servant is a voter, but a silent one: she may vote, yet she may not show for whom, and she may not lend her name or property to a party.",
+  "note": null,
+  "stem": "Ms. S is an officer of the Indian Administrative Service. Her brother is a candidate in the election to the Legislative Assembly of the State. Consider the following acts:\n\n1. She votes in the election.\n\n2. At home she tells her neighbours, who ask her, that she has voted for her brother.\n\n3. She lets her brother put the symbol of his party on her private car.\n\n4. She helps to conduct the election in another district, where the law gives her this duty.\n\nWhich of the above do the All India Services (Conduct) Rules, 1968 allow?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 4 only",
+   "c": "1, 2 and 4 only",
+   "d": "1 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An officer may not take part in an election, canvass or use her influence. Two things stay open to her: **her own secret vote**, and **work that the law gives her**.\n\n- **Act 1: allowed.** The rules leave her right to vote untouched.\n- **Act 2: not allowed.** An officer who votes may give **no indication** of how she votes or has voted. The rule makes no exception for private talk.\n- **Act 3: not allowed.** The rules say that showing an election symbol on her person, vehicle or house amounts to using her influence in the election.\n- **Act 4: allowed.** To assist in the conduct of an election as a legal duty is not a breach of the rule.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Ms. S is an officer of the Indian Administrative Service. Her brother is a candidate in the election to the Legislative Assembly of the State. Consider the following acts:",
+   "ask": "Which of the above do the All India Services (Conduct) Rules, 1968 allow?",
+   "items": [
+    {
+     "label": "1",
+     "text": "She votes in the election.",
+     "truth": true,
+     "why": "The rules leave her right to vote untouched."
+    },
+    {
+     "label": "2",
+     "text": "At home she tells her neighbours, who ask her, that she has voted for her brother.",
+     "truth": false,
+     "why": "An officer who votes may give **no indication** of how she votes or has voted. The rule makes no exception for private talk."
+    },
+    {
+     "label": "3",
+     "text": "She lets her brother put the symbol of his party on her private car.",
+     "truth": false,
+     "why": "The rules say that showing an election symbol on her person, vehicle or house amounts to using her influence in the election."
+    },
+    {
+     "label": "4",
+     "text": "She helps to conduct the election in another district, where the law gives her this duty.",
+     "truth": true,
+     "why": "To assist in the conduct of an election as a legal duty is not a breach of the rule."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "She may vote, but may not indicate how she voted",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 5(4), proviso (i)"
+   },
+   {
+    "claim": "Assisting in the conduct of an election as a legal duty is allowed",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 5(4), proviso (ii)"
+   },
+   {
+    "claim": "Showing an electoral symbol on person, vehicle or residence amounts to using influence",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 5(4), Explanation"
+   }
+  ]
+ },
+ {
+  "id": "n26-121",
+  "round": 2,
+  "point": "26.6",
+  "plan": "p26-133",
+  "idea": "The principles of Fayol are easy to name and hard to recognise: each must be seen in what an office does.",
+  "note": null,
+  "stem": "NCERT explains the principles of management of Henri Fayol. Consider the following pairs:\n\n|  | What happens in an office | Principle that it follows |\n| --- | --- | --- |\n| 1. | A new head of a hospital stays in the post long enough to show results. | Stability of personnel |\n| 2. | During a flood two officers of the same rank in two departments speak to each other directly, without going through their superiors. | Gang plank |\n| 3. | An officer gives up a posting that suits his family, because the department needs him elsewhere. | Order |\n| 4. | All workers get the same treatment, whatever their religion, language or caste. | Equity |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Do not go by the everyday sense of a name. **Order** is about the right place for persons and things. It is not about obeying orders.\n\n- **Pair 1: correct.** NCERT says that staff should keep their post for a minimum fixed tenure and get a reasonable time to show results.\n- **Pair 2: correct.** It is the short cut that Fayol allowed in an **emergency**. Normally messages pass along the scalar chain.\n- **Pair 3: not correct.** This is **subordination of individual interest to general interest**. Order means that everything and everyone has a place and is in that place.\n- **Pair 4: correct.** Equity asks for kindness and justice towards the workers, without discrimination.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "NCERT explains the principles of management of Henri Fayol. Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A new head of a hospital stays in the post long enough to show results. – Stability of personnel",
+     "truth": true,
+     "why": "NCERT says that staff should keep their post for a minimum fixed tenure and get a reasonable time to show results."
+    },
+    {
+     "label": "2",
+     "text": "During a flood two officers of the same rank in two departments speak to each other directly, without going through their superiors. – Gang plank",
+     "truth": true,
+     "why": "It is the short cut that Fayol allowed in an **emergency**. Normally messages pass along the scalar chain."
+    },
+    {
+     "label": "3",
+     "text": "An officer gives up a posting that suits his family, because the department needs him elsewhere. – Order",
+     "truth": false,
+     "why": "This is **subordination of individual interest to general interest**. Order means that everything and everyone has a place and is in that place."
+    },
+    {
+     "label": "4",
+     "text": "All workers get the same treatment, whatever their religion, language or caste. – Equity",
+     "truth": true,
+     "why": "Equity asks for kindness and justice towards the workers, without discrimination."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "What happens in an office",
+    "Principle that it follows"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Stability of personnel; gang plank; order; equity; subordination of individual interest",
+    "basis": "NCERT, Class XII, Business Studies, chapter 2, \"Principles of Management\" (https://ncert.nic.in/textbook/pdf/lebs102.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n26-122",
+  "round": 2,
+  "point": "26.5",
+  "plan": "p26-134",
+  "idea": "Conduct rules list forbidden acts; a code of ethics states the values from which an officer can judge a case that no rule foresaw.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The Second Administrative Reforms Commission wrote in its report 'Ethics in Governance' (2007) that India had conduct rules for its civil servants, but no code of ethics for them. What was the difference in its view?",
+  "options": {
+   "a": "Conduct rules bind the junior ranks, whereas a code of ethics binds the senior ranks.",
+   "b": "Conduct rules are made by the Government, whereas a code of ethics is made by the civil servants themselves.",
+   "c": "Conduct rules deal with work in the office, whereas a code of ethics deals with private life.",
+   "d": "Conduct rules mainly list acts that are not allowed, whereas a code of ethics sets out general norms."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Commission said that the conduct rules are directed towards **cataloguing specific activities** that are undesirable for government servants. They serve a purpose, but they \"do not constitute a Code of Ethics\". A code would state general norms, from which an officer can also judge a case that no rule foresaw.\n\nThe Commission did not divide the two by rank or by author. Nor do the conduct rules stop at the door of the office: they also deal with gifts, property and marriage. Since then general values have been added to the rules. In 2014 the conduct rules of the all-India services got a list that begins with the supremacy of the Constitution.",
+  "facts": [
+   {
+    "claim": "Conduct rules catalogue specific activities and do not constitute a Code of Ethics; need to add more generic norms",
+    "basis": "Second Administrative Reforms Commission, 4th Report, \"Ethics in Governance\", January 2007 (https://web.archive.org/web/2016/http://arc.gov.in/4threport.pdf), paragraph 2.7.5"
+   },
+   {
+    "claim": "List of values inserted in 2014",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(2B)",
+    "quote": "commit himself to and uphold the supremacy of the Constitution and democratic values"
+   },
+   {
+    "claim": "The rules also deal with gifts, property and marriage",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rules 11, 16 and 19"
+   }
+  ]
+ },
+ {
+  "id": "n26-123",
+  "round": 2,
+  "point": "26.3",
+  "plan": "p26-105",
+  "idea": "Article 311 guards against three acts only: dismissal, removal and reduction in rank. Lighter penalties and suspension lie outside it.",
+  "note": "k26-1",
+  "stem": "The following measures are planned against civil servants of the Union. None of the exceptions in Article 311 applies to them:\n\n1. Removal from service for neglect of duty\n\n2. Suspension while a complaint is being looked into\n\n3. A censure, which is a formal rebuke entered in the service record\n\n4. Reduction to a lower rank for misconduct\n\nWhich of the above need an inquiry under Article 311 itself?",
+  "options": {
+   "a": "1 and 4 only",
+   "b": "1, 2 and 4 only",
+   "c": "3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Article 311 protects against **dismissal, removal and reduction in rank**. For everything else one has to look into the service rules.\n\n- **Measure 1: inquiry needed.** The Article names removal together with dismissal.\n- **Measure 2: not needed under the Article.** Suspension only keeps the person away from work for a time. The Article does not name it.\n- **Measure 3: not needed under the Article.** It is a penalty under the service rules, but not one of the three that the Article names.\n- **Measure 4: inquiry needed.** Reduction in rank is the third measure in the Article.\n\nThe service rules can ask for more than the Constitution. Under the rules of the all-India services, for example, an officer must be able to answer in writing even before a censure.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The following measures are planned against civil servants of the Union. None of the exceptions in Article 311 applies to them:",
+   "ask": "Which of the above need an inquiry under Article 311 itself?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Removal from service for neglect of duty",
+     "truth": true,
+     "why": "The Article names removal together with dismissal."
+    },
+    {
+     "label": "2",
+     "text": "Suspension while a complaint is being looked into",
+     "truth": false,
+     "why": "Suspension only keeps the person away from work for a time. The Article does not name it."
+    },
+    {
+     "label": "3",
+     "text": "A censure, which is a formal rebuke entered in the service record",
+     "truth": false,
+     "why": "It is a penalty under the service rules, but not one of the three that the Article names."
+    },
+    {
+     "label": "4",
+     "text": "Reduction to a lower rank for misconduct",
+     "truth": true,
+     "why": "Reduction in rank is the third measure in the Article."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Inquiry before dismissal, removal or reduction in rank",
+    "basis": "Constitution of India (legislative.gov.in), Article 311(2)",
+    "quote": "shall be dismissed or removed or reduced in rank except after an inquiry"
+   },
+   {
+    "claim": "Censure is a minor penalty; before it the officer gets an opportunity to make a representation",
+    "basis": "All India Services (Discipline and Appeal) Rules, 1969 (India Code, https://indiacode.gov.in/handle/123456789/509132), rules 6(1)(i) and 10(1)(a)",
+    "quote": "giving him a reasonable opportunity of making such representation as he may wish to make against the proposal"
+   }
+  ]
+ },
+ {
+  "id": "n26-124",
+  "round": 2,
+  "point": "26.6",
+  "plan": "p26-122",
+  "idea": "Openness is not the same as accountability: citizens can see everything and still have no one who must answer.",
+  "note": "t26-2",
+  "stem": "A city office puts every decision and every bill on its website within a day. It answers letters politely and in time. From these papers citizens learn that a contractor was paid for roads that were never built. They write to the office and get copies of all the bills. But no officer is asked to explain the payment, and nothing follows for anyone. Which principle of public administration is missing here above all?",
+  "options": {
+   "a": "Transparency",
+   "b": "Accountability",
+   "c": "Responsiveness",
+   "d": "Political neutrality"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**Accountability** means that the person who decides must **explain** the decision and bear what follows from it. The citizens can see the wrong payment, but no one has to answer for it.\n\nThe office is **transparent**, because all papers are open. It is **responsive** too, because it replies politely and in time. **Political neutrality** would be missing if the office favoured a party, and nothing in the story says so. The preamble of the Right to Information Act also keeps the two ideas apart: it wants an open system in order to hold Governments **accountable** to the governed.",
+  "facts": [
+   {
+    "claim": "The Act links transparency of information with holding Governments accountable to the governed",
+    "basis": "Right to Information Act, 2005 (India Code, https://indiacode.gov.in/items/37520cf3-5c3f-4c0b-aa4a-5985e6f522bf), preamble",
+    "quote": "to hold Governments and their instrumentalities accountable to the governed"
+   },
+   {
+    "claim": "Accountability and transparency, responsiveness and political neutrality are separate values",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(1A)",
+    "quote": "accountability and transparency"
+   }
+  ]
+ },
+ {
+  "id": "n26-125",
+  "round": 2,
+  "point": "26.7",
+  "plan": "p26-116",
+  "idea": "A written order with full responsibility taken by the superior protects the file, not the law: an order that breaks the law is not one that an officer must carry out.",
+  "note": null,
+  "stem": "Mr. N, an officer of the Indian Administrative Service, gets a written order from his superior: the ration cards of forty families are to be cancelled today, because they are said to be too well off. The law under which the cards were given says that a family must be heard before its card is cancelled. The superior adds in writing that he takes the full responsibility. What do the rules of conduct of his service ask of Mr. N?",
+  "options": {
+   "a": "To carry out the order, since it is in writing and the superior has taken the responsibility",
+   "b": "To carry out the order today, and to hear the families soon after, so that any mistake can be put right",
+   "c": "To point out in writing that the law asks for a hearing first, and not to cancel the cards before it",
+   "d": "Not to cancel the cards, because an officer need not carry out an order that he finds unwise"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The rules bind an officer to carry out **lawful** orders. They also tell him to refrain from anything that is or may be **contrary to any law**. An order that skips the hearing is against the law on ration cards, so he must not carry it out as it stands.\n\n- **(a)** is wrong: writing proves **who** gave an order. It does not make the order lawful, and no superior can take over the duty of another officer to obey the law.\n- **(b)** is wrong: the law asks for the hearing **before** the card is cancelled. A later hearing would come after the families have lost their food.\n- **(c)** is the answer: he obeys the law, and his superior learns the reason and can correct the order.\n- **(d)** names the wrong reason. If the order were **lawful** but unwise, he could give his opinion in writing, but he would have to carry it out.",
+  "facts": [
+   {
+    "claim": "Nothing may be done that is or may be contrary to any law",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(2B)(x)",
+    "quote": "refrain from doing anything which is or may be contrary to any law, rules, regulations"
+   },
+   {
+    "claim": "Lawful orders are to be implemented",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(2B)(xi)",
+    "quote": "implement the lawful orders duly communicated to him"
+   }
+  ]
+ },
+ {
+  "id": "n26-126",
+  "round": 2,
+  "point": "26.2",
+  "plan": "p26-113",
+  "idea": "The Civil Services Board makes early transfers visible, not impossible: the Government can refuse its advice, but has to write down why.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The rules on the cadre of the Indian Administrative Service provide for a Civil Services Board in each State. With reference to these rules, consider the following statements:\n\n1. The Chief Minister of the State is the Chairman of the Board.\n\n2. The Government is bound by the recommendation of the Board on the transfer of an officer before the minimum period.\n\n3. The rules leave it to each State to decide how long an officer has to stay in a cadre post.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that are statements 2 and 3.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Board is a check by **advice and record**. It does not take the decision away from the Government.\n\n- **Statement 1: not correct.** The Chairman is the **Chief Secretary**. The members are senior civil servants too. The Board advises the political heads and does not include them.\n- **Statement 2: not correct.** The Board has to be asked. But the competent authority may change or reject its recommendation, if it **records the reasons in writing**.\n- **Statement 3: not correct.** For a cadre post the rules themselves say **at least two years**, with exceptions such as promotion or retirement. Only for posts outside the cadre does the State fix the period.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The rules on the cadre of the Indian Administrative Service provide for a Civil Services Board in each State. With reference to these rules, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Chief Minister of the State is the Chairman of the Board.",
+     "truth": false,
+     "why": "The Chairman is the **Chief Secretary**. The members are senior civil servants too. The Board advises the political heads and does not include them."
+    },
+    {
+     "label": "2",
+     "text": "The Government is bound by the recommendation of the Board on the transfer of an officer before the minimum period.",
+     "truth": false,
+     "why": "The Board has to be asked. But the competent authority may change or reject its recommendation, if it **records the reasons in writing**."
+    },
+    {
+     "label": "3",
+     "text": "The rules leave it to each State to decide how long an officer has to stay in a cadre post.",
+     "truth": false,
+     "why": "For a cadre post the rules themselves say **at least two years**, with exceptions such as promotion or retirement. Only for posts outside the cadre does the State fix the period."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "2": true,
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Board consists of the Chief Secretary as Chairman and senior officers",
+    "basis": "Indian Administrative Service (Cadre) Rules, 1954 (India Code, https://indiacode.gov.in/handle/123456789/509139), Schedule"
+   },
+   {
+    "claim": "The competent authority may amend, modify or reject the recommendation by recording the reasons in writing",
+    "basis": "Indian Administrative Service (Cadre) Rules, 1954 (India Code, https://indiacode.gov.in/handle/123456789/509139), rule 7(5), proviso",
+    "quote": "may amend, modify or reject the recommendation of the Civil Services Board by recording the reasons in writing"
+   },
+   {
+    "claim": "At least two years in a cadre post; for an ex-cadre post the State Government specifies the period",
+    "basis": "Indian Administrative Service (Cadre) Rules, 1954 (India Code, https://indiacode.gov.in/handle/123456789/509139), rule 7(3) and (4)",
+    "quote": "shall hold the office for at least two years unless in the meantime he or she has been promoted, retired or sent on deputation"
+   }
+  ]
+ },
+ {
+  "id": "n26-127",
+  "round": 2,
+  "point": "26.7",
+  "plan": "p26-101",
+  "idea": "An officer is neutral between political parties. He is not neutral between the Constitution and those who break it.",
+  "note": null,
+  "stem": "Ms. K, an officer of the Indian Administrative Service, is in charge of a district. In a village, families of a Scheduled Caste are kept away from the public well, which is kept up with State money. Elections are two weeks away. Both sides remind her that a civil servant must be neutral. She considers the following steps:\n\n1. Wait until the election is over, so that nobody can say that she has helped one side\n\n2. Make the use of this well safe for these families now, and apply the law to those who stop them\n\n3. Have a second well dug for these families, and close the matter so that both sides live in peace\n\nWhich of the above is/are in keeping with the Constitution and with her rules of conduct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 3 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The rules of conduct ask for political neutrality. The same rules ask an officer to **uphold the supremacy of the Constitution**. Between a right in the Constitution and those who deny it, there is no middle position.\n\n- **Step 1: not in keeping with them.** Neutrality is about **political parties**. It is no reason to let a constitutional right be denied for two weeks.\n- **Step 2: in keeping with them.** Article 17 forbids untouchability in any form. Article 15 forbids to keep anyone away from a well kept up with State funds because of caste. To stop a person from using such a well on the ground of untouchability is an offence.\n- **Step 3: not in keeping with them.** More water is welcome, but as the end of the matter it would accept that they are kept away from the public well.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Ms. K, an officer of the Indian Administrative Service, is in charge of a district. In a village, families of a Scheduled Caste are kept away from the public well, which is kept up with State money. Elections are two weeks away. Both sides remind her that a civil servant must be neutral. She considers the following steps:",
+   "ask": "Which of the above is/are in keeping with the Constitution and with her rules of conduct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Wait until the election is over, so that nobody can say that she has helped one side",
+     "truth": false,
+     "why": "Neutrality is about **political parties**. It is no reason to let a constitutional right be denied for two weeks."
+    },
+    {
+     "label": "2",
+     "text": "Make the use of this well safe for these families now, and apply the law to those who stop them",
+     "truth": true,
+     "why": "Article 17 forbids untouchability in any form. Article 15 forbids to keep anyone away from a well kept up with State funds because of caste. To stop a person from using such a well on the ground of untouchability is an offence."
+    },
+    {
+     "label": "3",
+     "text": "Have a second well dug for these families, and close the matter so that both sides live in peace",
+     "truth": false,
+     "why": "More water is welcome, but as the end of the matter it would accept that they are kept away from the public well."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Untouchability is abolished and its practice in any form is forbidden",
+    "basis": "Constitution of India (legislative.gov.in), Article 17",
+    "quote": "its practice in any form is forbidden"
+   },
+   {
+    "claim": "No disability with regard to the use of wells maintained out of State funds",
+    "basis": "Constitution of India (legislative.gov.in), Article 15(2)(b)",
+    "quote": "the use of wells, tanks, bathing ghats, roads and places of public resort maintained wholly or partly out of State funds"
+   },
+   {
+    "claim": "An officer upholds the supremacy of the Constitution",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(2B)(i)",
+    "quote": "commit himself to and uphold the supremacy of the Constitution and democratic values"
+   },
+   {
+    "claim": "Political neutrality",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 3(1A)(ii)",
+    "quote": "political neutrality"
+   },
+   {
+    "claim": "Preventing a person from using a public well on the ground of untouchability is an offence",
+    "basis": "Protection of Civil Rights Act, 1955 (India Code, https://indiacode.gov.in/items/49c97aa1-20b3-4883-b39a-55283b85909b), section 4(iv)"
+   }
+  ]
+ },
+ {
+  "id": "n26-128",
+  "round": 2,
+  "point": "26.6",
+  "plan": "p26-139",
+  "idea": "The span of management and the number of levels move in opposite directions.",
+  "note": null,
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIf each officer can effectively manage more subordinates than before, an organisation of the same size needs more levels.\n\n**Statement II:**  \nThe number of subordinates whom one superior can effectively manage determines the number of levels of management.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A **wide span** gives a flat organisation, and a **narrow span** gives a tall one with many levels.\n\n- **Statement I: not correct.** It needs **fewer**. Take 64 clerks. If one officer can look after 4 of them, 16 officers are needed, and these need 4 superiors and a head. If he can look after 8, then 8 officers and one head are enough.\n- **Statement II: correct.** NCERT calls this number the **span of management** and says that it determines the levels of management in the structure.\n\nStatement II only says that the one depends on the other. The direction is the point to remember: when the span grows, the number of levels falls.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If each officer can effectively manage more subordinates than before, an organisation of the same size needs more levels.",
+     "truth": false,
+     "why": "It needs **fewer**. Take 64 clerks. If one officer can look after 4 of them, 16 officers are needed, and these need 4 superiors and a head. If he can look after 8, then 8 officers and one head are enough."
+    },
+    {
+     "label": "2",
+     "text": "The number of subordinates whom one superior can effectively manage determines the number of levels of management.",
+     "truth": true,
+     "why": "NCERT calls this number the **span of management** and says that it determines the levels of management in the structure."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Span of management is the number of subordinates that can be effectively managed by a superior; it determines the levels of management",
+    "basis": "NCERT, Class XII, Business Studies, chapter 5, \"Organising\" (https://ncert.nic.in/textbook/pdf/lebs105.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n26-129",
+  "round": 2,
+  "point": "26.7",
+  "plan": "p26-119",
+  "idea": "An officer who feels wronged in his own service has open roads: the Government and the Tribunal. A politician is not one of them.",
+  "note": null,
+  "stem": "Mr. P, an officer of the Indian Administrative Service, believes that he was wrongly passed over for promotion. Consider the following steps:\n\n1. He asks a Member of Parliament, who knows his good work, to write to the Minister about his case.\n\n2. He sends a representation to the Government and asks for a review of the decision.\n\n3. If this brings no relief, he takes the matter to the Central Administrative Tribunal.\n\nWhich of the above are open to him under the law and the rules of his service?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An officer may fight for his own career, but through **representation, appeal and tribunal**, not through the influence of others.\n\n- **Step 1: not open to him.** The rules forbid an officer to bring **political or other influence** to bear on a superior authority in a matter of his own service. The truth of his case makes no difference.\n- **Step 2: open to him.** This is the regular way. The law on the tribunals also expects him to use the remedies of the service rules first.\n- **Step 3: open to him.** The Tribunal hears the service matters of the all-India services. Promotion is one of them.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Mr. P, an officer of the Indian Administrative Service, believes that he was wrongly passed over for promotion. Consider the following steps:",
+   "ask": "Which of the above are open to him under the law and the rules of his service?",
+   "items": [
+    {
+     "label": "1",
+     "text": "He asks a Member of Parliament, who knows his good work, to write to the Minister about his case.",
+     "truth": false,
+     "why": "The rules forbid an officer to bring **political or other influence** to bear on a superior authority in a matter of his own service. The truth of his case makes no difference."
+    },
+    {
+     "label": "2",
+     "text": "He sends a representation to the Government and asks for a review of the decision.",
+     "truth": true,
+     "why": "This is the regular way. The law on the tribunals also expects him to use the remedies of the service rules first."
+    },
+    {
+     "label": "3",
+     "text": "If this brings no relief, he takes the matter to the Central Administrative Tribunal.",
+     "truth": true,
+     "why": "The Tribunal hears the service matters of the all-India services. Promotion is one of them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No political or other influence on a superior authority in service matters",
+    "basis": "All India Services (Conduct) Rules, 1968 (India Code, https://indiacode.gov.in/handle/123456789/509128), rule 18",
+    "quote": "shall bring or attempt to bring any political or other influence to bear upon any superior authority"
+   },
+   {
+    "claim": "The Tribunal hears service matters of members of an all-India service",
+    "basis": "Administrative Tribunals Act, 1985 (India Code, https://indiacode.gov.in/items/c15355a2-6cab-4fdb-99db-ebccf7ac5250), section 14(1)"
+   },
+   {
+    "claim": "Other remedies, such as a representation, are ordinarily to be used first",
+    "basis": "Administrative Tribunals Act, 1985 (India Code, https://indiacode.gov.in/items/c15355a2-6cab-4fdb-99db-ebccf7ac5250), section 20"
+   },
+   {
+    "claim": "Promotion is a service matter",
+    "basis": "Administrative Tribunals Act, 1985 (India Code, https://indiacode.gov.in/items/c15355a2-6cab-4fdb-99db-ebccf7ac5250), section 3(q)"
+   }
+  ]
+ },
+ {
+  "id": "n26-601",
+  "round": 2,
+  "point": "26.5",
+  "plan": "p26-601",
+  "idea": "Reports disagreed on the constitutional shield of civil servants: the Second Administrative Reforms Commission wanted Articles 310 and 311 both repealed and officers protected by a law under Article 309; the Hota Committee wanted Article 311 only amended, so that a corrupt officer can be removed first and heard afterwards.",
+  "note": "k26-10",
+  "asOf": "2026-12-26",
+  "stem": "Under Article 310 of the Constitution of India a civil servant holds office during the pleasure of the President or the Governor. Article 311 protects the civil servant against dismissal without an inquiry. What did the Second Administrative Reforms Commission recommend on these two Articles?",
+  "options": {
+   "a": "To repeal Article 311 and to keep Article 310 as it stands",
+   "b": "To repeal both and to protect civil servants by a law under Article 309",
+   "c": "To keep both, but to remove an officer accused of bribery first and to hear him afterwards",
+   "d": "To keep both and to extend Article 311 to the staff of public sector companies"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Commission saw Articles 309, 310 and 311 as one whole. In its view the detailed protection in the Constitution gave an impression of too much safety. So **both Articles should go**, and a law under Article 309 should protect honest officers against arbitrary action.\n\nOption (a) is only half of the advice: the Commission wanted Article 310 to go at the same time. Option (c) is close to the advice of another body, the **Hota Committee**, which wanted to change Article 311 and not to repeal it. Option (d) goes the opposite way: the Commission complained that court rulings had already stretched the protection to public sector companies.\n\nBoth Articles still stand in the Constitution. This part of the report has remained advice.",
+  "facts": [
+   {
+    "claim": "The Commission recommended to repeal Article 311 and Article 310, and to give the necessary protection by legislation under Article 309",
+    "basis": "Second Administrative Reforms Commission, 4th Report, \"Ethics in Governance\", January 2007 (https://web.archive.org/web/2016/http://arc.gov.in/4threport.pdf), paragraph 3.10.24"
+   },
+   {
+    "claim": "The Commission saw Articles 309, 310 and 311 as a continuum; protection in the Constitution gives an impression of inordinate protection",
+    "basis": "Second Administrative Reforms Commission, 4th Report, \"Ethics in Governance\", January 2007 (https://web.archive.org/web/2016/http://arc.gov.in/4threport.pdf), paragraphs 3.10.22 and 3.10.23"
+   },
+   {
+    "claim": "The Hota Committee recommended to amend Article 311 so that an officer accused of bribery can be removed at once and heard afterwards",
+    "basis": "Second Administrative Reforms Commission, 4th Report, \"Ethics in Governance\", January 2007 (https://web.archive.org/web/2016/http://arc.gov.in/4threport.pdf), paragraph 3.10.15"
+   },
+   {
+    "claim": "Judicial pronouncements had made the protection applicable to employees of public sector undertakings",
+    "basis": "Second Administrative Reforms Commission, 4th Report, \"Ethics in Governance\", January 2007 (https://web.archive.org/web/2016/http://arc.gov.in/4threport.pdf), paragraph 3.10.19"
+   },
+   {
+    "claim": "A civil servant holds office during the pleasure of the President or the Governor",
+    "basis": "Constitution of India (legislative.gov.in), Article 310(1)",
+    "quote": "holds office during the pleasure of the President"
+   },
+   {
+    "claim": "Article 311 requires an inquiry before dismissal, removal or reduction in rank",
+    "basis": "Constitution of India (legislative.gov.in), Article 311(2)",
+    "quote": "except after an inquiry in which he has been informed of the charges"
+   }
+  ]
+ },
+ {
+  "id": "n26-901",
+  "round": 2,
+  "point": "26.1",
+  "plan": "p26-901",
+  "idea": "Government service begins with a contract, but after the appointment the terms rest on law and rules, which the Government can change without the consent of the officer, within the Constitution.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "By a rule under Article 309 of the Constitution, the Government changes the terms on which the members of one of its civil services can be promoted in future. 'R' has been a member of this service for ten years. He says: \"My letter of appointment is a contract. Its terms cannot be changed without my consent.\" Is 'R' right?",
+  "options": {
+   "a": "Yes, because Article 310(2) protects the terms of every contract by which a person enters Government service.",
+   "b": "Yes, unless the Public Service Commission has examined the change and has agreed to it for the whole service.",
+   "c": "No, because his terms now rest on law and rules, which can be changed within the Constitution without his consent.",
+   "d": "No, because he serves during the pleasure of the President or the Governor, and so no court can look into the rule."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Government service **begins** with a contract: one side offers a post and the other accepts it. But after the appointment 'R' has a **status**. His rights and duties now come from law and rules, and these can be changed without his consent.\n\nOption (a): Article 310(2) is about a special contract with an expert from outside the services. It says when he may get compensation. Option (b): the Commission is **consulted** on the principles for promotions, but its agreement does not take the place of anybody's consent. Option (d): Article 309 begins with the words \"Subject to the provisions of this Constitution\". So a court can test the rule, for example under Articles 14 and 16 on equality.\n\nThe Supreme Court said this about contract and status in **Roshan Lal Tandon** (1967), and three Judges confirmed it in **2022**, again for changed rules of promotion. But in 1967 the Court also struck down a part of the new rule, because it broke Articles 14 and 16. This shows why (d) is wrong.",
+  "facts": [
+   {
+    "claim": "The origin of Government service is contractual, but once appointed the Government servant acquires a status; his rights and obligations are determined by statute or statutory rules, which may be altered unilaterally by the Government without the consent of the employee",
+    "basis": "Roshan Lal Tandon v. Union of India (1967), as quoted in Union of India v. Tulsiram Patel, Supreme Court, 11 July 1985 (https://api.sci.gov.in/jonew/judis/9242.pdf)"
+   },
+   {
+    "claim": "The petitioner has no vested contractual right in regard to the terms of his service; but the impugned part of the notification on promotions violates Articles 14 and 16 and is not to be given effect",
+    "basis": "Roshan Lal Tandon v. Union of India, Supreme Court, 14 August 1967, https://courtkutchehry.com/judgments/roshan-lal-tandon-appellant-hash-union-of-india-respondent, paragraphs 11 and 12"
+   },
+   {
+    "claim": "The Court follows Roshan Lal Tandon: the services under the State are in the nature of a status, and the rules may be altered unilaterally; the case was about changed rules of promotion",
+    "basis": "State of Himachal Pradesh v. Raj Kumar, Supreme Court (three Judges), 20 May 2022, https://api.sci.gov.in/supremecourt/2011/20706/20706_2011_4_1501_36036_Judgement_20-May-2022.pdf, pages 16 to 19 and 58 to 59"
+   },
+   {
+    "claim": "Acts of the appropriate Legislature may regulate the recruitment and conditions of service, subject to the Constitution",
+    "basis": "Constitution of India (legislative.gov.in), Article 309",
+    "quote": "Subject to the provisions of this Constitution, Acts of the appropriate Legislature may regulate the recruitment"
+   },
+   {
+    "claim": "Article 310(2) is about a contract with a person who is not a member of a defence service, an all-India service or a civil service",
+    "basis": "Constitution of India (legislative.gov.in), Article 310(2)",
+    "quote": "not being a member of a defence service or of an all-India service or of a civil service"
+   },
+   {
+    "claim": "The Public Service Commission is consulted on the principles to be followed in making promotions",
+    "basis": "Constitution of India (legislative.gov.in), Article 320(3)(b)",
+    "quote": "on the principles to be followed in making appointments to civil services and posts and in making promotions"
+   },
+   {
+    "claim": "There shall be equality of opportunity in matters relating to employment under the State",
+    "basis": "Constitution of India (legislative.gov.in), Article 16(1)",
+    "quote": "equality of opportunity for all citizens in matters relating to employment"
+   }
+  ]
+ }
+]

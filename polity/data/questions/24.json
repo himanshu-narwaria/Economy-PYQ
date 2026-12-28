@@ -1,0 +1,3128 @@
+[
+ {
+  "id": "n24-1",
+  "point": "24.1",
+  "stem": "Two State laws stand in the Ninth Schedule to the Constitution of India. Law 'P' was added in 1964 and law 'Q' in 1984. The Supreme Court has not yet decided on the validity of either law. A landowner says that both laws take away his rights under Articles 14 and 19.\n\nGoing by the rule that the Supreme Court has laid down, which one of the following is correct?",
+  "options": {
+   "a": "Neither law can be challenged on this ground, because Article 31B protects every law in the Ninth Schedule.",
+   "b": "Both laws can be challenged on this ground, in the same way as any other law of a State.",
+   "c": "Only P can be challenged on this ground, because it is older than the doctrine of basic structure.",
+   "d": "Only Q can be challenged on this ground, and the test is whether it damages the basic structure."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The dividing date is **24 April 1973**, the day of the judgment in Kesavananda Bharati. In Waman Rao the Supreme Court held that laws placed in the Ninth Schedule before that day keep the full protection of Article 31B. In I.R. Coelho (2007) nine Judges held that laws added on or after that day can be tested by the courts.\n\n- **Neither law:** this is what Article 31B says when it is read alone.\n- **Both laws:** P keeps its protection. Q is not tested like an ordinary law either. The court asks whether the breach of the rights is so serious that it damages the basic structure.\n- **Only P:** this turns the rule upside down.\n\nIf the Supreme Court had already upheld law Q, it could not be challenged again on the principles of the 2007 judgment.",
+  "facts": [
+   {
+    "claim": "Article 31B protects the laws in the Ninth Schedule from challenge under Part III.",
+    "basis": "Constitution of India (legislative.gov.in), Article 31B",
+    "quote": "none of the Acts and Regulations specified in the Ninth Schedule"
+   },
+   {
+    "claim": "Laws included before 24 April 1973 receive the full protection of Article 31B.",
+    "basis": "Waman Rao v. Union of India, judgment, https://indiankanoon.org/doc/1124708/"
+   },
+   {
+    "claim": "Laws included on or after 24 April 1973 are tested on the basic structure, as reflected in Article 21 read with Articles 14 and 19.",
+    "basis": "I.R. Coelho v. State of Tamil Nadu (2007), judgment, https://indiankanoon.org/doc/322504/"
+   },
+   {
+    "claim": "A Ninth Schedule law already upheld by the Court cannot be challenged again on the principles of this judgment.",
+    "basis": "I.R. Coelho v. State of Tamil Nadu (2007), judgment, https://indiankanoon.org/doc/322504/"
+   }
+  ]
+ },
+ {
+  "id": "n24-2",
+  "point": "24.1",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nArticle 368 of the Constitution of India still has the words that no amendment shall be called in question in any court, but the courts do examine amendments.\n\n**Statement II:**  \nThe Supreme Court has struck down the two clauses that the Forty-second Amendment had added to Article 368 in order to free the amending power from every limit.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A clause that a court has struck down can stay in the printed text until Parliament removes it. So the text of Article 368 alone misleads. Statement II gives the reason for Statement I.\n\n- **Statement I: correct.** The words stand in clause (4) of the Article. They have no effect, and courts have tested later amendments, for example the one on economically weaker sections (upheld in 2022).\n- **Statement II: correct.** In Minerva Mills (1980) the Court held clauses (4) and (5) void.\n\nWhy were the clauses void? Kesavananda Bharati (1973) had held that Parliament cannot damage the basic structure. In Minerva Mills the Court added that the **limited amending power is itself a part of the basic structure**. A limited power cannot be used to make itself unlimited.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Article 368 of the Constitution of India still has the words that no amendment shall be called in question in any court, but the courts do examine amendments.",
+     "truth": true,
+     "why": "The words stand in clause (4) of the Article. They have no effect, and courts have tested later amendments, for example the one on economically weaker sections (upheld in 2022)."
+    },
+    {
+     "label": "2",
+     "text": "The Supreme Court has struck down the two clauses that the Forty-second Amendment had added to Article 368 in order to free the amending power from every limit.",
+     "truth": true,
+     "why": "In Minerva Mills (1980) the Court held clauses (4) and (5) void."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Clause (4): no amendment shall be called in question in any court.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(4)",
+    "quote": "shall be called in question in any court on any ground"
+   },
+   {
+    "claim": "Clause (5): no limitation on the constituent power.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(5)",
+    "quote": "no limitation whatever on the constituent power of Parliament"
+   },
+   {
+    "claim": "Clauses (4) and (5) were held void; a limited amending power is a basic feature.",
+    "basis": "Minerva Mills v. Union of India (1980), judgment, https://indiankanoon.org/doc/1939993/"
+   },
+   {
+    "claim": "The Court tested and upheld the 103rd Amendment in 2022.",
+    "basis": "SCC Online, https://www.scconline.com/blog/post/2022/11/08/10-percent-quota-ews-econimically-weaker-sections-constitutional-supreme-court-constitution-bench-32-verdict-legal-research-updates-law-news/"
+   }
+  ]
+ },
+ {
+  "id": "n24-3",
+  "point": "24.2",
+  "stem": "In 2018 the Supreme Court of India tested the Aadhaar scheme against the right to privacy. Each of the following rules had made Aadhaar compulsory for one purpose:\n\n1. Getting subsidies and benefits that are paid from the Consolidated Fund of India\n\n2. Holding a bank account\n\n3. Keeping a mobile phone connection\n\n4. Holding a Permanent Account Number (PAN) for income tax\n\nHow many of the above rules did the Court uphold?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The test comes from the privacy judgment of 2017 (K.S. Puttaswamy, nine Judges). A limit on privacy must pass three questions: **is there a law, does it serve a lawful aim, and is it in proportion to that aim?**\n\n- **Rule 1: upheld.** Section 7 of the Aadhaar Act stands. The majority found that it helps welfare to reach the poor and takes only a small amount of data.\n- **Rule 2: struck down.** Compulsory linking failed the test of proportionality.\n- **Rule 3: struck down.** This failed too. The Court also said that no law stood behind the rule.\n- **Rule 4: upheld.** This rule stood in a law, section 139AA of the Income-tax Act, 1961 (since replaced), and passed the test.\n\nMost of the Act was upheld, but not every part: a private company may not demand Aadhaar on the strength of a contract alone (section 57). The Court also held that Aadhaar cannot be made compulsory for a child's elementary education: that is a right of the child, not a benefit from the State.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In 2018 the Supreme Court of India tested the Aadhaar scheme against the right to privacy. Each of the following rules had made Aadhaar compulsory for one purpose:",
+   "ask": "How many of the above rules did the Court uphold?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Getting subsidies and benefits that are paid from the Consolidated Fund of India",
+     "truth": true,
+     "why": "Section 7 of the Aadhaar Act stands. The majority found that it helps welfare to reach the poor and takes only a small amount of data."
+    },
+    {
+     "label": "2",
+     "text": "Holding a bank account",
+     "truth": false,
+     "why": "Compulsory linking failed the test of proportionality."
+    },
+    {
+     "label": "3",
+     "text": "Keeping a mobile phone connection",
+     "truth": false,
+     "why": "This failed too. The Court also said that no law stood behind the rule."
+    },
+    {
+     "label": "4",
+     "text": "Holding a Permanent Account Number (PAN) for income tax",
+     "truth": true,
+     "why": "This rule stood in a law, section 139AA of the Income-tax Act, 1961 (since replaced), and passed the test."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 7 (subsidies and benefits) and the PAN link upheld; bank and SIM links struck down; schooling is an entitlement.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/reports/constitutionality-of-aadhaar-justice-k-s-puttaswamy-union-of-india-judgment-in-plain-english/"
+   },
+   {
+    "claim": "The PAN rule (section 139AA) upheld; use by private persons under a mere contract (part of section 57) struck down.",
+    "basis": "K.S. Puttaswamy v. Union of India (2018), majority judgment, https://www.scobserver.in/wp-content/uploads/2021/10/Aadhaar_35071_2012_FullJudgement-1-5672.pdf"
+   },
+   {
+    "claim": "Privacy judgment of 24 August 2017: a limit needs law, lawful aim and proportion.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/reports/k-s-puttaswamy-right-to-privacy-judgment-of-the-court-in-plain-english-i/"
+   }
+  ]
+ },
+ {
+  "id": "n24-4",
+  "point": "24.2",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the right to die with dignity, as the Supreme Court of India has explained it, consider the following statements:\n\n1. If a patient with an incurable illness asks for it, a doctor may give a drug that ends his life.\n\n2. An adult of sound mind may state in writing, in advance, when medical treatment should be stopped.\n\n3. Food given through a medical tube is ordinary care, and so it cannot be withdrawn as treatment can.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The line runs between **an act that causes death** and **stopping treatment that only prolongs dying**. The second is passive euthanasia. It is allowed under Article 21, with strict medical checks.\n\n- **Statement 1: not correct.** That is **active** euthanasia. Article 21 does not cover it, and it is not allowed.\n- **Statement 2: correct.** This is an advance directive, often called a living will. The Court recognised it in Common Cause (2018).\n- **Statement 3: not correct.** In Harish Rana (March 2026) the Court held that feeding through such a tube **is medical treatment**. It can be withdrawn under the same safeguards.\n\n**What changed after the book:** the judgment of March 2026 was the first in which the Court allowed life support to be withdrawn under the rules of 2018. Two medical boards must first examine the patient.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the right to die with dignity, as the Supreme Court of India has explained it, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If a patient with an incurable illness asks for it, a doctor may give a drug that ends his life.",
+     "truth": false,
+     "why": "That is **active** euthanasia. Article 21 does not cover it, and it is not allowed."
+    },
+    {
+     "label": "2",
+     "text": "An adult of sound mind may state in writing, in advance, when medical treatment should be stopped.",
+     "truth": true,
+     "why": "This is an advance directive, often called a living will. The Court recognised it in Common Cause (2018)."
+    },
+    {
+     "label": "3",
+     "text": "Food given through a medical tube is ordinary care, and so it cannot be withdrawn as treatment can.",
+     "truth": false,
+     "why": "In Harish Rana (March 2026) the Court held that feeding through such a tube **is medical treatment**. It can be withdrawn under the same safeguards."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Right to die with dignity is part of Article 21; active euthanasia is not allowed; advance directives by an adult of sound mind.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/reports/common-cause-union-india-euthanasia-living-wills-dipak-misra-cjis-opinion-in-plain-english-judgment-summary/"
+   },
+   {
+    "claim": "Clinically assisted nutrition is medical treatment and can be withdrawn.",
+    "basis": "Harish Rana v. Union of India (11 March 2026), judgment, https://api.sci.gov.in/supremecourt/2025/60980/60980_2025_7_1501_69246_Judgement_11-Mar-2026.pdf"
+   },
+   {
+    "claim": "First case under the rules of 2018; two medical boards.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/journal/in-a-first-supreme-court-gives-green-signal-for-passive-euthanasia/"
+   }
+  ]
+ },
+ {
+  "id": "n24-5",
+  "point": "24.3",
+  "stem": "With reference to the judgment of the Supreme Court of India on the reservation for economically weaker sections, consider the following statements:\n\n1. A reservation can be based on economic weakness alone.\n\n2. Poor families of the Scheduled Castes, the Scheduled Tribes and the Other Backward Classes can also claim this reservation.\n\n3. Crossing the limit of fifty per cent for reservations did not make this reservation invalid.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In Janhit Abhiyan (November 2022) the Court tested the 103rd Amendment, not an ordinary law. The question was therefore whether the amendment damages the **basic structure**. The majority said no.\n\n- **Statement 1: correct.** All five Judges agreed on this point.\n- **Statement 2: not correct.** Articles 15(6) and 16(6) leave out the classes that already have a reservation. By 3:2 the Court held that this exclusion is valid.\n- **Statement 3: correct.** The majority said that the limit is not rigid. It also said that the limit applies only to the reservations under Articles 15(4), 15(5) and 16(4).\n\nIn Indra Sawhney (1992) an executive order that kept ten per cent of posts for the poor had been struck down. The difference is that the Constitution now has its own clauses for this reservation.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the judgment of the Supreme Court of India on the reservation for economically weaker sections, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A reservation can be based on economic weakness alone.",
+     "truth": true,
+     "why": "All five Judges agreed on this point."
+    },
+    {
+     "label": "2",
+     "text": "Poor families of the Scheduled Castes, the Scheduled Tribes and the Other Backward Classes can also claim this reservation.",
+     "truth": false,
+     "why": "Articles 15(6) and 16(6) leave out the classes that already have a reservation. By 3:2 the Court held that this exclusion is valid."
+    },
+    {
+     "label": "3",
+     "text": "Crossing the limit of fifty per cent for reservations did not make this reservation invalid.",
+     "truth": true,
+     "why": "The majority said that the limit is not rigid. It also said that the limit applies only to the reservations under Articles 15(4), 15(5) and 16(4)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Economic criterion valid; exclusion of the other classes valid; fifty per cent ceiling not inflexible.",
+    "basis": "SCC Online, https://www.scconline.com/blog/post/2022/11/08/10-percent-quota-ews-econimically-weaker-sections-constitutional-supreme-court-constitution-bench-32-verdict-legal-research-updates-law-news/"
+   },
+   {
+    "claim": "All five Judges agreed that an economic criterion is valid; 3:2 on the exclusion.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/journal/how-the-supreme-court-used-the-basic-structure-doctrine-in-the-ews-judgement/"
+   },
+   {
+    "claim": "The limit of fifty per cent is not inflexible and applies only to the reservations under Articles 15(4), 15(5) and 16(4).",
+    "basis": "Janhit Abhiyan v. Union of India (2022), judgment, https://www.scobserver.in/wp-content/uploads/2021/10/EWS-Reservations-Judgment.pdf"
+   },
+   {
+    "claim": "The clause leaves out the classes that already have reservation.",
+    "basis": "Constitution of India (legislative.gov.in), Article 16(6)",
+    "quote": "any economically weaker sections of citizens other than the classes mentioned in clause (4)"
+   },
+   {
+    "claim": "The ten per cent order for the poor was struck down in 1992.",
+    "basis": "Indra Sawhney v. Union of India (1992), judgment, https://indiankanoon.org/doc/1363234/"
+   }
+  ]
+ },
+ {
+  "id": "n24-6",
+  "point": "24.3",
+  "stem": "A State wants to reserve posts in promotions for the Scheduled Castes and the Scheduled Tribes. Consider the following:\n\n1. Figures to show that the Scheduled Castes and the Scheduled Tribes are backward\n\n2. Figures to show that they are not adequately represented in the cadre concerned\n\n3. Care that the efficiency of administration is maintained\n\nWhich of the above does the State need, going by the law that the Supreme Court has laid down?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In M. Nagaraj (2006) the Court had asked for **three** things: backwardness, inadequate representation and efficiency. Since 2018 the first is gone for the Scheduled Castes and Scheduled Tribes, whose backwardness is taken as given.\n\n- **Item 1: not needed.** In Jarnail Singh (2018) the Court dropped this condition. It goes against the nine-Judge ruling in Indra Sawhney (1992).\n- **Item 2: needed.** This condition stands. Article 16(4A) itself speaks of classes that are \"not adequately represented\". The Court looks at the cadre, not at the share in the population.\n- **Item 3: needed.** Article 335 asks for it, and the Court kept this condition.\n\nReservation in promotions is a choice of the State, not a duty: Article 16(4A) only says that nothing shall prevent the State from providing for it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A State wants to reserve posts in promotions for the Scheduled Castes and the Scheduled Tribes. Consider the following:",
+   "ask": "Which of the above does the State need, going by the law that the Supreme Court has laid down?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Figures to show that the Scheduled Castes and the Scheduled Tribes are backward",
+     "truth": false,
+     "why": "In Jarnail Singh (2018) the Court dropped this condition. It goes against the nine-Judge ruling in Indra Sawhney (1992)."
+    },
+    {
+     "label": "2",
+     "text": "Figures to show that they are not adequately represented in the cadre concerned",
+     "truth": true,
+     "why": "This condition stands. Article 16(4A) itself speaks of classes that are \"not adequately represented\". The Court looks at the cadre, not at the share in the population."
+    },
+    {
+     "label": "3",
+     "text": "Care that the efficiency of administration is maintained",
+     "truth": true,
+     "why": "Article 335 asks for it, and the Court kept this condition."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Nagaraj set three conditions; Jarnail Singh removed the first and kept the second, by cadre.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/reports/jarnail-singh-lacchmi-narain-reservation-in-promotion-plain-english-summary-of-the-judgment/"
+   },
+   {
+    "claim": "Promotion clause for classes not adequately represented.",
+    "basis": "Constitution of India (legislative.gov.in), Article 16(4A)",
+    "quote": "are not adequately represented in the services under the State"
+   },
+   {
+    "claim": "Efficiency of administration.",
+    "basis": "Constitution of India (legislative.gov.in), Article 335",
+    "quote": "consistently with the maintenance of efficiency of administration"
+   }
+  ]
+ },
+ {
+  "id": "n24-7",
+  "point": "24.4",
+  "asOf": "2026-12-26",
+  "stem": "A State keeps a part of its reservation for the Scheduled Castes for those castes in the list that have got very few posts. With reference to the law laid down by the Supreme Court of India in August 2024 on such a division, consider the following statements:\n\n1. The State first needs a law of Parliament, because the division changes the list of Scheduled Castes.\n\n2. The courts cannot examine the figures on which the State based the division.\n\n3. The State may give the whole of the reservation to one group and leave out the other castes in the list.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There are two correct statements, that include statement 2.",
+   "b": "There are two correct statements, that are statements 1 and 3.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "In State of Punjab v. Davinder Singh seven Judges held by 6:1 that the Scheduled Castes are **not one uniform class**, so a State may divide them for reservation. This is called sub-classification. The power has limits: data, review by the courts, and a share for all.\n\n- **Statement 1: not correct.** The Court held that the division does **not** change the list under Article 341: no caste is added or removed. So a State can act on its own.\n- **Statement 2: not correct.** The State must show with data that the group is worse off. Its decision is open to judicial review.\n- **Statement 3: not correct.** The other castes must still get a share. One sub-group cannot be given a hundred per cent of the seats.\n\n**What changed after the book:** the judgment overruled E.V. Chinnaiah (2004), which had not allowed such a division. Some Judges also wrote in favour of a creamy layer for the Scheduled Castes. That was their opinion, and no such rule is in force.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A State keeps a part of its reservation for the Scheduled Castes for those castes in the list that have got very few posts. With reference to the law laid down by the Supreme Court of India in August 2024 on such a division, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The State first needs a law of Parliament, because the division changes the list of Scheduled Castes.",
+     "truth": false,
+     "why": "The Court held that the division does **not** change the list under Article 341: no caste is added or removed. So a State can act on its own."
+    },
+    {
+     "label": "2",
+     "text": "The courts cannot examine the figures on which the State based the division.",
+     "truth": false,
+     "why": "The State must show with data that the group is worse off. Its decision is open to judicial review."
+    },
+    {
+     "label": "3",
+     "text": "The State may give the whole of the reservation to one group and leave out the other castes in the list.",
+     "truth": false,
+     "why": "The other castes must still get a share. One sub-group cannot be given a hundred per cent of the seats."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "2": true,
+     "count": 2
+    },
+    "b": {
+     "1": true,
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Sub-classification valid by 6:1; needs data; open to review; no hundred per cent for one group; Chinnaiah overruled.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/reports/sub-classification-within-reserved-categories-judgement-summary/"
+   },
+   {
+    "claim": "A group cannot be given all the seats reserved for the Scheduled Castes: Chief Justice, conclusion in paragraph 205(d); Justice Gavai, conclusion (v); two more Judges agreed.",
+    "basis": "State of Punjab v. Davinder Singh (1 August 2024), judgment, https://www.scobserver.in/wp-content/uploads/2021/09/state-of-punjab-v-davinder-singh-sub-classification-permissible-among-scheduled-caste-and-scheduled-tribe-cateogries-7-judge-bench-supreme-court-constitution-bench.pdf"
+   },
+   {
+    "claim": "Sub-classification does not alter the Presidential list.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/journal/supreme-court-review-2024-constitution-bench-decisions/"
+   },
+   {
+    "claim": "The list of Scheduled Castes: only Parliament by law can include or exclude.",
+    "basis": "Constitution of India (legislative.gov.in), Article 341(2)",
+    "quote": "Parliament may by law include in or exclude from the list of Scheduled Castes"
+   }
+  ]
+ },
+ {
+  "id": "n24-8",
+  "point": "24.4",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the \"creamy layer\" of the Other Backward Classes in the services under the Union of India, consider the following statements:\n\n1. Whether a family belongs to the creamy layer depends on its income alone.\n\n2. Where the income test is applied, the salary of the parents is not counted.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The creamy layer is a **court-made** idea: in Indra Sawhney (1992) the Supreme Court told the Government to leave out the advanced persons among the backward classes. The Office Memorandum of 1993 then laid down the tests.\n\n- **Statement 1: not correct.** The post of the parents counts too. The order of 1993 first asks what post they hold. This status decides the matter in several categories, whatever the income.\n- **Statement 2: correct.** The order of 1993 leaves salary out of this test. In March 2026 the Supreme Court held that a letter of 2004 could not change this.\n\n**What changed after the book:** the case of 2026 (Union of India v. Rohith Nathan) was about children of employees of public sector undertakings. Counting their parents' salary, while the salary of government servants is not counted, breaks the right to equality. The Court later made clear that finished selections are not reopened and that the Government may still frame a new policy.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the \"creamy layer\" of the Other Backward Classes in the services under the Union of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Whether a family belongs to the creamy layer depends on its income alone.",
+     "truth": false,
+     "why": "The post of the parents counts too. The order of 1993 first asks what post they hold. This status decides the matter in several categories, whatever the income."
+    },
+    {
+     "label": "2",
+     "text": "Where the income test is applied, the salary of the parents is not counted.",
+     "truth": true,
+     "why": "The order of 1993 leaves salary out of this test. In March 2026 the Supreme Court held that a letter of 2004 could not change this."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Status-based categories; salary excluded; letter of 2004 cannot override the memorandum of 1993; hostile discrimination.",
+    "basis": "Judgment of 11 March 2026, Supreme Court Observer, https://www.scobserver.in/supreme-court-observer-law-reports-scolr/union-of-india-v-rohith-nathan19454/"
+   },
+   {
+    "claim": "Finished selections are not reopened; the Government may frame its policy.",
+    "basis": "Order of 6 November 2026, Supreme Court Observer, https://www.scobserver.in/supreme-court-observer-law-reports-scolr/union-of-india-v-rohith-nathan-obc-creamy-layer-determination-in-civil-services-selection/"
+   },
+   {
+    "claim": "The creamy layer must be excluded.",
+    "basis": "Indra Sawhney v. Union of India (1992), judgment, https://indiankanoon.org/doc/1363234/"
+   }
+  ]
+ },
+ {
+  "id": "n24-9",
+  "point": "24.5",
+  "stem": "With reference to the judgment of the Supreme Court of India in December 2023 on the end of Article 370, consider the following statements:\n\n1. Article 370 was a temporary provision of the Constitution.\n\n2. Once the Constituent Assembly of Jammu and Kashmir was dissolved, the President could no longer declare that the Article ceased to operate.\n\n3. The wording of Article 370 could validly be changed through Article 367, the Article on interpretation.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The five Judges upheld the **result** but not every **step**. The President could end the special position under Article 370(3). What he could not do was to rewrite Article 370 by changing the meaning of its words in another Article.\n\n- **Statement 1: correct.** The Court pointed to its place in Part XXI, on temporary and transitional provisions, and to the special conditions in which it was made.\n- **Statement 2: not correct.** The power under Article 370(3) survived. The Court held that the recommendation of that Assembly was not binding on the President.\n- **Statement 3: not correct.** The Court held this part of the first order of August 2019 invalid. Article 370 could be changed only in the way that Article 370(3) itself lays down.\n\nThe majority also held that Jammu and Kashmir kept no separate sovereignty after it joined India. Other States have special provisions too, as in Articles 371 to 371J, and these do not make them sovereign.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the judgment of the Supreme Court of India in December 2023 on the end of Article 370, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Article 370 was a temporary provision of the Constitution.",
+     "truth": true,
+     "why": "The Court pointed to its place in Part XXI, on temporary and transitional provisions, and to the special conditions in which it was made."
+    },
+    {
+     "label": "2",
+     "text": "Once the Constituent Assembly of Jammu and Kashmir was dissolved, the President could no longer declare that the Article ceased to operate.",
+     "truth": false,
+     "why": "The power under Article 370(3) survived. The Court held that the recommendation of that Assembly was not binding on the President."
+    },
+    {
+     "label": "3",
+     "text": "The wording of Article 370 could validly be changed through Article 367, the Article on interpretation.",
+     "truth": false,
+     "why": "The Court held this part of the first order of August 2019 invalid. Article 370 could be changed only in the way that Article 370(3) itself lays down."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Temporary provision; power survived the dissolution; Article 367 route invalid; no separate sovereignty.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/reports/abrogation-of-article-370-judgement-summary/"
+   },
+   {
+    "claim": "The same points in the conclusions of the majority (paragraph 514).",
+    "basis": "In re Article 370 (11 December 2023), opinion of the Chief Justice, https://www.scobserver.in/wp-content/uploads/2023/07/Chief-Justice-DY-Chandrachuds-Majority-Opinion_Challenge-to-the-Abrogation-of-Article-370.pdf"
+   },
+   {
+    "claim": "The Article stands in Part XXI.",
+    "basis": "Constitution of India (legislative.gov.in), Part XXI",
+    "quote": "Temporary, Transitional and Special Provisions"
+   }
+  ]
+ },
+ {
+  "id": "n24-10",
+  "point": "24.6",
+  "stem": "'M', a member of a State Legislative Assembly, takes money and promises to vote for candidate 'C' in an election to the Council of States. On the day of the election she votes for another candidate. She is charged with taking a bribe. She says that Article 194(2) protects her from the courts for any vote that she gives.\n\nWhich one of the following is correct?",
+  "options": {
+   "a": "Her plea fails, because the offence was complete when she took the money.",
+   "b": "Her plea succeeds, because the immunity covers everything that is connected with a vote.",
+   "c": "Her plea fails, but only because she did not vote as she had promised.",
+   "d": "Her plea succeeds, because only the House can punish a member for taking a bribe."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The immunity protects **free speech and a free vote** in the House. Taking a bribe is neither. In Sita Soren (March 2024) seven Judges held that no member is immune for it, and that the offence is complete when the bribe is accepted, whatever the member does later.\n\n- **Everything connected with a vote:** the act must be needed for the work of the House. A bribe is not.\n- **Did not keep the promise:** this comes from P.V. Narasimha Rao (1998). There, members who took money **and** voted as agreed were protected, and those who did not vote were not. The Court has overruled that judgment.\n- **Only the House:** the House can act against its member, but a criminal court can try the offence as well.\n\n**What changed after the book:** the old rule of 1998 is gone. The same law applies to members of Parliament under Article 105(2).",
+  "facts": [
+   {
+    "claim": "Immunity for speech and vote in the Legislature.",
+    "basis": "Constitution of India (legislative.gov.in), Article 194(2)",
+    "quote": "in respect of anything said or any vote given by him in the Legislature"
+   },
+   {
+    "claim": "The conclusions of the Court, also on elections to the Council of States (paragraph 188).",
+    "basis": "Sita Soren v. Union of India (4 March 2024), judgment, https://www.scobserver.in/wp-content/uploads/2021/09/Sita-Soren-v-Union-of-India-Constitution-Bench-Judgement.pdf"
+   },
+   {
+    "claim": "No immunity for a bribe; offence complete on acceptance; Narasimha Rao overruled; both the House and the court can act.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/reports/mlas-bribery-judgment-summary-sita-soren/"
+   }
+  ]
+ },
+ {
+  "id": "n24-11",
+  "point": "24.6",
+  "asOf": "2026-12-26",
+  "stem": "With reference to candidates against whom criminal cases are pending, and to what the Supreme Court of India has laid down on them, consider the following statements:\n\n1. A person loses the right to contest an election to Parliament as soon as a court frames charges against him for a serious offence.\n\n2. A political party has to put the pending criminal cases of its candidates on its website.\n\n3. The right of voters to know about such cases flows from the freedom of speech and expression.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There are two correct statements, that include statement 2.",
+   "b": "There are two correct statements, that are statements 1 and 3.",
+   "c": "All three statements are correct.",
+   "d": "There is only one correct statement."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "In Public Interest Foundation (2018) the Court drew the line between the powers. **Who may stand for election** is for Parliament (Article 102(1)(e)). **What voters must be told** follows from a Fundamental Right, so the Court could give directions.\n\n- **Statement 1: not correct.** The Court refused to add this bar. Under the Act of 1951 the bar comes only after a **conviction**, for the offences and sentences named there. Only Parliament can change this, by law.\n- **Statement 2: correct.** The Court gave this direction in 2018. The candidate must inform the party, and both must also publish the facts in newspapers and on electronic media.\n- **Statement 3: correct.** The Court has read this right into Article 19(1)(a) since the case of the Association for Democratic Reforms.\n\n**What changed after the book:** in December 2026 the Court held that hiding a conviction, or denying that charges have been framed, is a corrupt practice. The winner lost his seat for it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to candidates against whom criminal cases are pending, and to what the Supreme Court of India has laid down on them, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A person loses the right to contest an election to Parliament as soon as a court frames charges against him for a serious offence.",
+     "truth": false,
+     "why": "The Court refused to add this bar. Under the Act of 1951 the bar comes only after a **conviction**, for the offences and sentences named there. Only Parliament can change this, by law."
+    },
+    {
+     "label": "2",
+     "text": "A political party has to put the pending criminal cases of its candidates on its website.",
+     "truth": true,
+     "why": "The Court gave this direction in 2018. The candidate must inform the party, and both must also publish the facts in newspapers and on electronic media."
+    },
+    {
+     "label": "3",
+     "text": "The right of voters to know about such cases flows from the freedom of speech and expression.",
+     "truth": true,
+     "why": "The Court has read this right into Article 19(1)(a) since the case of the Association for Democratic Reforms."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "2": true,
+     "count": 2
+    },
+    "b": {
+     "1": true,
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 1
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No new disqualification by the Court; directions on websites and publicity; right to know under Article 19(1)(a).",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/reports/public-interest-foundation-uoi-framing-of-charges-electoral-disqualification-judgment-in-plain-english/"
+   },
+   {
+    "claim": "Other disqualifications are made by a law of Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 102(1)(e)",
+    "quote": "if he is so disqualified by or under any law made by Parliament"
+   },
+   {
+    "claim": "Disqualification on conviction for certain offences.",
+    "basis": "Representation of the People Act, 1951, section 8"
+   },
+   {
+    "claim": "Judgment of 9 December 2026 on hiding a conviction in the affidavit.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/supreme-court-observer-law-reports-scolr/disclosure-of-criminal-antecedents-in-election-affidavits/"
+   }
+  ]
+ },
+ {
+  "id": "n24-12",
+  "point": "24.7",
+  "stem": "With reference to the freedom of speech and expression, as the Supreme Court of India explained it in 2023 in a case about the remarks of a Minister, consider the following statements:\n\n1. The grounds in Article 19(2) are a complete list, so the State cannot restrict speech on a ground outside it.\n\n2. The right to life and personal liberty can be claimed against a private person as well.\n\n3. Collective responsibility alone does not turn every statement of a Minister into a statement of the Government.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In Kaushal Kishor (January 2023) five Judges answered several questions on **careless words of public persons**. They did not create a new limit on speech. They relied on the limits that Article 19(2) already has, such as defamation, decency and public order.\n\n- **Statement 1: correct.** The Court refused to add a new ground, even to protect another Fundamental Right of somebody else.\n- **Statement 2: correct.** The majority held that Articles 19 and 21 can be enforced against persons other than the State.\n- **Statement 3: correct.** The majority refused to stretch the principle to everything that a Minister says, above all outside the House.\n\nOne Judge differed in part. In her view the rights under Articles 19 and 21 can normally be enforced as Fundamental Rights only against the State. She also held that what a Minister says on affairs of State counts as a statement of the Government, but only if it represents the view of the Government.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the freedom of speech and expression, as the Supreme Court of India explained it in 2023 in a case about the remarks of a Minister, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The grounds in Article 19(2) are a complete list, so the State cannot restrict speech on a ground outside it.",
+     "truth": true,
+     "why": "The Court refused to add a new ground, even to protect another Fundamental Right of somebody else."
+    },
+    {
+     "label": "2",
+     "text": "The right to life and personal liberty can be claimed against a private person as well.",
+     "truth": true,
+     "why": "The majority held that Articles 19 and 21 can be enforced against persons other than the State."
+    },
+    {
+     "label": "3",
+     "text": "Collective responsibility alone does not turn every statement of a Minister into a statement of the Government.",
+     "truth": true,
+     "why": "The majority refused to stretch the principle to everything that a Minister says, above all outside the House."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Grounds of Article 19(2) are exhaustive; Articles 19 and 21 against non-State actors; collective responsibility; separate opinion.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/reports/restrictions-on-public-officials-freedom-of-speech-judgement-summary/"
+   },
+   {
+    "claim": "The answers of the majority and of the Judge who differed.",
+    "basis": "Kaushal Kishor v. State of Uttar Pradesh (3 January 2023), judgment, https://www.scobserver.in/wp-content/uploads/2021/10/27156_2016_3_1501_40744_Judgement_03-Jan-2023.pdf"
+   },
+   {
+    "claim": "The grounds include defamation, decency and public order.",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(2)",
+    "quote": "public order, decency or morality, or in relation to contempt of court, defamation"
+   }
+  ]
+ },
+ {
+  "id": "n24-13",
+  "point": "24.7",
+  "stem": "Consider the following information on personal choice and the judgments of the Supreme Court of India since 2018:\n\n|  | Situation | What the Court held | Main reason |\n| --- | --- | --- | --- |\n| 1. | An adult marries a person of another religion | Parents and courts cannot undo the choice | Choice of a partner is part of Article 21 |\n| 2. | Two adults of the same sex have a relationship by consent | It cannot be punished as an offence | Equality, dignity and privacy |\n| 3. | Two persons of the same sex wish to marry | They have a Fundamental Right to marry | Freedom to form associations |\n| 4. | A married person has a relationship outside marriage | It cannot be punished as an offence | Equality and dignity of women |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "Only three rows",
+   "d": "All four rows"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "In these cases the Court protects a **private choice from punishment or force**. It has not gone one step further and ordered the State to give a new legal status.\n\n- **Row 1: correct.** In Shafin Jahan (2018) a High Court had annulled such a marriage. The Supreme Court restored it.\n- **Row 2: correct.** In Navtej Singh Johar (2018) the Court read down section 377 of the old Penal Code.\n- **Row 3: not correct.** In Supriyo (2023) all five Judges held that there is **no Fundamental Right to marry**. The majority left recognition of such unions to the legislature.\n- **Row 4: correct.** In Joseph Shine (2018) the Court struck down section 497 of the old Penal Code. Adultery can still count as a civil wrong.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information on personal choice and the judgments of the Supreme Court of India since 2018:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An adult marries a person of another religion – Parents and courts cannot undo the choice – Choice of a partner is part of Article 21",
+     "truth": true,
+     "why": "In Shafin Jahan (2018) a High Court had annulled such a marriage. The Supreme Court restored it."
+    },
+    {
+     "label": "2",
+     "text": "Two adults of the same sex have a relationship by consent – It cannot be punished as an offence – Equality, dignity and privacy",
+     "truth": true,
+     "why": "In Navtej Singh Johar (2018) the Court read down section 377 of the old Penal Code."
+    },
+    {
+     "label": "3",
+     "text": "Two persons of the same sex wish to marry – They have a Fundamental Right to marry – Freedom to form associations",
+     "truth": false,
+     "why": "In Supriyo (2023) all five Judges held that there is **no Fundamental Right to marry**. The majority left recognition of such unions to the legislature."
+    },
+    {
+     "label": "4",
+     "text": "A married person has a relationship outside marriage – It cannot be punished as an offence – Equality and dignity of women",
+     "truth": true,
+     "why": "In Joseph Shine (2018) the Court struck down section 497 of the old Penal Code. Adultery can still count as a civil wrong."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Situation",
+    "What the Court held",
+    "Main reason"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Choice of a partner is integral to Article 21; annulment set aside.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/reports/shafin-jahan-union-of-india-hadiya-marriage-case-judgment-in-plain-english/"
+   },
+   {
+    "claim": "Consensual relations between adults of the same sex are no offence; Articles 14, 15, 19 and 21.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/reports/navtej-singh-johar-section-377-judgment-of-the-court-in-plain-english/"
+   },
+   {
+    "claim": "No Fundamental Right to marry (unanimous); no right to a civil union (3:2).",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/reports/plea-for-marriage-equality-judgement-summary/"
+   },
+   {
+    "claim": "The adultery offence was struck down under Articles 14, 15 and 21; it may be a civil wrong.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/reports/joseph-shine-v-uoi-decriminalisation-of-adultery-judgment/"
+   }
+  ]
+ },
+ {
+  "id": "n24-14",
+  "point": "24.8",
+  "stem": "Consider the following pairs of doctrines used by the courts in India and their meanings:\n\n|  | Doctrine | Meaning |\n| --- | --- | --- |\n| 1. | Pith and substance | A law is judged by its true subject; it stays valid even if it touches a matter in another List on the way |\n| 2. | Colourable legislation | A law from before the Constitution sleeps for as long as it conflicts with a Fundamental Right |\n| 3. | Severability | Two provisions that seem to conflict are read in such a way that both can work side by side |\n| 4. | Prospective overruling | A new ruling is applied to the future, so that past actions are not disturbed |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Ask what each doctrine is for. **Pith and substance** and **colourable legislation** are about the power to make a law. **Eclipse** and **severability** are about how much of a bad law survives.\n\n- **Pair 1: correct.** It helps when the subjects of the Lists overlap a little.\n- **Pair 2: not correct.** This is the doctrine of **eclipse**. A law is colourable when its form looks proper, but in substance the legislature has gone beyond its power.\n- **Pair 3: not correct.** This is **harmonious construction**. Severability means that the bad part of a law is cut out and the good part stays, if the legislature would have made that part alone.\n- **Pair 4: correct.** The Supreme Court first used it in Golak Nath (1967). It is an exception: normally a ruling applies to the past as well.\n\nIn colourable legislation the courts look at the substance of the law, not at its label.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs of doctrines used by the courts in India and their meanings:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Pith and substance – A law is judged by its true subject; it stays valid even if it touches a matter in another List on the way",
+     "truth": true,
+     "why": "It helps when the subjects of the Lists overlap a little."
+    },
+    {
+     "label": "2",
+     "text": "Colourable legislation – A law from before the Constitution sleeps for as long as it conflicts with a Fundamental Right",
+     "truth": false,
+     "why": "This is the doctrine of **eclipse**. A law is colourable when its form looks proper, but in substance the legislature has gone beyond its power."
+    },
+    {
+     "label": "3",
+     "text": "Severability – Two provisions that seem to conflict are read in such a way that both can work side by side",
+     "truth": false,
+     "why": "This is **harmonious construction**. Severability means that the bad part of a law is cut out and the good part stays, if the legislature would have made that part alone."
+    },
+    {
+     "label": "4",
+     "text": "Prospective overruling – A new ruling is applied to the future, so that past actions are not disturbed",
+     "truth": true,
+     "why": "The Supreme Court first used it in Golak Nath (1967). It is an exception: normally a ruling applies to the past as well."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Doctrine",
+    "Meaning"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Pith and substance: incidental encroachment does not make a law invalid.",
+    "basis": "SCC Online, https://www.scconline.com/blog/post/2023/09/16/evolution-of-the-doctrine-of-repugnancya-perspective-of-the-supreme-court/"
+   },
+   {
+    "claim": "Colourable legislation: in substance and reality the law transgresses the legislative competence.",
+    "basis": "SCC Online, https://www.scconline.com/blog/post/2025/02/12/summary-of-landmark-constitution-bench-judgments-of-2024-part-ii-of-iii/"
+   },
+   {
+    "claim": "Harmonious construction: laws are reconciled so that both can coexist.",
+    "basis": "SCC Online, https://www.scconline.com/blog/post/2023/09/16/evolution-of-the-doctrine-of-repugnancya-perspective-of-the-supreme-court/"
+   },
+   {
+    "claim": "Severability: test whether the legislature would have enacted the valid part alone (R.M.D. Chamarbaugwalla).",
+    "basis": "SCC Online, https://www.scconline.com/blog/post/2025/05/19/landmark-constitutional-law-judgments-2024-supreme-court-india/"
+   },
+   {
+    "claim": "Eclipse: a law from before the Constitution is not dead; it revives when the conflict is removed.",
+    "basis": "A.D.M. Jabalpur v. Shivkant Shukla (1976), judgment, on Bhikaji Narain Dhakras, https://indiankanoon.org/doc/1735815/"
+   },
+   {
+    "claim": "Prospective overruling: first used in Golak Nath; an exception to the general rule.",
+    "basis": "SCC Online, https://www.scconline.com/blog/post/2020/05/21/retrospective-overruling/"
+   }
+  ]
+ },
+ {
+  "id": "n24-15",
+  "point": "24.8",
+  "stem": "A woman joins a service of the Government of India and signs a form in which she gives up her right to equal treatment. Later she goes to court against a rule of the service that treats women worse than men. What is the legal effect of the form that she signed?",
+  "options": {
+   "a": "It binds her, because a person may give up a right that exists for her own benefit.",
+   "b": "It binds her as long as she is in the service, because she joined of her own free will.",
+   "c": "It does not bind her, but only if the rule was made after she had signed the form.",
+   "d": "It does not bind her, because a person cannot waive a Fundamental Right."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "This is the doctrine of **waiver**. An ordinary right that exists for a person's own benefit can often be given up. A **Fundamental Right cannot**: it is also a command to the State not to act against Part III, and a private agreement cannot lift that command. The rule goes back to Basheshar Nath, a case on Article 14, and the Court has repeated it since for Fundamental Rights in general.\n\n- **For her own benefit** and **free will:** both are arguments for ordinary contracts. They do not work against Part III.\n- **After she had signed:** the date makes no difference.\n\nThe Court repeated the rule in 2025 when it dealt with a limit on the number of women officers in the legal branch of the Army: nobody loses a Fundamental Right merely by joining the service of the Government.",
+  "facts": [
+   {
+    "claim": "No waiver of Fundamental Rights by joining the service of the Government; Basheshar Nath followed; women officers of the legal branch.",
+    "basis": "SCC Online, https://www.scconline.com/blog/post/2026/10/27/landmark-constitutional-law-judgments-2025-supreme-court-india-part-iv/"
+   },
+   {
+    "claim": "The State shall not make a law that takes away or abridges the rights in Part III.",
+    "basis": "Constitution of India (legislative.gov.in), Article 13(2)",
+    "quote": "The State shall not make any law which takes away or abridges the rights"
+   }
+  ]
+ },
+ {
+  "id": "n24-16",
+  "point": "24.9",
+  "asOf": "2026-12-26",
+  "stem": "With reference to judgments of the Supreme Court of India in 2025, consider the following statements:\n\n1. Where no custom against it is proved, a tribal woman has a right to an equal share in the ancestral property.\n\n2. A State may reserve seats in postgraduate medical courses for persons who live in that State.\n\n3. Courts can set aside the expulsion of a member by a House if the punishment is out of all proportion.\n\n4. A candidate of a reserved category who has used no relaxation, and who scores more than the cut-off mark of the open category, cannot be kept out of the open list because of his category.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "All four rulings rest on one idea: **power must be used equally and reasonably**, whether it is used by a family custom, a State, a House or a recruiting body.\n\n- **Statement 1: correct.** The Court held in July 2025 that denying the share goes against Article 14.\n- **Statement 2: not correct.** In January 2025 the Court held that this goes against Article 14: at this level merit comes first. A reasonable preference for students of the same institution is allowed.\n- **Statement 3: correct.** In February 2025 the Court did so for a member of the Bihar Legislative Council. Article 212 protects the procedure of the House, not such a decision.\n- **Statement 4: correct.** In December 2025 the Court said that the open category is not a quota for anybody. It is open to all on merit.\n\n**What changed after the book:** all four rulings are newer than the books of 2024. The Hindu Succession Act does not apply to the Scheduled Tribes unless the Central Government so directs, so the first case turned on custom and Article 14.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to judgments of the Supreme Court of India in 2025, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Where no custom against it is proved, a tribal woman has a right to an equal share in the ancestral property.",
+     "truth": true,
+     "why": "The Court held in July 2025 that denying the share goes against Article 14."
+    },
+    {
+     "label": "2",
+     "text": "A State may reserve seats in postgraduate medical courses for persons who live in that State.",
+     "truth": false,
+     "why": "In January 2025 the Court held that this goes against Article 14: at this level merit comes first. A reasonable preference for students of the same institution is allowed."
+    },
+    {
+     "label": "3",
+     "text": "Courts can set aside the expulsion of a member by a House if the punishment is out of all proportion.",
+     "truth": true,
+     "why": "In February 2025 the Court did so for a member of the Bihar Legislative Council. Article 212 protects the procedure of the House, not such a decision."
+    },
+    {
+     "label": "4",
+     "text": "A candidate of a reserved category who has used no relaxation, and who scores more than the cut-off mark of the open category, cannot be kept out of the open list because of his category.",
+     "truth": true,
+     "why": "In December 2025 the Court said that the open category is not a quota for anybody. It is open to all on merit."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Ram Charan v. Sukhram, 17 July 2025: equal share for a tribal woman; no contrary custom was proved.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/supreme-court-observer-law-reports-scolr/tribal-woman-entitled-to-equal-share-in-ancestral-property-ram-charan-v-sukhram/"
+   },
+   {
+    "claim": "Tanvi Behl v. Shrey Goel, January 2025: residence-based reservation in postgraduate medical courses violates Article 14.",
+    "basis": "SCC Online, https://www.scconline.com/blog/post/2025/01/30/domicile-based-reservation-admission-pg-medical-course-state-quota-sc-legal-news/"
+   },
+   {
+    "claim": "Sunil Kumar Singh v. Bihar Legislative Council, February 2025: expulsion set aside as disproportionate; Article 212 no bar.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/supreme-court-observer-law-reports-scolr/legislative-decisions-not-immune-from-judicial-review-under-article-212/"
+   },
+   {
+    "claim": "Rajasthan High Court v. Rajat Yadav, December 2025: the open category is not a quota.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/supreme-court-observer-law-reports-scolr/rajasthan-high-court-v-rajat-yadav18466/"
+   }
+  ]
+ },
+ {
+  "id": "n24-101",
+  "round": 2,
+  "point": "24.5",
+  "plan": "p24-103",
+  "idea": "The Governor is no judge of political morals: he may not refuse a claim to a majority because he believes that members were bought; an Assembly exists, and can be dissolved, before its first meeting; a court may leave a wrong dissolution standing.",
+  "note": "k24-9",
+  "stem": "With reference to a Governor and a newly elected Legislative Assembly, as explained by the Supreme Court in Rameshwar Prasad v. Union of India (2006), consider the following statements:\n\n1. He may not refuse the claim of a majority to form the Government only because he believes that it was put together by unethical means.\n\n2. The Legislative Assembly can be dissolved even before its first meeting.\n\n3. Even if a court finds that the dissolution was unconstitutional, it need not bring the Assembly back.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A Governor has to ask **who has the majority**, not how it came about.\n\n- **Statement 1: correct.** The Court said that he is no \"autocratic political Ombudsman\". No such power has been given to him. Whether members have **defected** is decided under the Tenth Schedule by the presiding officer of the House.\n- **Statement 2: correct.** It is deemed to be duly constituted as soon as the names of the elected members have been notified (section 73 of the Representation of the People Act, 1951). From then on there is an Assembly that can be dissolved.\n- **Statement 3: correct.** This lies in the discretion of the court. In this case it refused to do so, in the larger public interest.\n\nIn Bihar the new Assembly was dissolved in May 2005 on reports of the Governor that members were being won over with money and posts. The Court held this dissolution to be unconstitutional.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a Governor and a newly elected Legislative Assembly, as explained by the Supreme Court in Rameshwar Prasad v. Union of India (2006), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "He may not refuse the claim of a majority to form the Government only because he believes that it was put together by unethical means.",
+     "truth": true,
+     "why": "The Court said that he is no \"autocratic political Ombudsman\". No such power has been given to him. Whether members have **defected** is decided under the Tenth Schedule by the presiding officer of the House."
+    },
+    {
+     "label": "2",
+     "text": "The Legislative Assembly can be dissolved even before its first meeting.",
+     "truth": true,
+     "why": "It is deemed to be duly constituted as soon as the names of the elected members have been notified (section 73 of the Representation of the People Act, 1951). From then on there is an Assembly that can be dissolved."
+    },
+    {
+     "label": "3",
+     "text": "Even if a court finds that the dissolution was unconstitutional, it need not bring the Assembly back.",
+     "truth": true,
+     "why": "This lies in the discretion of the court. In this case it refused to do so, in the larger public interest."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Governor cannot refuse a majority claim because of his own assessment that it was cobbled together by illegal and unethical means; defection is for the Speaker",
+    "basis": "Rameshwar Prasad v. Union of India (reasons of 24 January 2006), https://indiankanoon.org/doc/79280249/"
+   },
+   {
+    "claim": "The Assembly is deemed constituted on the notification of the names; first point answered against the petitioners",
+    "basis": "Rameshwar Prasad v. Union of India, point no. 1, https://indiankanoon.org/doc/79280249/; Representation of the People Act, 1951, section 73"
+   },
+   {
+    "claim": "The Proclamation of 23 May 2005 was unconstitutional, but the status quo ante was not ordered",
+    "basis": "Rameshwar Prasad v. Union of India, points no. 2 and 3, https://indiankanoon.org/doc/79280249/"
+   }
+  ]
+ },
+ {
+  "id": "n24-102",
+  "round": 2,
+  "point": "24.3",
+  "plan": "p24-109",
+  "idea": "A quota for women works inside each group and is counted, not added: women of the group who came in on merit already fill it.",
+  "note": null,
+  "stem": "A State fills 20 posts that are reserved for the Scheduled Castes. Of these, 6 are meant for women. The candidates of the Scheduled Castes are placed on one list in the order of merit. Among the first 20 there are 4 women. The rules of the State are silent on what is to be done next.\n\nWhat follows from the rulings of the Supreme Court on a reservation for women within a reservation for a class?",
+  "options": {
+   "a": "The first 20 stay as they are, because merit has decided",
+   "b": "The last six men among the 20 make way for the next six women",
+   "c": "The last two men among the 20 make way for the next two women",
+   "d": "Two posts are added to the 20 for the next two women"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The reservation for women is **horizontal**: it cuts across the groups. Women who are selected on merit **within the group are counted** towards it.\n\nFour women are already on the list and six are needed, so **two are missing**. The next two women come in, and the last two **men** go out (c). The number of posts stays 20.\n\n- **(a)** leaves the reservation for women unfilled.\n- **(b)** counts as if the four women were not there. That is the rule for **vertical** reservation: a Scheduled Caste candidate who wins an open post on merit is not counted against the posts of the class. It does not apply here.\n- **(d)** creates posts that do not exist.\n\nIf there had been seven women among the first 20, all seven would have stayed. The number 6 is a minimum, not a ceiling.",
+  "facts": [
+   {
+    "claim": "Women selected on merit within the vertical reservation are counted against the horizontal reservation; a shortfall is filled by taking the next women and deleting the same number from the bottom of the list",
+    "basis": "Saurav Yadav v. State of Uttar Pradesh (18 December 2020), quoting Rajesh Kumar Daria (2007), paragraph 9, https://indiankanoon.org/doc/27820739/"
+   },
+   {
+    "claim": "More women than the quota: all of them continue in the list",
+    "basis": "Saurav Yadav v. State of Uttar Pradesh, quoting Rajesh Kumar Daria (2007), paragraph 9, https://indiankanoon.org/doc/27820739/"
+   }
+  ]
+ },
+ {
+  "id": "n24-103",
+  "round": 2,
+  "point": "24.7",
+  "plan": "p24-104",
+  "idea": "The ruling of 2015 on speech on the Internet did not leave the net without law: the vague offence fell, the power to block with its safeguards stayed, and a platform has to act on an order, not on every private request.",
+  "note": "k24-12",
+  "stem": "With reference to what the Supreme Court held on the Information Technology Act, 2000 in Shreya Singhal v. Union of India (2015), consider the following statements:\n\n1. The power of the Central Government to block information on the Internet was struck down together with section 66A.\n\n2. Parliament may create an offence for speech on the Internet alone, but it must keep to the grounds in Article 19(2).\n\n3. A platform does not have to take down a post merely because a private person demands it.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There are two correct statements, that are statements 2 and 3.",
+   "d": "There is only one correct statement."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The ruling removed a **vague offence**. It did not leave the Internet without law.\n\n- **Statement 1: not correct.** Section 69A, on blocking, was held **valid**. It has safeguards: the reasons must be in writing, a committee looks at the case, and the order can be challenged in a High Court.\n- **Statement 2: correct.** The Court accepted that the Internet differs from other media. This allows a separate offence, but no wider limits on speech.\n- **Statement 3: correct.** The Court read section 79 narrowly. The platform has to act on an **order of a court** or a **notice of the government**. It is not made the judge of millions of private requests.\n\nSection 66A fell because words such as \"annoyance\" and \"inconvenience\" were vague and lay outside the grounds of Article 19(2).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to what the Supreme Court held on the Information Technology Act, 2000 in Shreya Singhal v. Union of India (2015), consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The power of the Central Government to block information on the Internet was struck down together with section 66A.",
+     "truth": false,
+     "why": "Section 69A, on blocking, was held **valid**. It has safeguards: the reasons must be in writing, a committee looks at the case, and the order can be challenged in a High Court."
+    },
+    {
+     "label": "2",
+     "text": "Parliament may create an offence for speech on the Internet alone, but it must keep to the grounds in Article 19(2).",
+     "truth": true,
+     "why": "The Court accepted that the Internet differs from other media. This allows a separate offence, but no wider limits on speech."
+    },
+    {
+     "label": "3",
+     "text": "A platform does not have to take down a post merely because a private person demands it.",
+     "truth": true,
+     "why": "The Court read section 79 narrowly. The platform has to act on an **order of a court** or a **notice of the government**. It is not made the judge of millions of private requests."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "2": true,
+     "3": true,
+     "count": 2
+    },
+    "d": {
+     "count": 1
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 66A struck down in its entirety; section 69A and its rules valid; section 79(3)(b) read down to a court order or a notice of the government",
+    "basis": "Shreya Singhal v. Union of India (24 March 2015), paragraphs 109, 117 and 119, https://indiankanoon.org/doc/110813550/"
+   },
+   {
+    "claim": "The legislature may provide separate offences for speech over the Internet, but the scrutiny is not relaxed",
+    "basis": "Shreya Singhal v. Union of India, paragraph 28, https://indiankanoon.org/doc/110813550/"
+   },
+   {
+    "claim": "The grounds on which speech may be limited",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(2)",
+    "quote": "decency or morality, or in relation to contempt of court, defamation or incitement to an offence"
+   }
+  ]
+ },
+ {
+  "id": "n24-104",
+  "round": 2,
+  "point": "24.8",
+  "plan": "p24-101",
+  "idea": "A legislature may take away the ground of a judgment by repairing the fault in the law, even for the past; it may not simply declare that the judgment has no effect.",
+  "note": "t24-2",
+  "asOf": "2026-12-26",
+  "stem": "A High Court holds that a State tax is invalid, because the Act does not name any officer who may assess it. The State has collected the tax for three years and does not want to pay it back. Two Bills are proposed in its Legislature:\n\n1. A Bill that amends the Act from its first day, names the officers who assessed the tax, and validates their assessments\n\n2. A Bill that leaves the Act as it is and declares that the tax was lawfully collected, whatever the High Court has held\n\nWhich of the above Bills can stand as a valid law, going by the rulings of the Supreme Court?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A legislature may take away the **ground** of a judgment. It may not take away the judgment itself.\n\n- **Bill 1: can stand.** The fault that the court found is **repaired**. This may be done for the past as well. Article 20(1) forbids only **criminal** laws that punish for the past, not a tax law that works backwards.\n- **Bill 2: cannot stand.** The fault is still there. The Legislature would only overrule the court, and that is not law-making. Such a law breaks the **separation of powers** and is called colourable legislation.\n\n**What changed after the book:** the Supreme Court applied this rule again on 17 December 2026, when it struck down parts of a central law of 2009 on the price of sugar.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A High Court holds that a State tax is invalid, because the Act does not name any officer who may assess it. The State has collected the tax for three years and does not want to pay it back. Two Bills are proposed in its Legislature:",
+   "ask": "Which of the above Bills can stand as a valid law, going by the rulings of the Supreme Court?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Bill that amends the Act from its first day, names the officers who assessed the tax, and validates their assessments",
+     "truth": true,
+     "why": "The fault that the court found is **repaired**. This may be done for the past as well. Article 20(1) forbids only **criminal** laws that punish for the past, not a tax law that works backwards."
+    },
+    {
+     "label": "2",
+     "text": "A Bill that leaves the Act as it is and declares that the tax was lawfully collected, whatever the High Court has held",
+     "truth": false,
+     "why": "The fault is still there. The Legislature would only overrule the court, and that is not law-making. Such a law breaks the **separation of powers** and is called colourable legislation."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A defect found by a court can be removed prospectively and retrospectively and previous actions can be validated; a law that validates without curing the defect is colourable and ultra vires",
+    "basis": "Bajaj Hindustan v. Union of India (17 December 2026, 2026 INSC 1389), with the passage quoted there from an earlier ruling, paragraph 36, https://www.scobserver.in/supreme-court-observer-law-reports-scolr/sugarcane-levy-price-and-separation-of-powers/"
+   },
+   {
+    "claim": "A tax declared illegal may be validated if the ground of illegality is removed, sometimes by providing for jurisdiction where it had not been properly invested before; it is not enough to declare that the decision of the court shall not bind",
+    "basis": "Shri Prithvi Cotton Mills v. Broach Borough Municipality (25 April 1969), https://indiankanoon.org/doc/1018531/"
+   },
+   {
+    "claim": "Section 2(a) and section 3 of the Act of 2009 struck down",
+    "basis": "Bajaj Hindustan v. Union of India (17 December 2026, 2026 INSC 1389), paragraph 89, https://www.scobserver.in/supreme-court-observer-law-reports-scolr/sugarcane-levy-price-and-separation-of-powers/"
+   },
+   {
+    "claim": "Only a conviction or a greater penalty for the past is barred",
+    "basis": "Constitution of India (legislative.gov.in), Article 20(1)",
+    "quote": "shall be convicted of any offence except for violation of a law in force at the time"
+   }
+  ]
+ },
+ {
+  "id": "n24-105",
+  "round": 2,
+  "point": "24.2",
+  "plan": "p24-122",
+  "idea": "The death penalty is valid, but a law that leaves the judge no other choice is not: he must be able to look at the offence and at the offender.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "A section of the old penal law laid down that a person who commits murder while serving a sentence of life imprisonment shall be punished with death. It allowed no other punishment.\n\nWhy did the Supreme Court strike this section down in 1983?",
+  "options": {
+   "a": "The death penalty as such violates the right to life",
+   "b": "The court could not weigh the case and choose the sentence",
+   "c": "The convict would be punished twice for one offence",
+   "d": "A person already in prison could not be tried for murder"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The death penalty is valid, but it must not be **automatic**.\n\nIn *Mithu v. State of Punjab* the Court held that the section violated **Articles 14 and 21**. It took away the discretion of the judge in a matter of life and death, whatever the circumstances of the crime (b).\n\n- **(a)** is wrong: the Court had upheld the death penalty in *Bachan Singh* (1980).\n- **(c)** is wrong: the second murder is a **new** offence. Article 20(2) forbids a second punishment only for the same offence.\n- **(d)** is wrong: a prisoner can be tried for a crime that he commits in prison.\n\n**The law today:** section 104 of the Bharatiya Nyaya Sanhita, 2023 gives the court a choice for this crime: death, or imprisonment for the rest of the natural life.",
+  "facts": [
+   {
+    "claim": "Section 303 of the old Penal Code, a mandatory death sentence for murder by a life-convict, violates Articles 14 and 21 and is void",
+    "basis": "Mithu v. State of Punjab (7 April 1983), held portion (vi) and (vii), https://indiankanoon.org/doc/590378/"
+   },
+   {
+    "claim": "Bachan Singh had upheld the death sentence",
+    "basis": "Mithu v. State of Punjab, headnote and judgment, https://indiankanoon.org/doc/590378/"
+   },
+   {
+    "claim": "No second punishment for the same offence",
+    "basis": "Constitution of India (legislative.gov.in), Article 20(2)",
+    "quote": "No person shall be prosecuted and punished for the same offence more than once"
+   },
+   {
+    "claim": "Today: death, or imprisonment for life meaning the remainder of the natural life",
+    "basis": "Bharatiya Nyaya Sanhita, 2023, https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content, section 104"
+   }
+  ]
+ },
+ {
+  "id": "n24-106",
+  "round": 2,
+  "point": "24.8",
+  "plan": "p24-118",
+  "idea": "Four principles on nature that the courts took into Indian law answer different questions: who must prove, what the polluter pays, who is liable without fault, for whom the State holds the river.",
+  "note": null,
+  "stem": "Consider the following pairs on the environmental law made by the Supreme Court of India:\n\n|  | Principle | What follows from it |\n| --- | --- | --- |\n| 1. | Polluter pays | The polluter compensates the victims, but does not pay for repairing the environment |\n| 2. | Precautionary principle | Whoever starts an industry has to show that it does no harm to the environment |\n| 3. | Public trust | The State may not turn a river bank into private property, not even for a fair price |\n| 4. | Absolute liability | An enterprise with a dangerous activity pays for the harm even if it took reasonable care |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Each principle answers another question: who has to **prove**, who has to **pay**, who is liable **without fault**, and for **whom** the State holds nature.\n\n- **Pair 1: not correct.** He pays for **both**: the harm done to the victims and the cost of restoring the environment.\n- **Pair 2: correct.** The **burden of proof** is on the one who acts. Also, a lack of scientific certainty is no reason to put off measures against serious and irreversible damage.\n- **Pair 3: correct.** The State is only the **trustee** of rivers, forests and the sea-shore. They are meant for the use of the public.\n- **Pair 4: correct.** Whether it took care does not matter. The reason lies in the dangerous nature of the activity itself.\n\nIn 1996 the Court said that the precautionary principle and the polluter pays principle are part of the law of the land.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs on the environmental law made by the Supreme Court of India:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Polluter pays – The polluter compensates the victims, but does not pay for repairing the environment",
+     "truth": false,
+     "why": "He pays for **both**: the harm done to the victims and the cost of restoring the environment."
+    },
+    {
+     "label": "2",
+     "text": "Precautionary principle – Whoever starts an industry has to show that it does no harm to the environment",
+     "truth": true,
+     "why": "The **burden of proof** is on the one who acts. Also, a lack of scientific certainty is no reason to put off measures against serious and irreversible damage."
+    },
+    {
+     "label": "3",
+     "text": "Public trust – The State may not turn a river bank into private property, not even for a fair price",
+     "truth": true,
+     "why": "The State is only the **trustee** of rivers, forests and the sea-shore. They are meant for the use of the public."
+    },
+    {
+     "label": "4",
+     "text": "Absolute liability – An enterprise with a dangerous activity pays for the harm even if it took reasonable care",
+     "truth": true,
+     "why": "Whether it took care does not matter. The reason lies in the dangerous nature of the activity itself."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Principle",
+    "What follows from it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Onus of proof on the developer; polluter pays victims and restoration; liability irrespective of reasonable care; accepted as part of the law of the land",
+    "basis": "Vellore Citizens Welfare Forum v. Union of India (28 August 1996), https://indiankanoon.org/doc/1934103/"
+   },
+   {
+    "claim": "The State is the trustee of natural resources meant for public use, which cannot be converted into private ownership",
+    "basis": "M.C. Mehta v. Kamal Nath (13 December 1996), https://indiankanoon.org/doc/1514672/"
+   }
+  ]
+ },
+ {
+  "id": "n24-107",
+  "round": 2,
+  "point": "24.3",
+  "plan": "p24-110",
+  "idea": "Article 15(3) lets the State help women; it does not let the State shut them out of work for their own protection.",
+  "note": null,
+  "stem": "To protect women from harassment, a State law forbids their employment in any part of a hotel where liquor is served. A woman who is trained for this work challenges the law. Going by the rulings of the Supreme Court, consider the following statements:\n\n1. The law is saved by Article 15(3), because it was made to protect women.\n\n2. The law falls, because the State may never treat men and women differently.\n\n3. The State should make the place of work safe instead of closing it to women.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Protection that takes away the **job** is no help. This is the point of *Anuj Garg v. Hotel Association of India* (2007).\n\n- **Statement 1: not correct.** Article 15(3) allows special provision **for** women. The Court did not let such a ban stand. In its view the ban rested on fixed ideas about the role of the sexes.\n- **Statement 2: not correct.** Article 15(3) itself allows it to treat them differently in order to help women, for example by reserving seats for them.\n- **Statement 3: correct.** The Court said that instead of putting curbs on the freedom of women the State should strengthen them. The cost of security can be shared between the State and the employer.\n\nThe Court called laws of this kind double-edged swords: they have to be judged by their **effect**, not only by their aim.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "To protect women from harassment, a State law forbids their employment in any part of a hotel where liquor is served. A woman who is trained for this work challenges the law. Going by the rulings of the Supreme Court, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The law is saved by Article 15(3), because it was made to protect women.",
+     "truth": false,
+     "why": "Article 15(3) allows special provision **for** women. The Court did not let such a ban stand. In its view the ban rested on fixed ideas about the role of the sexes."
+    },
+    {
+     "label": "2",
+     "text": "The law falls, because the State may never treat men and women differently.",
+     "truth": false,
+     "why": "Article 15(3) itself allows it to treat them differently in order to help women, for example by reserving seats for them."
+    },
+    {
+     "label": "3",
+     "text": "The State should make the place of work safe instead of closing it to women.",
+     "truth": true,
+     "why": "The Court said that instead of putting curbs on the freedom of women the State should strengthen them. The cost of security can be shared between the State and the employer."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 30 of the Punjab Excise Act, 1914, a ban on employing women where liquor is consumed, was not upheld: incurable fixations of stereotype morality; protective discrimination laws are double edged swords; judged by effects",
+    "basis": "Anuj Garg v. Hotel Association of India (6 December 2007), paragraphs 36, 37, 44 and 45, https://indiankanoon.org/doc/845216/"
+   },
+   {
+    "claim": "Special provision for women",
+    "basis": "Constitution of India (legislative.gov.in), Article 15(3)",
+    "quote": "Nothing in this article shall prevent the State from making any special provision for women and children"
+   }
+  ]
+ },
+ {
+  "id": "n24-108",
+  "round": 2,
+  "point": "24.7",
+  "plan": "p24-105",
+  "idea": "The Internet may be switched off, but not in secret and not without an end: the order has to be published, be for a limited time and no wider than necessary, and a court can test it.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the suspension of Internet services by a government, as dealt with by the Supreme Court in Anuradha Bhasin v. Union of India (2020), consider the following statements:\n\n1. The Court declared access to the Internet to be a Fundamental Right in itself.\n\n2. An order of suspension has to be published, so that those affected can challenge it.\n\n3. An order that suspends the Internet for an indefinite time is not allowed.\n\n4. Whether the suspension was necessary is for the government alone to judge.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 4 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3 only",
+   "d": "2, 3 and 4 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Internet may be cut, but not **in secret** and not **without an end**.\n\n- **Statement 1: not correct.** It expressed **no view** on this. It protected speech and trade **over** the Internet, under Article 19(1)(a) and (g).\n- **Statement 2: correct.** The Court directed the authorities to publish all such orders, those in force and those of the future.\n- **Statement 3: correct.** A suspension can only be temporary. It must not last longer than necessary, and it has to be reviewed at intervals.\n- **Statement 4: not correct.** The order is subject to **judicial review**. A court can test whether it was proportionate.\n\n**What changed after the book:** the power to suspend telecom services now stands in section 20 of the Telecommunications Act, 2023, in force since June 2024.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the suspension of Internet services by a government, as dealt with by the Supreme Court in Anuradha Bhasin v. Union of India (2020), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Court declared access to the Internet to be a Fundamental Right in itself.",
+     "truth": false,
+     "why": "It expressed **no view** on this. It protected speech and trade **over** the Internet, under Article 19(1)(a) and (g)."
+    },
+    {
+     "label": "2",
+     "text": "An order of suspension has to be published, so that those affected can challenge it.",
+     "truth": true,
+     "why": "The Court directed the authorities to publish all such orders, those in force and those of the future."
+    },
+    {
+     "label": "3",
+     "text": "An order that suspends the Internet for an indefinite time is not allowed.",
+     "truth": true,
+     "why": "A suspension can only be temporary. It must not last longer than necessary, and it has to be reviewed at intervals."
+    },
+    {
+     "label": "4",
+     "text": "Whether the suspension was necessary is for the government alone to judge.",
+     "truth": false,
+     "why": "The order is subject to **judicial review**. A court can test whether it was proportionate."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Publication, no indefinite suspension, proportionality, judicial review, periodic review; speech and trade over the Internet protected",
+    "basis": "Anuradha Bhasin v. Union of India (10 January 2020), paragraph 152(a) to (f), https://indiankanoon.org/doc/82461587/"
+   },
+   {
+    "claim": "No view expressed on a right to access the Internet",
+    "basis": "Anuradha Bhasin v. Union of India, paragraph 28, https://indiankanoon.org/doc/82461587/"
+   },
+   {
+    "claim": "The power to suspend telecommunication services today",
+    "basis": "Telecommunications Act, 2023, section 20(2), https://egazette.gov.in/WriteReadData/2023/250880.pdf; sections 10 to 30 enforced: PIB, June 2024, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2027941"
+   }
+  ]
+ },
+ {
+  "id": "n24-109",
+  "round": 2,
+  "point": "24.9",
+  "plan": "p24-128",
+  "idea": "Sharing out prison work by caste breaks several Fundamental Rights at once: it is untouchability in another form, it is forced labour, and it denies dignity.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "By the rules of a prison, prisoners of certain castes have to clean the latrines, while only prisoners of other castes may cook. Consider the following Articles of the Constitution of India:\n\n1. Article 16 (equality of opportunity in public employment)\n\n2. Article 17 (abolition of untouchability)\n\n3. Article 21 (right to life and personal liberty)\n\n4. Article 23 (prohibition of forced labour)\n\nHow many of the above Articles did the Supreme Court find violated by such rules in 2024?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Prisoners too have a right to live with dignity. One rule on prison work can violate **several** Fundamental Rights at once.\n\n- **Item 1: not violated.** It is about employment or appointment to an office **under the State**. The work that a prisoner has to do in prison is no such office, and the Court did not rest its ruling on this Article.\n- **Item 2: violated.** To divide work by caste, and to let only a \"suitable\" caste touch the food, is a practice of untouchability.\n- **Item 3: violated.** Such rules deny the prisoners their dignity and their chance to reform.\n- **Item 4: violated.** To force work that is looked down upon on people because of their caste, without any choice, is **forced labour**.\n\nThe Court named **Articles 14, 15, 17, 21 and 23** (*Sukanya Shantha v. Union of India*, October 2024). It ordered all States to revise their prison manuals and to strike the column on caste from the registers of prisoners.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "By the rules of a prison, prisoners of certain castes have to clean the latrines, while only prisoners of other castes may cook. Consider the following Articles of the Constitution of India:",
+   "ask": "How many of the above Articles did the Supreme Court find violated by such rules in 2024?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Article 16 (equality of opportunity in public employment)",
+     "truth": false,
+     "why": "It is about employment or appointment to an office **under the State**. The work that a prisoner has to do in prison is no such office, and the Court did not rest its ruling on this Article."
+    },
+    {
+     "label": "2",
+     "text": "Article 17 (abolition of untouchability)",
+     "truth": true,
+     "why": "To divide work by caste, and to let only a \"suitable\" caste touch the food, is a practice of untouchability."
+    },
+    {
+     "label": "3",
+     "text": "Article 21 (right to life and personal liberty)",
+     "truth": true,
+     "why": "Such rules deny the prisoners their dignity and their chance to reform."
+    },
+    {
+     "label": "4",
+     "text": "Article 23 (prohibition of forced labour)",
+     "truth": true,
+     "why": "To force work that is looked down upon on people because of their caste, without any choice, is **forced labour**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The provisions violate Articles 14, 15, 17, 21 and 23; manuals to be revised within three months; the caste column to be deleted",
+    "basis": "Sukanya Shantha v. Union of India (3 October 2024, 2024 INSC 753), https://www.scobserver.in/wp-content/uploads/2025/01/Supreme-Court-strikes-down-rules-prepetuating-caste-based-discrimination-sukanya-shantha-judgement.pdf, paragraphs 196 and 231(i) and (iv)"
+   },
+   {
+    "claim": "Division of work by caste is a practice of untouchability; forced menial work by caste is forced labour under Article 23; dignity and reform under Article 21",
+    "basis": "Sukanya Shantha v. Union of India (3 October 2024, 2024 INSC 753), https://www.scobserver.in/wp-content/uploads/2025/01/Supreme-Court-strikes-down-rules-prepetuating-caste-based-discrimination-sukanya-shantha-judgement.pdf, part XIV (iv) to (vi), paragraphs 187, 188 and 193 to 195"
+   },
+   {
+    "claim": "Article 16 speaks of offices under the State",
+    "basis": "Constitution of India (legislative.gov.in), Article 16(1)",
+    "quote": "employment or appointment to any office under the State"
+   }
+  ]
+ },
+ {
+  "id": "n24-110",
+  "round": 2,
+  "point": "24.8",
+  "plan": "p24-116",
+  "idea": "A law is struck down only as far as it is bad, unless the rest could not stand alone or the legislature would not have made it alone; a court does not rewrite it.",
+  "note": "t24-2",
+  "stem": "With reference to the doctrine of severability, consider the following statements:\n\n1. The court asks whether the legislature would have passed the valid part if it had known that the rest was invalid.\n\n2. The doctrine is used when a law violates a Fundamental Right, but not when a legislature has gone beyond its legislative powers.\n\n3. If the remaining part cannot work without changes, the court makes these changes.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Severability **cuts**, it does not **rewrite**.\n\n- **Statement 1: correct.** What decides is the **intention of the legislature**, not whether the two parts stand in the same section.\n- **Statement 2: not correct.** It is used in **both** cases. In a federation a law may lie partly within and partly outside the powers of the legislature.\n- **Statement 3: not correct.** Then the **whole law** is struck down. If a court rewrote it, the court would be making law.\n\nIn the leading case of 1957 a law on prize competitions was found good for competitions of a **gambling** kind, whatever its fate for competitions of skill, because the two kinds are clearly separate.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the doctrine of severability, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The court asks whether the legislature would have passed the valid part if it had known that the rest was invalid.",
+     "truth": true,
+     "why": "What decides is the **intention of the legislature**, not whether the two parts stand in the same section."
+    },
+    {
+     "label": "2",
+     "text": "The doctrine is used when a law violates a Fundamental Right, but not when a legislature has gone beyond its legislative powers.",
+     "truth": false,
+     "why": "It is used in **both** cases. In a federation a law may lie partly within and partly outside the powers of the legislature."
+    },
+    {
+     "label": "3",
+     "text": "If the remaining part cannot work without changes, the court makes these changes.",
+     "truth": false,
+     "why": "Then the **whole law** is struck down. If a court rewrote it, the court would be making law."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Rules on separability: intention of the legislature; whole law falls if it cannot be enforced without alterations, otherwise judicial legislation",
+    "basis": "R.M.D. Chamarbaugwalla v. Union of India (9 April 1957), rules 1 to 7, https://indiankanoon.org/doc/725224/"
+   },
+   {
+    "claim": "The principle applies to laws partly outside legislative competence and also to a conflict with constitutional prohibitions; gambling and skill competitions are severable",
+    "basis": "R.M.D. Chamarbaugwalla v. Union of India, https://indiankanoon.org/doc/725224/"
+   },
+   {
+    "claim": "Void only as far as it contravenes",
+    "basis": "Constitution of India (legislative.gov.in), Article 13(2)",
+    "quote": "shall, to the extent of the contravention, be void"
+   }
+  ]
+ },
+ {
+  "id": "n24-111",
+  "round": 2,
+  "point": "24.6",
+  "plan": "p24-127",
+  "idea": "A candidate must tell the voter of every conviction, even one that does not bar him from the election; to hide it is not a slip but a corrupt practice that costs the seat.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "A candidate for a Legislative Assembly was once convicted and had to pay a fine. The conviction does not disqualify him. In the affidavit filed with his nomination he says nothing about it. He wins the election, and a week later the conviction becomes known.\n\nWhat follows from the ruling of the Supreme Court of December 2026?",
+  "options": {
+   "a": "The Election Commission can take his seat away by an order of its own",
+   "b": "The High Court can declare his election void on an election petition",
+   "c": "The Governor can remove him after the Election Commission has given its opinion",
+   "d": "He keeps his seat, because the conviction did not disqualify him"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A candidate has to disclose **every** conviction, whatever the sentence was. To hide one is a **corrupt practice**.\n\nThe voters have a right to know the past of a candidate. To mislead them is undue influence under section 123(2) of the Representation of the People Act, 1951. If the winner has committed a corrupt practice, the High Court declares his election void (b).\n\n- **(a)** is wrong: under Article 329(b) an election can be questioned only by an **election petition**.\n- **(c)** is wrong: under Article 192 the Governor decides whether a member has become **disqualified**, and this conviction does not disqualify.\n- **(d)** mixes up two things: what bars a person from the election, and what the voters must be told.\n\n**What changed after the book:** in this case of 9 December 2026 (*Mukesh Malhotra v. Ramniwas Rawat*) the votes won by the corrupt practice were left out, and the runner-up was declared elected.",
+  "facts": [
+   {
+    "claim": "Every conviction must be disclosed, irrespective of the sentence; concealment is undue influence, a corrupt practice under section 123(2); the runner-up was declared elected",
+    "basis": "Mukesh Malhotra v. Ramniwas Rawat (9 December 2026, 2026 INSC 1335), https://www.scobserver.in/supreme-court-observer-law-reports-scolr/disclosure-of-criminal-antecedents-in-election-affidavits/"
+   },
+   {
+    "claim": "The High Court tries election petitions and declares the election void for a corrupt practice of the returned candidate",
+    "basis": "Representation of the People Act, 1951, sections 80A, 100(1)(b), 101(b) and 123(2)"
+   },
+   {
+    "claim": "The Governor decides on disqualifications",
+    "basis": "Constitution of India (legislative.gov.in), Article 192(1)",
+    "quote": "has become subject to any of the disqualifications mentioned in clause (1) of article 191"
+   },
+   {
+    "claim": "An election is questioned only by an election petition",
+    "basis": "Constitution of India (legislative.gov.in), Article 329(b)",
+    "quote": "shall be called in question except by an election petition"
+   }
+  ]
+ },
+ {
+  "id": "n24-112",
+  "round": 2,
+  "point": "24.2",
+  "plan": "p24-111",
+  "idea": "A law that passes Article 21 must still pass Articles 14 and 19; in an urgent case the hearing may come right after the order, and it need not be a trial.",
+  "note": "k24-3",
+  "stem": "Under an Act of Parliament an officer takes away the passport of a citizen who is about to travel abroad. Going by the ruling of the Supreme Court in Maneka Gandhi v. Union of India (1978), consider the following statements:\n\n1. If the Act passes the test of Article 21, a court need not ask whether it also respects Articles 14 and 19.\n\n2. In an urgent case it is enough to hear the citizen after the order has been made.\n\n3. The hearing has to be as full as a trial in a court.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Fairness is **flexible in form**, but Articles 14, 19 and 21 have to be respected **together**.\n\n- **Statement 1: not correct.** The Articles do not shut each other out. A law that takes away personal liberty has to pass the tests of **all three**.\n- **Statement 2: correct.** As a rule he must be heard **before** the step. If there is no time for this, he has to get his chance to be heard after the order, and the order can then be reversed.\n- **Statement 3: not correct.** It may be short. What is fair depends on the purpose of the Act and on how urgent the matter is.\n\nIn 1950, in the case of A.K. Gopalan, the Court had still read Article 21 apart from Article 19.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Under an Act of Parliament an officer takes away the passport of a citizen who is about to travel abroad. Going by the ruling of the Supreme Court in Maneka Gandhi v. Union of India (1978), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If the Act passes the test of Article 21, a court need not ask whether it also respects Articles 14 and 19.",
+     "truth": false,
+     "why": "The Articles do not shut each other out. A law that takes away personal liberty has to pass the tests of **all three**."
+    },
+    {
+     "label": "2",
+     "text": "In an urgent case it is enough to hear the citizen after the order has been made.",
+     "truth": true,
+     "why": "As a rule he must be heard **before** the step. If there is no time for this, he has to get his chance to be heard after the order, and the order can then be reversed."
+    },
+    {
+     "label": "3",
+     "text": "The hearing has to be as full as a trial in a court.",
+     "truth": false,
+     "why": "It may be short. What is fair depends on the purpose of the Act and on how urgent the matter is."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Articles 19 and 21 are not mutually exclusive; the fullest compliance with Article 21 is not the end, the law must also meet Articles 14 and 19; a hearing may be post-decisional and brief; a full-dressed court hearing is not required; in an emergent situation the passport may be impounded first",
+    "basis": "Maneka Gandhi v. Union of India (25 January 1978), held portion, https://indiankanoon.org/doc/1766147/"
+   },
+   {
+    "claim": "The text of Article 21",
+    "basis": "Constitution of India (legislative.gov.in), Article 21",
+    "quote": "deprived of his life or personal liberty except according to procedure established by law"
+   }
+  ]
+ },
+ {
+  "id": "n24-114",
+  "round": 2,
+  "point": "24.7",
+  "plan": "p24-124",
+  "idea": "Defamation may stay a crime although speech is free, because the reputation of the other person is itself protected by Article 21.",
+  "note": null,
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Supreme Court of India has upheld the law that makes defamation a criminal offence.\n\n**Statement II:**  \nThe right to life under Article 21 includes the right to one's reputation.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Two rights meet here: the **speech** of one person and the **reputation** of another.\n\n- **Statement I: correct.** It did so in *Subramanian Swamy v. Union of India* (2016). Article 19(2) names defamation among the grounds on which the freedom of speech can be limited.\n- **Statement II: correct.** The Court called reputation an inherent component of Article 21. One person's reputation may not be sacrificed only because another person is free to speak.\n\nSo Statement II gives the reason for Statement I. The Court also rejected the argument that damages in a civil court are enough. Today the offence stands in section 356 of the Bharatiya Nyaya Sanhita, 2023.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Supreme Court of India has upheld the law that makes defamation a criminal offence.",
+     "truth": true,
+     "why": "It did so in *Subramanian Swamy v. Union of India* (2016). Article 19(2) names defamation among the grounds on which the freedom of speech can be limited."
+    },
+    {
+     "label": "2",
+     "text": "The right to life under Article 21 includes the right to one's reputation.",
+     "truth": true,
+     "why": "The Court called reputation an inherent component of Article 21. One person's reputation may not be sacrificed only because another person is free to speak."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Criminal defamation held constitutional; reputation an inherent component of Article 21; civil damages are not the only remedy",
+    "basis": "Subramanian Swamy v. Union of India (13 May 2016), paragraph 140 and conclusions, https://indiankanoon.org/doc/80997184/"
+   },
+   {
+    "claim": "Defamation is a ground in Article 19(2)",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(2)",
+    "quote": "in relation to contempt of court, defamation or incitement to an offence"
+   },
+   {
+    "claim": "The offence today",
+    "basis": "Bharatiya Nyaya Sanhita, 2023, https://indiacode.gov.in/server/api/core/bitstreams/8007a80e-259b-429d-9ca4-1a2f474b5000/content, section 356"
+   }
+  ]
+ },
+ {
+  "id": "n24-115",
+  "round": 2,
+  "point": "24.2",
+  "plan": "p24-113",
+  "idea": "For an unlawful detention or a death in custody a High Court or the Supreme Court can award money itself, under the Constitution; the State cannot hide behind the old immunity of the sovereign.",
+  "note": null,
+  "stem": "A person is beaten to death in a police station. His mother asks a court to order the State to pay compensation for the violation of his right to life. Going by the rulings of the Supreme Court, consider the following statements:\n\n1. The State can refuse to pay, because police work is a sovereign function.\n\n2. A High Court can order the payment under Article 226, as the Supreme Court can under Article 32.\n\n3. Compensation under the Constitution does not stop her from suing for damages in a civil court.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Compensation for a violated Fundamental Right is a remedy of **public law**.\n\n- **Statement 1: not correct.** The old **immunity of the sovereign** is no defence when a Fundamental Right has been violated. It may play a role only in an ordinary suit for damages.\n- **Statement 2: correct.** To enforce a Fundamental Right can include an order to pay money, and not only an order to release a prisoner.\n- **Statement 3: correct.** The remedy under the Constitution is distinct from the civil suit and comes **in addition** to it.\n\nThe Court built this remedy step by step: *Rudul Sah* (1983) was about a man kept in jail for over 14 years after his acquittal, *Nilabati Behera* (1993) about a death in police custody.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A person is beaten to death in a police station. His mother asks a court to order the State to pay compensation for the violation of his right to life. Going by the rulings of the Supreme Court, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The State can refuse to pay, because police work is a sovereign function.",
+     "truth": false,
+     "why": "The old **immunity of the sovereign** is no defence when a Fundamental Right has been violated. It may play a role only in an ordinary suit for damages."
+    },
+    {
+     "label": "2",
+     "text": "A High Court can order the payment under Article 226, as the Supreme Court can under Article 32.",
+     "truth": true,
+     "why": "To enforce a Fundamental Right can include an order to pay money, and not only an order to release a prisoner."
+    },
+    {
+     "label": "3",
+     "text": "Compensation under the Constitution does not stop her from suing for damages in a civil court.",
+     "truth": true,
+     "why": "The remedy under the Constitution is distinct from the civil suit and comes **in addition** to it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Compensation under Articles 32 and 226 is a remedy in public law; sovereign immunity does not apply; distinct from and in addition to the remedy in private law",
+    "basis": "Nilabati Behera v. State of Orissa (24 March 1993), held 2.01 to 2.04, https://indiankanoon.org/doc/1628260/"
+   },
+   {
+    "claim": "Over 14 years in prison after acquittal; the order does not preclude a suit for damages",
+    "basis": "Rudul Sah v. State of Bihar (1983), https://indiankanoon.org/doc/810491/"
+   }
+  ]
+ },
+ {
+  "id": "n24-116",
+  "round": 2,
+  "point": "24.8",
+  "plan": "p24-123",
+  "idea": "Article 14 has two tests today: a classification without a good reason, and a law that is manifestly arbitrary, that is, made on a whim, without a guiding principle or out of all proportion.",
+  "note": null,
+  "stem": "With reference to the right to equality under Article 14 of the Constitution of India, as the Supreme Court reads it today, consider the following statements:\n\n1. A law that treats all persons alike cannot violate it.\n\n2. Arbitrariness is a ground against orders and rules of the executive, but not against an Act of Parliament.\n\n3. A law with a lawful aim is not arbitrary, however far it goes beyond what this aim needs.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 2.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Article 14 has **two tests** today: a reasonable classification, and no manifest arbitrariness.\n\n- **Statement 1: not correct.** To treat some persons worse without a good reason is one way to violate Article 14. A law that is **arbitrary in itself** also denies equality, without any comparison between persons.\n- **Statement 2: not correct.** It is a ground against **both**. A court is only more careful with an Act, because a legislature has more freedom than an authority that makes rules under an Act.\n- **Statement 3: not correct.** A law that is excessive and out of proportion is **manifestly arbitrary**.\n\nA law is manifestly arbitrary if it is made on a whim, without reason or without a principle that guides it. In *Shayara Bano* (2017), the case on instant triple talaq, three of the five Judges accepted this test for Acts of Parliament. Five Judges confirmed it in 2024, in the case on electoral bonds.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the right to equality under Article 14 of the Constitution of India, as the Supreme Court reads it today, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A law that treats all persons alike cannot violate it.",
+     "truth": false,
+     "why": "To treat some persons worse without a good reason is one way to violate Article 14. A law that is **arbitrary in itself** also denies equality, without any comparison between persons."
+    },
+    {
+     "label": "2",
+     "text": "Arbitrariness is a ground against orders and rules of the executive, but not against an Act of Parliament.",
+     "truth": false,
+     "why": "It is a ground against **both**. A court is only more careful with an Act, because a legislature has more freedom than an authority that makes rules under an Act."
+    },
+    {
+     "label": "3",
+     "text": "A law with a lawful aim is not arbitrary, however far it goes beyond what this aim needs.",
+     "truth": false,
+     "why": "A law that is excessive and out of proportion is **manifestly arbitrary**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "2": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Manifest arbitrariness is something done by the legislature capriciously, irrationally or without adequate determining principle, or excessive and disproportionate; it applies to Acts and to subordinate legislation; an arbitrary action denies equality without a comparison",
+    "basis": "Shayara Bano v. Union of India (22 August 2017), Nariman J. for himself and Lalit J., paragraph 55, Joseph J. agreeing on this point, https://indiankanoon.org/doc/115701246/"
+   },
+   {
+    "claim": "The test applies to Acts of a legislature, but by a different standard, because they carry greater immunity than subordinate legislation",
+    "basis": "Association for Democratic Reforms v. Union of India (15 February 2024, electoral bonds), paragraph 198, https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf"
+   },
+   {
+    "claim": "The text of Article 14",
+    "basis": "Constitution of India (legislative.gov.in), Article 14",
+    "quote": "shall not deny to any person equality before the law or the equal protection of the laws"
+   }
+  ]
+ },
+ {
+  "id": "n24-118",
+  "round": 2,
+  "point": "24.7",
+  "plan": "p24-130",
+  "idea": "The right to meet peacefully does not include the right to occupy a public road without an end; the administration must keep the way open and need not wait for a court.",
+  "note": null,
+  "stem": "In protest against a new law a crowd sits down on a public road and stays there for weeks. Everything is peaceful, but nobody can pass. Going by the ruling of the Supreme Court in Amit Sahni v. Commissioner of Police (2020), consider the following statements:\n\n1. Because the protest is peaceful, Article 19(1)(b) protects it for as long as the crowd wants to stay.\n\n2. The administration has to wait for the order of a court before it may clear the road.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The freedom to **assemble** has to live side by side with the freedom of others to **move**.\n\n- **Statement 1: not correct.** Peaceful protest is protected, but a public way cannot be **occupied for an indefinite time**. Protest has to take place in designated places. The other users of the road have rights too.\n- **Statement 2: not correct.** To keep public ways free is its **own duty**. The Court said that it should not hide behind court orders.\n\nUnder Article 19(3) the State can by law put reasonable restrictions on assemblies in the interests of public order.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In protest against a new law a crowd sits down on a public road and stays there for weeks. Everything is peaceful, but nobody can pass. Going by the ruling of the Supreme Court in Amit Sahni v. Commissioner of Police (2020), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Because the protest is peaceful, Article 19(1)(b) protects it for as long as the crowd wants to stay.",
+     "truth": false,
+     "why": "Peaceful protest is protected, but a public way cannot be **occupied for an indefinite time**. Protest has to take place in designated places. The other users of the road have rights too."
+    },
+    {
+     "label": "2",
+     "text": "The administration has to wait for the order of a court before it may clear the road.",
+     "truth": false,
+     "why": "To keep public ways free is its **own duty**. The Court said that it should not hide behind court orders."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Public ways cannot be occupied indefinitely; protests in designated places; the administration ought to act and not hide behind court orders",
+    "basis": "Amit Sahni v. Commissioner of Police (7 October 2020), paragraphs 17, 19 and 20, https://indiankanoon.org/doc/145656971/"
+   },
+   {
+    "claim": "The freedom to assemble",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(1)(b)",
+    "quote": "to assemble peaceably and without arms"
+   },
+   {
+    "claim": "Restrictions on assemblies",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(3)",
+    "quote": "public order, reasonable restrictions on the exercise of the right conferred by the said sub-clause"
+   }
+  ]
+ },
+ {
+  "id": "n24-119",
+  "round": 2,
+  "point": "24.3",
+  "plan": "p24-112",
+  "idea": "The rules of a game may not be changed after it has begun: a recruiting authority cannot add a minimum mark once candidates have been tested, unless the rules it announced had left room for it.",
+  "note": null,
+  "stem": "A public authority advertises some posts. There is to be a written test and an interview. When both are over, it decides to place on the select list only those who have at least 75 per cent. Neither the rules nor the advertisement mentioned such a condition or allowed the authority to add one.\n\nWhich one of the following follows from the ruling of the Supreme Court of India of November 2024?",
+  "options": {
+   "a": "The condition stands, because no candidate has a right to be appointed",
+   "b": "The condition falls, because the criteria were changed midway",
+   "c": "The condition stands, because it serves the efficiency of administration",
+   "d": "The condition falls, because a minimum mark needs an Act of the legislature"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The **rules of the game** may not be changed after the game has begun.\n\nA recruitment begins with the advertisement and ends when the posts are filled. In between, the criteria for the select list can be changed only if the rules, or an advertisement in line with the rules, allow it. Even then the change must not be arbitrary (Article 14). So (b) is the answer.\n\n- **(a)** is true as a sentence, but it is no answer: a place on the select list gives no firm right to a post, but every candidate has a right to a **fair procedure**.\n- **(c)**: a good aim does not cure an unfair change.\n- **(d)**: a minimum mark is allowed if it is fixed in time. Where the rules are silent, administrative instructions can fill the gap.\n\nThis is the ruling of five Judges in *Tej Prakash Pathak v. Rajasthan High Court* (7 November 2024).",
+  "facts": [
+   {
+    "claim": "Recruitment begins with the advertisement; eligibility criteria for the select list cannot be changed midway unless the rules or the advertisement permit; the change must satisfy Article 14; administrative instructions may fill gaps; no indefeasible right to appointment",
+    "basis": "Tej Prakash Pathak v. Rajasthan High Court (7 November 2024), paragraph 42, https://www.scobserver.in/wp-content/uploads/2022/08/Changing-the-rules-tej-prakash-pathak-altering-rules-for-appointment-to-public-posts-judgement.pdf"
+   },
+   {
+    "claim": "Equality in public employment",
+    "basis": "Constitution of India (legislative.gov.in), Article 16(1)",
+    "quote": "There shall be equality of opportunity for all citizens in matters relating to employment"
+   }
+  ]
+ },
+ {
+  "id": "n24-120",
+  "round": 2,
+  "point": "24.5",
+  "plan": "p24-115",
+  "idea": "A State Government that works against secularism with the tools of the State can be a case for Article 356 even while it has a majority, because secularism belongs to the basic structure.",
+  "note": null,
+  "stem": "A State Government has a large majority in the Assembly. It uses its police and its money against the followers of one religion. Going by the ruling of the Supreme Court in S.R. Bommai v. Union of India (1994), consider the following statements:\n\n1. Article 356 cannot be used as long as the Government has the confidence of the Assembly.\n\n2. Such acts can be treated as a failure to govern the State in accordance with the Constitution.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A majority gives the right to govern **under** the Constitution, not **against** it.\n\n- **Statement 1: not correct.** The loss of the majority is only one possible case. Article 356 asks whether the State can be governed **in accordance with the Constitution**.\n- **Statement 2: correct.** Secularism is part of the **basic structure**. Acts of a State Government that aim to destroy it can justify a Proclamation.\n\nMere bad administration is another matter. In *Rameshwar Prasad* (2006) the Court said that it is no ground for Article 356 while the Government has a majority.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A State Government has a large majority in the Assembly. It uses its police and its money against the followers of one religion. Going by the ruling of the Supreme Court in S.R. Bommai v. Union of India (1994), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Article 356 cannot be used as long as the Government has the confidence of the Assembly.",
+     "truth": false,
+     "why": "The loss of the majority is only one possible case. Article 356 asks whether the State can be governed **in accordance with the Constitution**."
+    },
+    {
+     "label": "2",
+     "text": "Such acts can be treated as a failure to govern the State in accordance with the Constitution.",
+     "truth": true,
+     "why": "Secularism is part of the **basic structure**. Acts of a State Government that aim to destroy it can justify a Proclamation."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Secularism is part of the basic structure; acts calculated to subvert or sabotage it can lawfully be deemed to give rise to the situation in Article 356; unsecular policies make a State Government amenable to Article 356",
+    "basis": "S.R. Bommai v. Union of India (11 March 1994), conclusion VIII of Sawant J. and conclusion (10) of Jeevan Reddy J., https://indiankanoon.org/doc/60799/"
+   },
+   {
+    "claim": "Bad administration by a Government with a majority is not a ground",
+    "basis": "Rameshwar Prasad v. Union of India (2006), https://indiankanoon.org/doc/79280249/"
+   },
+   {
+    "claim": "The words of the Article",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(1)",
+    "quote": "the Government of the State cannot be carried on in accordance with the provisions of this Constitution"
+   }
+  ]
+ },
+ {
+  "id": "n24-121",
+  "round": 2,
+  "point": "24.2",
+  "plan": "p24-106",
+  "idea": "A telephone call is protected twice, as privacy and as speech; the government may listen in only for the reasons the law names, but no judge has to agree first.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to listening in to telephone calls by the State in India, consider the following statements:\n\n1. It touches both the right to privacy and the freedom of speech of the person who is on the telephone.\n\n2. In 1996 the Supreme Court made the consent of a judge a condition for every such order.\n\n3. Under the Telecommunications Act, 2023, it can be ordered only in a public emergency or in the interest of public safety.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The safeguard in India lies in the **law** and in a **review committee**, not in the prior consent of a court.\n\n- **Statement 1: correct.** Privacy is part of **Article 21**. A person who talks on the telephone also uses the freedom of speech under **Article 19(1)(a)**. So the limits in Article 19(2) have to be kept as well.\n- **Statement 2: not correct.** It refused to do this, because the law did not provide for it. It laid down other safeguards: an order from the top of the Home Department, and a **review committee**.\n- **Statement 3: correct.** Section 20 says so. In addition, the order must serve one of the aims named there, such as the security of the State or public order.\n\nThe ruling is *People's Union for Civil Liberties v. Union of India* (1996). **What changed after the book:** the power stood in the Telegraph Act of 1885. Since June 2024 section 20 of the Act of 2023 is in force.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to listening in to telephone calls by the State in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It touches both the right to privacy and the freedom of speech of the person who is on the telephone.",
+     "truth": true,
+     "why": "Privacy is part of **Article 21**. A person who talks on the telephone also uses the freedom of speech under **Article 19(1)(a)**. So the limits in Article 19(2) have to be kept as well."
+    },
+    {
+     "label": "2",
+     "text": "In 1996 the Supreme Court made the consent of a judge a condition for every such order.",
+     "truth": false,
+     "why": "It refused to do this, because the law did not provide for it. It laid down other safeguards: an order from the top of the Home Department, and a **review committee**."
+    },
+    {
+     "label": "3",
+     "text": "Under the Telecommunications Act, 2023, it can be ordered only in a public emergency or in the interest of public safety.",
+     "truth": true,
+     "why": "Section 20 says so. In addition, the order must serve one of the aims named there, such as the security of the State or public order."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Telephone conversation is part of privacy, Article 21; tapping infringes Article 19(1)(a) unless within Article 19(2); no prior judicial scrutiny in the absence of a provision; directions on the Home Secretary and the Review Committee",
+    "basis": "People's Union for Civil Liberties v. Union of India (18 December 1996), paragraphs 18 to 20, 34 and 35, https://indiankanoon.org/doc/31276692/"
+   },
+   {
+    "claim": "The grounds today",
+    "basis": "Telecommunications Act, 2023, section 20(2), https://egazette.gov.in/WriteReadData/2023/250880.pdf"
+   },
+   {
+    "claim": "Sections 10 to 30 enforced in June 2024",
+    "basis": "PIB, June 2024, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2027941"
+   }
+  ]
+ },
+ {
+  "id": "n24-122",
+  "round": 2,
+  "point": "24.9",
+  "plan": "p24-121",
+  "idea": "A rule can discriminate without saying so: what counts is also its effect on a group, not only its words or the intention behind it.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to \"indirect discrimination\" in the law of equality in India, consider the following statements:\n\n1. A rule that sets the same standard for everybody can still violate the right to equality.\n\n2. A court has to find an intention to put a group at a disadvantage before it can speak of discrimination.\n\n3. The Supreme Court found it in the way in which women officers of the Army were assessed for a permanent commission.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 2.",
+   "c": "There is only one correct statement.",
+   "d": "There are two correct statements, that are statements 1 and 3."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Equality is tested not only by the **words** of a rule, but also by what the rule **does**.\n\n- **Statement 1: correct.** It does so if it leaves out of account that the standard hits one group much harder than the others.\n- **Statement 2: not correct.** The intention matters for **direct** discrimination. For indirect discrimination the court looks at the **effects** of the rule.\n- **Statement 3: correct.** It said so in *Lt. Col. Nitisha* (2021). Women aged 40 to 50 were measured by medical standards that men had to meet at the age of 25 to 30.\n\nIn 2024 the Court listed this among the principles of Article 15(1): discrimination can be direct, indirect or both, and a law with neutral words may harm a group that is already weak.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to \"indirect discrimination\" in the law of equality in India, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A rule that sets the same standard for everybody can still violate the right to equality.",
+     "truth": true,
+     "why": "It does so if it leaves out of account that the standard hits one group much harder than the others."
+    },
+    {
+     "label": "2",
+     "text": "A court has to find an intention to put a group at a disadvantage before it can speak of discrimination.",
+     "truth": false,
+     "why": "The intention matters for **direct** discrimination. For indirect discrimination the court looks at the **effects** of the rule."
+    },
+    {
+     "label": "3",
+     "text": "The Supreme Court found it in the way in which women officers of the Army were assessed for a permanent commission.",
+     "truth": true,
+     "why": "It said so in *Lt. Col. Nitisha* (2021). Women aged 40 to 50 were measured by medical standards that men had to meet at the age of 25 to 30."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "2": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "1": true,
+     "3": true,
+     "count": 2
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Indirect discrimination is caused by facially neutral criteria; the enquiry looks at the consequences, not at the mental state; found in the evaluation of women officers for permanent commissions",
+    "basis": "Sukanya Shantha v. Union of India (3 October 2024, 2024 INSC 753), https://www.scobserver.in/wp-content/uploads/2025/01/Supreme-Court-strikes-down-rules-prepetuating-caste-based-discrimination-sukanya-shantha-judgement.pdf, paragraph 45, quoting Lt. Col. Nitisha v. Union of India (2021)"
+   },
+   {
+    "claim": "Principles under Article 15(1)",
+    "basis": "Sukanya Shantha v. Union of India (3 October 2024, 2024 INSC 753), https://www.scobserver.in/wp-content/uploads/2025/01/Supreme-Court-strikes-down-rules-prepetuating-caste-based-discrimination-sukanya-shantha-judgement.pdf, paragraph 48"
+   },
+   {
+    "claim": "The words of Article 15(1)",
+    "basis": "Constitution of India (legislative.gov.in), Article 15(1)",
+    "quote": "The State shall not discriminate against any citizen on grounds only of religion, race, caste, sex, place of birth"
+   }
+  ]
+ },
+ {
+  "id": "n24-123",
+  "round": 2,
+  "point": "24.8",
+  "plan": "p24-125",
+  "idea": "To read down a law means to keep it by giving it a narrower meaning that agrees with the Constitution; to strike it down means that it is gone.",
+  "note": null,
+  "stem": "A section of the penal law punishes insults to a religion. It is challenged as a violation of the freedom of speech. The court upholds the section and leaves every word of it in place. But it holds that the section covers only grave insults that tend to disturb public order, because otherwise it would go beyond Article 19(2).\n\nWhich one of the following has the court done?",
+  "options": {
+   "a": "It has applied the doctrine of severability",
+   "b": "It has applied the doctrine of eclipse",
+   "c": "It has overruled the law for the future only",
+   "d": "It has read down the section"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "To **read down** a law means to give it a narrower meaning, so that it agrees with the Constitution and can stay.\n\nThis is what the Supreme Court did in 1957 with the section on insults to religion (d).\n\n- **(a)** Severability **cuts out** the invalid part. Here no word was taken out.\n- **(b)** Eclipse is about a law from before the Constitution that cannot be used as long as it conflicts with a Fundamental Right. Here the section stays in use.\n- **(c)** Prospective overruling is about the **time** from which a ruling works, not about the meaning of a law.\n\nThe method has a limit: a court may not do violence to the language of a law. For this reason the Supreme Court refused in 2015 to save section 66A of the Information Technology Act by reading the grounds of Article 19(2) into it.",
+  "facts": [
+   {
+    "claim": "Section 295A of the old Penal Code upheld only because it was read down to aggravated insults with a tendency to disrupt public order (Ramji Lal Modi, 1957)",
+    "basis": "Shreya Singhal v. Union of India (24 March 2015), paragraph 40, https://indiankanoon.org/doc/110813550/"
+   },
+   {
+    "claim": "Reading Article 19(2) into section 66A refused: it would do complete violence to the language",
+    "basis": "Shreya Singhal v. Union of India (24 March 2015), https://indiankanoon.org/doc/110813550/"
+   },
+   {
+    "claim": "The ground of public order",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(2)",
+    "quote": "the security of the State, friendly relations with foreign States, public order"
+   }
+  ]
+ },
+ {
+  "id": "n24-124",
+  "round": 2,
+  "point": "24.2",
+  "plan": "p24-120",
+  "idea": "The right to livelihood does not give a right to live on the pavement: the city may clear it, but as a rule only after notice and a hearing.",
+  "note": null,
+  "stem": "Some families live in huts on the pavement of a big city, because they work nearby. The municipal Act says that the Commissioner may remove such huts \"without notice\". Going by the ruling of the Supreme Court in Olga Tellis v. Bombay Municipal Corporation (1985), consider the following statements:\n\n1. Although the right to life includes the right to livelihood, the families have no right to stay on the pavement.\n\n2. Although the Act speaks of removal \"without notice\", the Commissioner must as a rule give notice and hear the families first.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The ruling protects the **procedure**, not the hut.\n\n- **Statement 1: correct.** Nobody has a right to put up a structure on a footpath or on another place set apart for a public purpose. The right to livelihood can be limited by a **fair procedure** laid down by law.\n- **Statement 2: correct.** The words only give him a **power** to act without notice in fitting cases. They do not order him to do so. The ordinary rule is that those who are affected are heard.\n\nSo Article 21 does not forbid the State to take away a livelihood. It asks that this be done under a law and by a procedure that is fair, just and reasonable.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Some families live in huts on the pavement of a big city, because they work nearby. The municipal Act says that the Commissioner may remove such huts \"without notice\". Going by the ruling of the Supreme Court in Olga Tellis v. Bombay Municipal Corporation (1985), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Although the right to life includes the right to livelihood, the families have no right to stay on the pavement.",
+     "truth": true,
+     "why": "Nobody has a right to put up a structure on a footpath or on another place set apart for a public purpose. The right to livelihood can be limited by a **fair procedure** laid down by law."
+    },
+    {
+     "label": "2",
+     "text": "Although the Act speaks of removal \"without notice\", the Commissioner must as a rule give notice and hear the families first.",
+     "truth": true,
+     "why": "The words only give him a **power** to act without notice in fitting cases. They do not order him to do so. The ordinary rule is that those who are affected are heard."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No right to encroach on footpaths or pavements; section 314 is enabling and not of a compulsive character; the ordinary rule is a hearing",
+    "basis": "Olga Tellis v. Bombay Municipal Corporation (10 July 1985), held 3.2 to 3.4 and summary, https://indiankanoon.org/doc/709776/"
+   },
+   {
+    "claim": "The text of Article 21",
+    "basis": "Constitution of India (legislative.gov.in), Article 21",
+    "quote": "except according to procedure established by law"
+   }
+  ]
+ },
+ {
+  "id": "n24-125",
+  "round": 2,
+  "point": "24.3",
+  "plan": "p24-102",
+  "idea": "Reservation is a way to reach equality of opportunity, not an exception to it, because equality of opportunity itself allows the State to treat unequal groups differently.",
+  "note": null,
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nReservation of posts under Article 16(4) is regarded as a way to reach the equality of opportunity in Article 16(1), and not as an exception to it.\n\n**Statement II:**  \nArticle 16(1) itself allows the State to treat groups that are not equal in different ways.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Equality of opportunity means **real** equality, not the same treatment for everybody.\n\n- **Statement I: correct.** Up to the 1960s the Court had read clause (4) as an exception. In *State of Kerala v. N.M. Thomas* (1975) it gave up this view: clause (4) only shows with emphasis how far equality of opportunity can go.\n- **Statement II: correct.** The Court said that equal opportunity for unequals can only make inequality worse. Article 16(1) forbids different treatment **without a reason**, not different treatment with a reason.\n\nStatement II explains Statement I: because clause (1) already allows different treatment of unequal groups, clause (4) is no departure from it.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Reservation of posts under Article 16(4) is regarded as a way to reach the equality of opportunity in Article 16(1), and not as an exception to it.",
+     "truth": true,
+     "why": "Up to the 1960s the Court had read clause (4) as an exception. In *State of Kerala v. N.M. Thomas* (1975) it gave up this view: clause (4) only shows with emphasis how far equality of opportunity can go."
+    },
+    {
+     "label": "2",
+     "text": "Article 16(1) itself allows the State to treat groups that are not equal in different ways.",
+     "truth": true,
+     "why": "The Court said that equal opportunity for unequals can only make inequality worse. Article 16(1) forbids different treatment **without a reason**, not different treatment with a reason."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 16(4) is not an exception to Article 16(1) but an emphatic way of putting the extent to which equality of opportunity could be carried; equality of opportunity for unequals can only mean aggravation of inequality; earlier rulings construed clause (4) as an exception",
+    "basis": "State of Kerala v. N.M. Thomas (19 September 1975), held portion, https://indiankanoon.org/doc/1130169/"
+   },
+   {
+    "claim": "The words of Article 16(4)",
+    "basis": "Constitution of India (legislative.gov.in), Article 16(4)",
+    "quote": "provision for the reservation of appointments or posts in favour of any backward class of citizens"
+   }
+  ]
+ },
+ {
+  "id": "n24-126",
+  "round": 2,
+  "point": "24.9",
+  "plan": "p24-129",
+  "idea": "The State may set standards for a minority's schools without taking away their character; a State law on them falls only as far as it enters what belongs to Parliament, here university degrees.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "A law of Uttar Pradesh of 2004 on madarsa education set up a Board. The Board lays down the courses, holds the examinations and gives certificates, and also degrees at the level of a university. The High Court struck down the whole law.\n\nWhat did the Supreme Court of India decide in November 2024?",
+  "options": {
+   "a": "The whole law falls, because a secular State may not deal with religious schools",
+   "b": "The law is valid, except for its provisions on degrees of higher education",
+   "c": "The whole law is valid, because education stands in the Concurrent List",
+   "d": "The law falls for the schools, because only the minority itself may set standards there"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Two questions have to be kept apart: the **right of the minority** (Article 30) and the **power of the State Legislature** (Seventh Schedule).\n\nSchools fall under education in the Concurrent List (entry 25). So the State may make a law on them. But this entry is subject to entry 66 of the Union List, on standards in higher education, and the degrees of the Board conflicted with the law of Parliament on universities. Only **this part** falls (b).\n\n- **(a)** was the view of the High Court. The Supreme Court did not share it: an ordinary law is tested against a provision of the Constitution, not against secularism as an idea.\n- **(c)** overlooks entry 66.\n- **(d)** is wrong: Article 30(1) gives the right to establish and administer schools, but the State may ask for reasonable standards as long as the school keeps its minority character.",
+  "facts": [
+   {
+    "claim": "The Act of 2004 is valid and traceable to entry 25 of List III; its provisions on the higher degrees (Kamil, Fazil) conflict with the UGC Act under entry 66 of List I; the State may ensure standards without destroying the minority character; the High Court reversed",
+    "basis": "Anjum Kadari v. Union of India (5 November 2024, 2024 INSC 831), paragraphs 73, 103, 104(c) and (d) and 105, https://api.sci.gov.in/supremecourt/2024/14432/14432_2024_1_1502_56834_Judgement_05-Nov-2024.pdf ; Supreme Court Observer, https://www.scobserver.in/journal/supreme-court-overturns-hc-judgement-ordering-accommodation-of-up-madarsa-students-in-formal-education-system/ ; SCC Times, https://www.scconline.com/blog/post/2024/11/05/up-madarsa-act-vaild-with-exception-to-provisions-higher-degrees-sc-legal-news/"
+   },
+   {
+    "claim": "The right of minorities",
+    "basis": "Constitution of India (legislative.gov.in), Article 30(1)",
+    "quote": "have the right to establish and administer educational institutions of their choice"
+   },
+   {
+    "claim": "Entry 66 of List I",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, List I, entry 66",
+    "quote": "Co-ordination and determination of standards in institutions for higher education or research"
+   },
+   {
+    "claim": "Entry 25 of List III",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, List III, entry 25",
+    "quote": "subject to the provisions of entries 63, 64, 65 and 66 of List I"
+   }
+  ]
+ },
+ {
+  "id": "n24-127",
+  "round": 2,
+  "point": "24.9",
+  "plan": "p24-117",
+  "idea": "What the Supreme Court said on life and liberty in 2025 and 2026: more duties for the State towards the weak, and a fair procedure even for one who stays away from it, but no ban on hanging.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to rulings of the Supreme Court of India in 2025 and 2026 on life and liberty, consider the following statements:\n\n1. Victims of human trafficking have a right to be rehabilitated.\n\n2. A person who does not appear before a Foreigners Tribunal can be declared a foreigner for this reason alone.\n\n3. Hanging remains a valid way of carrying out a sentence of death.\n\n4. The police may summon the lawyer of an accused person to learn about the case only within the exceptions that the law of evidence names.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Article 21 asks for a **fair procedure**. Most of these rulings say what this means in a new situation.\n\n- **Statement 1: correct.** The Court drew this right from Articles 21 and 23 (May 2026), in a case on trafficking for sexual exploitation. To free the victim is not enough.\n- **Statement 2: not correct.** His absence is **no proof**. The Tribunal must still make sure that the notice reached him, and examine the material against him (July 2026).\n- **Statement 3: correct.** The Court followed its ruling of 1983 (August 2026). The government may still look for another method, as a matter of policy.\n- **Statement 4: correct.** What a client tells his lawyer is protected. Even within the exceptions a senior police officer has to agree in writing (October 2025).\n\n**What changed after the book:** all four rulings are of 2025 and 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to rulings of the Supreme Court of India in 2025 and 2026 on life and liberty, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Victims of human trafficking have a right to be rehabilitated.",
+     "truth": true,
+     "why": "The Court drew this right from Articles 21 and 23 (May 2026), in a case on trafficking for sexual exploitation. To free the victim is not enough."
+    },
+    {
+     "label": "2",
+     "text": "A person who does not appear before a Foreigners Tribunal can be declared a foreigner for this reason alone.",
+     "truth": false,
+     "why": "His absence is **no proof**. The Tribunal must still make sure that the notice reached him, and examine the material against him (July 2026)."
+    },
+    {
+     "label": "3",
+     "text": "Hanging remains a valid way of carrying out a sentence of death.",
+     "truth": true,
+     "why": "The Court followed its ruling of 1983 (August 2026). The government may still look for another method, as a matter of policy."
+    },
+    {
+     "label": "4",
+     "text": "The police may summon the lawyer of an accused person to learn about the case only within the exceptions that the law of evidence names.",
+     "truth": true,
+     "why": "What a client tells his lawyer is protected. Even within the exceptions a senior police officer has to agree in writing (October 2025)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Fundamental right to rehabilitation under Articles 21 and 23",
+    "basis": "Prajwala v. Union of India (29 May 2026, 2026 INSC 609), https://www.scobserver.in/supreme-court-observer-law-reports-scolr/rehabilitation-as-a-facet-of-article-21-prajawala-v-union-of-india/"
+   },
+   {
+    "claim": "The burden of proof on the person does not turn his absence into proof; the Tribunal must apply its mind to the grounds, the proof of service and the evidence",
+    "basis": "Sabitri Dey v. Union of India (13 July 2026, 2026 INSC 694), paragraph 32, https://www.scobserver.in/supreme-court-observer-law-reports-scolr/ex-parte-declarations-by-foreigners-tribunal/"
+   },
+   {
+    "claim": "Hanging valid; Deena (1983) followed; a review is a matter of policy",
+    "basis": "Rishi Malhotra v. Union of India (18 August 2026, 2026 INSC 873), paragraphs 65 and 66, https://www.scobserver.in/supreme-court-observer-law-reports-scolr/hanging-as-the-mode-of-execution/"
+   },
+   {
+    "claim": "No summons to the advocate of the accused to know the details of the case, unless under an exception in section 132 of the Bharatiya Sakshya Adhiniyam, with the written consent of a Superintendent of Police or a higher officer",
+    "basis": "In re: Summoning Advocates (31 October 2025, 2025 INSC 1275), paragraph 67, https://www.scobserver.in/supreme-court-observer-law-reports-scolr/re-summoning-advocates-who-give-legal-opinion-or-represent-parties-during-investigation-of-cases-and-related-issues/"
+   },
+   {
+    "claim": "Life and personal liberty",
+    "basis": "Constitution of India (legislative.gov.in), Article 21",
+    "quote": "except according to procedure established by law"
+   }
+  ]
+ },
+ {
+  "id": "n24-128",
+  "round": 2,
+  "point": "24.8",
+  "plan": "p24-107",
+  "idea": "A limit on a right may have a good aim and may work, and still fail, because a milder measure would have done as well.",
+  "note": "t24-2",
+  "stem": "To stop cheating in a public examination, an authority cuts the Internet in a whole district for a day. Jammers in the examination halls would have prevented the cheating just as well. A trader who lost the business of that day goes to court.\n\nUnder the test of proportionality, at which step does the order fail first?",
+  "options": {
+   "a": "The lawful aim",
+   "b": "The necessity of the measure",
+   "c": "The suitability of the measure",
+   "d": "The balance of harm and gain"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Proportionality is tested **step by step**, and an order falls if it fails at any step.\n\nA court asks whether the aim is lawful, whether the measure helps to reach it, whether a milder measure would do as well, and whether the harm is out of proportion to the gain.\n\n- **(a)** is wrong: a fair examination is a lawful aim. Article 19(6) allows reasonable restrictions on trade in the interests of the general public.\n- **(b)** is the answer: **necessity** asks whether a milder measure would have done as well, and the jammers would have.\n- **(c)** is wrong: suitability only asks whether the measure helps to reach the aim; it does.\n- **(d)** is wrong: the balance is weighed last, and only if the measure was necessary.\n\nThe Supreme Court used this test for the Internet in *Anuradha Bhasin* (2020). It also held that Article 19(1)(g) protects trade carried on over the Internet.",
+  "facts": [
+   {
+    "claim": "The steps of proportionality: legitimate goal, suitable means, no equally effective but less restrictive alternative, balance; trade over the Internet protected by Article 19(1)(g)",
+    "basis": "Anuradha Bhasin v. Union of India (10 January 2020), paragraphs 28, 56 and 152(b) and (d), https://indiankanoon.org/doc/82461587/"
+   },
+   {
+    "claim": "Restrictions on trade",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(6)",
+    "quote": "in the interests of the general public, reasonable restrictions on the exercise of the right conferred by the said sub-clause"
+   }
+  ]
+ },
+ {
+  "id": "n24-301",
+  "round": 2,
+  "point": "24.8",
+  "plan": "p24-301",
+  "idea": "A settled practice of an authority lets people expect fair treatment, not the benefit for ever: the authority may change its policy, but it has to show the court that the public interest called for it.",
+  "note": null,
+  "stem": "For twelve years a State department has let small dairy societies use its cold stores at half the usual charge. No rule says so and nobody has promised it in writing, but the department has done it every year. One day it ends the benefit from the next morning and gives no reason. The societies go to the High Court.\n\nWhat can they rightly expect from the court?",
+  "options": {
+   "a": "An order that they keep the half charge for good, because twelve years of practice have become a right",
+   "b": "Nothing, because the benefit was neither in a rule nor in a written promise",
+   "c": "Nothing, because a change of policy is a matter for the Government and not for a court",
+   "d": "That the department must show that the public interest called for the change"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A regular practice of an authority creates an expectation that the law takes seriously. It is an expectation of **fair treatment**, not a right to the benefit itself. The authority may change its policy, but it must show the court with material that this was **in the public interest**.\n\nOption (a) goes too far: the authority stays free to make a policy or to withdraw it. Option (b) is wrong because the expectation can come from **past conduct** too, and not only from a promise. Option (c) is wrong: the Government makes the policy, but the court still weighs the public interest against the expectation, although it is slow to interfere with an honest decision.\n\nLawyers call this the doctrine of **legitimate expectation**. It rests on fairness and on the rule against arbitrary action.",
+  "facts": [
+   {
+    "claim": "A public authority's promise or past conduct gives rise to a legitimate expectation; the doctrine does not stop the authority from laying down a policy or withdrawing it",
+    "basis": "Tej Prakash Pathak v Rajasthan High Court, 2024 INSC 847, paragraph 16, https://www.scobserver.in/wp-content/uploads/2022/08/Changing-the-rules-tej-prakash-pathak-altering-rules-for-appointment-to-public-posts-judgement.pdf"
+   },
+   {
+    "claim": "The authority must show with relevant material before the court that its decision was in the public interest",
+    "basis": "Tej Prakash Pathak v Rajasthan High Court, 2024 INSC 847, paragraph 17, quoting Sivanandan CT (2023), https://www.scobserver.in/wp-content/uploads/2022/08/Changing-the-rules-tej-prakash-pathak-altering-rules-for-appointment-to-public-posts-judgement.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n24-501",
+  "round": 2,
+  "point": "24.7",
+  "plan": "p24-501",
+  "idea": "The Act of 1986 was upheld because the Court read it in favour of the woman; the provision is not limited to the iddat, and since 2024 it is settled that she may use the Act, the general law or both.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "After the Shah Bano judgment of the Supreme Court, Parliament passed the Muslim Women (Protection of Rights on Divorce) Act, 1986. With reference to later judgments of the Court on this Act, consider the following statements:\n\n1. The Court struck down the Act because it broke the right to equality.\n\n2. The provision that the former husband has to make for her under the Act is not limited to the iddat, the waiting period after the divorce.\n\n3. Because of the Act, a divorced Muslim woman can no longer claim maintenance under the general law on criminal procedure.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "3 only",
+   "c": "2 and 3 only",
+   "d": "1 and 2 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "It was argued that the Act had been made to undo the Shah Bano judgment. The Court has read it in favour of the woman: the Act comes **in addition** to the general law on maintenance and takes nothing away.\n\n- **Statement 1: not correct.** In the **Danial Latifi** case of 2001 it **upheld** the Act, because it read the Act in favour of the woman.\n- **Statement 2: correct.** He has to make it **within** this period, but it has to be enough for her future.\n- **Statement 3: not correct.** In 2024 the Court held that she may use the general law, the Act or both, **as she chooses**.\n\nThe general rule on maintenance stood in section 125 of the old Code of Criminal Procedure. Today it stands in the Bharatiya Nagarik Suraksha Sanhita, 2023. If she uses both ways, the court takes into account what was ordered under the Act.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "After the Shah Bano judgment of the Supreme Court, Parliament passed the Muslim Women (Protection of Rights on Divorce) Act, 1986. With reference to later judgments of the Court on this Act, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Court struck down the Act because it broke the right to equality.",
+     "truth": false,
+     "why": "In the **Danial Latifi** case of 2001 it **upheld** the Act, because it read the Act in favour of the woman."
+    },
+    {
+     "label": "2",
+     "text": "The provision that the former husband has to make for her under the Act is not limited to the iddat, the waiting period after the divorce.",
+     "truth": true,
+     "why": "He has to make it **within** this period, but it has to be enough for her future."
+    },
+    {
+     "label": "3",
+     "text": "Because of the Act, a divorced Muslim woman can no longer claim maintenance under the general law on criminal procedure.",
+     "truth": false,
+     "why": "In 2024 the Court held that she may use the general law, the Act or both, **as she chooses**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The provisions of the Act do not offend Articles 14, 15 and 21 of the Constitution; the petitions against it are dismissed",
+    "basis": "Danial Latifi v Union of India (28 September 2001), https://api.sci.gov.in/jonew/judis/18025.pdf, conclusion 4"
+   },
+   {
+    "claim": "A reasonable and fair provision extending beyond the iddat period must be made by the husband within the iddat period; his liability is not confined to the iddat period",
+    "basis": "Danial Latifi v Union of India (28 September 2001), https://api.sci.gov.in/jonew/judis/18025.pdf, conclusions 1 and 2"
+   },
+   {
+    "claim": "A Muslim woman married and divorced under Muslim law may seek remedy under section 125 of the Code of Criminal Procedure, 1973, under the Act of 1986 or under both; the Act is in addition to that section; an order under the Act is taken into consideration under section 127(3)(b)",
+    "basis": "Mohd. Abdul Samad v State of Telangana (10 July 2024), 2024 INSC 506, https://api.sci.gov.in/supremecourt/2024/3533/3533_2024_11_1501_53688_Judgement_10-Jul-2024.pdf, common order of both Judges, conclusions c(ii) and c(iii)"
+   },
+   {
+    "claim": "The section on maintenance of wives, children and parents is today section 144; \"wife\" includes a divorced woman who has not remarried",
+    "basis": "Bharatiya Nagarik Suraksha Sanhita, 2023, https://indiacode.gov.in/items/72592ac7-d084-4545-95d3-0c98dc49fac3, section 144(1), Explanation"
+   }
+  ]
+ },
+ {
+  "id": "n24-801",
+  "round": 2,
+  "point": "24.4",
+  "plan": "p24-802",
+  "idea": "A State may divide the Other Backward Classes into backward and more backward, but need not; and the judgment of 2024 on the Scheduled Castes did not itself take reservation away from their better-off members.",
+  "note": "k24-7",
+  "asOf": "2026-12-26",
+  "stem": "Some castes in a group with reservation are better off than others. With reference to what the Supreme Court of India has held on such differences, consider the following statements:\n\n1. A State may divide the backward classes into backward and more backward classes for reservation in its services.\n\n2. The States are bound to divide their backward classes in this way.\n\n3. By the judgment of August 2024 on the Scheduled Castes, their better-off members (the \"creamy layer\") lost reservation at once, without any step by a State.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "1 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Keep three things apart: what a State **may** do, what it **must** do, and what some Judges **ask for** in their opinions.\n\n- **Statement 1: correct.** In the Indra Sawhney case (1992) the Court saw **no bar** to this. Otherwise the less backward could take all the seats.\n- **Statement 2: not correct.** The Court said clearly that it did **not** ask for this. It only held that such a division is valid.\n- **Statement 3: not correct.** Four of the seven Judges wrote in favour of leaving them out. But Justice Gavai, whose opinion the other three followed on this point, said that the **State** must make a policy for this.\n\nThe \"creamy layer\" means the better-off members of a group. For the Other Backward Classes, leaving it out is a rule that follows from the Indra Sawhney case.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Some castes in a group with reservation are better off than others. With reference to what the Supreme Court of India has held on such differences, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A State may divide the backward classes into backward and more backward classes for reservation in its services.",
+     "truth": true,
+     "why": "In the Indra Sawhney case (1992) the Court saw **no bar** to this. Otherwise the less backward could take all the seats."
+    },
+    {
+     "label": "2",
+     "text": "The States are bound to divide their backward classes in this way.",
+     "truth": false,
+     "why": "The Court said clearly that it did **not** ask for this. It only held that such a division is valid."
+    },
+    {
+     "label": "3",
+     "text": "By the judgment of August 2024 on the Scheduled Castes, their better-off members (the \"creamy layer\") lost reservation at once, without any step by a State.",
+     "truth": false,
+     "why": "Four of the seven Judges wrote in favour of leaving them out. But Justice Gavai, whose opinion the other three followed on this point, said that the **State** must make a policy for this."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "There is no constitutional or legal bar to a State categorizing the backward classes as backward and more backward; the Court is not saying that it ought to be done; otherwise the more advanced of them might walk away with all the seats",
+    "basis": "Indra Sawhney v. Union of India (1992), https://indiankanoon.org/doc/1363234/, paragraphs 92 and 92A"
+   },
+   {
+    "claim": "Justice Gavai: the State must evolve a policy for identifying the creamy layer even from the Scheduled Castes and Scheduled Tribes, so as to exclude them",
+    "basis": "State of Punjab v. Davinder Singh, 2024 INSC 562 (1 August 2024), https://www.scobserver.in/wp-content/uploads/2021/09/state-of-punjab-v-davinder-singh-sub-classification-permissible-among-scheduled-caste-and-scheduled-tribe-cateogries-7-judge-bench-supreme-court-constitution-bench.pdf, opinion of Justice Gavai, paragraphs 295 and 296"
+   },
+   {
+    "claim": "Justices Vikram Nath, Pankaj Mithal and Satish Chandra Sharma agree with him on the creamy layer",
+    "basis": "State of Punjab v. Davinder Singh, 2024 INSC 562 (1 August 2024), https://www.scobserver.in/wp-content/uploads/2021/09/state-of-punjab-v-davinder-singh-sub-classification-permissible-among-scheduled-caste-and-scheduled-tribe-cateogries-7-judge-bench-supreme-court-constitution-bench.pdf, opinions of Justice Nath (paragraph 2), Justice Mithal (paragraph 83) and Justice Sharma (paragraph 2)"
+   },
+   {
+    "claim": "The conclusions of the Chief Justice, for himself and Justice Misra, are on sub-classification only and say nothing on a creamy layer of the Scheduled Castes",
+    "basis": "State of Punjab v. Davinder Singh, 2024 INSC 562 (1 August 2024), https://www.scobserver.in/wp-content/uploads/2021/09/state-of-punjab-v-davinder-singh-sub-classification-permissible-among-scheduled-caste-and-scheduled-tribe-cateogries-7-judge-bench-supreme-court-constitution-bench.pdf, opinion of the Chief Justice, paragraph 205"
+   },
+   {
+    "claim": "The creamy layer of the Other Backward Classes has to be excluded",
+    "basis": "Indra Sawhney v. Union of India (1992), https://indiankanoon.org/doc/1363234/, answer to the question on the creamy layer (paragraph 86)"
+   }
+  ]
+ },
+ {
+  "id": "n24-901",
+  "round": 2,
+  "point": "24.5",
+  "plan": "p24-901",
+  "idea": "Parliament can by law let the Union take over land that belongs to a State itself, because acquisition of property is in the Concurrent List and the Constitution does not exempt the property of a State.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Parliament makes a law by which the Union can take over land that has coal in it. In State 'P', some of this land belongs to the State itself, and the State Government objects. Going by the judgment of the Supreme Court in State of West Bengal v. Union of India (1962), what is the position?",
+  "options": {
+   "a": "The Constitution has to be amended first, because Article 294 gives property of this kind to the States.",
+   "b": "The law can be applied to this land only after the Legislature of 'P' has agreed to it by a resolution.",
+   "c": "The law can be applied to land that private owners in 'P' hold, but not to land that belongs to 'P' itself.",
+   "d": "The law can be applied to this land, as acquisition is in the Concurrent List, with no exception for a State."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "\"Acquisition and requisitioning of property\" is entry 42 of the **Concurrent List**, so Parliament can make a law on it. The entry makes no exception for property that **belongs to a State**, and the Court found none in any other place of the Constitution.\n\nOption (a): Article 294 says who got the property of the old Provinces in 1950. It does **not forbid** that this property is taken over later. Option (b): a law on a subject of the Concurrent List does not need the consent of a State. Option (c) is what the State argued in this case, and the Court did not accept it.\n\nWest Bengal had brought a **suit against the Union** in the Supreme Court over the Coal Bearing Areas Act of 1957. One of the six Judges, Justice Subba Rao, disagreed with the others.",
+  "facts": [
+   {
+    "claim": "Acquisition and requisitioning of property is in the Concurrent List",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, List III, entry 42",
+    "quote": "Acquisition and requisitioning of property"
+   },
+   {
+    "claim": "Under entry 42 of List III Parliament is competent to make a law for the acquisition of the property of a State; the power is not restricted by any provision of the Constitution",
+    "basis": "State of West Bengal v. Union of India, 21 December 1962, https://indiankanoon.org/doc/603736/, headnote, view of the majority"
+   },
+   {
+    "claim": "Article 294 vests the property in the States but contains no prohibition; it does not follow that a constitutional amendment is needed",
+    "basis": "State of West Bengal v. Union of India, 21 December 1962, https://indiankanoon.org/doc/603736/, headnote, view of the majority"
+   },
+   {
+    "claim": "Property held for the Government of each Province passed to the corresponding State at the commencement of the Constitution",
+    "basis": "Constitution of India (legislative.gov.in), Article 294",
+    "quote": "shall vest respectively in the Union and the corresponding State"
+   },
+   {
+    "claim": "The State filed a suit contending that the Act did not apply to lands vested in or owned by the State; Subba Rao J. dissented",
+    "basis": "State of West Bengal v. Union of India, 21 December 1962, https://indiankanoon.org/doc/603736/, headnote"
+   },
+   {
+    "claim": "Parliament has power to make laws on the matters in the Concurrent List",
+    "basis": "Constitution of India (legislative.gov.in), Article 246(2)",
+    "quote": "have power to make laws with respect to any of the matters enumerated in List III"
+   }
+  ]
+ }
+]

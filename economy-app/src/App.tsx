@@ -40,6 +40,19 @@ function screenName(pathname: string, pillarName: (id: string) => string | undef
   return names[pathname] ?? 'Today'
 }
 
+/** The page where a subject is chosen. Only the website has one: its build writes the address into index.html. */
+const startPage = document.querySelector<HTMLMetaElement>('meta[name="start-page"]')?.content
+
+/** Back to that page: in the top bar on a wide screen, above Today on a phone. */
+function SubjectsLink() {
+  if (!startPage) return null
+  return (
+    <a className="to-subjects" href={startPage}>
+      <span aria-hidden="true">← </span>All subjects
+    </a>
+  )
+}
+
 function Shell() {
   const { pathname } = useLocation()
   const bank = useBank()
@@ -93,8 +106,10 @@ function Shell() {
             </NavLink>
           ))}
         </div>
+        <SubjectsLink />
       </nav>
       <main id="main" ref={main}>
+        {pathname === '/' && <SubjectsLink />}
         <ErrorBoundary resetKey={pathname}>
           <Routes>
             <Route path="/" element={<Home />} />

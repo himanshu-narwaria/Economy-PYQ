@@ -1,0 +1,2324 @@
+[
+ {
+  "id": "n16-1",
+  "point": "16.1",
+  "asOf": "2026-12-26",
+  "stem": "Under Article 168 of the Constitution of India, in which one of the following States does the Legislature consist of the Governor and one House only?",
+  "options": {
+   "a": "Telangana",
+   "b": "West Bengal",
+   "c": "Karnataka",
+   "d": "Bihar"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article 168(1) names the States that have **two Houses**, a Legislative Assembly and a Legislative Council. **Every State that is not named has one House**, the Legislative Assembly. West Bengal is not named.\n\nTelangana, Karnataka and Bihar are named, together with Andhra Pradesh, Maharashtra, Uttar Pradesh and a few others.\n\nThe Governor is a part of the Legislature in both cases, just as the President is a part of Parliament. The list in Article 168 can change: Parliament may create or abolish a Council by law when the Assembly of the State asks for it (Article 169).",
+  "facts": [
+   {
+    "claim": "The Legislature of every State consists of the Governor and one or two Houses.",
+    "basis": "Constitution of India (legislative.gov.in), Article 168",
+    "quote": "there shall be a Legislature which shall consist of the Governor"
+   },
+   {
+    "claim": "Telangana and Uttar Pradesh are among the States named with two Houses; other States have one House.",
+    "basis": "Constitution of India (legislative.gov.in), Article 168",
+    "quote": "in other States, one House"
+   },
+   {
+    "claim": "Parliament may create or abolish a Council.",
+    "basis": "Constitution of India (legislative.gov.in), Article 169",
+    "quote": "for the creation of such a Council in a State having no such Council"
+   }
+  ]
+ },
+ {
+  "id": "n16-2",
+  "point": "16.2",
+  "stem": "With reference to the composition of the Legislative Council of a State, consider the following statements:\n\n1. One-third of its members are elected by the members of the Legislative Assembly from among themselves.\n\n2. It cannot have more than one-third of the number of members of the Assembly, and it cannot have fewer than forty members.\n\n3. The Governor nominates to it persons with special knowledge or practical experience in matters that include the co-operative movement.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A Council is filled in **five ways**: local bodies (one-third), graduates (one-twelfth), teachers (one-twelfth), members of the Assembly (one-third), and nomination by the Governor (the rest).\n\n- **Statement 1: not correct.** Under Article 171(3)(d) the members of the Assembly elect them from among persons who are **not** members of the Assembly.\n- **Statement 2: correct.** Both limits are in Article 171(1).\n- **Statement 3: correct.** Article 171(5) names literature, science, art, co-operative movement and social service.\n\nFor the Rajya Sabha the President nominates, and the co-operative movement is not in that list (Article 80(3)).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the composition of the Legislative Council of a State, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "One-third of its members are elected by the members of the Legislative Assembly from among themselves.",
+     "truth": false,
+     "why": "Under Article 171(3)(d) the members of the Assembly elect them from among persons who are **not** members of the Assembly."
+    },
+    {
+     "label": "2",
+     "text": "It cannot have more than one-third of the number of members of the Assembly, and it cannot have fewer than forty members.",
+     "truth": true,
+     "why": "Both limits are in Article 171(1)."
+    },
+    {
+     "label": "3",
+     "text": "The Governor nominates to it persons with special knowledge or practical experience in matters that include the co-operative movement.",
+     "truth": true,
+     "why": "Article 171(5) names literature, science, art, co-operative movement and social service."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Elected by the Assembly from among non-members.",
+    "basis": "Constitution of India (legislative.gov.in), Article 171",
+    "quote": "from amongst persons who are not members of the Assembly"
+   },
+   {
+    "claim": "Not less than forty members.",
+    "basis": "Constitution of India (legislative.gov.in), Article 171",
+    "quote": "shall in no case be less than forty"
+   },
+   {
+    "claim": "The fields for nomination by the Governor.",
+    "basis": "Constitution of India (legislative.gov.in), Article 171",
+    "quote": "Literature, science, art, co-operative movement and social service"
+   },
+   {
+    "claim": "The fields for nomination to the Rajya Sabha.",
+    "basis": "Constitution of India (legislative.gov.in), Article 80",
+    "quote": "Literature, science, art and social service"
+   }
+  ]
+ },
+ {
+  "id": "n16-3",
+  "point": "16.2",
+  "stem": "The Legislative Assembly of State 'P' has 60 members and that of State 'Q' has 200 members. Neither State has made a law on the quorum. Under Article 189 of the Constitution of India, how many members form the quorum for a meeting of the Assembly in 'P' and in 'Q'?",
+  "options": {
+   "a": "6 in 'P' and 20 in 'Q'",
+   "b": "10 in both 'P' and 'Q'",
+   "c": "10 in 'P' and 20 in 'Q'",
+   "d": "20 in 'P' and 67 in 'Q'"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article 189(3) fixes the quorum at **ten members or one-tenth** of the total number of members of the House, **whichever is greater**. In 'P' one-tenth is six, so ten counts. In 'Q' one-tenth is twenty, which is more than ten.\n\nSix in 'P' would follow the rule for Parliament, which is one-tenth without a lowest number (Article 100). Ten in 'Q' would forget the words \"whichever is greater\". One-third is the quorum of a committee of the Lok Sabha (rule 259), not of a House.\n\nThe rule holds until the Legislature of the State provides otherwise by law. A Legislative Council follows the same rule.",
+  "facts": [
+   {
+    "claim": "Quorum in a State Legislature.",
+    "basis": "Constitution of India (legislative.gov.in), Article 189",
+    "quote": "shall be ten members or one-tenth of the total number of members of the House, whichever is greater"
+   },
+   {
+    "claim": "Quorum in Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 100",
+    "quote": "shall be one-tenth of the total number of members of the House"
+   },
+   {
+    "claim": "Quorum of a committee: one-third of its members, as near as may be.",
+    "basis": "Rules of Procedure and Conduct of Business in Lok Sabha, 2024 (https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf), rule 259"
+   }
+  ]
+ },
+ {
+  "id": "n16-4",
+  "point": "16.3",
+  "stem": "With reference to a State that has a Legislative Assembly and a Legislative Council, consider the following statements:\n\n1. The Governor may dissolve both Houses of the Legislature.\n\n2. During a National Emergency, the State Legislature may by law extend the life of its Assembly.\n\n3. The Governor may prorogue one of the two Houses alone.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There is only one correct statement.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There are two correct statements, that are statements 2 and 3.",
+   "d": "All three statements are correct."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Sessions of a State Legislature follow the plan of Parliament, with **the Governor in the place of the President**. The extension of an Assembly in an Emergency is the exception: there the Union decides.\n\n- **Statement 1: not correct.** Article 174(2) lets the Governor dissolve the Assembly only. Article 172(2) says that a Council is not subject to dissolution.\n- **Statement 2: not correct.** The proviso to Article 172(1) gives this power to **Parliament**, for up to one year at a time.\n- **Statement 3: correct.** Article 174(2)(a) says that the Governor may prorogue \"the House or either House\".\n\nThe limit of six months between two sessions is the same as for Parliament (Article 174(1)).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a State that has a Legislative Assembly and a Legislative Council, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Governor may dissolve both Houses of the Legislature.",
+     "truth": false,
+     "why": "Article 174(2) lets the Governor dissolve the Assembly only. Article 172(2) says that a Council is not subject to dissolution."
+    },
+    {
+     "label": "2",
+     "text": "During a National Emergency, the State Legislature may by law extend the life of its Assembly.",
+     "truth": false,
+     "why": "The proviso to Article 172(1) gives this power to **Parliament**, for up to one year at a time."
+    },
+    {
+     "label": "3",
+     "text": "The Governor may prorogue one of the two Houses alone.",
+     "truth": true,
+     "why": "Article 174(2)(a) says that the Governor may prorogue \"the House or either House\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "2": true,
+     "3": true,
+     "count": 2
+    },
+    "d": {
+     "count": 3
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Governor dissolves the Assembly.",
+    "basis": "Constitution of India (legislative.gov.in), Article 174",
+    "quote": "dissolve the Legislative Assembly"
+   },
+   {
+    "claim": "A Council is not dissolved.",
+    "basis": "Constitution of India (legislative.gov.in), Article 172",
+    "quote": "The Legislative Council of a State shall not be subject to dissolution"
+   },
+   {
+    "claim": "Parliament may extend the life of an Assembly in an Emergency.",
+    "basis": "Constitution of India (legislative.gov.in), Article 172",
+    "quote": "be extended by Parliament by law for a period not exceeding one year at a time"
+   },
+   {
+    "claim": "The Governor may prorogue either House.",
+    "basis": "Constitution of India (legislative.gov.in), Article 174",
+    "quote": "prorogue the House or either House"
+   }
+  ]
+ },
+ {
+  "id": "n16-5",
+  "point": "16.4",
+  "stem": "With reference to the passing of Bills in a State that has a Legislative Council, consider the following statements:\n\n1. If the two Houses disagree on an ordinary Bill, the Governor may call a joint sitting.\n\n2. If the Council has not passed an ordinary Bill within three months of its being laid before it, the Assembly may pass the Bill again.\n\n3. After the second passage by the Assembly, the Council can hold the Bill up for one month at the most.\n\n4. A Money Bill can be introduced only in the Legislative Assembly.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "A Legislative Council can **delay** an ordinary Bill, by three months and then by one month. It cannot **stop** a Bill that the Assembly wants.\n\n- **Statement 1: not correct.** For a State the Constitution gives no joint sitting to settle a disagreement on a Bill. Article 197 lets the Assembly prevail.\n- **Statement 2: correct.** This is Article 197(1)(b). The Assembly may also do so if the Council rejects the Bill or makes changes that the Assembly does not accept.\n- **Statement 3: correct.** Under Article 197(2) the Bill is then deemed to have been passed by both Houses in the form in which the Assembly passed it the second time, with any changes of the Council that the Assembly accepted.\n- **Statement 4: correct.** Article 198(1) says so. The Council has fourteen days for its recommendations.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the passing of Bills in a State that has a Legislative Council, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If the two Houses disagree on an ordinary Bill, the Governor may call a joint sitting.",
+     "truth": false,
+     "why": "For a State the Constitution gives no joint sitting to settle a disagreement on a Bill. Article 197 lets the Assembly prevail."
+    },
+    {
+     "label": "2",
+     "text": "If the Council has not passed an ordinary Bill within three months of its being laid before it, the Assembly may pass the Bill again.",
+     "truth": true,
+     "why": "This is Article 197(1)(b). The Assembly may also do so if the Council rejects the Bill or makes changes that the Assembly does not accept."
+    },
+    {
+     "label": "3",
+     "text": "After the second passage by the Assembly, the Council can hold the Bill up for one month at the most.",
+     "truth": true,
+     "why": "Under Article 197(2) the Bill is then deemed to have been passed by both Houses in the form in which the Assembly passed it the second time, with any changes of the Council that the Assembly accepted."
+    },
+    {
+     "label": "4",
+     "text": "A Money Bill can be introduced only in the Legislative Assembly.",
+     "truth": true,
+     "why": "Article 198(1) says so. The Council has fourteen days for its recommendations."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Three months from the date on which the Bill is laid before the Council.",
+    "basis": "Constitution of India (legislative.gov.in), Article 197",
+    "quote": "more than three months elapse from the date on which the Bill is laid before the Council"
+   },
+   {
+    "claim": "One month after the second passage.",
+    "basis": "Constitution of India (legislative.gov.in), Article 197",
+    "quote": "more than one month elapses from the date on which the Bill is laid before the Council"
+   },
+   {
+    "claim": "The Bill is deemed passed in the form given to it by the Assembly.",
+    "basis": "Constitution of India (legislative.gov.in), Article 197",
+    "quote": "in the form in which it was passed by the Legislative Assembly for the second time"
+   },
+   {
+    "claim": "A Money Bill is not introduced in a Council.",
+    "basis": "Constitution of India (legislative.gov.in), Article 198",
+    "quote": "A Money Bill shall not be introduced in a Legislative Council"
+   }
+  ]
+ },
+ {
+  "id": "n16-6",
+  "point": "16.5",
+  "stem": "With reference to the creation of a Legislative Council in a State that has none, consider the following statements:\n\n1. The resolution of the Legislative Assembly needs a majority of its total membership and at least two-thirds of the members present and voting.\n\n2. Once the Assembly has passed the resolution, Parliament is bound to make a law to create the Council.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The **State asks and Parliament decides**. The Governor and the State Legislature cannot create or abolish a Council on their own.\n\n- **Statement 1: correct.** Article 169(1) asks for both majorities together.\n- **Statement 2: not correct.** Article 169(1) says that Parliament \"may by law provide\" for it. The resolution opens the way but does not bind Parliament.\n\nThe law changes the text of Article 168, but Article 169(3) says that it is not an amendment for the purposes of Article 368. A simple majority in each House of Parliament is therefore enough.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the creation of a Legislative Council in a State that has none, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The resolution of the Legislative Assembly needs a majority of its total membership and at least two-thirds of the members present and voting.",
+     "truth": true,
+     "why": "Article 169(1) asks for both majorities together."
+    },
+    {
+     "label": "2",
+     "text": "Once the Assembly has passed the resolution, Parliament is bound to make a law to create the Council.",
+     "truth": false,
+     "why": "Article 169(1) says that Parliament \"may by law provide\" for it. The resolution opens the way but does not bind Parliament."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The two majorities in the Assembly.",
+    "basis": "Constitution of India (legislative.gov.in), Article 169",
+    "quote": "by a majority of the total membership of the Assembly and by a majority of not less than two-thirds of the members of the Assembly present and voting"
+   },
+   {
+    "claim": "Parliament may by law create or abolish.",
+    "basis": "Constitution of India (legislative.gov.in), Article 169",
+    "quote": "Parliament may by law provide for the abolition of the Legislative Council of a State"
+   },
+   {
+    "claim": "The law is not an amendment under Article 368.",
+    "basis": "Constitution of India (legislative.gov.in), Article 169",
+    "quote": "shall be deemed to be an amendment of this Constitution for the purposes of article 368"
+   },
+   {
+    "claim": "Ordinary questions are decided by a majority of the members present and voting.",
+    "basis": "Constitution of India (legislative.gov.in), Article 100",
+    "quote": "shall be determined by a majority of votes of the members present and voting"
+   }
+  ]
+ },
+ {
+  "id": "n16-7",
+  "point": "16.5",
+  "stem": "Consider the following information:\n\n|  | Matter | Parliament | State Legislature with two Houses |\n| --- | --- | --- | --- |\n| 1. | Final disagreement on an ordinary Bill | A joint sitting may be called | The will of the Assembly prevails |\n| 2. | Discussion of the conduct of a High Court Judge in the discharge of duties | Allowed only on a motion for the removal of the Judge | Allowed only on a motion for the removal of the Judge |\n| 3. | Who presides over the second House | The Vice-President of India | A member chosen by the Council itself |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The chapter on State Legislatures repeats most of the text on Parliament. Questions are built on **the few places where the two differ**.\n\n- **Row 1: correct.** Article 108 has the joint sitting for Parliament. Article 197 lets the Assembly pass the Bill a second time.\n- **Row 2: not correct.** Article 121 has this exception for Parliament. Article 211 has none: a State Legislature may **not discuss it at all**.\n- **Row 3: correct.** Article 89(1) makes the Vice-President the Chairman of the Rajya Sabha. Under Article 182 a Council chooses its own Chairman.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Final disagreement on an ordinary Bill – A joint sitting may be called – The will of the Assembly prevails",
+     "truth": true,
+     "why": "Article 108 has the joint sitting for Parliament. Article 197 lets the Assembly pass the Bill a second time."
+    },
+    {
+     "label": "2",
+     "text": "Discussion of the conduct of a High Court Judge in the discharge of duties – Allowed only on a motion for the removal of the Judge – Allowed only on a motion for the removal of the Judge",
+     "truth": false,
+     "why": "Article 121 has this exception for Parliament. Article 211 has none: a State Legislature may **not discuss it at all**."
+    },
+    {
+     "label": "3",
+     "text": "Who presides over the second House – The Vice-President of India – A member chosen by the Council itself",
+     "truth": true,
+     "why": "Article 89(1) makes the Vice-President the Chairman of the Rajya Sabha. Under Article 182 a Council chooses its own Chairman."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Matter",
+    "Parliament",
+    "State Legislature with two Houses"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Joint sitting of Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 108",
+    "quote": "his intention to summon them to meet in a joint sitting"
+   },
+   {
+    "claim": "Exception for Parliament on discussing Judges.",
+    "basis": "Constitution of India (legislative.gov.in), Article 121",
+    "quote": "except upon a motion for presenting an address to the President praying for the removal of the Judge"
+   },
+   {
+    "claim": "No exception for a State Legislature.",
+    "basis": "Constitution of India (legislative.gov.in), Article 211",
+    "quote": "No discussion shall take place in the Legislature of a State with respect to the conduct of any Judge"
+   },
+   {
+    "claim": "The Council chooses its Chairman.",
+    "basis": "Constitution of India (legislative.gov.in), Article 182",
+    "quote": "choose two members of the Council to be respectively Chairman and Deputy Chairman"
+   },
+   {
+    "claim": "The Vice-President is the Chairman of the Rajya Sabha.",
+    "basis": "Constitution of India (legislative.gov.in), Article 89",
+    "quote": "The Vice-President of India shall be ex officio Chairman of the Council of States"
+   }
+  ]
+ },
+ {
+  "id": "n16-8",
+  "point": "16.2",
+  "stem": "With reference to the members and officers of a State Legislature, consider the following statements:\n\n1. The Legislature of the State may by law declare that an office of profit does not disqualify its holder from being a member.\n\n2. The Governor decides whether a member is disqualified for holding an office of profit, on the opinion of the State Election Commission.\n\n3. A person chosen to the Legislatures of two States, who does not resign in time, loses only the seat won later.\n\n4. The Chairman of a Legislative Council may vote in the first instance on a resolution for his or her own removal.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1, 3 and 4 only",
+   "d": "1 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The rules resemble those for Parliament, but **the authority changes**: State Legislature for Parliament, Governor for President. The Election Commission stays the same.\n\n- **Statement 1: correct.** Article 191(1)(a) leaves this to the Legislature of the State. For Parliament, Article 102 leaves it to Parliament.\n- **Statement 2: not correct.** The Governor does decide, but Article 192(2) names the **Election Commission**, the body under Article 324. State Election Commissions deal with local bodies.\n- **Statement 3: not correct.** Under Article 190(2) the seats in **all** these Legislatures fall vacant, unless the person has resigned all but one.\n- **Statement 4: correct.** Article 185(2) allows this vote. The Chairman of the Rajya Sabha has no such vote (Article 92(2)).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the members and officers of a State Legislature, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Legislature of the State may by law declare that an office of profit does not disqualify its holder from being a member.",
+     "truth": true,
+     "why": "Article 191(1)(a) leaves this to the Legislature of the State. For Parliament, Article 102 leaves it to Parliament."
+    },
+    {
+     "label": "2",
+     "text": "The Governor decides whether a member is disqualified for holding an office of profit, on the opinion of the State Election Commission.",
+     "truth": false,
+     "why": "The Governor does decide, but Article 192(2) names the **Election Commission**, the body under Article 324. State Election Commissions deal with local bodies."
+    },
+    {
+     "label": "3",
+     "text": "A person chosen to the Legislatures of two States, who does not resign in time, loses only the seat won later.",
+     "truth": false,
+     "why": "Under Article 190(2) the seats in **all** these Legislatures fall vacant, unless the person has resigned all but one."
+    },
+    {
+     "label": "4",
+     "text": "The Chairman of a Legislative Council may vote in the first instance on a resolution for his or her own removal.",
+     "truth": true,
+     "why": "Article 185(2) allows this vote. The Chairman of the Rajya Sabha has no such vote (Article 92(2))."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The State Legislature may exempt offices.",
+    "basis": "Constitution of India (legislative.gov.in), Article 191",
+    "quote": "other than an office declared by the Legislature of the State by law not to disqualify its holder"
+   },
+   {
+    "claim": "The Governor acts according to the opinion of the Election Commission.",
+    "basis": "Constitution of India (legislative.gov.in), Article 192",
+    "quote": "the Governor shall obtain the opinion of the Election Commission and shall act according to such opinion"
+   },
+   {
+    "claim": "All seats fall vacant.",
+    "basis": "Constitution of India (legislative.gov.in), Article 190",
+    "quote": "seat in the Legislatures of all such States shall become vacant"
+   },
+   {
+    "claim": "The Chairman of the Council votes in the first instance.",
+    "basis": "Constitution of India (legislative.gov.in), Article 185",
+    "quote": "be entitled to vote only in the first instance on such resolution"
+   },
+   {
+    "claim": "The Chairman of the Rajya Sabha does not vote at all.",
+    "basis": "Constitution of India (legislative.gov.in), Article 92",
+    "quote": "shall not be entitled to vote at all on such resolution"
+   }
+  ]
+ },
+ {
+  "id": "n16-101",
+  "round": 2,
+  "point": "16.4",
+  "plan": "p16-102",
+  "idea": "The three months are the longest wait, not a fixed one: if the Council rejects the Bill after ten days, the Assembly may pass it again at once by an ordinary majority, and a second rejection counts as if the Council had passed it.",
+  "note": "k16-1",
+  "stem": "The Legislative Assembly of a State passes an ordinary Bill and sends it to the Legislative Council, which rejects it after ten days. Consider the following statements:\n\n1. The Assembly has to wait until three months are over before it may pass the Bill again.\n\n2. The Assembly may pass the Bill again in the same session.\n\n3. The second passage needs a two-thirds majority of the members present and voting.\n\n4. If the Council rejects the Bill again, the Bill counts as passed by both Houses.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "2 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Council can make the Assembly **think again**, but it cannot stop it. A quick rejection even shortens the delay.\n\n- **Statement 1: not correct.** The three months are for a Council that does **nothing**. After a rejection the Assembly need not wait.\n- **Statement 2: correct.** Article 197 says: in the **same or in any subsequent** session.\n- **Statement 3: not correct.** Article 197 asks for no special majority. So the ordinary rule of Article 189 holds: a **majority of those present and voting**.\n- **Statement 4: correct.** After the second round the Bill is **deemed to have been passed** in the form given to it by the Assembly.\n\nIf the Council keeps the Bill and does nothing, it can gain at most three months in the first round and one month in the second.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Legislative Assembly of a State passes an ordinary Bill and sends it to the Legislative Council, which rejects it after ten days. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Assembly has to wait until three months are over before it may pass the Bill again.",
+     "truth": false,
+     "why": "The three months are for a Council that does **nothing**. After a rejection the Assembly need not wait."
+    },
+    {
+     "label": "2",
+     "text": "The Assembly may pass the Bill again in the same session.",
+     "truth": true,
+     "why": "Article 197 says: in the **same or in any subsequent** session."
+    },
+    {
+     "label": "3",
+     "text": "The second passage needs a two-thirds majority of the members present and voting.",
+     "truth": false,
+     "why": "Article 197 asks for no special majority. So the ordinary rule of Article 189 holds: a **majority of those present and voting**."
+    },
+    {
+     "label": "4",
+     "text": "If the Council rejects the Bill again, the Bill counts as passed by both Houses.",
+     "truth": true,
+     "why": "After the second round the Bill is **deemed to have been passed** in the form given to it by the Assembly."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Assembly may pass the Bill again if the Council rejects it, or if more than three months elapse, or if it does not agree to the amendments.",
+    "basis": "Constitution of India (legislative.gov.in), Article 197(1)",
+    "quote": "pass the Bill again in the same or in any subsequent session with or without such amendments"
+   },
+   {
+    "claim": "After the second round the Bill is deemed to be passed.",
+    "basis": "Constitution of India (legislative.gov.in), Article 197(2)",
+    "quote": "the Bill shall be deemed to have been passed by the Houses of the Legislature of the State in the form in which it was passed by the Legislative Assembly for the second time"
+   },
+   {
+    "claim": "Ordinary majority.",
+    "basis": "Constitution of India (legislative.gov.in), Article 189(1)",
+    "quote": "determined by a majority of votes of the members present and voting"
+   }
+  ]
+ },
+ {
+  "id": "n16-102",
+  "round": 2,
+  "point": "16.5",
+  "plan": "p16-125",
+  "idea": "The head of the Council belongs to it, the head of the Rajya Sabha does not: so the Council alone can remove its Chairman, while the Rajya Sabha needs the Lok Sabha to remove the Vice-President.",
+  "note": "t16-1",
+  "stem": "Consider the following comparison of the two offices under the Constitution of India:\n\n|  | Question | Chairman of the Rajya Sabha | Chairman of a Legislative Council |\n| --- | --- | --- | --- |\n| 1. | Is he a member of the House over which he presides? | No | Yes |\n| 2. | To whom does he send his resignation? | The President | The Governor |\n| 3. | Who can remove him? | The Rajya Sabha, if the Lok Sabha agrees | The Council alone |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The Chairman of a Council stands where the **Speaker** stands, not where the Vice-President stands. He is an elected officer of his own House. He goes when he ceases to be a member, and he resigns to his deputy.\n\nFor both removals at least **fourteen days** of notice are needed.\n\n- **Row 1: correct.** The Vice-President **may not be a member** of any legislature. The Council chooses **one of its own members**.\n- **Row 2: not correct.** The first part is right: he resigns as Vice-President. But the Chairman of a Council writes to its **Deputy Chairman**.\n- **Row 3: correct.** The Vice-President is an officer of the Union, so both Houses take part. The Council removes its Chairman by a majority of **all its then members**.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following comparison of the two offices under the Constitution of India:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Is he a member of the House over which he presides? – No – Yes",
+     "truth": true,
+     "why": "The Vice-President **may not be a member** of any legislature. The Council chooses **one of its own members**."
+    },
+    {
+     "label": "2",
+     "text": "To whom does he send his resignation? – The President – The Governor",
+     "truth": false,
+     "why": "The first part is right: he resigns as Vice-President. But the Chairman of a Council writes to its **Deputy Chairman**."
+    },
+    {
+     "label": "3",
+     "text": "Who can remove him? – The Rajya Sabha, if the Lok Sabha agrees – The Council alone",
+     "truth": true,
+     "why": "The Vice-President is an officer of the Union, so both Houses take part. The Council removes its Chairman by a majority of **all its then members**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Question",
+    "Chairman of the Rajya Sabha",
+    "Chairman of a Legislative Council"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The Vice-President is not a member of either House.",
+    "basis": "Constitution of India (legislative.gov.in), Article 66(2)",
+    "quote": "The Vice-President shall not be a member of either House of Parliament"
+   },
+   {
+    "claim": "He resigns to the President and is removed by the Rajya Sabha with the agreement of the Lok Sabha.",
+    "basis": "Constitution of India (legislative.gov.in), Article 67, proviso (a) and (b)",
+    "quote": "agreed to by the House of the People"
+   },
+   {
+    "claim": "The Council chooses two of its members as Chairman and Deputy Chairman.",
+    "basis": "Constitution of India (legislative.gov.in), Article 182",
+    "quote": "choose two members of the Council to be respectively Chairman and Deputy Chairman"
+   },
+   {
+    "claim": "The Chairman resigns to the Deputy Chairman.",
+    "basis": "Constitution of India (legislative.gov.in), Article 183(b)",
+    "quote": "if such member is the Chairman, to the Deputy Chairman"
+   },
+   {
+    "claim": "The Council removes him by a majority of all its then members, after fourteen days of notice.",
+    "basis": "Constitution of India (legislative.gov.in), Article 183(c)",
+    "quote": "by a resolution of the Council passed by a majority of all the then members of the Council"
+   }
+  ]
+ },
+ {
+  "id": "n16-103",
+  "round": 2,
+  "point": "16.3",
+  "plan": "p16-112",
+  "idea": "An Assembly can keep a disorderly member out for the rest of the session at the most; a suspension for a year is worse than expulsion, because the seat stays empty in fact and cannot be filled.",
+  "note": null,
+  "stem": "In 2021 the Maharashtra Legislative Assembly suspended twelve members for one year for disorder in the House. With reference to the judgment of the Supreme Court in this case (*Ashish Shelar*, 2022), consider the following statements:\n\n1. The Court could examine the suspension, although Article 212 protects the proceedings of a State Legislature.\n\n2. A House may suspend a member at most for the rest of the ongoing session.\n\n3. For the constituency such a suspension is worse than an expulsion.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Suspension is a tool of **discipline**, not of punishment. The Court called a suspension beyond the session unconstitutional, grossly illegal and irrational.\n\n- **Statement 1: correct.** Article 212 covers only an **irregularity of procedure**. A penalty that is unlawful in itself is more than that.\n- **Statement 2: correct.** Suspension is there to let the House **work without disturbance**. What goes beyond the session no longer serves this aim.\n- **Statement 3: correct.** After an expulsion the seat is to be filled, as a rule, within **six months**. During a long suspension the seat is not vacant in law, yet nobody speaks for the voters.\n\nThe Court also saw a danger for democracy: a Government with a thin majority could use long suspensions to reduce the numbers of the Opposition.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In 2021 the Maharashtra Legislative Assembly suspended twelve members for one year for disorder in the House. With reference to the judgment of the Supreme Court in this case (*Ashish Shelar*, 2022), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Court could examine the suspension, although Article 212 protects the proceedings of a State Legislature.",
+     "truth": true,
+     "why": "Article 212 covers only an **irregularity of procedure**. A penalty that is unlawful in itself is more than that."
+    },
+    {
+     "label": "2",
+     "text": "A House may suspend a member at most for the rest of the ongoing session.",
+     "truth": true,
+     "why": "Suspension is there to let the House **work without disturbance**. What goes beyond the session no longer serves this aim."
+    },
+    {
+     "label": "3",
+     "text": "For the constituency such a suspension is worse than an expulsion.",
+     "truth": true,
+     "why": "After an expulsion the seat is to be filled, as a rule, within **six months**. During a long suspension the seat is not vacant in law, yet nobody speaks for the voters."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The suspension of the members could not have exceeded the remainder of the ongoing session; beyond it the resolution is unconstitutional, grossly illegal and irrational.",
+    "basis": "Ashish Shelar v. Maharashtra Legislative Assembly (28 January 2022), https://api.sci.gov.in/supremecourt/2021/16505/16505_2021_33_1501_33046_Judgement_28-Jan-2022.pdf , paragraphs 72 and 73"
+   },
+   {
+    "claim": "It is not a case of a mere procedural irregularity within the meaning of Article 212(1).",
+    "basis": "Ashish Shelar v. Maharashtra Legislative Assembly (28 January 2022), https://api.sci.gov.in/supremecourt/2021/16505/16505_2021_33_1501_33046_Judgement_28-Jan-2022.pdf , paragraph 72"
+   },
+   {
+    "claim": "A suspension for one year is worse than expulsion as far as the right of the constituency to be represented is concerned; it creates a de facto vacancy, though not a de jure one.",
+    "basis": "Ashish Shelar v. Maharashtra Legislative Assembly (28 January 2022), https://api.sci.gov.in/supremecourt/2021/16505/16505_2021_33_1501_33046_Judgement_28-Jan-2022.pdf , paragraphs 55 and 56"
+   },
+   {
+    "claim": "A thin majority Government could manipulate the numbers of the Opposition.",
+    "basis": "Ashish Shelar v. Maharashtra Legislative Assembly (28 January 2022), https://api.sci.gov.in/supremecourt/2021/16505/16505_2021_33_1501_33046_Judgement_28-Jan-2022.pdf , paragraph 48"
+   },
+   {
+    "claim": "Article 212 bars a challenge on the ground of irregularity of procedure.",
+    "basis": "Constitution of India (legislative.gov.in), Article 212(1)",
+    "quote": "on the ground of any alleged irregularity of procedure"
+   },
+   {
+    "claim": "A casual vacancy is to be filled within six months, unless less than a year of the term is left or an election is difficult to hold.",
+    "basis": "Representation of the People Act, 1951, section 151A and its proviso"
+   }
+  ]
+ },
+ {
+  "id": "n16-104",
+  "round": 2,
+  "point": "16.4",
+  "plan": "p16-101",
+  "idea": "The Assembly's power to override works in one direction only: a Bill that began in the Legislative Council and is rejected by the Assembly simply comes to an end, while the same quarrel in Parliament could go to a joint sitting.",
+  "note": "t16-1",
+  "stem": "An ordinary Bill is introduced in the Legislative Council of a State. The Council passes it, but the Legislative Assembly rejects it.\n\nWhat happens to the Bill?",
+  "options": {
+   "a": "The Council may pass it again after three months, and it then counts as passed by both Houses.",
+   "b": "The Governor may call the two Houses to a joint sitting, where the majority of all members decides.",
+   "c": "It comes to an end, because the Assembly has not agreed to it.",
+   "d": "It is presented to the Governor, who may ask the Assembly to reconsider it."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "In a State a Bill needs the agreement of **both Houses**. The way round this rule, Article 197, is open only to a Bill that the **Assembly** has passed. The Council has no such way. So its Bill ends with the rejection.\n\nOption (a) turns Article 197 round: it helps the Assembly against the Council, not the Council against the Assembly. Option (b) belongs to Parliament: if the Lok Sabha rejects a Bill that the Rajya Sabha has passed, the **President** may call a joint sitting under Article 108. For the States the Constitution has no such sitting. Option (d) is wrong, because only a Bill that has been passed by both Houses goes to the Governor.",
+  "facts": [
+   {
+    "claim": "A Bill needs the agreement of both Houses, subject to Articles 197 and 198.",
+    "basis": "Constitution of India (legislative.gov.in), Article 196(2)",
+    "quote": "unless it has been agreed to by both Houses"
+   },
+   {
+    "claim": "Article 197 applies after a Bill has been passed by the Assembly and sent to the Council.",
+    "basis": "Constitution of India (legislative.gov.in), Article 197(1)",
+    "quote": "If after a Bill has been passed by the Legislative Assembly of a State having a Legislative Council and transmitted to the Legislative Council"
+   },
+   {
+    "claim": "In Parliament a joint sitting is possible whichever House passed the Bill first.",
+    "basis": "Constitution of India (legislative.gov.in), Article 108(1)",
+    "quote": "has been passed by one House and transmitted to the other House"
+   },
+   {
+    "claim": "A Bill goes to the Governor when it has been passed by both Houses.",
+    "basis": "Constitution of India (legislative.gov.in), Article 200",
+    "quote": "in the case of a State having a Legislative Council, has been passed by both Houses of the Legislature of the State"
+   }
+  ]
+ },
+ {
+  "id": "n16-106",
+  "round": 2,
+  "point": "16.4",
+  "plan": "p16-114",
+  "idea": "Which payments a State Assembly can discuss but not vote on: the salaries of the High Court Judges, the expenses of the State Public Service Commission and sums awarded by a court are charged on the State's fund, the salaries of Ministers are not.",
+  "note": "t16-1",
+  "stem": "Consider the following items in the budget of a State:\n\n1. Salaries of the Ministers\n\n2. Salaries of the Judges of the High Court\n\n3. Expenses of the State Public Service Commission\n\n4. A sum that a court has ordered the State to pay\n\nHow many of the above does the Constitution allow the Legislative Assembly to discuss, but not to vote on?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Expenditure **charged on the Consolidated Fund of the State** is not submitted to the vote of the Assembly. But it may be **discussed**.\n\n- **Item 1: voted.** They are not in the list of Article 202(3). The Assembly **votes** on them as a demand for a grant.\n- **Item 2: charged, no vote.** Article 202 names them. This keeps the Judges independent of the majority in the Assembly.\n- **Item 3: charged, no vote.** Article 322 charges them on the Consolidated Fund of the State.\n- **Item 4: charged, no vote.** Sums needed to satisfy a judgment or an award have to be paid, whatever the Assembly thinks of them.\n\nDo not mix this up with pensions: the pension of a High Court Judge is charged on the Consolidated Fund of India.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following items in the budget of a State:",
+   "ask": "How many of the above does the Constitution allow the Legislative Assembly to discuss, but not to vote on?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Salaries of the Ministers",
+     "truth": false,
+     "why": "They are not in the list of Article 202(3). The Assembly **votes** on them as a demand for a grant."
+    },
+    {
+     "label": "2",
+     "text": "Salaries of the Judges of the High Court",
+     "truth": true,
+     "why": "Article 202 names them. This keeps the Judges independent of the majority in the Assembly."
+    },
+    {
+     "label": "3",
+     "text": "Expenses of the State Public Service Commission",
+     "truth": true,
+     "why": "Article 322 charges them on the Consolidated Fund of the State."
+    },
+    {
+     "label": "4",
+     "text": "A sum that a court has ordered the State to pay",
+     "truth": true,
+     "why": "Sums needed to satisfy a judgment or an award have to be paid, whatever the Assembly thinks of them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Charged on the fund of the State: salaries of the Judges of any High Court; sums required to satisfy a judgment, decree or award.",
+    "basis": "Constitution of India (legislative.gov.in), Article 202(3)(d) and (e)",
+    "quote": "expenditure in respect of the salaries and allowances of Judges of any High Court"
+   },
+   {
+    "claim": "Expenses of the State Public Service Commission are charged.",
+    "basis": "Constitution of India (legislative.gov.in), Article 322",
+    "quote": "shall be charged on the Consolidated Fund of India or, as the case may be, the Consolidated Fund of the State"
+   },
+   {
+    "claim": "Charged expenditure is not voted on but may be discussed.",
+    "basis": "Constitution of India (legislative.gov.in), Article 203(1)",
+    "quote": "shall not be submitted to the vote of the Legislative Assembly"
+   },
+   {
+    "claim": "Other expenditure goes to the Assembly as demands for grants.",
+    "basis": "Constitution of India (legislative.gov.in), Article 203(2)",
+    "quote": "shall be submitted in the form of demands for grants to the Legislative Assembly"
+   },
+   {
+    "claim": "Pensions of the Judges of the High Courts are charged on the Consolidated Fund of India.",
+    "basis": "Constitution of India (legislative.gov.in), Article 112(3)(d)(iii)",
+    "quote": "the pensions payable to or in respect of Judges of any High Court"
+   }
+  ]
+ },
+ {
+  "id": "n16-107",
+  "round": 2,
+  "point": "16.3",
+  "plan": "p16-111",
+  "idea": "The rule of six months between two sessions is for a living Assembly: it sets no date for elections after an early dissolution; the Supreme Court found the six months for the election in the scheme of the law, not in Article 174.",
+  "note": null,
+  "stem": "A Legislative Assembly is dissolved nine months before the end of its term. In the light of the opinion of the Supreme Court of 2002 on the Gujarat Assembly (*Special Reference No. 1*), consider the following statements:\n\n1. Neither the Constitution nor the Representation of the People Act expressly names a period for holding the new election.\n\n2. Article 174 requires the new Assembly to meet within six months of the last sitting of the old one.\n\n3. In the view of the Court, the election should be held within six months of the dissolution.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two periods of six months look alike but come from different places. One is written in **Article 174** and joins two sessions. The other is the Court's own conclusion and runs from the **dissolution** to the election.\n\n- **Statement 1: correct.** The Court found **no such period** in either text.\n- **Statement 2: not correct.** The six months of Article 174 lie between two sessions of a **living** Assembly. A dissolved Assembly has no next session.\n- **Statement 3: correct.** The Court drew this from the **scheme** of the Constitution and of the Act.\n\nThe dates of the election are fixed by the **Election Commission** alone, not by the Government that asked for the dissolution.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A Legislative Assembly is dissolved nine months before the end of its term. In the light of the opinion of the Supreme Court of 2002 on the Gujarat Assembly (*Special Reference No. 1*), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Neither the Constitution nor the Representation of the People Act expressly names a period for holding the new election.",
+     "truth": true,
+     "why": "The Court found **no such period** in either text."
+    },
+    {
+     "label": "2",
+     "text": "Article 174 requires the new Assembly to meet within six months of the last sitting of the old one.",
+     "truth": false,
+     "why": "The six months of Article 174 lie between two sessions of a **living** Assembly. A dissolved Assembly has no next session."
+    },
+    {
+     "label": "3",
+     "text": "In the view of the Court, the election should be held within six months of the dissolution.",
+     "truth": true,
+     "why": "The Court drew this from the **scheme** of the Constitution and of the Act."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 174(1) relates to an existing, live and functional Assembly and not to a dissolved one; it does not provide any period for holding fresh elections.",
+    "basis": "Supreme Court of India, Special Reference No. 1 of 2002 (28 October 2002), https://api.sci.gov.in/jonew/judis/31311.pdf , conclusions (b) and (c)"
+   },
+   {
+    "claim": "Neither the Constitution nor the Act prescribes a period, but in view of their scheme the election should be held within six months from the date of dissolution.",
+    "basis": "Supreme Court of India, Special Reference No. 1 of 2002 (28 October 2002), https://api.sci.gov.in/jonew/judis/31311.pdf , conclusion (e)"
+   },
+   {
+    "claim": "The calendar of the election is within the exclusive domain of the Election Commission.",
+    "basis": "Supreme Court of India, Special Reference No. 1 of 2002 (28 October 2002), https://api.sci.gov.in/jonew/judis/31311.pdf , conclusion (f)"
+   },
+   {
+    "claim": "The rule of Article 174.",
+    "basis": "Constitution of India (legislative.gov.in), Article 174(1)",
+    "quote": "six months shall not intervene between its last sitting in one session and the date appointed for its first sitting in the next session"
+   }
+  ]
+ },
+ {
+  "id": "n16-108",
+  "round": 2,
+  "point": "16.2",
+  "plan": "p16-107",
+  "idea": "Nobody sits in two legislatures, but which seat is lost depends on the pair: with Parliament and a State it is the seat in Parliament, with the two Houses of one State the State's law decides, with two States all seats go.",
+  "note": "x16-4",
+  "stem": "A person is elected to two Houses at the same time. Consider the following pairs:\n\n|  | Elected to | What the Constitution provides |\n| --- | --- | --- |\n| 1. | Both Houses of one State | A law of that State decides which seat falls vacant |\n| 2. | The Assemblies of two States | Without a choice in time, only the seat won first is lost |\n| 3. | The Lok Sabha and a State Assembly | Without a choice in time, the Lok Sabha seat is lost |\n| 4. | The Lok Sabha and the Rajya Sabha | A law of Parliament decides which seat falls vacant |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Nobody can be a member of two legislatures or of two Houses. If both Houses belong to **one** legislature, that legislature makes the law. If they belong to different ones, the **Constitution** itself says which seat is lost.\n\n- **Pair 1: correct.** Article 190(1) leaves it to the **State Legislature**.\n- **Pair 2: not correct.** If no choice is made in time, the seats in **all these States** fall vacant.\n- **Pair 3: correct.** Article 101(2) takes away the seat in **Parliament**. The time is laid down in rules made by the President.\n- **Pair 4: correct.** This is Article 101(1). The law is the Representation of the People Act, 1951.\n\nThe time to choose for the second and the third pair comes from rules that the President made in 1950.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "A person is elected to two Houses at the same time. Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Both Houses of one State – A law of that State decides which seat falls vacant",
+     "truth": true,
+     "why": "Article 190(1) leaves it to the **State Legislature**."
+    },
+    {
+     "label": "2",
+     "text": "The Assemblies of two States – Without a choice in time, only the seat won first is lost",
+     "truth": false,
+     "why": "If no choice is made in time, the seats in **all these States** fall vacant."
+    },
+    {
+     "label": "3",
+     "text": "The Lok Sabha and a State Assembly – Without a choice in time, the Lok Sabha seat is lost",
+     "truth": true,
+     "why": "Article 101(2) takes away the seat in **Parliament**. The time is laid down in rules made by the President."
+    },
+    {
+     "label": "4",
+     "text": "The Lok Sabha and the Rajya Sabha – A law of Parliament decides which seat falls vacant",
+     "truth": true,
+     "why": "This is Article 101(1). The law is the Representation of the People Act, 1951."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Elected to",
+    "What the Constitution provides"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Both Houses of one State: a law of the State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 190(1)",
+    "quote": "provision shall be made by the Legislature of the State by law for the vacation by a person who is chosen a member of both Houses"
+   },
+   {
+    "claim": "Two States: the seats in all such States.",
+    "basis": "Constitution of India (legislative.gov.in), Article 190(2)",
+    "quote": "seat in the Legislatures of all such States shall become vacant"
+   },
+   {
+    "claim": "Parliament and a State: the seat in Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 101(2)",
+    "quote": "seat in Parliament shall become vacant, unless he has previously resigned his seat in the Legislature of the State"
+   },
+   {
+    "claim": "Both Houses of Parliament: a law of Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 101(1)",
+    "quote": "provision shall be made by Parliament by law for the vacation"
+   },
+   {
+    "claim": "The Prohibition of Simultaneous Membership Rules, 1950 were made by the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 101(2), footnote",
+    "quote": "See the Prohibition of Simultaneous Membership Rules, 1950"
+   }
+  ]
+ },
+ {
+  "id": "n16-109",
+  "round": 2,
+  "point": "16.4",
+  "plan": "p16-113",
+  "idea": "A tax Bill that also deals with other matters is no Money Bill: in a State with two Houses it still has to begin in the Assembly on the Governor's recommendation, but the Council then has three months, not fourteen days.",
+  "note": "k16-1",
+  "stem": "In a State with a Legislative Council, a single Bill raises the tax on vehicles and also sets up a road safety authority with wide powers of its own. Consider the following statements about this Bill:\n\n1. It cannot be introduced in the Legislative Council.\n\n2. It can be introduced only on the recommendation of the Governor.\n\n3. After the Assembly has passed it, the Council has to return it within fourteen days.\n\n4. An amendment to reduce the tax needs the recommendation of the Governor.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 4 only",
+   "d": "1, 2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Such a Bill has two faces. On the **way in** it is treated like a Money Bill. After that it follows the road of an **ordinary Bill**.\n\n- **Statement 1: correct.** It makes provision for a **tax**, so Article 207 lets it begin only in the Assembly.\n- **Statement 2: correct.** Article 207 asks for this for **every** Bill with such a provision, not only for a Money Bill.\n- **Statement 3: not correct.** The fourteen days are for a **Money Bill**. This Bill does not contain **only** money matters, so the Council has up to three months.\n- **Statement 4: not correct.** No recommendation is needed to **reduce or abolish** a tax.\n\nIf there is a doubt whether a Bill is a Money Bill, the decision of the Speaker of the Assembly is final.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In a State with a Legislative Council, a single Bill raises the tax on vehicles and also sets up a road safety authority with wide powers of its own. Consider the following statements about this Bill:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It cannot be introduced in the Legislative Council.",
+     "truth": true,
+     "why": "It makes provision for a **tax**, so Article 207 lets it begin only in the Assembly."
+    },
+    {
+     "label": "2",
+     "text": "It can be introduced only on the recommendation of the Governor.",
+     "truth": true,
+     "why": "Article 207 asks for this for **every** Bill with such a provision, not only for a Money Bill."
+    },
+    {
+     "label": "3",
+     "text": "After the Assembly has passed it, the Council has to return it within fourteen days.",
+     "truth": false,
+     "why": "The fourteen days are for a **Money Bill**. This Bill does not contain **only** money matters, so the Council has up to three months."
+    },
+    {
+     "label": "4",
+     "text": "An amendment to reduce the tax needs the recommendation of the Governor.",
+     "truth": false,
+     "why": "No recommendation is needed to **reduce or abolish** a tax."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A Bill with a provision on a tax needs the recommendation of the Governor and cannot begin in the Council.",
+    "basis": "Constitution of India (legislative.gov.in), Article 207(1)",
+    "quote": "shall not be introduced or moved except on the recommendation of the Governor, and a Bill making such provision shall not be introduced in a Legislative Council"
+   },
+   {
+    "claim": "No recommendation is needed for an amendment that reduces or abolishes a tax.",
+    "basis": "Constitution of India (legislative.gov.in), Article 207(1), proviso",
+    "quote": "for the moving of an amendment making provision for the reduction or abolition of any tax"
+   },
+   {
+    "claim": "A Money Bill contains only provisions on the listed matters.",
+    "basis": "Constitution of India (legislative.gov.in), Article 199(1)",
+    "quote": "if it contains only provisions dealing with all or any of the following matters"
+   },
+   {
+    "claim": "Three months for other Bills.",
+    "basis": "Constitution of India (legislative.gov.in), Article 197(1)(b)",
+    "quote": "more than three months elapse from the date on which the Bill is laid before the Council"
+   },
+   {
+    "claim": "The Speaker decides.",
+    "basis": "Constitution of India (legislative.gov.in), Article 199(3)",
+    "quote": "the decision of the Speaker of the Legislative Assembly of such State thereon shall be final"
+   }
+  ]
+ },
+ {
+  "id": "n16-110",
+  "round": 2,
+  "point": "16.3",
+  "plan": "p16-121",
+  "idea": "The Governor is no judge over the sittings of the Assembly: he may not hold back a Bill because he thinks that the Speaker called the House together wrongly.",
+  "note": null,
+  "stem": "The Speaker of a Legislative Assembly adjourns the House without a date for the next sitting. The Governor does not prorogue it. Three months later the Speaker calls the House together again, and it passes four Bills. The Governor doubts that this sitting was valid and leaves the Bills undecided.\n\nIn the light of *State of Punjab v. Principal Secretary to the Governor of Punjab* (2023), which one of the following is correct?",
+  "options": {
+   "a": "He may wait until a court has found the sitting valid.",
+   "b": "The Bills are void, because only the Governor could call the House together again.",
+   "c": "He has to deal with the Bills under Article 200, as the sitting is not his to question.",
+   "d": "The Bills have become law, because he has kept them longer than the Constitution allows."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "An **adjournment** ends a sitting, a **prorogation** ends the session. This session was still going on, so the **Speaker** could call the House again. The Court said that casting doubt on the validity of the session is **not a constitutional option open to the Governor**. He must take a decision on the Bills under Article 200.\n\nHe may not let them lie without any action, as in (a). Option (b) mixes up the start of a new session, which needs a summons by the Governor, with a new sitting of the old one. Option (d) is wrong, because the Constitution knows no assent by mere lapse of time.",
+  "facts": [
+   {
+    "claim": "It was legally permissible for the Speaker to reconvene the House after it was adjourned sine die without prorogation.",
+    "basis": "State of Punjab v. Principal Secretary to the Governor of Punjab (10 November 2023), https://www.scobserver.in/wp-content/uploads/2023/11/State-of-Punjab-v-Principal-Secretary-to-the-Governor-of-Punjab-2023.pdf , paragraph 41"
+   },
+   {
+    "claim": "Casting doubt on the validity of the session of the House is not a constitutional option open to the Governor; he must take a decision on the Bills.",
+    "basis": "State of Punjab v. Principal Secretary to the Governor of Punjab (10 November 2023), https://www.scobserver.in/wp-content/uploads/2023/11/State-of-Punjab-v-Principal-Secretary-to-the-Governor-of-Punjab-2023.pdf , paragraph 44"
+   },
+   {
+    "claim": "The Governor cannot keep a Bill pending indefinitely without any action.",
+    "basis": "State of Punjab v. Principal Secretary to the Governor of Punjab (10 November 2023), https://www.scobserver.in/wp-content/uploads/2023/11/State-of-Punjab-v-Principal-Secretary-to-the-Governor-of-Punjab-2023.pdf , paragraph 24"
+   },
+   {
+    "claim": "The Governor summons the House for a new session.",
+    "basis": "Constitution of India (legislative.gov.in), Article 174(1)",
+    "quote": "The Governor shall from time to time summon the House or each House of the Legislature of the State"
+   },
+   {
+    "claim": "There is no deemed assent of the Governor or the President.",
+    "basis": "Supreme Court of India, Special Reference No. 1 of 2025 (20 November 2025), https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf , paragraph 118 and answers to questions 10 and 11"
+   }
+  ]
+ },
+ {
+  "id": "n16-112",
+  "round": 2,
+  "point": "16.2",
+  "plan": "p16-106",
+  "idea": "Who votes for the graduates', teachers' and local bodies' seats of a Council: a degree of any Indian university counts, but only after three years and with residence in the State; a primary teacher does not count.",
+  "note": "t16-2",
+  "stem": "Four persons live in a State that has a Legislative Council. Consider the following facts about them:\n\n1. 'A' graduated five years ago from a university in another State of India.\n\n2. 'B' graduated two years ago from a university of this State.\n\n3. 'C' is not a graduate and has taught for ten years in a primary school.\n\n4. 'D' is an elected member of the municipality of the town.\n\nWhich of the above can be voters in an election to the Legislative Council?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 4 only",
+   "c": "2 and 3 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Three electorates outside the Assembly fill the seats of a Council: **local authorities** one-third, **graduates** one-twelfth, **teachers** one-twelfth. For graduates and teachers the magic number is **three years**.\n\n- **Person 1: can be a voter.** The degree may come from **any university in India**, if it is at least three years old. What counts is that A lives in the graduates' constituency.\n- **Person 2: cannot be a voter.** A graduate can be enrolled only after **three years**.\n- **Person 3: cannot be a voter.** The school must not be lower in standard than a **secondary school**. Years of work in a primary school do not help.\n- **Person 4: can be a voter.** Members of municipalities elect one-third of the Council as **local authorities**.\n\nThe members of the Assembly elect another third. The Governor nominates the rest.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Four persons live in a State that has a Legislative Council. Consider the following facts about them:",
+   "ask": "Which of the above can be voters in an election to the Legislative Council?",
+   "items": [
+    {
+     "label": "1",
+     "text": "'A' graduated five years ago from a university in another State of India.",
+     "truth": true,
+     "why": "The degree may come from **any university in India**, if it is at least three years old. What counts is that A lives in the graduates' constituency."
+    },
+    {
+     "label": "2",
+     "text": "'B' graduated two years ago from a university of this State.",
+     "truth": false,
+     "why": "A graduate can be enrolled only after **three years**."
+    },
+    {
+     "label": "3",
+     "text": "'C' is not a graduate and has taught for ten years in a primary school.",
+     "truth": false,
+     "why": "The school must not be lower in standard than a **secondary school**. Years of work in a primary school do not help."
+    },
+    {
+     "label": "4",
+     "text": "'D' is an elected member of the municipality of the town.",
+     "truth": true,
+     "why": "Members of municipalities elect one-third of the Council as **local authorities**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Graduates of at least three years, of any university in India, who live in the State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 171(3)(b)",
+    "quote": "three years graduates of any university in the territory of India"
+   },
+   {
+    "claim": "Teachers of at least three years in schools not lower than a secondary school.",
+    "basis": "Constitution of India (legislative.gov.in), Article 171(3)(c)",
+    "quote": "not lower in standard than that of a secondary school"
+   },
+   {
+    "claim": "Members of municipalities and other local authorities.",
+    "basis": "Constitution of India (legislative.gov.in), Article 171(3)(a)",
+    "quote": "consisting of members of municipalities, district boards and such other local authorities in the State"
+   },
+   {
+    "claim": "Every member of a listed local authority, and every resident graduate or teacher of three years, is entitled to be registered.",
+    "basis": "Representation of the People Act, 1950, section 27(2) and (5)"
+   }
+  ]
+ },
+ {
+  "id": "n16-113",
+  "round": 2,
+  "point": "16.4",
+  "plan": "p16-127",
+  "idea": "A State Bill that is past the Houses is safe from dissolution: whether it waits for the Governor or was reserved for the President, it does not lapse, because Article 196 speaks only of Bills still pending in a House.",
+  "note": "k16-11",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA Bill passed by the Legislature of a State and waiting for the assent of the Governor does not lapse when the Assembly is dissolved.\n\n**Statement II:**  \nUnder Article 196, a Bill can lapse on the dissolution of the Assembly only if it is still pending in the Assembly or in the Legislative Council.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Dissolution ends the unfinished work of the House that goes. A Bill that has left the Houses is **no longer** their work. So Statement II explains Statement I.\n\n- **Statement I: correct.** The work of the Houses on it is **finished**. The same holds for a Bill that the Governor has reserved for the President.\n- **Statement II: correct.** Article 196(5) names only Bills **pending in the Assembly**, and Bills passed by it that are **pending in the Council**.\n\nThe Supreme Court decided this in *Purushothaman Nambudiri* (1961). It also pointed out that Articles 200 and 201 name no last date for the decision of the Governor or of the President. If such Bills could lapse, many Bills passed in the last months of an Assembly would be in danger.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Bill passed by the Legislature of a State and waiting for the assent of the Governor does not lapse when the Assembly is dissolved.",
+     "truth": true,
+     "why": "The work of the Houses on it is **finished**. The same holds for a Bill that the Governor has reserved for the President."
+    },
+    {
+     "label": "2",
+     "text": "Under Article 196, a Bill can lapse on the dissolution of the Assembly only if it is still pending in the Assembly or in the Legislative Council.",
+     "truth": true,
+     "why": "Article 196(5) names only Bills **pending in the Assembly**, and Bills passed by it that are **pending in the Council**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A Bill pending the assent of the Governor or the President does not lapse as a result of the dissolution of the Assembly; the provisions of Article 196(5) are exhaustive.",
+    "basis": "Supreme Court of India, Special Reference No. 1 of 2025 (20 November 2025), https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf , paragraph 110, quoting Purushothaman Nambudiri v. State of Kerala (1961), paragraph 15"
+   },
+   {
+    "claim": "Which Bills lapse.",
+    "basis": "Constitution of India (legislative.gov.in), Article 196(5)",
+    "quote": "having been passed by the Legislative Assembly is pending in the Legislative Council, shall lapse on a dissolution of the Assembly"
+   },
+   {
+    "claim": "A Bill pending in the Council which the Assembly has not passed survives.",
+    "basis": "Constitution of India (legislative.gov.in), Article 196(4)",
+    "quote": "shall not lapse on a dissolution of the Assembly"
+   }
+  ]
+ },
+ {
+  "id": "n16-114",
+  "round": 2,
+  "point": "16.2",
+  "plan": "p16-109",
+  "idea": "Who writes the rules on membership: for a Panchayat the State Legislature may add a disqualification by its own law, for its own Assembly only Parliament may.",
+  "note": "k16-10",
+  "stem": "A State Government wants a new rule: nobody who has owed a tax to the State for three years may be a member of a Panchayat or of the Legislative Assembly.\n\nWhose law is needed for this disqualification?",
+  "options": {
+   "a": "A law of the State is enough for both the Panchayats and the Assembly.",
+   "b": "A law of the State is enough for the Panchayats, but the Assembly needs a law of Parliament.",
+   "c": "A law of the State is enough for the Assembly, but the Panchayats need a law of Parliament.",
+   "d": "Neither a law of the State nor a law of Parliament is enough, as the Constitution lists all the grounds itself."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The State Legislature may add disqualifications for its **Panchayats**. For its own **Assembly** it may not: Article 191 leaves further grounds to a law of **Parliament**.\n\nOption (d) is wrong for both bodies, because both Articles are open to additions by law. Article 191 leaves to the State one thing only: to declare that an office of profit does **not** disqualify its holder. Further **qualifications** for a seat in the Assembly are also laid down by Parliament (Article 173). In this way a majority in the Assembly cannot shut out its rivals by a law of its own.",
+  "facts": [
+   {
+    "claim": "Panchayat: a law of the State Legislature may disqualify.",
+    "basis": "Constitution of India (legislative.gov.in), Article 243F(1)(b)",
+    "quote": "if he is so disqualified by or under any law made by the Legislature of the State"
+   },
+   {
+    "claim": "Assembly: only a law of Parliament may add a ground.",
+    "basis": "Constitution of India (legislative.gov.in), Article 191(1)(e)",
+    "quote": "if he is so disqualified by or under any law made by Parliament"
+   },
+   {
+    "claim": "The State may exempt an office of profit.",
+    "basis": "Constitution of India (legislative.gov.in), Article 191(1)(a)",
+    "quote": "an office declared by the Legislature of the State by law not to disqualify its holder"
+   },
+   {
+    "claim": "Further qualifications: by or under a law of Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 173(c)",
+    "quote": "possesses such other qualifications as may be prescribed in that behalf by or under any law made by Parliament"
+   }
+  ]
+ },
+ {
+  "id": "n16-115",
+  "round": 2,
+  "point": "16.5",
+  "plan": "p16-110",
+  "idea": "What a State Legislature can change by its own ordinary law: the quorum and the use of English in the House; but not the term of the Assembly or the strength of the Council.",
+  "note": "k16-9",
+  "stem": "Consider the following matters of a State Legislature:\n\n1. The quorum of its Houses\n\n2. The number of seats in its Legislative Council\n\n3. The use of English in the business of its Houses\n\n4. The normal term of its Assembly\n\nWhich of the above can the Legislature of the State settle by an ordinary law of its own?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 4 only",
+   "c": "1 and 3 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Constitution lets a State Legislature arrange its **daily working**. It does not let it touch its own **structure** or lengthen its own life.\n\n- **Matter 1: by a State law.** Article 189 fixes a quorum only **until the State Legislature by law otherwise provides**.\n- **Matter 2: not by a State law.** This number is laid down by an Act of **Parliament**.\n- **Matter 3: by a State law.** Article 210 let English drop out after fifteen years, **unless the State Legislature by law otherwise provides**. For some States the time is longer.\n- **Matter 4: not by a State law.** The five years stand in **Article 172**. In a National Emergency Parliament, not the State, may extend them.\n\nBy their own law the members also settle their salaries (Article 195) and the privileges of their Houses (Article 194).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following matters of a State Legislature:",
+   "ask": "Which of the above can the Legislature of the State settle by an ordinary law of its own?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The quorum of its Houses",
+     "truth": true,
+     "why": "Article 189 fixes a quorum only **until the State Legislature by law otherwise provides**."
+    },
+    {
+     "label": "2",
+     "text": "The number of seats in its Legislative Council",
+     "truth": false,
+     "why": "This number is laid down by an Act of **Parliament**."
+    },
+    {
+     "label": "3",
+     "text": "The use of English in the business of its Houses",
+     "truth": true,
+     "why": "Article 210 let English drop out after fifteen years, **unless the State Legislature by law otherwise provides**. For some States the time is longer."
+    },
+    {
+     "label": "4",
+     "text": "The normal term of its Assembly",
+     "truth": false,
+     "why": "The five years stand in **Article 172**. In a National Emergency Parliament, not the State, may extend them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Quorum: until the State provides otherwise by law.",
+    "basis": "Constitution of India (legislative.gov.in), Article 189(3)",
+    "quote": "Until the Legislature of the State by law otherwise provides, the quorum to constitute a meeting"
+   },
+   {
+    "claim": "English: unless the State provides otherwise by law.",
+    "basis": "Constitution of India (legislative.gov.in), Article 210(2)",
+    "quote": "Unless the Legislature of the State by law otherwise provides, this article shall, after the expiration of a period of fifteen years"
+   },
+   {
+    "claim": "Seats in the Councils.",
+    "basis": "Representation of the People Act, 1950, section 10 and Third Schedule"
+   },
+   {
+    "claim": "Term of the Assembly.",
+    "basis": "Constitution of India (legislative.gov.in), Article 172(1)",
+    "quote": "from the date appointed for its first meeting and no longer"
+   },
+   {
+    "claim": "Salaries of members.",
+    "basis": "Constitution of India (legislative.gov.in), Article 195",
+    "quote": "such salaries and allowances as may from time to time be determined, by the Legislature of the State by law"
+   },
+   {
+    "claim": "Privileges.",
+    "basis": "Constitution of India (legislative.gov.in), Article 194(3)",
+    "quote": "shall be such as may from time to time be defined"
+   }
+  ]
+ },
+ {
+  "id": "n16-116",
+  "round": 2,
+  "point": "16.2",
+  "plan": "p16-108",
+  "idea": "The members of the Assembly elect to two upper Houses under different rules: for the Rajya Sabha they vote openly and an MLA may be the candidate; for the Council the order for an open ballot does not apply, and no MLA may be chosen.",
+  "note": "k16-3",
+  "stem": "The members of a Legislative Assembly elect members of the Rajya Sabha and, where there is one, of the Legislative Council of their State. Consider the following comparison of the two elections:\n\n|  | Point | Election to the Rajya Sabha | Election to the Legislative Council |\n| --- | --- | --- | --- |\n| 1. | System of voting | Proportional representation, single transferable vote | Proportional representation, single transferable vote |\n| 2. | Open ballot ordered by the Act of 1951 | Yes | Yes |\n| 3. | Can a sitting member of the Assembly be elected? | Yes | No |\n| 4. | Lowest age of a candidate | 30 years | 30 years |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "Only three rows",
+   "d": "All four rows"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The system of voting is the same. Two things differ: the **open ballot** is ordered only for the Rajya Sabha, and for the Council the members have to choose **persons from outside** the Assembly.\n\nA member of the Assembly who is elected to the Rajya Sabha cannot keep both seats: he has to give up the State seat in time, or he loses the seat in Parliament.\n\n- **Row 1: correct.** Articles 80(4) and 171(4) prescribe **the same system** for both.\n- **Row 2: not correct.** The Act of 1951 orders an open ballot only for seats in the **Rajya Sabha**.\n- **Row 3: correct.** The Assembly fills its seats in the Council from persons who are **not members of the Assembly**. For the Rajya Sabha there is no such bar.\n- **Row 4: correct.** Articles 84 and 173 ask for thirty years in **both** upper Houses.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "The members of a Legislative Assembly elect members of the Rajya Sabha and, where there is one, of the Legislative Council of their State. Consider the following comparison of the two elections:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "System of voting – Proportional representation, single transferable vote – Proportional representation, single transferable vote",
+     "truth": true,
+     "why": "Articles 80(4) and 171(4) prescribe **the same system** for both."
+    },
+    {
+     "label": "2",
+     "text": "Open ballot ordered by the Act of 1951 – Yes – Yes",
+     "truth": false,
+     "why": "The Act of 1951 orders an open ballot only for seats in the **Rajya Sabha**."
+    },
+    {
+     "label": "3",
+     "text": "Can a sitting member of the Assembly be elected? – Yes – No",
+     "truth": true,
+     "why": "The Assembly fills its seats in the Council from persons who are **not members of the Assembly**. For the Rajya Sabha there is no such bar."
+    },
+    {
+     "label": "4",
+     "text": "Lowest age of a candidate – 30 years – 30 years",
+     "truth": true,
+     "why": "Articles 84 and 173 ask for thirty years in **both** upper Houses."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Point",
+    "Election to the Rajya Sabha",
+    "Election to the Legislative Council"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Rajya Sabha: elected members of the Assembly vote by proportional representation.",
+    "basis": "Constitution of India (legislative.gov.in), Article 80(4)",
+    "quote": "be elected by the elected members of the Legislative Assembly of the State in accordance with the system of proportional representation"
+   },
+   {
+    "claim": "Council: the same system.",
+    "basis": "Constitution of India (legislative.gov.in), Article 171(4)",
+    "quote": "shall be held in accordance with the system of proportional representation by means of the single transferable vote"
+   },
+   {
+    "claim": "Open ballot for the Council of States.",
+    "basis": "Representation of the People Act, 1951, section 59, proviso"
+   },
+   {
+    "claim": "The Assembly elects persons who are not its members.",
+    "basis": "Constitution of India (legislative.gov.in), Article 171(3)(d)",
+    "quote": "from amongst persons who are not members of the Assembly"
+   },
+   {
+    "claim": "Thirty years for the Rajya Sabha.",
+    "basis": "Constitution of India (legislative.gov.in), Article 84(b)",
+    "quote": "in the case of a seat in the Council of States, not less than thirty years of age"
+   },
+   {
+    "claim": "Thirty years for the Council.",
+    "basis": "Constitution of India (legislative.gov.in), Article 173(b)",
+    "quote": "in the case of a seat in the Legislative Council, not less than thirty years of age"
+   }
+  ]
+ },
+ {
+  "id": "n16-117",
+  "round": 2,
+  "point": "16.2",
+  "plan": "p16-119",
+  "idea": "The limits of privilege in a State House: the State Legislature may define its privileges by law, but whether a claimed privilege exists is for the courts, and breaking furniture in the House is a crime like any other.",
+  "note": null,
+  "stem": "With reference to the powers, privileges and immunities of a State Legislature and of its members, consider the following statements:\n\n1. The State Legislature may define them by law.\n\n2. Whether a privilege that a House claims really exists is for the House alone to decide.\n\n3. A member who damages furniture in the House during a protest can be tried in an ordinary criminal court.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There is only one correct statement.",
+   "b": "There are two correct statements, that include statement 2.",
+   "c": "All three statements are correct.",
+   "d": "There are two correct statements, that are statements 1 and 3."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The test is **necessity**: a privilege exists as far as the House cannot do its work without it.\n\n- **Statement 1: correct.** Article 194(3) lets the Legislature do so **from time to time**.\n- **Statement 2: not correct.** A House is **not the sole judge** of its privileges. The courts can examine whether the Constitution gives the privilege that is claimed.\n- **Statement 3: correct.** A privilege protects what a member needs for his part in the **work of the House**. Breaking property is no part of it.\n\nIn a case from the Kerala Assembly (*K. Ajith*, 2021) the Supreme Court said that privileges and immunities are not gateways to claim exemptions from the general law of the land.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the powers, privileges and immunities of a State Legislature and of its members, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The State Legislature may define them by law.",
+     "truth": true,
+     "why": "Article 194(3) lets the Legislature do so **from time to time**."
+    },
+    {
+     "label": "2",
+     "text": "Whether a privilege that a House claims really exists is for the House alone to decide.",
+     "truth": false,
+     "why": "A House is **not the sole judge** of its privileges. The courts can examine whether the Constitution gives the privilege that is claimed."
+    },
+    {
+     "label": "3",
+     "text": "A member who damages furniture in the House during a protest can be tried in an ordinary criminal court.",
+     "truth": true,
+     "why": "A privilege protects what a member needs for his part in the **work of the House**. Breaking property is no part of it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "2": true,
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "1": true,
+     "3": true,
+     "count": 2
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Legislature may define the privileges by law.",
+    "basis": "Constitution of India (legislative.gov.in), Article 194(3)",
+    "quote": "shall be such as may from time to time be defined"
+   },
+   {
+    "claim": "Parliament or a State Legislature is not the sole judge of what privileges it enjoys; the courts examine whether a claimed privilege accrues under the Constitution.",
+    "basis": "Sita Soren v. Union of India (4 March 2024), https://www.scobserver.in/wp-content/uploads/2021/09/Sita-Soren-v-Union-of-India-Constitution-Bench-Judgement.pdf , paragraphs 72 and 75, on Raja Ram Pal and Amarinder Singh"
+   },
+   {
+    "claim": "The privilege claimed must be essential and necessary to the orderly functioning of the House.",
+    "basis": "Sita Soren v. Union of India (4 March 2024), https://www.scobserver.in/wp-content/uploads/2021/09/Sita-Soren-v-Union-of-India-Constitution-Bench-Judgement.pdf , paragraphs 90 and 91"
+   },
+   {
+    "claim": "A person who commits a criminal offence within the precincts of the House has no absolute privilege; privileges are not gateways to claim exemptions from the general law.",
+    "basis": "Sita Soren v. Union of India (4 March 2024), https://www.scobserver.in/wp-content/uploads/2021/09/Sita-Soren-v-Union-of-India-Constitution-Bench-Judgement.pdf , paragraphs 96 and 97, quoting State of Kerala v. K. Ajith (2021)"
+   }
+  ]
+ },
+ {
+  "id": "n16-119",
+  "round": 2,
+  "point": "16.2",
+  "plan": "p16-105",
+  "idea": "The seats for graduates and teachers in the Council limit who votes, not who may stand: the candidate has to be a voter of the State, but he need not be a graduate or a teacher.",
+  "note": "t16-2",
+  "stem": "With reference to the persons who can become members of a Legislative Council, consider the following statements:\n\n1. Only a teacher can be elected from a teachers' constituency.\n\n2. Nobody can be elected to it who is not a voter in an Assembly constituency of the State.\n\n3. The Governor may nominate a well-known artist who normally lives in another State.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Keep two questions apart: **who votes** and **who may stand**. Article 171 speaks of electorates, that is, of those who vote. The conditions for the candidate stand in Article 173 and in the Act of 1951.\n\n- **Statement 1: not correct.** Teachers are the **voters** there. The candidate need not be one of them. The same holds for the graduates and the local authorities.\n- **Statement 2: correct.** The Representation of the People Act, 1951 asks this of **every elected member** of a Council.\n- **Statement 3: not correct.** A nominated member must be **ordinarily resident in the State**.\n\nThe Supreme Court said that such voters can choose whomever they think most suited to represent them. A candidate has to be at least thirty years old.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the persons who can become members of a Legislative Council, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Only a teacher can be elected from a teachers' constituency.",
+     "truth": false,
+     "why": "Teachers are the **voters** there. The candidate need not be one of them. The same holds for the graduates and the local authorities."
+    },
+    {
+     "label": "2",
+     "text": "Nobody can be elected to it who is not a voter in an Assembly constituency of the State.",
+     "truth": true,
+     "why": "The Representation of the People Act, 1951 asks this of **every elected member** of a Council."
+    },
+    {
+     "label": "3",
+     "text": "The Governor may nominate a well-known artist who normally lives in another State.",
+     "truth": false,
+     "why": "A nominated member must be **ordinarily resident in the State**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "It is not necessary that the person elected is himself a member of the municipal board, a graduate or a teacher; the electorate can elect whoever it considers most suited.",
+    "basis": "Kuldip Nayar v. Union of India (22 August 2006), https://indiankanoon.org/doc/1903935/ (on Article 171(3) and G. Narayanaswami v. G. Panneerselvam, 1972)"
+   },
+   {
+    "claim": "An elected member must be an elector for an Assembly constituency in the State; a nominated member must be ordinarily resident in the State.",
+    "basis": "Representation of the People Act, 1951, section 6(1) and (2)"
+   },
+   {
+    "claim": "Age of thirty.",
+    "basis": "Constitution of India (legislative.gov.in), Article 173(b)",
+    "quote": "in the case of a seat in the Legislative Council, not less than thirty years of age"
+   },
+   {
+    "claim": "Electorates of teachers.",
+    "basis": "Constitution of India (legislative.gov.in), Article 171(3)(c)",
+    "quote": "consisting of persons who have been for at least three years engaged in teaching"
+   }
+  ]
+ },
+ {
+  "id": "n16-120",
+  "round": 2,
+  "point": "16.3",
+  "plan": "p16-120",
+  "idea": "Every Assembly gets its own five years, even if it is elected after an early dissolution; a Municipality in the same case serves only the rest of the term.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The term of a body or of an office has ended early. Consider the following, which come after it:\n\n1. A Municipality elected after the old one was dissolved before its time\n\n2. A Legislative Assembly elected after the old one was dissolved before its time\n\n3. A President elected after the former President has died in office\n\nHow many of the above have a normal term of five full years of their own?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "As the Constitution stands today, \"only the rest of the term\" is the rule for **local bodies**, not for the Legislative Assembly or the President.\n\n- **Case 1: only the remainder.** It continues only for the **remainder** of the term of the dissolved Municipality.\n- **Case 2: a new full term.** Every Assembly continues for five years from the date appointed for **its own first meeting**, unless it is dissolved sooner.\n- **Case 3: a new full term.** He holds office for the **full term** of five years from the day on which he enters upon it.\n\nThe rule for Panchayats is the same as for Municipalities. If less than six months of the old term are left, no election need be held for that time.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The term of a body or of an office has ended early. Consider the following, which come after it:",
+   "ask": "How many of the above have a normal term of five full years of their own?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Municipality elected after the old one was dissolved before its time",
+     "truth": false,
+     "why": "It continues only for the **remainder** of the term of the dissolved Municipality."
+    },
+    {
+     "label": "2",
+     "text": "A Legislative Assembly elected after the old one was dissolved before its time",
+     "truth": true,
+     "why": "Every Assembly continues for five years from the date appointed for **its own first meeting**, unless it is dissolved sooner."
+    },
+    {
+     "label": "3",
+     "text": "A President elected after the former President has died in office",
+     "truth": true,
+     "why": "He holds office for the **full term** of five years from the day on which he enters upon it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Assembly: five years from its first meeting.",
+    "basis": "Constitution of India (legislative.gov.in), Article 172(1)",
+    "quote": "from the date appointed for its first meeting and no longer"
+   },
+   {
+    "claim": "Municipality: only for the remainder.",
+    "basis": "Constitution of India (legislative.gov.in), Article 243U(4)",
+    "quote": "shall continue only for the remainder of the period for which the dissolved Municipality would have continued"
+   },
+   {
+    "claim": "President: full term of five years.",
+    "basis": "Constitution of India (legislative.gov.in), Article 62(2)",
+    "quote": "be entitled to hold office for the full term of five years from the date on which he enters upon his office"
+   },
+   {
+    "claim": "No election if less than six months remain.",
+    "basis": "Constitution of India (legislative.gov.in), Article 243U(3), proviso",
+    "quote": "it shall not be necessary to hold any election under this clause for constituting the Municipality for such period"
+   },
+   {
+    "claim": "Panchayat: only for the remainder.",
+    "basis": "Constitution of India (legislative.gov.in), Article 243E(4)",
+    "quote": "shall continue only for the remainder of the period for which the dissolved Panchayat would have continued"
+   }
+  ]
+ },
+ {
+  "id": "n16-122",
+  "round": 2,
+  "point": "16.2",
+  "plan": "p16-123",
+  "idea": "Although the voters are councillors and Panchayat members, the seats of the local bodies in a Legislative Council are filled under the Election Commission of India, not under the State Election Commission.",
+  "note": null,
+  "stem": "One-third of the members of a Legislative Council are elected by the members of municipalities and other local bodies of the State.\n\nUnder the Constitution of India, who has the control over the conduct of this election?",
+  "options": {
+   "a": "The State Election Commission, because all the voters are members of local bodies",
+   "b": "The Governor, because he nominates members of the Council and is a part of the Legislature",
+   "c": "The Chairman of the Legislative Council, because the Council is never dissolved",
+   "d": "The Election Commission of India, because it is an election to a State Legislature"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Do not look at **who votes**, but at the **body that is being filled**. Article 324 gives the Election Commission of India the control of all elections to Parliament and to the **Legislature of every State**. The Legislative Council is a House of that Legislature.\n\nThe State Election Commission conducts the elections **to** the Panchayats and to the Municipalities (Articles 243K and 243ZA). It is not concerned with an election in which their members are the voters. The Governor and the Chairman have no part in the conduct of the election.",
+  "facts": [
+   {
+    "claim": "The Election Commission controls all elections to the Legislature of every State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 324(1)",
+    "quote": "all elections to Parliament and to the Legislature of every State"
+   },
+   {
+    "claim": "The State Election Commission controls the elections to the Panchayats.",
+    "basis": "Constitution of India (legislative.gov.in), Article 243K(1)",
+    "quote": "all elections to the Panchayats shall be vested in a State Election Commission"
+   },
+   {
+    "claim": "The same Commission controls the elections to the Municipalities.",
+    "basis": "Constitution of India (legislative.gov.in), Article 243ZA(1)",
+    "quote": "all elections to the Municipalities shall be vested in the State Election Commission"
+   },
+   {
+    "claim": "One-third is elected by members of local bodies.",
+    "basis": "Constitution of India (legislative.gov.in), Article 171(3)(a)",
+    "quote": "consisting of members of municipalities, district boards and such other local authorities in the State"
+   },
+   {
+    "claim": "The Council is a House of the Legislature.",
+    "basis": "Constitution of India (legislative.gov.in), Article 168(2)",
+    "quote": "one shall be known as the Legislative Council and the other as the Legislative Assembly"
+   }
+  ]
+ },
+ {
+  "id": "n16-123",
+  "round": 2,
+  "point": "16.4",
+  "plan": "p16-115",
+  "idea": "The Council may talk about the budget but not decide it: the statement is laid before both Houses, the demands for grants go to the Assembly alone, and the Appropriation Bill reaches the Council as a Money Bill.",
+  "note": null,
+  "stem": "With reference to the part of a Legislative Council in the budget of its State, consider the following statements:\n\n1. The annual financial statement is laid before the Council as well as before the Assembly.\n\n2. If the money granted for the year proves too little, the demand for more has to be voted by the Council too.\n\n3. The Council can hold up the Appropriation Bill for up to three months.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 2 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Council **sees** the budget, but it does not vote on the demands. The power over the purse lies with the **Assembly**, because the voters elect it directly.\n\n- **Statement 1: correct.** Article 202 speaks of the **House or Houses** of the Legislature.\n- **Statement 2: not correct.** Such a supplementary demand follows the rules for the budget. It goes to the **Assembly** alone, like every other demand.\n- **Statement 3: not correct.** The Appropriation Bill is a **Money Bill**. The Council can keep it for fourteen days at the most.\n\nThe Council may recommend changes in a Money Bill. The Assembly may accept or reject them.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the part of a Legislative Council in the budget of its State, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The annual financial statement is laid before the Council as well as before the Assembly.",
+     "truth": true,
+     "why": "Article 202 speaks of the **House or Houses** of the Legislature."
+    },
+    {
+     "label": "2",
+     "text": "If the money granted for the year proves too little, the demand for more has to be voted by the Council too.",
+     "truth": false,
+     "why": "Such a supplementary demand follows the rules for the budget. It goes to the **Assembly** alone, like every other demand."
+    },
+    {
+     "label": "3",
+     "text": "The Council can hold up the Appropriation Bill for up to three months.",
+     "truth": false,
+     "why": "The Appropriation Bill is a **Money Bill**. The Council can keep it for fourteen days at the most."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The statement is laid before the House or Houses.",
+    "basis": "Constitution of India (legislative.gov.in), Article 202(1)",
+    "quote": "cause to be laid before the House or Houses of the Legislature of the State a statement of the estimated receipts and expenditure"
+   },
+   {
+    "claim": "Demands for grants go to the Assembly.",
+    "basis": "Constitution of India (legislative.gov.in), Article 203(2)",
+    "quote": "shall be submitted in the form of demands for grants to the Legislative Assembly"
+   },
+   {
+    "claim": "The rules for the budget apply to a supplementary statement too.",
+    "basis": "Constitution of India (legislative.gov.in), Article 205(2)",
+    "quote": "The provisions of articles 202, 203 and 204 shall have effect in relation to any such statement and expenditure or demand"
+   },
+   {
+    "claim": "A Bill that contains only provisions on the appropriation of moneys is a Money Bill.",
+    "basis": "Constitution of India (legislative.gov.in), Article 199(1)(d)",
+    "quote": "the appropriation of moneys out of the Consolidated Fund of the State"
+   },
+   {
+    "claim": "The Council has fourteen days and may only recommend.",
+    "basis": "Constitution of India (legislative.gov.in), Article 198(2)",
+    "quote": "within a period of fourteen days from the date of its receipt of the Bill return the Bill to the Legislative Assembly with its recommendations"
+   }
+  ]
+ },
+ {
+  "id": "n16-124",
+  "round": 2,
+  "point": "16.2",
+  "plan": "p16-117",
+  "idea": "Where nominated members still sit: in the Rajya Sabha, in the Legislative Councils and in the Assemblies of Puducherry and of Jammu and Kashmir, but since 2020 no longer in the Lok Sabha or in the Assembly of a State.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Consider the following Houses:\n\n1. The Legislative Council of a State\n\n2. The Legislative Assembly of a State\n\n3. The Legislative Assembly of the Union territory of Jammu and Kashmir\n\n4. The Rajya Sabha\n\nWhich of the above can have nominated members today?",
+  "options": {
+   "a": "1 and 4 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In each case somebody else nominates: the **President**, the **Governor** or the **Lieutenant Governor**. The two Anglo-Indian seats in the Lok Sabha ended in the same way as those in the State Assemblies.\n\n- **House 1: yes.** The **Governor** nominates the members who are not elected, about one-sixth of the House.\n- **House 2: no longer.** The Governor could nominate one member of the **Anglo-Indian** community. This ended in January 2020 with the 104th Amendment.\n- **House 3: yes.** The **Lieutenant Governor** may nominate women, Kashmiri migrants and a displaced person (sections 15, 15A and 15B of the Act of 2019).\n- **House 4: yes.** The **President** nominates twelve members.\n\n**What changed after the book:** the seats for Kashmiri migrants and for a displaced person were added to the Act of 2019 in December 2023. In Puducherry the **Central Government** may nominate up to three members; the number is to rise to five, but only after the next delimitation has taken effect.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following Houses:",
+   "ask": "Which of the above can have nominated members today?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Legislative Council of a State",
+     "truth": true,
+     "why": "The **Governor** nominates the members who are not elected, about one-sixth of the House."
+    },
+    {
+     "label": "2",
+     "text": "The Legislative Assembly of a State",
+     "truth": false,
+     "why": "The Governor could nominate one member of the **Anglo-Indian** community. This ended in January 2020 with the 104th Amendment."
+    },
+    {
+     "label": "3",
+     "text": "The Legislative Assembly of the Union territory of Jammu and Kashmir",
+     "truth": true,
+     "why": "The **Lieutenant Governor** may nominate women, Kashmiri migrants and a displaced person (sections 15, 15A and 15B of the Act of 2019)."
+    },
+    {
+     "label": "4",
+     "text": "The Rajya Sabha",
+     "truth": true,
+     "why": "The **President** nominates twelve members."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Council: the remainder is nominated by the Governor.",
+    "basis": "Constitution of India (legislative.gov.in), Article 171(3)(e)",
+    "quote": "the remainder shall be nominated by the Governor"
+   },
+   {
+    "claim": "Assembly of a State and Lok Sabha: the nomination of Anglo-Indians ended seventy years after the commencement of the Constitution.",
+    "basis": "Constitution of India (legislative.gov.in), Article 334",
+    "quote": "eighty years in respect of clause (a) and seventy years in respect of clause (b)"
+   },
+   {
+    "claim": "Puducherry: up to three, five after the readjustment of constituencies.",
+    "basis": "Government of Union Territories Act, 1963, section 3(3) and proviso (as amended in December 2026)"
+   },
+   {
+    "claim": "Jammu and Kashmir: nominated members.",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019, sections 15, 15A and 15B (as amended in December 2026)"
+   },
+   {
+    "claim": "Rajya Sabha: twelve members nominated by the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 80(1)(a)",
+    "quote": "twelve members to be nominated by the President"
+   }
+  ]
+ },
+ {
+  "id": "n16-501",
+  "round": 2,
+  "point": "16.2",
+  "plan": "p16-501",
+  "idea": "Goa may have forty members although Article 170 asks for sixty, because Article 371-I sets a lower minimum of its own; Sikkim, Arunachal Pradesh and Mizoram have such an exception too.",
+  "note": "k16-6",
+  "asOf": "2026-12-26",
+  "stem": "Article 170 of the Constitution of India asks for at least sixty members in the Legislative Assembly of a State. The Legislative Assembly of Goa has forty. Why is this allowed?",
+  "options": {
+   "a": "The Legislature of Goa has fixed the number by a law of its own.",
+   "b": "The Delimitation Commission may go below sixty in a State with few people.",
+   "c": "Goa keeps the number that it had as a Union territory.",
+   "d": "A special Article of the Constitution sets a lower minimum for Goa."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "**Article 371-I** says that, notwithstanding anything in the Constitution, the Assembly of Goa shall have **not less than thirty** members. Forty is above this number. Only the Constitution itself can make an exception from its own Article 170.\n\nThree more States have such an exception: thirty in **Sikkim** and **Arunachal Pradesh**, and forty in **Mizoram**. Arunachal Pradesh does not use it: its Assembly has sixty members.\n\nOption (a) is wrong because the number of seats stands in an Act of **Parliament**, the Representation of the People Act, 1950. Option (b) is wrong because the Commission has to respect Article 170 and has no exception of its own for small States. Option (c) is wrong because Article 170 speaks of **every State** and does not ask what it was before.",
+  "facts": [
+   {
+    "claim": "Article 170(1): not less than sixty members in the Assembly of each State",
+    "basis": "Constitution of India (legislative.gov.in), Article 170(1)",
+    "quote": "not less than sixty, members chosen by direct election"
+   },
+   {
+    "claim": "Goa: not less than thirty members",
+    "basis": "Constitution of India (legislative.gov.in), Article 371-I",
+    "quote": "State of Goa shall consist of not less than thirty members"
+   },
+   {
+    "claim": "Arunachal Pradesh: not less than thirty members",
+    "basis": "Constitution of India (legislative.gov.in), Article 371H(b)",
+    "quote": "shall consist of not less than thirty members"
+   },
+   {
+    "claim": "Sikkim: not less than thirty members",
+    "basis": "Constitution of India (legislative.gov.in), Article 371F(a)",
+    "quote": "the Legislative Assembly of the State of Sikkim shall consist of"
+   },
+   {
+    "claim": "Mizoram: not less than forty members",
+    "basis": "Constitution of India (legislative.gov.in), Article 371G(b)",
+    "quote": "the Legislative Assembly of the State of Mizoram shall consist of"
+   },
+   {
+    "claim": "Seats in the Assemblies: Goa 40, Arunachal Pradesh 60",
+    "basis": "Representation of the People Act, 1950, section 7 and the Second Schedule"
+   },
+   {
+    "claim": "The Delimitation Commission determines the number of seats having regard to Article 170",
+    "basis": "Delimitation Act, 2026, section 8"
+   }
+  ]
+ }
+]

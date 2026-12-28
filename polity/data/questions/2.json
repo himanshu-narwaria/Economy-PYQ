@@ -1,0 +1,2227 @@
+[
+ {
+  "id": "n2-1",
+  "point": "2.1",
+  "stem": "With reference to what a constitution is and does, consider the following statements:\n\n1. A country that has no single document called \"the constitution\" has no constitution.\n\n2. A constitution puts limits on what a government may do to its citizens.\n\n3. A constitution only controls the government; it does not empower the government to work for a just society.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A constitution **limits** power and also **gives** power. And what makes it a constitution is what it does, not whether it is one book.\n\n- **Statement 1: not correct.** The United Kingdom has no such single document. Its constitution is a **series of documents and decisions** taken together.\n- **Statement 2: correct.** The most common way is to name fundamental rights that no government may violate.\n- **Statement 3: not correct.** It does both. It also **enables** the government to meet the goals of a society, as the Directive Principles ask in India.\n\nIt also sets basic rules that let people live together, and it says who takes decisions in a society.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to what a constitution is and does, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A country that has no single document called \"the constitution\" has no constitution.",
+     "truth": false,
+     "why": "The United Kingdom has no such single document. Its constitution is a **series of documents and decisions** taken together."
+    },
+    {
+     "label": "2",
+     "text": "A constitution puts limits on what a government may do to its citizens.",
+     "truth": true,
+     "why": "The most common way is to name fundamental rights that no government may violate."
+    },
+    {
+     "label": "3",
+     "text": "A constitution only controls the government; it does not empower the government to work for a just society.",
+     "truth": false,
+     "why": "It does both. It also **enables** the government to meet the goals of a society, as the Directive Principles ask in India."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The United Kingdom does not have one single document that can be called the constitution, but a series of documents and decisions taken collectively.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 1, https://ncert.nic.in/textbook/pdf/keps201.pdf"
+   },
+   {
+    "claim": "The third function of a constitution is to set limits on what a government can impose on its citizens; the most common way is to specify fundamental rights.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 1, https://ncert.nic.in/textbook/pdf/keps201.pdf"
+   },
+   {
+    "claim": "The fourth function is to enable the government to fulfil the aspirations of a society and create conditions for a just society; the Directive Principles do this.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 1, https://ncert.nic.in/textbook/pdf/keps201.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n2-2",
+  "point": "2.5",
+  "stem": "Consider the following statements about the work of the Constituent Assembly of India:\n\n1. The people approved the finished Constitution in a referendum before it came into force.\n\n2. The sessions of the Assembly were open to the press and the public.\n\n3. Of all provisions, the one on universal adult franchise was debated the longest.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There is no correct statement.",
+   "b": "There are two correct statements, that include statement 2.",
+   "c": "There is only one correct statement.",
+   "d": "All three statements are correct."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Constitution drew its authority from **open debate and popular leaders**, not from a direct vote of the people.\n\n- **Statement 1: not correct.** There was **no referendum**. The members of the Assembly adopted it on 26 November 1949 in the name of the people.\n- **Statement 2: correct.** Newspapers reported the arguments, and the public was asked to send in its views.\n- **Statement 3: not correct.** It was the only provision that passed **with almost no debate**. The members agreed on it from the start.\n\nSome countries, NCERT notes, have put their constitution to a full referendum. India did not, but the people made it their own by living by its rules.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about the work of the Constituent Assembly of India:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The people approved the finished Constitution in a referendum before it came into force.",
+     "truth": false,
+     "why": "There was **no referendum**. The members of the Assembly adopted it on 26 November 1949 in the name of the people."
+    },
+    {
+     "label": "2",
+     "text": "The sessions of the Assembly were open to the press and the public.",
+     "truth": true,
+     "why": "Newspapers reported the arguments, and the public was asked to send in its views."
+    },
+    {
+     "label": "3",
+     "text": "Of all provisions, the one on universal adult franchise was debated the longest.",
+     "truth": false,
+     "why": "It was the only provision that passed **with almost no debate**. The members agreed on it from the start."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 0
+    },
+    "b": {
+     "2": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 3
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Indian Constitution was never subjected to a referendum.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 1, https://ncert.nic.in/textbook/pdf/keps201.pdf"
+   },
+   {
+    "claim": "Its sessions were open to the press and the public alike.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 1, https://ncert.nic.in/textbook/pdf/keps201.pdf"
+   },
+   {
+    "claim": "Only one provision was passed without virtually any debate: the introduction of universal suffrage.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 1, https://ncert.nic.in/textbook/pdf/keps201.pdf"
+   },
+   {
+    "claim": "The proposals were publicly debated and the public was asked to send in its views.",
+    "basis": "NCERT Class XII, Themes in Indian History III, theme 12, https://ncert.nic.in/textbook/pdf/lehs304.pdf"
+   },
+   {
+    "claim": "The Preamble: adopted in the Constituent Assembly on 26 November 1949.",
+    "basis": "Constitution of India (legislative.gov.in), Preamble",
+    "quote": "IN OUR CONSTITUENT ASSEMBLY this twenty-sixth day of November, 1949"
+   }
+  ]
+ },
+ {
+  "id": "n2-3",
+  "point": "2.4",
+  "stem": "Jawaharlal Nehru moved the Objectives Resolution in the Constituent Assembly on 13 December 1946. With reference to its text, consider the following statements:\n\n1. It called the future India a \"democratic\" republic.\n\n2. It said that all power and authority of independent India are derived from the people.\n\n3. It left the residuary powers to the units that would make up the Union.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 and 3 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Resolution of 1946 is the root of the Preamble, but it is **not the same text**. It was written before Partition, when the Assembly still hoped for a loose Union that the Muslim League could join.\n\n- **Statement 1: not correct.** It said \"Independent Sovereign Republic\". Nehru told the House that the word \"republic\" already contains the word \"democratic\".\n- **Statement 2: correct.** The same idea opens the Preamble: \"We, the people of India\".\n- **Statement 3: correct.** The units were to be **autonomous**, with residuary powers. The final Constitution gave these powers to Parliament (Article 248).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Jawaharlal Nehru moved the Objectives Resolution in the Constituent Assembly on 13 December 1946. With reference to its text, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It called the future India a \"democratic\" republic.",
+     "truth": false,
+     "why": "It said \"Independent Sovereign Republic\". Nehru told the House that the word \"republic\" already contains the word \"democratic\"."
+    },
+    {
+     "label": "2",
+     "text": "It said that all power and authority of independent India are derived from the people.",
+     "truth": true,
+     "why": "The same idea opens the Preamble: \"We, the people of India\"."
+    },
+    {
+     "label": "3",
+     "text": "It left the residuary powers to the units that would make up the Union.",
+     "truth": true,
+     "why": "The units were to be **autonomous**, with residuary powers. The final Constitution gave these powers to Parliament (Article 248)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Text of the Resolution: Independent Sovereign Republic; autonomous Units, together with residuary powers; all power and authority derived from the people.",
+    "basis": "Constituent Assembly Debates, 13 December 1946, https://www.constitutionofindia.net/debates/13-dec-1946/"
+   },
+   {
+    "claim": "Nehru: the word \"democratic\" was not used because the word \"republic\" contains it.",
+    "basis": "NCERT Class XII, Themes in Indian History III, theme 12, https://ncert.nic.in/textbook/pdf/lehs304.pdf"
+   },
+   {
+    "claim": "A member said that the Resolution gave residuary powers to the provinces with the Muslim League in mind.",
+    "basis": "Constituent Assembly Debates, 13 December 1946, https://www.constitutionofindia.net/debates/13-dec-1946/"
+   },
+   {
+    "claim": "Residuary power belongs to Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 248",
+    "quote": "with respect to any matter not enumerated in the Concurrent List or State List"
+   }
+  ]
+ },
+ {
+  "id": "n2-4",
+  "point": "2.6",
+  "stem": "With reference to the committees of the Constituent Assembly of India, consider the following pairs:\n\n|  | Committee | Chairman |\n| --- | --- | --- |\n| 1. | Union Powers Committee | Jawaharlal Nehru |\n| 2. | Provincial Constitution Committee | Vallabhbhai Patel |\n| 3. | Fundamental Rights Sub-Committee | B.R. Ambedkar |\n| 4. | Rules of Procedure Committee | K.M. Munshi |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 4 only",
+   "c": "1, 2 and 3 only",
+   "d": "1 and 2 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "A simple guide: **Nehru had the Union and the States, Patel had the Provinces and rights, Prasad had the running of the House**, and Ambedkar had the drafting.\n\n- **Pair 1: correct.** Nehru also led the Union Constitution Committee and the States Committee.\n- **Pair 2: correct.** Patel also led the Advisory Committee on rights and minorities.\n- **Pair 3: not correct.** It was led by **J.B. Kripalani**. Ambedkar led the Drafting Committee.\n- **Pair 4: not correct.** It was led by **Rajendra Prasad**, who also led the Steering Committee. Munshi led the Order of Business Committee.\n\nThe sub-committee on minorities was led by H.C. Mookerjee.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "With reference to the committees of the Constituent Assembly of India, consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Union Powers Committee – Jawaharlal Nehru",
+     "truth": true,
+     "why": "Nehru also led the Union Constitution Committee and the States Committee."
+    },
+    {
+     "label": "2",
+     "text": "Provincial Constitution Committee – Vallabhbhai Patel",
+     "truth": true,
+     "why": "Patel also led the Advisory Committee on rights and minorities."
+    },
+    {
+     "label": "3",
+     "text": "Fundamental Rights Sub-Committee – B.R. Ambedkar",
+     "truth": false,
+     "why": "It was led by **J.B. Kripalani**. Ambedkar led the Drafting Committee."
+    },
+    {
+     "label": "4",
+     "text": "Rules of Procedure Committee – K.M. Munshi",
+     "truth": false,
+     "why": "It was led by **Rajendra Prasad**, who also led the Steering Committee. Munshi led the Order of Business Committee."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    }
+   },
+   "columns": [
+    "Committee",
+    "Chairman"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Presidents of the committees: Rules of Procedure and Steering, Rajendra Prasad; Union Powers, Union Constitution and States, Nehru; Provincial Constitution and Advisory, Patel; Drafting, Ambedkar; Fundamental Rights Sub-Committee, J.B. Kripalani; Minorities Sub-Committee, H.C. Mookerjee.",
+    "basis": "NCERT Class XII, Themes in Indian History III, theme 12, https://ncert.nic.in/textbook/pdf/lehs304.pdf"
+   },
+   {
+    "claim": "Order of Business Committee: K.M. Munshi.",
+    "basis": "Lok Sabha, Constituent Assembly, https://sansad.in/ls/about/constituent-assembly"
+   }
+  ]
+ },
+ {
+  "id": "n2-5",
+  "point": "2.5",
+  "stem": "How did *Jana Gana Mana* become the National Anthem of India?",
+  "options": {
+   "a": "By an Article of the Constitution that names the Anthem and gives its words",
+   "b": "By a resolution that the members of the Constituent Assembly debated and adopted",
+   "c": "By a statement of the President of the Constituent Assembly on 24 January 1950",
+   "d": "By an Act of the Provisional Parliament on the use of national symbols"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "On 24 January 1950 Rajendra Prasad told the House that a formal resolution had been considered, but that it was better to make a **statement**. He declared *Jana Gana Mana* the National Anthem and said that *Vande Mataram* shall be honoured equally with it.\n\n- **(a)** The Constitution asks every citizen to respect the National Anthem (Article 51A), but it does not say which song it is.\n- **(b)** This is how the National Flag was adopted, on 22 July 1947, with the whole Assembly standing. No resolution on the Anthem was put to the House.\n- **(d)** The Provisional Parliament began its work only after 26 January 1950.",
+  "facts": [
+   {
+    "claim": "The President of the Assembly made a statement instead of a resolution: Jana Gana Mana is the National Anthem; Vande Mataram shall be honoured equally and have equal status.",
+    "basis": "Constituent Assembly Debates, 24 January 1950, https://www.constitutionofindia.net/debates/24-jan-1950/"
+   },
+   {
+    "claim": "Article 51A(a): respect the Constitution, the National Flag and the National Anthem.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(a)",
+    "quote": "respect its ideals and institutions, the National Flag and the National Anthem"
+   },
+   {
+    "claim": "The National Flag was adopted by a resolution on 22 July 1947.",
+    "basis": "Constituent Assembly Debates, 22 July 1947, https://www.constitutionofindia.net/debates/22-jul-1947/"
+   },
+   {
+    "claim": "Article 379: the Constituent Assembly, as it stood before the commencement of the Constitution, shall be the provisional Parliament.",
+    "basis": "Article 379 as first enacted, https://www.constitutionofindia.net/articles/article-379-provisions-as-to-provisional-parliament-and-the-speaker-and-deputy-speaker-thereof-omitted/"
+   }
+  ]
+ },
+ {
+  "id": "n2-6",
+  "point": "2.7",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe Constituent Assembly could elect Rajendra Prasad as the first President of India on 24 January 1950, two days before the Constitution as a whole came into force.\n\n**Statement II:**  \nSome Articles of the Constitution, among them the one on the first President, had come into force on 26 November 1949.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The new State needed a President **on its first morning**. So the Article that let the Constituent Assembly elect him had to be in force earlier. Statement II therefore explains Statement I.\n\n- **Statement I: correct.** He was declared elected on that day, as the only candidate. He held the office under Article 380 until a President had been elected in the normal way.\n- **Statement II: correct.** Article 394 names 16 Articles that \"shall come into force at once\". Article 380, on the first President, was one of them.\n\nThe other Articles that came into force at once include those on citizenship (5 to 9), the oath of the President (60) and the Election Commission (324). Article 380 was omitted in 1956, when it was no longer needed.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Constituent Assembly could elect Rajendra Prasad as the first President of India on 24 January 1950, two days before the Constitution as a whole came into force.",
+     "truth": true,
+     "why": "He was declared elected on that day, as the only candidate. He held the office under Article 380 until a President had been elected in the normal way."
+    },
+    {
+     "label": "2",
+     "text": "Some Articles of the Constitution, among them the one on the first President, had come into force on 26 November 1949.",
+     "truth": true,
+     "why": "Article 394 names 16 Articles that \"shall come into force at once\". Article 380, on the first President, was one of them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 394 lists the Articles that come into force at once; the rest came into force on 26 January 1950.",
+    "basis": "Constitution of India (legislative.gov.in), Article 394",
+    "quote": "366, 367, 379, 380, 388, 391, 392 and 393 shall come into force at once"
+   },
+   {
+    "claim": "Article 380(1): the person elected by the Constituent Assembly shall be the President until a President has been elected under Part V; omitted by the Seventh Amendment, 1956.",
+    "basis": "Article 380 as first enacted, https://www.constitutionofindia.net/articles/article-380-provision-as-to-president-omitted/"
+   },
+   {
+    "claim": "On 24 January 1950 the Returning Officer declared Rajendra Prasad elected, on a single nomination.",
+    "basis": "Constituent Assembly Debates, 24 January 1950, https://www.constitutionofindia.net/debates/24-jan-1950/"
+   }
+  ]
+ },
+ {
+  "id": "n2-7",
+  "point": "2.8",
+  "stem": "The makers of the Constitution of India adapted ideas from many constitutions. Consider the following pairs:\n\n|  | Feature of the Constitution of India | Constitution that inspired it |\n| --- | --- | --- |\n| 1. | Institution of the Speaker and her or his role | British |\n| 2. | Judicial review and independence of the judiciary | United States |\n| 3. | Residual powers with a strong Centre | Irish |\n| 4. | Directive Principles of State Policy | Irish |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Link each source to **one idea**: Britain gave the parliamentary form, the United States gave rights that courts protect, Ireland gave directives, Canada gave a federation with a strong Centre.\n\n- **Pair 1: correct.** The parliamentary form, the law-making procedure and the rule of law have the same source.\n- **Pair 2: correct.** The list of Fundamental Rights has the same source.\n- **Pair 3: not correct.** This idea came from the **Canadian** Constitution, with the quasi-federal form of government.\n- **Pair 4: correct.** The makers took this idea from the Irish Constitution.\n\nLiberty, equality and fraternity came from France. A good part also came from the Government of India Act, 1935. Ambedkar made no apology for that: \"There is nothing to be ashamed of in borrowing.\"",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "The makers of the Constitution of India adapted ideas from many constitutions. Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Institution of the Speaker and her or his role – British",
+     "truth": true,
+     "why": "The parliamentary form, the law-making procedure and the rule of law have the same source."
+    },
+    {
+     "label": "2",
+     "text": "Judicial review and independence of the judiciary – United States",
+     "truth": true,
+     "why": "The list of Fundamental Rights has the same source."
+    },
+    {
+     "label": "3",
+     "text": "Residual powers with a strong Centre – Irish",
+     "truth": false,
+     "why": "This idea came from the **Canadian** Constitution, with the quasi-federal form of government."
+    },
+    {
+     "label": "4",
+     "text": "Directive Principles of State Policy – Irish",
+     "truth": true,
+     "why": "The makers took this idea from the Irish Constitution."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Feature of the Constitution of India",
+    "Constitution that inspired it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Provisions adapted: Britain (first past the post, parliamentary form, rule of law, Speaker, law-making procedure); Ireland (Directive Principles); France (liberty, equality, fraternity); United States (Fundamental Rights, judicial review, independence of the judiciary); Canada (quasi-federal form, residual powers).",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 1, https://ncert.nic.in/textbook/pdf/keps201.pdf"
+   },
+   {
+    "claim": "Ambedkar on 4 November 1948: a good part comes from the Government of India Act, 1935; \"There is nothing to be ashamed of in borrowing.\"",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/"
+   }
+  ]
+ },
+ {
+  "id": "n2-8",
+  "point": "2.9",
+  "stem": "With reference to the Hindi text of the Constitution under Article 394A, consider the following statements:\n\n1. The President shall cause to be published a translation in Hindi of every amendment made to the Constitution in English.\n\n2. If a difficulty arises in construing a part of the translation in the same sense as the original, the Supreme Court shall cause it to be revised.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Article 394A puts the Hindi text in the hands of the **President**: he has it published, and he has it revised if it does not carry the meaning of the original.\n\n- **Statement 1: correct.** Clause (1) covers both the Constitution itself and every amendment.\n- **Statement 2: not correct.** The **President** shall cause it to be revised suitably. The Article gives this task to no court.\n\nThe translation is taken to have the same meaning as the original. It is, for all purposes, the authoritative text in Hindi. The Article came with the 58th Amendment, 1987.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Hindi text of the Constitution under Article 394A, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The President shall cause to be published a translation in Hindi of every amendment made to the Constitution in English.",
+     "truth": true,
+     "why": "Clause (1) covers both the Constitution itself and every amendment."
+    },
+    {
+     "label": "2",
+     "text": "If a difficulty arises in construing a part of the translation in the same sense as the original, the Supreme Court shall cause it to be revised.",
+     "truth": false,
+     "why": "The **President** shall cause it to be revised suitably. The Article gives this task to no court."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 394A(1)(b): the translation of every amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 394A(1)",
+    "quote": "the translation in the Hindi language of every amendment of this Constitution made in the English language"
+   },
+   {
+    "claim": "Article 394A(2): the President shall cause the translation to be revised.",
+    "basis": "Constitution of India (legislative.gov.in), Article 394A(2)",
+    "quote": "the President shall cause the same to be revised suitably"
+   },
+   {
+    "claim": "Article 394A(3): authoritative text in Hindi.",
+    "basis": "Constitution of India (legislative.gov.in), Article 394A(3)",
+    "quote": "the authoritative text thereof in the Hindi language"
+   },
+   {
+    "claim": "Inserted by the 58th Amendment, 1987.",
+    "basis": "Constitution of India (legislative.gov.in), footnote to Article 394A"
+   }
+  ]
+ },
+ {
+  "id": "n2-9",
+  "point": "2.5",
+  "stem": "After Independence the Constituent Assembly had two tasks: to make the Constitution and to work as the legislature of the Dominion. With reference to the rules it adopted for this in August 1947, consider the following statements:\n\n1. The two kinds of work were to be kept apart, on different days or in separate sittings on the same day.\n\n2. When the Assembly worked as the legislature, an officer called the Speaker was to preside.\n\n3. A minister who was not a member of the Assembly could vote in the making of the Constitution.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "One body wore **two hats**, so it needed two kinds of sittings and two presiding officers.\n\n- **Statement 1: correct.** The Assembly said that its business as a constitution-making body must be clearly distinguished from its normal business.\n- **Statement 2: correct.** As the maker of the Constitution it sat under its President, Rajendra Prasad. As the legislature it sat under G.V. Mavalankar.\n- **Statement 3: not correct.** Such a minister could attend and take part, but had **no vote** until he or she became a member.\n\nArticle 88 has a similar rule today: a minister may speak in both Houses, but may vote only in the House of which he or she is a member.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "After Independence the Constituent Assembly had two tasks: to make the Constitution and to work as the legislature of the Dominion. With reference to the rules it adopted for this in August 1947, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The two kinds of work were to be kept apart, on different days or in separate sittings on the same day.",
+     "truth": true,
+     "why": "The Assembly said that its business as a constitution-making body must be clearly distinguished from its normal business."
+    },
+    {
+     "label": "2",
+     "text": "When the Assembly worked as the legislature, an officer called the Speaker was to preside.",
+     "truth": true,
+     "why": "As the maker of the Constitution it sat under its President, Rajendra Prasad. As the legislature it sat under G.V. Mavalankar."
+    },
+    {
+     "label": "3",
+     "text": "A minister who was not a member of the Assembly could vote in the making of the Constitution.",
+     "truth": false,
+     "why": "Such a minister could attend and take part, but had **no vote** until he or she became a member."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Resolution of 29 August 1947: the two kinds of business should be clearly distinguished, with different days or separate sittings; an officer to be designated the Speaker presides over the Assembly as Dominion Legislature; Ministers who are not members may attend and participate but not vote.",
+    "basis": "Constituent Assembly Debates, 29 August 1947, https://www.constitutionofindia.net/debates/29-aug-1947/"
+   },
+   {
+    "claim": "G.V. Mavalankar presided over the Constituent Assembly (Legislative).",
+    "basis": "https://www.constitutionofindia.net/members/g-v-mavalankar/"
+   },
+   {
+    "claim": "Article 88: a minister may speak in and take part in the proceedings of either House, but is not by this Article entitled to vote.",
+    "basis": "Constitution of India (legislative.gov.in), Article 88",
+    "quote": "but shall not by virtue of this article be entitled to vote"
+   }
+  ]
+ },
+ {
+  "id": "n2-10",
+  "point": "2.2",
+  "stem": "In 1934 the Indian National Congress accepted the demand for a Constituent Assembly. Yet the Assembly that met in December 1946 has often been criticised as \"unrepresentative\". On which one of the following facts does this criticism rest?",
+  "options": {
+   "a": "The British Government named the members who came from the Provinces",
+   "b": "The provincial legislators who elected most of its members had themselves been chosen on a restricted franchise",
+   "c": "The members from the princely States were more than half of the Assembly",
+   "d": "The Assembly had seats for members of the Congress and the Muslim League, but for no other party or person"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The voters did not elect the members from the Provinces. The **Provincial Legislative Assemblies** did, and only a small part of the adult population could vote for those: no more than 10 to 15 per cent under the Act of 1935. That is the point of the critics.\n\n- **(a)** The provincial members were elected, by proportional representation.\n- **(c)** The Provinces had 292 seats, the States 93.\n- **(d)** Seats were divided among three communities, not among parties.\n\nNCERT adds the other side: almost every shade of opinion was heard in the debates. So the Assembly was weak in the way it was chosen, but strong in the views it heard.",
+  "facts": [
+   {
+    "claim": "The Congress accepted the proposal of a Constituent Assembly in 1934.",
+    "basis": "Lok Sabha, Constituent Assembly, https://sansad.in/ls/about/constituent-assembly"
+   },
+   {
+    "claim": "Members of the Constituent Assembly were chosen by a restricted franchise, not by universal suffrage; yet almost every shade of opinion was represented.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 10, https://ncert.nic.in/textbook/pdf/keps210.pdf"
+   },
+   {
+    "claim": "Indirect election by members of the Provincial Legislative Assemblies; Provinces 292 members, princely States a minimum of 93 seats; seats distributed among Muslims, Sikhs and general.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 1, https://ncert.nic.in/textbook/pdf/keps201.pdf"
+   },
+   {
+    "claim": "The electorate for the provincial bodies was no more than 10 to 15 per cent of the adult population.",
+    "basis": "NCERT Class XII, Themes in Indian History III, theme 12, https://ncert.nic.in/textbook/pdf/lehs304.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n2-11",
+  "point": "2.7",
+  "stem": "On 25 November 1949, B.R. Ambedkar told the Constituent Assembly: \"On the 26th of January 1950, we are going to enter into a life of contradictions.\" Which contradiction did he have in mind?",
+  "options": {
+   "a": "India would be a republic, but it would stay in the Commonwealth with the King as its head",
+   "b": "India would be called a Union of States, but the Constitution would give most powers to the Centre",
+   "c": "The Constitution would list Fundamental Rights, but it would also allow the State to limit them by law",
+   "d": "There would be equality in politics, but inequality in social and economic life"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Ambedkar said that political democracy, **one man, one vote and one vote, one value**, cannot last without social democracy at its base. In social and economic life India would still deny equal value to each person. If this went on for long, it would put political democracy in danger.\n\nBy social democracy he meant a way of life that takes **liberty, equality and fraternity** as its principles, and he warned that the three cannot be separated from each other. The other options name real debates of that time, but not the contradiction in this speech.",
+  "facts": [
+   {
+    "claim": "\"In politics we will have equality and in social and economic life we will have inequality.\"",
+    "basis": "Constituent Assembly Debates, 25 November 1949, https://www.constitutionofindia.net/debates/25-nov-1949/"
+   },
+   {
+    "claim": "Political democracy cannot last unless there lies at the base of it social democracy: a way of life which recognizes liberty, equality and fraternity.",
+    "basis": "Constituent Assembly Debates, 25 November 1949, https://www.constitutionofindia.net/debates/25-nov-1949/"
+   }
+  ]
+ },
+ {
+  "id": "n2-12",
+  "point": "2.6",
+  "stem": "With reference to the Drafting Committee of the Constituent Assembly, consider the following statements:\n\n1. It began its work with a draft that the Constitutional Adviser had already prepared.\n\n2. The Assembly could accept or reject its draft only as a whole.\n\n3. Its draft was published, and comments from the public were studied, before the Assembly debated it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Drafting Committee **neither began nor ended the work**. Committees gave the principles, B.N. Rau the first draft, the Drafting Committee the revised text, and the Assembly the last word.\n\n- **Statement 1: correct.** The Assembly asked it to **scrutinise** the draft of B.N. Rau and to submit a revised text.\n- **Statement 2: not correct.** The Assembly discussed the draft clause by clause for almost a year, from November 1948 to October 1949, and members could move amendments.\n- **Statement 3: correct.** The draft was ready in February 1948. It came before the Assembly in November 1948.\n\nThe Assembly set up the Committee on 29 August 1947. Ambedkar became its Chairman.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Drafting Committee of the Constituent Assembly, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It began its work with a draft that the Constitutional Adviser had already prepared.",
+     "truth": true,
+     "why": "The Assembly asked it to **scrutinise** the draft of B.N. Rau and to submit a revised text."
+    },
+    {
+     "label": "2",
+     "text": "The Assembly could accept or reject its draft only as a whole.",
+     "truth": false,
+     "why": "The Assembly discussed the draft clause by clause for almost a year, from November 1948 to October 1949, and members could move amendments."
+    },
+    {
+     "label": "3",
+     "text": "Its draft was published, and comments from the public were studied, before the Assembly debated it.",
+     "truth": true,
+     "why": "The draft was ready in February 1948. It came before the Assembly in November 1948."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Motion adopted on 29 August 1947: to scrutinise the draft prepared by the Constitutional Adviser and to submit the text as revised by the Committee.",
+    "basis": "Constituent Assembly Debates, 29 August 1947, https://www.constitutionofindia.net/debates/29-aug-1947/"
+   },
+   {
+    "claim": "B.N. Rau's draft, October 1947; Drafting Committee's draft, 21 February 1948; published and circulated among the public, comments studied; presented on 4 November 1948; clause-by-clause discussion from 15 November 1948 to 17 October 1949, with amendments moved by members.",
+    "basis": "Stages of constitution-making, https://www.constitutionofindia.net/stages-of-constitution-making/"
+   },
+   {
+    "claim": "Ambedkar was President of the Drafting Committee.",
+    "basis": "NCERT Class XII, Themes in Indian History III, theme 12, https://ncert.nic.in/textbook/pdf/lehs304.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n2-102",
+  "round": 2,
+  "point": "2.5",
+  "plan": "p2-131",
+  "idea": "India stayed in the Commonwealth as a republic by a declaration which the Constituent Assembly ratified in May 1949; the Constitution has no Article on it.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "India decided to remain in the Commonwealth of Nations although it was going to be a republic. In this context, consider the following statements:\n\n1. The Prime Minister agreed to it in London, and the question never came before the Constituent Assembly.\n\n2. The membership was then laid down in an Article of the Constitution.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "India is in the Commonwealth by a **political decision**, not by a rule of the Constitution. It accepted the King only as the **symbol of the free association** of its members, and as such as Head of the Commonwealth. He has no function in the government of the Republic.\n\n- **Statement 1: not correct.** Jawaharlal Nehru agreed to the declaration in April 1949. Then he asked the Assembly to ratify it. After two days of debate the Assembly did so on **17 May 1949**.\n- **Statement 2: not correct.** The Constitution has no such Article. Nehru told the Assembly that no law was needed: it was \"an agreement by free will, to be terminated by free will\".",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "India decided to remain in the Commonwealth of Nations although it was going to be a republic. In this context, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Prime Minister agreed to it in London, and the question never came before the Constituent Assembly.",
+     "truth": false,
+     "why": "Jawaharlal Nehru agreed to the declaration in April 1949. Then he asked the Assembly to ratify it. After two days of debate the Assembly did so on **17 May 1949**."
+    },
+    {
+     "label": "2",
+     "text": "The membership was then laid down in an Article of the Constitution.",
+     "truth": false,
+     "why": "The Constitution has no such Article. Nehru told the Assembly that no law was needed: it was \"an agreement by free will, to be terminated by free will\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Resolved that this Assembly do hereby ratify the declaration on the continued membership of India in the Commonwealth of Nations; the motion was adopted.",
+    "basis": "Constituent Assembly Debates, 17 May 1949, https://www.constitutionofindia.net/debates/17-may-1949/ (paragraph 8.85.156)"
+   },
+   {
+    "claim": "Nehru: beyond this approval there is no question of any law being framed; it is an agreement by free will, to be terminated by free will.",
+    "basis": "Constituent Assembly Debates, 16 May 1949, https://www.constitutionofindia.net/debates/16-may-1949/"
+   },
+   {
+    "claim": "The declaration: India accepts the King as the symbol of the free association of the member nations and as such as the Head of the Commonwealth. Nehru: the Republic of India has nothing to do with any external authority, with any King.",
+    "basis": "Constituent Assembly Debates, 16 May 1949, https://www.constitutionofindia.net/debates/16-may-1949/"
+   }
+  ]
+ },
+ {
+  "id": "n2-103",
+  "round": 2,
+  "point": "2.6",
+  "plan": "p2-102",
+  "idea": "The weak Centre of the Cabinet Mission Plan was a compromise with the League; once Partition was settled, the Union Powers Committee turned to a strong Centre.",
+  "note": "x2-4",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn July 1947 the Union Powers Committee of the Constituent Assembly gave up the plan of a Centre with only a few subjects.\n\n**Statement II:**  \nThe narrow powers of the Centre had been a compromise to win over the Muslim League, and the Partition of the country was now settled.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The Committee said it itself: the narrow limits had been accepted \"**in order to accommodate the Muslim League**\". Now that Partition was \"a settled fact\", a weak central authority would harm the country. So Statement II is the reason for Statement I.\n\n- **Statement I: correct.** It now proposed a **federation with a strong Centre**, three lists of subjects and the residuary powers for the Centre.\n- **Statement II: correct.** The Cabinet Mission Plan gave the Union only foreign affairs, defence and communications, with the power to raise the money for them.\n\nThe Centre still has the residuary powers today, under Article 248.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In July 1947 the Union Powers Committee of the Constituent Assembly gave up the plan of a Centre with only a few subjects.",
+     "truth": true,
+     "why": "It now proposed a **federation with a strong Centre**, three lists of subjects and the residuary powers for the Centre."
+    },
+    {
+     "label": "2",
+     "text": "The narrow powers of the Centre had been a compromise to win over the Muslim League, and the Partition of the country was now settled.",
+     "truth": true,
+     "why": "The Cabinet Mission Plan gave the Union only foreign affairs, defence and communications, with the power to raise the money for them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The severe limitation on the scope of central authority in the Cabinet Mission's Plan was a compromise accepted in order to accommodate the Muslim League; now that partition is a settled fact it would be injurious to provide for a weak central authority.",
+    "basis": "Second Report of the Union Powers Committee, 5 July 1947, https://www.constitutionofindia.net/committee-report/second-report-of-the-union-powers-committee/ (paragraph 2)"
+   },
+   {
+    "claim": "The soundest framework is a Federation, with a strong Centre; three exhaustive lists; residuary powers should remain with the Centre.",
+    "basis": "Second Report of the Union Powers Committee, 5 July 1947, https://www.constitutionofindia.net/committee-report/second-report-of-the-union-powers-committee/ (paragraph 2)"
+   },
+   {
+    "claim": "The Union should deal with foreign affairs, defence and communications and have the powers necessary to raise the finances required for them.",
+    "basis": "Cabinet Mission Plan, 16 May 1946, https://www.constitutionofindia.net/historical-constitution/cabinet-mission-plan-cabinet-mission-1946/ (paragraph 15(1))"
+   },
+   {
+    "claim": "Residuary powers.",
+    "basis": "Constitution of India (legislative.gov.in), Article 248(1)",
+    "quote": "any matter not enumerated in the Concurrent List or State List"
+   }
+  ]
+ },
+ {
+  "id": "n2-105",
+  "round": 2,
+  "point": "2.4",
+  "plan": "p2-108",
+  "idea": "The vote on the Objectives Resolution was put off for a month to keep the door open for the Muslim League.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Jawaharlal Nehru moved the Objectives Resolution in the Constituent Assembly on 13 December 1946. The Assembly adopted it only on 22 January 1947. Why had the decision been put off?",
+  "options": {
+   "a": "The British Government had asked for a change in the words on independence",
+   "b": "Members who had stayed away were to have time to come in",
+   "c": "A large group of members did not want India to become a republic",
+   "d": "The Drafting Committee had first to put the text into a proper legal form"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The **Muslim League** had not come to the Assembly. Nehru said on 22 January 1947 that the Resolution had been postponed so that those who had not come \"should be in a position to decide to come in\". They did not come. Then the Assembly went on, but promised to **keep the door open** for them.\n\n- **(a)** The Assembly did not ask London for its approval. Its President had said that no outside power could meddle with its work.\n- **(c)** The words \"Independent Sovereign Republic\" stayed in the text. The members adopted the Resolution standing.\n- **(d)** The Drafting Committee was set up only on 29 August 1947.",
+  "facts": [
+   {
+    "claim": "Nehru: one of the reasons for the postponement of the Resolution was that we wished that our brothers who had not come here should be in a position to decide to come in; we will keep the door open for them.",
+    "basis": "Constituent Assembly Debates, 22 January 1947, https://www.constitutionofindia.net/debates/22-jan-1947/ (paragraph 2.14.13)"
+   },
+   {
+    "claim": "The Resolution was adopted, all members standing.",
+    "basis": "Constituent Assembly Debates, 22 January 1947, https://www.constitutionofindia.net/debates/22-jan-1947/ (paragraph 2.14.39)"
+   },
+   {
+    "claim": "The Resolution was moved on 13 December 1946 and speaks of an Independent Sovereign Republic.",
+    "basis": "Constituent Assembly Debates, 13 December 1946, https://www.constitutionofindia.net/debates/13-dec-1946/ (paragraph 1.5.10)"
+   },
+   {
+    "claim": "Rajendra Prasad: no outside power can meddle with its proceedings.",
+    "basis": "Constituent Assembly Debates, 11 December 1946, https://www.constitutionofindia.net/debates/11-dec-1946/ (paragraph 1.3.84)"
+   },
+   {
+    "claim": "The Drafting Committee was appointed by a resolution of 29 August 1947.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/ (paragraph 7.48.191)"
+   }
+  ]
+ },
+ {
+  "id": "n2-106",
+  "round": 2,
+  "point": "2.6",
+  "plan": "p2-109",
+  "idea": "The split into rights a court can enforce and principles it cannot was made in 1947 by the Advisory Committee, before there was a Drafting Committee.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the origin of Part III and Part IV of the Constitution, consider the following statements:\n\n1. In April 1947 the Constituent Assembly was told that the rights should be divided into those which a court can enforce and those which it cannot.\n\n2. The Directive Principles came before the Assembly for the first time in the Drafting Committee's draft of 1948.\n\n3. They were proposed as mere advice, not as something fundamental in the governance of the country.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There is no correct statement.",
+   "b": "There are two correct statements, that are statements 1 and 3.",
+   "c": "There is only one correct statement.",
+   "d": "All three statements are correct."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Parts III and IV come from **one source**: the work of the Advisory Committee on rights. It put the rights that **a court can enforce** in one part and the aims of the State in the other.\n\n- **Statement 1: correct.** Vallabhbhai Patel said so when he presented the **interim report** of the Advisory Committee.\n- **Statement 2: not correct.** The Assembly took up proposals for them already on **30 August 1947**, one day after it had decided to set up the Drafting Committee.\n- **Statement 3: not correct.** They were called **fundamental in the governance of the country** from the start, although no court was to enforce them. Article 37 keeps both parts of this idea.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the origin of Part III and Part IV of the Constitution, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In April 1947 the Constituent Assembly was told that the rights should be divided into those which a court can enforce and those which it cannot.",
+     "truth": true,
+     "why": "Vallabhbhai Patel said so when he presented the **interim report** of the Advisory Committee."
+    },
+    {
+     "label": "2",
+     "text": "The Directive Principles came before the Assembly for the first time in the Drafting Committee's draft of 1948.",
+     "truth": false,
+     "why": "The Assembly took up proposals for them already on **30 August 1947**, one day after it had decided to set up the Drafting Committee."
+    },
+    {
+     "label": "3",
+     "text": "They were proposed as mere advice, not as something fundamental in the governance of the country.",
+     "truth": false,
+     "why": "They were called **fundamental in the governance of the country** from the start, although no court was to enforce them. Article 37 keeps both parts of this idea."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 0
+    },
+    "b": {
+     "1": true,
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 3
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Patel: the committee came to the conclusion that the fundamental rights should be divided into parts, the first part justiciable and the other part non-justiciable.",
+    "basis": "Constituent Assembly Debates, 29 April 1947, https://www.constitutionofindia.net/debates/29-apr-1947/"
+   },
+   {
+    "claim": "Patel, presenting the supplementary report: though not cognizable by any court of law, they should be regarded as fundamental in the governance of the country.",
+    "basis": "Constituent Assembly Debates, 30 August 1947, https://www.constitutionofindia.net/debates/30-aug-1947/ (paragraph 5.46.10)"
+   },
+   {
+    "claim": "The Drafting Committee was elected in pursuance of the resolution of 29 August 1947.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/ (paragraph 7.48.191)"
+   },
+   {
+    "claim": "Directive Principles today.",
+    "basis": "Constitution of India (legislative.gov.in), Article 37",
+    "quote": "nevertheless fundamental in the governance of the country"
+   }
+  ]
+ },
+ {
+  "id": "n2-108",
+  "round": 2,
+  "point": "2.5",
+  "plan": "p2-130",
+  "idea": "The Interim Government of 1946 was no organ of the Constituent Assembly: it worked under the Viceroy, and the League sat in it while it stayed away from the Assembly.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "When the Constituent Assembly began its work in December 1946, an Interim Government with Jawaharlal Nehru as its Vice-President was already in office. With reference to this government, consider the following statements:\n\n1. It had been formed by the Constituent Assembly and was responsible to it.\n\n2. The Muslim League had joined it, although its members stayed away from the Assembly.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "There were two different bodies. The **Interim Government** ran the country within the old law. The **Constituent Assembly** made the new constitution. Only on 15 August 1947 did India get a government that was free from London.\n\n- **Statement 1: not correct.** It was formed on 2 September 1946, before the Assembly met. It worked under the **Viceroy** and the British Government in London.\n- **Statement 2: correct.** The League decided to join on 13 October 1946. At the same time it **kept out** of the Constituent Assembly.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "When the Constituent Assembly began its work in December 1946, an Interim Government with Jawaharlal Nehru as its Vice-President was already in office. With reference to this government, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It had been formed by the Constituent Assembly and was responsible to it.",
+     "truth": false,
+     "why": "It was formed on 2 September 1946, before the Assembly met. It worked under the **Viceroy** and the British Government in London."
+    },
+    {
+     "label": "2",
+     "text": "The Muslim League had joined it, although its members stayed away from the Assembly.",
+     "truth": true,
+     "why": "The League decided to join on 13 October 1946. At the same time it **kept out** of the Constituent Assembly."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An interim administration headed by Jawaharlal Nehru was in place, but it could only operate under the directions of the Viceroy and the British Government in London.",
+    "basis": "NCERT Class XII, Themes in Indian History III, theme 12, https://ncert.nic.in/textbook/pdf/lehs304.pdf"
+   },
+   {
+    "claim": "2 September 1946: Congress forms Interim Government with Nehru as the Vice-President; 13 October 1946: Muslim League decides to join the Interim Government.",
+    "basis": "NCERT Class XII, Themes in Indian History III, theme 12, https://ncert.nic.in/textbook/pdf/lehs304.pdf (timeline)"
+   },
+   {
+    "claim": "The Muslim League chose to boycott the Constituent Assembly.",
+    "basis": "NCERT Class XII, Themes in Indian History III, theme 12, https://ncert.nic.in/textbook/pdf/lehs304.pdf"
+   },
+   {
+    "claim": "The Viceroy was to form an interim government having the support of the major political parties.",
+    "basis": "Cabinet Mission Plan, 16 May 1946, https://www.constitutionofindia.net/historical-constitution/cabinet-mission-plan-cabinet-mission-1946/ (paragraph 23)"
+   },
+   {
+    "claim": "As from 15 August 1947 His Majesty's Government in the United Kingdom has no responsibility for the government of British India.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/ (section 7(1)(a))"
+   }
+  ]
+ },
+ {
+  "id": "n2-109",
+  "round": 2,
+  "point": "2.6",
+  "plan": "p2-103",
+  "idea": "In 1947 the Assembly replaced separate electorates by reserved seats; in 1949 it gave up reserved seats for religious minorities and kept them for the Scheduled Castes and Tribes.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the decisions of the Constituent Assembly on seats for minorities in the legislatures, consider the following statements:\n\n1. In August 1947 it accepted separate electorates for Muslims for a period of ten years.\n\n2. In May 1949 it gave up reserved seats for religious minorities.\n\n3. It kept reserved seats for the Scheduled Castes, at first for ten years from the commencement of the Constitution.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "3 only",
+   "c": "1 and 2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The decision was made in **two steps**. In 1947 separate electorates went; in 1949 the reservation for religious minorities went too. Seats remained reserved for the **Scheduled Castes and the Scheduled Tribes**.\n\n- **Statement 1: not correct.** It **ended** separate electorates. It accepted joint electorates, with seats reserved for some minorities, Muslims among them, for ten years.\n- **Statement 2: correct.** After Partition the Advisory Committee found that conditions had changed. It proposed to **drop** this reservation, and the Assembly agreed.\n- **Statement 3: correct.** The period in Article 334 has been made longer again and again. At present it is **eighty years**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the decisions of the Constituent Assembly on seats for minorities in the legislatures, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In August 1947 it accepted separate electorates for Muslims for a period of ten years.",
+     "truth": false,
+     "why": "It **ended** separate electorates. It accepted joint electorates, with seats reserved for some minorities, Muslims among them, for ten years."
+    },
+    {
+     "label": "2",
+     "text": "In May 1949 it gave up reserved seats for religious minorities.",
+     "truth": true,
+     "why": "After Partition the Advisory Committee found that conditions had changed. It proposed to **drop** this reservation, and the Assembly agreed."
+    },
+    {
+     "label": "3",
+     "text": "It kept reserved seats for the Scheduled Castes, at first for ten years from the commencement of the Constitution.",
+     "truth": true,
+     "why": "The period in Article 334 has been made longer again and again. At present it is **eighty years**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "1947: elections on the basis of joint electorates; seats reserved for the recognised minorities on the basis of their population; reservation for ten years.",
+    "basis": "Report of the Advisory Committee on the Subject of Minority Rights, 8 August 1947, https://www.constitutionofindia.net/committee-report/report-of-the-advisory-committee-on-the-subject-of-minority-rights/"
+   },
+   {
+    "claim": "These recommendations were accepted by the Constituent Assembly during the August 1947 session; the reserved seats were for Muslims, Scheduled Castes and Indian Christians.",
+    "basis": "Report of the Advisory Committee on Certain Political Safeguards for Minorities, 11 May 1949, https://www.constitutionofindia.net/committee-report/report-of-the-advisory-committee-on-the-subject-of-certain-political-safeguards-for-minorities/ (paragraph 1)"
+   },
+   {
+    "claim": "1949: the system of reservation for minorities other than Scheduled Castes in Legislatures be abolished.",
+    "basis": "Report of the Advisory Committee on Certain Political Safeguards for Minorities, 11 May 1949, https://www.constitutionofindia.net/committee-report/report-of-the-advisory-committee-on-the-subject-of-certain-political-safeguards-for-minorities/"
+   },
+   {
+    "claim": "The provisions for reservation of seats and nominations will last for a period of ten years from the commencement of this Constitution; the motion as amended was adopted.",
+    "basis": "Constituent Assembly Debates, 26 May 1949, https://www.constitutionofindia.net/debates/26-may-1949/ (paragraphs 8.92.121 and 8.92.122)"
+   },
+   {
+    "claim": "Seats reserved today.",
+    "basis": "Constitution of India (legislative.gov.in), Article 330(1)",
+    "quote": "Seats shall be reserved in the House of the People for"
+   },
+   {
+    "claim": "The present period.",
+    "basis": "Constitution of India (legislative.gov.in), Article 334",
+    "quote": "eighty years"
+   }
+  ]
+ },
+ {
+  "id": "n2-110",
+  "round": 2,
+  "point": "2.1",
+  "plan": "p2-119",
+  "idea": "NCERT names three things that make a constitution effective: how it came into being, what it gives to everyone, and a balanced design of institutions.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Some constitutions exist only on paper, others really shape the life of a country. According to the NCERT textbook, consider the following features of a constitution:\n\n1. It can never be changed, so that no government can weaken it\n\n2. It was made by people who had the trust of a large part of the public\n\n3. It gives everyone in society some reason to go along with it\n\n4. It divides power, so that no single group can overthrow it\n\nHow many of the above help to make a constitution effective?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "NCERT names three things: the **way the constitution came into being**, **provisions that are fair to all** and a **balanced design of institutions**.\n\n- **Item 1: does not help.** A constitution that is **too rigid** is likely to break, and one that is too easy to change gives no security. A good one is a balance of both.\n- **Item 2: helps.** Constitutions made by military or unpopular leaders have often failed.\n- **Item 3: helps.** If a constitution lets a majority oppress a minority for good, this minority has no reason to respect it.\n- **Item 4: helps.** In India the legislature, the executive, the judiciary and bodies such as the Election Commission share the power.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Some constitutions exist only on paper, others really shape the life of a country. According to the NCERT textbook, consider the following features of a constitution:",
+   "ask": "How many of the above help to make a constitution effective?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It can never be changed, so that no government can weaken it",
+     "truth": false,
+     "why": "A constitution that is **too rigid** is likely to break, and one that is too easy to change gives no security. A good one is a balance of both."
+    },
+    {
+     "label": "2",
+     "text": "It was made by people who had the trust of a large part of the public",
+     "truth": true,
+     "why": "Constitutions made by military or unpopular leaders have often failed."
+    },
+    {
+     "label": "3",
+     "text": "It gives everyone in society some reason to go along with it",
+     "truth": true,
+     "why": "If a constitution lets a majority oppress a minority for good, this minority has no reason to respect it."
+    },
+    {
+     "label": "4",
+     "text": "It divides power, so that no single group can overthrow it",
+     "truth": true,
+     "why": "In India the legislature, the executive, the judiciary and bodies such as the Election Commission share the power."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Many constitutions remain defunct because they are crafted by military leaders or leaders who are not popular; India's was drawn up by people who enjoyed immense public credibility.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 1, https://ncert.nic.in/textbook/pdf/keps201.pdf"
+   },
+   {
+    "claim": "It is the hallmark of a successful constitution that it gives everyone in society some reason to go along with its provisions.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 1, https://ncert.nic.in/textbook/pdf/keps201.pdf"
+   },
+   {
+    "claim": "Well-crafted constitutions fragment power so that no single group can subvert the constitution; in India legislature, executive, judiciary and statutory bodies like the Election Commission.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 1, https://ncert.nic.in/textbook/pdf/keps201.pdf"
+   },
+   {
+    "claim": "Too rigid a constitution is likely to break under the weight of change; one that is too flexible gives no security.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 1, https://ncert.nic.in/textbook/pdf/keps201.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n2-111",
+  "round": 2,
+  "point": "2.9",
+  "plan": "p2-101",
+  "idea": "Article 395 repealed only the Independence Act and the Act of 1935; other old laws go on under Article 372, but are void so far as they go against Fundamental Rights.",
+  "note": "x2-5",
+  "asOf": "2026-12-26",
+  "stem": "An Act made in 1934 was in force in India until 25 January 1950. The Constitution does not name this Act. One of its sections goes against a Fundamental Right, the other sections do not. What was the position of the Act from 26 January 1950?",
+  "options": {
+   "a": "The whole Act lapsed, because Article 395 repealed the laws of British rule",
+   "b": "The whole Act stayed in force, because Fundamental Rights bind only laws made after that date",
+   "c": "The Act stayed in force only until the first elected Parliament met",
+   "d": "The Act stayed in force, but the section was void so far as it went against the right"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Two Articles decide the case. Under **Article 372** the laws in force before the Constitution continue until a competent legislature or authority changes or repeals them. Under **Article 13(1)** such a law is void **to the extent** that it goes against a Fundamental Right. So the rest of the Act stays good.\n\n- **(a)** Article 395 repealed the Indian Independence Act, 1947 and the Government of India Act, 1935 with the laws that changed or added to it, not all laws of British rule.\n- **(b)** Article 13(1) is made for the older laws; Article 13(2) for the later ones.\n- **(c)** Article 372 sets no such end. Many Acts from before 1950 are in force even today.",
+  "facts": [
+   {
+    "claim": "Old laws continue.",
+    "basis": "Constitution of India (legislative.gov.in), Article 372(1)",
+    "quote": "shall continue in force therein until altered or repealed or amended by a competent Legislature or other competent authority"
+   },
+   {
+    "claim": "Old laws against Fundamental Rights.",
+    "basis": "Constitution of India (legislative.gov.in), Article 13(1)",
+    "quote": "shall, to the extent of such inconsistency, be void"
+   },
+   {
+    "claim": "The Acts repealed.",
+    "basis": "Constitution of India (legislative.gov.in), Article 395",
+    "quote": "The Indian Independence Act, 1947, and the Government of India Act, 1935, together with all enactments amending or supplementing the latter Act"
+   }
+  ]
+ },
+ {
+  "id": "n2-113",
+  "round": 2,
+  "point": "2.5",
+  "plan": "p2-126",
+  "idea": "The provisional Parliament had one chamber, yet it could amend the Constitution; the Supreme Court said so in 1951.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The First Amendment of the Constitution was made in 1951, before the first general elections. In this context, consider the following statements:\n\n1. The Parliament that passed it had only one House.\n\n2. The Supreme Court held that this Parliament could amend the Constitution, although Article 368 speaks of two Houses.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Constitution did not have to wait for the first elections to be amended. Its rules for the time of transition gave the **provisional Parliament** the powers of Parliament.\n\n- **Statement 1: correct.** The Constituent Assembly went on as the **provisional Parliament** until the two Houses were formed after the elections.\n- **Statement 2: correct.** In **Shankari Prasad** (1951) the Court said that the provisional Parliament had all the powers of Parliament, also the power to amend.\n\nThe First Amendment brought Articles 31A and 31B and the Ninth Schedule. The Court upheld them.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The First Amendment of the Constitution was made in 1951, before the first general elections. In this context, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Parliament that passed it had only one House.",
+     "truth": true,
+     "why": "The Constituent Assembly went on as the **provisional Parliament** until the two Houses were formed after the elections."
+    },
+    {
+     "label": "2",
+     "text": "The Supreme Court held that this Parliament could amend the Constitution, although Article 368 speaks of two Houses.",
+     "truth": true,
+     "why": "In **Shankari Prasad** (1951) the Court said that the provisional Parliament had all the powers of Parliament, also the power to amend."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The provisional Parliament is competent to exercise the power of amending the Constitution under Article 368; the reference to the two Houses does not lead to another inference.",
+    "basis": "Sankari Prasad Singh Deo v. Union of India (1951), https://indiankanoon.org/doc/1706770/"
+   },
+   {
+    "claim": "The provisional Parliament consists only of a single chamber.",
+    "basis": "Sankari Prasad Singh Deo v. Union of India (1951), https://indiankanoon.org/doc/1706770/ (argument and judgment)"
+   },
+   {
+    "claim": "The First Amendment, which inserted Articles 31A and 31B, is not unconstitutional.",
+    "basis": "Sankari Prasad Singh Deo v. Union of India (1951), https://indiankanoon.org/doc/1706770/"
+   },
+   {
+    "claim": "The amending power.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2)",
+    "quote": "when the Bill is passed in each House"
+   }
+  ]
+ },
+ {
+  "id": "n2-114",
+  "round": 2,
+  "point": "2.4",
+  "plan": "p2-107",
+  "idea": "The Objectives Resolution and the Preamble share justice and equality; fraternity is only in the Preamble, safeguards for minorities and tribal areas only in the Resolution.",
+  "note": "k2-3",
+  "asOf": "2026-12-26",
+  "stem": "The Preamble grew out of the Objectives Resolution of 1947, but the two texts are not the same. Consider the following information:\n\n|  | Idea | Objectives Resolution | Preamble |\n| --- | --- | --- | --- |\n| 1. | Justice, social, economic and political | Named | Named |\n| 2. | Fraternity | Named | Named |\n| 3. | Safeguards for minorities and for backward and tribal areas | Named | Not named |\n| 4. | Freedom of vocation, association and action | Named | Not named |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "Only three rows",
+   "d": "All four rows"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The Resolution was a **programme for the work ahead**, so it also named safeguards. The Preamble keeps the great aims in a few words and adds **fraternity**, which assures the dignity of the individual and the unity and integrity of the Nation.\n\n- **Row 1: correct.** These words went from the Resolution into the Preamble.\n- **Row 2: not correct.** The Resolution does **not** speak of fraternity. The word stands only in the Preamble.\n- **Row 3: correct.** The Constitution has them in its Articles and Schedules, not in the Preamble.\n- **Row 4: correct.** The Preamble names liberty of thought, expression, belief, faith and worship.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "The Preamble grew out of the Objectives Resolution of 1947, but the two texts are not the same. Consider the following information:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Justice, social, economic and political – Named – Named",
+     "truth": true,
+     "why": "These words went from the Resolution into the Preamble."
+    },
+    {
+     "label": "2",
+     "text": "Fraternity – Named – Named",
+     "truth": false,
+     "why": "The Resolution does **not** speak of fraternity. The word stands only in the Preamble."
+    },
+    {
+     "label": "3",
+     "text": "Safeguards for minorities and for backward and tribal areas – Named – Not named",
+     "truth": true,
+     "why": "The Constitution has them in its Articles and Schedules, not in the Preamble."
+    },
+    {
+     "label": "4",
+     "text": "Freedom of vocation, association and action – Named – Not named",
+     "truth": true,
+     "why": "The Preamble names liberty of thought, expression, belief, faith and worship."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Idea",
+    "Objectives Resolution",
+    "Preamble"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The Resolution: justice, social, economic and political; equality of status, of opportunity, and before the law; freedom of thought, expression, belief, faith, worship, vocation, association and action; adequate safeguards for minorities, backward and tribal areas, and depressed and other backward classes.",
+    "basis": "Constituent Assembly Debates, 13 December 1946, https://www.constitutionofindia.net/debates/13-dec-1946/ (paragraph 1.5.10)"
+   },
+   {
+    "claim": "Fraternity in the Preamble.",
+    "basis": "Constitution of India (legislative.gov.in), Preamble",
+    "quote": "FRATERNITY assuring the dignity of the individual"
+   },
+   {
+    "claim": "Liberty in the Preamble.",
+    "basis": "Constitution of India (legislative.gov.in), Preamble",
+    "quote": "LIBERTY of thought, expression, belief, faith and worship"
+   }
+  ]
+ },
+ {
+  "id": "n2-115",
+  "round": 2,
+  "point": "2.6",
+  "plan": "p2-110",
+  "idea": "The Fifth and the Sixth Schedule go back to two proposals of 1947: district councils with law-making power for the hill districts of Assam, an advisory council and protection of land elsewhere.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "In 1947 two sub-committees of the Constituent Assembly reported on the tribal areas. With reference to their proposals, consider the following statements:\n\n1. The hill districts of Assam were to get district councils that could make laws on land and village matters.\n\n2. The tribal areas of the other Provinces were to get district councils with the same powers.\n\n3. In most of the other Provinces a Tribes Advisory Council was to advise on laws about tribal land.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The two Schedules rest on two different ideas: **self-government** by district councils in the hills of Assam, **protection and advice** in the other areas. Both were to protect the **land** of the tribes.\n\n- **Statement 1: correct.** The **Sixth Schedule** follows this proposal of the Sub-Committee led by **Gopinath Bardoloi**. The councils were also to control shifting cultivation (jhum).\n- **Statement 2: not correct.** For them no such councils were proposed. The Province was to govern them, but with **advice** from the tribes.\n- **Statement 3: correct.** The **Fifth Schedule** follows this proposal. On the advice of the council, a law on land was not to apply in a tribal area.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In 1947 two sub-committees of the Constituent Assembly reported on the tribal areas. With reference to their proposals, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The hill districts of Assam were to get district councils that could make laws on land and village matters.",
+     "truth": true,
+     "why": "The **Sixth Schedule** follows this proposal of the Sub-Committee led by **Gopinath Bardoloi**. The councils were also to control shifting cultivation (jhum)."
+    },
+    {
+     "label": "2",
+     "text": "The tribal areas of the other Provinces were to get district councils with the same powers.",
+     "truth": false,
+     "why": "For them no such councils were proposed. The Province was to govern them, but with **advice** from the tribes."
+    },
+    {
+     "label": "3",
+     "text": "In most of the other Provinces a Tribes Advisory Council was to advise on laws about tribal land.",
+     "truth": true,
+     "why": "The **Fifth Schedule** follows this proposal. On the advice of the council, a law on land was not to apply in a tribal area."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The hill districts of Assam are to be autonomous districts with district councils which have powers of legislation over land other than reserved forest, jhum cultivation, village and town committees and village management.",
+    "basis": "Joint Report of the Sub-Committees on Excluded and Partially Excluded Areas, https://www.constitutionofindia.net/committee-report/joint-report-of-the-excluded-and-partially-excluded-areas-other-than-assam-and-the-north-east-frontier-assam-tribal-and-excluded-areas-sub-committee/ (paragraph 9)"
+   },
+   {
+    "claim": "In Provinces other than Assam, excepting the U.P. and the Punjab, a Tribes Advisory Council is recommended; for U.P. and the Punjab an advisory committee.",
+    "basis": "Joint Report of the Sub-Committees on Excluded and Partially Excluded Areas, https://www.constitutionofindia.net/committee-report/joint-report-of-the-excluded-and-partially-excluded-areas-other-than-assam-and-the-north-east-frontier-assam-tribal-and-excluded-areas-sub-committee/ (paragraph 8)"
+   },
+   {
+    "claim": "In matters relating to land, if the Tribes Advisory Council so advises, a law passed by the Provincial Legislature is not to be applied to a Scheduled Area.",
+    "basis": "Joint Report of the Sub-Committees on Excluded and Partially Excluded Areas, https://www.constitutionofindia.net/committee-report/joint-report-of-the-excluded-and-partially-excluded-areas-other-than-assam-and-the-north-east-frontier-assam-tribal-and-excluded-areas-sub-committee/ (paragraph 11)"
+   }
+  ]
+ },
+ {
+  "id": "n2-117",
+  "round": 2,
+  "point": "2.2",
+  "plan": "p2-113",
+  "idea": "The Karachi Resolution of 1931 was an early list of rights; no titles and adult suffrage are now in the Constitution, the end of the death penalty and the right to bear arms are not.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The Congress adopted a resolution on Fundamental Rights at its Karachi session in 1931. Consider the following demands of this resolution:\n\n1. The State shall confer no titles\n\n2. There shall be no capital punishment\n\n3. Every citizen has the right to keep and bear arms\n\n4. The franchise shall be on the basis of universal adult suffrage\n\nHow many of the above are part of the Constitution of India today?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Karachi Resolution joined **civil rights with social and economic aims**, long before Parts III and IV did so. The Constituent Assembly took over much of it, but not everything.\n\n- **Item 1: part of the Constitution.** **Article 18** says so, except for military and academic distinctions.\n- **Item 2: not part of the Constitution.** The Constitution does not forbid it. Article 72 even names the **sentence of death** among the cases in which the President can grant a pardon.\n- **Item 3: not part of the Constitution.** The Constitution gives no such right. Article 19 allows citizens to assemble only peaceably and **without arms**.\n- **Item 4: part of the Constitution.** **Article 326** lays this down for the Lok Sabha and the State Legislative Assemblies.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Congress adopted a resolution on Fundamental Rights at its Karachi session in 1931. Consider the following demands of this resolution:",
+   "ask": "How many of the above are part of the Constitution of India today?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The State shall confer no titles",
+     "truth": true,
+     "why": "**Article 18** says so, except for military and academic distinctions."
+    },
+    {
+     "label": "2",
+     "text": "There shall be no capital punishment",
+     "truth": false,
+     "why": "The Constitution does not forbid it. Article 72 even names the **sentence of death** among the cases in which the President can grant a pardon."
+    },
+    {
+     "label": "3",
+     "text": "Every citizen has the right to keep and bear arms",
+     "truth": false,
+     "why": "The Constitution gives no such right. Article 19 allows citizens to assemble only peaceably and **without arms**."
+    },
+    {
+     "label": "4",
+     "text": "The franchise shall be on the basis of universal adult suffrage",
+     "truth": true,
+     "why": "**Article 326** lays this down for the Lok Sabha and the State Legislative Assemblies."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Points (7), (10), (12) and (13): right to keep and bear arms in accordance with regulations; universal adult suffrage; no titles; no capital punishment.",
+    "basis": "Karachi Resolution, 1931, https://www.constitutionofindia.net/historical-constitution/karachi-resolution-1931/"
+   },
+   {
+    "claim": "No titles.",
+    "basis": "Constitution of India (legislative.gov.in), Article 18(1)",
+    "quote": "No title, not being a military or academic distinction, shall be conferred by the State"
+   },
+   {
+    "claim": "Sentence of death.",
+    "basis": "Constitution of India (legislative.gov.in), Article 72(1)(c)",
+    "quote": "in all cases where the sentence is a sentence of death"
+   },
+   {
+    "claim": "Assembly without arms.",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(1)(b)",
+    "quote": "to assemble peaceably and without arms"
+   },
+   {
+    "claim": "Adult suffrage.",
+    "basis": "Constitution of India (legislative.gov.in), Article 326",
+    "quote": "on the basis of adult suffrage"
+   }
+  ]
+ },
+ {
+  "id": "n2-118",
+  "round": 2,
+  "point": "2.5",
+  "plan": "p2-105",
+  "idea": "The Assembly began within the frame of the Cabinet Mission Plan; the Independence Act left no outside limit.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the powers of the Constituent Assembly of India, consider the following statements:\n\n1. The Cabinet Mission Plan had set a frame for its work, such as a Union with only a few subjects.\n\n2. It was still bound by this frame after 15 August 1947.\n\n3. The British Parliament kept the right to approve the Constitution before it came into force.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Assembly was **called by the British, but it did not stay under them**. It began its work within a plan made by the Cabinet Mission. From 15 August 1947 no outside power could limit it.\n\n- **Statement 1: correct.** The Plan also grouped the Provinces and asked for special majorities on communal issues.\n- **Statement 2: not correct.** The Indian Independence Act, 1947 gave the Assembly the power to make the constitution of the Dominion, **without such a frame**.\n- **Statement 3: not correct.** No approval from London was needed. The Assembly **adopted and enacted** the Constitution in the name of the people of India.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the powers of the Constituent Assembly of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Cabinet Mission Plan had set a frame for its work, such as a Union with only a few subjects.",
+     "truth": true,
+     "why": "The Plan also grouped the Provinces and asked for special majorities on communal issues."
+    },
+    {
+     "label": "2",
+     "text": "It was still bound by this frame after 15 August 1947.",
+     "truth": false,
+     "why": "The Indian Independence Act, 1947 gave the Assembly the power to make the constitution of the Dominion, **without such a frame**."
+    },
+    {
+     "label": "3",
+     "text": "The British Parliament kept the right to approve the Constitution before it came into force.",
+     "truth": false,
+     "why": "No approval from London was needed. The Assembly **adopted and enacted** the Constitution in the name of the people of India."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Union deals with foreign affairs, defence and communications; Provinces are free to form groups; majority of each major community on major communal issues.",
+    "basis": "Cabinet Mission Plan, 16 May 1946, https://www.constitutionofindia.net/historical-constitution/cabinet-mission-plan-cabinet-mission-1946/ (paragraphs 15 and 19)"
+   },
+   {
+    "claim": "The powers of the Legislature of the Dominion shall, for making provision as to the constitution of the Dominion, be exercisable by the Constituent Assembly.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/ (section 8(1))"
+   },
+   {
+    "claim": "No Act of the British Parliament passed on or after the appointed day extends to a new Dominion as part of its law unless it is extended by a law of the Dominion.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/ (section 6(4))"
+   },
+   {
+    "claim": "Enacted by the people in their Constituent Assembly.",
+    "basis": "Constitution of India (legislative.gov.in), Preamble",
+    "quote": "ADOPT, ENACT AND GIVE TO OURSELVES THIS CONSTITUTION"
+   }
+  ]
+ },
+ {
+  "id": "n2-121",
+  "round": 2,
+  "point": "2.7",
+  "plan": "p2-112",
+  "idea": "Ambedkar called satyagraha and civil disobedience the Grammar of Anarchy because, with the Constitution in force, constitutional methods are open.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "In his speech of 25 November 1949 B. R. Ambedkar asked Indians to give up civil disobedience, non-cooperation and satyagraha. He called such methods \"the Grammar of Anarchy\". Which one of the following best gives his reason?",
+  "options": {
+   "a": "These methods had been wrong under British rule too and had delayed the freedom of the country",
+   "b": "Social and economic aims had to wait until political democracy had grown strong in India",
+   "c": "The Constitution should treat every movement of protest against the Government as a crime",
+   "d": "Constitutional methods were now open to reach social and economic aims"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Ambedkar did not judge the methods alone, but the **situation** in which they are used. When no constitutional way was open, there was much to justify unconstitutional methods. **Where constitutional methods are open**, there can be no justification for them. This was his first condition for keeping democracy \"not merely in form, but also in fact\".\n\n- **(a)** He saw \"a great deal of justification\" for them in the time when no other way was left.\n- **(b)** He warned of the opposite: political democracy cannot last without social democracy at its base.\n- **(c)** He asked the people to give them up. He did not ask for a crime in the Constitution, which protects peaceful assembly in Article 19.",
+  "facts": [
+   {
+    "claim": "Ambedkar: when there was no way left for constitutional methods, there was a great deal of justification for unconstitutional methods; but where constitutional methods are open, there can be no justification; these methods are nothing but the Grammar of Anarchy.",
+    "basis": "Constituent Assembly Debates, 25 November 1949, https://www.constitutionofindia.net/debates/25-nov-1949/ (paragraph 11.165.323)"
+   },
+   {
+    "claim": "Ambedkar: political democracy cannot last unless there lies at the base of it social democracy.",
+    "basis": "Constituent Assembly Debates, 25 November 1949, https://www.constitutionofindia.net/debates/25-nov-1949/"
+   },
+   {
+    "claim": "Peaceful assembly.",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(1)(b)",
+    "quote": "to assemble peaceably and without arms"
+   }
+  ]
+ },
+ {
+  "id": "n2-401",
+  "round": 2,
+  "point": "2.2",
+  "plan": "p2-401",
+  "idea": "The demand for guaranteed rights before 1947: the Nehru Report made it, the Simon Commission rejected it, and the idea of dividing them into rights that a court can enforce and rights that it cannot is older than the Constituent Assembly.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Long before independence Indian leaders asked that the constitution of the country should guarantee fundamental rights. With reference to this demand, consider the following statements:\n\n1. The Simon Commission supported the demand for a written declaration of such rights.\n\n2. The Nehru Report of 1928 recommended that such rights be made a part of the future constitution.\n\n3. The idea of dividing these rights into those that a court can enforce and those that it cannot is older than the Constituent Assembly.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The demand is much older than the Constituent Assembly. British bodies at first refused it; the Cabinet Mission of 1946 then saw the need for a **written guarantee**.\n\n- **Statement 1: not correct.** It **rejected** the demand. An abstract declaration, it held, is useless unless there exist \"the will and the means\" to make the rights effective.\n- **Statement 2: correct.** The committee under **Motilal Nehru** wrote that \"our first care\" should be to have these rights guaranteed, in a way that does not permit their withdrawal.\n- **Statement 3: correct.** The **Sapru Committee** wrote of these two classes in its proposals of 1945. The Assembly held its first sitting in December 1946.\n\nThe Sapru Committee found it difficult to say which right belongs to which class and left the matter to the makers of the constitution. In the Constitution the Fundamental Rights can be enforced by the courts, while the Directive Principles \"shall not be enforceable by any court\" (Article 37).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Long before independence Indian leaders asked that the constitution of the country should guarantee fundamental rights. With reference to this demand, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Simon Commission supported the demand for a written declaration of such rights.",
+     "truth": false,
+     "why": "It **rejected** the demand. An abstract declaration, it held, is useless unless there exist \"the will and the means\" to make the rights effective."
+    },
+    {
+     "label": "2",
+     "text": "The Nehru Report of 1928 recommended that such rights be made a part of the future constitution.",
+     "truth": true,
+     "why": "The committee under **Motilal Nehru** wrote that \"our first care\" should be to have these rights guaranteed, in a way that does not permit their withdrawal."
+    },
+    {
+     "label": "3",
+     "text": "The idea of dividing these rights into those that a court can enforce and those that it cannot is older than the Constituent Assembly.",
+     "truth": true,
+     "why": "The **Sapru Committee** wrote of these two classes in its proposals of 1945. The Assembly held its first sitting in December 1946."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Simon Commission rejected the demand on the plea that an abstract declaration was useless unless there existed \"the will and the means to make them effective\"",
+    "basis": "Kesavananda Bharati v. State of Kerala (24 April 1973), https://indiankanoon.org/doc/257876/, paragraph 684 (history of the demand, told in one of the opinions)"
+   },
+   {
+    "claim": "The Nehru Committee incorporated a provision for the enumeration of such rights in its report of 1928 and recommended their adoption as a part of the future Constitution",
+    "basis": "Kesavananda Bharati v. State of Kerala (24 April 1973), https://indiankanoon.org/doc/257876/, paragraph 684"
+   },
+   {
+    "claim": "The report said that the first care should be to have the Fundamental Rights guaranteed in a manner which will not permit their withdrawal under any circumstances",
+    "basis": "Minerva Mills Ltd. v. Union of India (31 July 1980), https://indiankanoon.org/doc/1939993/, judgment of the majority, which quotes pages 89 and 90 of the report"
+   },
+   {
+    "claim": "The Sapru Committee in its proposals of 1945 saw the rights as falling in two classes, one justiciable and the other not; it felt difficulty in dividing them and left the issue to the Constitution-making body",
+    "basis": "Minerva Mills Ltd. v. Union of India (31 July 1980), https://indiankanoon.org/doc/1939993/, judgment of Bhagwati J. (page 321 of the report); the same in Kesavananda Bharati v. State of Kerala (24 April 1973), https://indiankanoon.org/doc/257876/, paragraph 684"
+   },
+   {
+    "claim": "The explanatory part of the Sapru report dealt with the division into justiciable and non-justiciable rights, and asked the future drafters of the Constitution to look at it",
+    "basis": "Sapru Committee Report, 1945, introduction of the page, https://www.constitutionofindia.net/historical-constitution/sapru-committee-report-sir-tej-bahadur-sapru-1945/"
+   },
+   {
+    "claim": "The Cabinet Mission in 1946 recognised the need for a written guarantee of Fundamental Rights",
+    "basis": "Kesavananda Bharati v. State of Kerala (24 April 1973), https://indiankanoon.org/doc/257876/, paragraph 685"
+   },
+   {
+    "claim": "The Constituent Assembly held its first sitting in December 1946",
+    "basis": "NCERT, Indian Constitution at Work (Class XI), chapter 1"
+   },
+   {
+    "claim": "The Directive Principles are not enforceable by any court",
+    "basis": "Constitution of India (legislative.gov.in), Article 37",
+    "quote": "shall not be enforceable by any court"
+   }
+  ]
+ },
+ {
+  "id": "n2-801",
+  "round": 2,
+  "point": "2.8",
+  "plan": "p2-801",
+  "idea": "A clause on due process would have let judges ask whether a law is good, and not only whether the legislature had the power to make it; the words chosen instead are those of the Constitution of Japan.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "For the Article on life and personal liberty, the Constituent Assembly chose \"procedure established by law\" and rejected \"due process of law\". Consider the following statements:\n\n1. The words that it chose came from the Constitution of the United States of America.\n\n2. As Dr. Ambedkar explained it, a clause on due process would let judges ask also whether a law is good.\n\n3. Without such a clause, no court could declare a law void on the ground that the legislature had no power to make it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The debate was about **how far** a court may go when it examines a law. That a court may ask whether the legislature had the power was clear in any case.\n\n- **Statement 1: not correct.** The Constitution of the United States speaks of \"due process of law\". The words \"procedure established by law\" stand in Article 31 of the Constitution of Japan of 1946.\n- **Statement 2: correct.** Judges would then examine more than the power of the legislature. Dr. Ambedkar saw dangers on both sides and left the decision to the House.\n- **Statement 3: not correct.** In a federal constitution the courts can always examine this. It does not depend on a clause on due process.\n\nThe Assembly voted on 13 December 1948. Since the Maneka Gandhi case of 1978 the Supreme Court has asked that the procedure in the law must also be fair, just and reasonable.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "For the Article on life and personal liberty, the Constituent Assembly chose \"procedure established by law\" and rejected \"due process of law\". Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The words that it chose came from the Constitution of the United States of America.",
+     "truth": false,
+     "why": "The Constitution of the United States speaks of \"due process of law\". The words \"procedure established by law\" stand in Article 31 of the Constitution of Japan of 1946."
+    },
+    {
+     "label": "2",
+     "text": "As Dr. Ambedkar explained it, a clause on due process would let judges ask also whether a law is good.",
+     "truth": true,
+     "why": "Judges would then examine more than the power of the legislature. Dr. Ambedkar saw dangers on both sides and left the decision to the House."
+    },
+    {
+     "label": "3",
+     "text": "Without such a clause, no court could declare a law void on the ground that the legislature had no power to make it.",
+     "truth": false,
+     "why": "In a federal constitution the courts can always examine this. It does not depend on a clause on due process."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 31 of the Constitution of Japan forbids to take life or liberty \"except according to procedure established by law\"",
+    "basis": "Constitution of Japan, 1946, https://www.constituteproject.org/constitution/Japan_1946, Article 31"
+   },
+   {
+    "claim": "The Constitution of the United States says \"without due process of law\"",
+    "basis": "Constitution of the United States of America, Fourteenth Amendment, section 1, https://www.archives.gov/milestone-documents/14th-amendment"
+   },
+   {
+    "claim": "Dr. Ambedkar: with the clause the judiciary could question a law \"also on the ground whether the law was good law\"; he left the matter to the House; the amendments for due process were rejected on that day",
+    "basis": "Constituent Assembly Debates, 13 December 1948, https://www.constitutionofindia.net/debates/13-dec-1948/, speech of Dr. B.R. Ambedkar"
+   },
+   {
+    "claim": "Dr. Ambedkar: every law in a federal constitution is always subject to examination by the judiciary from the point of view of the authority of the legislature",
+    "basis": "Constituent Assembly Debates, 13 December 1948, https://www.constitutionofindia.net/debates/13-dec-1948/, speech of Dr. B.R. Ambedkar"
+   },
+   {
+    "claim": "Article 21 has the words \"procedure established by law\"",
+    "basis": "Constitution of India (legislative.gov.in), Article 21",
+    "quote": "except according to procedure established by law"
+   },
+   {
+    "claim": "The procedure must be fair, just and reasonable",
+    "basis": "Maneka Gandhi v. Union of India, Supreme Court, 25 January 1978, https://indiankanoon.org/doc/1766147/"
+   }
+  ]
+ },
+ {
+  "id": "n2-802",
+  "round": 2,
+  "point": "2.3",
+  "plan": "p2-805",
+  "idea": "After the Partition the same Constituent Assembly went on, without the members from the areas that fell under Pakistan; when it signed the Constitution on 24 January 1950, most Articles were not yet in force.",
+  "note": "k2-4",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Constituent Assembly of India after the Partition, consider the following statements:\n\n1. The people of India elected a new Assembly directly.\n\n2. Members elected from territories which fell under Pakistan ceased to be members.\n\n3. When its members signed the Constitution on 24 January 1950, most Articles were not yet in force.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There is only one correct statement.",
+   "c": "There are two correct statements, that include statement 1.",
+   "d": "There are two correct statements, that are statements 2 and 3."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "One and the same Assembly began the work before the Partition and finished it after. To **adopt**, to **sign** and to **bring into force** are three different steps.\n\n- **Statement 1: not correct.** The Assembly that had met since December 1946 went on with its work. The Provincial Legislative Assemblies had elected its members from the Provinces, and the people never elected it directly.\n- **Statement 2: correct.** This was a consequence of the Partition. The number of members fell to 299.\n- **Statement 3: correct.** Sixteen Articles had come into force on 26 November 1949. All the others came into force on 26 January 1950, two days after the signing.\n\nOn 24 January 1950, 284 members signed. The signing did not decide the date: Article 394 of the Constitution itself names 26 January 1950 as its commencement.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Constituent Assembly of India after the Partition, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The people of India elected a new Assembly directly.",
+     "truth": false,
+     "why": "The Assembly that had met since December 1946 went on with its work. The Provincial Legislative Assemblies had elected its members from the Provinces, and the people never elected it directly."
+    },
+    {
+     "label": "2",
+     "text": "Members elected from territories which fell under Pakistan ceased to be members.",
+     "truth": true,
+     "why": "This was a consequence of the Partition. The number of members fell to 299."
+    },
+    {
+     "label": "3",
+     "text": "When its members signed the Constitution on 24 January 1950, most Articles were not yet in force.",
+     "truth": true,
+     "why": "Sixteen Articles had come into force on 26 November 1949. All the others came into force on 26 January 1950, two days after the signing."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "count": 1
+    },
+    "c": {
+     "1": true,
+     "count": 2
+    },
+    "d": {
+     "2": true,
+     "3": true,
+     "count": 2
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Members elected from territories which fell under Pakistan ceased to be members; the number was reduced to 299; 284 members signed on 24 January 1950",
+    "basis": "NCERT, Indian Constitution at Work (Class XI), chapter 1, https://ncert.nic.in/textbook/pdf/keps201.pdf, Composition of the Constituent Assembly"
+   },
+   {
+    "claim": "The Assembly first met on 9 December 1946 and reassembled after Independence; its members had been chosen by the members of the Provincial Legislative Assemblies",
+    "basis": "NCERT, Indian Constitution at Work (Class XI), chapter 1, https://ncert.nic.in/textbook/pdf/keps201.pdf, Composition of the Constituent Assembly"
+   },
+   {
+    "claim": "A few Articles came into force at once, the remaining provisions on 26 January 1950",
+    "basis": "Constitution of India (legislative.gov.in), Article 394",
+    "quote": "the remaining provisions of this Constitution shall come into force"
+   }
+  ]
+ },
+ {
+  "id": "n2-803",
+  "round": 2,
+  "point": "2.8",
+  "plan": "p2-803",
+  "idea": "The concurrent list has a model in Australia, the setting aside of Fundamental Rights in an emergency in the Weimar Constitution, the nominated members of an upper House in Ireland, the joint sitting in Australia.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Many provisions of the Constitution of India had a parallel in older constitutions. Consider the following pairs:\n\n|  | Provision in the Constitution of India | An older constitution that already had such a provision |\n| --- | --- | --- |\n| 1. | Subjects on which both the Union and the States can make laws | Australia |\n| 2. | A fixed number of nominated members in an upper House most of whose members are elected | United States of America |\n| 3. | Setting Fundamental Rights aside for a time when public safety is in danger | Germany (Weimar Constitution of 1919) |\n| 4. | A joint sitting to settle a disagreement between the two Houses of Parliament | Australia |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The makers of the Constitution compared many constitutions, and changed what they took so that it suited India.\n\n- **Pair 1: correct.** Dr. Ambedkar himself compared the two: like the Australian Constitution, the Draft had a long list of such subjects.\n- **Pair 2: not correct.** The Senate of the United States has no such members. The Constitution of Ireland has them: eleven of the sixty members of its Senate are nominated.\n- **Pair 3: correct.** Article 48 of the Weimar Constitution let the President of Germany suspend certain Fundamental Rights for a time, if public safety and order were seriously disturbed or in danger.\n- **Pair 4: correct.** Section 57 of the Constitution of Australia lets the Senate and the House of Representatives sit and vote together on a disputed Bill.\n\nIn India the four provisions are in the Concurrent List and in Articles 80, 359 and 108. In Australia the joint sitting comes only after both Houses have been dissolved and newly elected; in India no election is needed.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Many provisions of the Constitution of India had a parallel in older constitutions. Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Subjects on which both the Union and the States can make laws – Australia",
+     "truth": true,
+     "why": "Dr. Ambedkar himself compared the two: like the Australian Constitution, the Draft had a long list of such subjects."
+    },
+    {
+     "label": "2",
+     "text": "A fixed number of nominated members in an upper House most of whose members are elected – United States of America",
+     "truth": false,
+     "why": "The Senate of the United States has no such members. The Constitution of Ireland has them: eleven of the sixty members of its Senate are nominated."
+    },
+    {
+     "label": "3",
+     "text": "Setting Fundamental Rights aside for a time when public safety is in danger – Germany (Weimar Constitution of 1919)",
+     "truth": true,
+     "why": "Article 48 of the Weimar Constitution let the President of Germany suspend certain Fundamental Rights for a time, if public safety and order were seriously disturbed or in danger."
+    },
+    {
+     "label": "4",
+     "text": "A joint sitting to settle a disagreement between the two Houses of Parliament – Australia",
+     "truth": true,
+     "why": "Section 57 of the Constitution of Australia lets the Senate and the House of Representatives sit and vote together on a disputed Bill."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Provision in the Constitution of India",
+    "An older constitution that already had such a provision"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Like the Australian Constitution, the Draft had a long list of subjects for concurrent powers of legislation",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/, speech of Dr. B.R. Ambedkar, paragraph 7.48.215"
+   },
+   {
+    "claim": "The Senate of Ireland has sixty members: eleven nominated and forty-nine elected",
+    "basis": "Constitution of Ireland, 1937, https://www.irishstatutebook.ie/eli/cons/en/html, Article 18.1"
+   },
+   {
+    "claim": "The Senate of the United States is composed of two Senators from each State",
+    "basis": "Constitution of the United States of America, Article I, section 3, and Seventeenth Amendment, https://www.archives.gov/founding-docs/constitution-transcript"
+   },
+   {
+    "claim": "The President of Germany could suspend certain Fundamental Rights for a time",
+    "basis": "Weimar Constitution, 1919, https://www.1000dokumente.de/index.html?c=dokument_de&dokument=0002_wrv&object=translation&l=en, Article 48"
+   },
+   {
+    "claim": "A joint sitting of the Senate and of the House of Representatives, after both have been dissolved and the Houses still disagree",
+    "basis": "Constitution of Australia, https://www.constituteproject.org/constitution/Australia_1985, section 57"
+   },
+   {
+    "claim": "Twelve members of the Council of States are nominated by the President",
+    "basis": "Constitution of India (legislative.gov.in), Article 80(1)",
+    "quote": "twelve members to be nominated by the President"
+   },
+   {
+    "claim": "The President may suspend the right to move a court for the enforcement of rights in Part III",
+    "basis": "Constitution of India (legislative.gov.in), Article 359(1)",
+    "quote": "the President may by order declare that the right to move any court"
+   },
+   {
+    "claim": "The Houses can be summoned to meet in a joint sitting",
+    "basis": "Constitution of India (legislative.gov.in), Article 108(1)",
+    "quote": "in a joint sitting for the purpose of deliberating and voting"
+   }
+  ]
+ }
+]

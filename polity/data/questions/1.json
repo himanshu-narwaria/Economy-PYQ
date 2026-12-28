@@ -1,0 +1,2661 @@
+[
+ {
+  "id": "n1-1",
+  "point": "1.2",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nAfter the Charter Act of 1833, the governments of Madras and Bombay normally could not make laws for their own territories any more.\n\n**Statement II:**  \nThe Charter Act of 1833 brought the power to make laws for British India together in the hands of the Governor-General in Council.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The Act of 1833 was the **high point of centralisation**: one law-maker for the whole of British India. Because this power went to the Governor-General in Council, Madras and Bombay lost theirs, except for urgent cases. So Statement II explains Statement I.\n\n- **Statement I: correct.** Until then each of them had made its own regulations. Now they sent drafts of laws to the Governor-General in Council. They could make a law themselves only in an **urgent case**, and only until he had decided on it.\n- **Statement II: correct.** His Council made laws, now called Acts, for all the territories of the Company and for all persons in them.\n\nThe tide turned in 1861: the Indian Councils Act gave law-making power back to Madras and Bombay.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "After the Charter Act of 1833, the governments of Madras and Bombay normally could not make laws for their own territories any more.",
+     "truth": true,
+     "why": "Until then each of them had made its own regulations. Now they sent drafts of laws to the Governor-General in Council. They could make a law themselves only in an **urgent case**, and only until he had decided on it."
+    },
+    {
+     "label": "2",
+     "text": "The Charter Act of 1833 brought the power to make laws for British India together in the hands of the Governor-General in Council.",
+     "truth": true,
+     "why": "His Council made laws, now called Acts, for all the territories of the Company and for all persons in them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Act of 1833 vested the legislative power exclusively in the Governor-General in Council; the Presidency governments could only submit drafts or projects of laws.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "Section 59 of the Act of 1833: a Governor in Council may make or suspend regulations or laws only in cases of urgent necessity, and only until the decision of the Governor-General in Council is signified.",
+    "basis": "Government of India Act, 1833, section 59, in P. Mukherji, Indian Constitutional Documents, https://archive.org/stream/indianconstituti00mukeuoft/indianconstituti00mukeuoft_djvu.txt"
+   },
+   {
+    "claim": "Laws made under the Act of 1833 were called Acts and took the place of the regulations.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "The Act of 1861 restored the power of legislation to Madras and Bombay.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   }
+  ]
+ },
+ {
+  "id": "n1-2",
+  "point": "1.1",
+  "stem": "Consider the following information:\n\n|  | Act | New members of the Governor-General's council for making laws | What the council could do |\n| --- | --- | --- | --- |\n| 1. | Charter Act, 1853 | Judges, and officers named by the governments of the provinces | Meet in public |\n| 2. | Indian Councils Act, 1861 | Persons nominated by the Governor-General, at least half of them non-officials | Discuss the yearly budget and ask questions |\n| 3. | Indian Councils Act, 1909 | Elected members beside the nominated ones | Discuss the yearly budget and matters of public interest |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Two things grew at different speeds: **who sat** in the council and **what it could do**. In 1861 non-officials came in, but the council lost the freedom to question the Government.\n\n- **Row 1: correct.** Two judges and four officers from Bengal, Madras, Bombay and the North-Western Provinces were added, and the sittings were made public.\n- **Row 2: not correct.** The members are right, the power is not. The Council of 1853 had asked the Government awkward questions, so the Act of 1861 **limited the new one strictly to making laws**. The Act of 1892 first allowed the budget to be discussed.\n- **Row 3: correct.** This Act itself says that the councils shall include elected members. It ordered rules for the discussion of the budget and of any matter of general public interest.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Charter Act, 1853 – Judges, and officers named by the governments of the provinces – Meet in public",
+     "truth": true,
+     "why": "Two judges and four officers from Bengal, Madras, Bombay and the North-Western Provinces were added, and the sittings were made public."
+    },
+    {
+     "label": "2",
+     "text": "Indian Councils Act, 1861 – Persons nominated by the Governor-General, at least half of them non-officials – Discuss the yearly budget and ask questions",
+     "truth": false,
+     "why": "The members are right, the power is not. The Council of 1853 had asked the Government awkward questions, so the Act of 1861 **limited the new one strictly to making laws**. The Act of 1892 first allowed the budget to be discussed."
+    },
+    {
+     "label": "3",
+     "text": "Indian Councils Act, 1909 – Elected members beside the nominated ones – Discuss the yearly budget and matters of public interest",
+     "truth": true,
+     "why": "This Act itself says that the councils shall include elected members. It ordered rules for the discussion of the budget and of any matter of general public interest."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Act",
+    "New members of the Governor-General's council for making laws",
+    "What the council could do"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "1853: legislative members were the Chief Justice of Bengal, another judge and four paid representatives of Bengal, Madras, Bombay and the North-Western Provinces; sittings were public.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "1861: six to twelve additional members nominated by the Governor-General, not less than half non-official; functions limited strictly to legislation, after the earlier council had asked questions about measures of the Government.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "1892: rules could allow discussion of the annual financial statement and the asking of questions, which the Act of 1861 had not allowed.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "1909: councils shall include members nominated and also members elected; rules for discussing the financial statement and any matter of general public interest.",
+    "basis": "Indian Councils Act, 1909, https://www.constitutionofindia.net/historical-constitution/indian-councils-act-1909/ (sections 1 and 5)"
+   }
+  ]
+ },
+ {
+  "id": "n1-3",
+  "point": "1.2",
+  "stem": "With reference to the control of the East India Company's rule from London, consider the following statements:\n\n1. Under Pitt's India Act, 1784, the Board of Control could change an order that the Directors of the Company wished to send to India.\n\n2. Pitt's India Act, 1784 gave the Board of Control the power to appoint the Company's officers in India.\n\n3. The double control by the Directors and the Board ended with the Charter Act of 1833.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "From 1784 to 1858 India had a **double government**: the Directors of the Company ruled, and the Board of Control, appointed by the King, watched and corrected them.\n\n- **Statement 1: correct.** The Board could approve, disapprove or change the dispatches on civil and military government and revenue, and the Directors had to obey.\n- **Statement 2: not correct.** The Board had **no patronage**, that is, no power to give posts. Appointments stayed with the Directors until the Charter Act of 1853 took them away.\n- **Statement 3: not correct.** In 1833 the Company lost its trade but kept its rule, under the same double government. The Act of 1858 ended it.\n\nIn 1858 one Secretary of State, helped by a Council of 15, took the place of both.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the control of the East India Company's rule from London, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under Pitt's India Act, 1784, the Board of Control could change an order that the Directors of the Company wished to send to India.",
+     "truth": true,
+     "why": "The Board could approve, disapprove or change the dispatches on civil and military government and revenue, and the Directors had to obey."
+    },
+    {
+     "label": "2",
+     "text": "Pitt's India Act, 1784 gave the Board of Control the power to appoint the Company's officers in India.",
+     "truth": false,
+     "why": "The Board had **no patronage**, that is, no power to give posts. Appointments stayed with the Directors until the Charter Act of 1853 took them away."
+    },
+    {
+     "label": "3",
+     "text": "The double control by the Directors and the Board ended with the Charter Act of 1833.",
+     "truth": false,
+     "why": "In 1833 the Company lost its trade but kept its rule, under the same double government. The Act of 1858 ended it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Board might approve, disapprove or modify the dispatches; the Directors had to obey its orders.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "The Board of Control had no patronage; the Act of 1853 took patronage from the Court of Directors.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "In 1833 the Company kept its administrative and political powers under the system of double government.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "The Act of 1858 put the Secretary of State in place of the Company and the Board of Control, with a Council of fifteen.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   }
+  ]
+ },
+ {
+  "id": "n1-4",
+  "point": "1.2",
+  "stem": "Consider the following statements about the Regulating Act, 1773:\n\n1. The Governor-General of Bengal could set aside a decision taken by the majority of his Council.\n\n2. The governments of Madras and Bombay normally needed the consent of the Governor-General and Council before they began a war with an Indian ruler.\n\n3. Regulations that the Governor-General and Council made for Fort William had no force until they were registered in the Supreme Court.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that are statements 1 and 2.",
+   "c": "There is only one correct statement.",
+   "d": "There are two correct statements, that are statements 2 and 3."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Act created a Governor-General but **tied his hands**: his Council could outvote him, and the new Supreme Court at Calcutta could refuse his regulations.\n\n- **Statement 1: not correct.** He was **bound by the majority**. He had a casting vote only when the votes were equal.\n- **Statement 2: correct.** The same was true of treaties. The exceptions were an emergency and special orders from the Company.\n- **Statement 3: correct.** The Court had to agree and register them. So a court could stop the Government's regulations.\n\nThe Act of 1784 cut the Council from four members to three. With his own vote and the casting vote, the Governor-General then needed the support of only one member.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about the Regulating Act, 1773:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Governor-General of Bengal could set aside a decision taken by the majority of his Council.",
+     "truth": false,
+     "why": "He was **bound by the majority**. He had a casting vote only when the votes were equal."
+    },
+    {
+     "label": "2",
+     "text": "The governments of Madras and Bombay normally needed the consent of the Governor-General and Council before they began a war with an Indian ruler.",
+     "truth": true,
+     "why": "The same was true of treaties. The exceptions were an emergency and special orders from the Company."
+    },
+    {
+     "label": "3",
+     "text": "Regulations that the Governor-General and Council made for Fort William had no force until they were registered in the Supreme Court.",
+     "truth": true,
+     "why": "The Court had to agree and register them. So a court could stop the Government's regulations."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "2": true,
+     "3": true,
+     "count": 2
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Governor-General and Council were bound by the votes of the majority; the Governor-General had a casting vote in an equal division.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "Madras and Bombay could not commence hostilities or conclude treaties without previous consent, except in imminent necessity or under special orders of the Company.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "Rules and regulations were not valid until registered and published in the Supreme Court with its assent.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "The Act of 1784 reduced the Governor-General's council to three members and gave him a casting vote.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   }
+  ]
+ },
+ {
+  "id": "n1-5",
+  "point": "1.3",
+  "stem": "Many parts of the Constitution of India came from the Government of India Act, 1935. Consider the following:\n\n1. Three lists of subjects for law-making\n\n2. The power of the head of the State to give a subject found in no list to the Centre or to a Province\n\n3. A second chamber at the Centre that is never dissolved, but renewed by one-third at a time\n\n4. A proclamation to take over the government of a unit when it cannot be carried on as the constitutional law requires\n\nWhich of the above are found both in the Act of 1935 and in the Constitution of India?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2, 3 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The makers of the Constitution kept much of the **machinery** of the Act of 1935 but moved the last word from a British head to elected bodies. The residuary subjects show this best.\n\n- **Item 1: in both.** The Act had a Federal, a Provincial and a Concurrent List. The Seventh Schedule has the Union, State and Concurrent Lists.\n- **Item 2: not in both.** Only the Act had it: the **Governor-General** decided by a notification. Under Article 248 such subjects belong to Parliament.\n- **Item 3: in both.** The Council of State was planned like this in the Act. The Rajya Sabha works like this under Article 83.\n- **Item 4: in both.** Section 93 let a Governor do this in his Province. Article 356 lets the President do it in a State.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Many parts of the Constitution of India came from the Government of India Act, 1935. Consider the following:",
+   "ask": "Which of the above are found both in the Act of 1935 and in the Constitution of India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Three lists of subjects for law-making",
+     "truth": true,
+     "why": "The Act had a Federal, a Provincial and a Concurrent List. The Seventh Schedule has the Union, State and Concurrent Lists."
+    },
+    {
+     "label": "2",
+     "text": "The power of the head of the State to give a subject found in no list to the Centre or to a Province",
+     "truth": false,
+     "why": "Only the Act had it: the **Governor-General** decided by a notification. Under Article 248 such subjects belong to Parliament."
+    },
+    {
+     "label": "3",
+     "text": "A second chamber at the Centre that is never dissolved, but renewed by one-third at a time",
+     "truth": true,
+     "why": "The Council of State was planned like this in the Act. The Rajya Sabha works like this under Article 83."
+    },
+    {
+     "label": "4",
+     "text": "A proclamation to take over the government of a unit when it cannot be carried on as the constitutional law requires",
+     "truth": true,
+     "why": "Section 93 let a Governor do this in his Province. Article 356 lets the President do it in a State."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 18(4): the Council of State is a permanent body; one-third retire every third year.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/"
+   },
+   {
+    "claim": "Section 93: a Governor may by Proclamation take over when the government of the Province cannot be carried on under the Act.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/"
+   },
+   {
+    "claim": "Sections 100 and 104: three lists; the Governor-General may by public notification empower either legislature on a matter not enumerated.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/"
+   },
+   {
+    "claim": "Parliament has exclusive power over any matter not in the Concurrent or State List.",
+    "basis": "Constitution of India (legislative.gov.in), Article 248",
+    "quote": "with respect to any matter not enumerated in the Concurrent List or State List"
+   },
+   {
+    "claim": "The Rajya Sabha is not subject to dissolution.",
+    "basis": "Constitution of India (legislative.gov.in), Article 83(1)",
+    "quote": "The Council of States shall not be subject to dissolution"
+   },
+   {
+    "claim": "The President may act when the government of a State cannot be carried on in accordance with the Constitution.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(1)",
+    "quote": "cannot be carried on in accordance with the provisions of this Constitution"
+   }
+  ]
+ },
+ {
+  "id": "n1-6",
+  "point": "1.4",
+  "stem": "'X' and 'Y' discuss the Cabinet Mission Plan of 16 May 1946.\n\n'X' says: \"The Plan accepted the demand for a separate sovereign Pakistan, because it allowed Provinces to form Groups with their own legislatures and governments.\"\n\n'Y' says: \"The Plan kept one Union of India. The Union was to deal with foreign affairs, defence and communications, and the other subjects were left to the units.\"\n\nWhich one of the following is correct?",
+  "options": {
+   "a": "'X' is right, because each Group could leave the Union after ten years and become a sovereign State",
+   "b": "'Y' is right, because the Groups were to work inside one Union that had a few subjects",
+   "c": "'X' is right about the Groups, because each Group was to run foreign affairs and defence for itself",
+   "d": "Both are wrong, because the Plan gave the Union all subjects that were not named, as the Constitution does today"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Plan **rejected a separate Pakistan**, both a larger and a smaller one. It offered a loose federation instead: a Union for foreign affairs, defence and communications, with the other subjects and the **residuary powers in the Provinces**. A Group was only a set of Provinces that ran some provincial subjects together. So 'Y' is right.\n\n- **(a)** After ten years a Province could ask that the terms of the constitution be looked at again. A Province could also leave its Group. Neither was a right of a Group to leave the Union.\n- **(c)** Foreign affairs and defence were Union subjects.\n- **(d)** The residuary powers were to be with the Provinces. In the Constitution they are with Parliament (Article 248).",
+  "facts": [
+   {
+    "claim": "The Union should deal with Foreign Affairs, Defence and Communications; all other subjects and all residuary powers should vest in the Provinces; Provinces should be free to form Groups.",
+    "basis": "Cabinet Mission Plan, 16 May 1946, https://www.constitutionofindia.net/historical-constitution/cabinet-mission-plan-cabinet-mission-1946/ (paragraph 15)"
+   },
+   {
+    "claim": "The Plan rejected both a larger and a smaller sovereign Pakistan.",
+    "basis": "Cabinet Mission Plan, 16 May 1946, https://www.constitutionofindia.net/historical-constitution/cabinet-mission-plan-cabinet-mission-1946/"
+   },
+   {
+    "claim": "A Province could call for a reconsideration of the terms of the constitution after ten years, and could leave its Group after the first general election.",
+    "basis": "Cabinet Mission Plan, 16 May 1946, https://www.constitutionofindia.net/historical-constitution/cabinet-mission-plan-cabinet-mission-1946/ (paragraphs 15 and 19)"
+   },
+   {
+    "claim": "Residuary power belongs to Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 248",
+    "quote": "with respect to any matter not enumerated in the Concurrent List or State List"
+   }
+  ]
+ },
+ {
+  "id": "n1-7",
+  "point": "1.4",
+  "stem": "With reference to the Indian Independence Act, 1947, consider the following statements:\n\n1. An Act passed by the British Parliament after 15 August 1947 would apply to India unless the Indian legislature repealed it.\n\n2. The Constituent Assembly of India was also to use the powers of the legislature of the new Dominion.\n\n3. The rights that the British Crown had over the Indian States passed to the Dominion of India.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act gave **full** law-making power to two new Dominions and ended British responsibility for governing them. The Crown's rights over the princely States simply ended; no one inherited them.\n\n- **Statement 1: not correct.** It was the other way round. Such an Act applied only if a law of the Dominion's own legislature **extended** it.\n- **Statement 2: correct.** Section 8 gave it both tasks: to make the constitution and, for the time being, ordinary laws.\n- **Statement 3: not correct.** The suzerainty of the Crown and its treaties with the rulers **lapsed**. The States could then accede to either Dominion.\n\nUntil the new constitution was ready, India was governed as nearly as possible under the Government of India Act, 1935.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Indian Independence Act, 1947, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An Act passed by the British Parliament after 15 August 1947 would apply to India unless the Indian legislature repealed it.",
+     "truth": false,
+     "why": "It was the other way round. Such an Act applied only if a law of the Dominion's own legislature **extended** it."
+    },
+    {
+     "label": "2",
+     "text": "The Constituent Assembly of India was also to use the powers of the legislature of the new Dominion.",
+     "truth": true,
+     "why": "Section 8 gave it both tasks: to make the constitution and, for the time being, ordinary laws."
+    },
+    {
+     "label": "3",
+     "text": "The rights that the British Crown had over the Indian States passed to the Dominion of India.",
+     "truth": false,
+     "why": "The suzerainty of the Crown and its treaties with the rulers **lapsed**. The States could then accede to either Dominion."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 6(4): no Act of the UK Parliament passed on or after the appointed day extends to a Dominion unless extended by a law of its legislature.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/"
+   },
+   {
+    "claim": "Section 8(1) and (2)(e): the Constituent Assembly exercises the powers of the legislature of the Dominion.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/"
+   },
+   {
+    "claim": "Section 7(1)(b): the suzerainty of His Majesty over the Indian States lapses, and with it all treaties and agreements.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/"
+   },
+   {
+    "claim": "Section 2(4): nothing prevents the accession of Indian States to either Dominion. Section 8(2): government as nearly as may be under the Act of 1935.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/"
+   }
+  ]
+ },
+ {
+  "id": "n1-8",
+  "point": "1.4",
+  "stem": "Consider the following pairs:\n\n|  | Plan | What it said about making India's constitution |\n| --- | --- | --- |\n| 1. | August Offer, 1940 | After the war, a body that represents the main elements of India's national life would frame it. |\n| 2. | Cripps' proposals, 1942 | All adults would elect the constitution-making body directly. |\n| 3. | Cabinet Mission Plan, 1946 | Members would be elected by the Provincial Legislative Assemblies. |\n| 4. | Plan of 3 June 1947 | The Constituent Assembly already at work would be dissolved. |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Follow one thread through the plans: **who chooses the makers of the constitution?** In 1942 and in 1946 the answer was the provincial legislatures, not the voters directly.\n\n- **Pair 1: correct.** The offer also agreed that this should be primarily the responsibility of Indians themselves.\n- **Pair 2: not correct.** The lower houses of the **provincial legislatures** would elect it, by proportional representation.\n- **Pair 3: correct.** The Mission called adult franchise the most satisfactory method, but it would have taken too long.\n- **Pair 4: not correct.** It went on with its work. A new, separate Assembly was planned for the areas that did not wish to take part in it.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "August Offer, 1940 – After the war, a body that represents the main elements of India's national life would frame it.",
+     "truth": true,
+     "why": "The offer also agreed that this should be primarily the responsibility of Indians themselves."
+    },
+    {
+     "label": "2",
+     "text": "Cripps' proposals, 1942 – All adults would elect the constitution-making body directly.",
+     "truth": false,
+     "why": "The lower houses of the **provincial legislatures** would elect it, by proportional representation."
+    },
+    {
+     "label": "3",
+     "text": "Cabinet Mission Plan, 1946 – Members would be elected by the Provincial Legislative Assemblies.",
+     "truth": true,
+     "why": "The Mission called adult franchise the most satisfactory method, but it would have taken too long."
+    },
+    {
+     "label": "4",
+     "text": "Plan of 3 June 1947 – The Constituent Assembly already at work would be dissolved.",
+     "truth": false,
+     "why": "It went on with its work. A new, separate Assembly was planned for the areas that did not wish to take part in it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Plan",
+    "What it said about making India's constitution"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "August Offer: a body representative of the principal elements in India's national life after the war; framing primarily the responsibility of Indians themselves.",
+    "basis": "August Offer, statement in the House of Commons, 8 August 1940, https://api.parliament.uk/historic-hansard/commons/1940/aug/08/india-constitution"
+   },
+   {
+    "claim": "Cripps: the lower houses of the provincial legislatures as a single electoral college, by proportional representation.",
+    "basis": "Draft Declaration of 30 March 1942, http://www.ibiblio.org/pha/policy/1942/420330a.html"
+   },
+   {
+    "claim": "Cabinet Mission: election on adult franchise would be the most satisfactory but would lead to unacceptable delay, so the Provincial Legislative Assemblies elect.",
+    "basis": "Cabinet Mission Plan, 16 May 1946, https://www.constitutionofindia.net/historical-constitution/cabinet-mission-plan-cabinet-mission-1946/ (paragraph 18)"
+   },
+   {
+    "claim": "3 June 1947: no intention to interrupt the work of the existing Constituent Assembly; a new and separate one for areas that decide not to participate.",
+    "basis": "Statement of 3 June 1947 in the House of Commons, https://api.parliament.uk/historic-hansard/commons/1947/jun/03/india-transfer-of-power"
+   }
+  ]
+ },
+ {
+  "id": "n1-9",
+  "point": "1.3",
+  "stem": "With reference to the government of a Governor's Province under the Government of India Act, 1935, consider the following statements:\n\n1. Ministers were to aid and advise the Governor, except where the Act required him to act in his discretion.\n\n2. To safeguard the legitimate interests of minorities, the Governor could decide by his own judgment.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act of 1935 gave the Provinces ministers without a list of \"reserved\" subjects, but it kept **safeguards** in the hands of the Governor. Autonomy was real, and it was limited.\n\n- **Statement 1: correct.** This was provincial autonomy. The Act of 1919 had kept some subjects, the \"reserved\" ones, out of the hands of ministers.\n- **Statement 2: correct.** This was one of his **special responsibilities**. In such matters the decision was his own.\n\nIn these matters the Governor stood under the control of the Governor-General, not of the provincial legislature. The Independence Act of 1947 ended these powers of the Governors.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the government of a Governor's Province under the Government of India Act, 1935, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Ministers were to aid and advise the Governor, except where the Act required him to act in his discretion.",
+     "truth": true,
+     "why": "This was provincial autonomy. The Act of 1919 had kept some subjects, the \"reserved\" ones, out of the hands of ministers."
+    },
+    {
+     "label": "2",
+     "text": "To safeguard the legitimate interests of minorities, the Governor could decide by his own judgment.",
+     "truth": true,
+     "why": "This was one of his **special responsibilities**. In such matters the decision was his own."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 50(1): a council of ministers to aid and advise the Governor except in so far as he is required to act in his discretion.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/"
+   },
+   {
+    "claim": "Section 52(1)(b) and (3): safeguarding the legitimate interests of minorities is a special responsibility, in which he exercises his individual judgment.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/"
+   },
+   {
+    "claim": "Section 54(1): then the Governor is under the general control of the Governor-General.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/"
+   },
+   {
+    "claim": "The Act of 1935 discarded dyarchy in the provinces.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/"
+   },
+   {
+    "claim": "Transferred subjects were administered by the Governor with ministers; the other provincial subjects were called reserved subjects and were governed by the Governor in Council.",
+    "basis": "Government of India Act, 1919, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1919/"
+   },
+   {
+    "claim": "Section 8(2)(c): provisions requiring a Governor to act in his discretion or individual judgment cease to have effect.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/"
+   }
+  ]
+ },
+ {
+  "id": "n1-10",
+  "point": "1.4",
+  "stem": "The Plan announced on 3 June 1947 let different areas say in different ways whether they wished to join the existing Constituent Assembly or a new one. In some areas the members of the provincial legislature took the decision. In which one of the following pairs of areas were the voters themselves to decide by a referendum?",
+  "options": {
+   "a": "The Province of Bengal and the Province of the Punjab",
+   "b": "The Province of Sind and the Province of Bengal",
+   "c": "The North-West Frontier Province and the Province of Sind",
+   "d": "The North-West Frontier Province and Sylhet district"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Plan used a **referendum** in two places. The North-West Frontier Province already had members in the existing Assembly, so its voters were to be asked again. Sylhet was a Muslim-majority district of Assam next to Bengal; its voters were to choose between Assam and East Bengal.\n\nIn Bengal and the Punjab the members of the Assembly met in two parts, and a simple majority of either part for partition was enough. In Sind the Legislative Assembly took the decision itself.",
+  "facts": [
+   {
+    "claim": "A referendum to the electors of the North-West Frontier Province, and one in Sylhet district if Bengal is partitioned.",
+    "basis": "Statement of 3 June 1947 in the House of Commons, https://api.parliament.uk/historic-hansard/commons/1947/jun/03/india-transfer-of-power"
+   },
+   {
+    "claim": "Bengal and Punjab assemblies sit in two parts and vote on partition; the Legislative Assembly of Sind takes its own decision.",
+    "basis": "Statement of 3 June 1947 in the House of Commons, https://api.parliament.uk/historic-hansard/commons/1947/jun/03/india-transfer-of-power"
+   },
+   {
+    "claim": "The Independence Act refers to the referendums in the North-West Frontier Province and in the District of Sylhet.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/ (sections 2 and 3)"
+   }
+  ]
+ },
+ {
+  "id": "n1-101",
+  "round": 2,
+  "point": "1.3",
+  "plan": "p1-102",
+  "idea": "The Act of 1919 divided central and provincial subjects only by rules made under it, and no court could test a law on that ground, so government stayed unitary in law.",
+  "note": "k1-2",
+  "asOf": "2026-12-26",
+  "stem": "'X' and 'Y' discuss the Government of India Act, 1919.\n\n'X' says: \"The Act divided the subjects into central and provincial ones. So a Province could go to court against a central law that dealt with a provincial subject.\"\n\n'Y' says: \"The subjects were divided by rules made under the Act. No court could question a law because it dealt with a provincial or a central subject.\"\n\nWho is right?",
+  "options": {
+   "a": "'X', because the Act gave the Centre and the Provinces separate fields which the courts guarded",
+   "b": "'X', but only for the transferred subjects, which stood under Ministers",
+   "c": "'Y', and so British India remained a unitary State in law",
+   "d": "Neither, because subjects were divided between the Centre and the Provinces for the first time in 1935"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Act of 1919 let the Provinces manage their subjects, but this was **devolution, not federation**. The division stood in **rules made under the Act**. The Act said that the powers of the Indian legislature were not made smaller, and that no law could be questioned in court because it touched a provincial or a central subject. So 'Y' is right.\n\n- **(a)** and **(b)** No court guarded the division, neither for reserved nor for transferred subjects.\n- **(d)** The Act of 1919 did provide for central and provincial subjects. The Act of 1935 went further: it wrote three lists of subjects into the Act itself.",
+  "facts": [
+   {
+    "claim": "Section 1: provision may be made by rules for the classification of subjects as central and provincial and for the devolution of authority to the Provinces.",
+    "basis": "Government of India Act, 1919, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1919/ (section 1)"
+   },
+   {
+    "claim": "Section 16(2): the powers of the Indian legislature are not diminished; the validity of an Act is not open to question on the ground that it affects a provincial or a central subject.",
+    "basis": "Government of India Act, 1919, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1919/ (section 16)"
+   },
+   {
+    "claim": "The Act of 1935 has a Federal, a Provincial and a Concurrent Legislative List.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/ (section 100 and Seventh Schedule)"
+   }
+  ]
+ },
+ {
+  "id": "n1-102",
+  "round": 2,
+  "point": "1.4",
+  "plan": "p1-125",
+  "idea": "The Cabinet Mission Plan protected Provinces and communities inside one Union: leaving a Group after the first election, a double majority on communal issues, a review after ten years.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the safeguards in the Cabinet Mission Plan of 16 May 1946, consider the following statements:\n\n1. A Province could leave the Group in which it had been placed, after the first general election under the new constitution.\n\n2. A major communal issue in the Union Legislature needed a majority of each of the two major communities, besides a majority of all the members present and voting.\n\n3. After ten years a Province could leave the Union by a vote of its Legislative Assembly.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Plan refused a separate Pakistan. In its place it offered safeguards **inside one Union**: a way out of the Group, a special majority on communal issues and a later review.\n\n- **Statement 1: correct.** The new legislature of the Province was to take this decision. The Province would leave the **Group**, not the Union.\n- **Statement 2: correct.** So neither the Hindu nor the Muslim members could be outvoted on such an issue.\n- **Statement 3: not correct.** After ten years the Assembly could only ask that the **terms of the constitution be looked at again**. The Plan gave no right to leave the Union.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the safeguards in the Cabinet Mission Plan of 16 May 1946, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Province could leave the Group in which it had been placed, after the first general election under the new constitution.",
+     "truth": true,
+     "why": "The new legislature of the Province was to take this decision. The Province would leave the **Group**, not the Union."
+    },
+    {
+     "label": "2",
+     "text": "A major communal issue in the Union Legislature needed a majority of each of the two major communities, besides a majority of all the members present and voting.",
+     "truth": true,
+     "why": "So neither the Hindu nor the Muslim members could be outvoted on such an issue."
+    },
+    {
+     "label": "3",
+     "text": "After ten years a Province could leave the Union by a vote of its Legislative Assembly.",
+     "truth": false,
+     "why": "After ten years the Assembly could only ask that the **terms of the constitution be looked at again**. The Plan gave no right to leave the Union."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Any Province may elect to come out of a Group; the decision is taken by its Legislature after the first general election under the new constitution.",
+    "basis": "Cabinet Mission Plan, 16 May 1946, https://www.constitutionofindia.net/historical-constitution/cabinet-mission-plan-cabinet-mission-1946/ (paragraph 19(viii))"
+   },
+   {
+    "claim": "A question raising a major communal issue needs a majority of the representatives present and voting of each of the two major communities and a majority of all members present and voting.",
+    "basis": "Cabinet Mission Plan, 16 May 1946, https://www.constitutionofindia.net/historical-constitution/cabinet-mission-plan-cabinet-mission-1946/ (paragraph 15(2))"
+   },
+   {
+    "claim": "A Province may, by a majority vote of its Legislative Assembly, call for a reconsideration of the terms of the constitution after an initial period of ten years.",
+    "basis": "Cabinet Mission Plan, 16 May 1946, https://www.constitutionofindia.net/historical-constitution/cabinet-mission-plan-cabinet-mission-1946/ (paragraph 15(6))"
+   }
+  ]
+ },
+ {
+  "id": "n1-103",
+  "round": 2,
+  "point": "1.3",
+  "plan": "p1-118",
+  "idea": "The Act of 1892 let bodies propose members, but the government nominated them; the elective principle was not laid down in words.",
+  "note": "k1-9",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nUnder the Indian Councils Act, 1892, bodies such as municipalities and universities could recommend persons for seats in the legislative councils.\n\n**Statement II:**  \nThe Indian Councils Act, 1892 laid down that a part of the members of the legislative councils must be elected.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The Act of 1892 **opened a door to elections without using the word**. Local bodies could recommend, but the last word stayed with the government.\n\n- **Statement I: correct.** Regulations under the Act let such bodies propose a candidate. The head of the government then **nominated** him.\n- **Statement II: not correct.** The Act spoke only of **nomination**, under conditions fixed by regulations. A member of the House of Commons moved to put the elective principle into the Bill; the Government answered that the Bill did not exclude it.\n\nThe step came in 1909: the Act itself spoke of elected members, and an elected member took the seat as of right, without being confirmed by the government.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the Indian Councils Act, 1892, bodies such as municipalities and universities could recommend persons for seats in the legislative councils.",
+     "truth": true,
+     "why": "Regulations under the Act let such bodies propose a candidate. The head of the government then **nominated** him."
+    },
+    {
+     "label": "2",
+     "text": "The Indian Councils Act, 1892 laid down that a part of the members of the legislative councils must be elected.",
+     "truth": false,
+     "why": "The Act spoke only of **nomination**, under conditions fixed by regulations. A member of the House of Commons moved to put the elective principle into the Bill; the Government answered that the Bill did not exclude it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 1(4) of the Act of 1892: the Governor-General in Council may make regulations as to the conditions under which nominations shall be made.",
+    "basis": "P. Mukherji, Indian Constitutional Documents, https://archive.org/stream/indianconstituti00mukeuoft/indianconstituti00mukeuoft_djvu.txt (Curzon's speech, 1892)"
+   },
+   {
+    "claim": "Curzon, 1892: the Viceroy could invite bodies such as municipalities of great cities, universities and chambers of commerce to elect, select or delegate representatives to be nominated; the Bill does not exclude some elective principle.",
+    "basis": "P. Mukherji, Indian Constitutional Documents, https://archive.org/stream/indianconstituti00mukeuoft/indianconstituti00mukeuoft_djvu.txt (Curzon's speech, 1892)"
+   },
+   {
+    "claim": "The electorates of the old councils had only the right to recommend a candidate for appointment by the head of the Government; an elected member of the new councils of 1909 sits as of right.",
+    "basis": "P. Mukherji, Indian Constitutional Documents, https://archive.org/stream/indianconstituti00mukeuoft/indianconstituti00mukeuoft_djvu.txt (Resolution of 15 November 1909)"
+   },
+   {
+    "claim": "The Act of 1909: the councils include members nominated and members elected.",
+    "basis": "Indian Councils Act, 1909, https://www.constitutionofindia.net/historical-constitution/indian-councils-act-1909/ (section 1)"
+   }
+  ]
+ },
+ {
+  "id": "n1-104",
+  "round": 2,
+  "point": "1.1",
+  "plan": "p1-106",
+  "idea": "The head of the executive could once make lasting law against the will of the legislature (1919, 1935); the Constitution kept only the ordinance.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Consider the following statements about law made by the head of the executive in India:\n\n1. Under the Government of India Act, 1919, the Governor-General could certify a Bill that a Chamber had refused, and the Bill could then become law.\n\n2. Under the Government of India Act, 1935, the Governor-General could make an Act of his own, called a \"Governor-General's Act\".\n\n3. The Constitution of India gave both these powers to the President.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 3.",
+   "c": "There are two correct statements, that are statements 1 and 2.",
+   "d": "There is only one correct statement."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Before Independence the Governor-General could make **lasting law against the will of the legislature**. The Constitution left this out. When Parliament refuses a Bill, the President cannot turn it into law.\n\n- **Statement 1: correct.** He had to certify that the Bill was essential for the **safety, tranquillity or interests** of British India.\n- **Statement 2: correct.** He could do so when he needed a law for matters left to **his discretion or individual judgment**.\n- **Statement 3: not correct.** The President has **neither**. For the time when a House is not in session there is the **ordinance** of Article 123. It lapses six weeks after Parliament meets again, or earlier if both Houses disapprove it.\n\nOne special case remains: for some Union Territories the President may make regulations that have the force of an Act of Parliament (Article 240).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about law made by the head of the executive in India:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under the Government of India Act, 1919, the Governor-General could certify a Bill that a Chamber had refused, and the Bill could then become law.",
+     "truth": true,
+     "why": "He had to certify that the Bill was essential for the **safety, tranquillity or interests** of British India."
+    },
+    {
+     "label": "2",
+     "text": "Under the Government of India Act, 1935, the Governor-General could make an Act of his own, called a \"Governor-General's Act\".",
+     "truth": true,
+     "why": "He could do so when he needed a law for matters left to **his discretion or individual judgment**."
+    },
+    {
+     "label": "3",
+     "text": "The Constitution of India gave both these powers to the President.",
+     "truth": false,
+     "why": "The President has **neither**. For the time when a House is not in session there is the **ordinance** of Article 123. It lapses six weeks after Parliament meets again, or earlier if both Houses disapprove it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "count": 2
+    },
+    "d": {
+     "count": 1
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Where either chamber refuses or fails to pass a Bill in the form recommended, the Governor-General may certify that it is essential for the safety, tranquillity or interests of British India, and it can become an Act.",
+    "basis": "Government of India Act, 1919, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1919/ (section 27)"
+   },
+   {
+    "claim": "The Governor-General may enact as a Governor-General's Act a Bill he considers necessary for functions in his discretion or individual judgment.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/ (section 44)"
+   },
+   {
+    "claim": "An ordinance ceases to operate six weeks after Parliament reassembles.",
+    "basis": "Constitution of India (legislative.gov.in), Article 123(2)",
+    "quote": "shall cease to operate at the expiration of six weeks from the reassembly of Parliament"
+   },
+   {
+    "claim": "Regulations of the President for some Union Territories.",
+    "basis": "Constitution of India (legislative.gov.in), Article 240(2)",
+    "quote": "shall have the same force and effect as an Act of Parliament"
+   }
+  ]
+ },
+ {
+  "id": "n1-105",
+  "round": 2,
+  "point": "1.3",
+  "plan": "p1-120",
+  "idea": "The High Courts Act of 1861 joined the Crown's and the Company's courts and gave superintendence over the lower courts; its judges served at the pleasure of the Crown.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the High Courts set up at Calcutta, Madras and Bombay under the Indian High Courts Act, 1861, consider the following statements:\n\n1. They took the place both of the Supreme Courts of the Crown and of the Sadr Adalats of the East India Company.\n\n2. They were given superintendence over the courts subject to their appellate jurisdiction.\n\n3. Their judges held office during the pleasure of the Crown.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act of 1861 gave India one line of higher courts instead of two. The High Courts and their **superintendence** are still there. What has gone is the **pleasure**: today a judge can be removed only in a strict and rare way.\n\n- **Statement 1: correct.** The Act joined **two systems of courts** that had worked side by side in the presidency towns.\n- **Statement 2: correct.** Article 227 still gives a High Court superintendence over the courts and tribunals of its area.\n- **Statement 3: correct.** Today a High Court judge is protected. The President can remove the judge only in the way laid down for a judge of the Supreme Court, after an address by both Houses of Parliament.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the High Courts set up at Calcutta, Madras and Bombay under the Indian High Courts Act, 1861, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "They took the place both of the Supreme Courts of the Crown and of the Sadr Adalats of the East India Company.",
+     "truth": true,
+     "why": "The Act joined **two systems of courts** that had worked side by side in the presidency towns."
+    },
+    {
+     "label": "2",
+     "text": "They were given superintendence over the courts subject to their appellate jurisdiction.",
+     "truth": true,
+     "why": "Article 227 still gives a High Court superintendence over the courts and tribunals of its area."
+    },
+    {
+     "label": "3",
+     "text": "Their judges held office during the pleasure of the Crown.",
+     "truth": true,
+     "why": "Today a High Court judge is protected. The President can remove the judge only in the way laid down for a judge of the Supreme Court, after an address by both Houses of Parliament."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Act empowered the Queen to establish High Courts in Calcutta, Madras and Bombay; the supreme courts and the Sadr Adalat courts were abolished and their jurisdiction transferred.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "All the judges were to be appointed by and to hold office during the pleasure of the Crown; the High Courts were expressly given superintendence over all the courts subject to their appellate jurisdiction.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "Superintendence today.",
+    "basis": "Constitution of India (legislative.gov.in), Article 227(1)",
+    "quote": "Every High Court shall have superintendence over all courts and tribunals"
+   },
+   {
+    "claim": "Removal of a High Court judge.",
+    "basis": "Constitution of India (legislative.gov.in), Article 217(1)(b)",
+    "quote": "in clause (4) of article 124 for the removal of a Judge of the Supreme Court"
+   }
+  ]
+ },
+ {
+  "id": "n1-106",
+  "round": 2,
+  "point": "1.4",
+  "plan": "p1-107",
+  "idea": "From 15 August 1947 the Governor-General was a constitutional head: no discretion, no reservation of Bills; but he was still appointed by the King.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Governor-General of the Dominion of India after 15 August 1947, consider the following statements:\n\n1. He could no longer act in his discretion or use his individual judgment, as the Government of India Act, 1935 had let him do.\n\n2. He could still reserve a Bill of the Indian legislature for the decision of the King.\n\n3. He was appointed by the Constituent Assembly.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Indian Independence Act, 1947 turned the Governor-General from a **ruler answerable to London** into a **constitutional head**. The Act of 1935 went on, but it was read without his special powers.\n\n- **Statement 1: correct.** The Independence Act ended this, for him and for the Governors of the Provinces. From now on he acted on the **advice of Ministers**.\n- **Statement 2: not correct.** He had **full power to assent** in the King's name. Reservation of laws for the King and their disallowance by the King came to an end.\n- **Statement 3: not correct.** He was appointed by the **King** and represented him in the Dominion. India had an elected head of the State only as a republic.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Governor-General of the Dominion of India after 15 August 1947, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "He could no longer act in his discretion or use his individual judgment, as the Government of India Act, 1935 had let him do.",
+     "truth": true,
+     "why": "The Independence Act ended this, for him and for the Governors of the Provinces. From now on he acted on the **advice of Ministers**."
+    },
+    {
+     "label": "2",
+     "text": "He could still reserve a Bill of the Indian legislature for the decision of the King.",
+     "truth": false,
+     "why": "He had **full power to assent** in the King's name. Reservation of laws for the King and their disallowance by the King came to an end."
+    },
+    {
+     "label": "3",
+     "text": "He was appointed by the Constituent Assembly.",
+     "truth": false,
+     "why": "He was appointed by the **King** and represented him in the Dominion. India had an elected head of the State only as a republic."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The provisions that require the Governor-General or any Governor to act in his discretion or exercise his individual judgment cease to have effect as from the appointed day.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/ (section 8(2)(c))"
+   },
+   {
+    "claim": "The Prime Minister on this clause: it sweeps away these special powers; the Governor-General and the Provincial Governors act only on the advice of their Ministers.",
+    "basis": "House of Commons, 10 July 1947, https://api.parliament.uk/historic-hansard/commons/1947/jul/10/indian-independence-bill"
+   },
+   {
+    "claim": "The Governor-General has full power to assent in His Majesty's name; provisions on disallowance and reservation do not apply to laws of the new Dominions.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/ (section 6(3))"
+   },
+   {
+    "claim": "For each Dominion there is a Governor-General appointed by His Majesty, who represents him for the government of the Dominion.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/ (section 5)"
+   }
+  ]
+ },
+ {
+  "id": "n1-107",
+  "round": 2,
+  "point": "1.3",
+  "plan": "p1-101",
+  "idea": "Central laws on provincial or State subjects already existed in 1935, but the Constitution made two of the three ways stronger: no repeal by the unit, no consent for treaty laws.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Both the Government of India Act, 1935 and the Constitution of India let the central legislature make laws on subjects of the Provinces (now the States) in some cases. In this context, consider the following statements:\n\n1. Under both, a Province or State that had asked for such a law could later repeal it for its own territory.\n\n2. The Act of 1935 needed the consent of the Governor for a law on a provincial subject made only to carry out a treaty; the Constitution needs no consent of the State.\n\n3. Under both, the central legislature could make laws on the subjects of the Provinces or States during a proclaimed emergency.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Constitution took over the idea from the Act of 1935 and made the **Centre stronger**: a State cannot undo the law it asked for, and it has no say on laws that carry out treaties.\n\n- **Statement 1: not correct.** A Province could do this under the Act of 1935. Under **Article 252** a State cannot: only Parliament can amend or repeal the law, again at the request of States.\n- **Statement 2: correct.** The Act of 1935 asked for the **previous consent of the Governor**. **Article 253** gives Parliament this power \"notwithstanding\" the division of subjects.\n- **Statement 3: correct.** The Act of 1935 allowed it in a grave emergency, declared by the Governor-General. **Article 250** allows it while a Proclamation of Emergency is in operation.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Both the Government of India Act, 1935 and the Constitution of India let the central legislature make laws on subjects of the Provinces (now the States) in some cases. In this context, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under both, a Province or State that had asked for such a law could later repeal it for its own territory.",
+     "truth": false,
+     "why": "A Province could do this under the Act of 1935. Under **Article 252** a State cannot: only Parliament can amend or repeal the law, again at the request of States."
+    },
+    {
+     "label": "2",
+     "text": "The Act of 1935 needed the consent of the Governor for a law on a provincial subject made only to carry out a treaty; the Constitution needs no consent of the State.",
+     "truth": true,
+     "why": "The Act of 1935 asked for the **previous consent of the Governor**. **Article 253** gives Parliament this power \"notwithstanding\" the division of subjects."
+    },
+    {
+     "label": "3",
+     "text": "Under both, the central legislature could make laws on the subjects of the Provinces or States during a proclaimed emergency.",
+     "truth": true,
+     "why": "The Act of 1935 allowed it in a grave emergency, declared by the Governor-General. **Article 250** allows it while a Proclamation of Emergency is in operation."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 103: an Act passed at the request of two or more Provinces may be amended or repealed by an Act of the Legislature of a Province to which it applies.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/ (section 103)"
+   },
+   {
+    "claim": "Section 106: no law for a Province by reason only of the entry on treaties, except with the previous consent of the Governor.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/ (section 106)"
+   },
+   {
+    "claim": "Section 102: laws on the Provincial List during a Proclamation of Emergency.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/ (section 102)"
+   },
+   {
+    "claim": "A State cannot amend or repeal the law it asked for.",
+    "basis": "Constitution of India (legislative.gov.in), Article 252(2)",
+    "quote": "be amended or repealed by an Act of the Legislature of that State"
+   },
+   {
+    "claim": "Parliament may make any law to implement a treaty.",
+    "basis": "Constitution of India (legislative.gov.in), Article 253",
+    "quote": "for implementing any treaty, agreement or convention with any other country"
+   },
+   {
+    "claim": "Emergency.",
+    "basis": "Constitution of India (legislative.gov.in), Article 250(1)",
+    "quote": "while a Proclamation of Emergency is in operation, have"
+   }
+  ]
+ },
+ {
+  "id": "n1-108",
+  "round": 2,
+  "point": "1.2",
+  "plan": "p1-128",
+  "idea": "Beside central law-making, the Charter Act of 1833 brought ideas that outlived the Company: no bar to office on grounds of religion, birth, descent or colour, and a Law Commission; the law member had only a limited seat.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Charter Act of 1833, consider the following statements:\n\n1. The law member whom it added to the Governor-General's Council could vote on all the business of the Council.\n\n2. It said that no native of India should be kept from an office under the Company by reason only of religion, place of birth, descent or colour.\n\n3. It led to the first Indian Law Commission.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act of 1833 is known for central law-making and for the end of the Company's trade. It also planted two ideas that lasted: **equal access to office** and **common, written codes of law**.\n\n- **Statement 1: not correct.** He could sit and vote only at meetings for **making laws**. The Charter Act of 1853 let him sit and vote at the executive meetings too.\n- **Statement 2: correct.** This was section 87 of the Act. The Queen's Proclamation of 1858 repeated the idea.\n- **Statement 3: correct.** Macaulay was its best-known member. Its work led to the old Indian Penal Code of 1860, which has since been replaced.\n\nThe Constitution has a much wider rule of the first kind in Article 16(2). It protects every citizen and adds race, caste, sex and residence to the grounds.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Charter Act of 1833, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The law member whom it added to the Governor-General's Council could vote on all the business of the Council.",
+     "truth": false,
+     "why": "He could sit and vote only at meetings for **making laws**. The Charter Act of 1853 let him sit and vote at the executive meetings too."
+    },
+    {
+     "label": "2",
+     "text": "It said that no native of India should be kept from an office under the Company by reason only of religion, place of birth, descent or colour.",
+     "truth": true,
+     "why": "This was section 87 of the Act. The Queen's Proclamation of 1858 repeated the idea."
+    },
+    {
+     "label": "3",
+     "text": "It led to the first Indian Law Commission.",
+     "truth": true,
+     "why": "Macaulay was its best-known member. Its work led to the old Indian Penal Code of 1860, which has since been replaced."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The fourth ordinary member was not entitled to act as member of council except for legislative purposes; he had no power to sit or vote except at meetings for making laws.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "By the Act of 1853 the legislative member was placed on the same footing with the ordinary members by being given a right to sit and vote at executive meetings.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "Section 87: no native of the territories shall, by reason only of his religion, place of birth, descent, colour, or any of them, be disabled from holding any place, office or employment under the Company.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "The Act directed the issue of a commission, the Indian Law Commission; its labours resulted in the Indian Penal Code, which became law in 1860.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "Grounds in Article 16(2).",
+    "basis": "Constitution of India (legislative.gov.in), Article 16(2)",
+    "quote": "on grounds only of religion, race, caste, sex, descent, place of birth, residence or any of them"
+   }
+  ]
+ },
+ {
+  "id": "n1-109",
+  "round": 2,
+  "point": "1.3",
+  "plan": "p1-117",
+  "idea": "In 1909 the provincial councils got a non-official majority, but the Centre kept an official one; a non-official majority was not an elected one, except in Bengal.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the legislative councils after the reforms of 1909, consider the following statements:\n\n1. In the Legislative Council of the Governor-General the officials kept the majority.\n\n2. In every Province the elected members had a majority in the legislative council.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "**Non-official does not mean elected.** A non-official member did not serve the government, but could still owe the seat to its nomination. The reforms of 1909 gave Indians more seats and more room to speak, not control.\n\n- **Statement 1: correct.** Lord Morley, the Secretary of State, insisted on it when he gave up the official majority in the Provinces.\n- **Statement 2: not correct.** Every provincial council had a **non-official** majority. But some non-officials were nominated by the government. Only in **Bengal** were the elected members in a majority.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the legislative councils after the reforms of 1909, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In the Legislative Council of the Governor-General the officials kept the majority.",
+     "truth": true,
+     "why": "Lord Morley, the Secretary of State, insisted on it when he gave up the official majority in the Provinces."
+    },
+    {
+     "label": "2",
+     "text": "In every Province the elected members had a majority in the legislative council.",
+     "truth": false,
+     "why": "Every provincial council had a **non-official** majority. But some non-officials were nominated by the government. Only in **Bengal** were the elected members in a majority."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Under the regulations of 1909 the council of Bengal had an elective majority, those of the other Provinces had non-official majorities, and only on the Governor-General's Council was an official majority retained.",
+    "basis": "A. B. Keith (ed.), Speeches and Documents on Indian Policy, volume I, https://archive.org/stream/speechesdocument01keituoft/speechesdocument01keituoft_djvu.txt (Introduction)"
+   },
+   {
+    "claim": "Morley: in provincial councils an official majority may be dispensed with, provided that a substantial official majority is permanently maintained in the Imperial Legislative Council.",
+    "basis": "P. Mukherji, Indian Constitutional Documents, https://archive.org/stream/indianconstituti00mukeuoft/indianconstituti00mukeuoft_djvu.txt (Morley's despatch, 1908)"
+   },
+   {
+    "claim": "The Prime Minister in the House of Commons, 1909: a non-official majority is not the same thing as an elective majority; the non-official element is largely composed of nominated members.",
+    "basis": "P. Mukherji, Indian Constitutional Documents, https://archive.org/stream/indianconstituti00mukeuoft/indianconstituti00mukeuoft_djvu.txt"
+   }
+  ]
+ },
+ {
+  "id": "n1-110",
+  "round": 2,
+  "point": "1.4",
+  "plan": "p1-127",
+  "idea": "The August Offer accepted that Indians should mainly frame their constitution, but not against the will of large groups, and it offered seats in the Council, not a national government.",
+  "note": "k1-10",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following statements about the August Offer of 1940:\n\n1. It said that Britain would not hand over its responsibilities to a system of government whose authority large and powerful elements in India's national life directly denied.\n\n2. It offered to put a national government, responsible to the Central Legislature, at once in the place of the Governor-General's Executive Council.\n\n3. It accepted that the framing of the new constitution should be primarily the responsibility of Indians themselves.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 2.",
+   "c": "There is only one correct statement.",
+   "d": "There are two correct statements, that are statements 1 and 3."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The offer gave Indians **a promise for later and a few seats now**. It recognised their right to frame the constitution, but no power was to pass against the will of large groups.\n\n- **Statement 1: correct.** This was said about the **position of minorities**. In effect a large group such as the Muslim League could hold up a settlement that it did not like.\n- **Statement 2: not correct.** It only offered seats: some representative Indians were invited to **join the Executive Council**, and a War Advisory Council was to be set up.\n- **Statement 3: correct.** But a body for this work was to be set up only **after the war**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about the August Offer of 1940:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It said that Britain would not hand over its responsibilities to a system of government whose authority large and powerful elements in India's national life directly denied.",
+     "truth": true,
+     "why": "This was said about the **position of minorities**. In effect a large group such as the Muslim League could hold up a settlement that it did not like."
+    },
+    {
+     "label": "2",
+     "text": "It offered to put a national government, responsible to the Central Legislature, at once in the place of the Governor-General's Executive Council.",
+     "truth": false,
+     "why": "It only offered seats: some representative Indians were invited to **join the Executive Council**, and a War Advisory Council was to be set up."
+    },
+    {
+     "label": "3",
+     "text": "It accepted that the framing of the new constitution should be primarily the responsibility of Indians themselves.",
+     "truth": true,
+     "why": "But a body for this work was to be set up only **after the war**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "2": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "1": true,
+     "3": true,
+     "count": 2
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The first point is the position of minorities in a future constitution: His Majesty's Government could not contemplate transfer of their responsibilities to any system of government whose authority is directly denied by large and powerful elements in India's national life.",
+    "basis": "August Offer, statement in the House of Commons, 8 August 1940, https://api.parliament.uk/historic-hansard/commons/1940/aug/08/india-constitution (paragraph 6)"
+   },
+   {
+    "claim": "The Governor-General was authorised to invite a certain number of representative Indians to join his Executive Council and to establish a War Advisory Council.",
+    "basis": "August Offer, statement in the House of Commons, 8 August 1940, https://api.parliament.uk/historic-hansard/commons/1940/aug/08/india-constitution (paragraph 4)"
+   },
+   {
+    "claim": "The framing of the new constitutional scheme should be primarily the responsibility of Indians themselves; a representative body to be set up after the conclusion of the war.",
+    "basis": "August Offer, statement in the House of Commons, 8 August 1940, https://api.parliament.uk/historic-hansard/commons/1940/aug/08/india-constitution (paragraph 7)"
+   }
+  ]
+ },
+ {
+  "id": "n1-112",
+  "round": 2,
+  "point": "1.1",
+  "plan": "p1-105",
+  "idea": "The say of the central legislature on the budget grew step by step: discussion (1892), resolutions that only recommended (1909), a vote on a part of the demands (1919).",
+  "note": "k1-9",
+  "asOf": "2026-12-26",
+  "stem": "The central legislature got its say on the budget step by step. Consider the following information:\n\n|  | Act | What members could do | Effect or limit |\n| --- | --- | --- | --- |\n| 1. | Indian Councils Act, 1892 | Discuss the budget under rules | No resolution could be moved on it |\n| 2. | Indian Councils Act, 1909 | Move resolutions on the budget and vote on them | A resolution that was passed bound the Government |\n| 3. | Government of India Act, 1919 | Vote on demands for grants in the Legislative Assembly | Expenditure on defence was not put to the vote |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The steps were **talk, recommend, vote**. Real control did not come at any of the three: the last word stayed with the Government.\n\n- **Row 1: correct.** The Act itself said that no member could propose a resolution or ask for a vote on the discussion.\n- **Row 2: not correct.** Members could now move resolutions and vote. But a resolution was only a **recommendation**, which the Government was free to refuse.\n- **Row 3: correct.** The Assembly could refuse or cut a demand. Heads such as defence, political matters and interest on loans were kept out, and the Governor-General in Council could restore a grant.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "The central legislature got its say on the budget step by step. Consider the following information:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Indian Councils Act, 1892 – Discuss the budget under rules – No resolution could be moved on it",
+     "truth": true,
+     "why": "The Act itself said that no member could propose a resolution or ask for a vote on the discussion."
+    },
+    {
+     "label": "2",
+     "text": "Indian Councils Act, 1909 – Move resolutions on the budget and vote on them – A resolution that was passed bound the Government",
+     "truth": false,
+     "why": "Members could now move resolutions and vote. But a resolution was only a **recommendation**, which the Government was free to refuse."
+    },
+    {
+     "label": "3",
+     "text": "Government of India Act, 1919 – Vote on demands for grants in the Legislative Assembly – Expenditure on defence was not put to the vote",
+     "truth": true,
+     "why": "The Assembly could refuse or cut a demand. Heads such as defence, political matters and interest on loans were kept out, and the Governor-General in Council could restore a grant."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Act",
+    "What members could do",
+    "Effect or limit"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Act of 1892, section 2: no member shall have power to submit or propose any resolution, or to divide the Council in respect of any such financial discussion.",
+    "basis": "P. Mukherji, Indian Constitutional Documents, https://archive.org/stream/indianconstituti00mukeuoft/indianconstituti00mukeuoft_djvu.txt (Indian Councils Act, 1892)"
+   },
+   {
+    "claim": "Rules of 1909: members may propose resolutions on the financial statement and divide the Council upon them; a resolution is a recommendation and has effect only as such.",
+    "basis": "P. Mukherji, Indian Constitutional Documents, https://archive.org/stream/indianconstituti00mukeuoft/indianconstituti00mukeuoft_djvu.txt (Introduction)"
+   },
+   {
+    "claim": "Demands for grants are submitted to the vote of the Legislative Assembly; interest, certain salaries, ecclesiastical, political and defence expenditure are not; the Governor-General in Council may act as if a refused demand had been assented to.",
+    "basis": "Government of India Act, 1919, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1919/ (section 26)"
+   }
+  ]
+ },
+ {
+  "id": "n1-114",
+  "round": 2,
+  "point": "1.4",
+  "plan": "p1-108",
+  "idea": "The Dominion legislature could make law contrary to British Acts and could even change the Independence Act itself.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "India was still a Dominion when the Constituent Assembly passed the Abolition of Privy Council Jurisdiction Act, 1949. The Act ended appeals from Indian courts to the Privy Council in London, although British Acts provided for such appeals. Which one of the following is correct?",
+  "options": {
+   "a": "The Act was void, because a Dominion could not make a law contrary to an Act of the British Parliament",
+   "b": "The Act was valid, because the Dominion could repeal British Acts that were part of its own law",
+   "c": "The Act was valid only because the British Parliament had first changed the Indian Independence Act, 1947",
+   "d": "The Act had no effect until the King had given his personal assent to it"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Indian Independence Act, 1947 gave the legislature of the Dominion **full power to make laws**. No law of the Dominion was void because it went against the law of England or an Act of the British Parliament. The Dominion could repeal or amend such Acts, **even the Independence Act itself**, so far as they were part of its law. So India was free to make its own laws before it became a republic.\n\n- **(a)** The Independence Act said the opposite.\n- **(c)** No step of the British Parliament was needed.\n- **(d)** Laws no longer had to be reserved for the King. The Governor-General had full power to assent.",
+  "facts": [
+   {
+    "claim": "No law of a Dominion is void because it is repugnant to the law of England or to this or any other Act of Parliament; the powers of the Legislature include the power to repeal or amend any such Act in so far as it is part of the law of the Dominion.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/ (section 6(2))"
+   },
+   {
+    "claim": "Reservation for His Majesty's pleasure does not apply; the Governor-General has full power to assent.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/ (section 6(3))"
+   },
+   {
+    "claim": "The Bill to abolish the jurisdiction of His Majesty in Council in respect of Indian appeals was moved and debated in the Constituent Assembly.",
+    "basis": "Constituent Assembly Debates, 17 September 1949, https://www.constitutionofindia.net/debates/17-sep-1949/"
+   },
+   {
+    "claim": "Article 395 names the Act and leaves it in force.",
+    "basis": "Constitution of India (legislative.gov.in), Article 395",
+    "quote": "not including the Abolition of Privy Council Jurisdiction Act, 1949"
+   }
+  ]
+ },
+ {
+  "id": "n1-115",
+  "round": 2,
+  "point": "1.3",
+  "plan": "p1-104",
+  "idea": "The Federal Court is the model of the Supreme Court in its original, advisory and binding role, but it was not the last court of appeal.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Federal Court under the Government of India Act, 1935, consider the following statements:\n\n1. Its decisions were final, as no appeal lay from it to a court in London.\n\n2. The Governor-General could refer to it a question of law of public importance for its opinion.\n\n3. The law declared by it was binding on the courts in British India.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Federal Court had much of what the Supreme Court has today: disputes between the units, **advice** to the head of the State, **binding law**. One thing was missing: it was **not the last court**.\n\n- **Statement 1: not correct.** An appeal could go to the **Privy Council** in London. In some cases on the meaning of the Act it needed no permission, in others leave was needed.\n- **Statement 2: correct.** The advisory power of the Supreme Court under Article 143 has the same root. The President can also refer a question of **fact**.\n- **Statement 3: correct.** Article 141 says the same of the law declared by the Supreme Court. The judgments of the Privy Council were binding too.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Federal Court under the Government of India Act, 1935, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its decisions were final, as no appeal lay from it to a court in London.",
+     "truth": false,
+     "why": "An appeal could go to the **Privy Council** in London. In some cases on the meaning of the Act it needed no permission, in others leave was needed."
+    },
+    {
+     "label": "2",
+     "text": "The Governor-General could refer to it a question of law of public importance for its opinion.",
+     "truth": true,
+     "why": "The advisory power of the Supreme Court under Article 143 has the same root. The President can also refer a question of **fact**."
+    },
+    {
+     "label": "3",
+     "text": "The law declared by it was binding on the courts in British India.",
+     "truth": true,
+     "why": "Article 141 says the same of the law declared by the Supreme Court. The judgments of the Privy Council were binding too."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An appeal may be brought to His Majesty in Council from a decision of the Federal Court, without leave in some cases, by leave in any other.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/ (section 208)"
+   },
+   {
+    "claim": "The Federal Court has exclusive original jurisdiction in disputes between the Federation, the Provinces and the Federated States.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/ (section 204)"
+   },
+   {
+    "claim": "The Governor-General may in his discretion refer a question of law of public importance to the Federal Court.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/ (section 213)"
+   },
+   {
+    "claim": "The law declared by the Federal Court and by any judgment of the Privy Council shall be binding on all courts in British India.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/ (section 212)"
+   },
+   {
+    "claim": "The President may refer a question of law or fact.",
+    "basis": "Constitution of India (legislative.gov.in), Article 143(1)",
+    "quote": "that a question of law or fact has arisen"
+   },
+   {
+    "claim": "The law declared by the Supreme Court.",
+    "basis": "Constitution of India (legislative.gov.in), Article 141",
+    "quote": "shall be binding on all courts within the territory of India"
+   }
+  ]
+ },
+ {
+  "id": "n1-116",
+  "round": 2,
+  "point": "1.2",
+  "plan": "p1-133",
+  "idea": "The Act of 1781 settled the quarrel between the Supreme Court at Calcutta and the government: revenue was put outside the Court, and Hindus and Muslims kept their own laws in inheritance and contract.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "After quarrels between the new Supreme Court at Calcutta and the government of Bengal, the British Parliament passed an amending Act in 1781. With reference to this Act, consider the following statements:\n\n1. It gave the Supreme Court power over all matters of revenue and its collection.\n\n2. In suits of the people of Calcutta on inheritance and contract, the Court had to apply Muslim law to Muslims and Hindu law to Hindus.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Regulating Act of 1773 had set up a Court and a Council without a clear border between them. The Act of 1781 drew it **in favour of the Council**, and it kept the **personal laws** of the people.\n\n- **Statement 1: not correct.** It did the opposite: the Court lost any say in matters of **revenue**. The Governor-General and Council were not answerable to it for their official acts either, except for orders that affected British subjects.\n- **Statement 2: correct.** Where only one side was Hindu or Muslim, the law of the **defendant** applied.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "After quarrels between the new Supreme Court at Calcutta and the government of Bengal, the British Parliament passed an amending Act in 1781. With reference to this Act, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It gave the Supreme Court power over all matters of revenue and its collection.",
+     "truth": false,
+     "why": "It did the opposite: the Court lost any say in matters of **revenue**. The Governor-General and Council were not answerable to it for their official acts either, except for orders that affected British subjects."
+    },
+    {
+     "label": "2",
+     "text": "In suits of the people of Calcutta on inheritance and contract, the Court had to apply Muslim law to Muslims and Hindu law to Hindus.",
+     "truth": true,
+     "why": "Where only one side was Hindu or Muslim, the law of the **defendant** applied."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The supreme court was not to have any jurisdiction in matters concerning the revenue or any act done in its collection; the governor-general and council were not subject to it for acts in their public capacity, except orders affecting British subjects.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "Inheritance and succession and all matters of contract were to be determined by the laws and usages of Mahomedans or of Gentus (Hindus), and by those of the defendant where only one party belonged to them.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "The decision of Parliament in the Act of 1781 was substantially in favour of the council and against the court.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   }
+  ]
+ },
+ {
+  "id": "n1-117",
+  "round": 2,
+  "point": "1.3",
+  "plan": "p1-112",
+  "idea": "The Ministers of 1919 were tied to the elected council (six months, salary), but the Governor could still act against their advice.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Ministers in the Provinces under the Government of India Act, 1919, consider the following statements:\n\n1. A Minister could not stay in office for more than six months unless he was or became an elected member of the legislative council.\n\n2. The Governor had to follow the advice of his Ministers on all the transferred subjects.\n\n3. The legislative council could vote a Minister a smaller salary than that of a member of the Governor's executive council.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Dyarchy brought the first Ministers who depended on an elected council. But it was only a **half responsibility**: the Governor could set their advice aside, and they held office during his pleasure.\n\n- **Statement 1: correct.** Article 164(4) keeps the six months, but any member of the State Legislature will do, elected or nominated.\n- **Statement 2: not correct.** He was to be **guided** by it, unless he saw sufficient cause to dissent. Then he could order something else.\n- **Statement 3: correct.** Without such a vote both had the same salary. So the council had some hold over the Ministers.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Ministers in the Provinces under the Government of India Act, 1919, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Minister could not stay in office for more than six months unless he was or became an elected member of the legislative council.",
+     "truth": true,
+     "why": "Article 164(4) keeps the six months, but any member of the State Legislature will do, elected or nominated."
+    },
+    {
+     "label": "2",
+     "text": "The Governor had to follow the advice of his Ministers on all the transferred subjects.",
+     "truth": false,
+     "why": "He was to be **guided** by it, unless he saw sufficient cause to dissent. Then he could order something else."
+    },
+    {
+     "label": "3",
+     "text": "The legislative council could vote a Minister a smaller salary than that of a member of the Governor's executive council.",
+     "truth": true,
+     "why": "Without such a vote both had the same salary. So the council had some hold over the Ministers."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No minister shall hold office for longer than six months, unless he is or becomes an elected member of the local legislature.",
+    "basis": "Government of India Act, 1919, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1919/ (section 4(2))"
+   },
+   {
+    "claim": "The Governor shall be guided by the advice of his ministers, unless he sees sufficient cause to dissent.",
+    "basis": "Government of India Act, 1919, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1919/ (section 4(3))"
+   },
+   {
+    "claim": "Ministers hold office during his pleasure; a minister may be paid the same salary as a member of the executive council, unless a smaller salary is provided by vote of the legislative council.",
+    "basis": "Government of India Act, 1919, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1919/ (section 4(1))"
+   },
+   {
+    "claim": "Today.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164(4)",
+    "quote": "for any period of six consecutive months is not a member of the Legislature of the State"
+   }
+  ]
+ },
+ {
+  "id": "n1-118",
+  "round": 2,
+  "point": "1.4",
+  "plan": "p1-114",
+  "idea": "A State came in only for the subjects named in its Instrument of Accession, and in 1947 these were far fewer than the Federal List.",
+  "note": "x1-4",
+  "asOf": "2026-12-26",
+  "stem": "In August 1947 the Constituent Assembly also became the legislature of the Dominion of India. For the Provinces it could make laws on all the subjects of the Federal List of the Act of 1935. For the princely States that had joined, said B. R. Ambedkar, the subjects fell \"considerably short\" of this list. What was the reason?",
+  "options": {
+   "a": "British paramountcy over the States had passed to their Rulers, who kept a veto over every Indian law",
+   "b": "The Independence Act, 1947 itself named a few subjects on which the Dominion could make laws for the States",
+   "c": "A State had acceded only for the subjects named in its Instrument of Accession",
+   "d": "The States had no members in the Assembly, and so it could not make laws for them on the other subjects"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The **Instrument of Accession** came from the Act of 1935. In it a Ruler named the matters on which the central legislature could make laws for his State. The Supreme Court noted in 2023 that for the States of Part III of the Draft Constitution, Jammu and Kashmir among them, these were at first only **defence, external affairs and communications**. The others of this group later accepted all subjects of the Union and Concurrent Lists.\n\n- **(a)** Paramountcy **lapsed**; it was not handed over to anybody.\n- **(b)** The Independence Act allowed the States to accede to a Dominion. It gave no list of subjects for them.\n- **(d)** Members from the States did sit in the Assembly. Ambedkar was speaking about their part in its debates.",
+  "facts": [
+   {
+    "claim": "An Instrument of Accession shall specify the matters which the Ruler accepts as matters on which the Federal Legislature may make laws for his State.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/ (section 6(2))"
+   },
+   {
+    "claim": "Ambedkar: the States have joined the Constituent Assembly on the basis of the Instrument of Accession; the subjects included in it fall considerably short of the subjects included in List No. 1; the representatives of the States should continue to take part in all motions.",
+    "basis": "Constituent Assembly Debates, 29 August 1947, https://www.constitutionofindia.net/debates/29-aug-1947/ (paragraph 5.45.70)"
+   },
+   {
+    "claim": "The competence of the Union over the States in Part III was limited to defence, external affairs and communications; later all of them other than Jammu and Kashmir gave it competence over all entries of Lists I and III.",
+    "basis": "Supreme Court, In re: Article 370 of the Constitution, 2023 INSC 1058 (11 December 2023), https://www.livelaw.in/pdf_upload/inrearticle370oftheconstitutionvsappearedonbehalfoftheon11december2023-597159.pdf (paragraph 259)"
+   },
+   {
+    "claim": "The suzerainty of His Majesty over the Indian States lapses; the accession of Indian States to either Dominion is not prevented.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/ (sections 2(4) and 7(1)(b))"
+   }
+  ]
+ },
+ {
+  "id": "n1-119",
+  "round": 2,
+  "point": "1.3",
+  "plan": "p1-119",
+  "idea": "The Act of 1861 confined the enlarged council to law-making because the council of 1853 had begun to act like a small Parliament.",
+  "note": "k1-8",
+  "asOf": "2026-12-26",
+  "stem": "The Indian Councils Act, 1861 brought non-official members into the Governor-General's Council for making laws. Yet it did not allow this council to do anything but consider laws. What had led to this limit?",
+  "options": {
+   "a": "The council set up in 1853 had put questions about the acts of the executive, much like a Parliament",
+   "b": "The council set up in 1853 had refused to pass the budget of the Government after the Revolt of 1857",
+   "c": "The Secretary of State had taken over the making of laws for India, and the council was only to advise him",
+   "d": "The law-making councils of Madras and Bombay had claimed a right to control the central executive"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The council of 1853 took the British Parliament as its model. It **asked questions and discussed measures of the executive**. The Government found this inconvenient. So the Act of 1861 let in new members, but limited the council strictly to **making laws**.\n\n- **(b)** This is not the reason: the council of 1853 stood out by its questions to the executive. Rules for a yearly discussion of the budget came only with the Act of 1892.\n- **(c)** Laws were still made in India. They could be disallowed from London.\n- **(d)** Madras and Bombay had lost their law-making power in 1833 and got it back only by the Act of 1861 itself.\n\nMore members did not mean more power. Only the Act of 1892 let its members ask questions again.",
+  "facts": [
+   {
+    "claim": "The Legislative Council of 1853 had modelled its procedure on that of Parliament and had shown an inconvenient degree of independence by asking questions as to, and discussing the propriety of, measures of the Executive Government; the functions of the new council were limited strictly to legislation.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "An Act passed by the council might be disallowed by the Queen, acting through the Secretary of State.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "The power of legislation taken from Madras and Bombay in 1833 was restored to them by the Act of 1861.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "Act of 1892: rules may allow discussion of the annual financial statement and the asking of questions.",
+    "basis": "P. Mukherji, Indian Constitutional Documents, https://archive.org/stream/indianconstituti00mukeuoft/indianconstituti00mukeuoft_djvu.txt (Indian Councils Act, 1892)"
+   }
+  ]
+ },
+ {
+  "id": "n1-120",
+  "round": 2,
+  "point": "1.1",
+  "plan": "p1-109",
+  "idea": "Separate electorates began for Muslims in 1909 and had spread to several communities by 1935, while the Scheduled Castes got reserved seats among the general ones.",
+  "note": "k1-9",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the representation of communities in the legislatures of British India, consider the following statements:\n\n1. The rules made under the Indian Councils Act, 1909 introduced separate electorates for Muslims.\n\n2. The Government of India Act, 1935 kept separate electorates for Muslims only.\n\n3. Under the Act of 1935 the seats for the Scheduled Castes in the Provincial Assemblies were reserved out of the general seats.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In a **separate electorate** the voters come from one community. With a **reserved seat** only the candidate must belong to it. The Act of 1935 used the first way for several communities, the second for the Scheduled Castes.\n\n- **Statement 1: correct.** The Act spoke only of elected members. The rules and regulations made under it brought the separate electorates.\n- **Statement 2: not correct.** It had separate voters' rolls for **Sikhs, Anglo-Indians, Europeans and Indian Christians** too.\n- **Statement 3: correct.** All voters of the general roll took part in the final election. But first the Scheduled Caste voters alone chose four candidates for each reserved seat.\n\nYou may read that the Act of 1935 gave the Scheduled Castes separate electorates. Its text says something else: general seats were **reserved** for them. The Constitution chose the second way too, with one general roll in each constituency (Article 325).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the representation of communities in the legislatures of British India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The rules made under the Indian Councils Act, 1909 introduced separate electorates for Muslims.",
+     "truth": true,
+     "why": "The Act spoke only of elected members. The rules and regulations made under it brought the separate electorates."
+    },
+    {
+     "label": "2",
+     "text": "The Government of India Act, 1935 kept separate electorates for Muslims only.",
+     "truth": false,
+     "why": "It had separate voters' rolls for **Sikhs, Anglo-Indians, Europeans and Indian Christians** too."
+    },
+    {
+     "label": "3",
+     "text": "Under the Act of 1935 the seats for the Scheduled Castes in the Provincial Assemblies were reserved out of the general seats.",
+     "truth": true,
+     "why": "All voters of the general roll took part in the final election. But first the Scheduled Caste voters alone chose four candidates for each reserved seat."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The rules and regulations under the Act of 1909 introduced separate electorates for Muslims.",
+    "basis": "Indian Councils Act, 1909, https://www.constitutionofindia.net/historical-constitution/indian-councils-act-1909/ (introductory remarks)"
+   },
+   {
+    "claim": "The Regulations of November 1909 list members elected \"by the Mahomedan community\" of a Province; the Government of India: landholders, Mahomedans and commerce are represented by members elected by special electorates or nominated.",
+    "basis": "P. Mukherji, Indian Constitutional Documents, https://archive.org/stream/indianconstituti00mukeuoft/indianconstituti00mukeuoft_djvu.txt (Council Regulations of 1909, Regulation II; Resolution on the reforms, 1909, paragraph 5)"
+   },
+   {
+    "claim": "No person shall be on the roll of a Sikh, Muhammadan, Anglo-Indian, European or Indian Christian constituency unless he belongs to that community.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/ (Sixth Schedule, Part I, paragraph 5)"
+   },
+   {
+    "claim": "Of the general seats a number is reserved for members of the scheduled castes; their voters hold a primary election to choose four candidates for each reserved seat.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/ (Fifth Schedule, paragraphs 6 and 7)"
+   },
+   {
+    "claim": "One general roll.",
+    "basis": "Constitution of India (legislative.gov.in), Article 325",
+    "quote": "There shall be one general electoral roll for every territorial constituency"
+   }
+  ]
+ },
+ {
+  "id": "n1-121",
+  "round": 2,
+  "point": "1.3",
+  "plan": "p1-122",
+  "idea": "The Act of 1858 changed the government in London; the promises to princes and people came from the Queen's Proclamation.",
+  "note": "k1-7",
+  "asOf": "2026-12-26",
+  "stem": "In 1858 the Crown took over the government of India from the Company. Consider the following pairs:\n\n|  | Change or promise | Where it was laid down |\n| --- | --- | --- |\n| 1. | End of the Board of Control | Queen's Proclamation |\n| 2. | No wish to extend the British territories in India | Government of India Act, 1858 |\n| 3. | Office open to subjects of whatever race or creed, so far as may be | Queen's Proclamation |\n| 4. | A Council of fifteen to assist the Secretary of State | Queen's Proclamation |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The **Act** changed the machine of government, mostly in London. The **Proclamation** of 1 November 1858 spoke to the princes and the people of India and made them **promises**: respect for treaties and religion, no wish for new territory, office for the qualified.\n\n- **Pair 1: not correct.** The **Act** abolished it, together with the rule of the Company.\n- **Pair 2: not correct.** This was a promise of the **Proclamation** to the princes of India.\n- **Pair 3: correct.** It promised that they would be \"freely and impartially admitted\" to office if they were qualified.\n- **Pair 4: not correct.** The **Act** set up this Council. The Proclamation named Lord Canning the first Viceroy and Governor-General.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "In 1858 the Crown took over the government of India from the Company. Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "End of the Board of Control – Queen's Proclamation",
+     "truth": false,
+     "why": "The **Act** abolished it, together with the rule of the Company."
+    },
+    {
+     "label": "2",
+     "text": "No wish to extend the British territories in India – Government of India Act, 1858",
+     "truth": false,
+     "why": "This was a promise of the **Proclamation** to the princes of India."
+    },
+    {
+     "label": "3",
+     "text": "Office open to subjects of whatever race or creed, so far as may be – Queen's Proclamation",
+     "truth": true,
+     "why": "It promised that they would be \"freely and impartially admitted\" to office if they were qualified."
+    },
+    {
+     "label": "4",
+     "text": "A Council of fifteen to assist the Secretary of State – Queen's Proclamation",
+     "truth": false,
+     "why": "The **Act** set up this Council. The Proclamation named Lord Canning the first Viceroy and Governor-General."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Change or promise",
+    "Where it was laid down"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The Act transferred the powers of the Court of Directors and the Board of Control to a Secretary of State, aided by a council of fifteen; the Board of Control was formally abolished.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "Proclamation: We desire no extension of our present territorial possessions.",
+    "basis": "A. B. Keith (ed.), Speeches and Documents on Indian Policy, volume I, https://archive.org/stream/speechesdocument01keituoft/speechesdocument01keituoft_djvu.txt (Proclamation by the Queen, 1 November 1858)"
+   },
+   {
+    "claim": "Proclamation: so far as may be, our subjects, of whatever race or creed, be freely and impartially admitted to office in our service.",
+    "basis": "A. B. Keith (ed.), Speeches and Documents on Indian Policy, volume I, https://archive.org/stream/speechesdocument01keituoft/speechesdocument01keituoft_djvu.txt (Proclamation by the Queen, 1 November 1858)"
+   },
+   {
+    "claim": "Proclamation: Viscount Canning is appointed first Viceroy and Governor-General; treaties will be maintained; no interference with religious belief or worship.",
+    "basis": "A. B. Keith (ed.), Speeches and Documents on Indian Policy, volume I, https://archive.org/stream/speechesdocument01keituoft/speechesdocument01keituoft_djvu.txt (Proclamation by the Queen, 1 November 1858)"
+   }
+  ]
+ },
+ {
+  "id": "n1-122",
+  "round": 2,
+  "point": "1.3",
+  "plan": "p1-115",
+  "idea": "Even the planned Federation of 1935 left the last word in London: reservation, disallowance, and amendment of the Act only by the British Parliament.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Federal Legislature planned by the Government of India Act, 1935, consider the following statements:\n\n1. If the Governor-General withheld his assent from a Bill, both Chambers could make it law by passing it again with a two-thirds majority.\n\n2. The Governor-General could reserve a Bill for the decision of the King.\n\n3. The King could disallow an Act within twelve months, even though the Governor-General had assented to it.\n\n4. The Legislature could recommend some amendments of the Act of 1935, but could not make them itself.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Act of 1935 planned a Federation, but not a sovereign legislature. Under it the **last word stayed in London**. Indian members could ask for changes, but they could not make them.\n\n- **Statement 1: not correct.** The Act knew no such power. A Bill without assent did not become law, however large the majority.\n- **Statement 2: correct.** Such a Bill became law only if the King's assent was made known within twelve months.\n- **Statement 3: correct.** The Act then became void from the date on which the disallowance was made known.\n- **Statement 4: correct.** It could pass a resolution and send it to **London**. The change itself had to be made there.\n\nThe Independence Act, 1947 ended reservation for the King and disallowance.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Federal Legislature planned by the Government of India Act, 1935, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If the Governor-General withheld his assent from a Bill, both Chambers could make it law by passing it again with a two-thirds majority.",
+     "truth": false,
+     "why": "The Act knew no such power. A Bill without assent did not become law, however large the majority."
+    },
+    {
+     "label": "2",
+     "text": "The Governor-General could reserve a Bill for the decision of the King.",
+     "truth": true,
+     "why": "Such a Bill became law only if the King's assent was made known within twelve months."
+    },
+    {
+     "label": "3",
+     "text": "The King could disallow an Act within twelve months, even though the Governor-General had assented to it.",
+     "truth": true,
+     "why": "The Act then became void from the date on which the disallowance was made known."
+    },
+    {
+     "label": "4",
+     "text": "The Legislature could recommend some amendments of the Act of 1935, but could not make them itself.",
+     "truth": true,
+     "why": "It could pass a resolution and send it to **London**. The change itself had to be made there."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Governor-General declares that he assents, withholds assent or reserves the Bill; he may return it for reconsideration.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/ (section 32(1))"
+   },
+   {
+    "claim": "A reserved Bill needs the King's assent within twelve months; an Act may be disallowed within twelve months and then becomes void from the date of the notification.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/ (section 32(2) and (3))"
+   },
+   {
+    "claim": "The Federal Legislature may not make a law amending the Act except where expressly permitted; it may pass a resolution recommending certain amendments, which is communicated to Parliament.",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/ (sections 110 and 308)"
+   },
+   {
+    "claim": "Disallowance and reservation do not apply to the laws of the new Dominions.",
+    "basis": "Indian Independence Act, 1947, https://www.constitutionofindia.net/historical-constitution/indian-independence-act-1947-uk-parliament/ (section 6(3))"
+   }
+  ]
+ },
+ {
+  "id": "n1-124",
+  "round": 2,
+  "point": "1.3",
+  "plan": "p1-132",
+  "idea": "The Act of 1861 gave law-making back to Madras and Bombay without dividing the subjects, and gave the Governor-General ordinances of at most six months.",
+  "note": "k1-8",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Indian Councils Act, 1861, consider the following statements:\n\n1. It gave the governments of Madras and Bombay the power to make laws again.\n\n2. It divided the subjects of law-making between the Governor-General's Council and the councils of the Presidencies.\n\n3. An ordinance made by the Governor-General in an emergency stayed in force until the council repealed it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "1 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act of 1861 **reversed a step of 1833**, when all law-making had gone to the centre. But it was a sharing of work, not of power: the Governor-General kept control over every provincial law.\n\n- **Statement 1: correct.** They had lost it in 1833. Their laws now needed the assent of the Governor-General.\n- **Statement 2: not correct.** **No line** was drawn between central and local subjects. For some matters a local council needed the Governor-General's sanction in advance.\n- **Statement 3: not correct.** It could not stay in force for more than **six months**. He made it alone, without his council.\n\nSubjects were first divided into central and provincial ones by rules under the Act of 1919.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Indian Councils Act, 1861, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It gave the governments of Madras and Bombay the power to make laws again.",
+     "truth": true,
+     "why": "They had lost it in 1833. Their laws now needed the assent of the Governor-General."
+    },
+    {
+     "label": "2",
+     "text": "It divided the subjects of law-making between the Governor-General's Council and the councils of the Presidencies.",
+     "truth": false,
+     "why": "**No line** was drawn between central and local subjects. For some matters a local council needed the Governor-General's sanction in advance."
+    },
+    {
+     "label": "3",
+     "text": "An ordinance made by the Governor-General in an emergency stayed in force until the council repealed it.",
+     "truth": false,
+     "why": "It could not stay in force for more than **six months**. He made it alone, without his council."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The power of legislation taken from Madras and Bombay by the Charter Act of 1833 was restored to them by the Act of 1861; no line of demarcation was drawn between central and local subjects; previous sanction in certain cases; all Acts of the local legislature required the assent of the governor-general.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "In cases of emergency the governor-general could make, without his council, ordinances which were not to remain in force for more than six months.",
+    "basis": "C. Ilbert, The Government of India (1907), chapter I, https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt"
+   },
+   {
+    "claim": "Classification of subjects as central and provincial by rules.",
+    "basis": "Government of India Act, 1919, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1919/ (section 1)"
+   }
+  ]
+ },
+ {
+  "id": "n1-125",
+  "round": 2,
+  "point": "1.3",
+  "plan": "p1-123",
+  "idea": "Several rules of today's Parliament were already in the Act of 1919: freedom of speech and vote, a joint sitting, grants voted by the lower chamber alone; a responsible executive was not.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the central legislature under the Government of India Act, 1919, consider the following statements:\n\n1. The members of the Governor-General's Executive Council had to resign if the Legislative Assembly passed a vote against them.\n\n2. No member could be taken to court for a speech or a vote in the legislature.\n\n3. The Governor-General could refer a Bill to a joint sitting if one Chamber had not passed it within six months after the other.\n\n4. Demands for grants were put to the vote of the Legislative Assembly, not of the Council of State.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Act of 1919 gave the Centre **the forms of a Parliament without its power**. Many rules of procedure look familiar today; what was missing was a government that depends on the confidence of the elected house.\n\n- **Statement 1: not correct.** The Executive Council was **not responsible** to the legislature. Responsible Ministers were introduced only in the Provinces.\n- **Statement 2: correct.** Article 105 gives the members of Parliament the same protection.\n- **Statement 3: correct.** Article 108 has a similar rule: the President may call a joint sitting when more than six months have passed.\n- **Statement 4: correct.** In the same way, only the Lok Sabha votes on demands for grants under Article 113.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the central legislature under the Government of India Act, 1919, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The members of the Governor-General's Executive Council had to resign if the Legislative Assembly passed a vote against them.",
+     "truth": false,
+     "why": "The Executive Council was **not responsible** to the legislature. Responsible Ministers were introduced only in the Provinces."
+    },
+    {
+     "label": "2",
+     "text": "No member could be taken to court for a speech or a vote in the legislature.",
+     "truth": true,
+     "why": "Article 105 gives the members of Parliament the same protection."
+    },
+    {
+     "label": "3",
+     "text": "The Governor-General could refer a Bill to a joint sitting if one Chamber had not passed it within six months after the other.",
+     "truth": true,
+     "why": "Article 108 has a similar rule: the President may call a joint sitting when more than six months have passed."
+    },
+    {
+     "label": "4",
+     "text": "Demands for grants were put to the vote of the Legislative Assembly, not of the Council of State.",
+     "truth": true,
+     "why": "In the same way, only the Lok Sabha votes on demands for grants under Article 113."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "There shall be freedom of speech in both chambers; no person is liable to proceedings in any court by reason of his speech or vote.",
+    "basis": "Government of India Act, 1919, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1919/ (section 25(7))"
+   },
+   {
+    "claim": "If a Bill passed by one chamber is not passed by the other within six months, the Governor-General may in his discretion refer the matter to a joint sitting of both chambers.",
+    "basis": "Government of India Act, 1919, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1919/ (section 25(3))"
+   },
+   {
+    "claim": "Proposals for appropriation are submitted to the vote of the Legislative Assembly in the form of demands for grants; the Governor-General in Council may act as if a refused demand had been assented to.",
+    "basis": "Government of India Act, 1919, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1919/ (section 26)"
+   },
+   {
+    "claim": "Freedom of speech and vote in Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 105(2)",
+    "quote": "in respect of anything said or any vote given by him in Parliament"
+   },
+   {
+    "claim": "Joint sitting.",
+    "basis": "Constitution of India (legislative.gov.in), Article 108(1)",
+    "quote": "more than six months elapse from the date of the reception of the Bill by the other House"
+   },
+   {
+    "claim": "Demands for grants go to the Lok Sabha.",
+    "basis": "Constitution of India (legislative.gov.in), Article 113(2)",
+    "quote": "shall be submitted in the form of demands for grants to the House of the People"
+   }
+  ]
+ },
+ {
+  "id": "n1-801",
+  "round": 2,
+  "point": "1.4",
+  "plan": "p1-801",
+  "idea": "The Wavell Plan offered a new Executive Council made of Indians, except the Viceroy and the Commander-in-Chief, with equal numbers of caste Hindus and Muslims; it worked within the Act of 1935 and gave no separate State.",
+  "note": null,
+  "stem": "Lord Wavell placed a plan before the Indian leaders at the Simla Conference of 1945. With reference to this plan, consider the following statements:\n\n1. It offered a separate State to the provinces with a Muslim majority.\n\n2. Caste Hindus and Muslims were to have equal numbers in the new Executive Council.\n\n3. All members of the Council except the Viceroy and the Commander-in-Chief were to be Indians.\n\n4. The Council was to begin its work under a new Act in place of the Government of India Act, 1935.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 4 only",
+   "b": "2 and 3 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Wavell Plan was a plan for an **interim government**: a new Executive Council made of Indians, under the constitution that was already in force. It did not settle the future constitution, and it did not offer Pakistan.\n\n- **Statement 1: not correct.** It was only about a new Executive Council. Whether India should stay **united** or be divided was left open.\n- **Statement 2: correct.** This was called **parity**.\n- **Statement 3: correct.** For the first time, Indians were also to hold the departments of Home, Finance and Foreign Affairs.\n- **Statement 4: not correct.** The Council was to work **within** the Act of 1935; only one rule in a Schedule of that Act had to be changed. A new constitution was left for later.\n\nAt the conference the Muslim League claimed the right to name all the Muslim members. The Congress rejected this claim.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Lord Wavell placed a plan before the Indian leaders at the Simla Conference of 1945. With reference to this plan, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It offered a separate State to the provinces with a Muslim majority.",
+     "truth": false,
+     "why": "It was only about a new Executive Council. Whether India should stay **united** or be divided was left open."
+    },
+    {
+     "label": "2",
+     "text": "Caste Hindus and Muslims were to have equal numbers in the new Executive Council.",
+     "truth": true,
+     "why": "This was called **parity**."
+    },
+    {
+     "label": "3",
+     "text": "All members of the Council except the Viceroy and the Commander-in-Chief were to be Indians.",
+     "truth": true,
+     "why": "For the first time, Indians were also to hold the departments of Home, Finance and Foreign Affairs."
+    },
+    {
+     "label": "4",
+     "text": "The Council was to begin its work under a new Act in place of the Government of India Act, 1935.",
+     "truth": false,
+     "why": "The Council was to work **within** the Act of 1935; only one rule in a Schedule of that Act had to be changed. A new constitution was left for later."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Equal proportions of Moslems and Caste Hindus; the members of the Executive would be Indians with the exception of the Viceroy and the Commander-in-Chief; External Affairs, Home and Finance pass into Indian hands",
+    "basis": "Statement of the British Government on India, House of Commons, 14 June 1945 (Hansard), https://api.parliament.uk/historic-hansard/commons/1945/jun/14/india-government-policy, statement read by L. S. Amery and his speech"
+   },
+   {
+    "claim": "The plan stays within the present constitution; no change of the statute law except one amendment to the Ninth Schedule to the Act of 1935",
+    "basis": "Statement of the British Government on India, House of Commons, 14 June 1945 (Hansard), https://api.parliament.uk/historic-hansard/commons/1945/jun/14/india-government-policy, statement read by L. S. Amery"
+   },
+   {
+    "claim": "The advance must in no way prejudge whether the ultimate settlement is based on a united or a divided India",
+    "basis": "Statement of the British Government on India, House of Commons, 14 June 1945 (Hansard), https://api.parliament.uk/historic-hansard/commons/1945/jun/14/india-government-policy, speech of L. S. Amery"
+   },
+   {
+    "claim": "Except for the Viceroy and the Commander-in-Chief it would be an entirely Indian Council, with Home, Finance and Foreign Affairs for the first time in Indian hands; equal number of caste Hindus and Muslims",
+    "basis": "M.I. Chawla, Wavell Plan, Journal of Punjab Studies 14:1, https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume14/no1/14.1_Chawla.pdf, page 70"
+   },
+   {
+    "claim": "The Council would work within the framework of the existing constitution, namely the Government of India Act 1935, and could consider how to agree on a new one",
+    "basis": "M.I. Chawla, Wavell Plan, Journal of Punjab Studies 14:1, https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume14/no1/14.1_Chawla.pdf, page 70"
+   },
+   {
+    "claim": "Jinnah said that the plan did not affect the stand of the League for Pakistan; the League claimed to nominate all the Muslims, and the Congress rejected its claim to be the sole representative of the Muslims",
+    "basis": "M.I. Chawla, Wavell Plan, Journal of Punjab Studies 14:1, https://punjab.global.ucsb.edu/sites/default/files/sitefiles/journals/volume14/no1/14.1_Chawla.pdf, pages 71 and 72"
+   }
+  ]
+ },
+ {
+  "id": "n1-802",
+  "round": 2,
+  "point": "1.3",
+  "plan": "p1-803",
+  "idea": "Under the portfolio system each member of the Council looked after particular departments: small matters were settled there, grave or disputed ones came before the whole Council; no legislature could remove him.",
+  "note": null,
+  "stem": "The Indian Councils Act, 1861 gave a legal basis to the 'portfolio system' in the Governor-General's Council: its members took charge of particular departments. With reference to this system, consider the following statements:\n\n1. A member had to give up his departments if the legislative council voted against him.\n\n2. Minor questions could be settled within a department, without a decision of the whole Council.\n\n3. A question on which two departments disagreed was brought before the Council.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The portfolio system divided the **work** of the Council. It did not make its members **responsible** to a legislature.\n\n- **Statement 1: not correct.** The legislative council of 1861 could only consider and pass laws. It had no vote on the members of the Government.\n- **Statement 2: correct.** This was the purpose of the system. Before it, papers on every matter went round to all the members.\n- **Statement 3: correct.** Neither of the two members could settle it alone. Questions that raised a grave issue also went to the Council.\n\nThe Act itself did not share out the departments. It let the Governor-General make rules for the work of his Council. Lord Canning had already begun to give each member a department of his own. In sharing out the work, the system resembles a cabinet of today, but a cabinet also answers to an elected House.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Indian Councils Act, 1861 gave a legal basis to the 'portfolio system' in the Governor-General's Council: its members took charge of particular departments. With reference to this system, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A member had to give up his departments if the legislative council voted against him.",
+     "truth": false,
+     "why": "The legislative council of 1861 could only consider and pass laws. It had no vote on the members of the Government."
+    },
+    {
+     "label": "2",
+     "text": "Minor questions could be settled within a department, without a decision of the whole Council.",
+     "truth": true,
+     "why": "This was the purpose of the system. Before it, papers on every matter went round to all the members."
+    },
+    {
+     "label": "3",
+     "text": "A question on which two departments disagreed was brought before the Council.",
+     "truth": true,
+     "why": "Neither of the two members could settle it alone. Questions that raised a grave issue also went to the Council."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Canning laid down that members of council should each assume responsibility for a particular department; only matters of importance should go to the Governor-General in Council. Before, all papers were circulated to all the members",
+    "basis": "S. Gopal, British Policy in India 1858-1905 (Cambridge University Press), https://archive.org/stream/in.ernet.dli.2015.117650/2015.117650.British-Policy-In-India-1858-1905_djvu.txt, pages 15 and 16"
+   },
+   {
+    "claim": "The Act of 1861 authorised the Governor-General to make rules and orders for the more convenient transaction of business in his council; this gave legal sanction to the departmental transaction of business",
+    "basis": "S. Gopal, British Policy in India 1858-1905 (Cambridge University Press), https://archive.org/stream/in.ernet.dli.2015.117650/2015.117650.British-Policy-In-India-1858-1905_djvu.txt, page 17"
+   },
+   {
+    "claim": "The Act provided for the creation of what is known as the 'portfolio system' of government",
+    "basis": "S. Gopal, British Policy in India 1858-1905 (Cambridge University Press), https://archive.org/stream/in.ernet.dli.2015.117650/2015.117650.British-Policy-In-India-1858-1905_djvu.txt, page 21"
+   },
+   {
+    "claim": "Minor questions are settled departmentally; questions involving a difference of opinion between two departments, or raising any grave issue, are brought up to be settled in council",
+    "basis": "C. Ilbert, The Government of India (1907), https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt, page 113"
+   },
+   {
+    "claim": "The functions of the legislative council of 1861 were limited strictly to legislation; it could take up no motion except one on a Bill",
+    "basis": "C. Ilbert, The Government of India (1907), https://archive.org/stream/governmentofindi00ilbeuoft/governmentofindi00ilbeuoft_djvu.txt, page 100"
+   }
+  ]
+ },
+ {
+  "id": "n1-901",
+  "round": 2,
+  "point": "1.3",
+  "plan": "p1-901",
+  "idea": "No Act before Independence made the Government at the Centre answer to the Indian legislature: the half-step planned in 1935 waited for the Federation, and until then the Governor-General in Council stood under the Secretary of State.",
+  "note": "k1-1",
+  "stem": "In 1938 the Central Legislature rejects a proposal of the Governor-General in Council, that is, of the Government of British India at the Centre. To whom was the Governor-General in Council answerable under the law then in force?",
+  "options": {
+   "a": "To the Secretary of State in London, who could give him directions",
+   "b": "To the Central Legislature, for the subjects transferred to Ministers by the Act of 1935",
+   "c": "To the Governor-General alone, whom nobody could direct",
+   "d": "To the Federal Court, which could be asked to set his policy aside"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Before Independence, the Government at the Centre did not answer to a legislature in India. The Act of 1935 planned a first step: a council of ministers for a part of the central subjects. But this was tied to the **Federation**, which never came into being.\n\nFor the time before the Federation, Part XIII of the Act left the executive power with the Governor-General in Council, \"under the general control\" of the **Secretary of State**, whose directions had to be followed.\n\n- (b) is the trap. The plan stood in the Act, but it was not in force in 1938. Councils of ministers were at work only in the Provinces.\n- (c) is wrong, because the same section put the Governor-General himself under this control.\n- (d) is wrong, because the Federal Court decided legal disputes. It did not control the policy of the Government.",
+  "facts": [
+   {
+    "claim": "Part XIII applies from the commencement of Part III (the Provinces) until the establishment of the Federation",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/, section 312"
+   },
+   {
+    "claim": "In this period the executive authority is exercised by the Governor-General in Council",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/, section 313(1)"
+   },
+   {
+    "claim": "The Governor-General in Council and the Governor-General are under the general control of the Secretary of State and comply with his particular directions",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/, section 314(1)"
+   },
+   {
+    "claim": "A council of ministers for the federal subjects, except defence, external and ecclesiastical affairs and the tribal areas, belonged to the Federation",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/, Part II, sections 5, 9 and 11"
+   },
+   {
+    "claim": "The Federal Court had jurisdiction in disputes about legal rights",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/, section 204"
+   },
+   {
+    "claim": "The Provinces had a council of ministers",
+    "basis": "Government of India Act, 1935, https://www.constitutionofindia.net/historical-constitution/government-of-india-act-1935/, section 50(1)"
+   },
+   {
+    "claim": "The Act of 1935 was never put into operation at the Centre",
+    "basis": "House of Commons, 10 July 1947, https://api.parliament.uk/historic-hansard/commons/1947/jul/10/indian-independence-bill"
+   }
+  ]
+ }
+]

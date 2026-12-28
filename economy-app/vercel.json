@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm ci && npm ci --prefix ../polity/polity-app",
+  "buildCommand": "npm run site",
+  "outputDirectory": "site",
+  "trailingSlash": true
+}

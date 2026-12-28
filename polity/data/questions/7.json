@@ -1,0 +1,2491 @@
+[
+ {
+  "id": "n7-1",
+  "point": "7.1",
+  "stem": "'M', like his parents and grandparents, was born in Lahore. He migrated from there to Delhi in September 1948 and never left again. In March 1950 he found out that he had never applied to be registered as a citizen.\n\nWas he deemed to be a citizen of India under Article 6 at the commencement of the Constitution?",
+  "options": {
+   "a": "Yes, because he was born in India as defined in the Government of India Act, 1935",
+   "b": "Yes, because he had lived in India ever since the date of his migration",
+   "c": "No, because he had not been registered before the Constitution commenced",
+   "d": "No, because Article 6 covers only those who came before 19 July 1948"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article 6 has two groups, divided by **19 July 1948**. Those who came **before** that date only had to be ordinarily resident in India since their migration. Those who came **on or after** it had to be **registered** on an application made before the commencement of the Constitution, after at least six months of residence.\n\n'M' came in September 1948, so he is in the second group. His birth in undivided India (option a) is a condition for both groups, but it is not enough by itself. Option (b) states the rule for the first group. Option (d) is wrong because the Article covers later migrants too, on the condition of registration. He could still ask for citizenship under the later law, the Citizenship Act, 1955.",
+  "facts": [
+   {
+    "claim": "A migrant before 19 July 1948 had to be ordinarily resident since migration.",
+    "basis": "Constitution of India (legislative.gov.in), Article 6(b)(i)",
+    "quote": "he has been ordinarily resident in the territory of India since the date of his migration"
+   },
+   {
+    "claim": "A migrant on or after 19 July 1948 had to be registered on an application made before the commencement.",
+    "basis": "Constitution of India (legislative.gov.in), Article 6(b)(ii)",
+    "quote": "in the case where such person has so migrated on or after the nineteenth day of July, 1948, he has been registered"
+   },
+   {
+    "claim": "Six months of residence were needed for registration.",
+    "basis": "Constitution of India (legislative.gov.in), Article 6, proviso",
+    "quote": "for at least six months immediately preceding the date of his application"
+   },
+   {
+    "claim": "Birth of the person, a parent or a grandparent in India as defined in the Act of 1935 is a condition.",
+    "basis": "Constitution of India (legislative.gov.in), Article 6(a)",
+    "quote": "he or either of his parents or any of his grand-parents was born in India"
+   },
+   {
+    "claim": "Persons of Indian origin can apply for registration.",
+    "basis": "Citizenship Act, 1955, section 5"
+   }
+  ]
+ },
+ {
+  "id": "n7-2",
+  "point": "7.2",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA citizen of India is a citizen of India only, and not also of the State in which he lives.\n\n**Statement II:**  \nParliament may by law make residence within a State a condition for certain posts under that State.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both statements are true, but the second does not explain the first. It is an **exception** that Parliament may make to equal opportunity in public employment. It does not create a citizenship of the State.\n\n- **Statement I: correct.** The Constitution knows only one citizenship, that of India. This differs from the United States, where a person is a citizen of the Union and of a State.\n- **Statement II: correct.** Article 16(3) gives this power to **Parliament**, not to the State Legislature.\n\nDr. Ambedkar called India a dual polity with a single citizenship: every Indian has the same rights of citizenship, whatever the State in which he resides. The Supreme Court has added that there is also only **one domicile**, that of India (Pradeep Jain, 1984).",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A citizen of India is a citizen of India only, and not also of the State in which he lives.",
+     "truth": true,
+     "why": "The Constitution knows only one citizenship, that of India. This differs from the United States, where a person is a citizen of the Union and of a State."
+    },
+    {
+     "label": "2",
+     "text": "Parliament may by law make residence within a State a condition for certain posts under that State.",
+     "truth": true,
+     "why": "Article 16(3) gives this power to **Parliament**, not to the State Legislature."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "India has a dual polity with a single citizenship; there is no State citizenship.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/"
+   },
+   {
+    "claim": "The Constitution recognises only Indian citizenship and only one domicile, domicile in the territory of India.",
+    "basis": "Supreme Court, Dr. Pradeep Jain v. Union of India (22 June 1984), https://api.sci.gov.in/jonew/judis/9523.pdf"
+   },
+   {
+    "claim": "Parliament may prescribe a requirement as to residence for some posts.",
+    "basis": "Constitution of India (legislative.gov.in), Article 16(3)",
+    "quote": "any requirement as to residence within that State or Union territory"
+   },
+   {
+    "claim": "In the United States a person is a citizen of the United States and of the State wherein he resides.",
+    "basis": "Fourteenth Amendment to the US Constitution, https://www.archives.gov/founding-docs/amendments-11-27"
+   }
+  ]
+ },
+ {
+  "id": "n7-3",
+  "point": "7.3",
+  "stem": "Consider the following offices:\n\n1. Governor of a State\n\n2. Comptroller and Auditor-General of India\n\n3. Chief Election Commissioner\n\n4. Judge of a High Court\n\nWhich of the above are offices for which the Constitution itself says that the holder must be a citizen of India?",
+  "options": {
+   "a": "1, 2 and 4 only",
+   "b": "2 and 3 only",
+   "c": "1 and 4 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Constitution keeps some offices for citizens **in express words**: President, Vice-President, Governor, Judges of the Supreme Court and the High Courts, and members of Parliament and of the State Legislatures.\n\n- **Item 1: the Constitution says so.** Article 157 asks for a citizen of India who has completed the age of thirty-five years.\n- **Item 2: the Constitution does not say so.** Article 148 deals with appointment, oath, removal and salary. It lays down no qualification, not even citizenship.\n- **Item 3: the Constitution does not say so.** Article 324 lays down no qualification. It leaves the matter to a law made by Parliament.\n- **Item 4: the Constitution says so.** Article 217(2) asks for a citizen of India, with the required years of judicial office or practice.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following offices:",
+   "ask": "Which of the above are offices for which the Constitution itself says that the holder must be a citizen of India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Governor of a State",
+     "truth": true,
+     "why": "Article 157 asks for a citizen of India who has completed the age of thirty-five years."
+    },
+    {
+     "label": "2",
+     "text": "Comptroller and Auditor-General of India",
+     "truth": false,
+     "why": "Article 148 deals with appointment, oath, removal and salary. It lays down no qualification, not even citizenship."
+    },
+    {
+     "label": "3",
+     "text": "Chief Election Commissioner",
+     "truth": false,
+     "why": "Article 324 lays down no qualification. It leaves the matter to a law made by Parliament."
+    },
+    {
+     "label": "4",
+     "text": "Judge of a High Court",
+     "truth": true,
+     "why": "Article 217(2) asks for a citizen of India, with the required years of judicial office or practice."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Governor.",
+    "basis": "Constitution of India (legislative.gov.in), Article 157",
+    "quote": "No person shall be eligible for appointment as Governor unless he is a citizen of India"
+   },
+   {
+    "claim": "Judge of a High Court.",
+    "basis": "Constitution of India (legislative.gov.in), Article 217(2)",
+    "quote": "Court unless he is a citizen of India and"
+   },
+   {
+    "claim": "The Comptroller and Auditor-General is appointed by the President by warrant; the Article states no qualification.",
+    "basis": "Constitution of India (legislative.gov.in), Article 148",
+    "quote": "President by warrant under his hand and seal"
+   },
+   {
+    "claim": "The appointment of Election Commissioners is subject to a law made by Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 324(2)",
+    "quote": "subject to the provisions of any law made in that behalf by Parliament"
+   },
+   {
+    "claim": "President, Vice-President, Judges of the Supreme Court and members of Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Articles 58, 66, 84 and 124",
+    "quote": "is a citizen of India"
+   }
+  ]
+ },
+ {
+  "id": "n7-4",
+  "point": "7.5",
+  "asOf": "2026-12-26",
+  "stem": "All the following persons were born in India. None of them is the child of a foreign diplomat or of an enemy alien.\n\n1. 'A', born in 1980, both of whose parents were foreign nationals\n\n2. 'B', born in 1995, whose mother was an Indian citizen and whose father was a foreign national\n\n3. 'C', born in 2012, whose mother was an Indian citizen and whose father was an illegal migrant\n\n4. 'D', born in 2012, whose father was an Indian citizen and whose mother was a foreign national staying on a valid visa\n\nHow many of the above are citizens of India by birth under the Citizenship Act, 1955?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Everything depends on the **date of birth**. The rule was made stricter twice: from 1 July 1987 and from 3 December 2004.\n\n- **Person 1: citizen by birth.** A person born in India from 26 January 1950 to 30 June 1987 is a citizen by birth, whatever the nationality of the parents.\n- **Person 2: citizen by birth.** From 1 July 1987 to 2 December 2004 it was enough that **either parent** was an Indian citizen.\n- **Person 3: not a citizen by birth.** Since 3 December 2004, if only one parent is a citizen, the other must **not be an illegal migrant** at the time of the birth.\n- **Person 4: citizen by birth.** One parent is a citizen and the other is not an illegal migrant.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "All the following persons were born in India. None of them is the child of a foreign diplomat or of an enemy alien.",
+   "ask": "How many of the above are citizens of India by birth under the Citizenship Act, 1955?",
+   "items": [
+    {
+     "label": "1",
+     "text": "'A', born in 1980, both of whose parents were foreign nationals",
+     "truth": true,
+     "why": "A person born in India from 26 January 1950 to 30 June 1987 is a citizen by birth, whatever the nationality of the parents."
+    },
+    {
+     "label": "2",
+     "text": "'B', born in 1995, whose mother was an Indian citizen and whose father was a foreign national",
+     "truth": true,
+     "why": "From 1 July 1987 to 2 December 2004 it was enough that **either parent** was an Indian citizen."
+    },
+    {
+     "label": "3",
+     "text": "'C', born in 2012, whose mother was an Indian citizen and whose father was an illegal migrant",
+     "truth": false,
+     "why": "Since 3 December 2004, if only one parent is a citizen, the other must **not be an illegal migrant** at the time of the birth."
+    },
+    {
+     "label": "4",
+     "text": "'D', born in 2012, whose father was an Indian citizen and whose mother was a foreign national staying on a valid visa",
+     "truth": true,
+     "why": "One parent is a citizen and the other is not an illegal migrant."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The three periods of citizenship by birth.",
+    "basis": "Citizenship Act, 1955, section 3(1)"
+   },
+   {
+    "claim": "The exceptions for children of envoys and of enemy aliens.",
+    "basis": "Citizenship Act, 1955, section 3(2)"
+   },
+   {
+    "claim": "The Citizenship (Amendment) Act, 2003 commenced on 3 December 2004.",
+    "basis": "Citizenship Act, 1955, section 3, footnote 1"
+   }
+  ]
+ },
+ {
+  "id": "n7-5",
+  "point": "7.5",
+  "stem": "With reference to the ways of becoming a citizen of India under the Citizenship Act, 1955, consider the following statements:\n\n1. If a territory becomes a part of India, the Central Government may by order specify the persons who shall be citizens because of their connection with it.\n\n2. The Central Government may waive all the conditions of naturalisation for a person who has rendered distinguished service to science, art or world peace.\n\n3. An applicant for naturalisation needs an adequate knowledge of Hindi or English.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act has five ways: birth, descent, registration, naturalisation and incorporation of territory. The last three depend on **the Central Government**.\n\n- **Statement 1: correct.** This is citizenship by incorporation of territory (section 7).\n- **Statement 2: correct.** It may waive all or any of the conditions (section 6). The list also has philosophy, literature and human progress generally.\n- **Statement 3: not correct.** The Third Schedule asks for adequate knowledge of **a language in the Eighth Schedule**, which does not include English.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the ways of becoming a citizen of India under the Citizenship Act, 1955, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If a territory becomes a part of India, the Central Government may by order specify the persons who shall be citizens because of their connection with it.",
+     "truth": true,
+     "why": "This is citizenship by incorporation of territory (section 7)."
+    },
+    {
+     "label": "2",
+     "text": "The Central Government may waive all the conditions of naturalisation for a person who has rendered distinguished service to science, art or world peace.",
+     "truth": true,
+     "why": "It may waive all or any of the conditions (section 6). The list also has philosophy, literature and human progress generally."
+    },
+    {
+     "label": "3",
+     "text": "An applicant for naturalisation needs an adequate knowledge of Hindi or English.",
+     "truth": false,
+     "why": "The Third Schedule asks for adequate knowledge of **a language in the Eighth Schedule**, which does not include English."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Citizenship by incorporation of territory.",
+    "basis": "Citizenship Act, 1955, section 7"
+   },
+   {
+    "claim": "Waiver for distinguished service to science, philosophy, art, literature, world peace or human progress generally.",
+    "basis": "Citizenship Act, 1955, section 6(1), proviso"
+   },
+   {
+    "claim": "Adequate knowledge of a language specified in the Eighth Schedule.",
+    "basis": "Citizenship Act, 1955, section 6 with the Third Schedule, clause (f)"
+   },
+   {
+    "claim": "The Eighth Schedule does not list English.",
+    "basis": "Constitution of India (legislative.gov.in), Eighth Schedule"
+   }
+  ]
+ },
+ {
+  "id": "n7-6",
+  "point": "7.6",
+  "stem": "With reference to the loss of Indian citizenship under the Citizenship Act, 1955, consider the following statements:\n\n1. The Central Government can deprive a citizen by birth of his citizenship for disloyalty to the Constitution.\n\n2. When a person renounces Indian citizenship, all his minor children cease to be citizens too.\n\n3. A citizen who voluntarily acquires a foreign citizenship keeps his Indian citizenship until the Central Government passes an order.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Ask who acts. In **renunciation** the citizen does. **Termination** follows by law when he takes a foreign citizenship. **Deprivation** is an order of the Central Government.\n\n- **Statement 1: not correct.** Disloyalty is a ground, but section 10 reaches mainly citizens by **naturalisation and registration**. It does not cover citizens by birth or by descent.\n- **Statement 2: correct.** Such a child may resume citizenship by a declaration made within one year of attaining full age (section 8).\n- **Statement 3: not correct.** He ceases to be a citizen **upon that acquisition** (section 9). No order is needed. There is an exception only while India is at war.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the loss of Indian citizenship under the Citizenship Act, 1955, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Central Government can deprive a citizen by birth of his citizenship for disloyalty to the Constitution.",
+     "truth": false,
+     "why": "Disloyalty is a ground, but section 10 reaches mainly citizens by **naturalisation and registration**. It does not cover citizens by birth or by descent."
+    },
+    {
+     "label": "2",
+     "text": "When a person renounces Indian citizenship, all his minor children cease to be citizens too.",
+     "truth": true,
+     "why": "Such a child may resume citizenship by a declaration made within one year of attaining full age (section 8)."
+    },
+    {
+     "label": "3",
+     "text": "A citizen who voluntarily acquires a foreign citizenship keeps his Indian citizenship until the Central Government passes an order.",
+     "truth": false,
+     "why": "He ceases to be a citizen **upon that acquisition** (section 9). No order is needed. There is an exception only while India is at war."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Deprivation applies to citizens by naturalisation, by Article 5(c) only, or by registration with some exceptions.",
+    "basis": "Citizenship Act, 1955, section 10(1)"
+   },
+   {
+    "claim": "Minor children cease to be citizens on renunciation and may resume within one year after attaining full age.",
+    "basis": "Citizenship Act, 1955, section 8(2)"
+   },
+   {
+    "claim": "A citizen who voluntarily acquires the citizenship of another country ceases to be a citizen upon such acquisition.",
+    "basis": "Citizenship Act, 1955, section 9(1)"
+   }
+  ]
+ },
+ {
+  "id": "n7-7",
+  "point": "7.7",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Citizenship (Amendment) Act, 2019, consider the following statements:\n\n1. It covers persons of six religious communities who came from Afghanistan, Bangladesh or Pakistan and entered India on or before 31 December 2014.\n\n2. It makes such persons citizens of India without any application from them.\n\n3. Its special provisions do not apply to the tribal areas of Assam, Meghalaya, Mizoram and Tripura included in the Sixth Schedule.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act does two things for these persons: it does **not treat them as illegal migrants**, and it cuts the residence needed for naturalisation from **eleven years to five**.\n\n- **Statement 1: correct.** The communities are Hindu, Sikh, Buddhist, Jain, Parsi and Christian.\n- **Statement 2: not correct.** They have to **apply**. A certificate of registration or naturalisation is then granted (section 6B). Once granted, citizenship counts from the date of entry into India.\n- **Statement 3: correct.** They also do not apply to the area covered by the Inner Line (section 6B(4)).\n\n**What changed after the book:** the rules for these applications were notified in March 2024.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Citizenship (Amendment) Act, 2019, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It covers persons of six religious communities who came from Afghanistan, Bangladesh or Pakistan and entered India on or before 31 December 2014.",
+     "truth": true,
+     "why": "The communities are Hindu, Sikh, Buddhist, Jain, Parsi and Christian."
+    },
+    {
+     "label": "2",
+     "text": "It makes such persons citizens of India without any application from them.",
+     "truth": false,
+     "why": "They have to **apply**. A certificate of registration or naturalisation is then granted (section 6B). Once granted, citizenship counts from the date of entry into India."
+    },
+    {
+     "label": "3",
+     "text": "Its special provisions do not apply to the tribal areas of Assam, Meghalaya, Mizoram and Tripura included in the Sixth Schedule.",
+     "truth": true,
+     "why": "They also do not apply to the area covered by the Inner Line (section 6B(4))."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Six communities, three countries, entry on or before 31 December 2014.",
+    "basis": "Citizenship Act, 1955, section 2(1)(b), proviso"
+   },
+   {
+    "claim": "A certificate is granted on an application; citizenship is deemed from the date of entry.",
+    "basis": "Citizenship Act, 1955, section 6B(1) and (2)"
+   },
+   {
+    "claim": "Areas left out.",
+    "basis": "Citizenship Act, 1955, section 6B(4)"
+   },
+   {
+    "claim": "Five years in place of eleven.",
+    "basis": "Citizenship Act, 1955, section 6 with the Third Schedule, clause (d), proviso"
+   },
+   {
+    "claim": "Rules notified in March 2024.",
+    "basis": "PRS Monthly Policy Review, March 2024, https://prsindia.org/files/policy/policy_annual_policy_review/Monthly%20Policy%20Review/2024-03-01/MPR_March_2024.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n7-8",
+  "point": "7.8",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the rights of an Overseas Citizen of India (OCI) cardholder, consider the following pairs:\n\n|  | Matter | Treated on a par with |\n| --- | --- | --- |\n| 1. | Entry fee at national monuments | Indian nationals |\n| 2. | Journalistic work in India | Indian nationals |\n| 3. | Practising as a doctor or an advocate | Non-resident Indians |\n| 4. | Appointment to government posts | Indian citizens |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "An OCI cardholder is a **foreign national**, not a citizen. He has only the rights that the Central Government gives by notification. The notification of 2021 treats him like an Indian national in two matters and like a **non-resident Indian**, who is a citizen living abroad, in some others. In economic, financial and educational fields that it does not name, he is treated **as a foreigner**.\n\n- **Pair 1: correct.** The notification of 2021 gives parity with Indian nationals for this fee and for domestic air fares.\n- **Pair 2: not correct.** For journalistic activity, as for research and missionary work, the cardholder needs a **special permission**.\n- **Pair 3: correct.** Parity is given for doctors, dentists, nurses, pharmacists, advocates, architects and chartered accountants, as the law on each profession allows.\n- **Pair 4: not correct.** Section 7B(2) of the Citizenship Act keeps out the right under Article 16. The Central Government may open some posts by a special order.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "With reference to the rights of an Overseas Citizen of India (OCI) cardholder, consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Entry fee at national monuments – Indian nationals",
+     "truth": true,
+     "why": "The notification of 2021 gives parity with Indian nationals for this fee and for domestic air fares."
+    },
+    {
+     "label": "2",
+     "text": "Journalistic work in India – Indian nationals",
+     "truth": false,
+     "why": "For journalistic activity, as for research and missionary work, the cardholder needs a **special permission**."
+    },
+    {
+     "label": "3",
+     "text": "Practising as a doctor or an advocate – Non-resident Indians",
+     "truth": true,
+     "why": "Parity is given for doctors, dentists, nurses, pharmacists, advocates, architects and chartered accountants, as the law on each profession allows."
+    },
+    {
+     "label": "4",
+     "text": "Appointment to government posts – Indian citizens",
+     "truth": false,
+     "why": "Section 7B(2) of the Citizenship Act keeps out the right under Article 16. The Central Government may open some posts by a special order."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Matter",
+    "Treated on a par with"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Parity with Indian nationals in domestic air fares and entry fees; with NRIs in listed professions; special permission for research, missionary, mountaineering or journalistic activities.",
+    "basis": "Ministry of Home Affairs notification S.O. 1050(E), 4 March 2021, https://www.cgiauckland.gov.in/content/1619052663OCI04032021_1.pdf"
+   },
+   {
+    "claim": "The OCI cardholder is a foreign national and is not a citizen of India.",
+    "basis": "Ministry of Home Affairs notification S.O. 1050(E), 4 March 2021, https://www.cgiauckland.gov.in/content/1619052663OCI04032021_1.pdf"
+   },
+   {
+    "claim": "In all other economic, financial and educational fields not specified, the cardholder has the same rights and privileges as a foreigner.",
+    "basis": "Ministry of Home Affairs notification S.O. 1050(E), 4 March 2021, https://www.cgiauckland.gov.in/content/1619052663OCI04032021_1.pdf (paragraph 5)"
+   },
+   {
+    "claim": "No right under Article 16; no appointment to public posts except as specified by special order.",
+    "basis": "Citizenship Act, 1955, section 7B(2)(a) and (i)"
+   },
+   {
+    "claim": "A Non-Resident Indian is a person resident outside India who is a citizen of India.",
+    "basis": "FEMA (Acquisition and Transfer of Immovable Property in India) Regulations, 2018, https://rbi.org.in/Scripts/BS_FemaNotifications.aspx?Id=11248"
+   }
+  ]
+ },
+ {
+  "id": "n7-9",
+  "point": "7.9",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the cancellation of the registration of an Overseas Citizen of India cardholder, consider the following statements:\n\n1. As the cardholder is a foreigner, the registration can be cancelled without hearing him.\n\n2. A sentence of imprisonment can be a ground for cancellation only if it is for seven years or more.\n\n3. A cardholder registered as the spouse of an Indian citizen cannot lose the registration on account of a divorce.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "OCI status is a **registration under the Citizenship Act**, and section 7D lists the grounds on which the Central Government can cancel it.\n\n- **Statement 1: not correct.** Since 2019 the Act has said that no order shall be passed without a **reasonable opportunity of being heard** (section 7D, proviso).\n- **Statement 2: not correct.** A sentence of **two years** or more is enough. Seven years is the figure for a charge-sheet: the offence must be punishable with seven years or more.\n- **Statement 3: not correct.** The end of the marriage is itself a ground for cancellation (section 7D(f)).\n\n**What changed after the book:** section 7D names a sentence of two years within five years after registration. A notification of 11 August 2025 speaks of a sentence of two years or more without that limit, and adds the charge-sheet.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the cancellation of the registration of an Overseas Citizen of India cardholder, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "As the cardholder is a foreigner, the registration can be cancelled without hearing him.",
+     "truth": false,
+     "why": "Since 2019 the Act has said that no order shall be passed without a **reasonable opportunity of being heard** (section 7D, proviso)."
+    },
+    {
+     "label": "2",
+     "text": "A sentence of imprisonment can be a ground for cancellation only if it is for seven years or more.",
+     "truth": false,
+     "why": "A sentence of **two years** or more is enough. Seven years is the figure for a charge-sheet: the offence must be punishable with seven years or more."
+    },
+    {
+     "label": "3",
+     "text": "A cardholder registered as the spouse of an Indian citizen cannot lose the registration on account of a divorce.",
+     "truth": false,
+     "why": "The end of the marriage is itself a ground for cancellation (section 7D(f))."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No order without a reasonable opportunity of being heard; inserted by Act 47 of 2019.",
+    "basis": "Citizenship Act, 1955, section 7D, proviso"
+   },
+   {
+    "claim": "Sentence of not less than two years within five years after registration.",
+    "basis": "Citizenship Act, 1955, section 7D(d)"
+   },
+   {
+    "claim": "Dissolution of the marriage is a ground for cancellation.",
+    "basis": "Citizenship Act, 1955, section 7D(f)"
+   },
+   {
+    "claim": "The notification of August 2025: imprisonment of two years or more, or a charge-sheet for an offence punishable with seven years or more.",
+    "basis": "Notification of 11 August 2025 under section 7D(da), quoted in Business Today, 13 August 2025, https://www.businesstoday.in/nri/visa/story/oci-cards-new-rule-face-cancellation-if-imprisoned-for-over-2-years-what-are-oci-cards-489181-2025-08-13 ; date in SCC Online, https://www.scconline.com/blog/post/2025/08/13/cancellation-of-overseas-citizen-of-india-registration-on-imprisonment/"
+   }
+  ]
+ },
+ {
+  "id": "n7-10",
+  "point": "7.10",
+  "asOf": "2026-12-26",
+  "stem": "'P', a person of Indian origin, came to Assam in 1968 from what is now Bangladesh and has lived there since. In 2010 a Foreigners Tribunal found him to be a foreigner, and he registered himself under section 6A of the Citizenship Act.\n\nWhat was his position in 2015?",
+  "options": {
+   "a": "He was a citizen for all purposes from 1 January 1966",
+   "b": "He had the rights of a citizen, but could not be on an electoral roll",
+   "c": "He was an illegal migrant, having come after 1 January 1966",
+   "d": "He could become a citizen only by naturalisation"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Section 6A works with two dates. Those who came to Assam **before 1 January 1966** are citizens. Those who came **from then until 24 March 1971** and are detected as foreigners must register. They then have the rights and duties of a citizen, but **no vote for ten years** from the date of detection.\n\n'P' belongs to the second group. In 2015 the ten years, counted from 2010, were not over, so his name could not be in an electoral roll. After ten years he is a citizen for all purposes. Option (a) is the rule for the first group. Options (c) and (d) forget that section 6A is a special rule for Assam. In October 2024 the Supreme Court upheld it by a majority of four to one.",
+  "facts": [
+   {
+    "claim": "Persons who came before 1 January 1966 are deemed citizens from that date.",
+    "basis": "Citizenship Act, 1955, section 6A(2)"
+   },
+   {
+    "claim": "Persons who came on or after 1 January 1966 but before 25 March 1971 and are detected as foreigners must register; they have the rights of a citizen but no place in an electoral roll for ten years, and are then citizens for all purposes.",
+    "basis": "Citizenship Act, 1955, section 6A(3), (4) and (5)"
+   },
+   {
+    "claim": "Section 6A was upheld on 17 October 2024 by 4:1.",
+    "basis": "Supreme Court Observer, Section 6A of the Citizenship Act, judgement summary, https://www.scobserver.in/reports/section-6a-of-the-citizenship-act-judgement-summary/"
+   }
+  ]
+ },
+ {
+  "id": "n7-11",
+  "point": "7.10",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the registers of population and of citizens, consider the following statements:\n\n1. The Population Register lists all the persons who usually live in a local area, whether or not they are citizens.\n\n2. The Citizenship Act, 1955 itself allows the Central Government to maintain a National Register of Indian Citizens.\n\n3. The Local Register of Indian Citizens is to be drawn from the Population Register after verification.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The two are linked but different. The Population Register is about **residence**. The register of citizens is about **citizenship**.\n\n- **Statement 1: correct.** The Rules of 2003 speak of \"all persons who are usually residing\" in the area.\n- **Statement 2: correct.** This is section 14A, in force since 2004. It also speaks of national identity cards.\n- **Statement 3: correct.** Persons whose citizenship is doubtful are marked for further enquiry and must be heard before a final decision.\n\nBoth come under the Citizenship Act and its Rules of 2003, not under the Census Act, 1948. The Registrar General of India is responsible for the national register.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the registers of population and of citizens, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Population Register lists all the persons who usually live in a local area, whether or not they are citizens.",
+     "truth": true,
+     "why": "The Rules of 2003 speak of \"all persons who are usually residing\" in the area."
+    },
+    {
+     "label": "2",
+     "text": "The Citizenship Act, 1955 itself allows the Central Government to maintain a National Register of Indian Citizens.",
+     "truth": true,
+     "why": "This is section 14A, in force since 2004. It also speaks of national identity cards."
+    },
+    {
+     "label": "3",
+     "text": "The Local Register of Indian Citizens is to be drawn from the Population Register after verification.",
+     "truth": true,
+     "why": "Persons whose citizenship is doubtful are marked for further enquiry and must be heard before a final decision."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Population Register contains details of persons usually residing in a local area.",
+    "basis": "Citizenship (Registration of Citizens and Issue of National Identity Cards) Rules, 2003, G.S.R. 937(E) of 10 December 2003, made under the Citizenship Act, 1955, section 18 (rules 2(l) and 3(4))"
+   },
+   {
+    "claim": "The Central Government may maintain a National Register of Indian Citizens and issue national identity cards; the Registrar General acts as the National Registration Authority.",
+    "basis": "Citizenship Act, 1955, section 14A"
+   },
+   {
+    "claim": "The Local Register contains details of persons after due verification made from the Population Register; doubtful cases are heard.",
+    "basis": "Citizenship (Registration of Citizens and Issue of National Identity Cards) Rules, 2003, G.S.R. 937(E) of 10 December 2003, made under the Citizenship Act, 1955, section 18 (rules 3(5) and 4)"
+   }
+  ]
+ },
+ {
+  "id": "n7-12",
+  "point": "7.11",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Immigration and Foreigners Act, 2025, consider the following statements:\n\n1. When it is doubtful whether a person is a foreigner, the Government has to prove that he is.\n\n2. It repealed the Passports Act, 1967.\n\n3. It leaves the entry of foreigners to the police of the States, without a central immigration body.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "One Act now covers the entry, stay and exit of foreigners. It replaced four older laws, and it puts the **burden of proof** on the person.\n\n- **Statement 1: not correct.** The burden is on **the person**, who must prove that he is not a foreigner (section 16).\n- **Statement 2: not correct.** It repealed four other laws, of 1920, 1939, 1946 and 2000, on entry, registration, foreigners and carriers. The Passports Act, under which Indian passports are issued, is not among them.\n- **Statement 3: not correct.** Section 5 provides for a **Bureau of Immigration** under the Central Government.\n\n**What changed after the book:** the Act came into force on 1 September 2025.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Immigration and Foreigners Act, 2025, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When it is doubtful whether a person is a foreigner, the Government has to prove that he is.",
+     "truth": false,
+     "why": "The burden is on **the person**, who must prove that he is not a foreigner (section 16)."
+    },
+    {
+     "label": "2",
+     "text": "It repealed the Passports Act, 1967.",
+     "truth": false,
+     "why": "It repealed four other laws, of 1920, 1939, 1946 and 2000, on entry, registration, foreigners and carriers. The Passports Act, under which Indian passports are issued, is not among them."
+    },
+    {
+     "label": "3",
+     "text": "It leaves the entry of foreigners to the police of the States, without a central immigration body.",
+     "truth": false,
+     "why": "Section 5 provides for a **Bureau of Immigration** under the Central Government."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The onus of proving that a person is not a foreigner lies on that person.",
+    "basis": "Immigration and Foreigners Act, 2025, section 16"
+   },
+   {
+    "claim": "The four repealed Acts: Passport (Entry into India) Act, 1920; Registration of Foreigners Act, 1939; Foreigners Act, 1946; Immigration (Carriers' Liability) Act, 2000.",
+    "basis": "Immigration and Foreigners Act, 2025, section 36"
+   },
+   {
+    "claim": "A Bureau of Immigration is constituted, under the Central Government.",
+    "basis": "Immigration and Foreigners Act, 2025, section 5"
+   },
+   {
+    "claim": "The Act came into force on 1 September 2025.",
+    "basis": "Immigration and Foreigners Act, 2025, section 1(2), with notification S.O. 3981(E)"
+   }
+  ]
+ },
+ {
+  "id": "n7-101",
+  "round": 2,
+  "point": "7.5",
+  "plan": "p7-106",
+  "idea": "A child born abroad is not an Indian by descent merely because a parent is Indian: since December 2004 the birth must be registered at an Indian consulate, and the parents must declare that the child holds no foreign passport.",
+  "note": null,
+  "stem": "A girl was born in Canada in 2015. Her mother is a citizen of India by birth. Her father is a citizen of Canada. The law of Canada makes the girl a citizen of that country from her birth.\n\nWith reference to her position under the Citizenship Act, 1955, consider the following statements:\n\n1. She cannot be a citizen of India by descent, because her father is not a citizen of India.\n\n2. Her birth can be registered at an Indian consulate only if her parents declare that she does not hold the passport of another country.\n\n3. If she has both citizenships, she will cease to be a citizen of India unless she gives up the other one within six months of attaining full age.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Citizenship **by descent** needs two things today: an Indian parent, and a birth **registered at an Indian consulate**. An Indian parent alone is not enough.\n\n- **Statement 1: not correct.** For births since December 1992 it is enough that either parent is a citizen of India at the time of the birth. Before that, the father had to be one.\n- **Statement 2: correct.** For births since December 2004 this registration is a condition of citizenship by descent, and section 4(1) asks for this declaration.\n- **Statement 3: correct.** Section 4(1A) says this. Full age is eighteen years.\n\nThe registration has to be made within one year of the birth, or later with the permission of the Central Government.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A girl was born in Canada in 2015. Her mother is a citizen of India by birth. Her father is a citizen of Canada. The law of Canada makes the girl a citizen of that country from her birth.\n\nWith reference to her position under the Citizenship Act, 1955, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "She cannot be a citizen of India by descent, because her father is not a citizen of India.",
+     "truth": false,
+     "why": "For births since December 1992 it is enough that either parent is a citizen of India at the time of the birth. Before that, the father had to be one."
+    },
+    {
+     "label": "2",
+     "text": "Her birth can be registered at an Indian consulate only if her parents declare that she does not hold the passport of another country.",
+     "truth": true,
+     "why": "For births since December 2004 this registration is a condition of citizenship by descent, and section 4(1) asks for this declaration."
+    },
+    {
+     "label": "3",
+     "text": "If she has both citizenships, she will cease to be a citizen of India unless she gives up the other one within six months of attaining full age.",
+     "truth": true,
+     "why": "Section 4(1A) says this. Full age is eighteen years."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Citizenship by descent: either parent a citizen of India, for births since 10 December 1992; registration at an Indian consulate and declaration on the passport for births since 3 December 2004",
+    "basis": "Citizenship Act, 1955, section 4(1) with provisos"
+   },
+   {
+    "claim": "A minor with two citizenships must renounce the other within six months of attaining full age",
+    "basis": "Citizenship Act, 1955, section 4(1A); full age: section 2(1)(e) and (4)"
+   }
+  ]
+ },
+ {
+  "id": "n7-102",
+  "round": 2,
+  "point": "7.10",
+  "plan": "p7-104",
+  "idea": "In October 2024 the Supreme Court by four to one upheld section 6A: Parliament has the power to make such a law, Assam may be treated differently, and the arrival of other people does not by itself take away the right to conserve a culture.",
+  "note": "k7-5",
+  "asOf": "2026-12-26",
+  "stem": "In October 2024 a Constitution Bench of the Supreme Court decided, by a majority of four to one, on section 6A of the Citizenship Act, 1955, which gives effect to the Assam Accord. With reference to the view of the majority, consider the following statements:\n\n1. The section breaks the right to equality, because it covers Assam and leaves out the other States on the border with Bangladesh.\n\n2. Parliament had the power to make this law, because citizenship is a subject of the Union List.\n\n3. A change in the make-up of the population is by itself a violation of the right to conserve a culture under Article 29.\n\n4. Only persons who entered Assam before 25 March 1971 can claim the protection of the section.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2 and 4 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The majority **upheld** section 6A. It accepted both the special rule for Assam and the cut-off date of 1971.\n\n- **Statement 1: not correct.** The majority held that Assam could be treated differently, because the effect of the migration was greater there in numbers and on resources.\n- **Statement 2: correct.** All four judges of the majority found this power in entry 17 of the Union List. Three of them relied on Article 11 as well.\n- **Statement 3: not correct.** The petitioners did not show that the section takes away the ability of the Assamese people to protect their culture.\n- **Statement 4: correct.** The section itself draws this line. The majority said that those who came later are not entitled to its protection.\n\nJustice Pardiwala dissented. In his view the section had become invalid for the future.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In October 2024 a Constitution Bench of the Supreme Court decided, by a majority of four to one, on section 6A of the Citizenship Act, 1955, which gives effect to the Assam Accord. With reference to the view of the majority, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The section breaks the right to equality, because it covers Assam and leaves out the other States on the border with Bangladesh.",
+     "truth": false,
+     "why": "The majority held that Assam could be treated differently, because the effect of the migration was greater there in numbers and on resources."
+    },
+    {
+     "label": "2",
+     "text": "Parliament had the power to make this law, because citizenship is a subject of the Union List.",
+     "truth": true,
+     "why": "All four judges of the majority found this power in entry 17 of the Union List. Three of them relied on Article 11 as well."
+    },
+    {
+     "label": "3",
+     "text": "A change in the make-up of the population is by itself a violation of the right to conserve a culture under Article 29.",
+     "truth": false,
+     "why": "The petitioners did not show that the section takes away the ability of the Assamese people to protect their culture."
+    },
+    {
+     "label": "4",
+     "text": "Only persons who entered Assam before 25 March 1971 can claim the protection of the section.",
+     "truth": true,
+     "why": "The section itself draws this line. The majority said that those who came later are not entitled to its protection."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 6A does not violate Articles 14 and 29; Parliament has the power under entry 17 of the Union List",
+    "basis": "Supreme Court, In re: Section 6A of the Citizenship Act, 1955, 17 October 2024, https://api.sci.gov.in/supremecourt/2009/16113/16113_2009_1_1501_56604_Judgement_17-Oct-2024.pdf (opinion of the Chief Justice, paragraphs 35, 38 and 125; opinion of Justice Surya Kant for three judges, paragraphs 136 to 142 and 387)"
+   },
+   {
+    "claim": "Those who entered Assam on or after 25 March 1971 are not entitled to the protection of the section",
+    "basis": "Supreme Court, In re: Section 6A of the Citizenship Act, 1955, 17 October 2024, https://api.sci.gov.in/supremecourt/2009/16113/16113_2009_1_1501_56604_Judgement_17-Oct-2024.pdf (opinion of Justice Surya Kant, paragraph 391(b)); Citizenship Act, 1955, section 6A(3)(a)"
+   },
+   {
+    "claim": "Dissent of Justice Pardiwala: invalid with prospective effect",
+    "basis": "Supreme Court, In re: Section 6A of the Citizenship Act, 1955, 17 October 2024, https://api.sci.gov.in/supremecourt/2009/16113/16113_2009_1_1501_56604_Judgement_17-Oct-2024.pdf (dissenting opinion, paragraph 217)"
+   },
+   {
+    "claim": "Citizenship is in the Union List",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, Union List, entry 17",
+    "quote": "Citizenship, naturalisation and aliens"
+   }
+  ]
+ },
+ {
+  "id": "n7-103",
+  "round": 2,
+  "point": "7.8",
+  "plan": "p7-119",
+  "idea": "An OCI card reaches down to the great-grandchild and to a foreign spouse after two years of registered marriage, but not to anyone who, or whose parent, grandparent or great-grandparent, was a citizen of Pakistan or Bangladesh.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to registration as an Overseas Citizen of India (OCI) cardholder under the Citizenship Act, 1955, consider the following statements:\n\n1. The great-grandchild of a person who was a citizen of India after the commencement of the Constitution can be registered.\n\n2. The foreign husband or wife of an Indian citizen can be registered as soon as the marriage is registered.\n\n3. As a rule, a British citizen whose grandfather was a citizen of Pakistan cannot be registered, even if his mother was born in India.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The OCI card is meant for people with **a tie to India**, by descent or by marriage. The bar on Pakistan and Bangladesh goes back **three generations** and is stronger than the tie by descent.\n\n- **Statement 1: correct.** Section 7A(1)(a) covers a citizen of another country who is the child, grandchild or great-grandchild of such a person.\n- **Statement 2: not correct.** The registered marriage must have lasted for at least two years without a break before the application. A security clearance is needed too.\n- **Statement 3: correct.** A person is not eligible if he, a parent, a grandparent or a great-grandparent is or was a citizen of Pakistan or Bangladesh.\n\nOnly for special circumstances, which it must record in writing, can the Central Government register a person outside these rules.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to registration as an Overseas Citizen of India (OCI) cardholder under the Citizenship Act, 1955, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The great-grandchild of a person who was a citizen of India after the commencement of the Constitution can be registered.",
+     "truth": true,
+     "why": "Section 7A(1)(a) covers a citizen of another country who is the child, grandchild or great-grandchild of such a person."
+    },
+    {
+     "label": "2",
+     "text": "The foreign husband or wife of an Indian citizen can be registered as soon as the marriage is registered.",
+     "truth": false,
+     "why": "The registered marriage must have lasted for at least two years without a break before the application. A security clearance is needed too."
+    },
+    {
+     "label": "3",
+     "text": "As a rule, a British citizen whose grandfather was a citizen of Pakistan cannot be registered, even if his mother was born in India.",
+     "truth": true,
+     "why": "A person is not eligible if he, a parent, a grandparent or a great-grandparent is or was a citizen of Pakistan or Bangladesh."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Who can be registered: persons with a tie by descent down to the great-grandchild, and a spouse after two years of registered marriage and with a security clearance",
+    "basis": "Citizenship Act, 1955, section 7A(1)(a) and (d) with the first proviso"
+   },
+   {
+    "claim": "Bar for citizens of Pakistan and Bangladesh and their descendants",
+    "basis": "Citizenship Act, 1955, section 7A(1), second proviso"
+   },
+   {
+    "claim": "Registration in special circumstances",
+    "basis": "Citizenship Act, 1955, section 7A(3)"
+   }
+  ]
+ },
+ {
+  "id": "n7-104",
+  "round": 2,
+  "point": "7.7",
+  "plan": "p7-110",
+  "idea": "The Act of 2019 opened a way for some people and closed none: it does not touch the ordinary way of naturalisation for other foreigners, and it is an ordinary law, not an amendment of the Constitution.",
+  "note": "k7-3",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Citizenship (Amendment) Act, 2019, consider the following statements:\n\n1. Since this Act, a foreigner who does not belong to one of the six communities named in it can no longer become a citizen of India by naturalisation.\n\n2. It amended the provisions on citizenship in Part II of the Constitution.\n\n3. It reduced the period of residence for naturalisation from eleven years to five for all foreigners.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 3.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Act **opened a special way** for some persons. It did not close the general way, and it did not make the general way easier.\n\n- **Statement 1: not correct.** Section 6 on naturalisation is still open to every foreigner who is not an illegal migrant and meets the conditions of the Third Schedule.\n- **Statement 2: not correct.** It amended the Citizenship Act, 1955, which is an ordinary law of Parliament. Articles 5 to 11 were not changed.\n- **Statement 3: not correct.** Five years are enough only for persons of the six communities from Afghanistan, Bangladesh and Pakistan. For others it is still eleven years.\n\nThe six communities are Hindu, Sikh, Buddhist, Jain, Parsi and Christian.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Citizenship (Amendment) Act, 2019, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Since this Act, a foreigner who does not belong to one of the six communities named in it can no longer become a citizen of India by naturalisation.",
+     "truth": false,
+     "why": "Section 6 on naturalisation is still open to every foreigner who is not an illegal migrant and meets the conditions of the Third Schedule."
+    },
+    {
+     "label": "2",
+     "text": "It amended the provisions on citizenship in Part II of the Constitution.",
+     "truth": false,
+     "why": "It amended the Citizenship Act, 1955, which is an ordinary law of Parliament. Articles 5 to 11 were not changed."
+    },
+    {
+     "label": "3",
+     "text": "It reduced the period of residence for naturalisation from eleven years to five for all foreigners.",
+     "truth": false,
+     "why": "Five years are enough only for persons of the six communities from Afghanistan, Bangladesh and Pakistan. For others it is still eleven years."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Naturalisation for any person of full age and capacity who is not an illegal migrant and meets the Third Schedule",
+    "basis": "Citizenship Act, 1955, section 6(1)"
+   },
+   {
+    "claim": "The Act of 2019 (47 of 2019) changed sections 2, 6B, 7D and 18 and the Third Schedule of the Act of 1955",
+    "basis": "Citizenship Act, 1955, footnotes to sections 2, 6B, 7D and 18 and to the Third Schedule"
+   },
+   {
+    "claim": "Eleven years; five years for the six communities",
+    "basis": "Citizenship Act, 1955, Third Schedule, clause (d) with proviso"
+   }
+  ]
+ },
+ {
+  "id": "n7-105",
+  "round": 2,
+  "point": "7.1",
+  "plan": "p7-116",
+  "idea": "Article 5 asked for domicile in India and one of three further ties: own birth here, birth of a parent here, or five years of residence; birth in India alone was not enough, and it was not always necessary.",
+  "note": "k7-10",
+  "stem": "Article 5 of the Constitution laid down who was a citizen of India at the commencement of the Constitution. With reference to this Article, consider the following statements:\n\n1. A person born abroad could be a citizen, if he had his domicile in India and one of his parents was born in the territory of India.\n\n2. A person born in the territory of India was a citizen, even if he had his domicile in another country.\n\n3. A person with his domicile in India could be a citizen although neither he nor his parents were born in India.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Article 5 asked for **domicile in India and one more tie**: own birth here, birth of a parent here, or five years of residence.\n\n- **Statement 1: correct.** Under clause (b), the birth of one parent in India was enough, together with domicile in India.\n- **Statement 2: not correct.** Article 5 begins with the condition of domicile in the territory of India. Birth in India did not replace it.\n- **Statement 3: correct.** Under clause (c), ordinary residence in India for at least the five years just before the commencement was enough, together with domicile.\n\nDomicile means, in simple words, the place that a person has made his permanent home. Migrants from and to Pakistan, and persons of Indian origin who lived abroad, had rules of their own in Articles 6 to 8.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Article 5 of the Constitution laid down who was a citizen of India at the commencement of the Constitution. With reference to this Article, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A person born abroad could be a citizen, if he had his domicile in India and one of his parents was born in the territory of India.",
+     "truth": true,
+     "why": "Under clause (b), the birth of one parent in India was enough, together with domicile in India."
+    },
+    {
+     "label": "2",
+     "text": "A person born in the territory of India was a citizen, even if he had his domicile in another country.",
+     "truth": false,
+     "why": "Article 5 begins with the condition of domicile in the territory of India. Birth in India did not replace it."
+    },
+    {
+     "label": "3",
+     "text": "A person with his domicile in India could be a citizen although neither he nor his parents were born in India.",
+     "truth": true,
+     "why": "Under clause (c), ordinary residence in India for at least the five years just before the commencement was enough, together with domicile."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Domicile was needed in every case",
+    "basis": "Constitution of India (legislative.gov.in), Article 5",
+    "quote": "every person who has his domicile in the territory of India and"
+   },
+   {
+    "claim": "Birth of either parent",
+    "basis": "Constitution of India (legislative.gov.in), Article 5(b)",
+    "quote": "either of whose parents was born in the territory of India"
+   },
+   {
+    "claim": "Five years of ordinary residence",
+    "basis": "Constitution of India (legislative.gov.in), Article 5(c)",
+    "quote": "ordinarily resident in the territory of India for not less than five years immediately preceding such commencement"
+   }
+  ]
+ },
+ {
+  "id": "n7-106",
+  "round": 2,
+  "point": "7.11",
+  "plan": "p7-115",
+  "idea": "Foreigners are a matter of the Union alone; a State Government that removes a foreigner acts only with powers that the Central Government has passed on to it.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The police of a State find several foreigners who have stayed in India after the end of their visas. The State Government wants to remove them from the country. On what basis can it act under the Constitution and the Immigration and Foreigners Act, 2025?",
+  "options": {
+   "a": "On powers that the Central Government has delegated to it under this Act",
+   "b": "On its own power over public order and police, which are subjects of the State List",
+   "c": "On a law of its own Legislature, as the subject of foreigners is in the Concurrent List",
+   "d": "On its duty to protect the State against external aggression under Article 355"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Aliens, and entry into and expulsion from India, are subjects of the **Union List** (entries 17 and 19). The Act of 2025 gives the power of removal to the **Central Government**. Under section 28 the Central Government can direct that its powers be used by a State Government. So a State acts with **delegated** power, not with its own.\n\nPower over public order and police does not include the power to expel a foreigner. The subject is not in the Concurrent List, so a State cannot make a law on it. The duty in Article 355 is a duty of the Union, not of a State.",
+  "facts": [
+   {
+    "claim": "Expulsion from India is in the Union List",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, Union List, entry 19",
+    "quote": "Admission into, and emigration and expulsion from, India"
+   },
+   {
+    "claim": "Aliens are in the Union List",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, Union List, entry 17",
+    "quote": "Citizenship, naturalisation and aliens"
+   },
+   {
+    "claim": "The Central Government directs the removal of a foreigner; it may delegate its powers to a State Government",
+    "basis": "Immigration and Foreigners Act, 2025, sections 28(b) and 29"
+   },
+   {
+    "claim": "The duty to protect every State is a duty of the Union",
+    "basis": "Constitution of India (legislative.gov.in), Article 355",
+    "quote": "It shall be the duty of the Union to protect every State against external aggression and internal disturbance"
+   }
+  ]
+ },
+ {
+  "id": "n7-107",
+  "round": 2,
+  "point": "7.5",
+  "plan": "p7-107",
+  "idea": "Registration is the way for people who already have a tie with India (Indian origin, marriage, parents, an OCI card); naturalisation is for the foreigner without such a tie.",
+  "note": null,
+  "stem": "The following persons are of full age. They live in India lawfully and want to become citizens of India:\n\n1. A foreign woman who is married to an Indian citizen and has lived in India without a break for the last seven years\n\n2. A citizen of Mauritius whose father was born in India, and who has himself lived in India without a break for the last eight years\n\n3. A German scientist, without any Indian family, who has lived in India for the last fifteen years\n\n4. An American citizen who has been an Overseas Citizen of India (OCI) cardholder for six years and has lived in India for the last two years\n\nHow many of the above persons can apply for citizenship by registration under the Citizenship Act, 1955?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Citizenship **by registration** is for people who already have a tie with India: Indian origin, marriage, Indian parents or an OCI card. Citizenship **by naturalisation** is for the foreigner who has no such tie.\n\n- **Person 1: by registration.** Section 5(1)(c) asks for marriage to a citizen of India and seven years of ordinary residence.\n- **Person 2: by registration.** As a parent was born in India, he is a person of Indian origin. Section 5(1)(a) covers him after seven years of ordinary residence.\n- **Person 3: not by registration.** Long residence alone does not open the way of registration. The scientist can apply for naturalisation under section 6.\n- **Person 4: by registration.** Section 5(1)(g) asks for five years as a cardholder and twelve months of ordinary residence.\n\nIn both ways a person of full age takes the oath of allegiance.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The following persons are of full age. They live in India lawfully and want to become citizens of India:",
+   "ask": "How many of the above persons can apply for citizenship by registration under the Citizenship Act, 1955?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A foreign woman who is married to an Indian citizen and has lived in India without a break for the last seven years",
+     "truth": true,
+     "why": "Section 5(1)(c) asks for marriage to a citizen of India and seven years of ordinary residence."
+    },
+    {
+     "label": "2",
+     "text": "A citizen of Mauritius whose father was born in India, and who has himself lived in India without a break for the last eight years",
+     "truth": true,
+     "why": "As a parent was born in India, he is a person of Indian origin. Section 5(1)(a) covers him after seven years of ordinary residence."
+    },
+    {
+     "label": "3",
+     "text": "A German scientist, without any Indian family, who has lived in India for the last fifteen years",
+     "truth": false,
+     "why": "Long residence alone does not open the way of registration. The scientist can apply for naturalisation under section 6."
+    },
+    {
+     "label": "4",
+     "text": "An American citizen who has been an Overseas Citizen of India (OCI) cardholder for six years and has lived in India for the last two years",
+     "truth": true,
+     "why": "Section 5(1)(g) asks for five years as a cardholder and twelve months of ordinary residence."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Categories for registration, ordinary residence of seven years or of twelve months, and the meaning of Indian origin",
+    "basis": "Citizenship Act, 1955, section 5(1)(a), (c) and (g) with Explanations 1 and 2"
+   },
+   {
+    "claim": "Naturalisation: eleven years within fourteen, and the last twelve months",
+    "basis": "Citizenship Act, 1955, section 6(1) with the Third Schedule, clauses (c) and (d)"
+   },
+   {
+    "claim": "Oath of allegiance in both ways",
+    "basis": "Citizenship Act, 1955, sections 5(2) and 6(2)"
+   }
+  ]
+ },
+ {
+  "id": "n7-108",
+  "round": 2,
+  "point": "7.10",
+  "plan": "p7-112",
+  "idea": "The census, the Population Register and the National Register of Indian Citizens are three things: the census has its own Act and its entries cannot be used as evidence; the Population Register is made under rules of the Citizenship Act; the last one lists citizens only.",
+  "note": "k7-12",
+  "asOf": "2026-12-26",
+  "stem": "Three records must not be mixed up: the census, the Population Register and the National Register of Indian Citizens. With reference to them, consider the following statements:\n\n1. An entry in a census record cannot be used as evidence in a civil case about the citizenship of a person.\n\n2. The Population Register is prepared under the Census Act, 1948.\n\n3. The National Register of Indian Citizens is meant only for citizens who live in India.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The **census** counts people under an Act of its own, and its records stay confidential. The other two are **registers of persons** and belong to the law on citizenship.\n\n- **Statement 1: correct.** Section 15 of the Census Act, 1948 keeps census records out of civil cases. Nobody has a right to inspect them either.\n- **Statement 2: not correct.** It is prepared under rules of 2003 that were made under the Citizenship Act, 1955. It lists the persons who usually live in an area.\n- **Statement 3: not correct.** The rules define it as a register of the Indian citizens \"living in India and outside India\".\n\nUnder the rules, the local register of citizens is drawn from the Population Register after a check of the entries.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Three records must not be mixed up: the census, the Population Register and the National Register of Indian Citizens. With reference to them, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An entry in a census record cannot be used as evidence in a civil case about the citizenship of a person.",
+     "truth": true,
+     "why": "Section 15 of the Census Act, 1948 keeps census records out of civil cases. Nobody has a right to inspect them either."
+    },
+    {
+     "label": "2",
+     "text": "The Population Register is prepared under the Census Act, 1948.",
+     "truth": false,
+     "why": "It is prepared under rules of 2003 that were made under the Citizenship Act, 1955. It lists the persons who usually live in an area."
+    },
+    {
+     "label": "3",
+     "text": "The National Register of Indian Citizens is meant only for citizens who live in India.",
+     "truth": false,
+     "why": "The rules define it as a register of the Indian citizens \"living in India and outside India\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Census records are not open to inspection and are not evidence in any civil proceeding",
+    "basis": "Census Act, 1948, section 15, https://www.advocatekhoj.com/library/bareacts/census/15.php"
+   },
+   {
+    "claim": "Definitions of the Population Register and of the National Register of Indian Citizens; the local register is made from the Population Register",
+    "basis": "Citizenship (Registration of Citizens and Issue of National Identity Cards) Rules, 2003, G.S.R. 937(E) of 10 December 2003, made under the Citizenship Act, 1955, section 18, https://indiankanoon.org/doc/3107867/ (rules 2(k), 2(l), 3(4) and 3(5))"
+   }
+  ]
+ },
+ {
+  "id": "n7-109",
+  "round": 2,
+  "point": "7.6",
+  "plan": "p7-121",
+  "idea": "A foreign passport is conclusive proof that an Indian has taken a foreign citizenship, and with that he stops being a citizen by law; a member of Parliament then also loses his seat.",
+  "note": "k7-2",
+  "stem": "A member of the Lok Sabha applies for the citizenship of another country in a time of peace, and receives a passport of that country. When this becomes known, he says that he did not mean to give up India.\n\nWith reference to his position under the law of India, consider the following statements:\n\n1. The foreign passport is conclusive proof that he has voluntarily acquired the citizenship of the other country.\n\n2. He becomes disqualified for being a member of the Lok Sabha.\n\n3. He can keep his Indian citizenship, if he registers as an Overseas Citizen of India cardholder.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "An Indian who **voluntarily** takes a foreign citizenship loses the Indian one **by the law itself**. No order that deprives him of it is needed.\n\n- **Statement 1: correct.** This is laid down in Schedule III of the Citizenship Rules, 2009. \"Conclusive\" means that he cannot disprove it by other evidence.\n- **Statement 2: correct.** Under Article 102(1)(d) a person is disqualified if he is not a citizen of India, or has voluntarily acquired a foreign citizenship.\n- **Statement 3: not correct.** An OCI cardholder is a foreign national. Under section 9 of the Citizenship Act he ceased to be a citizen when he acquired the other citizenship.\n\nThe Act makes an exception for a citizen who acquires another citizenship during a war in which India is engaged, until the Central Government directs otherwise.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A member of the Lok Sabha applies for the citizenship of another country in a time of peace, and receives a passport of that country. When this becomes known, he says that he did not mean to give up India.\n\nWith reference to his position under the law of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The foreign passport is conclusive proof that he has voluntarily acquired the citizenship of the other country.",
+     "truth": true,
+     "why": "This is laid down in Schedule III of the Citizenship Rules, 2009. \"Conclusive\" means that he cannot disprove it by other evidence."
+    },
+    {
+     "label": "2",
+     "text": "He becomes disqualified for being a member of the Lok Sabha.",
+     "truth": true,
+     "why": "Under Article 102(1)(d) a person is disqualified if he is not a citizen of India, or has voluntarily acquired a foreign citizenship."
+    },
+    {
+     "label": "3",
+     "text": "He can keep his Indian citizenship, if he registers as an Overseas Citizen of India cardholder.",
+     "truth": false,
+     "why": "An OCI cardholder is a foreign national. Under section 9 of the Citizenship Act he ceased to be a citizen when he acquired the other citizenship."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A citizen who voluntarily acquires the citizenship of another country ceases to be a citizen of India; exception in war",
+    "basis": "Citizenship Act, 1955, section 9(1) with proviso"
+   },
+   {
+    "claim": "A passport of another country is conclusive proof",
+    "basis": "Citizenship Rules, 2009, G.S.R. 124(E) of 25 February 2009, made under the Citizenship Act, 1955, section 18, https://indiancitizenshiponline.nic.in/Documents/UserGuide/Citi_Rule-2009.pdf (Schedule III, paragraph 3)"
+   },
+   {
+    "claim": "Disqualification for Parliament",
+    "basis": "Constitution of India (legislative.gov.in), Article 102(1)(d)",
+    "quote": "is not a citizen of India, or has voluntarily acquired the citizenship of a foreign State"
+   },
+   {
+    "claim": "An OCI cardholder is a foreign national and not a citizen of India",
+    "basis": "Ministry of Home Affairs notification S.O. 1050(E), 4 March 2021, https://www.cgiauckland.gov.in/content/1619052663OCI04032021_1.pdf (Explanation (1))"
+   }
+  ]
+ },
+ {
+  "id": "n7-110",
+  "round": 2,
+  "point": "7.8",
+  "plan": "p7-103",
+  "idea": "A non-resident Indian is a citizen who lives abroad; an OCI cardholder is a foreigner with a lifelong visa and some rights.",
+  "note": "k7-4",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following comparison of a non-resident Indian (NRI), who holds an Indian passport, with an Overseas Citizen of India (OCI) cardholder:\n\n|  | Question | NRI | OCI cardholder |\n| --- | --- | --- | --- |\n| 1. | Is he a citizen of India? | Yes | No |\n| 2. | Can he be registered as a voter in India? | Yes | Yes |\n| 3. | Has he to register as a foreigner when he stays in India for a long time? | No | No |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The name \"Overseas Citizen\" misleads. The OCI card gives **a lifelong visa and some rights**, but no citizenship.\n\n- **Row 1: correct.** An NRI is a citizen who lives abroad. An OCI cardholder holds the passport of a foreign country and is a foreign national.\n- **Row 2: not correct.** A citizen who lives abroad can be registered under section 20A of the Representation of the People Act, 1950. Section 7B of the Citizenship Act denies this right to an OCI cardholder.\n- **Row 3: correct.** A citizen is not a foreigner. An OCI cardholder is one, but a notification of 2021 exempts him from this registration for any length of stay.\n\nAs a rule, the law of India does not allow a person of full age to hold two citizenships at the same time.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following comparison of a non-resident Indian (NRI), who holds an Indian passport, with an Overseas Citizen of India (OCI) cardholder:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Is he a citizen of India? – Yes – No",
+     "truth": true,
+     "why": "An NRI is a citizen who lives abroad. An OCI cardholder holds the passport of a foreign country and is a foreign national."
+    },
+    {
+     "label": "2",
+     "text": "Can he be registered as a voter in India? – Yes – Yes",
+     "truth": false,
+     "why": "A citizen who lives abroad can be registered under section 20A of the Representation of the People Act, 1950. Section 7B of the Citizenship Act denies this right to an OCI cardholder."
+    },
+    {
+     "label": "3",
+     "text": "Has he to register as a foreigner when he stays in India for a long time? – No – No",
+     "truth": true,
+     "why": "A citizen is not a foreigner. An OCI cardholder is one, but a notification of 2021 exempts him from this registration for any length of stay."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Question",
+    "NRI",
+    "OCI cardholder"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "An OCI cardholder is a foreign national and not a citizen; lifelong visa; no registration for any length of stay",
+    "basis": "Ministry of Home Affairs notification S.O. 1050(E), 4 March 2021, https://www.cgiauckland.gov.in/content/1619052663OCI04032021_1.pdf (paragraphs 1 and 2, and Explanation (1))"
+   },
+   {
+    "claim": "An OCI cardholder has no right to be registered as a voter",
+    "basis": "Citizenship Act, 1955, section 7B(2)(f)"
+   },
+   {
+    "claim": "A citizen of India who lives outside India can be registered in the electoral roll",
+    "basis": "Representation of the People Act, 1950, section 20A"
+   },
+   {
+    "claim": "A citizen who voluntarily acquires another citizenship ceases to be a citizen of India; a minor with two citizenships has to choose",
+    "basis": "Citizenship Act, 1955, sections 4(1A) and 9(1)"
+   }
+  ]
+ },
+ {
+  "id": "n7-111",
+  "round": 2,
+  "point": "7.7",
+  "plan": "p7-101",
+  "idea": "Two dates must not be mixed up: the way to citizenship under the Act of 2019 is open only to those who came by 31 December 2014, while the Exemption Order of September 2025 for those who came by 31 December 2024 only freed them from the rule on passport and visa.",
+  "note": "k7-3",
+  "asOf": "2026-12-26",
+  "stem": "In September 2025 an Order of the Central Government freed members of six communities from the rule that a foreigner needs a passport and a visa. It covered those who had fled religious persecution, or the fear of it, in Afghanistan, Bangladesh or Pakistan and had entered India by 31 December 2024. What did this Order change in the special way to citizenship that the Citizenship (Amendment) Act, 2019 had opened for the same communities?",
+  "options": {
+   "a": "It moved the last date of entry for this way forward, from 31 December 2014 to 31 December 2024",
+   "b": "It changed nothing, and the last date of entry for this way remained 31 December 2014",
+   "c": "It gave citizenship at once to all those who had entered India by 31 December 2024",
+   "d": "It reduced the residence needed for naturalisation from five years to one year for them"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Order was made under the **Immigration and Foreigners Act, 2025**. It dealt with entry into India and stay in India without valid papers. The date for citizenship stands in the **Citizenship Act, 1955**, in the proviso to section 2(1)(b). It is **31 December 2014**, and only Parliament can change it.\n\nPermission to stay is not citizenship, and this Order gave citizenship to nobody. It did not touch the residence for naturalisation either: the Third Schedule of the Citizenship Act requires five years from these communities.",
+  "facts": [
+   {
+    "claim": "The Order of 1 September 2025 freed the six communities who had entered by 31 December 2024 from section 3 of the Act of 2025",
+    "basis": "Immigration and Foreigners (Exemption) Order, 2025, S.O. 3997(E) of 1 September 2025, https://www.thc.nic.in/Central%20Governmental%20Ordinances/Immigration%20and%20Foreigners%20(Exemption)%20Order,%202025..pdf (paragraph 3(1)(e))"
+   },
+   {
+    "claim": "Date for the special way to citizenship: 31 December 2014",
+    "basis": "Citizenship Act, 1955, section 2(1)(b), proviso, and section 6B(1)"
+   },
+   {
+    "claim": "Five years of residence for these communities",
+    "basis": "Citizenship Act, 1955, Third Schedule, clause (d), proviso"
+   },
+   {
+    "claim": "The Order was made under section 33 of the Act of 2025",
+    "basis": "Immigration and Foreigners (Exemption) Order, 2025, S.O. 3997(E) of 1 September 2025, https://www.thc.nic.in/Central%20Governmental%20Ordinances/Immigration%20and%20Foreigners%20(Exemption)%20Order,%202025..pdf (preamble)"
+   }
+  ]
+ },
+ {
+  "id": "n7-113",
+  "round": 2,
+  "point": "7.4",
+  "plan": "p7-109",
+  "idea": "An 'illegal migrant' is not only one who came in without papers but also one who came with a valid visa and overstayed; such a person can become a citizen neither by registration nor by naturalisation.",
+  "note": null,
+  "stem": "Leave aside the persons covered by the proviso that was added in 2019 to section 2(1)(b) of the Citizenship Act, 1955. With reference to the term \"illegal migrant\" in this Act, consider the following statements:\n\n1. A foreigner who entered India with a valid passport and a valid visa cannot be an illegal migrant.\n\n2. An illegal migrant who marries an Indian citizen can be registered as a citizen after seven years of residence in India.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act **closes both ways** to an illegal migrant: registration under section 5 and naturalisation under section 6.\n\n- **Statement 1: not correct.** He is an illegal migrant if he stays in India beyond the permitted time. The definition covers both cases: entry without valid papers, and overstay.\n- **Statement 2: not correct.** Section 5 allows registration only for a person \"not being an illegal migrant\". Marriage and long residence do not remove this bar.\n\nIt goes further for the next generation. A child born in India since December 2004 is not a citizen by birth if one of the parents is an illegal migrant.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Leave aside the persons covered by the proviso that was added in 2019 to section 2(1)(b) of the Citizenship Act, 1955. With reference to the term \"illegal migrant\" in this Act, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A foreigner who entered India with a valid passport and a valid visa cannot be an illegal migrant.",
+     "truth": false,
+     "why": "He is an illegal migrant if he stays in India beyond the permitted time. The definition covers both cases: entry without valid papers, and overstay."
+    },
+    {
+     "label": "2",
+     "text": "An illegal migrant who marries an Indian citizen can be registered as a citizen after seven years of residence in India.",
+     "truth": false,
+     "why": "Section 5 allows registration only for a person \"not being an illegal migrant\". Marriage and long residence do not remove this bar."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Definition of an illegal migrant: entry without valid papers, or stay beyond the permitted time",
+    "basis": "Citizenship Act, 1955, section 2(1)(b)(i) and (ii)"
+   },
+   {
+    "claim": "No registration and no naturalisation for an illegal migrant",
+    "basis": "Citizenship Act, 1955, sections 5(1) and 6(1)"
+   },
+   {
+    "claim": "Citizenship by birth: the other parent must not be an illegal migrant",
+    "basis": "Citizenship Act, 1955, section 3(1)(c)"
+   }
+  ]
+ },
+ {
+  "id": "n7-114",
+  "round": 2,
+  "point": "7.1",
+  "plan": "p7-117",
+  "idea": "Each of Articles 5 to 8 was made for one group: those with domicile in India, those who came from Pakistan, those who went there and came back with a permit to resettle, and people of Indian origin living in other countries.",
+  "note": "k7-10",
+  "stem": "Articles 5 to 8 of the Constitution deal with citizenship at its commencement. Consider the following pairs:\n\n|  | Article | A person covered by it |\n| --- | --- | --- |\n| 1. | Article 5 | A person who was born in India and had his domicile in India |\n| 2. | Article 6 | A person of Indian origin who lived in Burma in 1950 and did not come to India |\n| 3. | Article 7 | A person who went to Pakistan after 1 March 1947 and came back with a permit for resettlement |\n| 4. | Article 8 | A person of Indian origin who lived abroad and was registered by an Indian diplomatic or consular representative |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Each Article answers one question: Article 5 **who had a home in India**, Article 6 **who came from Pakistan**, Article 7 **who went to Pakistan**, Article 8 **who lived in other countries**.\n\n- **Pair 1: correct.** Domicile together with birth in India is the first case named in Article 5.\n- **Pair 2: not correct.** Article 6 is about persons who migrated to India from the territory that became Pakistan. A person living in Burma came under Article 8.\n- **Pair 3: correct.** As a rule, Article 7 took citizenship from those who had gone to Pakistan. Its proviso made an exception for those who came back with such a permit.\n- **Pair 4: correct.** Article 8 covers a person if he, a parent or a grandparent was born in India as it was before the Partition, and he was registered in this way.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Articles 5 to 8 of the Constitution deal with citizenship at its commencement. Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Article 5 – A person who was born in India and had his domicile in India",
+     "truth": true,
+     "why": "Domicile together with birth in India is the first case named in Article 5."
+    },
+    {
+     "label": "2",
+     "text": "Article 6 – A person of Indian origin who lived in Burma in 1950 and did not come to India",
+     "truth": false,
+     "why": "Article 6 is about persons who migrated to India from the territory that became Pakistan. A person living in Burma came under Article 8."
+    },
+    {
+     "label": "3",
+     "text": "Article 7 – A person who went to Pakistan after 1 March 1947 and came back with a permit for resettlement",
+     "truth": true,
+     "why": "As a rule, Article 7 took citizenship from those who had gone to Pakistan. Its proviso made an exception for those who came back with such a permit."
+    },
+    {
+     "label": "4",
+     "text": "Article 8 – A person of Indian origin who lived abroad and was registered by an Indian diplomatic or consular representative",
+     "truth": true,
+     "why": "Article 8 covers a person if he, a parent or a grandparent was born in India as it was before the Partition, and he was registered in this way."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Article",
+    "A person covered by it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Article 5: domicile and birth",
+    "basis": "Constitution of India (legislative.gov.in), Article 5(a)",
+    "quote": "who was born in the territory of India"
+   },
+   {
+    "claim": "Article 6: migrants from Pakistan",
+    "basis": "Constitution of India (legislative.gov.in), Article 6",
+    "quote": "has migrated to the territory of India from the territory now included in Pakistan"
+   },
+   {
+    "claim": "Article 7: migrants to Pakistan, with an exception for those with a permit",
+    "basis": "Constitution of India (legislative.gov.in), Article 7, proviso",
+    "quote": "under a permit for resettlement or permanent return"
+   },
+   {
+    "claim": "Article 8: persons of Indian origin outside India, registered by the diplomatic or consular representative",
+    "basis": "Constitution of India (legislative.gov.in), Article 8",
+    "quote": "by the diplomatic or consular representative of India in the country where he is for the time being residing"
+   }
+  ]
+ },
+ {
+  "id": "n7-115",
+  "round": 2,
+  "point": "7.6",
+  "plan": "p7-130",
+  "idea": "A naturalised citizen who lives abroad for seven years on end can be deprived of citizenship, but not if he was studying, or served an Indian Government or an international organisation of which India is a member, or registered his wish to stay a citizen every year.",
+  "note": "t7-2",
+  "stem": "Three citizens of India have lived outside India for the last eight years without a break. None of them has acquired another citizenship. None of them has told an Indian consulate that he wants to remain a citizen of India:\n\n1. 'A', a citizen by naturalisation, who has worked for the World Health Organization in Geneva since he left India\n\n2. 'B', a citizen by naturalisation, who runs a shop of his own in Dubai\n\n3. 'C', a citizen by birth, who runs a hotel of his own in Nepal\n\nHow many of the above persons can be deprived of citizenship by the Central Government because of the long stay abroad?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "**Deprivation** is an order of the Central Government, mainly against persons who became citizens by naturalisation or registration. A stay abroad of **seven years without a break** is one of its grounds.\n\n- **Person 1: cannot be deprived.** India is a member of this organisation. Service in such an international organisation is protected, as are studies abroad and service of a Government in India.\n- **Person 2: can be deprived.** He has been away for seven years without a break, no exception covers him, and he did not register his intention each year at an Indian consulate.\n- **Person 3: cannot be deprived.** Section 10 does not touch citizens by birth. They cannot be deprived of their citizenship, however long they stay away.\n\nEven then the Government must be satisfied that it is not good for the public that he remains a citizen, and it must first give him a written notice.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Three citizens of India have lived outside India for the last eight years without a break. None of them has acquired another citizenship. None of them has told an Indian consulate that he wants to remain a citizen of India:",
+   "ask": "How many of the above persons can be deprived of citizenship by the Central Government because of the long stay abroad?",
+   "items": [
+    {
+     "label": "1",
+     "text": "'A', a citizen by naturalisation, who has worked for the World Health Organization in Geneva since he left India",
+     "truth": false,
+     "why": "India is a member of this organisation. Service in such an international organisation is protected, as are studies abroad and service of a Government in India."
+    },
+    {
+     "label": "2",
+     "text": "'B', a citizen by naturalisation, who runs a shop of his own in Dubai",
+     "truth": true,
+     "why": "He has been away for seven years without a break, no exception covers him, and he did not register his intention each year at an Indian consulate."
+    },
+    {
+     "label": "3",
+     "text": "'C', a citizen by birth, who runs a hotel of his own in Nepal",
+     "truth": false,
+     "why": "Section 10 does not touch citizens by birth. They cannot be deprived of their citizenship, however long they stay away."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Who can be deprived of citizenship",
+    "basis": "Citizenship Act, 1955, section 10(1)"
+   },
+   {
+    "claim": "Ground of seven years of residence outside India, with its exceptions",
+    "basis": "Citizenship Act, 1955, section 10(2)(e)"
+   },
+   {
+    "claim": "Not conducive to the public good; notice in writing",
+    "basis": "Citizenship Act, 1955, section 10(3) and (4)"
+   },
+   {
+    "claim": "India is a member of the World Health Organization",
+    "basis": "World Health Organization, countries, https://www.who.int/countries"
+   }
+  ]
+ },
+ {
+  "id": "n7-116",
+  "round": 2,
+  "point": "7.10",
+  "plan": "p7-113",
+  "idea": "The register in Assam was made in another way than the rules foresee for the rest of India: people had to apply and show a link with the register of 1951 or the electoral rolls up to 24 March 1971; and one left out can appeal to a Foreigners Tribunal.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The rules of 2003 on the National Register of Indian Citizens contain special provisions for Assam. With reference to these provisions, consider the following statements:\n\n1. In Assam the register is to be prepared by inviting applications from the residents, and not by a house-to-house enumeration as in the rest of the country.\n\n2. The name of an ancestor in an electoral roll up to 24 March 1971 can support the claim of an applicant.\n\n3. A person whose claim is rejected becomes a foreigner by this decision, and no appeal is open to him.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In Assam a resident **has to apply**, and as a rule has to show **a link with the time before 25 March 1971**. This is the cut-off date of the Assam Accord and of section 6A of the Citizenship Act.\n\n- **Statement 1: correct.** Rule 4 foresees a house-to-house enumeration for the country. Rule 4A says that rule 4 does not apply to Assam and that applications are to be invited there.\n- **Statement 2: correct.** The list contains persons named in the National Register of Citizens of 1951 or in those electoral rolls, and also their descendants.\n- **Statement 3: not correct.** The rules give him an appeal to a Foreigners Tribunal, within one hundred and twenty days. Being left out does not by itself make a person a foreigner.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The rules of 2003 on the National Register of Indian Citizens contain special provisions for Assam. With reference to these provisions, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In Assam the register is to be prepared by inviting applications from the residents, and not by a house-to-house enumeration as in the rest of the country.",
+     "truth": true,
+     "why": "Rule 4 foresees a house-to-house enumeration for the country. Rule 4A says that rule 4 does not apply to Assam and that applications are to be invited there."
+    },
+    {
+     "label": "2",
+     "text": "The name of an ancestor in an electoral roll up to 24 March 1971 can support the claim of an applicant.",
+     "truth": true,
+     "why": "The list contains persons named in the National Register of Citizens of 1951 or in those electoral rolls, and also their descendants."
+    },
+    {
+     "label": "3",
+     "text": "A person whose claim is rejected becomes a foreigner by this decision, and no appeal is open to him.",
+     "truth": false,
+     "why": "The rules give him an appeal to a Foreigners Tribunal, within one hundred and twenty days. Being left out does not by itself make a person a foreigner."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Rule 4: house-to-house enumeration; rule 4A: applications in Assam, on the basis of the register of 1951 and the electoral rolls up to the midnight of 24 March 1971",
+    "basis": "Citizenship (Registration of Citizens and Issue of National Identity Cards) Rules, 2003, G.S.R. 937(E) of 10 December 2003, made under the Citizenship Act, 1955, section 18, https://indiankanoon.org/doc/3107867/ (rules 4(1) and 4A)"
+   },
+   {
+    "claim": "Persons in those records and their descendants; appeal to a Foreigners Tribunal within one hundred and twenty days",
+    "basis": "Citizenship (Registration of Citizens and Issue of National Identity Cards) Rules, 2003, G.S.R. 937(E) of 10 December 2003, made under the Citizenship Act, 1955, section 18, https://indiankanoon.org/doc/3107867/ (Schedule, paragraphs 2(3) and 8)"
+   },
+   {
+    "claim": "Whether a person is a foreigner is decided by a Tribunal under the Foreigners (Tribunals) Order",
+    "basis": "Citizenship Act, 1955, section 6A(1)(b)"
+   }
+  ]
+ },
+ {
+  "id": "n7-117",
+  "round": 2,
+  "point": "7.7",
+  "plan": "p7-135",
+  "idea": "Arunachal Pradesh has no area under the Sixth Schedule, and still the special way to citizenship of 2019 does not apply there, because the Act also leaves out the area of the Inner Line under a regulation of 1873.",
+  "note": "k7-3",
+  "asOf": "2026-12-26",
+  "stem": "The special way to citizenship that was opened by the Citizenship (Amendment) Act, 2019 does not apply in Arunachal Pradesh. Which one of the following is the reason?",
+  "options": {
+   "a": "The tribal areas of the State are included in the Sixth Schedule to the Constitution",
+   "b": "Article 371H lets the Legislative Assembly of the State refuse a law of Parliament on citizenship",
+   "c": "Citizens and foreigners in the State come under a separate law on citizenship",
+   "d": "The State lies in the area of the \"Inner Line\" under a regulation of 1873"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Section 6B of the Citizenship Act leaves out **two kinds of areas**: the tribal areas of Assam, Meghalaya, Mizoram and Tripura in the Sixth Schedule, and the area of the **\"Inner Line\"** notified under the Bengal Eastern Frontier Regulation, 1873. Arunachal Pradesh belongs to the second kind. Even Indians from other States need a permit to enter such an area.\n\nNo area of Arunachal Pradesh is in the Sixth Schedule. Article 371H gives the Governor of the State a special responsibility for law and order, but it says nothing on refusing laws of Parliament. India has one law on citizenship for the whole country.",
+  "facts": [
+   {
+    "claim": "Section 6B does not apply to the Sixth Schedule tribal areas of four States and to the area of the Inner Line",
+    "basis": "Citizenship Act, 1955, section 6B(4)"
+   },
+   {
+    "claim": "The Inner Line covers Arunachal Pradesh, Mizoram and Nagaland; Indians need a permit for a visit",
+    "basis": "PRS Legislative Research, The Citizenship (Amendment) Bill, 2019, https://prsindia.org/billtrack/the-citizenship-amendment-bill-2019"
+   },
+   {
+    "claim": "The Government of Arunachal Pradesh gives Inner Line Permits for a visit to the State under the regulation of 1873",
+    "basis": "Government of Arunachal Pradesh, Inner Line Permit portal, https://eilp.arunachal.gov.in/"
+   },
+   {
+    "claim": "The Sixth Schedule is for tribal areas in Assam, Meghalaya, Tripura and Mizoram",
+    "basis": "Constitution of India (legislative.gov.in), Article 244(2)",
+    "quote": "the administration of the tribal areas in the States of Assam, Meghalaya, Tripura and Mizoram"
+   },
+   {
+    "claim": "Special responsibility of the Governor of Arunachal Pradesh",
+    "basis": "Constitution of India (legislative.gov.in), Article 371H(a)",
+    "quote": "the Governor of Arunachal Pradesh shall have special responsibility with respect to law and order in the State"
+   }
+  ]
+ },
+ {
+  "id": "n7-118",
+  "round": 2,
+  "point": "7.5",
+  "plan": "p7-108",
+  "idea": "Naturalisation has conditions that go beyond length of stay: the applicant's country must not shut out Indians, he undertakes to give up his other citizenship, and years in the service of an Indian Government count as residence.",
+  "note": null,
+  "stem": "With reference to the qualifications for naturalisation in the Third Schedule to the Citizenship Act, 1955, consider the following statements:\n\n1. A person does not qualify if the law or practice of his own country prevents Indians from becoming its citizens by naturalisation.\n\n2. Years of service abroad for the Government of India do not count towards the period that the applicant needs.\n\n3. The applicant has to give up his other citizenship before he applies.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1 and 2 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Third Schedule looks at **more than the length of stay**. It also asks for equal treatment of Indians by the other country, for good character, and for a language of the Eighth Schedule.\n\n- **Statement 1: correct.** This is clause (a) of the Third Schedule. India opens this way only to citizens of countries that do not close theirs to Indians.\n- **Statement 2: not correct.** Clauses (c) and (d) count residence in India and service of a Government in India in the same way.\n- **Statement 3: not correct.** Under clause (b) it is enough that he undertakes to give it up if his application is accepted.\n\nSo he does not have to lose his old citizenship before the decision on his application.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the qualifications for naturalisation in the Third Schedule to the Citizenship Act, 1955, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A person does not qualify if the law or practice of his own country prevents Indians from becoming its citizens by naturalisation.",
+     "truth": true,
+     "why": "This is clause (a) of the Third Schedule. India opens this way only to citizens of countries that do not close theirs to Indians."
+    },
+    {
+     "label": "2",
+     "text": "Years of service abroad for the Government of India do not count towards the period that the applicant needs.",
+     "truth": false,
+     "why": "Clauses (c) and (d) count residence in India and service of a Government in India in the same way."
+    },
+    {
+     "label": "3",
+     "text": "The applicant has to give up his other citizenship before he applies.",
+     "truth": false,
+     "why": "Under clause (b) it is enough that he undertakes to give it up if his application is accepted."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Equal treatment, undertaking to renounce, residence or service of a Government in India, good character, language",
+    "basis": "Citizenship Act, 1955, Third Schedule, clauses (a) to (f)"
+   }
+  ]
+ },
+ {
+  "id": "n7-119",
+  "round": 2,
+  "point": "7.3",
+  "plan": "p7-134",
+  "idea": "Only a natural person can be a citizen: a company, even one registered in India and owned by Indians, is no citizen under the Citizenship Act; so it cannot itself claim a right that the Constitution gives to citizens, but can claim equality before the law.",
+  "note": "k7-8",
+  "stem": "A company is registered in India, and all its owners are Indian citizens. Consider the following statements about the company:\n\n1. It is a citizen of India under the Citizenship Act, 1955.\n\n2. It cannot claim equality before the law under Article 14, because it is not a human being.\n\n3. It cannot itself claim the freedom to carry on a business under Article 19(1)(g).\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 2.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Look at the first words of each right. Some rights are for **\"any person\"**, others only for **citizens**. A company can be the first, but never the second.\n\n- **Statement 1: not correct.** The Act says that the word \"person\" does not include a company. So a company cannot get citizenship in any of the ways laid down in the Act.\n- **Statement 2: not correct.** Article 14 protects \"any person\". In law a company is a person too, although not a citizen.\n- **Statement 3: correct.** Article 19 gives its freedoms to \"all citizens\" only, and the company is not a citizen. The Supreme Court held this in the case of the State Trading Corporation.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A company is registered in India, and all its owners are Indian citizens. Consider the following statements about the company:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is a citizen of India under the Citizenship Act, 1955.",
+     "truth": false,
+     "why": "The Act says that the word \"person\" does not include a company. So a company cannot get citizenship in any of the ways laid down in the Act."
+    },
+    {
+     "label": "2",
+     "text": "It cannot claim equality before the law under Article 14, because it is not a human being.",
+     "truth": false,
+     "why": "Article 14 protects \"any person\". In law a company is a person too, although not a citizen."
+    },
+    {
+     "label": "3",
+     "text": "It cannot itself claim the freedom to carry on a business under Article 19(1)(g).",
+     "truth": true,
+     "why": "Article 19 gives its freedoms to \"all citizens\" only, and the company is not a citizen. The Supreme Court held this in the case of the State Trading Corporation."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "2": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "\"Person\" in the Citizenship Act does not include a company",
+    "basis": "Citizenship Act, 1955, section 2(1)(f)"
+   },
+   {
+    "claim": "In law \"person\" includes a company, unless the context requires otherwise",
+    "basis": "General Clauses Act, 1897, section 3(42), https://www.advocatekhoj.com/library/bareacts/generalclauses/3.php , applied to the Constitution by Article 367(1)"
+   },
+   {
+    "claim": "State Trading Corporation case ([1964] 4 SCR 99): a corporation is not a citizen and cannot enforce the rights of Article 19",
+    "basis": "Supreme Court, R.C. Cooper v Union of India, 10 February 1970, which describes this earlier judgment, https://indiankanoon.org/doc/513801/"
+   },
+   {
+    "claim": "Article 14 protects any person",
+    "basis": "Constitution of India (legislative.gov.in), Article 14",
+    "quote": "The State shall not deny to any person equality before the law"
+   },
+   {
+    "claim": "Article 19 is for citizens",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(1)",
+    "quote": "All citizens shall have the right"
+   }
+  ]
+ },
+ {
+  "id": "n7-122",
+  "round": 2,
+  "point": "7.5",
+  "plan": "p7-122",
+  "idea": "The child of a foreign ambassador born in Delhi is not a citizen by birth even if the other parent is Indian, although for other children one Indian parent is enough.",
+  "note": "k7-1",
+  "stem": "A girl was born in a hospital in Delhi in 2024. Her father is the ambassador of a foreign country in India and is a citizen of that country. Her mother is a citizen of India. Is the girl a citizen of India by birth under section 3 of the Citizenship Act, 1955?",
+  "options": {
+   "a": "Yes, because one of her parents is a citizen of India and the other is not an illegal migrant",
+   "b": "Yes, because the immunity of an ambassador does not extend to his children who are born in India",
+   "c": "No, because her father has the immunity of a foreign envoy and is not a citizen of India",
+   "d": "No, because a child born in India since December 2004 needs two parents who are citizens of India"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "For other children option (a) would be right. But section 3(2) makes an **exception**. A child is not a citizen by birth if the father or the mother has the immunity that is given to a **foreign envoy** and is not a citizen of India. The citizenship of the other parent does not help.\n\nOption (b) looks at the immunity of the child, but the Act looks at the immunity of the parent. Option (d) goes too far: since December 2004 one Indian parent is still enough if the other is not an illegal migrant.",
+  "facts": [
+   {
+    "claim": "Exception for a child with a parent who has the immunity of a foreign envoy and is not a citizen of India",
+    "basis": "Citizenship Act, 1955, section 3(2)(a)"
+   },
+   {
+    "claim": "General rule for births since 3 December 2004",
+    "basis": "Citizenship Act, 1955, section 3(1)(c)"
+   }
+  ]
+ },
+ {
+  "id": "n7-123",
+  "round": 2,
+  "point": "7.7",
+  "plan": "p7-124",
+  "idea": "A certificate under the Act of 2019 works backwards: the person counts as a citizen from the day he entered India, and any case against him for illegal migration or on citizenship ends; and a pending case is no bar to his application.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "A person entered India from Pakistan in 2012 without valid papers. A case for illegal migration is pending against him. He is covered by the special way to citizenship that the Citizenship (Amendment) Act, 2019 opened, and he applies under section 6B of the Citizenship Act, 1955. Consider the following statements:\n\n1. If a certificate is granted, he is deemed to be a citizen from the date on which he entered India.\n\n2. His application has to be rejected as long as the case is pending.\n\n3. When he becomes a citizen, the case against him for illegal migration comes to an end.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that are statements 1 and 3.",
+   "c": "There are two correct statements, that include statement 2.",
+   "d": "There is only one correct statement."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Citizenship under section 6B **works backwards**, to the day of entry. So the reason for the case falls away with it.\n\n- **Statement 1: correct.** Section 6B(2) says this. In ordinary naturalisation a person is a citizen only from the date of the certificate.\n- **Statement 2: not correct.** Section 6B(3) says that he shall not be disqualified, and that his application shall not be rejected, on the ground of the pending case.\n- **Statement 3: correct.** The Act says that such a proceeding \"shall stand abated\", which means that it ends.\n\nHe still has to apply and to meet the conditions for registration or naturalisation. The Act makes nobody a citizen without an application.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A person entered India from Pakistan in 2012 without valid papers. A case for illegal migration is pending against him. He is covered by the special way to citizenship that the Citizenship (Amendment) Act, 2019 opened, and he applies under section 6B of the Citizenship Act, 1955. Consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If a certificate is granted, he is deemed to be a citizen from the date on which he entered India.",
+     "truth": true,
+     "why": "Section 6B(2) says this. In ordinary naturalisation a person is a citizen only from the date of the certificate."
+    },
+    {
+     "label": "2",
+     "text": "His application has to be rejected as long as the case is pending.",
+     "truth": false,
+     "why": "Section 6B(3) says that he shall not be disqualified, and that his application shall not be rejected, on the ground of the pending case."
+    },
+    {
+     "label": "3",
+     "text": "When he becomes a citizen, the case against him for illegal migration comes to an end.",
+     "truth": true,
+     "why": "The Act says that such a proceeding \"shall stand abated\", which means that it ends."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "2": true,
+     "count": 2
+    },
+    "d": {
+     "count": 1
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Deemed to be a citizen from the date of entry; conditions of section 5 or of the Third Schedule",
+    "basis": "Citizenship Act, 1955, section 6B(1) and (2)"
+   },
+   {
+    "claim": "A pending proceeding ends when citizenship is given, and is no ground for a rejection",
+    "basis": "Citizenship Act, 1955, section 6B(3) with first proviso"
+   },
+   {
+    "claim": "Ordinary naturalisation: citizen from the date of the certificate",
+    "basis": "Citizenship Act, 1955, section 6(2)"
+   }
+  ]
+ },
+ {
+  "id": "n7-801",
+  "round": 2,
+  "point": "7.3",
+  "plan": "p7-802",
+  "idea": "The State has to protect the life and liberty of non-citizens also against a private group, and it cannot hold back their applications for citizenship.",
+  "note": "k7-8",
+  "asOf": "2026-12-26",
+  "stem": "Several thousand persons fled from a neighbouring country decades ago and have lived in a State of India since then. They are not citizens of India, but many of them have applied for registration as citizens. Now a private association gives them a date by which they have to leave the State, and threatens to drive them out by force. No authority has ordered them to leave. Going by what the Supreme Court held in such a case, consider the following statements:\n\n1. While an application for registration is still open, the State Government may evict the applicant for not being a citizen of India.\n\n2. The State Government must protect the life and liberty of these persons against the association, if necessary with the police.\n\n3. The local officers who receive the applications for citizenship must not hold them back, because these persons have a right that their applications are considered.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Article 21 protects **persons**. For the State this means two things: it must not take life or liberty itself except according to law, and it must not look on while others do so.\n\n- **Statement 1: not correct.** As long as the application was open, the State was not to evict a person on the ground that he is not a citizen.\n- **Statement 2: correct.** The State has to protect every human being, \"be he a citizen or otherwise\". No group of private persons may drive others out by threats. The Court ordered the State to repel any such attempt, if necessary with police force.\n- **Statement 3: correct.** The Court said that these persons have a right to be considered for registration as citizens. The officer had to enter the application in the register and send it on to the authority that decides, in that case the Central Government.\n\nThe judgment is National Human Rights Commission v. State of Arunachal Pradesh (1996). It did not give these persons citizenship or a right to stay for ever: they could be removed from their homes, but only according to law.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Several thousand persons fled from a neighbouring country decades ago and have lived in a State of India since then. They are not citizens of India, but many of them have applied for registration as citizens. Now a private association gives them a date by which they have to leave the State, and threatens to drive them out by force. No authority has ordered them to leave. Going by what the Supreme Court held in such a case, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "While an application for registration is still open, the State Government may evict the applicant for not being a citizen of India.",
+     "truth": false,
+     "why": "As long as the application was open, the State was not to evict a person on the ground that he is not a citizen."
+    },
+    {
+     "label": "2",
+     "text": "The State Government must protect the life and liberty of these persons against the association, if necessary with the police.",
+     "truth": true,
+     "why": "The State has to protect every human being, \"be he a citizen or otherwise\". No group of private persons may drive others out by threats. The Court ordered the State to repel any such attempt, if necessary with police force."
+    },
+    {
+     "label": "3",
+     "text": "The local officers who receive the applications for citizenship must not hold them back, because these persons have a right that their applications are considered.",
+     "truth": true,
+     "why": "The Court said that these persons have a right to be considered for registration as citizens. The officer had to enter the application in the register and send it on to the authority that decides, in that case the Central Government."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The State is bound to protect the life and liberty of every human being, \"be he a citizen or otherwise\", and cannot permit any body or group of persons to threaten them to leave the State",
+    "basis": "National Human Rights Commission v. State of Arunachal Pradesh, Supreme Court, 9 January 1996, https://indiankanoon.org/doc/767216/, reasons of the Court"
+   },
+   {
+    "claim": "Directions: the State ensures that life and liberty are protected and that any attempt of organised groups to evict them by force is repelled, if necessary with additional forces of the Union; they are not to be evicted except in accordance with law; applications are entered in the register and forwarded to the Central Government; no eviction while an application is pending",
+    "basis": "National Human Rights Commission v. State of Arunachal Pradesh, Supreme Court, 9 January 1996, https://indiankanoon.org/doc/767216/, directions of the Court"
+   },
+   {
+    "claim": "By the refusal to forward their applications these persons \"are denied rights, Constitutional and statutory, to be considered for being registered as citizens of India\"",
+    "basis": "National Human Rights Commission v. State of Arunachal Pradesh, Supreme Court, 9 January 1996, https://indiankanoon.org/doc/767216/, reasons of the Court"
+   },
+   {
+    "claim": "Article 21 speaks of persons",
+    "basis": "Constitution of India (legislative.gov.in), Article 21",
+    "quote": "No person shall be deprived of his life or personal"
+   }
+  ]
+ },
+ {
+  "id": "n7-901",
+  "round": 2,
+  "point": "7.6",
+  "plan": "p7-901",
+  "idea": "Two questions, two authorities: the Central Government decides whether and when an Indian has acquired a foreign citizenship; the President, on the opinion of the Election Commission, decides whether a member of Parliament has lost the seat for this reason.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "It is said that 'X', a member of the Rajya Sabha, has become a citizen of another country. 'X' denies it. Two questions come up: first, whether and when 'X' acquired that citizenship; second, whether 'X' has become disqualified for this reason. Who decides them?",
+  "options": {
+   "a": "The President decides both questions, after obtaining the opinion of the Election Commission.",
+   "b": "A High Court decides the first; the President, on the opinion of the Election Commission, the second.",
+   "c": "The Central Government decides the first; the President, on the opinion of the Election Commission, the second.",
+   "d": "The Central Government decides the first; the Chairman of the Rajya Sabha decides the second, as in a case of defection."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Citizenship and the seat in Parliament are **two questions**, and each has its own authority.\n\n**The first question** falls under the Citizenship Act, 1955. Section 9 leaves it to the authority named in the rules, and rule 40 of the Citizenship Rules, 2009 names the **Central Government**.\n\n**The second question** falls under the Constitution. A member who has voluntarily acquired the citizenship of a foreign State is disqualified (Article 102). Whether this has happened to a member is decided by the **President**, who has to act according to the opinion of the Election Commission (Article 103).\n\n- (a) forgets that the Citizenship Act has an authority of its own for the first question.\n- (b) is wrong, because neither the Act nor the rules give this decision to a court.\n- (d) mixes up two disqualifications. The Chairman decides on **defection**, under the Tenth Schedule.",
+  "facts": [
+   {
+    "claim": "Any question whether, when or how a citizen of India has acquired the citizenship of another country is determined by the prescribed authority",
+    "basis": "Citizenship Act, 1955 (57 of 1955), section 9(2)"
+   },
+   {
+    "claim": "The Central Government may determine whether, when or how any citizen of India had acquired the citizenship of another country",
+    "basis": "Citizenship Rules, 2009, https://indiancitizenshiponline.nic.in/Documents/UserGuide/Citi_Rule-2009.pdf, rule 40(1)"
+   },
+   {
+    "claim": "Rule 40 was in use in October 2024, and none of the three amendments of 2026 touches it",
+    "basis": "Order S.O. 4511(E) of 14 October 2024, https://indiancitizenshiponline.nic.in/Documents/UserGuide/IC_Notice_17102024.pdf ; Citizenship (Amendment), (Second Amendment) and (Third Amendment) Rules, 2026, https://www.mha.gov.in/rules-data"
+   },
+   {
+    "claim": "Disqualification of a member who has voluntarily acquired the citizenship of a foreign State",
+    "basis": "Constitution of India (legislative.gov.in), Article 102(1)(d)",
+    "quote": "has voluntarily acquired the citizenship of a foreign State"
+   },
+   {
+    "claim": "The President decides, according to the opinion of the Election Commission",
+    "basis": "Constitution of India (legislative.gov.in), Article 103",
+    "quote": "shall act according to such opinion"
+   },
+   {
+    "claim": "The Chairman or the Speaker decides on disqualification for defection",
+    "basis": "Constitution of India (legislative.gov.in), Tenth Schedule, paragraph 6(1)",
+    "quote": "be referred for the decision of the Chairman"
+   }
+  ]
+ }
+]

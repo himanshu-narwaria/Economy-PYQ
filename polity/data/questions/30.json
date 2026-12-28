@@ -1,0 +1,1359 @@
+[
+ {
+  "id": "n30-1",
+  "point": "30.1",
+  "stem": "With reference to 'good governance' as the United Nations Economic and Social Commission for Asia and the Pacific (UNESCAP) explains it, consider the following statements:\n\n1. Good governance is an ideal that only very few countries have come close to achieving in full.\n\n2. Transparency means that decisions follow rules and that the people affected by them can easily get information about them.\n\n3. Accountability to the public is asked of government institutions, but not of the private sector.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Governance is **how decisions are made and carried out**. Government is only one of those who take part in it; others are companies, voluntary bodies and the media. So good governance asks something of all of them.\n\n- **Statement 1: correct.** UNESCAP says this at the end of its paper, and adds that we must still work towards the ideal.\n- **Statement 2: correct.** The information must also be in a form that is easy to understand.\n- **Statement 3: not correct.** UNESCAP says that the **private sector and civil society organisations** must be accountable to the public too.\n\nUNESCAP names eight marks: participatory, consensus oriented, accountable, transparent, responsive, effective and efficient, equitable and inclusive, and following the rule of law.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to 'good governance' as the United Nations Economic and Social Commission for Asia and the Pacific (UNESCAP) explains it, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Good governance is an ideal that only very few countries have come close to achieving in full.",
+     "truth": true,
+     "why": "UNESCAP says this at the end of its paper, and adds that we must still work towards the ideal."
+    },
+    {
+     "label": "2",
+     "text": "Transparency means that decisions follow rules and that the people affected by them can easily get information about them.",
+     "truth": true,
+     "why": "The information must also be in a form that is easy to understand."
+    },
+    {
+     "label": "3",
+     "text": "Accountability to the public is asked of government institutions, but not of the private sector.",
+     "truth": false,
+     "why": "UNESCAP says that the **private sector and civil society organisations** must be accountable to the public too."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Good governance is an ideal which is difficult to achieve in its totality; very few countries and societies have come close to achieving it in its totality.",
+    "basis": "UNESCAP, What is Good Governance? (https://www.unescap.org/sites/default/files/good-governance.pdf)"
+   },
+   {
+    "claim": "Transparency means that decisions taken and their enforcement follow rules and regulations, and that information is freely available and directly accessible to those affected.",
+    "basis": "UNESCAP, What is Good Governance? (https://www.unescap.org/sites/default/files/good-governance.pdf)"
+   },
+   {
+    "claim": "Not only governmental institutions but also the private sector and civil society organizations must be accountable to the public.",
+    "basis": "UNESCAP, What is Good Governance? (https://www.unescap.org/sites/default/files/good-governance.pdf)"
+   },
+   {
+    "claim": "Good governance has 8 major characteristics.",
+    "basis": "UNESCAP, What is Good Governance? (https://www.unescap.org/sites/default/files/good-governance.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n30-2",
+  "point": "30.2",
+  "stem": "With reference to the delivery of public services, consider the following statements:\n\n1. The idea of a Citizen's Charter was first put into practice in the United Kingdom.\n\n2. A citizen can go to court to enforce a promise that an office makes in its Citizen's Charter.\n\n3. Under the public service guarantee law of Madhya Pradesh, a citizen can appeal if a notified service is not given in time.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A charter is a **promise**. A service guarantee law turns the promise into a **right with a time limit and an appeal**.\n\n- **Statement 1: correct.** The government of John Major began it in 1991 as a national programme to improve public services.\n- **Statement 2: not correct.** The promises are **not enforceable in a court**. The Second Administrative Reforms Commission wanted offices to keep them and to offer a remedy when they fail.\n- **Statement 3: correct.** The Act of 2010 fixes a time for each notified service and gives two levels of appeal.\n\nMadhya Pradesh was the first State in India to make such a law. *Sevottam* is the model that joins three things: the charter, the handling of complaints and the capacity to deliver services.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the delivery of public services, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The idea of a Citizen's Charter was first put into practice in the United Kingdom.",
+     "truth": true,
+     "why": "The government of John Major began it in 1991 as a national programme to improve public services."
+    },
+    {
+     "label": "2",
+     "text": "A citizen can go to court to enforce a promise that an office makes in its Citizen's Charter.",
+     "truth": false,
+     "why": "The promises are **not enforceable in a court**. The Second Administrative Reforms Commission wanted offices to keep them and to offer a remedy when they fail."
+    },
+    {
+     "label": "3",
+     "text": "Under the public service guarantee law of Madhya Pradesh, a citizen can appeal if a notified service is not given in time.",
+     "truth": true,
+     "why": "The Act of 2010 fixes a time for each notified service and gives two levels of appeal."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The concept was first articulated and implemented in the United Kingdom by the government of John Major in 1991.",
+    "basis": "Citizen's Charter: A Handbook, Centre for Good Governance (https://cgg.gov.in/wp-content/uploads/2017/07/Citizen-Charter-Handbook.pdf)"
+   },
+   {
+    "claim": "Even though these promises are not enforceable in a court of law, each organization should ensure that the promises are kept, with a suitable remedy in case of default.",
+    "basis": "Second Administrative Reforms Commission, 12th Report, Citizen Centric Administration (https://delhihighcourt.nic.in/files/reports/12.pdf)"
+   },
+   {
+    "claim": "The Madhya Pradesh Act of 2010 was the first in the country: a guaranteed timeline for notified services and a two-level appeals mechanism.",
+    "basis": "World Bank, Madhya Pradesh Citizen Access to Responsive Services Project (https://documents1.worldbank.org/curated/en/541061651500842632/pdf/India-Madhya-Pradesh-Citizen-Access-to-Responsive-Services-Project.pdf)"
+   },
+   {
+    "claim": "The Sevottam model has three modules: charter, public grievance redress, and excellence in service delivery.",
+    "basis": "Second Administrative Reforms Commission, 12th Report, Citizen Centric Administration (https://delhihighcourt.nic.in/files/reports/12.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n30-3",
+  "point": "30.3",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following pairs:\n\n|  | Platform | What it is for |\n| --- | --- | --- |\n| 1. | CPGRAMS | Complaints of citizens about public services |\n| 2. | UMANG | One mobile app for services of the Centre, the States and local bodies |\n| 3. | GeM | Sale of farm produce by farmers directly to consumers |\n| 4. | DigiLocker | Digital documents issued by the authorities themselves |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Ask who meets whom on the platform: the citizen and the **office that has failed him** (CPGRAMS), the citizen and **services** (UMANG), the citizen and his **papers** (DigiLocker), the Government and its **sellers** (GeM).\n\n- **Pair 1: correct.** The full name is Centralised Public Grievance Redress and Monitoring System. It is connected to all Ministries and to the States.\n- **Pair 2: correct.** The Government calls it single-window access. It is a part of the Digital India programme.\n- **Pair 3: not correct.** The Government e-Marketplace is for **purchases by Government** departments, public undertakings and local bodies.\n- **Pair 4: correct.** Documents issued through it are treated as equal to the paper originals under the Digital Locker Rules, 2016.\n\nCPGRAMS does not take up matters under the Right to Information Act, matters before a court, or religious matters.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "CPGRAMS – Complaints of citizens about public services",
+     "truth": true,
+     "why": "The full name is Centralised Public Grievance Redress and Monitoring System. It is connected to all Ministries and to the States."
+    },
+    {
+     "label": "2",
+     "text": "UMANG – One mobile app for services of the Centre, the States and local bodies",
+     "truth": true,
+     "why": "The Government calls it single-window access. It is a part of the Digital India programme."
+    },
+    {
+     "label": "3",
+     "text": "GeM – Sale of farm produce by farmers directly to consumers",
+     "truth": false,
+     "why": "The Government e-Marketplace is for **purchases by Government** departments, public undertakings and local bodies."
+    },
+    {
+     "label": "4",
+     "text": "DigiLocker – Digital documents issued by the authorities themselves",
+     "truth": true,
+     "why": "Documents issued through it are treated as equal to the paper originals under the Digital Locker Rules, 2016."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Platform",
+    "What it is for"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "CPGRAMS is an online platform to lodge grievances to the public authorities on any subject related to service delivery; connected to all Ministries and States; RTI, court and religious matters are not taken up.",
+    "basis": "CPGRAMS, About (https://pgportal.gov.in/)"
+   },
+   {
+    "claim": "UMANG provides single-window access to services from the Centre, States and local bodies, under Digital India.",
+    "basis": "PIB, UMANG, 25 March 2026 (https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245056&reg=48&lang=2)"
+   },
+   {
+    "claim": "GeM is an online marketplace for Central and State Ministries, public undertakings, autonomous institutions and local bodies for procurement of common use goods and services.",
+    "basis": "Government e-Marketplace, About us (https://gem.gov.in/aboutus)"
+   },
+   {
+    "claim": "Issued documents in DigiLocker are deemed at par with originals under Rule 9A of the Digital Locker Rules, 2016.",
+    "basis": "DigiLocker, About (https://www.digilocker.gov.in/web/about/about-digilocker)"
+   }
+  ]
+ },
+ {
+  "id": "n30-4",
+  "point": "30.4",
+  "asOf": "2026-12-26",
+  "stem": "An Act of 2025, known as the VB-G RAM G Act, replaced the earlier rural employment guarantee law. Under the new Act, who conducts the regular social audits of the works in a Gram Panchayat?",
+  "options": {
+   "a": "The Gram Sabha of the area",
+   "b": "The Comptroller and Auditor General of India",
+   "c": "The District Magistrate, through a team of auditors",
+   "d": "The Gram Panchayat, through its elected Sarpanch"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "In a social audit **the people themselves** check the works and the records. Section 20 gives it to the **Gram Sabha**, the assembly of all the voters of the village.\n\nThe Comptroller and Auditor General is consulted on the audit of the accounts of the Scheme, which is a different thing (b). The section does not give this task to the District Magistrate (c). The Gram Panchayat carries out works, so it is the one that is checked: it must give the Gram Sabha all the records needed for the audit, such as muster rolls and bills (d). The new Act is in force from 1 July 2026. The National Food Security Act, 2013 also provides for social audits, of ration shops among others.",
+  "facts": [
+   {
+    "claim": "The Gram Sabha shall conduct regular social audits of all works taken up under the Scheme within the Gram Panchayat; the Gram Panchayat shall make available all records.",
+    "basis": "Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, section 20 (https://indiacode.gov.in/handle/123456789/619290)"
+   },
+   {
+    "claim": "Arrangements for audits of the accounts of the Schemes are made by rules in consultation with the Comptroller and Auditor-General.",
+    "basis": "Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, section 26(1) (https://indiacode.gov.in/handle/123456789/619290)"
+   },
+   {
+    "claim": "In force from 1 July 2026, S.O. 2382(E) of 11 May 2026.",
+    "basis": "Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, note on commencement to section 1(2) (https://indiacode.gov.in/handle/123456789/619290)"
+   },
+   {
+    "claim": "Gram Sabha means a body consisting of persons registered in the electoral rolls relating to a village comprised within the area of the Panchayat.",
+    "basis": "Constitution of India (legislative.gov.in), Article 243(b)",
+    "quote": "persons registered in the electoral rolls relating to a village"
+   },
+   {
+    "claim": "Periodic social audits on the functioning of fair price shops.",
+    "basis": "National Food Security Act, 2013, section 28 (https://indiacode.gov.in/handle/123456789/496105)"
+   },
+   {
+    "claim": "The Act of 2025 replaces the rural employment guarantee Act of 2005.",
+    "basis": "PRS, the rural employment Bill of 2025 (https://prsindia.org/billtrack/the-viksit-bharat-%E2%80%93-guarantee-for-rozgar-and-ajeevika-mission-gramin-vb-%E2%80%93-g-ram-g-bill-2025)"
+   }
+  ]
+ },
+ {
+  "id": "n30-5",
+  "point": "30.5",
+  "stem": "Many voluntary organisations in India are registered under the Societies Registration Act, 1860. With reference to this Act, consider the following statements:\n\n1. Seven or more persons who join for a literary, scientific or charitable purpose can form a society.\n\n2. As a rule, only another society, and not the members, can get the property that is left when a society is dissolved.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A society works for a **purpose, not for profit**. The law makes sure of it even at the end: as a rule, its members cannot share out what is left.\n\n- **Statement 1: correct.** Section 1 says so. They sign a memorandum of association and file it with the Registrar.\n- **Statement 2: correct.** Section 14 says that the property shall not be paid to the members. It goes to another society that the members, or else a court, choose.\n\nSuch a body can also be a company under section 8 of the Companies Act, 2013, which may not pay a dividend to its members. To receive money from abroad it needs a certificate or prior permission under the law on foreign contribution.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Many voluntary organisations in India are registered under the Societies Registration Act, 1860. With reference to this Act, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Seven or more persons who join for a literary, scientific or charitable purpose can form a society.",
+     "truth": true,
+     "why": "Section 1 says so. They sign a memorandum of association and file it with the Registrar."
+    },
+    {
+     "label": "2",
+     "text": "As a rule, only another society, and not the members, can get the property that is left when a society is dissolved.",
+     "truth": true,
+     "why": "Section 14 says that the property shall not be paid to the members. It goes to another society that the members, or else a court, choose."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Any seven or more persons associated for any literary, scientific or charitable purpose may form themselves into a society.",
+    "basis": "Societies Registration Act, 1860, section 1 (https://indiacode.gov.in/handle/123456789/496118)"
+   },
+   {
+    "claim": "Property left after dissolution shall not be paid to or distributed among the members, but given to some other society; an exception exists for societies in the nature of a joint-stock company.",
+    "basis": "Societies Registration Act, 1860, section 14 (https://indiacode.gov.in/handle/123456789/496118)"
+   },
+   {
+    "claim": "Certificate of registration or prior permission is needed to accept foreign contribution.",
+    "basis": "Foreign Contribution (Regulation) Act, 2010, section 11 (https://indiacode.gov.in/handle/123456789/496570)"
+   },
+   {
+    "claim": "Section 8 companies: for the promotion of charity, education, social welfare and similar objects; the payment of any dividend to members is prohibited.",
+    "basis": "Companies Act, 2013, section 8 (https://indiacode.gov.in/handle/123456789/496128)"
+   }
+  ]
+ },
+ {
+  "id": "n30-6",
+  "point": "30.7",
+  "stem": "Which one of the following best describes the National Integration Council?",
+  "options": {
+   "a": "A constitutional body, set up by the President under Article 263 to settle disputes between States",
+   "b": "A statutory body under the Ministry of Home Affairs that inquires into cases of communal violence",
+   "c": "A committee of the two Houses of Parliament that examines Bills on language and religion",
+   "d": "A forum chaired by the Prime Minister that was set up after a national conference in 1961"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Council came out of the **National Integration Conference** that Jawaharlal Nehru called in 1961. It comes from a decision of that Conference, not from an Article or an Act. It **reviews** matters of national integration and makes **recommendations**.\n\nArticle 263 is about the Inter-State Council (a). The Council's task is to review and recommend, not to inquire into single cases (b). It is not a committee of Parliament (c). It first met in 1962. The background note of the Home Ministry counts sixteen meetings, the last one listed there in September 2013.",
+  "facts": [
+   {
+    "claim": "The National Integration Conference of September-October 1961 decided to set up the Council to review all matters pertaining to national integration and to make recommendations.",
+    "basis": "Ministry of Home Affairs, Background note on the National Integration Council (https://www.mha.gov.in/files/documents/NATIONALINTEGRATIONCOUNCIL_26082022_1.pdf)"
+   },
+   {
+    "claim": "First meeting in 1962; sixteen meetings so far; meeting under the chairmanship of the Prime Minister on 23 September 2013.",
+    "basis": "Ministry of Home Affairs, Background note on the National Integration Council (https://www.mha.gov.in/files/documents/NATIONALINTEGRATIONCOUNCIL_26082022_1.pdf)"
+   },
+   {
+    "claim": "Article 263 lets the President establish a council to inquire into and advise on disputes between States.",
+    "basis": "Constitution of India (legislative.gov.in), Article 263",
+    "quote": "inquiring into and advising upon disputes which may have arisen between States"
+   }
+  ]
+ },
+ {
+  "id": "n30-101",
+  "round": 2,
+  "point": "30.1",
+  "plan": "p30-107",
+  "idea": "'Governance' is wider than 'government': the State is one actor beside others, and informal circles also take part in decisions.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the term 'governance' as the United Nations Economic and Social Commission for Asia and the Pacific (UNESCAP) explains it, consider the following statements:\n\n1. It means the decisions that a Government and its officers take.\n\n2. Informal circles, such as a 'kitchen cabinet', can also be a part of it.\n\n3. It is not used for the way in which a company is run.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "**Government** is an institution; **governance** is a process with many hands in it: officials, voluntary bodies, media, big landowners in a village, even organised crime in a city.\n\n- **Statement 1: not correct.** Governance is the **process** of making and carrying out decisions, and the Government is only **one of the actors** in it.\n- **Statement 2: correct.** The text names them: besides the formal structures there are informal ones that influence decisions.\n- **Statement 3: not correct.** The text names **corporate** governance beside international, national and local governance.\n\n'Good governance' adds a judgment to this neutral word: the process should be participatory, open, accountable and fair.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the term 'governance' as the United Nations Economic and Social Commission for Asia and the Pacific (UNESCAP) explains it, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It means the decisions that a Government and its officers take.",
+     "truth": false,
+     "why": "Governance is the **process** of making and carrying out decisions, and the Government is only **one of the actors** in it."
+    },
+    {
+     "label": "2",
+     "text": "Informal circles, such as a 'kitchen cabinet', can also be a part of it.",
+     "truth": true,
+     "why": "The text names them: besides the formal structures there are informal ones that influence decisions."
+    },
+    {
+     "label": "3",
+     "text": "It is not used for the way in which a company is run.",
+     "truth": false,
+     "why": "The text names **corporate** governance beside international, national and local governance."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Governance is the process of decision-making and the process by which decisions are implemented; it can be used for corporate, international, national and local governance.",
+    "basis": "United Nations Economic and Social Commission for Asia and the Pacific, What is Good Governance?, section \"Governance\", https://www.unescap.org/sites/default/files/good-governance.pdf"
+   },
+   {
+    "claim": "Government is one of the actors; informal decision-making structures such as kitchen cabinets may exist.",
+    "basis": "United Nations Economic and Social Commission for Asia and the Pacific, What is Good Governance?, section \"Governance\", https://www.unescap.org/sites/default/files/good-governance.pdf"
+   },
+   {
+    "claim": "Eight major characteristics.",
+    "basis": "United Nations Economic and Social Commission for Asia and the Pacific, What is Good Governance?, section \"Good Governance\", https://www.unescap.org/sites/default/files/good-governance.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-103",
+  "round": 2,
+  "point": "30.2",
+  "plan": "p30-103",
+  "idea": "A service guarantee law turns a promise into a right: a fixed time, a named officer, reasons for a refusal, appeals and a fine on the officer.",
+  "note": "k30-3",
+  "asOf": "2026-12-26",
+  "stem": "'Y' has applied for a certificate in Jammu and Kashmir. The service stands on the list of the Public Services Guarantee Act there, with a time limit of fifteen days. After two months he has neither the certificate nor an answer. Consider the following statements:\n\n1. He can appeal to a higher officer who has been named for this purpose.\n\n2. He must go to the High Court, because the service is a Fundamental Right.\n\n3. If his application is rejected, he must be told the reasons.\n\n4. The officer who caused the delay can be made to pay a fine.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 4 only",
+   "b": "1, 2 and 3 only",
+   "c": "1, 3 and 4 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A Citizen's Charter **promises**, a service guarantee law **binds**: it names the service, the officer, the time limit, the appeal and the fine.\n\n- **Statement 1: correct.** The Act gives him a **first and a second appeal** inside the administration.\n- **Statement 2: not correct.** His right comes from an **ordinary law**, and that law has its own road.\n- **Statement 3: correct.** The officer has to record the reasons and inform the applicant.\n- **Statement 4: correct.** The authority in the second appeal may impose it, after hearing the officer.\n\nMany States have such laws; Madhya Pradesh began in 2010. The lists of services and the time limits differ from State to State.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "'Y' has applied for a certificate in Jammu and Kashmir. The service stands on the list of the Public Services Guarantee Act there, with a time limit of fifteen days. After two months he has neither the certificate nor an answer. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "He can appeal to a higher officer who has been named for this purpose.",
+     "truth": true,
+     "why": "The Act gives him a **first and a second appeal** inside the administration."
+    },
+    {
+     "label": "2",
+     "text": "He must go to the High Court, because the service is a Fundamental Right.",
+     "truth": false,
+     "why": "His right comes from an **ordinary law**, and that law has its own road."
+    },
+    {
+     "label": "3",
+     "text": "If his application is rejected, he must be told the reasons.",
+     "truth": true,
+     "why": "The officer has to record the reasons and inform the applicant."
+    },
+    {
+     "label": "4",
+     "text": "The officer who caused the delay can be made to pay a fine.",
+     "truth": true,
+     "why": "The authority in the second appeal may impose it, after hearing the officer."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Notified services, time limit and designated officers.",
+    "basis": "Jammu and Kashmir Public Services Guarantee Act, 2011 (https://indiacode.gov.in/server/api/core/bitstreams/015bffbf-c300-4814-8986-818e9564780d/content), section 4"
+   },
+   {
+    "claim": "Reasons for a rejection are recorded and told to the applicant.",
+    "basis": "Jammu and Kashmir Public Services Guarantee Act, 2011 (https://indiacode.gov.in/server/api/core/bitstreams/015bffbf-c300-4814-8986-818e9564780d/content), section 5(4)",
+    "quote": "the designated officer shall record reasons therefor and intimate the same to the applicant"
+   },
+   {
+    "claim": "First and second appeal.",
+    "basis": "Jammu and Kashmir Public Services Guarantee Act, 2011 (https://indiacode.gov.in/server/api/core/bitstreams/015bffbf-c300-4814-8986-818e9564780d/content), sections 6 and 7"
+   },
+   {
+    "claim": "Fine on the designated officer after a hearing.",
+    "basis": "Jammu and Kashmir Public Services Guarantee Act, 2011 (https://indiacode.gov.in/server/api/core/bitstreams/015bffbf-c300-4814-8986-818e9564780d/content), section 11"
+   },
+   {
+    "claim": "Madhya Pradesh has a law of 2010.",
+    "basis": "World Bank, Madhya Pradesh Citizen Access to Responsive Services Project, https://documents1.worldbank.org/curated/en/541061651500842632/pdf/India-Madhya-Pradesh-Citizen-Access-to-Responsive-Services-Project.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-104",
+  "round": 2,
+  "point": "30.3",
+  "plan": "p30-105",
+  "idea": "The law gives electronic records the same force as paper, but no citizen can insist that an office deals with him electronically.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to electronic governance under the Information Technology Act, 2000, consider the following statements:\n\n1. A citizen has the right to insist that a Ministry accept his application in electronic form.\n\n2. As a rule, where a law asks for something in writing, an electronic record that can be used again later is enough.\n\n3. A Government may authorise a private company to deliver its electronic services to the public.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 and 3 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act **enables** offices to work electronically; it does not oblige them to. It takes away the legal doubt about records without paper.\n\n- **Statement 1: not correct.** Section 9 says expressly that the Act gives **no such right**.\n- **Statement 2: correct.** Section 4 puts the electronic record on the same level as **paper**. The Act leaves out a few papers, for example a will.\n- **Statement 3: correct.** Section 6A allows this. The company may be allowed to collect **service charges**.\n\nA right to an electronic service can still come from another law or from a rule of the Government for a certain service.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to electronic governance under the Information Technology Act, 2000, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A citizen has the right to insist that a Ministry accept his application in electronic form.",
+     "truth": false,
+     "why": "Section 9 says expressly that the Act gives **no such right**."
+    },
+    {
+     "label": "2",
+     "text": "As a rule, where a law asks for something in writing, an electronic record that can be used again later is enough.",
+     "truth": true,
+     "why": "Section 4 puts the electronic record on the same level as **paper**. The Act leaves out a few papers, for example a will."
+    },
+    {
+     "label": "3",
+     "text": "A Government may authorise a private company to deliver its electronic services to the public.",
+     "truth": true,
+     "why": "Section 6A allows this. The company may be allowed to collect **service charges**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Requirement of writing is satisfied by an electronic form accessible for a subsequent reference.",
+    "basis": "Information Technology Act, 2000 (https://prsindia.org/files/bills_acts/bills_parliament/2021/IT%20Act,%202000.pdf), section 4",
+    "quote": "accessible so as to be usable for a subsequent reference"
+   },
+   {
+    "claim": "Service providers, including private companies, may be authorised and may collect service charges.",
+    "basis": "Information Technology Act, 2000 (https://prsindia.org/files/bills_acts/bills_parliament/2021/IT%20Act,%202000.pdf), section 6A"
+   },
+   {
+    "claim": "No right to insist that a Ministry, department or body accept a document in electronic form.",
+    "basis": "Information Technology Act, 2000 (https://prsindia.org/files/bills_acts/bills_parliament/2021/IT%20Act,%202000.pdf), section 9",
+    "quote": "shall confer a right upon any person to insist"
+   }
+  ]
+ },
+ {
+  "id": "n30-105",
+  "round": 2,
+  "point": "30.1",
+  "plan": "p30-109",
+  "idea": "Each mark of good governance has its own meaning; the names can be swapped.",
+  "note": "k30-6",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the characteristics of good governance as UNESCAP explains them, consider the following pairs:\n\n|  | Characteristic | Meaning |\n| --- | --- | --- |\n| 1. | Responsiveness | Different interests are brought together through mediation. |\n| 2. | Effectiveness and efficiency | Results meet the needs of society with the best use of resources. |\n| 3. | Rule of law | Laws are fair, and they are enforced impartially. |\n| 4. | Equity and inclusiveness | Those who decide have to answer to those who are affected. |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Take the everyday meaning of the word first: who **responds** is quick to serve, who seeks **consensus** mediates, who is **accountable** answers for what he did.\n\n- **Pair 1: not correct.** This is **consensus orientation**. Responsive institutions serve all within a **reasonable time**.\n- **Pair 2: correct.** This includes the careful use of **natural resources**.\n- **Pair 3: correct.** For this the text asks for an independent judiciary and an impartial police.\n- **Pair 4: not correct.** This is **accountability**. Equity means that all, above all the weakest, get a chance to improve their well-being.\n\nThe other marks in the list of eight are participation and transparency.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "With reference to the characteristics of good governance as UNESCAP explains them, consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Responsiveness – Different interests are brought together through mediation.",
+     "truth": false,
+     "why": "This is **consensus orientation**. Responsive institutions serve all within a **reasonable time**."
+    },
+    {
+     "label": "2",
+     "text": "Effectiveness and efficiency – Results meet the needs of society with the best use of resources.",
+     "truth": true,
+     "why": "This includes the careful use of **natural resources**."
+    },
+    {
+     "label": "3",
+     "text": "Rule of law – Laws are fair, and they are enforced impartially.",
+     "truth": true,
+     "why": "For this the text asks for an independent judiciary and an impartial police."
+    },
+    {
+     "label": "4",
+     "text": "Equity and inclusiveness – Those who decide have to answer to those who are affected.",
+     "truth": false,
+     "why": "This is **accountability**. Equity means that all, above all the weakest, get a chance to improve their well-being."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Characteristic",
+    "Meaning"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Responsiveness, consensus orientation, equity and inclusiveness, effectiveness and efficiency, accountability, rule of law, participation, transparency.",
+    "basis": "United Nations Economic and Social Commission for Asia and the Pacific, What is Good Governance?, the sections on the eight characteristics, https://www.unescap.org/sites/default/files/good-governance.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-106",
+  "round": 2,
+  "point": "30.5",
+  "plan": "p30-116",
+  "idea": "A voluntary body can also be a company: it may make a profit, but may not hand it to its members.",
+  "note": "k30-8",
+  "asOf": "2026-12-26",
+  "stem": "Many voluntary organisations are registered as companies with charitable objects under section 8 of the Companies Act, 2013. With reference to such a company, consider the following statements:\n\n1. It may earn a profit, if it uses the profit for its objects.\n\n2. It may pay its members a small dividend, if the Government agrees.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "\"Not for profit\" does not mean \"without profit\". It means that the profit **does not go to the members**.\n\n- **Statement 1: correct.** The Act asks that it **apply** its profits and other income to its objects. It does not forbid it to earn.\n- **Statement 2: not correct.** A dividend is **ruled out**. The Government gives the licence only to a company that prohibits it.\n\nIts objects can be, for example, education, science, sports, charity or the protection of the environment, and it can be registered without the word \"Limited\" in its name. The two other common forms are the society and the trust.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Many voluntary organisations are registered as companies with charitable objects under section 8 of the Companies Act, 2013. With reference to such a company, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It may earn a profit, if it uses the profit for its objects.",
+     "truth": true,
+     "why": "The Act asks that it **apply** its profits and other income to its objects. It does not forbid it to earn."
+    },
+    {
+     "label": "2",
+     "text": "It may pay its members a small dividend, if the Government agrees.",
+     "truth": false,
+     "why": "A dividend is **ruled out**. The Government gives the licence only to a company that prohibits it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Objects; profits are applied in promoting the objects; prohibition of any dividend; registration without the word \"Limited\".",
+    "basis": "Companies Act, 2013 (indiacode.gov.in), section 8(1)",
+    "quote": "intends to prohibit the payment of any dividend to its members"
+   },
+   {
+    "claim": "Societies are registered under the Act of 1860.",
+    "basis": "Societies Registration Act, 1860 (indiacode.gov.in)"
+   }
+  ]
+ },
+ {
+  "id": "n30-107",
+  "round": 2,
+  "point": "30.2",
+  "plan": "p30-108",
+  "idea": "A Citizen's Charter is two-sided: it states what the office promises and also what it expects from the citizen.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Consider the following:\n\n1. The services of the office, with the time limits for them\n\n2. How and where a user can complain\n\n3. What the office expects from the users\n\nWhich of the above belong in the Citizen's Charter of a Government office in India?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A charter is a declaration with two sides: the office says what it **will do** and what the user should **bring along**, such as complete papers.\n\n- **Item 1: a part.** A promise without a **time limit** cannot be checked.\n- **Item 2: a part.** The guidelines want the charter to describe the **grievance redress** and the way to it.\n- **Item 3: a part.** This is a special feature of the **Indian** charters. The British model did not have it.\n\nThe guidelines also ask for the vision and mission of the office and for a word on whom it serves.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "Which of the above belong in the Citizen's Charter of a Government office in India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The services of the office, with the time limits for them",
+     "truth": true,
+     "why": "A promise without a **time limit** cannot be checked."
+    },
+    {
+     "label": "2",
+     "text": "How and where a user can complain",
+     "truth": true,
+     "why": "The guidelines want the charter to describe the **grievance redress** and the way to it."
+    },
+    {
+     "label": "3",
+     "text": "What the office expects from the users",
+     "truth": true,
+     "why": "This is a special feature of the **Indian** charters. The British model did not have it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Elements of a charter: vision and mission, business transacted, clients, services and time limits, grievance redress and how to access it, expectations from the clients.",
+    "basis": "Centre for Good Governance, Citizen's Charters - A Handbook, chapters 1 to 3, https://cgg.gov.in/wp-content/uploads/2017/07/Citizen-Charter-Handbook.pdf"
+   },
+   {
+    "claim": "The Indian charter has the additional component of expectations from the clients.",
+    "basis": "Centre for Good Governance, Citizen's Charters - A Handbook, chapter 1, https://cgg.gov.in/wp-content/uploads/2017/07/Citizen-Charter-Handbook.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-108",
+  "round": 2,
+  "point": "30.4",
+  "plan": "p30-102",
+  "idea": "Social audit is no longer a matter of the rural jobs law alone: the laws on food security and on persons with disabilities ask for it too.",
+  "note": "k30-4",
+  "asOf": "2026-12-26",
+  "stem": "In a social audit a programme is checked with the help of the people for whom it is meant. Consider the following Acts of Parliament:\n\n1. Rights of Persons with Disabilities Act, 2016\n\n2. National Food Security Act, 2013\n\n3. Right of Children to Free and Compulsory Education Act, 2009\n\n4. Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025\n\nHow many of the above Acts expressly ask for a social audit?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The social audit became known through the law on rural jobs. Since then Parliament has written it into **other laws** on welfare too.\n\n- **Act 1: asks for it.** Section 48 asks for a social audit of all general schemes that involve persons with disabilities.\n- **Act 2: asks for it.** Section 28 asks for periodic social audits of **fair price shops** and the distribution system.\n- **Act 3: does not ask for it.** Here parents watch the school through a **School Management Committee**. The Act does not speak of a social audit.\n- **Act 4: asks for it.** Section 20 gives the social audit of all works to the **Gram Sabha**.\n\nThe one who does the audit differs: the Gram Sabha for rural jobs, a local authority or another authorised body for food, the Government itself for persons with disabilities.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In a social audit a programme is checked with the help of the people for whom it is meant. Consider the following Acts of Parliament:",
+   "ask": "How many of the above Acts expressly ask for a social audit?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Rights of Persons with Disabilities Act, 2016",
+     "truth": true,
+     "why": "Section 48 asks for a social audit of all general schemes that involve persons with disabilities."
+    },
+    {
+     "label": "2",
+     "text": "National Food Security Act, 2013",
+     "truth": true,
+     "why": "Section 28 asks for periodic social audits of **fair price shops** and the distribution system."
+    },
+    {
+     "label": "3",
+     "text": "Right of Children to Free and Compulsory Education Act, 2009",
+     "truth": false,
+     "why": "Here parents watch the school through a **School Management Committee**. The Act does not speak of a social audit."
+    },
+    {
+     "label": "4",
+     "text": "Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025",
+     "truth": true,
+     "why": "Section 20 gives the social audit of all works to the **Gram Sabha**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Social audit of general schemes and programmes involving persons with disabilities, by the appropriate Government.",
+    "basis": "Rights of Persons with Disabilities Act, 2016 (indiacode.gov.in), section 48",
+    "quote": "The appropriate Government shall undertake social audit of all general schemes and programmes involving the persons with disabilities"
+   },
+   {
+    "claim": "Periodic social audits on fair price shops, by every local authority or another authorised authority or body.",
+    "basis": "National Food Security Act, 2013 (indiacode.gov.in), section 28(1)",
+    "quote": "periodic social audits on the functioning of fair price shops"
+   },
+   {
+    "claim": "School Management Committee.",
+    "basis": "Right of Children to Free and Compulsory Education Act, 2009 (indiacode.gov.in), section 21"
+   },
+   {
+    "claim": "Regular social audits by the Gram Sabha.",
+    "basis": "Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025 (indiacode.gov.in), section 20(2)"
+   }
+  ]
+ },
+ {
+  "id": "n30-110",
+  "round": 2,
+  "point": "30.1",
+  "plan": "p30-104",
+  "idea": "Subsidiarity: a task should be done at the lowest level that can do it, and go up only when that level cannot.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The Second Administrative Reforms Commission wanted local government to follow the principle of 'subsidiarity'. Which one of the following is an application of this principle?",
+  "options": {
+   "a": "The State Government pays the Panchayats a subsidy for each task that they take over from it.",
+   "b": "A village looks after its own wells, and only the dam that serves many villages is left to the State.",
+   "c": "A Panchayat may repair a road only after the District Collector has approved the plan.",
+   "d": "Where a State law and a central law on water differ, the central law has to be followed."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Subsidiarity means: a task is done **as close to the citizens as possible**. It goes to the next higher level only if the lower one **cannot** do it, for example because it needs large works or special knowledge.\n\nIt has nothing to do with a 'subsidy' (a). The need for approval from above (c) is the opposite: control from the top. The rule in (d) is about repugnancy, that is, a conflict of laws under Article 254.\n\nThe same idea stands behind the 73rd and 74th Amendments, which brought Panchayats and Municipalities into the Constitution.",
+  "facts": [
+   {
+    "claim": "Functions shall be carried out closest to citizens at the smallest unit of governance possible and delegated upwards only when the local unit cannot perform the task.",
+    "basis": "Second Administrative Reforms Commission, 12th Report, paragraphs 2.2.1 to 2.2.3, https://delhihighcourt.nic.in/files/reports/12.pdf",
+    "quote": "functions shall be carried out closest to citizens at the smallest unit of governance possible and delegated upwards only when the local unit cannot perform the task"
+   },
+   {
+    "claim": "Repugnancy between central and State laws.",
+    "basis": "Constitution of India (legislative.gov.in), Article 254(1)",
+    "quote": "shall prevail and the law made by the Legislature of the State shall, to the extent of the repugnancy, be void"
+   }
+  ]
+ },
+ {
+  "id": "n30-111",
+  "round": 2,
+  "point": "30.3",
+  "plan": "p30-115",
+  "idea": "The national portal for grievances is open to all, but some matters are kept out, and an unhappy citizen can appeal.",
+  "note": "t30-1",
+  "asOf": "2026-12-26",
+  "stem": "With reference to CPGRAMS, the online portal of the Union Government for public grievances, consider the following statements:\n\n1. It does not take up a matter that is before a court.\n\n2. A request for information under the Right to Information Act, 2005 can also be filed there.\n\n3. A citizen who is not satisfied with the result can appeal through the portal.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The portal is for complaints about **services of public offices**. It does not take the place of courts, of the information law or of the service rules.\n\n- **Statement 1: correct.** Matters that are **sub judice** stay with the court.\n- **Statement 2: not correct.** Such matters are **kept out**. That Act has its own road, with officers, time limits and Commissions.\n- **Statement 3: correct.** After the case is closed he can rate the answer. If he rates it \"Poor\", the way to an **appeal** opens.\n\nSo Government servants cannot use it for their own service matters, unless they have already tried all the prescribed channels. The Government charges no fee.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to CPGRAMS, the online portal of the Union Government for public grievances, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It does not take up a matter that is before a court.",
+     "truth": true,
+     "why": "Matters that are **sub judice** stay with the court."
+    },
+    {
+     "label": "2",
+     "text": "A request for information under the Right to Information Act, 2005 can also be filed there.",
+     "truth": false,
+     "why": "Such matters are **kept out**. That Act has its own road, with officers, time limits and Commissions."
+    },
+    {
+     "label": "3",
+     "text": "A citizen who is not satisfied with the result can appeal through the portal.",
+     "truth": true,
+     "why": "After the case is closed he can rate the answer. If he rates it \"Poor\", the way to an **appeal** opens."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Not taken up: matters under the Right to Information Act, matters before courts, religious matters, service matters of Government employees unless the prescribed channels are exhausted; no fee; appeal after a feedback of \"Poor\".",
+    "basis": "Centralised Public Grievance Redress and Monitoring System, official page, https://pgportal.gov.in/"
+   }
+  ]
+ },
+ {
+  "id": "n30-112",
+  "round": 2,
+  "point": "30.2",
+  "plan": "p30-111",
+  "idea": "Four tools by which offices are made to serve better, each with its own method.",
+  "note": "k30-7",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following pairs on tools that are to make public offices serve the citizens better:\n\n|  | Tool | How it works |\n| --- | --- | --- |\n| 1. | Citizen Report Card | Users of public services rate them in a survey. |\n| 2. | Citizen's Charter | An office declares the standards of its own services. |\n| 3. | Sevottam | Citizens vote on the budget of their city. |\n| 4. | Social audit | The people concerned help to measure what a programme has achieved. |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Ask **who judges**: the office itself, the users, the people concerned, or an assessor with a fixed model.\n\n- **Pair 1: correct.** It became known through the **surveys in Bengaluru** from 1994 on.\n- **Pair 2: correct.** Here the office speaks first, and the citizen can measure it by its word.\n- **Pair 3: not correct.** Sevottam is a **model to assess and improve** the service of an office: its charter, its handling of complaints and its ability to deliver.\n- **Pair 4: correct.** The Commission describes it as the **engagement of the stakeholders** in this measuring.\n\nVoting on a city's money is called participatory budgeting. The word Sevottam joins the Hindi words for service and excellent.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs on tools that are to make public offices serve the citizens better:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Citizen Report Card – Users of public services rate them in a survey.",
+     "truth": true,
+     "why": "It became known through the **surveys in Bengaluru** from 1994 on."
+    },
+    {
+     "label": "2",
+     "text": "Citizen's Charter – An office declares the standards of its own services.",
+     "truth": true,
+     "why": "Here the office speaks first, and the citizen can measure it by its word."
+    },
+    {
+     "label": "3",
+     "text": "Sevottam – Citizens vote on the budget of their city.",
+     "truth": false,
+     "why": "Sevottam is a **model to assess and improve** the service of an office: its charter, its handling of complaints and its ability to deliver."
+    },
+    {
+     "label": "4",
+     "text": "Social audit – The people concerned help to measure what a programme has achieved.",
+     "truth": true,
+     "why": "The Commission describes it as the **engagement of the stakeholders** in this measuring."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Tool",
+    "How it works"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Citizen Report Cards of 1994, 1999 and 2003 in Bengaluru: surveys on how satisfactory the services were from the users' perspective.",
+    "basis": "Second Administrative Reforms Commission, 12th Report, chapter 5, box on Citizen Report Cards, https://delhihighcourt.nic.in/files/reports/12.pdf"
+   },
+   {
+    "claim": "Charter: commitments of the organisation on its services.",
+    "basis": "Second Administrative Reforms Commission, 12th Report, chapter 4, https://delhihighcourt.nic.in/files/reports/12.pdf"
+   },
+   {
+    "claim": "Sevottam: assessment and improvement framework with three modules.",
+    "basis": "Second Administrative Reforms Commission, 12th Report, paragraphs 4.7.1 and 4.7.2, https://delhihighcourt.nic.in/files/reports/12.pdf"
+   },
+   {
+    "claim": "Social audit: engagement of the stakeholders in measuring the achievement of objectives.",
+    "basis": "Second Administrative Reforms Commission, 12th Report, paragraph 5.6.2, https://delhihighcourt.nic.in/files/reports/12.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n30-501",
+  "round": 2,
+  "point": "30.3",
+  "plan": "p30-501",
+  "idea": "NeVA makes the Legislatures of the States and Union territories digital, which join by a memorandum of understanding; the two Houses of Parliament are outside it; its portal is open to citizens.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the National e-Vidhan Application (NeVA), consider the following statements:\n\n1. The Legislature of a State joins the project by signing a memorandum of understanding.\n\n2. The project also turns the Lok Sabha and the Rajya Sabha into digital Houses.\n\n3. Citizens can see papers of the Legislatures on its public portal and have the text translated.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "NeVA moves the work of the Legislatures of the **States and Union territories** from paper to a **digital platform**. The business of the House is then handled electronically.\n\n- **Statement 1: correct.** By July 2026, 33 of the 37 Legislatures of the States and Union territories had signed one.\n- **Statement 2: not correct.** The Government told Parliament in July 2026 that the two Houses are **outside the scope** of the project.\n- **Statement 3: correct.** The portal shows papers of the Houses in real time. The language tool **Bhashini** translates its text.\n\nOlder notes may say that the application serves Parliament too. Here the official answer of 27 July 2026 counts.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National e-Vidhan Application (NeVA), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Legislature of a State joins the project by signing a memorandum of understanding.",
+     "truth": true,
+     "why": "By July 2026, 33 of the 37 Legislatures of the States and Union territories had signed one."
+    },
+    {
+     "label": "2",
+     "text": "The project also turns the Lok Sabha and the Rajya Sabha into digital Houses.",
+     "truth": false,
+     "why": "The Government told Parliament in July 2026 that the two Houses are **outside the scope** of the project."
+    },
+    {
+     "label": "3",
+     "text": "Citizens can see papers of the Legislatures on its public portal and have the text translated.",
+     "truth": true,
+     "why": "The portal shows papers of the Houses in real time. The language tool **Bhashini** translates its text."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "33 out of the 37 State and Union territory Legislatures have signed Memoranda of Understanding for the implementation of NeVA",
+    "basis": "Press Information Bureau, Ministry of Parliamentary Affairs, 27 July 2026, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289882"
+   },
+   {
+    "claim": "The digitalisation of the two Houses of Parliament is outside the scope of the NeVA project",
+    "basis": "Press Information Bureau, Ministry of Parliamentary Affairs, 27 July 2026, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289882"
+   },
+   {
+    "claim": "The public portal of NeVA provides real-time access to legislative documents; integration with BHASHINI has enabled text-to-text translation of public portal content",
+    "basis": "Press Information Bureau, Ministry of Parliamentary Affairs, 27 July 2026, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289882"
+   },
+   {
+    "claim": "The application processes the business of the House electronically and has reduced the use of paper",
+    "basis": "Press Information Bureau, Ministry of Parliamentary Affairs, 27 July 2026, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289882"
+   }
+  ]
+ },
+ {
+  "id": "n30-801",
+  "round": 2,
+  "point": "30.5",
+  "plan": "p30-802",
+  "idea": "A self-help group is a small informal circle that saves and lends among its members: it need not be registered and has no board under Part IX-B, which is about co-operative societies; small loans under the rural livelihoods mission need no security.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the self-help groups of women in the villages of India, consider the following statements:\n\n1. Such a group can work without being registered under any law.\n\n2. Under Part IX-B of the Constitution, such a group has to have an elected board.\n\n3. For a small loan to such a group under the National Rural Livelihoods Mission, the bank is not to ask for security.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A self-help group rests on **trust** among people who know one another. A co-operative society is a **registered** body with rules laid down by law.\n\n- **Statement 1: correct.** The rules of the Reserve Bank for the banks speak of **registered and unregistered** groups.\n- **Statement 2: not correct.** Part IX-B is about **co-operative societies**. They are registered under a law on such societies, and their members elect a board.\n- **Statement 3: correct.** The Reserve Bank has told the banks so. They look instead at how the group works: regular meetings, saving, lending and repayment.\n\nA federation is a larger body made of many self-help groups. It may be registered under the law of its State.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the self-help groups of women in the villages of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Such a group can work without being registered under any law.",
+     "truth": true,
+     "why": "The rules of the Reserve Bank for the banks speak of **registered and unregistered** groups."
+    },
+    {
+     "label": "2",
+     "text": "Under Part IX-B of the Constitution, such a group has to have an elected board.",
+     "truth": false,
+     "why": "Part IX-B is about **co-operative societies**. They are registered under a law on such societies, and their members elect a board."
+    },
+    {
+     "label": "3",
+     "text": "For a small loan to such a group under the National Rural Livelihoods Mission, the bank is not to ask for security.",
+     "truth": true,
+     "why": "The Reserve Bank has told the banks so. They look instead at how the group works: regular meetings, saving, lending and repayment."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Self-help groups, registered or unregistered, that promote the saving habit among their members can open savings accounts with banks",
+    "basis": "Reserve Bank of India, Master Circular on the SHG-Bank Linkage Programme, https://www.rbi.org.in/Scripts/BS_ViewMasCirculardetails.aspx?id=12805"
+   },
+   {
+    "claim": "For loans to groups up to the limit named there, no collateral and no margin will be obtained",
+    "basis": "Reserve Bank of India, Master Circular on the National Rural Livelihoods Mission, 1 April 2025, https://www.rbi.org.in/Scripts/BS_ViewMasCirculardetails.aspx?id=12806, paragraph 7.3.6"
+   },
+   {
+    "claim": "A good group holds regular meetings, saves regularly, lends among its members, repays in time and keeps its books",
+    "basis": "Reserve Bank of India, Master Circular on the National Rural Livelihoods Mission, 1 April 2025, https://www.rbi.org.in/Scripts/BS_ViewMasCirculardetails.aspx?id=12806, paragraphs 3 and 7.3.1"
+   },
+   {
+    "claim": "Federations of self-help groups may be registered under the Acts of their States",
+    "basis": "Reserve Bank of India, Master Circular on the National Rural Livelihoods Mission, 1 April 2025, https://www.rbi.org.in/Scripts/BS_ViewMasCirculardetails.aspx?id=12806, paragraph 2.3"
+   },
+   {
+    "claim": "A co-operative society is a registered body",
+    "basis": "Constitution of India (legislative.gov.in), Article 243ZH(c)",
+    "quote": "registered under any law relating to co-operative societies"
+   },
+   {
+    "claim": "The board of a co-operative society is elected",
+    "basis": "Constitution of India (legislative.gov.in), Article 243ZK(1)",
+    "quote": "the election of a board shall be conducted before the expiry of the term"
+   }
+  ]
+ }
+]

@@ -1,0 +1,2413 @@
+[
+ {
+  "id": "n14-1",
+  "point": "14.8",
+  "stem": "In a State, the Minister for Mines cancels a scheme on his own. The matter has never been considered by the Council of Ministers. The Governor writes to the Chief Minister about it. In this context, consider the following statements:\n\n1. If the Governor so requires, the Chief Minister must place the matter before the Council of Ministers.\n\n2. Article 167 also lets the Governor set aside the decision of the Minister himself.\n\n3. If the Governor calls for information about the scheme, the Chief Minister must furnish it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Article 167 gives the Governor a right **to know** and a right **to have a matter considered by the Council**. It does not give him a right to decide.\n\n- **Statement 1: correct.** Article 167(c) makes this a **duty of the Chief Minister** when one Minister has decided and the Council has not considered the matter.\n- **Statement 2: not correct.** Article 167 gives the Governor no such power. He can only have the matter **considered by the Council**.\n- **Statement 3: correct.** Article 167(b) covers information on the administration of the affairs of the State.\n\nArticle 78 puts the same three duties on the Prime Minister towards the President.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In a State, the Minister for Mines cancels a scheme on his own. The matter has never been considered by the Council of Ministers. The Governor writes to the Chief Minister about it. In this context, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If the Governor so requires, the Chief Minister must place the matter before the Council of Ministers.",
+     "truth": true,
+     "why": "Article 167(c) makes this a **duty of the Chief Minister** when one Minister has decided and the Council has not considered the matter."
+    },
+    {
+     "label": "2",
+     "text": "Article 167 also lets the Governor set aside the decision of the Minister himself.",
+     "truth": false,
+     "why": "Article 167 gives the Governor no such power. He can only have the matter **considered by the Council**."
+    },
+    {
+     "label": "3",
+     "text": "If the Governor calls for information about the scheme, the Chief Minister must furnish it.",
+     "truth": true,
+     "why": "Article 167(b) covers information on the administration of the affairs of the State."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The matter decided by one Minister is submitted to the Council if the Governor so requires.",
+    "basis": "Constitution of India (legislative.gov.in), Article 167",
+    "quote": "if the Governor so requires, to submit for the consideration of the Council of Ministers any matter"
+   },
+   {
+    "claim": "The Chief Minister furnishes the information the Governor calls for.",
+    "basis": "Constitution of India (legislative.gov.in), Article 167",
+    "quote": "to furnish such information relating to the administration of the affairs of the State"
+   },
+   {
+    "claim": "The Prime Minister has the same duty.",
+    "basis": "Constitution of India (legislative.gov.in), Article 78",
+    "quote": "if the President so requires, to submit for the consideration of the Council of Ministers any matter"
+   }
+  ]
+ },
+ {
+  "id": "n14-2",
+  "point": "14.5",
+  "stem": "Consider the following comparison of the provisions of the Constitution on Ministers:\n\n|  | Point | Union Ministers | State Ministers |\n| --- | --- | --- | --- |\n| 1. | Who administers the oath of office | The President | The Governor |\n| 2. | Whose law fixes their salaries | Parliament | The State Legislature |\n| 3. | Smallest number of Ministers allowed, with the head of the Council | Not laid down | Twelve |\n| 4. | Whether a Minister for tribal welfare is required | No | Yes, in every State with a Scheduled Area |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "Only three rows",
+   "d": "All four rows"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Articles 75 and 164 run side by side. Look for the few points where the State has something **extra**: the minimum of twelve, and the tribal welfare Minister in named States.\n\n- **Row 1: correct.** Article 75(4) and Article 164(3) say so.\n- **Row 2: correct.** Article 75(6) and Article 164(5) say so.\n- **Row 3: correct.** Article 164(1A) fixes this minimum for a **State**. Article 75(1A) has only the ceiling of 15%.\n- **Row 4: not correct.** Article 164(1) names only **four States**: Chhattisgarh, Jharkhand, Madhya Pradesh and Odisha.\n\nBihar was in the list until the 94th Amendment (2006) replaced it with Chhattisgarh and Jharkhand.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following comparison of the provisions of the Constitution on Ministers:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Who administers the oath of office – The President – The Governor",
+     "truth": true,
+     "why": "Article 75(4) and Article 164(3) say so."
+    },
+    {
+     "label": "2",
+     "text": "Whose law fixes their salaries – Parliament – The State Legislature",
+     "truth": true,
+     "why": "Article 75(6) and Article 164(5) say so."
+    },
+    {
+     "label": "3",
+     "text": "Smallest number of Ministers allowed, with the head of the Council – Not laid down – Twelve",
+     "truth": true,
+     "why": "Article 164(1A) fixes this minimum for a **State**. Article 75(1A) has only the ceiling of 15%."
+    },
+    {
+     "label": "4",
+     "text": "Whether a Minister for tribal welfare is required – No – Yes, in every State with a Scheduled Area",
+     "truth": false,
+     "why": "Article 164(1) names only **four States**: Chhattisgarh, Jharkhand, Madhya Pradesh and Odisha."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Point",
+    "Union Ministers",
+    "State Ministers"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The President administers the oath to Union Ministers.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75",
+    "quote": "the President shall administer to him the oaths of office and of secrecy"
+   },
+   {
+    "claim": "The Governor administers the oath to State Ministers.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164",
+    "quote": "the Governor shall administer to him the oaths of office and of secrecy"
+   },
+   {
+    "claim": "Parliament fixes the salaries of Union Ministers.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75",
+    "quote": "such as Parliament may from time to time by law determine"
+   },
+   {
+    "claim": "The State Legislature fixes the salaries of State Ministers.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164",
+    "quote": "such as the Legislature of the State may from time to time by law determine"
+   },
+   {
+    "claim": "The number of Ministers in a State is not less than twelve.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164",
+    "quote": "the number of Ministers, including the Chief Minister in a State shall not be less than twelve"
+   },
+   {
+    "claim": "A tribal welfare Minister is required in the named States.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164",
+    "quote": "there shall be a Minister in charge of tribal welfare"
+   }
+  ]
+ },
+ {
+  "id": "n14-3",
+  "point": "14.5",
+  "stem": "A member of a Legislative Assembly is disqualified for defection under the Tenth Schedule. In this context, consider the following statements:\n\n1. He cannot be appointed a Minister in the State until his term as a member would have ended or until he is elected again, whichever is earlier.\n\n2. He can still be appointed a Minister for up to six months, because a person who is not a member of the Legislature can be a Minister for that time.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Without Article 164(1B), a defector could lose his seat and come back at once as a Minister. The 91st Amendment closed this door.\n\n- **Statement 1: correct.** Article 164(1B), added by the 91st Amendment, says so.\n- **Statement 2: not correct.** The bar in Article 164(1B) is on the **appointment** itself. The six months of Article 164(4) are for a person who is free to be appointed.\n\nArticle 75(1B) has the same bar for Union Ministers. Article 361B bars such a person from any remunerative political post for the same period.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A member of a Legislative Assembly is disqualified for defection under the Tenth Schedule. In this context, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "He cannot be appointed a Minister in the State until his term as a member would have ended or until he is elected again, whichever is earlier.",
+     "truth": true,
+     "why": "Article 164(1B), added by the 91st Amendment, says so."
+    },
+    {
+     "label": "2",
+     "text": "He can still be appointed a Minister for up to six months, because a person who is not a member of the Legislature can be a Minister for that time.",
+     "truth": false,
+     "why": "The bar in Article 164(1B) is on the **appointment** itself. The six months of Article 164(4) are for a person who is free to be appointed."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A member disqualified under paragraph 2 of the Tenth Schedule is also disqualified to be appointed a Minister.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164",
+    "quote": "shall also be disqualified to be appointed as a Minister under clause (1) for duration of the period"
+   },
+   {
+    "claim": "The bar ends with the term or with a new election, whichever is earlier.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164",
+    "quote": "till the date on which he is declared elected, whichever is earlier"
+   },
+   {
+    "claim": "A non-member ceases to be a Minister after six consecutive months.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164",
+    "quote": "A Minister who for any period of six consecutive months is not a member of the Legislature of the State"
+   },
+   {
+    "claim": "Such a member is also barred from a remunerative political post.",
+    "basis": "Constitution of India (legislative.gov.in), Article 361B",
+    "quote": "shall also be disqualified to hold any remunerative political post for duration of the period"
+   }
+  ]
+ },
+ {
+  "id": "n14-4",
+  "point": "14.6",
+  "stem": "With reference to the responsibility of Ministers in the Union Government, consider the following statements:\n\n1. The Constitution makes the Council of Ministers collectively responsible to both Houses of Parliament.\n\n2. A Minister holds office during the pleasure of the President.\n\n3. Under the principle of collective responsibility, whatever a Minister says about the affairs of the State is treated in law as a statement of the Government.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There is only one correct statement.",
+   "c": "There are two correct statements, that include statement 2.",
+   "d": "There is no correct statement."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Collective responsibility is owed **by the Council to the Lok Sabha**. It does not make the Council answer in law for every word of one Minister.\n\n- **Statement 1: not correct.** Article 75(3) names only the **House of the People**, the Lok Sabha.\n- **Statement 2: correct.** Article 75(2) says so. This is the base of **individual** responsibility: a single Minister can be made to go on the advice of the Prime Minister.\n- **Statement 3: not correct.** In Kaushal Kishor (2023) the Supreme Court held, by four judges to one, that such a statement **cannot be attributed** to the Government by this principle.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the responsibility of Ministers in the Union Government, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Constitution makes the Council of Ministers collectively responsible to both Houses of Parliament.",
+     "truth": false,
+     "why": "Article 75(3) names only the **House of the People**, the Lok Sabha."
+    },
+    {
+     "label": "2",
+     "text": "A Minister holds office during the pleasure of the President.",
+     "truth": true,
+     "why": "Article 75(2) says so. This is the base of **individual** responsibility: a single Minister can be made to go on the advice of the Prime Minister."
+    },
+    {
+     "label": "3",
+     "text": "Under the principle of collective responsibility, whatever a Minister says about the affairs of the State is treated in law as a statement of the Government.",
+     "truth": false,
+     "why": "In Kaushal Kishor (2023) the Supreme Court held, by four judges to one, that such a statement **cannot be attributed** to the Government by this principle."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "count": 1
+    },
+    "c": {
+     "2": true,
+     "count": 2
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Council is collectively responsible to the House of the People.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75",
+    "quote": "The Council of Ministers shall be collectively responsible to the House of the People"
+   },
+   {
+    "claim": "Ministers hold office during the pleasure of the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75",
+    "quote": "The Ministers shall hold office during the pleasure of the President"
+   },
+   {
+    "claim": "A Minister's statement cannot be attributed vicariously to the Government by invoking collective responsibility.",
+    "basis": "Kaushal Kishor v State of Uttar Pradesh (3 January 2023), https://www.scobserver.in/wp-content/uploads/2021/10/27156_2016_3_1501_40744_Judgement_03-Jan-2023.pdf"
+   },
+   {
+    "claim": "The President acts on the advice given to him.",
+    "basis": "Constitution of India (legislative.gov.in), Article 74",
+    "quote": "who shall, in the exercise of his functions, act in accordance with such advice"
+   }
+  ]
+ },
+ {
+  "id": "n14-5",
+  "point": "14.3",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Prime Minister's Office (PMO), consider the following statements:\n\n1. It gives secretarial assistance to the Cabinet and its Committees.\n\n2. The only work given to it by the Allocation of Business Rules is secretarial assistance to the Prime Minister.\n\n3. The business of the Cabinet Secretariat is always deemed to have been allotted to the Prime Minister.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two offices serve the head of the Government: the **PMO** serves the **Prime Minister**, the **Cabinet Secretariat** serves the **Cabinet**.\n\n- **Statement 1: not correct.** That is the work of the **Cabinet Secretariat**.\n- **Statement 2: correct.** The entry for the PMO in these Rules has this one line and nothing more.\n- **Statement 3: correct.** Rule 4(1) of the same Rules says so. The Cabinet Secretariat is therefore separate from the PMO, but the Prime Minister is in charge of both.\n\nNeither is named in the Constitution. They rest on rules that the President makes under Article 77(3).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Prime Minister's Office (PMO), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It gives secretarial assistance to the Cabinet and its Committees.",
+     "truth": false,
+     "why": "That is the work of the **Cabinet Secretariat**."
+    },
+    {
+     "label": "2",
+     "text": "The only work given to it by the Allocation of Business Rules is secretarial assistance to the Prime Minister.",
+     "truth": true,
+     "why": "The entry for the PMO in these Rules has this one line and nothing more."
+    },
+    {
+     "label": "3",
+     "text": "The business of the Cabinet Secretariat is always deemed to have been allotted to the Prime Minister.",
+     "truth": true,
+     "why": "Rule 4(1) of the same Rules says so. The Cabinet Secretariat is therefore separate from the PMO, but the Prime Minister is in charge of both."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The PMO provides secretarial assistance to the Prime Minister.",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf (Second Schedule, Prime Minister's Office)"
+   },
+   {
+    "claim": "The Cabinet Secretariat gives secretarial assistance to the Cabinet and Cabinet Committees, and deals with the Rules of Business.",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf (Second Schedule, Cabinet Secretariat)"
+   },
+   {
+    "claim": "The business of the Cabinet Secretariat is deemed to be allotted to the Prime Minister.",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf (rule 4(1))"
+   },
+   {
+    "claim": "The President makes the rules for the allocation of business.",
+    "basis": "Constitution of India (legislative.gov.in), Article 77",
+    "quote": "for the allocation among Ministers of the said business"
+   }
+  ]
+ },
+ {
+  "id": "n14-6",
+  "point": "14.8",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nAn order of the Government of India issued in the name of the President is valid only if the President has personally approved it.\n\n**Statement II:**  \nThe Constitution requires all executive action of the Government of India to be expressed to be taken in the name of the President.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The **name** on the order is the President's, but the **decision** is normally taken by the Minister in charge or the Cabinet, under rules made by the President.\n\n- **Statement I: not correct.** Orders are authenticated in the way laid down in rules. If this is done, a court cannot be asked to hold the order invalid because **the President did not make it** (Article 77(2)).\n- **Statement II: correct.** Article 77(1) says so.\n\nArticle 166 has the same rule for the States, with the Governor's name.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An order of the Government of India issued in the name of the President is valid only if the President has personally approved it.",
+     "truth": false,
+     "why": "Orders are authenticated in the way laid down in rules. If this is done, a court cannot be asked to hold the order invalid because **the President did not make it** (Article 77(2))."
+    },
+    {
+     "label": "2",
+     "text": "The Constitution requires all executive action of the Government of India to be expressed to be taken in the name of the President.",
+     "truth": true,
+     "why": "Article 77(1) says so."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Executive action is expressed to be taken in the name of the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 77",
+    "quote": "All executive action of the Government of India shall be expressed to be taken in the name of the President"
+   },
+   {
+    "claim": "An authenticated order cannot be questioned on the ground that the President did not make it.",
+    "basis": "Constitution of India (legislative.gov.in), Article 77",
+    "quote": "shall not be called in question on the ground that it is not an order or instrument made or executed by the President"
+   },
+   {
+    "claim": "Business allotted to a department is disposed of by or under the direction of the Minister in charge.",
+    "basis": "Government of India (Transaction of Business) Rules, 1961, https://cabsec.gov.in/report_document/transactionofbusinessrulescomplete/completeaobrules/english/1_Upload_3983.pdf (rule 3)"
+   },
+   {
+    "claim": "In a State, action is expressed in the name of the Governor.",
+    "basis": "Constitution of India (legislative.gov.in), Article 166",
+    "quote": "expressed to be taken in the name of the Governor"
+   }
+  ]
+ },
+ {
+  "id": "n14-7",
+  "point": "14.4",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Prime Minister's National Relief Fund (PMNRF) and the PM CARES Fund, consider the following statements:\n\n1. The PMNRF was set up to help persons displaced from Pakistan.\n\n2. The PM CARES Fund was created by an Act of Parliament.\n\n3. Neither Fund receives budgetary support.\n\n4. The Prime Minister is the ex officio Chairman of the PM CARES Fund.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Both Funds are led by the Prime Minister, but **neither comes from the Constitution or an Act**, and neither is fed by the Budget.\n\n- **Statement 1: correct.** It was set up with public contributions after an appeal by Prime Minister Nehru in **January 1948**.\n- **Statement 2: not correct.** It is a **public charitable trust**. Its trust deed was registered in March 2020.\n- **Statement 3: correct.** Both live on voluntary contributions.\n- **Statement 4: correct.** The Ministers of Defence, Home Affairs and Finance are ex officio trustees.\n\nThe PMNRF refuses money that comes from government budgets or from the balance sheets of public sector undertakings.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Prime Minister's National Relief Fund (PMNRF) and the PM CARES Fund, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The PMNRF was set up to help persons displaced from Pakistan.",
+     "truth": true,
+     "why": "It was set up with public contributions after an appeal by Prime Minister Nehru in **January 1948**."
+    },
+    {
+     "label": "2",
+     "text": "The PM CARES Fund was created by an Act of Parliament.",
+     "truth": false,
+     "why": "It is a **public charitable trust**. Its trust deed was registered in March 2020."
+    },
+    {
+     "label": "3",
+     "text": "Neither Fund receives budgetary support.",
+     "truth": true,
+     "why": "Both live on voluntary contributions."
+    },
+    {
+     "label": "4",
+     "text": "The Prime Minister is the ex officio Chairman of the PM CARES Fund.",
+     "truth": true,
+     "why": "The Ministers of Defence, Home Affairs and Finance are ex officio trustees."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The PMNRF was set up on an appeal of January 1948 to assist displaced persons from Pakistan; it gets no budgetary support.",
+    "basis": "https://pmnrf.gov.in/en/about"
+   },
+   {
+    "claim": "The PM CARES Fund is a public charitable trust; the Prime Minister is ex officio Chairman; three Ministers are ex officio trustees; it gets no budgetary support.",
+    "basis": "https://www.pmcares.gov.in/en/web/page/about_us"
+   }
+  ]
+ },
+ {
+  "id": "n14-8",
+  "point": "14.1",
+  "stem": "In the parliamentary system as it is practised in India, which one of the following is the effect on the Council of Ministers if the Prime Minister dies in office?",
+  "options": {
+   "a": "The whole Council comes to an end with his death.",
+   "b": "The senior-most Cabinet Minister becomes the Prime Minister without a new appointment.",
+   "c": "The Council continues until the Lok Sabha passes a motion of no confidence.",
+   "d": "Only a vacancy arises, which the President fills on the advice of the other Ministers."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Council of Ministers cannot exist without the Prime Minister: his **death or resignation dissolves it**. No Article says so in these words. It follows from Article 74, which speaks of a Council \"with the Prime Minister at the head\", and from Article 75, by which the others are appointed on his advice.\n\nNo Article makes a senior Minister the Prime Minister by himself, so (b) fails: the President has to appoint one. After the deaths of Prime Ministers in 1964 and 1966, Gulzarilal Nanda was **sworn in** as Prime Minister. For (c), no motion is needed. Option (d) describes the death of **any other Minister**, which leaves only a vacancy; and it is the Prime Minister who advises the President on Ministers.",
+  "facts": [
+   {
+    "claim": "The death or resignation of the Prime Minister dissolves the Council; that of another Minister creates only a vacancy; the Council cannot exist without the Prime Minister.",
+    "basis": "NCERT, Class XI, Indian Constitution at Work, chapter 4 (Executive)"
+   },
+   {
+    "claim": "Gulzarilal Nanda was sworn in as Prime Minister on 27 May 1964 and on 11 January 1966, after the deaths of two Prime Ministers.",
+    "basis": "Prime Minister's Office, former Prime Ministers, https://www.pmindia.gov.in/en/former_pm/shri-gulzari-lal-nanda-2/"
+   },
+   {
+    "claim": "The Council has the Prime Minister at the head.",
+    "basis": "Constitution of India (legislative.gov.in), Article 74",
+    "quote": "a Council of Ministers with the Prime Minister at the head"
+   },
+   {
+    "claim": "Other Ministers are appointed on the advice of the Prime Minister.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75",
+    "quote": "the other Ministers shall be appointed by the President on the advice of the Prime Minister"
+   }
+  ]
+ },
+ {
+  "id": "n14-9",
+  "point": "14.2",
+  "stem": "With reference to what the Constitution lays down about the Prime Minister and the Chief Ministers, consider the following statements:\n\n1. The Prime Minister must be a member of the Lok Sabha.\n\n2. The President must appoint the leader of the largest party in the Lok Sabha as Prime Minister.\n\n3. A Chief Minister is elected by the Legislative Assembly and then sworn in by the Governor.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 3.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Constitution says very little about how a Prime Minister or Chief Minister is chosen. Most of what we expect is **convention**.\n\n- **Statement 1: not correct.** A Minister needs to be a member of **either House** of Parliament, and even that only within six months (Article 75(5)).\n- **Statement 2: not correct.** Article 75(1) says only that the President appoints the Prime Minister. The choice follows from Article 75(3): the Council must have the **confidence of the Lok Sabha**.\n- **Statement 3: not correct.** Article 164(1) says that the Chief Minister \"shall be **appointed by the Governor**\". The Assembly holds no election for the office. It elects its Speaker.\n\nIn a State with a Legislative Council, a member of the Council can be Chief Minister.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to what the Constitution lays down about the Prime Minister and the Chief Ministers, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Prime Minister must be a member of the Lok Sabha.",
+     "truth": false,
+     "why": "A Minister needs to be a member of **either House** of Parliament, and even that only within six months (Article 75(5))."
+    },
+    {
+     "label": "2",
+     "text": "The President must appoint the leader of the largest party in the Lok Sabha as Prime Minister.",
+     "truth": false,
+     "why": "Article 75(1) says only that the President appoints the Prime Minister. The choice follows from Article 75(3): the Council must have the **confidence of the Lok Sabha**."
+    },
+    {
+     "label": "3",
+     "text": "A Chief Minister is elected by the Legislative Assembly and then sworn in by the Governor.",
+     "truth": false,
+     "why": "Article 164(1) says that the Chief Minister \"shall be **appointed by the Governor**\". The Assembly holds no election for the office. It elects its Speaker."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The President appoints the Prime Minister.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75",
+    "quote": "The Prime Minister shall be appointed by the President"
+   },
+   {
+    "claim": "A Minister must be a member of either House within six months.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75",
+    "quote": "six consecutive months is not a member of either House of Parliament"
+   },
+   {
+    "claim": "The Governor appoints the Chief Minister.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164",
+    "quote": "The Chief Minister shall be appointed by the Governor"
+   },
+   {
+    "claim": "A State Minister must be a member of the Legislature (either House) within six months.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164",
+    "quote": "six consecutive months is not a member of the Legislature of the State"
+   },
+   {
+    "claim": "The Assembly chooses its Speaker.",
+    "basis": "Constitution of India (legislative.gov.in), Article 178",
+    "quote": "choose two members of the Assembly to be respectively Speaker and Deputy Speaker"
+   },
+   {
+    "claim": "The Council is collectively responsible to the House of the People.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75",
+    "quote": "collectively responsible to the House of the People"
+   }
+  ]
+ },
+ {
+  "id": "n14-10",
+  "point": "14.8",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Government of India (Transaction of Business) Rules, consider the following statements:\n\n1. They are made by the President under the Constitution, and not by Parliament.\n\n2. The Prime Minister may permit a departure from them in any case.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "These Rules decide **who decides**: the Minister in charge, a Cabinet Committee, the Cabinet, the Prime Minister or the President.\n\n- **Statement 1: correct.** Article 77(3) gives the President the power to make rules for the transaction and the allocation of business.\n- **Statement 2: correct.** Rule 12 lets him permit or condone a departure \"to the extent he deems necessary\".\n\nTheir twin is the Allocation of Business Rules, which say **which department** does what. Both date from 1961.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Government of India (Transaction of Business) Rules, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "They are made by the President under the Constitution, and not by Parliament.",
+     "truth": true,
+     "why": "Article 77(3) gives the President the power to make rules for the transaction and the allocation of business."
+    },
+    {
+     "label": "2",
+     "text": "The Prime Minister may permit a departure from them in any case.",
+     "truth": true,
+     "why": "Rule 12 lets him permit or condone a departure \"to the extent he deems necessary\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The President makes rules for the transaction and allocation of business.",
+    "basis": "Constitution of India (legislative.gov.in), Article 77",
+    "quote": "The President shall make rules for the more convenient transaction of the business of the Government of India"
+   },
+   {
+    "claim": "The Prime Minister may permit or condone a departure from the rules.",
+    "basis": "Government of India (Transaction of Business) Rules, 1961, https://cabsec.gov.in/report_document/transactionofbusinessrulescomplete/completeaobrules/english/1_Upload_3983.pdf (rule 12)"
+   },
+   {
+    "claim": "The two sets of Rules date from 1961.",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n14-101",
+  "round": 2,
+  "point": "14.1",
+  "plan": "p14-112",
+  "idea": "The advice to prorogue or dissolve the House binds the Governor only as long as the majority behind it is real.",
+  "note": null,
+  "stem": "With reference to the advice of a Chief Minister to prorogue or dissolve the Legislative Assembly, as explained by the Supreme Court in *Nabam Rebia* (2016), consider the following statements:\n\n1. The Governor may refuse his advice to prorogue whenever he thinks that the House still has work to do.\n\n2. While a motion of no-confidence is pending, the Governor need not accept his advice to prorogue.\n\n3. Even after losing a floor test, he can oblige the Governor to dissolve the House.\n\n4. In ordinary circumstances, his advice to dissolve the House binds the Governor as long as he has a majority.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 and 4 only",
+   "b": "1 and 3 only",
+   "c": "1, 2 and 4 only",
+   "d": "2, 3 and 4 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The advice binds as long as the majority behind it is **real**. Whether the moment is well chosen is for the Ministry to judge, not for the Governor.\n\n- **Statement 1: not correct.** As long as the Ministry has the confidence of the House, the Governor summons and prorogues **on its advice** (Article 174).\n- **Statement 2: correct.** The Governor may ask him to **face the motion** first.\n- **Statement 3: not correct.** The Governor may then act **without his advice**. He may first see whether another government can be formed.\n- **Statement 4: correct.** As long as the Ministry has the confidence of the House, the Governor also dissolves the House only **on its advice**.\n\nOnly when the Ministry has **lost the confidence of the House** may he act under Article 174 on his own.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the advice of a Chief Minister to prorogue or dissolve the Legislative Assembly, as explained by the Supreme Court in *Nabam Rebia* (2016), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Governor may refuse his advice to prorogue whenever he thinks that the House still has work to do.",
+     "truth": false,
+     "why": "As long as the Ministry has the confidence of the House, the Governor summons and prorogues **on its advice** (Article 174)."
+    },
+    {
+     "label": "2",
+     "text": "While a motion of no-confidence is pending, the Governor need not accept his advice to prorogue.",
+     "truth": true,
+     "why": "The Governor may ask him to **face the motion** first."
+    },
+    {
+     "label": "3",
+     "text": "Even after losing a floor test, he can oblige the Governor to dissolve the House.",
+     "truth": false,
+     "why": "The Governor may then act **without his advice**. He may first see whether another government can be formed."
+    },
+    {
+     "label": "4",
+     "text": "In ordinary circumstances, his advice to dissolve the House binds the Governor as long as he has a majority.",
+     "truth": true,
+     "why": "As long as the Ministry has the confidence of the House, the Governor also dissolves the House only **on its advice**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Governor may suggest another date for summoning or proroguing the House, but the final decision rests with the Chief Minister or the Cabinet, as long as the Government has its majority.",
+    "basis": "Nabam Rebia and Bamang Felix v. Deputy Speaker, Arunachal Pradesh Legislative Assembly (13 July 2016), https://www.scobserver.in/wp-content/uploads/2021/10/Nabam-Rebia-judgment.pdf , paragraph 152"
+   },
+   {
+    "claim": "With a no-confidence motion pending, the Governor need not accept the advice to prorogue or dissolve.",
+    "basis": "Nabam Rebia and Bamang Felix v. Deputy Speaker, Arunachal Pradesh Legislative Assembly (13 July 2016), https://www.scobserver.in/wp-content/uploads/2021/10/Nabam-Rebia-judgment.pdf , paragraph 152"
+   },
+   {
+    "claim": "In ordinary circumstances, while the Ministry has the confidence of the House, the powers under Article 174 (to summon, prorogue and dissolve) are used on its advice; after it has lost a floor test, the Governor may act on his own.",
+    "basis": "Nabam Rebia and Bamang Felix v. Deputy Speaker, Arunachal Pradesh Legislative Assembly (13 July 2016), https://www.scobserver.in/wp-content/uploads/2021/10/Nabam-Rebia-judgment.pdf , paragraph 153"
+   },
+   {
+    "claim": "The Governor is bound by the decision of a Chief Minister with a majority to dissolve the House; if he has no majority, the Governor can try to see if an alternate government can be formed.",
+    "basis": "Commission on Centre-State Relations (Punchhi Commission), report, volume II, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/volume2.pdf , paragraph 4.5.04"
+   },
+   {
+    "claim": "The Governor prorogues and dissolves.",
+    "basis": "Constitution of India (legislative.gov.in), Article 174(2)",
+    "quote": "The Governor may from time to time"
+   }
+  ]
+ },
+ {
+  "id": "n14-102",
+  "round": 2,
+  "point": "14.8",
+  "plan": "p14-107",
+  "idea": "When two Ministries cannot agree on a case that touches both, no order may be issued until the case is decided by or under the authority of the Cabinet.",
+  "note": "k14-5",
+  "asOf": "2026-12-26",
+  "stem": "The Ministry of Tourism wants to open an island to foreign visitors. The Ministry of Defence objects, because there is a naval base nearby. Neither of them gives way.\n\nWhat do the Government of India (Transaction of Business) Rules, 1961 provide for such a case, which concerns two Ministries?",
+  "options": {
+   "a": "The Ministry of Tourism may issue the order, because the case began there.",
+   "b": "No order may be issued until the case is decided by or under the authority of the Cabinet.",
+   "c": "The Prime Minister's Office settles the case, and its decision takes the place of a Cabinet decision.",
+   "d": "The Cabinet Secretary hears both Ministries, and his decision binds them both."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "When a case concerns more than one department, no decision may be taken and no order issued until **all of them have concurred**. If they do not agree, the case is decided **by or under the authority of the Cabinet**.\n\nIt does not matter in which Ministry the case began, so (a) is wrong. The Rules give the decision neither to the Prime Minister's Office nor to the Cabinet Secretary, who are there to give secretarial help. A case counts as one of several departments already when a decision in one of them is **likely to affect** the business of another.",
+  "facts": [
+   {
+    "claim": "When the subject of a case concerns more than one department, no decision is taken or order issued until all have concurred or, failing this, a decision has been taken by or under the authority of the Cabinet.",
+    "basis": "Government of India (Transaction of Business) Rules, 1961 (as amended to 13 January 2025), https://cabsec.gov.in/report_document/transactionofbusinessrulescomplete/completeaobrules/english/1_Upload_3983.pdf , rule 4(1)"
+   },
+   {
+    "claim": "A case in which a decision in one department is likely to affect the business of another counts as concerning more than one department.",
+    "basis": "Government of India (Transaction of Business) Rules, 1961 (as amended to 13 January 2025), https://cabsec.gov.in/report_document/transactionofbusinessrulescomplete/completeaobrules/english/1_Upload_3983.pdf , rule 4(1), Explanation"
+   },
+   {
+    "claim": "The Second Schedule lists cases in which Ministers differ and a Cabinet decision is desired.",
+    "basis": "Government of India (Transaction of Business) Rules, 1961 (as amended to 13 January 2025), https://cabsec.gov.in/report_document/transactionofbusinessrulescomplete/completeaobrules/english/1_Upload_3983.pdf , Second Schedule, entry (l)"
+   }
+  ]
+ },
+ {
+  "id": "n14-103",
+  "round": 2,
+  "point": "14.6",
+  "plan": "p14-105",
+  "idea": "Collective responsibility is a political duty towards the House: it makes Ministers share the blame, but it is no shield in court for one of them.",
+  "note": "k14-2",
+  "stem": "With reference to the collective responsibility of Ministers, as explained by the Supreme Court of India, consider the following statements:\n\n1. A Minister shares the political responsibility for a decision of another Minister in which he had no part.\n\n2. As the responsibility is collective, one Minister alone cannot be made answerable in court for an unlawful act in office.\n\n3. The protection that Article 361 gives to the President also covers an order that a Minister passes in the President's name.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 2.",
+   "c": "There is no correct statement.",
+   "d": "There is only one correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Collective responsibility is **essentially a political idea**. Towards the House the Ministers stand and fall together. In court each of them answers for himself.\n\n- **Statement 1: correct.** This is the object of the principle: all share the responsibility for acts that come from their **collective will**.\n- **Statement 2: not correct.** Ministers are answerable to the courts for the legality of their acts, in their **individual capacity**.\n- **Statement 3: not correct.** The Court refused to extend it to such orders. It protects the President, not the Minister who decided.\n\nIts text is in Article 75(3) for the Union and in Article 164(2) for a State.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the collective responsibility of Ministers, as explained by the Supreme Court of India, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Minister shares the political responsibility for a decision of another Minister in which he had no part.",
+     "truth": true,
+     "why": "This is the object of the principle: all share the responsibility for acts that come from their **collective will**."
+    },
+    {
+     "label": "2",
+     "text": "As the responsibility is collective, one Minister alone cannot be made answerable in court for an unlawful act in office.",
+     "truth": false,
+     "why": "Ministers are answerable to the courts for the legality of their acts, in their **individual capacity**."
+    },
+    {
+     "label": "3",
+     "text": "The protection that Article 361 gives to the President also covers an order that a Minister passes in the President's name.",
+     "truth": false,
+     "why": "The Court refused to extend it to such orders. It protects the President, not the Minister who decided."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "2": true,
+     "count": 2
+    },
+    "c": {
+     "count": 0
+    },
+    "d": {
+     "count": 1
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The whole body of Ministers is vicariously responsible for acts of the others that are referable to their collective volition, even if an individual is not personally responsible.",
+    "basis": "Kaushal Kishor v. State of Uttar Pradesh (3 January 2023), https://www.scobserver.in/wp-content/uploads/2021/10/27156_2016_3_1501_40744_Judgement_03-Jan-2023.pdf , paragraph 113, quoting State of Karnataka v. Union of India (1977)"
+   },
+   {
+    "claim": "The concept is essentially a political concept; Ministers may be held civilly and criminally liable in their individual capacities.",
+    "basis": "Kaushal Kishor v. State of Uttar Pradesh (3 January 2023), https://www.scobserver.in/wp-content/uploads/2021/10/27156_2016_3_1501_40744_Judgement_03-Jan-2023.pdf , paragraphs 122 and 124, quoting Common Cause v. Union of India (1999)"
+   },
+   {
+    "claim": "The immunity of the President under Article 361 cannot be extended to orders passed in his name under Article 77.",
+    "basis": "Kaushal Kishor v. State of Uttar Pradesh (3 January 2023), https://www.scobserver.in/wp-content/uploads/2021/10/27156_2016_3_1501_40744_Judgement_03-Jan-2023.pdf , paragraph 122, on Common Cause v. Union of India (1999)"
+   },
+   {
+    "claim": "The Council of Ministers is collectively responsible to the Lok Sabha.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(3)",
+    "quote": "The Council of Ministers shall be collectively responsible to the House of the People"
+   },
+   {
+    "claim": "The same rule for a State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164(2)",
+    "quote": "The Council of Ministers shall be collectively responsible to the Legislative Assembly of the State"
+   }
+  ]
+ },
+ {
+  "id": "n14-104",
+  "round": 2,
+  "point": "14.5",
+  "plan": "p14-104",
+  "idea": "The largest possible Council of Ministers is worked out from different rules: 15 per cent of the members the Lok Sabha has, 15 per cent of the Assembly but with room for twelve in a small State, 10 per cent in Delhi.",
+  "note": "k14-1",
+  "asOf": "2026-12-26",
+  "stem": "The Constitution of India limits the number of Ministers, the Prime Minister or Chief Minister included. Consider the following information:\n\n|  | Government | Strength of the legislature | Largest number of Ministers allowed |\n| --- | --- | --- | --- |\n| 1. | A State | Legislative Assembly of 60 members | 9 |\n| 2. | The Union | Lok Sabha of 543 members | 81 |\n| 3. | Delhi | Legislative Assembly of 70 members | 7 |\n| 4. | A State | Legislative Assembly of 240 and Legislative Council of 60 members | 36 |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "Only three rows",
+   "d": "All four rows"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Ask three things: per cent of **which House**, what per cent, and whether the minimum of **twelve** for a State applies.\n\n**What changed after the book:** since December 2026 the Constitution allows a Lok Sabha of up to 850 members. The limit is counted on the members the House has, so with 543 it is still 81.\n\n- **Row 1: not correct.** Fifteen per cent of 60 is 9, but the number in a State must **not be less than twelve**. So twelve are allowed, and even required.\n- **Row 2: correct.** Fifteen per cent of 543 is 81.45, so the 82nd Minister would be over the limit.\n- **Row 3: correct.** For Delhi Article 239AA sets a limit of its own: **ten per cent** of the Assembly.\n- **Row 4: correct.** Only the **Assembly** is counted. Fifteen per cent of 240 is 36.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "The Constitution of India limits the number of Ministers, the Prime Minister or Chief Minister included. Consider the following information:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A State – Legislative Assembly of 60 members – 9",
+     "truth": false,
+     "why": "Fifteen per cent of 60 is 9, but the number in a State must **not be less than twelve**. So twelve are allowed, and even required."
+    },
+    {
+     "label": "2",
+     "text": "The Union – Lok Sabha of 543 members – 81",
+     "truth": true,
+     "why": "Fifteen per cent of 543 is 81.45, so the 82nd Minister would be over the limit."
+    },
+    {
+     "label": "3",
+     "text": "Delhi – Legislative Assembly of 70 members – 7",
+     "truth": true,
+     "why": "For Delhi Article 239AA sets a limit of its own: **ten per cent** of the Assembly."
+    },
+    {
+     "label": "4",
+     "text": "A State – Legislative Assembly of 240 and Legislative Council of 60 members – 36",
+     "truth": true,
+     "why": "Only the **Assembly** is counted. Fifteen per cent of 240 is 36."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Government",
+    "Strength of the legislature",
+    "Largest number of Ministers allowed"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Union: not more than fifteen per cent of the members of the Lok Sabha.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(1A)",
+    "quote": "shall not exceed fifteen per cent. of the total number of members of the House of the People"
+   },
+   {
+    "claim": "State: fifteen per cent of the Legislative Assembly.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164(1A)",
+    "quote": "shall not exceed fifteen per cent. of the total number of members of the Legislative Assembly of that State"
+   },
+   {
+    "claim": "State: not less than twelve.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164(1A), first proviso",
+    "quote": "in a State shall not be less than twelve"
+   },
+   {
+    "claim": "Delhi: ten per cent.",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AA(4)",
+    "quote": "There shall be a Council of Ministers consisting of not more than ten"
+   },
+   {
+    "claim": "The ceiling of the Lok Sabha is now 850; the House still has 543 elected seats.",
+    "basis": "Article 81 as amended in December 2026, https://egazette.gov.in/WriteReadData/2026/278682.pdf ; https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"
+   }
+  ]
+ },
+ {
+  "id": "n14-105",
+  "round": 2,
+  "point": "14.2",
+  "plan": "p14-101",
+  "idea": "A member of the Lok Sabha who is sworn in as Chief Minister does not lose the seat in Parliament by the oath: Article 101 bites only when she becomes a member of the State Legislature.",
+  "note": null,
+  "stem": "'L', a member of the Lok Sabha, is sworn in as Chief Minister of a State. She is not a member of the State Legislature.\n\nWhat is her position in the Lok Sabha until she is elected to the State Legislature?",
+  "options": {
+   "a": "Her seat fell vacant on the day of her oath as Chief Minister.",
+   "b": "She keeps the seat and may speak in the House, but she has no vote in it.",
+   "c": "She keeps the seat and may both speak and vote in the House.",
+   "d": "She is disqualified, because a Chief Minister holds an office of profit under a State."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The oath as Chief Minister does not touch her seat in Parliament. Article 101 forbids membership of **two legislatures**, and she is still a member of one only. So she is a full member of the Lok Sabha, with a vote.\n\nOption (b) mixes her up with a Minister of the Union who is **not** a member of a House: he may speak there but not vote (Article 88). Option (d) forgets the Explanation in Article 102: a Minister of the Union or of a State does not hold an office of profit by reason of being a Minister. She needs a seat in the State Legislature **within six months**. When she has won it, her seat in Parliament falls vacant after a fixed time, unless she has first given up the State seat.",
+  "facts": [
+   {
+    "claim": "Nobody can be a member both of Parliament and of a House of a State Legislature; the seat in Parliament falls vacant after a fixed period.",
+    "basis": "Constitution of India (legislative.gov.in), Article 101(2)",
+    "quote": "No person shall be a member both of Parliament and of a House of"
+   },
+   {
+    "claim": "A Minister does not hold an office of profit.",
+    "basis": "Constitution of India (legislative.gov.in), Article 102(1), Explanation",
+    "quote": "by reason only that he is a Minister either for the Union or for such State"
+   },
+   {
+    "claim": "A Minister of a State needs a seat in the State Legislature within six months.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164(4)",
+    "quote": "is not a member of the Legislature of the State shall at the expiration of that period"
+   },
+   {
+    "claim": "A Union Minister may speak in either House but does not get a vote by this Article.",
+    "basis": "Constitution of India (legislative.gov.in), Article 88",
+    "quote": "but shall not by virtue of this article be entitled to vote"
+   }
+  ]
+ },
+ {
+  "id": "n14-106",
+  "round": 2,
+  "point": "14.8",
+  "plan": "p14-115",
+  "idea": "The rule on authentication closes one door only: nobody can say that the Governor did not make a properly signed order, but the order can still be attacked as unlawful, and the Cabinet answers for it.",
+  "note": "k14-5",
+  "stem": "The rules of business of a State leave certain cases to a senior official. In such a case he passes an order in the name of the Governor, signed as the rules prescribe. Consider the following statements about this order:\n\n1. It cannot be attacked in court on the ground that the Governor did not make it.\n\n2. A court cannot examine whether it breaks a law, because it carries the name of the Governor.\n\n3. The Cabinet does not have to answer for it to the legislature, because no Minister saw the file.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "No Council of Ministers can look into every file. So the Constitution lets the Governor make rules of business, and these may name an **official** for a particular function. His decision is then an act of the Government.\n\n- **Statement 1: correct.** Article 166(2) closes **this one ground** once the order is signed in the prescribed way.\n- **Statement 2: not correct.** Article 166 protects the order only against the objection that the Governor did not make it. Its **legality** can be examined like that of any other act of the Government.\n- **Statement 3: not correct.** The Cabinet is responsible to the legislature for **every action taken in any Ministry**.\n\nFor the Union the same rule stands in Article 77(2).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The rules of business of a State leave certain cases to a senior official. In such a case he passes an order in the name of the Governor, signed as the rules prescribe. Consider the following statements about this order:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It cannot be attacked in court on the ground that the Governor did not make it.",
+     "truth": true,
+     "why": "Article 166(2) closes **this one ground** once the order is signed in the prescribed way."
+    },
+    {
+     "label": "2",
+     "text": "A court cannot examine whether it breaks a law, because it carries the name of the Governor.",
+     "truth": false,
+     "why": "Article 166 protects the order only against the objection that the Governor did not make it. Its **legality** can be examined like that of any other act of the Government."
+    },
+    {
+     "label": "3",
+     "text": "The Cabinet does not have to answer for it to the legislature, because no Minister saw the file.",
+     "truth": false,
+     "why": "The Cabinet is responsible to the legislature for **every action taken in any Ministry**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A duly authenticated order cannot be questioned on the ground that the Governor did not make it.",
+    "basis": "Constitution of India (legislative.gov.in), Article 166(2)",
+    "quote": "shall not be called in question on the ground that it is not an order or instrument made or executed by the Governor"
+   },
+   {
+    "claim": "Under the rules of business a particular official may be designated to discharge a particular function; the Cabinet is responsible to the legislature for every action taken in any of the Ministries.",
+    "basis": "A. Sanjeevi Naidu v. State of Madras (1970), quoted in U.N.R. Rao v. Indira Gandhi (17 March 1971), https://indiankanoon.org/doc/494666/ "
+   },
+   {
+    "claim": "Ministers and servants of the Government are subject to the judicial review of the courts for the legality of their actions.",
+    "basis": "Kaushal Kishor v. State of Uttar Pradesh (3 January 2023), https://www.scobserver.in/wp-content/uploads/2021/10/27156_2016_3_1501_40744_Judgement_03-Jan-2023.pdf , paragraph 124, quoting Common Cause v. Union of India (1999)"
+   },
+   {
+    "claim": "The same rule for the Union.",
+    "basis": "Constitution of India (legislative.gov.in), Article 77(2)",
+    "quote": "shall not be called in question on the ground that it is not an order or instrument made or executed by the President"
+   }
+  ]
+ },
+ {
+  "id": "n14-107",
+  "round": 2,
+  "point": "14.1",
+  "plan": "p14-116",
+  "idea": "The ways in which a Prime Minister's office comes to an end: loss of the confidence of the Lok Sabha or six months without a seat in Parliament, but not a defeat in the Rajya Sabha and not the dissolution of the Lok Sabha.",
+  "note": "k14-7",
+  "stem": "Consider the following events in the term of a Prime Minister of India:\n\n1. The Rajya Sabha rejects the Motion of Thanks on the Address of the President.\n\n2. The Lok Sabha passes a motion of no-confidence in the Council of Ministers.\n\n3. The President dissolves the Lok Sabha two years before the end of its term.\n\n4. For six months in a row the Prime Minister has not been a member of either House of Parliament.\n\nHow many of the above oblige the Prime Minister to leave office?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The office hangs on two threads: the **confidence of the Lok Sabha** and a **seat in Parliament**, in either House.\n\n- **Event 1: he may stay.** The Council of Ministers is responsible to the **Lok Sabha** alone. A defeat in the Rajya Sabha does not oblige it to go.\n- **Event 2: he has to go.** A Ministry that loses the confidence of the Lok Sabha is **obliged to resign**.\n- **Event 3: he may stay.** The Supreme Court held in 1971 that a Prime Minister may stay in office after the dissolution. The President cannot act without a Council of Ministers.\n- **Event 4: he has to go.** He then ceases to be a Minister under Article 75(5).\n\nThe text says that Ministers hold office during the pleasure of the President. But he acts on advice, so he does not remove a Prime Minister who has a majority.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following events in the term of a Prime Minister of India:",
+   "ask": "How many of the above oblige the Prime Minister to leave office?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Rajya Sabha rejects the Motion of Thanks on the Address of the President.",
+     "truth": false,
+     "why": "The Council of Ministers is responsible to the **Lok Sabha** alone. A defeat in the Rajya Sabha does not oblige it to go."
+    },
+    {
+     "label": "2",
+     "text": "The Lok Sabha passes a motion of no-confidence in the Council of Ministers.",
+     "truth": true,
+     "why": "A Ministry that loses the confidence of the Lok Sabha is **obliged to resign**."
+    },
+    {
+     "label": "3",
+     "text": "The President dissolves the Lok Sabha two years before the end of its term.",
+     "truth": false,
+     "why": "The Supreme Court held in 1971 that a Prime Minister may stay in office after the dissolution. The President cannot act without a Council of Ministers."
+    },
+    {
+     "label": "4",
+     "text": "For six months in a row the Prime Minister has not been a member of either House of Parliament.",
+     "truth": true,
+     "why": "He then ceases to be a Minister under Article 75(5)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Council is responsible to the Lok Sabha.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(3)",
+    "quote": "The Council of Ministers shall be collectively responsible to the House of the People"
+   },
+   {
+    "claim": "A Ministry which loses the confidence of the Lok Sabha is obliged to resign.",
+    "basis": "NCERT, Indian Constitution at Work (Class XI), chapter 4 (Executive)"
+   },
+   {
+    "claim": "Article 75(3) does not make a Prime Minister go when the Lok Sabha is dissolved; Article 74(1) is mandatory.",
+    "basis": "U.N.R. Rao v. Indira Gandhi (17 March 1971), https://indiankanoon.org/doc/494666/ "
+   },
+   {
+    "claim": "Six consecutive months without a seat end the office.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(5)",
+    "quote": "A Minister who for any period of six consecutive months is not a member of either House of Parliament"
+   },
+   {
+    "claim": "Ministers hold office during the pleasure of the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(2)",
+    "quote": "The Ministers shall hold office during the pleasure of the President"
+   }
+  ]
+ },
+ {
+  "id": "n14-108",
+  "round": 2,
+  "point": "14.7",
+  "plan": "p14-124",
+  "idea": "A Minister of State who was not at the Cabinet meeting is bound by its decision all the same, because the Constitution makes the Council of Ministers, not the Cabinet, collectively responsible.",
+  "note": "k14-2",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA Minister of State who was not called to a Cabinet meeting may criticise its decision in public and stay in office.\n\n**Statement II:**  \nThe Constitution makes the Council of Ministers, and not only the Cabinet, collectively responsible to the Lok Sabha.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The Cabinet is the small group that takes the main decisions. The Council of Ministers is the whole team, with Ministers of State and Deputy Ministers. The **whole team** carries the responsibility.\n\n- **Statement I: not correct.** The decision binds **every member of the Council**, of whatever rank. He must accept it or resign.\n- **Statement II: correct.** Article 75(3) speaks of the **Council of Ministers**. It does not name the Cabinet at all.\n\nSo Statement II is the very reason why Statement I is wrong. The Constitution mentions the Union Cabinet in Article 352, on a National Emergency.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Minister of State who was not called to a Cabinet meeting may criticise its decision in public and stay in office.",
+     "truth": false,
+     "why": "The decision binds **every member of the Council**, of whatever rank. He must accept it or resign."
+    },
+    {
+     "label": "2",
+     "text": "The Constitution makes the Council of Ministers, and not only the Cabinet, collectively responsible to the Lok Sabha.",
+     "truth": true,
+     "why": "Article 75(3) speaks of the **Council of Ministers**. It does not name the Cabinet at all."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Council of Ministers is collectively responsible.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(3)",
+    "quote": "The Council of Ministers shall be collectively responsible to the House of the People"
+   },
+   {
+    "claim": "A Minister who does not agree with a decision of the Cabinet must accept it or resign; it is binding on all Ministers.",
+    "basis": "NCERT, Indian Constitution at Work (Class XI), chapter 4 (Executive)"
+   },
+   {
+    "claim": "Article 352 explains the Union Cabinet.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(3)",
+    "quote": "the Council consisting of the Prime Minister and other Ministers of Cabinet rank"
+   }
+  ]
+ },
+ {
+  "id": "n14-109",
+  "round": 2,
+  "point": "14.2",
+  "plan": "p14-113",
+  "idea": "The six months are a bridge for a person who is qualified but not yet a member; they do not help one whom the law bars from being elected, even if the majority of the Assembly wants him as Chief Minister.",
+  "note": "k14-3",
+  "stem": "The majority party in a Legislative Assembly elects 'R', who is not a member of the House, as its leader. R has been sentenced to three years in prison. His appeal is pending, and his conviction has not been stayed. In the light of *B.R. Kapur v. State of Tamil Nadu* (2001), consider the following statements:\n\n1. The Governor has to appoint him Chief Minister, because the majority has chosen him.\n\n2. He may be Chief Minister for up to six months while his appeal is heard.\n\n3. If he is appointed all the same, his right to the office can be challenged by a petition for quo warranto.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A Minister without a seat must be **qualified** for the legislature (Article 173) and not **disqualified** (Article 191) on the day he is appointed. A sentence of two years or more disqualifies from the date of the conviction.\n\n- **Statement 1: not correct.** The Governor **must decline**. He cannot do anything that is contrary to the Constitution, even if the majority party asks for it.\n- **Statement 2: not correct.** The six months of Article 164(4) are for a person who **can stand for election**. The law bars R from it.\n- **Statement 3: correct.** The act of the Governor gives him **no better right** to the office than the law does.\n\nIn the words of the Court, the will of the people as expressed through the majority party prevails only if it is in accord with the Constitution.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The majority party in a Legislative Assembly elects 'R', who is not a member of the House, as its leader. R has been sentenced to three years in prison. His appeal is pending, and his conviction has not been stayed. In the light of *B.R. Kapur v. State of Tamil Nadu* (2001), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Governor has to appoint him Chief Minister, because the majority has chosen him.",
+     "truth": false,
+     "why": "The Governor **must decline**. He cannot do anything that is contrary to the Constitution, even if the majority party asks for it."
+    },
+    {
+     "label": "2",
+     "text": "He may be Chief Minister for up to six months while his appeal is heard.",
+     "truth": false,
+     "why": "The six months of Article 164(4) are for a person who **can stand for election**. The law bars R from it."
+    },
+    {
+     "label": "3",
+     "text": "If he is appointed all the same, his right to the office can be challenged by a petition for quo warranto.",
+     "truth": true,
+     "why": "The act of the Governor gives him **no better right** to the office than the law does."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A Minister who is not a member must satisfy Article 173 and must not be disqualified under Article 191 on the date of his appointment.",
+    "basis": "B.R. Kapur v. State of Tamil Nadu (21 September 2001), https://api.sci.gov.in/jonew/judis/17995.pdf , judgment of Bharucha J."
+   },
+   {
+    "claim": "The Governor must decline to appoint a person who is not qualified or is disqualified; if he does appoint him, the authority of the appointee can be challenged in quo warranto proceedings, and the appointment gives no higher right.",
+    "basis": "B.R. Kapur v. State of Tamil Nadu (21 September 2001), https://api.sci.gov.in/jonew/judis/17995.pdf , judgment of Bharucha J."
+   },
+   {
+    "claim": "A person convicted and sentenced to not less than two years cannot be appointed Chief Minister under Article 164(1) read with (4).",
+    "basis": "B.R. Kapur v. State of Tamil Nadu (21 September 2001), https://api.sci.gov.in/jonew/judis/17995.pdf , conclusion"
+   },
+   {
+    "claim": "A sentence of not less than two years disqualifies from the date of the conviction.",
+    "basis": "Representation of the People Act, 1951, section 8(3)"
+   },
+   {
+    "claim": "The six months.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164(4)",
+    "quote": "A Minister who for any period of six consecutive months is not a member of the Legislature of the State"
+   }
+  ]
+ },
+ {
+  "id": "n14-110",
+  "round": 2,
+  "point": "14.8",
+  "plan": "p14-118",
+  "idea": "The Allocation of Business Rules give the constitutional subjects to Ministries one would not guess: Governors to Home, High Court Judges to Law and Justice, Scheduled Areas to Tribal Affairs, the Election Commission to Law and Justice.",
+  "note": "k14-5",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Government of India (Allocation of Business) Rules, 1961, consider the following pairs:\n\n|  | Subject | Ministry that deals with it |\n| --- | --- | --- |\n| 1. | Appointment and resignation of Governors | Ministry of Home Affairs |\n| 2. | Scheduled Areas | Ministry of Home Affairs |\n| 3. | Elections to Parliament, and the Election Commission | Ministry of Parliamentary Affairs |\n| 4. | Appointment of the Judges of the High Courts | Ministry of Law and Justice |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 and 4 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 4 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "These Rules answer one question: **which Ministry deals with a subject**. The President made them under Article 77(3) and can change them without Parliament.\n\n- **Pair 1: correct.** This is an entry of the **Department of Home**. The same department deals with State Bills that Governors reserve for the President.\n- **Pair 2: not correct.** Scheduled Areas belong to the **Ministry of Tribal Affairs**.\n- **Pair 3: not correct.** They belong to the Legislative Department in the **Ministry of Law and Justice**.\n- **Pair 4: correct.** The **Department of Justice** in this Ministry deals with it.\n\nThat a Ministry handles the papers does not mean that it decides alone. A Judge of a High Court, for example, is appointed by the President after the consultation that Article 217 requires.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "With reference to the Government of India (Allocation of Business) Rules, 1961, consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Appointment and resignation of Governors – Ministry of Home Affairs",
+     "truth": true,
+     "why": "This is an entry of the **Department of Home**. The same department deals with State Bills that Governors reserve for the President."
+    },
+    {
+     "label": "2",
+     "text": "Scheduled Areas – Ministry of Home Affairs",
+     "truth": false,
+     "why": "Scheduled Areas belong to the **Ministry of Tribal Affairs**."
+    },
+    {
+     "label": "3",
+     "text": "Elections to Parliament, and the Election Commission – Ministry of Parliamentary Affairs",
+     "truth": false,
+     "why": "They belong to the Legislative Department in the **Ministry of Law and Justice**."
+    },
+    {
+     "label": "4",
+     "text": "Appointment of the Judges of the High Courts – Ministry of Law and Justice",
+     "truth": true,
+     "why": "The **Department of Justice** in this Ministry deals with it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   },
+   "columns": [
+    "Subject",
+    "Ministry that deals with it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Department of Home: appointment, resignation and removal of Governors; Bills reserved by Governors.",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf , Second Schedule, Ministry of Home Affairs, entries 7 and 9"
+   },
+   {
+    "claim": "Ministry of Tribal Affairs: Scheduled Areas.",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf , Second Schedule, Ministry of Tribal Affairs, entry 6"
+   },
+   {
+    "claim": "Legislative Department: elections to Parliament and the Election Commission.",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf , Second Schedule, Ministry of Law and Justice, Legislative Department, entry 5"
+   },
+   {
+    "claim": "Department of Justice: appointment of Judges of the High Courts.",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf , Second Schedule, Ministry of Law and Justice, Department of Justice, entry 2"
+   },
+   {
+    "claim": "The President makes the rules for the allocation of business.",
+    "basis": "Constitution of India (legislative.gov.in), Article 77(3)",
+    "quote": "for the allocation among Ministers of the said business"
+   }
+  ]
+ },
+ {
+  "id": "n14-111",
+  "round": 2,
+  "point": "14.6",
+  "plan": "p14-119",
+  "idea": "A Governor may call for a floor test only on objective material that the Government has lost its majority; a quarrel inside the ruling party is not enough, and a Chief Minister who resigns instead of facing the House cannot be put back by the Court.",
+  "note": null,
+  "stem": "With reference to the power of a Governor to call for a floor test, as explained in *Subhash Desai v. Principal Secretary, Governor of Maharashtra* (2023), consider the following statements:\n\n1. He may use it to settle a dispute inside the ruling party.\n\n2. He needs objective material that puts the majority of the Government in doubt.\n\n3. If a Chief Minister resigns without facing the test, the Court can still bring his Government back when it finds that the call was not justified.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In a **floor test** the Ministry has to show its majority by a vote in the House. An elected Government is presumed to have this majority. The Governor may put it to the test only for **reasons based on material**, not on his own feeling.\n\n- **Statement 1: not correct.** A floor test cannot be used as a means to settle a dispute **inside a party** or between parts of it.\n- **Statement 2: correct.** Some members had only expressed their **discontent**. They had not said that they were leaving the Government, so this was not enough.\n- **Statement 3: not correct.** The Court found that the call was not justified. But the Chief Minister had **resigned of his own will**, and a court cannot undo such a resignation.\n\nIf the Chief Minister had not resigned, the Court could have considered putting his Government back. As he had, the Court also accepted that the Governor invited a new Chief Minister.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the power of a Governor to call for a floor test, as explained in *Subhash Desai v. Principal Secretary, Governor of Maharashtra* (2023), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "He may use it to settle a dispute inside the ruling party.",
+     "truth": false,
+     "why": "A floor test cannot be used as a means to settle a dispute **inside a party** or between parts of it."
+    },
+    {
+     "label": "2",
+     "text": "He needs objective material that puts the majority of the Government in doubt.",
+     "truth": true,
+     "why": "Some members had only expressed their **discontent**. They had not said that they were leaving the Government, so this was not enough."
+    },
+    {
+     "label": "3",
+     "text": "If a Chief Minister resigns without facing the test, the Court can still bring his Government back when it finds that the call was not justified.",
+     "truth": false,
+     "why": "The Court found that the call was not justified. But the Chief Minister had **resigned of his own will**, and a court cannot undo such a resignation."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A floor test cannot be used as a medium to resolve internal party disputes.",
+    "basis": "Subhash Desai v. Principal Secretary, Governor of Maharashtra (11 May 2023), full text, https://indiankanoon.org/doc/12168609/ , paragraph 188"
+   },
+   {
+    "claim": "The Governor had no objective material; discontent of some members is not sufficient; there is a presumption that an elected government enjoys the confidence of the House.",
+    "basis": "Subhash Desai v. Principal Secretary, Governor of Maharashtra (11 May 2023), full text, https://indiankanoon.org/doc/12168609/ , paragraphs 176, 186 and 193"
+   },
+   {
+    "claim": "The Court cannot quash a resignation that was submitted voluntarily; had the Chief Minister not resigned, it could have considered reinstating his government.",
+    "basis": "Subhash Desai v. Principal Secretary, Governor of Maharashtra (11 May 2023), full text, https://indiankanoon.org/doc/12168609/ , paragraph 194"
+   },
+   {
+    "claim": "The status quo ante cannot be restored because the Chief Minister did not face the floor test and resigned; the Governor was justified in inviting the new Chief Minister.",
+    "basis": "Subhash Desai v. Principal Secretary, Governor of Maharashtra (11 May 2023), [2023] 8 S.C.R. 857, reprinted in https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2025/05/2025050838.pdf , paragraph 206 (h) and (i)"
+   }
+  ]
+ },
+ {
+  "id": "n14-112",
+  "round": 2,
+  "point": "14.5",
+  "plan": "p14-114",
+  "idea": "'Deputy Chief Minister' is only a name for a Minister: the Constitution does not know the post; the holder counts in the limit and does not step up by himself when the Chief Minister goes.",
+  "note": "t14-2",
+  "stem": "With reference to a Deputy Chief Minister of a State, consider the following statements:\n\n1. Article 164 lays down a separate way of appointing him, which differs from that for other Ministers.\n\n2. He is not counted when the limit on the number of Ministers is worked out.\n\n3. When the Chief Minister resigns, he becomes Chief Minister without a new appointment.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There is no correct statement.",
+   "b": "There is only one correct statement.",
+   "c": "There are two correct statements, that include statement 1.",
+   "d": "All three statements are correct."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "In law a Deputy Chief Minister is a **Minister with a title**. The title can show his weight in the party or in a coalition, but it gives him no power under the Constitution.\n\n- **Statement 1: not correct.** Article 164 knows only the **Chief Minister and the other Ministers**. He is appointed like any other Minister, by the Governor on the advice of the Chief Minister.\n- **Statement 2: not correct.** The limit of fifteen per cent covers the **total number of Ministers**, with the Chief Minister. He is one of them.\n- **Statement 3: not correct.** A Chief Minister always has to be **appointed by the Governor**. The Constitution names no successor.\n\nSo the rules for Ministers apply to him in full. For example, he needs a seat in the State Legislature within six months.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a Deputy Chief Minister of a State, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Article 164 lays down a separate way of appointing him, which differs from that for other Ministers.",
+     "truth": false,
+     "why": "Article 164 knows only the **Chief Minister and the other Ministers**. He is appointed like any other Minister, by the Governor on the advice of the Chief Minister."
+    },
+    {
+     "label": "2",
+     "text": "He is not counted when the limit on the number of Ministers is worked out.",
+     "truth": false,
+     "why": "The limit of fifteen per cent covers the **total number of Ministers**, with the Chief Minister. He is one of them."
+    },
+    {
+     "label": "3",
+     "text": "When the Chief Minister resigns, he becomes Chief Minister without a new appointment.",
+     "truth": false,
+     "why": "A Chief Minister always has to be **appointed by the Governor**. The Constitution names no successor."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 0
+    },
+    "b": {
+     "count": 1
+    },
+    "c": {
+     "1": true,
+     "count": 2
+    },
+    "d": {
+     "count": 3
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Governor appoints the Chief Minister, and the other Ministers on his advice.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164(1)",
+    "quote": "be appointed by the Governor and the other Ministers shall be appointed by the Governor on the advice of the Chief Minister"
+   },
+   {
+    "claim": "The limit covers all Ministers.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164(1A)",
+    "quote": "The total number of Ministers, including the Chief Minister, in the Council of Ministers in a State"
+   },
+   {
+    "claim": "A Minister needs a seat in the State Legislature within six months.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164(4)",
+    "quote": "A Minister who for any period of six consecutive months is not a member of the Legislature of the State"
+   }
+  ]
+ },
+ {
+  "id": "n14-115",
+  "round": 2,
+  "point": "14.1",
+  "plan": "p14-111",
+  "idea": "After a hung election the Punchhi Commission puts a pre-poll alliance, treated as one party, before the single largest party, and an alliance formed after the poll comes last; the majority is then proved in the House.",
+  "note": null,
+  "stem": "In an Assembly of 200 members, parties P and Q, which fought the election as an alliance, have 48 and 42 seats. Party R, which fought alone, has 80. The other members have not promised their support to anybody.\n\nAccording to the guidelines of the Punchhi Commission, whom should the Governor call first to form the government?",
+  "options": {
+   "a": "The leader of R, which is the single largest party in the House",
+   "b": "The leader of the alliance of P and Q, which counts as one party",
+   "c": "Nobody, until one side shows that 101 members support it",
+   "d": "The leader of the side that first wins over the small parties"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Commission treats an alliance made **before the election** as one party. Here nobody has a majority. The alliance has 90 members and is the largest group of this kind, so it comes **first** in the order.\n\nThe single largest party that claims to form the government with the support of others comes **second**. Only after it come alliances formed **after** the election. The Constitution itself gives no such order: Article 164(1) only says that the Governor appoints the Chief Minister. Whoever is appointed has to **prove his majority in the House**.",
+  "facts": [
+   {
+    "claim": "A pre-poll alliance should be treated as one political party.",
+    "basis": "Commission on Centre-State Relations (Punchhi Commission), report, volume II, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/volume2.pdf , paragraph 4.5.02 (b)"
+   },
+   {
+    "claim": "Order of preference if nobody has a clear majority: pre-poll alliance commanding the largest number; largest single party with the support of others; post-electoral coalition with all partners in the government; post-electoral alliance with support from outside.",
+    "basis": "Commission on Centre-State Relations (Punchhi Commission), report, volume II, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/volume2.pdf , paragraph 4.5.02 (c)"
+   },
+   {
+    "claim": "The Chief Minister so chosen must prove his majority on the floor of the House.",
+    "basis": "Commission on Centre-State Relations (Punchhi Commission), report, volume II, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/volume2.pdf , paragraphs 4.5.02 and 4.5.03"
+   },
+   {
+    "claim": "The Governor appoints the Chief Minister.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164(1)",
+    "quote": "be appointed by the Governor and the other Ministers shall be appointed by the Governor on the advice of the Chief Minister"
+   }
+  ]
+ },
+ {
+  "id": "n14-116",
+  "round": 2,
+  "point": "14.2",
+  "plan": "p14-108",
+  "idea": "Portfolios come from the President's order on the Prime Minister's advice under rules, so a Minister without portfolio is possible, and two Ministers may work on the same business.",
+  "note": "k14-5",
+  "stem": "With reference to the division of work among Union Ministers, consider the following statements:\n\n1. The Constitution leaves the division to rules made by the President.\n\n2. There can be a Minister who is in charge of no department at all.\n\n3. Another Minister can be associated with business that is allotted to one Minister.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Constitution makes a person a **Minister**. It does not give him a department. That comes from an order of the President under the Allocation of Business Rules, on the advice of the **Prime Minister**.\n\n- **Statement 1: correct.** Article 77(3) tells the President to make rules for the **allocation of business among Ministers**. He makes them on the advice of the Council.\n- **Statement 2: correct.** The Rules speak of a **Minister without Portfolio**. Certain items of work can be entrusted to him.\n- **Statement 3: correct.** The Rules allow it on the advice of the Prime Minister. A **Deputy Minister** can be associated in the same way.\n\nOne Minister may also be in charge of two or more departments. So the number of Ministers and the number of departments need not be the same.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the division of work among Union Ministers, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Constitution leaves the division to rules made by the President.",
+     "truth": true,
+     "why": "Article 77(3) tells the President to make rules for the **allocation of business among Ministers**. He makes them on the advice of the Council."
+    },
+    {
+     "label": "2",
+     "text": "There can be a Minister who is in charge of no department at all.",
+     "truth": true,
+     "why": "The Rules speak of a **Minister without Portfolio**. Certain items of work can be entrusted to him."
+    },
+    {
+     "label": "3",
+     "text": "Another Minister can be associated with business that is allotted to one Minister.",
+     "truth": true,
+     "why": "The Rules allow it on the advice of the Prime Minister. A **Deputy Minister** can be associated in the same way."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The President makes rules for the allocation of business.",
+    "basis": "Constitution of India (legislative.gov.in), Article 77(3)",
+    "quote": "for the allocation among Ministers of the said business"
+   },
+   {
+    "claim": "On the advice of the Prime Minister, the President assigns one or more departments to the charge of a Minister.",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf , rule 4(2)"
+   },
+   {
+    "claim": "He may associate another Minister or Deputy Minister with the business of a Minister.",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf , rule 4(3)(a)"
+   },
+   {
+    "claim": "Items of business may be entrusted to a Minister without Portfolio who is not in charge of any department.",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf , rule 4(3)(b)"
+   }
+  ]
+ },
+ {
+  "id": "n14-119",
+  "round": 2,
+  "point": "14.6",
+  "plan": "p14-110",
+  "idea": "In a cabinet government accountability runs as a chain: officers answer to Ministers, Ministers to the legislature, the legislature to the voters; so a Minister answers for his department even when he did not know what the officer did.",
+  "note": null,
+  "stem": "With reference to the accountability of Ministers and civil servants, as explained by the Supreme Court in its judgment of 2023 on the control of the services in Delhi, consider the following statements:\n\n1. A Minister answers to the legislature even for an act of an officer of his department of which he did not know.\n\n2. Civil servants and Ministers are both directly accountable to the legislature.\n\n3. If an elected government cannot control the officers posted in its departments, its responsibility to the legislature is weakened.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Court spoke of a **triple chain**: civil servants answer to the Ministers, the Ministers to the legislature, and the legislature to the voters. If one link breaks, the voters lose their hold on the administration.\n\n- **Statement 1: correct.** He is responsible for **every action** of the officials in the department that he oversees.\n- **Statement 2: not correct.** Civil servants are accountable to the **Ministers**, and the Ministers to the legislature.\n- **Statement 3: correct.** The Court said that its responsibility towards the legislature and the public is then **diluted**.\n\nWith this argument the Court gave the elected Government of Delhi control over the services, except in the fields of public order, police and land. Parliament changed the position by an Act later in 2023.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the accountability of Ministers and civil servants, as explained by the Supreme Court in its judgment of 2023 on the control of the services in Delhi, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A Minister answers to the legislature even for an act of an officer of his department of which he did not know.",
+     "truth": true,
+     "why": "He is responsible for **every action** of the officials in the department that he oversees."
+    },
+    {
+     "label": "2",
+     "text": "Civil servants and Ministers are both directly accountable to the legislature.",
+     "truth": false,
+     "why": "Civil servants are accountable to the **Ministers**, and the Ministers to the legislature."
+    },
+    {
+     "label": "3",
+     "text": "If an elected government cannot control the officers posted in its departments, its responsibility to the legislature is weakened.",
+     "truth": true,
+     "why": "The Court said that its responsibility towards the legislature and the public is then **diluted**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The triple chain of command: civil servants to Ministers, Ministers to Parliament or the legislature, and these to the electorate.",
+    "basis": "Government of NCT of Delhi v. Union of India (11 May 2023), https://api.sci.gov.in/supremecourt/2016/29357/29357_2016_1_1501_44512_Judgement_11-May-2023.pdf , paragraph 106"
+   },
+   {
+    "claim": "Collective responsibility exists also where Ministers have no knowledge of the actions of their subordinate officers; a Minister is responsible for every action of the officials in the department.",
+    "basis": "Government of NCT of Delhi v. Union of India (11 May 2023), https://api.sci.gov.in/supremecourt/2016/29357/29357_2016_1_1501_44512_Judgement_11-May-2023.pdf , paragraph 105"
+   },
+   {
+    "claim": "If the government cannot control the officers posted in its service, its responsibility towards the legislature and the public is diluted.",
+    "basis": "Government of NCT of Delhi v. Union of India (11 May 2023), https://api.sci.gov.in/supremecourt/2016/29357/29357_2016_1_1501_44512_Judgement_11-May-2023.pdf , paragraph 110"
+   },
+   {
+    "claim": "Delhi has power over services except those that concern public order, police and land.",
+    "basis": "Government of NCT of Delhi v. Union of India (11 May 2023), https://api.sci.gov.in/supremecourt/2016/29357/29357_2016_1_1501_44512_Judgement_11-May-2023.pdf , conclusions"
+   },
+   {
+    "claim": "Parliament then passed the Government of National Capital Territory of Delhi (Amendment) Act, 2023.",
+    "basis": "Government of National Capital Territory of Delhi (Amendment) Act, 2023"
+   }
+  ]
+ },
+ {
+  "id": "n14-121",
+  "round": 2,
+  "point": "14.2",
+  "plan": "p14-102",
+  "idea": "The pleasure of the Governor works through the Chief Minister for one Minister, but not for a whole Ministry that has lost its majority: he cannot drop one Minister on his own, but he needs no advice to dismiss a Government that has lost the House and will not go.",
+  "note": "k14-2",
+  "asOf": "2026-12-26",
+  "stem": "A Minister of a State is arrested in a corruption case. The Governor wants him to go, but the Chief Minister, who has a firm majority, keeps him. With reference to the pleasure of the Governor under Article 164, as the Supreme Court has explained it, consider the following statements:\n\n1. The Governor can dismiss this Minister on his own, because Ministers hold office during his pleasure.\n\n2. If the Chief Minister advises his dismissal, the Governor has to dismiss him.\n\n3. If the whole Ministry later loses a vote of confidence and refuses to resign, the Governor can dismiss it without its advice.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The words \"during the pleasure of the Governor\" do not give him a free hand. For a **single Minister** the pleasure works through the Chief Minister. For the **whole Ministry** the confidence of the Assembly decides.\n\n- **Statement 1: not correct.** The Governor uses his powers on the **advice of his Ministers**, save in a few exceptional situations. The removal of one Minister of a Government with a majority is not among those that the Court named.\n- **Statement 2: correct.** The Chief Minister chooses the team. His advice **binds the Governor** here.\n- **Statement 3: correct.** This is one of the few cases in which the Governor acts **in his discretion**. No Ministry would advise its own dismissal.\n\nThe rule comes from *Samsher Singh* (1974). Its few exceptions include the dismissal of a Government that has lost its majority but refuses to quit. In January 2024 a Bench of the Supreme Court remarked, in the case of an arrested Minister of Tamil Nadu, that a Governor needs the recommendation of the Chief Minister to dismiss a Minister.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A Minister of a State is arrested in a corruption case. The Governor wants him to go, but the Chief Minister, who has a firm majority, keeps him. With reference to the pleasure of the Governor under Article 164, as the Supreme Court has explained it, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Governor can dismiss this Minister on his own, because Ministers hold office during his pleasure.",
+     "truth": false,
+     "why": "The Governor uses his powers on the **advice of his Ministers**, save in a few exceptional situations. The removal of one Minister of a Government with a majority is not among those that the Court named."
+    },
+    {
+     "label": "2",
+     "text": "If the Chief Minister advises his dismissal, the Governor has to dismiss him.",
+     "truth": true,
+     "why": "The Chief Minister chooses the team. His advice **binds the Governor** here."
+    },
+    {
+     "label": "3",
+     "text": "If the whole Ministry later loses a vote of confidence and refuses to resign, the Governor can dismiss it without its advice.",
+     "truth": true,
+     "why": "This is one of the few cases in which the Governor acts **in his discretion**. No Ministry would advise its own dismissal."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Ministers hold office during the pleasure of the Governor.",
+    "basis": "Constitution of India (legislative.gov.in), Article 164(1)",
+    "quote": "the Ministers shall hold office during the pleasure of the Governor"
+   },
+   {
+    "claim": "A Bench of the Supreme Court remarked on 5 January 2024 that a Governor needs the recommendation of the Chief Minister to dismiss a Minister (M.L. Ravi v. Principal Secretary to Governor).",
+    "basis": "Bar and Bench, https://www.barandbench.com/news/supreme-court-rejects-plea-remove-tamil-nadu-minister-v-senthil-balaji ; LiveLaw, https://www.livelaw.in/amp/top-stories/supreme-court-governor-cannot-dismiss-minister-without-chief-minister-recommendation-245918"
+   },
+   {
+    "claim": "If the Governor withdraws his pleasure in respect of a Minister, he must do so with the knowledge of the Chief Minister and not unilaterally.",
+    "basis": "Nabam Rebia and Bamang Felix v. Deputy Speaker, Arunachal Pradesh Legislative Assembly (13 July 2016), https://www.scobserver.in/wp-content/uploads/2021/10/Nabam-Rebia-judgment.pdf , opinion of Lokur J., paragraph 149"
+   },
+   {
+    "claim": "Governors use their formal powers only upon and in accordance with the advice of their Ministers, save in a few well-known exceptional situations; one of these is the dismissal of a Government which has lost its majority but refuses to quit office.",
+    "basis": "Samsher Singh v. State of Punjab (1974), paragraph 154, quoted in Nabam Rebia and Bamang Felix v. Deputy Speaker, Arunachal Pradesh Legislative Assembly (13 July 2016), https://www.scobserver.in/wp-content/uploads/2021/10/Nabam-Rebia-judgment.pdf , before paragraph 125"
+   },
+   {
+    "claim": "Dismissal of a Government which has lost confidence but refuses to quit is a discretionary power.",
+    "basis": "Commission on Centre-State Relations (Punchhi Commission), report, volume II, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/volume2.pdf , chapter 4, list of discretionary powers, and paragraph 4.5.03"
+   }
+  ]
+ },
+ {
+  "id": "n14-122",
+  "round": 2,
+  "point": "14.8",
+  "plan": "p14-122",
+  "idea": "The two sets of rules under Article 77(3) answer two different questions: the Allocation of Business Rules say which Ministry deals with a subject, the Transaction of Business Rules say how and by whom the decision is taken.",
+  "note": "k14-5",
+  "asOf": "2026-12-26",
+  "stem": "Under Article 77(3) the President has made two sets of rules: the Allocation of Business Rules and the Transaction of Business Rules. Consider the following statements:\n\n1. To find out which Ministry deals with the grant of citizenship, one has to look into the Transaction of Business Rules.\n\n2. To find out whether negotiations on a treaty have to come before the Cabinet, one has to look into the Allocation of Business Rules.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The two statements have changed places. Allocation answers the question **\"whose subject is it?\"** Transaction answers the question **\"who has to decide, and in what way?\"**\n\n- **Statement 1: not correct.** The **Allocation** of Business Rules list the subjects of every Ministry. They give the grant of citizenship to the Ministry of Home Affairs.\n- **Statement 2: not correct.** The **Transaction** of Business Rules list the cases that go to the Cabinet. Negotiations with foreign countries on treaties are among them.\n\nThe Prime Minister may change the list of cases that must come before the Cabinet. A Governor makes rules of business for his State under Article 166(3).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Under Article 77(3) the President has made two sets of rules: the Allocation of Business Rules and the Transaction of Business Rules. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "To find out which Ministry deals with the grant of citizenship, one has to look into the Transaction of Business Rules.",
+     "truth": false,
+     "why": "The **Allocation** of Business Rules list the subjects of every Ministry. They give the grant of citizenship to the Ministry of Home Affairs."
+    },
+    {
+     "label": "2",
+     "text": "To find out whether negotiations on a treaty have to come before the Cabinet, one has to look into the Allocation of Business Rules.",
+     "truth": false,
+     "why": "The **Transaction** of Business Rules list the cases that go to the Cabinet. Negotiations with foreign countries on treaties are among them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Grant of Indian citizenship by registration and naturalization is an entry of the Ministry of Home Affairs.",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf , Second Schedule, Ministry of Home Affairs, entry 22"
+   },
+   {
+    "claim": "Cases involving negotiations with foreign countries on treaties are to be brought before the Cabinet.",
+    "basis": "Government of India (Transaction of Business) Rules, 1961 (as amended to 13 January 2025), https://cabsec.gov.in/report_document/transactionofbusinessrulescomplete/completeaobrules/english/1_Upload_3983.pdf , rule 7 and Second Schedule, entry (d)"
+   },
+   {
+    "claim": "The Prime Minister may amend the list of cases that go to the Cabinet.",
+    "basis": "Government of India (Transaction of Business) Rules, 1961 (as amended to 13 January 2025), https://cabsec.gov.in/report_document/transactionofbusinessrulescomplete/completeaobrules/english/1_Upload_3983.pdf , rule 7(ii)"
+   },
+   {
+    "claim": "The President makes both sets of rules.",
+    "basis": "Constitution of India (legislative.gov.in), Article 77(3)",
+    "quote": "The President shall make rules for the more convenient transaction of the business of the Government of India"
+   },
+   {
+    "claim": "The Governor makes the rules for a State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 166(3)",
+    "quote": "The Governor shall make rules for the more convenient transaction of the business of the Government of the State"
+   }
+  ]
+ },
+ {
+  "id": "n14-401",
+  "round": 2,
+  "point": "14.8",
+  "plan": "p14-402",
+  "idea": "A Ministry comes into being by a change of the Allocation of Business Rules, not by an Act; the limit of fifteen per cent counts Ministers, not Ministries; some departments stand outside every Ministry.",
+  "note": "k14-5",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Ministries and departments of the Government of India, consider the following statements:\n\n1. Once the Council of Ministers has reached fifteen per cent of the members of the Lok Sabha, no further Ministry can be set up.\n\n2. A new Ministry can be set up by a change of the Allocation of Business Rules, without an Act of Parliament.\n\n3. Every department of the Government of India is a part of some Ministry.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There are two correct statements, that include statement 1.",
+   "b": "There are two correct statements, that are statements 2 and 3.",
+   "c": "There is only one correct statement.",
+   "d": "All three statements are correct."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Constitution speaks of **Ministers** and says how many there may be. It does not list the Ministries. That is done by rules, and rules can be changed without Parliament.\n\n- **Statement 1: not correct.** Article 75(1A) limits the number of **Ministers**. One Minister may be in charge of several departments, so the number of Ministries can still grow.\n- **Statement 2: correct.** The Ministries are listed in the First Schedule of these Rules, which the **President** makes under Article 77(3).\n- **Statement 3: not correct.** The Department of **Space** and the Department of **Atomic Energy** are listed on their own, beside the Ministries.\n\nAn example: the Ministry of Cooperation was added to the list in July 2021 by an amendment of the Rules.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Ministries and departments of the Government of India, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Once the Council of Ministers has reached fifteen per cent of the members of the Lok Sabha, no further Ministry can be set up.",
+     "truth": false,
+     "why": "Article 75(1A) limits the number of **Ministers**. One Minister may be in charge of several departments, so the number of Ministries can still grow."
+    },
+    {
+     "label": "2",
+     "text": "A new Ministry can be set up by a change of the Allocation of Business Rules, without an Act of Parliament.",
+     "truth": true,
+     "why": "The Ministries are listed in the First Schedule of these Rules, which the **President** makes under Article 77(3)."
+    },
+    {
+     "label": "3",
+     "text": "Every department of the Government of India is a part of some Ministry.",
+     "truth": false,
+     "why": "The Department of **Space** and the Department of **Atomic Energy** are listed on their own, beside the Ministries."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "count": 2
+    },
+    "b": {
+     "2": true,
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 3
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The President makes rules for the transaction and the allocation of the business of the Government",
+    "basis": "Constitution of India (legislative.gov.in), Article 77(3)",
+    "quote": "The President shall make rules for the more convenient transaction of the business of the Government of India"
+   },
+   {
+    "claim": "The limit counts Ministers",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(1A)",
+    "quote": "The total number of Ministers, including the Prime Minister, in the Council of Ministers shall not exceed fifteen per cent"
+   },
+   {
+    "claim": "The business is transacted in the Ministries, Departments, Secretariats and Offices specified in the First Schedule",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf, rule 2"
+   },
+   {
+    "claim": "One or more departments can be assigned to the charge of a Minister",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf, rule 4(2)"
+   },
+   {
+    "claim": "The Department of Atomic Energy and the Department of Space are entries of their own",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf, First Schedule, items 43 and 45"
+   },
+   {
+    "claim": "The Ministry of Cooperation was inserted by an amendment dated 6 July 2021",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf, First Schedule, item 8A with footnote"
+   }
+  ]
+ },
+ {
+  "id": "n14-402",
+  "round": 2,
+  "point": "14.3",
+  "plan": "p14-401",
+  "idea": "What the Cabinet Secretariat does and does not do: the Rules of Business are its task, the money of the Ministries is not; the Cabinet Committee on Parliamentary Affairs is helped by the Ministry of that name.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Cabinet Secretariat and the Ministry of Parliamentary Affairs under the Government of India (Allocation of Business) Rules, 1961, consider the following statements:\n\n1. The Rules of Business are among the subjects allotted to the Cabinet Secretariat.\n\n2. The Cabinet Secretariat decides how the financial resources are divided among the Ministries.\n\n3. The Ministry of Parliamentary Affairs gives secretarial assistance to the Cabinet Committee on Parliamentary Affairs.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Cabinet Secretariat serves the Cabinet in its **work**: it gives secretarial help and looks after the Rules of Business. It does not hold the purse.\n\n- **Statement 1: correct.** The Allocation of Business Rules have only **two** entries for it: this one, and secretarial assistance to the Cabinet and its Committees.\n- **Statement 2: not correct.** Its two entries do not mention money. The Budget is prepared in the **Ministry of Finance**.\n- **Statement 3: correct.** This is an entry of its own in the list of that Ministry. The Transaction of Business Rules say the same, unless the Cabinet Secretary decides otherwise.\n\nThe business of the Cabinet Secretariat is always deemed to be allotted to the Prime Minister. Yet it is not a part of the Prime Minister's Office, which has an entry of its own.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Cabinet Secretariat and the Ministry of Parliamentary Affairs under the Government of India (Allocation of Business) Rules, 1961, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Rules of Business are among the subjects allotted to the Cabinet Secretariat.",
+     "truth": true,
+     "why": "The Allocation of Business Rules have only **two** entries for it: this one, and secretarial assistance to the Cabinet and its Committees."
+    },
+    {
+     "label": "2",
+     "text": "The Cabinet Secretariat decides how the financial resources are divided among the Ministries.",
+     "truth": false,
+     "why": "Its two entries do not mention money. The Budget is prepared in the **Ministry of Finance**."
+    },
+    {
+     "label": "3",
+     "text": "The Ministry of Parliamentary Affairs gives secretarial assistance to the Cabinet Committee on Parliamentary Affairs.",
+     "truth": true,
+     "why": "This is an entry of its own in the list of that Ministry. The Transaction of Business Rules say the same, unless the Cabinet Secretary decides otherwise."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Cabinet Secretariat has two entries: secretarial assistance to the Cabinet and Cabinet Committees; Rules of Business",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf, Second Schedule, Cabinet Secretariat, items 1 and 2"
+   },
+   {
+    "claim": "Secretarial assistance to the Cabinet Committee on Parliamentary Affairs",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf, Second Schedule, Ministry of Parliamentary Affairs, item 10"
+   },
+   {
+    "claim": "The Cabinet Committee on Parliamentary Affairs shall, unless otherwise decided by the Cabinet Secretary, be serviced by the Ministry of Parliamentary Affairs",
+    "basis": "Government of India (Transaction of Business) Rules, 1961, First Schedule, note to the entry on this Committee, https://cabsec.gov.in/report_document/transactionofbusinessrulescomplete/completeaobrules/english/1_Upload_3983.pdf"
+   },
+   {
+    "claim": "Preparation of the Central Budget: Department of Economic Affairs, Ministry of Finance",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf, Second Schedule, Department of Economic Affairs, item 28"
+   },
+   {
+    "claim": "The business allocated to the Cabinet Secretariat is always deemed to have been allotted to the Prime Minister",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf, rule 4(1)"
+   },
+   {
+    "claim": "The Cabinet Secretariat and the Prime Minister's Office are separate entries",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (as amended to 30 November 2026), https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf, First Schedule, items 46 and 48"
+   }
+  ]
+ },
+ {
+  "id": "n14-801",
+  "round": 2,
+  "point": "14.4",
+  "plan": "p14-801",
+  "idea": "The two funds of the Prime Minister and the National Defence Fund live on voluntary gifts; only the National Disaster Response Fund rests on an Act and gets money from the Union Budget.",
+  "note": "k14-8",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following funds:\n\n1. Prime Minister's National Relief Fund\n\n2. National Defence Fund\n\n3. National Disaster Response Fund\n\n4. PM CARES Fund\n\nHow many of the above funds get money from the Union Budget?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Do not go by the word \"National\" in a name. Ask **where the money comes from**. The National Disaster Response Fund rests on an Act, and this Act provides for money that Parliament appropriates by law. The other three live on gifts.\n\n- **Fund 1: gets none.** It consists of contributions of the **public** and gets no budgetary support.\n- **Fund 2: gets none.** It too depends entirely on **voluntary contributions**, in spite of its name. It serves the welfare of the armed and paramilitary forces and their dependants; it gets no money from the Budget.\n- **Fund 3: gets money from the Budget.** It is set up under the **Disaster Management Act, 2005**. The Central Government pays money into it after Parliament has appropriated it by law.\n- **Fund 4: gets none.** It is a public charitable trust and gets **no budgetary support**.\n\nA private person can give to all four. For the National Disaster Response Fund the Act itself says so: \"any person or institution\" may make a grant to it for disaster management.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following funds:",
+   "ask": "How many of the above funds get money from the Union Budget?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Prime Minister's National Relief Fund",
+     "truth": false,
+     "why": "It consists of contributions of the **public** and gets no budgetary support."
+    },
+    {
+     "label": "2",
+     "text": "National Defence Fund",
+     "truth": false,
+     "why": "It too depends entirely on **voluntary contributions**, in spite of its name. It serves the welfare of the armed and paramilitary forces and their dependants; it gets no money from the Budget."
+    },
+    {
+     "label": "3",
+     "text": "National Disaster Response Fund",
+     "truth": true,
+     "why": "It is set up under the **Disaster Management Act, 2005**. The Central Government pays money into it after Parliament has appropriated it by law."
+    },
+    {
+     "label": "4",
+     "text": "PM CARES Fund",
+     "truth": false,
+     "why": "It is a public charitable trust and gets **no budgetary support**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Prime Minister's National Relief Fund consists entirely of public contributions and does not get any budgetary support",
+    "basis": "Prime Minister's National Relief Fund, https://pmnrf.gov.in/en/about"
+   },
+   {
+    "claim": "The National Defence Fund is entirely dependent on voluntary contributions from the public and does not get any budgetary support; it is used for the welfare of the members of the Armed Forces, including paramilitary forces, and their dependents",
+    "basis": "Prime Minister's Office, https://www.pmindia.gov.in/en/national-defence-fund/"
+   },
+   {
+    "claim": "The National Disaster Response Fund is credited with an amount which the Central Government may provide after due appropriation made by Parliament by law, and with grants of any person or institution",
+    "basis": "Disaster Management Act, 2005, section 46(1)"
+   },
+   {
+    "claim": "The Union Budget for 2026-27 has a transfer to the National Disaster Response Fund and the National Disaster Mitigation Fund",
+    "basis": "Union Budget 2026-27, Demand No. 42 (Transfers to States), item 14, https://www.indiabudget.gov.in/doc/eb/sbe42.pdf"
+   },
+   {
+    "claim": "The PM CARES Fund is a public charitable trust; it consists entirely of voluntary contributions and does not get any budgetary support",
+    "basis": "PM CARES Fund, https://www.pmcares.gov.in/en/web/page/about_us"
+   }
+  ]
+ }
+]

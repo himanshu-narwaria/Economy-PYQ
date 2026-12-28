@@ -7,6 +7,7 @@
     "bank": "node scripts/build-bank.mjs",
     "dev": "npm run bank && vite",
     "build": "npm run bank && tsc --noEmit && vite build",
+    "site": "node ../start/build.mjs",
     "test": "vitest run",
     "check": "node scripts/browser-check.mjs"
   },

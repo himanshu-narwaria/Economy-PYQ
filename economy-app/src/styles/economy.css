@@ -96,3 +96,32 @@ h2.h1-second {
 .answer-panel .sources + .muted {
   margin-top: 10px;
 }
+
+/* ---- back to the page where a subject is chosen: in the top bar on a wide screen, above Today on a phone */
+.to-subjects {
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent);
+  font: 600 var(--fs-sm)/1.2 var(--head);
+  text-decoration: none;
+  white-space: pre;
+}
+.to-subjects:hover {
+  text-decoration: underline;
+}
+main > .to-subjects {
+  display: inline-flex;
+  padding: 0 16px;
+}
+.nav > .to-subjects {
+  display: none;
+}
+@media (min-width: 940px) {
+  main > .to-subjects {
+    display: none;
+  }
+  .nav > .to-subjects {
+    display: flex;
+    margin-left: auto;
+  }
+}

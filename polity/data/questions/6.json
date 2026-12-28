@@ -1,0 +1,3117 @@
+[
+ {
+  "id": "n6-1",
+  "point": "6.1",
+  "asOf": "2026-12-26",
+  "stem": "A Bill proposes to transfer two districts of State 'P' to State 'Q'. The President refers it to the Legislatures of both the States, which are given thirty days to express their views. The Legislature of 'P' rejects the proposal. After the thirty days, the Bill is introduced on the recommendation of the President. Parliament then amends it, so that only one district is to be transferred.\n\nWhich one of the following is correct?",
+  "options": {
+   "a": "The Bill cannot be passed, because the Legislature of 'P' has rejected the proposal",
+   "b": "The amended Bill must first be referred to the two Legislatures once again",
+   "c": "The Bill needs a special majority and ratification by half of the States, as it changes the First Schedule",
+   "d": "Parliament can pass the amended Bill as an ordinary law, without referring it again"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article 3 asks only that the State Legislature get a chance to **express its views** within the time allowed. The views do **not bind** Parliament. In Babulal Parate v. State of Bombay (1959), the Supreme Court held that no second reference is needed when Parliament changes the proposal in the Bill.\n\nIn that case the Bill had proposed three units in place of the old State of Bombay, but Parliament created one composite State. The law was upheld. Option (c) is wrong because Article 4(2) says that a law under Article 3 is not an amendment for the purposes of Article 368, although it changes the First Schedule. The two real conditions are the recommendation of the President and the reference to the State.",
+  "facts": [
+   {
+    "claim": "The Bill is referred to the Legislature of the State for expressing its views within a period.",
+    "basis": "Constitution of India (legislative.gov.in), Article 3, proviso",
+    "quote": "for expressing its views thereon within such period as may be specified"
+   },
+   {
+    "claim": "The Bill needs the recommendation of the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 3, proviso",
+    "quote": "except on the recommendation of the President"
+   },
+   {
+    "claim": "A law under Article 3 is not an amendment for the purposes of Article 368.",
+    "basis": "Constitution of India (legislative.gov.in), Article 4(2)",
+    "quote": "shall be deemed to be an amendment of this Constitution for the purposes of article 368"
+   },
+   {
+    "claim": "No fresh reference is needed if Parliament modifies the Bill; the States Reorganisation Act, 1956, which formed a composite Bombay State in place of three units, was upheld.",
+    "basis": "Supreme Court, Babulal Parate v. State of Bombay (28 August 1959), https://api.sci.gov.in/jonew/judis/325.pdf"
+   },
+   {
+    "claim": "The proviso lays down two conditions: the recommendation of the President and the reference to the Legislature of the State; nothing in it obliges Parliament to accept or act upon its views.",
+    "basis": "Supreme Court, Babulal Parate v. State of Bombay (28 August 1959), https://api.sci.gov.in/jonew/judis/325.pdf"
+   },
+   {
+    "claim": "The views of the Legislature of the State are not binding on Parliament.",
+    "basis": "Supreme Court, In re: Article 370 of the Constitution, 2023 INSC 1058 (11 December 2023), https://www.livelaw.in/pdf_upload/inrearticle370oftheconstitutionvsappearedonbehalfoftheon11december2023-597159.pdf (paragraph 511)"
+   }
+  ]
+ },
+ {
+  "id": "n6-2",
+  "point": "6.3",
+  "asOf": "2026-12-26",
+  "stem": "The State of Kerala has been known as Keralam since 25 August 2026. With reference to the law that made this change, consider the following statements:\n\n1. It was an ordinary law of Parliament, although it altered words in the text of the Constitution.\n\n2. It altered the Fourth Schedule as well as the First Schedule.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A State cannot change its name by its own law or resolution. The change needs a **law of Parliament** under Article 3, on a Bill recommended by the President and referred to the Legislature of the State for its views.\n\n- **Statement 1: correct.** Parliament can alter the name of a State by law under Article 3(e). Article 4(2) says that such a law is not an amendment for the purposes of Article 368.\n- **Statement 2: correct.** The First Schedule lists the States, and the Fourth Schedule allocates seats in the Rajya Sabha to them **by name**. The Act also changed the name in Articles 31A and 290A.\n\n**What changed after the book:** the Kerala (Alteration of Name) Act, 2026 received assent on 14 August 2026 and came into force on 25 August 2026. The last such change of the name of a State before it was Orissa to Odisha in 2011.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The State of Kerala has been known as Keralam since 25 August 2026. With reference to the law that made this change, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It was an ordinary law of Parliament, although it altered words in the text of the Constitution.",
+     "truth": true,
+     "why": "Parliament can alter the name of a State by law under Article 3(e). Article 4(2) says that such a law is not an amendment for the purposes of Article 368."
+    },
+    {
+     "label": "2",
+     "text": "It altered the Fourth Schedule as well as the First Schedule.",
+     "truth": true,
+     "why": "The First Schedule lists the States, and the Fourth Schedule allocates seats in the Rajya Sabha to them **by name**. The Act also changed the name in Articles 31A and 290A."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Parliament may by law alter the name of any State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 3(e)",
+    "quote": "alter the name of any State"
+   },
+   {
+    "claim": "The law is not deemed an amendment under Article 368.",
+    "basis": "Constitution of India (legislative.gov.in), Article 4(2)",
+    "quote": "No such law as aforesaid shall be deemed to be an"
+   },
+   {
+    "claim": "The Act changed Articles 31A and 290A and the First and Fourth Schedules.",
+    "basis": "Kerala (Alteration of Name) Act, 2026 (18 of 2026), https://prsindia.org/files/bills_acts/acts_parliament/2026/Kerala_(Alteration_of_Name)_Act_2026.pdf (sections 3 to 7)"
+   },
+   {
+    "claim": "The Act came into force on 25-8-2026.",
+    "basis": "Constitution of India (legislative.gov.in), First Schedule, footnote",
+    "quote": "Subs. by the Kerala (Alteration of Name) Act, 2026 (18 of 2026), s. 6, for \"Kerala\" (w.e.f. 25-8-2026)"
+   },
+   {
+    "claim": "Orissa became Odisha on 1-11-2011.",
+    "basis": "Constitution of India (legislative.gov.in), First Schedule, footnote",
+    "quote": "Subs. by the Orissa (Alteration of Name) Act, 2011 (15 of 2011), s. 6, for \"Orissa\""
+   }
+  ]
+ },
+ {
+  "id": "n6-3",
+  "point": "6.1",
+  "stem": "With reference to Articles 2 and 3 of the Constitution of India, consider the following statements:\n\n1. Parliament may by law admit new States into the Union on such terms and conditions as it thinks fit.\n\n2. A Bill to alter the boundaries of a State can be introduced only in the House of the People.\n\n3. The consent of the Legislature of the State concerned is needed for such a Bill.\n\n4. Parliament may form a new Union territory by uniting parts of different States.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1, 2 and 4 only",
+   "b": "1 and 4 only",
+   "c": "2 and 3 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Article 2 is about **admitting or establishing** new States. Article 3 is about **changing the States that exist**. Both leave the decision to Parliament.\n\n- **Statement 1: correct.** These are the words of Article 2.\n- **Statement 2: not correct.** It can be introduced in **either House** of Parliament.\n- **Statement 3: not correct.** It needs the **recommendation of the President**. The Legislature of the State is only asked for its views.\n- **Statement 4: correct.** In Article 3(a), \"State\" includes a Union territory (Explanation I). Explanation II adds that new States and new Union territories can be formed by uniting parts.\n\nIn the proviso to Article 3, \"State\" does **not** include a Union territory. So the Legislature of a Union territory need not be consulted.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Articles 2 and 3 of the Constitution of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Parliament may by law admit new States into the Union on such terms and conditions as it thinks fit.",
+     "truth": true,
+     "why": "These are the words of Article 2."
+    },
+    {
+     "label": "2",
+     "text": "A Bill to alter the boundaries of a State can be introduced only in the House of the People.",
+     "truth": false,
+     "why": "It can be introduced in **either House** of Parliament."
+    },
+    {
+     "label": "3",
+     "text": "The consent of the Legislature of the State concerned is needed for such a Bill.",
+     "truth": false,
+     "why": "It needs the **recommendation of the President**. The Legislature of the State is only asked for its views."
+    },
+    {
+     "label": "4",
+     "text": "Parliament may form a new Union territory by uniting parts of different States.",
+     "truth": true,
+     "why": "In Article 3(a), \"State\" includes a Union territory (Explanation I). Explanation II adds that new States and new Union territories can be formed by uniting parts."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 2.",
+    "basis": "Constitution of India (legislative.gov.in), Article 2",
+    "quote": "new States on such terms and conditions as it thinks fit"
+   },
+   {
+    "claim": "The Bill may be introduced in either House on the recommendation of the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 3, proviso",
+    "quote": "no Bill for the purpose shall be introduced in either House of Parliament except on the recommendation of the President"
+   },
+   {
+    "claim": "The reference is for views.",
+    "basis": "Constitution of India (legislative.gov.in), Article 3, proviso",
+    "quote": "to the Legislature of that State for expressing its views thereon"
+   },
+   {
+    "claim": "Parliament may unite parts of States, and in clauses (a) to (e) State includes a Union territory.",
+    "basis": "Constitution of India (legislative.gov.in), Article 3(a) and Explanation I",
+    "quote": "by uniting two or more States or parts of States"
+   },
+   {
+    "claim": "The power includes forming a new Union territory.",
+    "basis": "Constitution of India (legislative.gov.in), Article 3, Explanation II",
+    "quote": "includes the power to form a new State or Union territory by uniting a part"
+   },
+   {
+    "claim": "In the proviso, State does not include a Union territory.",
+    "basis": "Constitution of India (legislative.gov.in), Article 3, Explanation I",
+    "quote": "but in the proviso, \"State\" does not include a Union territory"
+   }
+  ]
+ },
+ {
+  "id": "n6-4",
+  "point": "6.2",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the territory of India, consider the following statements:\n\n1. The Constitution must be amended under Article 368 to give a part of the territory of India to a foreign State.\n\n2. A foreign territory acquired by India becomes a part of the territory of India even before Parliament makes a law to admit it into the Union.\n\n3. The One Hundredth Amendment to the Constitution was made for an exchange of territories with Bangladesh.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that are statements 1 and 3.",
+   "c": "There are two correct statements, that include statement 2.",
+   "d": "There is only one correct statement."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Acquiring and giving up land are not treated alike. India can **acquire** territory as a sovereign State. To **give up** territory it must amend the Constitution, because Article 1 and the First Schedule are cut down.\n\n- **Statement 1: correct.** The Supreme Court said so in its opinion in the Berubari Union case (1960). A law under Article 3 is not enough.\n- **Statement 2: correct.** Article 1(3)(c) includes \"such other territories as may be acquired\". The Court said that acquisition makes this happen automatically.\n- **Statement 3: correct.** It gave effect to the agreement of 1974 and its protocol, and altered the territories of Assam, West Bengal, Meghalaya and Tripura from 31 July 2015.\n\nArticle 3 lets Parliament rearrange land **within** India, for example by diminishing the area of a State.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the territory of India, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Constitution must be amended under Article 368 to give a part of the territory of India to a foreign State.",
+     "truth": true,
+     "why": "The Supreme Court said so in its opinion in the Berubari Union case (1960). A law under Article 3 is not enough."
+    },
+    {
+     "label": "2",
+     "text": "A foreign territory acquired by India becomes a part of the territory of India even before Parliament makes a law to admit it into the Union.",
+     "truth": true,
+     "why": "Article 1(3)(c) includes \"such other territories as may be acquired\". The Court said that acquisition makes this happen automatically."
+    },
+    {
+     "label": "3",
+     "text": "The One Hundredth Amendment to the Constitution was made for an exchange of territories with Bangladesh.",
+     "truth": true,
+     "why": "It gave effect to the agreement of 1974 and its protocol, and altered the territories of Assam, West Bengal, Meghalaya and Tripura from 31 July 2015."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "2": true,
+     "count": 2
+    },
+    "d": {
+     "count": 1
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Cession of territory needs an amendment under Article 368 and cannot be done by a law under Article 3.",
+    "basis": "In re: The Berubari Union (1960), https://indiankanoon.org/doc/1120103/"
+   },
+   {
+    "claim": "Acquisition automatically makes the territory a part of the territory of India; later a law may assimilate it under Article 2 or Article 3.",
+    "basis": "In re: The Berubari Union (1960), https://indiankanoon.org/doc/1120103/ (paragraph 38)"
+   },
+   {
+    "claim": "The territory of India includes territories that may be acquired.",
+    "basis": "Constitution of India (legislative.gov.in), Article 1(3)(c)",
+    "quote": "such other territories as may be acquired"
+   },
+   {
+    "claim": "The One Hundredth Amendment altered the First Schedule from 31-7-2015.",
+    "basis": "Constitution of India (legislative.gov.in), First Schedule, footnote",
+    "quote": "Added by the Constitution (One Hundredth Amendment) Act, 2015, s. 3 (w.e.f. 31-7-2015)"
+   },
+   {
+    "claim": "It contains details of acquired and transferred territories between India and Bangladesh.",
+    "basis": "Constitution of India (legislative.gov.in), Preface and Appendix I",
+    "quote": "containing details of acquired and transferred territories between the Governments of India and Bangladesh"
+   }
+  ]
+ },
+ {
+  "id": "n6-5",
+  "point": "6.4",
+  "stem": "With reference to the reorganisation of States after Independence, consider the following pairs:\n\n|  | Body | What it recommended |\n| --- | --- | --- |\n| 1. | Linguistic Provinces Commission (Dar Commission), 1948 | Not to form provinces mainly on the basis of language |\n| 2. | JVP Committee, 1949 | To redraw all the provinces on the basis of language at once |\n| 3. | States Reorganisation Commission, 1955 | To form separate States of Maharashtra and Gujarat |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "All three pairs",
+   "d": "None of the pairs"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "All three bodies were careful about language. Even the Commission of 1955, which accepted it as an **important factor**, rejected the theory of **\"one language, one State\"**. The demand from the people carried the matter further: Andhra became a State in 1953, and the States Reorganisation Act followed in 1956.\n\n- **Pair 1: correct.** It said that forming provinces **exclusively or even mainly** on the basis of language was not in the larger interests of the nation.\n- **Pair 2: not correct.** The committee of Nehru, Patel and Pattabhi Sitaramayya **warned** against the linguistic principle and did not find the time right. It said that a beginning could be made with Andhra.\n- **Pair 3: not correct.** It wanted to keep a **composite State of Bombay** for Marathi and Gujarati speakers, beside a separate State of Vidarbha. Maharashtra and Gujarat came only in 1960.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "With reference to the reorganisation of States after Independence, consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Linguistic Provinces Commission (Dar Commission), 1948 – Not to form provinces mainly on the basis of language",
+     "truth": true,
+     "why": "It said that forming provinces **exclusively or even mainly** on the basis of language was not in the larger interests of the nation."
+    },
+    {
+     "label": "2",
+     "text": "JVP Committee, 1949 – To redraw all the provinces on the basis of language at once",
+     "truth": false,
+     "why": "The committee of Nehru, Patel and Pattabhi Sitaramayya **warned** against the linguistic principle and did not find the time right. It said that a beginning could be made with Andhra."
+    },
+    {
+     "label": "3",
+     "text": "States Reorganisation Commission, 1955 – To form separate States of Maharashtra and Gujarat",
+     "truth": false,
+     "why": "It wanted to keep a **composite State of Bombay** for Marathi and Gujarati speakers, beside a separate State of Vidarbha. Maharashtra and Gujarat came only in 1960."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Body",
+    "What it recommended"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The formation of provinces on exclusively or even mainly linguistic considerations is not in the larger interests of the Indian nation and should not be taken in hand.",
+    "basis": "Report of the Linguistic Provinces Commission, 1948 (Constituent Assembly of India), https://archive.org/details/dli.csl.1231 (paragraph 152)"
+   },
+   {
+    "claim": "The J.V.P. Committee (Nehru, Patel, Pattabhi Sitaramayya) sounded a note of warning against the linguistic principle, did not consider the time opportune, and said that a beginning could be made with Andhra; its report was adopted by the Congress Working Committee in April 1949.",
+    "basis": "Report of the States Reorganisation Commission, 1955 (Government of India), https://archive.org/details/dli.csl.689 (paragraphs 62, 63 and 78)"
+   },
+   {
+    "claim": "The Commission recommended a composite State of Bombay including Saurashtra, Kutch and Marathwada, and a new State of Vidarbha.",
+    "basis": "Report of the States Reorganisation Commission, 1955 (Government of India), https://archive.org/details/dli.csl.689 (paragraphs 428, 437 and 453)"
+   },
+   {
+    "claim": "It recognised linguistic homogeneity as an important factor and rejected the theory of \"one language one state\".",
+    "basis": "Report of the States Reorganisation Commission, 1955 (Government of India), https://archive.org/details/dli.csl.689 (paragraph 163)"
+   },
+   {
+    "claim": "The Andhra State was established on 1 October 1953.",
+    "basis": "Report of the States Reorganisation Commission, 1955 (Government of India), https://archive.org/details/dli.csl.689"
+   },
+   {
+    "claim": "The States Reorganisation Act was passed in 1956; Maharashtra and Gujarat were created in 1960.",
+    "basis": "NCERT Class XII, Politics in India since Independence, Chapter 1 (Challenges of Nation Building), https://ncert.nic.in/textbook/pdf/leps201.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n6-6",
+  "point": "6.5",
+  "stem": "With reference to the Union territories, consider the following statements:\n\n1. When the Governor of a State is appointed the administrator of an adjoining Union territory, he acts there on the advice of the Council of Ministers of his State.\n\n2. Parliament can make a law on a subject in the State List for a Union territory only if that territory has no Legislative Assembly.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A State shares power with the Union. A Union territory is administered by **the President, through an administrator** (Article 239), and Parliament can always make laws for it.\n\n- **Statement 1: not correct.** Article 239(2) says that he shall exercise his functions as administrator **independently** of his Council of Ministers.\n- **Statement 2: not correct.** Under Article 246(4), Parliament can legislate on any matter for a territory that is not in a State. Having an Assembly, as in Delhi, does not take this power away (Article 239AA(3)(b)).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Union territories, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "When the Governor of a State is appointed the administrator of an adjoining Union territory, he acts there on the advice of the Council of Ministers of his State.",
+     "truth": false,
+     "why": "Article 239(2) says that he shall exercise his functions as administrator **independently** of his Council of Ministers."
+    },
+    {
+     "label": "2",
+     "text": "Parliament can make a law on a subject in the State List for a Union territory only if that territory has no Legislative Assembly.",
+     "truth": false,
+     "why": "Under Article 246(4), Parliament can legislate on any matter for a territory that is not in a State. Having an Assembly, as in Delhi, does not take this power away (Article 239AA(3)(b))."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A Governor so appointed acts independently of his Council of Ministers.",
+    "basis": "Constitution of India (legislative.gov.in), Article 239(2)",
+    "quote": "as such administrator independently of his Council of Ministers"
+   },
+   {
+    "claim": "Parliament can legislate on a State List matter for territory not included in a State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 246(4)",
+    "quote": "notwithstanding that such matter is a matter enumerated in the State List"
+   },
+   {
+    "claim": "The power of the Delhi Assembly does not derogate from the power of Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AA(3)(b)",
+    "quote": "Nothing in sub-clause (a) shall derogate from the powers of Parliament"
+   },
+   {
+    "claim": "Every Union territory is administered by the President through an administrator.",
+    "basis": "Constitution of India (legislative.gov.in), Article 239(1)",
+    "quote": "every Union territory shall be administered by the President acting"
+   }
+  ]
+ },
+ {
+  "id": "n6-7",
+  "point": "6.6",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following Union territories:\n\n1. Lakshadweep\n\n2. Chandigarh\n\n3. Ladakh\n\n4. National Capital Territory of Delhi\n\nWhich of the above are territories for which the President can make regulations that have the same force as an Act of Parliament?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 4 only",
+   "c": "1 and 3 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Under Article 240 such a regulation can even **repeal or amend an Act of Parliament** that applies to the territory. The Article names the Andaman and Nicobar Islands, Lakshadweep, Dadra and Nagar Haveli and Daman and Diu, and Puducherry (only while its Legislature is dissolved or suspended).\n\n- **Item 1: the President can.** It is named in Article 240(1).\n- **Item 2: the President cannot.** It is not named in Article 240. It is administered under Article 239, and Parliament makes laws for it.\n- **Item 3: the President can.** It is not named in Article 240, but section 58 of the Jammu and Kashmir Reorganisation Act, 2019 gives the President this power for Ladakh under that Article.\n- **Item 4: the President cannot.** It is not named in Article 240. It has its own Assembly and Council of Ministers under Article 239AA.\n\nIn August 2026 a regulation of this kind allowed the common High Court to sit in Ladakh.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following Union territories:",
+   "ask": "Which of the above are territories for which the President can make regulations that have the same force as an Act of Parliament?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Lakshadweep",
+     "truth": true,
+     "why": "It is named in Article 240(1)."
+    },
+    {
+     "label": "2",
+     "text": "Chandigarh",
+     "truth": false,
+     "why": "It is not named in Article 240. It is administered under Article 239, and Parliament makes laws for it."
+    },
+    {
+     "label": "3",
+     "text": "Ladakh",
+     "truth": true,
+     "why": "It is not named in Article 240, but section 58 of the Jammu and Kashmir Reorganisation Act, 2019 gives the President this power for Ladakh under that Article."
+    },
+    {
+     "label": "4",
+     "text": "National Capital Territory of Delhi",
+     "truth": false,
+     "why": "It is not named in Article 240. It has its own Assembly and Council of Ministers under Article 239AA."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 240 names Lakshadweep.",
+    "basis": "Constitution of India (legislative.gov.in), Article 240(1)",
+    "quote": "The President may make regulations for the peace, progress and good government of the Union territory of"
+   },
+   {
+    "claim": "A regulation may repeal or amend an Act of Parliament and has the same force.",
+    "basis": "Constitution of India (legislative.gov.in), Article 240(2)",
+    "quote": "shall have the same force and effect as an Act of Parliament"
+   },
+   {
+    "claim": "The President may make regulations for Ladakh under Article 240, which may repeal or amend an Act of Parliament.",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019, section 58(2) and (3)"
+   },
+   {
+    "claim": "A Regulation of 2026 provides for a Bench of the High Court of Jammu and Kashmir and Ladakh to sit in Ladakh.",
+    "basis": "PRS Monthly Policy Review, August 2026, https://prsindia.org/files/policy/policy_annual_policy_review/Monthly%20Policy%20Review/2026-08-01/MPR_Aug_2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n6-8",
+  "point": "6.7",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following information about Union territories that have a Legislative Assembly:\n\n|  | Union territory | Its Council of Ministers rests on | State List subjects kept out of its Assembly |\n| --- | --- | --- | --- |\n| 1. | Delhi | Article 239AA of the Constitution | Public order, police and land |\n| 2. | Puducherry | A law of Parliament made under Article 239A | Public order and police |\n| 3. | Jammu and Kashmir | The Jammu and Kashmir Reorganisation Act, 2019 | Public order and police |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The three Assemblies are not alike. Only the arrangement for Delhi is written **in the Constitution**. The other two rest on Acts of Parliament.\n\n- **Row 1: correct.** These are entries 1, 2 and 18 of the State List, which Article 239AA(3) takes out.\n- **Row 2: not correct.** The first two cells are right. But section 18 of the Government of Union Territory of Puducherry Act, 1963 (called the Government of Union Territories Act until December 2026) keeps **no subject** of the State List out, so far as it applies to Union territories.\n- **Row 3: correct.** Section 32 of the Act takes out entries 1 and 2 of the State List. **Land is not taken out**, unlike in Delhi.\n\nIn all the three, Parliament can still make laws on the same subjects.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information about Union territories that have a Legislative Assembly:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Delhi – Article 239AA of the Constitution – Public order, police and land",
+     "truth": true,
+     "why": "These are entries 1, 2 and 18 of the State List, which Article 239AA(3) takes out."
+    },
+    {
+     "label": "2",
+     "text": "Puducherry – A law of Parliament made under Article 239A – Public order and police",
+     "truth": false,
+     "why": "The first two cells are right. But section 18 of the Government of Union Territory of Puducherry Act, 1963 (called the Government of Union Territories Act until December 2026) keeps **no subject** of the State List out, so far as it applies to Union territories."
+    },
+    {
+     "label": "3",
+     "text": "Jammu and Kashmir – The Jammu and Kashmir Reorganisation Act, 2019 – Public order and police",
+     "truth": true,
+     "why": "Section 32 of the Act takes out entries 1 and 2 of the State List. **Land is not taken out**, unlike in Delhi."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Union territory",
+    "Its Council of Ministers rests on",
+    "State List subjects kept out of its Assembly"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Delhi Assembly: State List except entries 1, 2 and 18.",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AA(3)(a)",
+    "quote": "except matters with respect to Entries 1, 2 and 18 of the State List"
+   },
+   {
+    "claim": "Puducherry: Parliament may by law create a Legislature or a Council of Ministers or both.",
+    "basis": "Constitution of India (legislative.gov.in), Article 239A",
+    "quote": "Parliament may by law create"
+   },
+   {
+    "claim": "Puducherry Assembly: any of the matters in the State List or the Concurrent List applicable to Union territories.",
+    "basis": "Government of Union Territory of Puducherry Act, 1963 (Government of Union Territories Act until December 2026), section 18"
+   },
+   {
+    "claim": "Jammu and Kashmir Assembly: State List except entries 1 and 2, Public Order and Police.",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019, section 32"
+   },
+   {
+    "claim": "The Council of Ministers of Jammu and Kashmir is set up by section 53.",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019, section 53"
+   }
+  ]
+ },
+ {
+  "id": "n6-9",
+  "point": "6.7",
+  "asOf": "2026-12-26",
+  "stem": "The Council of Ministers of Delhi takes a decision on a subject within the powers of the Legislative Assembly. The Lieutenant Governor does not agree, and the difference continues. No law asks him to act in his discretion in this matter.\n\nWhat does Article 239AA require him to do?",
+  "options": {
+   "a": "Return the decision once, and accept it if the Ministers repeat it",
+   "b": "Refer the matter to the President and act on his decision",
+   "c": "Place the matter before the Legislative Assembly for its vote",
+   "d": "Accept the decision, as a Governor does with his Council of Ministers"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The proviso to Article 239AA(4) has a rule that the States do not have. On a **difference of opinion** with his Ministers, the Lieutenant Governor refers the matter **to the President** and acts according to the decision of the President.\n\nUntil that decision comes, he may take immediate action himself if the matter is urgent in his opinion. Option (a) resembles what the President may do under Article 74 with the advice of the Union Council of Ministers. Option (c) has no basis in the Article. Option (d) forgets that Delhi is a Union territory. The Government of Union Territory of Puducherry Act, 1963 has the same rule on differences.",
+  "facts": [
+   {
+    "claim": "On a difference of opinion the Lieutenant Governor refers the matter to the President and acts according to his decision.",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AA(4), proviso",
+    "quote": "refer it to the President for decision and act according to the decision given thereon by the President"
+   },
+   {
+    "claim": "Pending the decision he may act in an urgent case.",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AA(4), proviso",
+    "quote": "that it is necessary for him to take immediate action"
+   },
+   {
+    "claim": "The President may ask the Council of Ministers to reconsider its advice once.",
+    "basis": "Constitution of India (legislative.gov.in), Article 74(1), proviso",
+    "quote": "the President shall act in accordance with the advice tendered after such reconsideration"
+   },
+   {
+    "claim": "The same rule applies to the Administrator of Puducherry.",
+    "basis": "Government of Union Territory of Puducherry Act, 1963 (Government of Union Territories Act until December 2026), section 44(1), proviso"
+   }
+  ]
+ },
+ {
+  "id": "n6-10",
+  "point": "6.8",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the judgment of the Supreme Court of December 2023 on Article 370 and on the reorganisation of Jammu and Kashmir, consider the following statements:\n\n1. It held that Parliament can turn a whole State into one or more Union territories.\n\n2. It upheld the forming of the Union territory of Ladakh out of the State.\n\n3. It said that the views of the Legislature of a State on a Bill under Article 3 do not bind Parliament.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that are statements 2 and 3.",
+   "c": "There are two correct statements, that include statement 1.",
+   "d": "There is no correct statement."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "**Separating a part** of a State as a Union territory is settled. **Converting the whole** State is not.\n\n- **Statement 1: not correct.** The Court left this question **open**, as the Union had assured it that Jammu and Kashmir would become a State again.\n- **Statement 2: correct.** Article 3(a), read with Explanation I, allows a Union territory to be formed by separating territory from a State.\n- **Statement 3: correct.** The Court called these views recommendatory and followed Babulal Parate (1959).\n\nThe Court also held that Article 370 was a temporary provision, and directed that statehood be restored as soon as possible.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the judgment of the Supreme Court of December 2023 on Article 370 and on the reorganisation of Jammu and Kashmir, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It held that Parliament can turn a whole State into one or more Union territories.",
+     "truth": false,
+     "why": "The Court left this question **open**, as the Union had assured it that Jammu and Kashmir would become a State again."
+    },
+    {
+     "label": "2",
+     "text": "It upheld the forming of the Union territory of Ladakh out of the State.",
+     "truth": true,
+     "why": "Article 3(a), read with Explanation I, allows a Union territory to be formed by separating territory from a State."
+    },
+    {
+     "label": "3",
+     "text": "It said that the views of the Legislature of a State on a Bill under Article 3 do not bind Parliament.",
+     "truth": true,
+     "why": "The Court called these views recommendatory and followed Babulal Parate (1959)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "2": true,
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "1": true,
+     "count": 2
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The question whether Parliament can extinguish statehood by converting a State into Union territories was left open, in view of the statement of the Solicitor General that statehood would be restored.",
+    "basis": "Supreme Court, In re: Article 370 of the Constitution, 2023 INSC 1058 (11 December 2023), https://www.livelaw.in/pdf_upload/inrearticle370oftheconstitutionvsappearedonbehalfoftheon11december2023-597159.pdf (paragraphs 503 and 504)"
+   },
+   {
+    "claim": "The decision to carve out the Union territory of Ladakh was upheld in view of Article 3(a) read with Explanation I.",
+    "basis": "Supreme Court, In re: Article 370 of the Constitution, 2023 INSC 1058 (11 December 2023), https://www.livelaw.in/pdf_upload/inrearticle370oftheconstitutionvsappearedonbehalfoftheon11december2023-597159.pdf (paragraph 514(m))"
+   },
+   {
+    "claim": "The views of the Legislature of the State are recommendatory and not binding on Parliament; Babulal Parate was relied on.",
+    "basis": "Supreme Court, In re: Article 370 of the Constitution, 2023 INSC 1058 (11 December 2023), https://www.livelaw.in/pdf_upload/inrearticle370oftheconstitutionvsappearedonbehalfoftheon11december2023-597159.pdf (paragraphs 510, 511 and 514(l))"
+   },
+   {
+    "claim": "Article 370 was temporary; statehood to be restored at the earliest and as soon as possible.",
+    "basis": "Supreme Court, In re: Article 370 of the Constitution, 2023 INSC 1058 (11 December 2023), https://www.livelaw.in/pdf_upload/inrearticle370oftheconstitutionvsappearedonbehalfoftheon11december2023-597159.pdf (paragraph 514(e) and (n))"
+   }
+  ]
+ },
+ {
+  "id": "n6-61",
+  "point": "6.5",
+  "asOf": "2026-12-26",
+  "stem": "The word 'State' does not mean the same thing in every provision of the Constitution. Consider the following uses of it:\n\n1. The proviso to Article 3, by which a Bill is sent to the Legislature of a State for its views\n\n2. Article 54, by which elected members of the Assemblies of the States vote for the President\n\n3. Article 279A, by which each State Government names a Minister as a member of the GST Council\n\n4. Article 3, by which Parliament forms a new State by uniting two or more States\n\nWhich of the above use 'State' in a sense that includes at least one Union territory?",
+  "options": {
+   "a": "1 and 4 only",
+   "b": "2, 3 and 4 only",
+   "c": "2 and 3 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A Union territory is not a State. But the Constitution can say, for one Article or even for one part of an Article, that 'State' **includes** a Union territory.\n\n- **Use 1: includes none.** Explanation I to Article 3 says that in the proviso 'State' does **not** include a Union territory. So the Bill need not be sent to the Assembly of a Union territory.\n- **Use 2: includes one.** The Explanation names Delhi and Puducherry, and since the 107th Amendment of 2026 also Jammu and Kashmir.\n- **Use 3: includes one.** Article 366(26B) says that here 'State' includes a Union territory with a Legislature.\n- **Use 4: includes one.** Explanation I says that in the main clauses 'State' includes a Union territory. So a State and a Union territory can be joined.\n\nArticle 3 shows it best: the same word has two meanings in the clauses and in the proviso.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The word 'State' does not mean the same thing in every provision of the Constitution. Consider the following uses of it:",
+   "ask": "Which of the above use 'State' in a sense that includes at least one Union territory?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The proviso to Article 3, by which a Bill is sent to the Legislature of a State for its views",
+     "truth": false,
+     "why": "Explanation I to Article 3 says that in the proviso 'State' does **not** include a Union territory. So the Bill need not be sent to the Assembly of a Union territory."
+    },
+    {
+     "label": "2",
+     "text": "Article 54, by which elected members of the Assemblies of the States vote for the President",
+     "truth": true,
+     "why": "The Explanation names Delhi and Puducherry, and since the 107th Amendment of 2026 also Jammu and Kashmir."
+    },
+    {
+     "label": "3",
+     "text": "Article 279A, by which each State Government names a Minister as a member of the GST Council",
+     "truth": true,
+     "why": "Article 366(26B) says that here 'State' includes a Union territory with a Legislature."
+    },
+    {
+     "label": "4",
+     "text": "Article 3, by which Parliament forms a new State by uniting two or more States",
+     "truth": true,
+     "why": "Explanation I says that in the main clauses 'State' includes a Union territory. So a State and a Union territory can be joined."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In clauses (a) to (e) of Article 3 State includes a Union territory, but not in the proviso.",
+    "basis": "Constitution of India (legislative.gov.in), Article 3, Explanation I",
+    "quote": "but in the proviso, 'State' does not include a Union territory"
+   },
+   {
+    "claim": "In Articles 54 and 55 State includes Jammu and Kashmir, Delhi and Puducherry.",
+    "basis": "Constitution of India (legislative.gov.in), Article 54, Explanation, as amended by the 107th Amendment",
+    "quote": "the Union territory of Jammu and Kashmir, the National Capital Territory of Delhi and the Union territory of Puducherry"
+   },
+   {
+    "claim": "In Article 279A State includes a Union territory with Legislature.",
+    "basis": "Constitution of India (legislative.gov.in), Article 366(26B)",
+    "quote": "includes a Union territory with Legislature"
+   },
+   {
+    "claim": "The GST Council has a Minister nominated by each State Government.",
+    "basis": "Constitution of India (legislative.gov.in), Article 279A(2)(c)",
+    "quote": "the Minister in charge of Finance or Taxation or any other Minister nominated by each State Government"
+   }
+  ]
+ },
+ {
+  "id": "n6-62",
+  "point": "6.7",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Union territories that have a Legislative Assembly, consider the following statements:\n\n1. If the government of Delhi cannot be carried on as the Constitution requires, the President takes it over by a Proclamation under Article 356.\n\n2. While the Assembly of Puducherry is dissolved, its Administrator can promulgate an Ordinance, if the President has given instructions for it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The rules for a State cannot simply be carried over to a Union territory. When its government fails, the President does not use Article 356. He makes an **order** under a rule written for that territory: Article 239AB for Delhi, and a section of its own Act for Puducherry and for Jammu and Kashmir.\n\n- **Statement 1: not correct.** Article 356 is for States. For Delhi the President makes an **order under Article 239AB**, which can suspend any provision of Article 239AA or of a law made under it.\n- **Statement 2: not correct.** Article 239B lets him make Ordinances on the President's instructions when the Assembly is **not in session**. It forbids any Ordinance while the Assembly is **dissolved** or suspended.\n\nWhile the Assembly of Puducherry is dissolved, the President himself may make regulations for it under Article 240. In a State it is the other way round: a Governor may promulgate an Ordinance even when the Assembly is dissolved, because it is then not in session.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Union territories that have a Legislative Assembly, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "If the government of Delhi cannot be carried on as the Constitution requires, the President takes it over by a Proclamation under Article 356.",
+     "truth": false,
+     "why": "Article 356 is for States. For Delhi the President makes an **order under Article 239AB**, which can suspend any provision of Article 239AA or of a law made under it."
+    },
+    {
+     "label": "2",
+     "text": "While the Assembly of Puducherry is dissolved, its Administrator can promulgate an Ordinance, if the President has given instructions for it.",
+     "truth": false,
+     "why": "Article 239B lets him make Ordinances on the President's instructions when the Assembly is **not in session**. It forbids any Ordinance while the Assembly is **dissolved** or suspended."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The President may by order suspend any provision of Article 239AA.",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AB",
+    "quote": "may by order suspend the operation of any provision of article 239AA"
+   },
+   {
+    "claim": "For Puducherry the President may by order suspend the operation of provisions of the Act of 1963.",
+    "basis": "Government of Union Territory of Puducherry Act, 1963 (until December 2026: Government of Union Territories Act; https://indiacode.gov.in/items/14958e7d-71fb-4e4f-a358-32c3eb8e69f8), section 51"
+   },
+   {
+    "claim": "For Jammu and Kashmir the President may by order suspend the operation of provisions of the Act of 2019.",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019 (indiacode.gov.in), section 73"
+   },
+   {
+    "claim": "The Administrator shall not promulgate any Ordinance while the Legislature is dissolved or suspended.",
+    "basis": "Constitution of India (legislative.gov.in), Article 239B(1), second proviso",
+    "quote": "the administrator shall not promulgate any Ordinance during the period of such dissolution or suspension"
+   },
+   {
+    "claim": "During the dissolution or suspension of the Legislature the President may make regulations for that Union territory.",
+    "basis": "Constitution of India (legislative.gov.in), Article 240(1), second proviso",
+    "quote": "make regulations for the peace, progress and good government of that Union territory"
+   },
+   {
+    "claim": "A Governor may promulgate Ordinances except when the Legislative Assembly is in session.",
+    "basis": "Constitution of India (legislative.gov.in), Article 213(1)",
+    "quote": "except when the Legislative Assembly of a State is in session"
+   }
+  ]
+ },
+ {
+  "id": "n6-63",
+  "point": "6.1",
+  "asOf": "2026-12-26",
+  "stem": "Suppose that in 2028 a law under Article 3 forms a new State 'Q' out of a part of State 'P'. Consider the following statements:\n\n1. 'Q' gets no seats of its own in the Lok Sabha until the seats of the States are readjusted after the year 2051.\n\n2. The same law can divide the Rajya Sabha seats of 'P' between 'P' and 'Q', without the special majority of Article 368.\n\n3. 'Q' must have a High Court of its own from the day on which it is formed.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Articles 3 and 4 work together: **one ordinary law** can form the State and settle all that follows from it, also the seats in both Houses of Parliament.\n\n- **Statement 1: not correct.** Article 4 lets the law that forms a State also provide for its **representation in Parliament**. The limit of 2051 in Article 82 is on the readjustment of seats after a census.\n- **Statement 2: correct.** Those seats are in the Fourth Schedule. Article 4 lets the law change the First and the Fourth Schedule, and says that this is not an amendment for the purposes of Article 368.\n- **Statement 3: not correct.** Article 214 speaks of a High Court for each State, but under Article 231 Parliament may set up a **common High Court** for two or more States. Punjab and Haryana share one.\n\nTelangana is an example: the Act of 2014 that formed this State also gave it 17 seats in the Lok Sabha and 7 in the Rajya Sabha.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Suppose that in 2028 a law under Article 3 forms a new State 'Q' out of a part of State 'P'. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "'Q' gets no seats of its own in the Lok Sabha until the seats of the States are readjusted after the year 2051.",
+     "truth": false,
+     "why": "Article 4 lets the law that forms a State also provide for its **representation in Parliament**. The limit of 2051 in Article 82 is on the readjustment of seats after a census."
+    },
+    {
+     "label": "2",
+     "text": "The same law can divide the Rajya Sabha seats of 'P' between 'P' and 'Q', without the special majority of Article 368.",
+     "truth": true,
+     "why": "Those seats are in the Fourth Schedule. Article 4 lets the law change the First and the Fourth Schedule, and says that this is not an amendment for the purposes of Article 368."
+    },
+    {
+     "label": "3",
+     "text": "'Q' must have a High Court of its own from the day on which it is formed.",
+     "truth": false,
+     "why": "Article 214 speaks of a High Court for each State, but under Article 231 Parliament may set up a **common High Court** for two or more States. Punjab and Haryana share one."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A law under Article 3 may contain provisions on representation in Parliament and in the State Legislature.",
+    "basis": "Constitution of India (legislative.gov.in), Article 4(1)",
+    "quote": "including provisions as to representation in Parliament and in the Legislature or Legislatures of the State"
+   },
+   {
+    "claim": "Such a law is not an amendment of the Constitution for the purposes of Article 368.",
+    "basis": "Constitution of India (legislative.gov.in), Article 4(2)",
+    "quote": "No such law as aforesaid shall be deemed to be an amendment of this Constitution"
+   },
+   {
+    "claim": "The Act that formed Telangana gave it 7 seats in the Council of States and 17 in the House of the People.",
+    "basis": "Andhra Pradesh Reorganisation Act, 2014 (https://indiacode.gov.in/handle/123456789/496637), sections 12 and 14"
+   },
+   {
+    "claim": "Until the year 2051 it is not necessary to readjust the seats of the States in the House of the People after a census.",
+    "basis": "Constitution of India (legislative.gov.in), Article 82, third proviso, as amended by the 107th Amendment",
+    "quote": "until the year 2051"
+   },
+   {
+    "claim": "Parliament may establish a common High Court for two or more States.",
+    "basis": "Constitution of India (legislative.gov.in), Article 231(1)",
+    "quote": "Parliament may by law establish a common High Court for two or more States"
+   }
+  ]
+ },
+ {
+  "id": "n6-101",
+  "round": 2,
+  "point": "6.1",
+  "plan": "p6-114",
+  "idea": "Under Articles 3 and 4 Parliament can change the map, but not the division of powers in the Constitution.",
+  "note": null,
+  "stem": "With reference to a law made by Parliament under Article 3 of the Constitution to reorganise a State, consider the following statements:\n\n1. Such a law can provide that a newly formed State shall have no power to make laws on a subject of the State List.\n\n2. Such a law can reduce the area of a State even if the Legislature of that State has spoken against it.\n\n3. The States get their legislative and executive powers from the Constitution, and not from such a law.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There are two correct statements, that are statements 2 and 3.",
+   "d": "There is only one correct statement."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Under Article 3 Parliament can redraw **the map** by an ordinary law, but it cannot redraw **the division of powers**.\n\n- **Statement 1: not correct.** Article 3 lets Parliament form a State and change its area, boundaries or name. The Supreme Court has held that under this Article Parliament cannot take away the powers of a State over the subjects of the State List.\n- **Statement 2: correct.** The Bill has to be referred to the Legislature of the State for its views, but Article 3 does not ask for its consent.\n- **Statement 3: correct.** The Constitution itself divides the powers between the Union and the States. The Supreme Court repeated this in the Article 370 case of 2023, with the words of Dr Ambedkar.\n\nTo move a subject from the State List to another List, Parliament needs an amendment under Article 368, with ratification by at least half of the State Legislatures.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a law made by Parliament under Article 3 of the Constitution to reorganise a State, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Such a law can provide that a newly formed State shall have no power to make laws on a subject of the State List.",
+     "truth": false,
+     "why": "Article 3 lets Parliament form a State and change its area, boundaries or name. The Supreme Court has held that under this Article Parliament cannot take away the powers of a State over the subjects of the State List."
+    },
+    {
+     "label": "2",
+     "text": "Such a law can reduce the area of a State even if the Legislature of that State has spoken against it.",
+     "truth": true,
+     "why": "The Bill has to be referred to the Legislature of the State for its views, but Article 3 does not ask for its consent."
+    },
+    {
+     "label": "3",
+     "text": "The States get their legislative and executive powers from the Constitution, and not from such a law.",
+     "truth": true,
+     "why": "The Constitution itself divides the powers between the Union and the States. The Supreme Court repeated this in the Article 370 case of 2023, with the words of Dr Ambedkar."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "2": true,
+     "3": true,
+     "count": 2
+    },
+    "d": {
+     "count": 1
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Parliament can diminish the area of a State; the State Legislature only expresses its views",
+    "basis": "Constitution of India (legislative.gov.in), Article 3",
+    "quote": "referred by the President to the Legislature of that State for expressing its views thereon"
+   },
+   {
+    "claim": "Under Article 3 Parliament cannot take away the powers of a State over matters in List II; the powers of the States come from the Constitution",
+    "basis": "Supreme Court, In re: Article 370 of the Constitution, 2023 INSC 1058 (11 December 2023), https://www.livelaw.in/pdf_upload/inrearticle370oftheconstitutionvsappearedonbehalfoftheon11december2023-597159.pdf (paragraphs 500 to 502, quoting State of Himachal Pradesh v Union of India, 2011, paragraph 93)"
+   },
+   {
+    "claim": "A change in the Lists of the Seventh Schedule needs ratification by at least half of the State Legislatures",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso (c)",
+    "quote": "any of the Lists in the Seventh Schedule"
+   }
+  ]
+ },
+ {
+  "id": "n6-102",
+  "round": 2,
+  "point": "6.7",
+  "plan": "p6-110",
+  "idea": "In the National Capital Civil Service Authority the Chief Minister presides, but two officers sit with him, it decides by majority, it only recommends, and the Lieutenant Governor has the last word.",
+  "note": "k6-11",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the National Capital Civil Service Authority, which deals with the transfers and postings of senior officers in Delhi, consider the following statements:\n\n1. The Chief Minister of Delhi is its Chairperson.\n\n2. Its two other members, who are officers and not Ministers, can together outvote the Chief Minister.\n\n3. The Lieutenant Governor is bound by its recommendations on transfers and postings.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Authority was created by an Act of Parliament in 2023. The elected Chief Minister **presides** over it, but cannot decide alone.\n\n- **Statement 1: correct.** Under section 45E of the Delhi Act of 1991 the Chief Minister is the Chairperson by virtue of the office.\n- **Statement 2: correct.** The other members are the Chief Secretary and the Principal Home Secretary of Delhi. The Authority decides by a majority of the members present and voting.\n- **Statement 3: not correct.** He may return a recommendation for reconsideration. If the difference of opinion remains, his decision is final (section 45H).\n\nOfficers who work on public order, police and land are left out, because these three subjects do not belong to the Assembly of Delhi.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Capital Civil Service Authority, which deals with the transfers and postings of senior officers in Delhi, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Chief Minister of Delhi is its Chairperson.",
+     "truth": true,
+     "why": "Under section 45E of the Delhi Act of 1991 the Chief Minister is the Chairperson by virtue of the office."
+    },
+    {
+     "label": "2",
+     "text": "Its two other members, who are officers and not Ministers, can together outvote the Chief Minister.",
+     "truth": true,
+     "why": "The other members are the Chief Secretary and the Principal Home Secretary of Delhi. The Authority decides by a majority of the members present and voting."
+    },
+    {
+     "label": "3",
+     "text": "The Lieutenant Governor is bound by its recommendations on transfers and postings.",
+     "truth": false,
+     "why": "He may return a recommendation for reconsideration. If the difference of opinion remains, his decision is final (section 45H)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Members of the Authority; the Chief Minister is Chairperson; decisions by majority of the members present and voting",
+    "basis": "Government of National Capital Territory of Delhi Act, 1991, section 45E(2) and (3) (Part IVA, put in by Act 19 of 2023)"
+   },
+   {
+    "claim": "The Authority recommends transfers and postings of Group A and DANICS officers, but not of those on Entries 1, 2 and 18 of List II; the decision of the Lieutenant Governor is final",
+    "basis": "Government of National Capital Territory of Delhi Act, 1991, section 45H(1) and (3)"
+   },
+   {
+    "claim": "Entries 1, 2 and 18 of the State List are outside the power of the Assembly",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AA(3)(a)",
+    "quote": "except matters with respect to Entries 1, 2 and 18 of the State List"
+   }
+  ]
+ },
+ {
+  "id": "n6-103",
+  "round": 2,
+  "point": "6.4",
+  "plan": "p6-107",
+  "idea": "The States of today came by different ways: Meghalaya was first an autonomous State inside Assam, Himachal Pradesh and Goa were first Union territories, Haryana was cut straight out of an existing State.",
+  "note": "t6-2",
+  "stem": "Consider the following statements about how some of the present States came into being:\n\n1. Haryana was a Union territory before it became a State.\n\n2. Meghalaya was first an autonomous State within the State of Assam.\n\n3. Himachal Pradesh was a Union territory before it became a State.\n\n4. Goa was a part of a Union territory together with Daman and Diu before it became a State.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "A new State can come out of an existing **State**, or out of a **Union territory**. Article 3 allows both ways.\n\n- **Statement 1: not correct.** Haryana was made in 1966 directly out of the State of Punjab, by the Punjab Reorganisation Act. In the same reorganisation Chandigarh became a Union territory.\n- **Statement 2: correct.** Article 244A was put into the Constitution in 1969 for this purpose. Meghalaya became a full State in January 1972.\n- **Statement 3: correct.** It stood in the list of Union territories until January 1971, when it was moved to the list of States.\n- **Statement 4: correct.** The Union territory of Goa, Daman and Diu was divided in 1987. Goa became a State, and Daman and Diu a separate Union territory.\n\nArticle 244A is still in the Constitution. It speaks of an autonomous State only for tribal areas in Assam.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about how some of the present States came into being:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Haryana was a Union territory before it became a State.",
+     "truth": false,
+     "why": "Haryana was made in 1966 directly out of the State of Punjab, by the Punjab Reorganisation Act. In the same reorganisation Chandigarh became a Union territory."
+    },
+    {
+     "label": "2",
+     "text": "Meghalaya was first an autonomous State within the State of Assam.",
+     "truth": true,
+     "why": "Article 244A was put into the Constitution in 1969 for this purpose. Meghalaya became a full State in January 1972."
+    },
+    {
+     "label": "3",
+     "text": "Himachal Pradesh was a Union territory before it became a State.",
+     "truth": true,
+     "why": "It stood in the list of Union territories until January 1971, when it was moved to the list of States."
+    },
+    {
+     "label": "4",
+     "text": "Goa was a part of a Union territory together with Daman and Diu before it became a State.",
+     "truth": true,
+     "why": "The Union territory of Goa, Daman and Diu was divided in 1987. Goa became a State, and Daman and Diu a separate Union territory."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Haryana came into the First Schedule by the Punjab Reorganisation Act, 1966, on 1 November 1966; Chandigarh by the same Act",
+    "basis": "Constitution of India (legislative.gov.in), First Schedule, States, entry 17 with footnote, and Union territories, entry 7 with footnote",
+    "quote": "Ins. by the Punjab Reorganisation Act, 1966 (31 of 1966), s. 7 (w.e.f. 1-11-1966)"
+   },
+   {
+    "claim": "Article 244A allows an autonomous State within Assam",
+    "basis": "Constitution of India (legislative.gov.in), Article 244A(1)",
+    "quote": "form within the State of Assam an autonomous State comprising"
+   },
+   {
+    "claim": "Article 244A was inserted in 1969 to create an autonomous State of Meghalaya within Assam; Meghalaya became a State by the Act of 1971",
+    "basis": "Commission on Centre-State Relations (Sarkaria Commission), Report, chapter II, annexure II.3, item 22, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERII.pdf ; Constitution, First Schedule, entry 20 (21 January 1972)"
+   },
+   {
+    "claim": "Himachal Pradesh was in the list of Union territories until 25 January 1971",
+    "basis": "Constitution of India (legislative.gov.in), First Schedule, Union territories, footnote 7",
+    "quote": "Entry 2 relating to \"Himachal Pradesh\" omitted"
+   },
+   {
+    "claim": "Goa was part of the Union territory of Goa, Daman and Diu until 30 May 1987",
+    "basis": "Constitution of India (legislative.gov.in), First Schedule, States, entry 24",
+    "quote": "The territories specified in section 3 of the Goa, Daman and Diu Reorganisation Act, 1987"
+   }
+  ]
+ },
+ {
+  "id": "n6-104",
+  "round": 2,
+  "point": "6.1",
+  "plan": "p6-101",
+  "idea": "When Parliament turns a Union territory into a State, the duty to refer the Bill to a legislature falls away, the recommendation of the President stays, and an ordinary law is enough.",
+  "note": "x6-3",
+  "stem": "The Union Government prepares a Bill to turn a Union territory, which has its own Legislative Assembly, into a State. The Bill does not touch the area, the boundaries or the name of any existing State. It gives the new State more seats in the Rajya Sabha than the Union territory had.\n\nWith reference to the provisions of the Constitution on such a Bill, consider the following statements:\n\n1. Before the Bill is introduced, the President has to refer it to the Legislative Assembly of the Union territory for its views.\n\n2. The Bill can be introduced in Parliament only on the recommendation of the President.\n\n3. As the Bill changes the representation in the Rajya Sabha, it needs ratification by the Legislatures of at least half of the States.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A State is made by an **ordinary law** under Articles 3 and 4. The duty to ask a legislature for its views protects the existing **States**, not the Union territories.\n\n- **Statement 1: not correct.** The proviso to Article 3 speaks only of a State, and Explanation I says that in the proviso the word \"State\" does not include a Union territory.\n- **Statement 2: correct.** This condition in the proviso to Article 3 holds for every Bill made for the purposes of that Article.\n- **Statement 3: not correct.** Article 4 allows such a law to change the Fourth Schedule, and says that it is not an amendment of the Constitution for the purposes of Article 368.\n\nIn clauses (a) to (e) of Article 3, on the other hand, \"State\" does include a Union territory.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Union Government prepares a Bill to turn a Union territory, which has its own Legislative Assembly, into a State. The Bill does not touch the area, the boundaries or the name of any existing State. It gives the new State more seats in the Rajya Sabha than the Union territory had.\n\nWith reference to the provisions of the Constitution on such a Bill, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Before the Bill is introduced, the President has to refer it to the Legislative Assembly of the Union territory for its views.",
+     "truth": false,
+     "why": "The proviso to Article 3 speaks only of a State, and Explanation I says that in the proviso the word \"State\" does not include a Union territory."
+    },
+    {
+     "label": "2",
+     "text": "The Bill can be introduced in Parliament only on the recommendation of the President.",
+     "truth": true,
+     "why": "This condition in the proviso to Article 3 holds for every Bill made for the purposes of that Article."
+    },
+    {
+     "label": "3",
+     "text": "As the Bill changes the representation in the Rajya Sabha, it needs ratification by the Legislatures of at least half of the States.",
+     "truth": false,
+     "why": "Article 4 allows such a law to change the Fourth Schedule, and says that it is not an amendment of the Constitution for the purposes of Article 368."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Every Bill under Article 3 needs the recommendation of the President",
+    "basis": "Constitution of India (legislative.gov.in), Article 3, proviso",
+    "quote": "no Bill for the purpose shall be introduced in either House of Parliament except on the recommendation of the President"
+   },
+   {
+    "claim": "In the proviso \"State\" does not include a Union territory",
+    "basis": "Constitution of India (legislative.gov.in), Article 3, Explanation I",
+    "quote": "but in the proviso, \"State\" does not include a Union territory"
+   },
+   {
+    "claim": "A law under Article 3 contains the changes of the First and the Fourth Schedules that are necessary",
+    "basis": "Constitution of India (legislative.gov.in), Article 4(1)",
+    "quote": "amendment of the First Schedule and the Fourth Schedule as may be necessary"
+   },
+   {
+    "claim": "Such a law is not an amendment for the purposes of Article 368",
+    "basis": "Constitution of India (legislative.gov.in), Article 4(2)",
+    "quote": "No such law as aforesaid shall be deemed to be an amendment of this Constitution for the purposes of article 368"
+   }
+  ]
+ },
+ {
+  "id": "n6-105",
+  "round": 2,
+  "point": "6.7",
+  "plan": "p6-105",
+  "idea": "The Chief Minister of Delhi and of Puducherry is appointed by the President, but that of Jammu and Kashmir by the Lieutenant Governor; and only there does the law ask for no instructions from the President before an Ordinance.",
+  "note": "t6-1",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following information about the three Union territories that have a Legislative Assembly:\n\n|  | Union territory | Who appoints the Chief Minister | Does the provision on Ordinances require instructions from the President? |\n| --- | --- | --- | --- |\n| 1. | Delhi | The President | Yes |\n| 2. | Puducherry | The Administrator | Yes |\n| 3. | Jammu and Kashmir | The Lieutenant Governor | No |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The three Assemblies look alike, but they rest on **different provisions**. So an office of the same name can have different powers.\n\n- **Row 1: correct.** Article 239AA(5) gives the appointment to the President. Article 239AA(8) applies Article 239B to Delhi, and that Article requires his instructions.\n- **Row 2: not correct.** The instructions are required under Article 239B, but section 45 of the Act of 1963 says that the President appoints the Chief Minister.\n- **Row 3: correct.** Section 54 of the Act of 2019 lets the Lieutenant Governor appoint him. Section 52, on Ordinances, does not mention instructions from the President.\n\nIn a State the Governor uses both powers. He too needs instructions from the President, but only for some kinds of Ordinances (Article 213).",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information about the three Union territories that have a Legislative Assembly:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Delhi – The President – Yes",
+     "truth": true,
+     "why": "Article 239AA(5) gives the appointment to the President. Article 239AA(8) applies Article 239B to Delhi, and that Article requires his instructions."
+    },
+    {
+     "label": "2",
+     "text": "Puducherry – The Administrator – Yes",
+     "truth": false,
+     "why": "The instructions are required under Article 239B, but section 45 of the Act of 1963 says that the President appoints the Chief Minister."
+    },
+    {
+     "label": "3",
+     "text": "Jammu and Kashmir – The Lieutenant Governor – No",
+     "truth": true,
+     "why": "Section 54 of the Act of 2019 lets the Lieutenant Governor appoint him. Section 52, on Ordinances, does not mention instructions from the President."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Union territory",
+    "Who appoints the Chief Minister",
+    "Does the provision on Ordinances require instructions from the President?"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The Chief Minister of Delhi is appointed by the President",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AA(5)",
+    "quote": "The Chief Minister shall be appointed by the President"
+   },
+   {
+    "claim": "An Ordinance in Puducherry, and through Article 239AA(8) in Delhi, needs instructions from the President",
+    "basis": "Constitution of India (legislative.gov.in), Article 239B(1), first proviso, and Article 239AA(8)",
+    "quote": "except after obtaining instructions from the President in that behalf"
+   },
+   {
+    "claim": "A Governor needs instructions for some Ordinances",
+    "basis": "Constitution of India (legislative.gov.in), Article 213(1), proviso",
+    "quote": "without instructions from the President, promulgate any such Ordinance if"
+   },
+   {
+    "claim": "The Chief Minister of Puducherry is appointed by the President",
+    "basis": "Government of Union Territory of Puducherry Act, 1963 (Government of Union Territories Act until December 2026), section 45(1)"
+   },
+   {
+    "claim": "The Chief Minister of Jammu and Kashmir is appointed by the Lieutenant Governor, who can make Ordinances",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019, sections 52 and 54(1)"
+   }
+  ]
+ },
+ {
+  "id": "n6-106",
+  "round": 2,
+  "point": "6.2",
+  "plan": "p6-126",
+  "idea": "The exchange of land with Bangladesh under the 100th Amendment changed the entries of four States in the First Schedule: Assam, West Bengal, Meghalaya and Tripura.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "India and Bangladesh exchanged small pieces of land under their land boundary agreement. To give effect to the exchange, the Constitution (One Hundredth Amendment) Act, 2015 changed the entries of some States in the First Schedule to the Constitution. Which one of the following groups consists of these States?",
+  "options": {
+   "a": "Assam, Mizoram, Tripura and West Bengal",
+   "b": "Bihar, Meghalaya, Tripura and West Bengal",
+   "c": "Assam, Meghalaya, Mizoram and West Bengal",
+   "d": "Assam, Meghalaya, Tripura and West Bengal"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The First Schedule describes the territory of each State. When land of a State is given to another country, its entry must be changed, and this needs an **amendment of the Constitution**. The 100th Amendment changed the entries of **Assam, West Bengal, Meghalaya and Tripura**.\n\nThe entries of Mizoram and Bihar were not touched by it. The amendment came into effect on 31 July 2015. India received some areas and gave up others: in Meghalaya and West Bengal territory was both added and taken away, in Assam territory was given up, and in Tripura it was added.",
+  "facts": [
+   {
+    "claim": "The 100th Amendment changed the entries of Assam, West Bengal, Meghalaya and Tripura in the First Schedule",
+    "basis": "Constitution of India (legislative.gov.in), Appendix I (One Hundredth Amendment Act, 2015, section 3)",
+    "quote": "in the paragraph relating to the territories of the State of Meghalaya"
+   },
+   {
+    "claim": "It came into effect on 31 July 2015",
+    "basis": "Constitution of India (legislative.gov.in), First Schedule, footnotes, and Appendix I",
+    "quote": "31st day of July, 2015"
+   }
+  ]
+ },
+ {
+  "id": "n6-107",
+  "round": 2,
+  "point": "6.5",
+  "plan": "p6-102",
+  "idea": "The administrator of a Union territory acts for the President, as far as the President thinks fit; the Constitution gives him neither a term nor qualifications.",
+  "note": "k6-7",
+  "stem": "With reference to the administrator of a Union territory, consider the following statements:\n\n1. Unless Parliament has provided otherwise by law, the President decides to what extent he acts through the administrator.\n\n2. The Constitution fixes a term of five years for him, as it does for the Governor of a State.\n\n3. The Constitution requires him to have completed the age of thirty-five years.\n\n4. Administrators of different Union territories can have different designations.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 and 3 only",
+   "b": "1, 2 and 4 only",
+   "c": "1 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A Governor is the head of a State under the Constitution. An administrator only acts **for the President**, who is the one that administers the Union territory.\n\n- **Statement 1: correct.** Article 239 uses the words \"to such extent as he thinks fit\".\n- **Statement 2: not correct.** Article 156 gives a term of five years to a Governor. Article 239 says nothing about the term of an administrator.\n- **Statement 3: not correct.** This is a condition for a Governor, in Article 157. No such condition is laid down for an administrator.\n- **Statement 4: correct.** The President appoints the administrator \"with such designation as he may specify\". For Delhi, the Constitution itself fixes the title of Lieutenant Governor.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the administrator of a Union territory, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Unless Parliament has provided otherwise by law, the President decides to what extent he acts through the administrator.",
+     "truth": true,
+     "why": "Article 239 uses the words \"to such extent as he thinks fit\"."
+    },
+    {
+     "label": "2",
+     "text": "The Constitution fixes a term of five years for him, as it does for the Governor of a State.",
+     "truth": false,
+     "why": "Article 156 gives a term of five years to a Governor. Article 239 says nothing about the term of an administrator."
+    },
+    {
+     "label": "3",
+     "text": "The Constitution requires him to have completed the age of thirty-five years.",
+     "truth": false,
+     "why": "This is a condition for a Governor, in Article 157. No such condition is laid down for an administrator."
+    },
+    {
+     "label": "4",
+     "text": "Administrators of different Union territories can have different designations.",
+     "truth": true,
+     "why": "The President appoints the administrator \"with such designation as he may specify\". For Delhi, the Constitution itself fixes the title of Lieutenant Governor."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The President administers a Union territory through an administrator, to the extent he thinks fit, with the designation he specifies",
+    "basis": "Constitution of India (legislative.gov.in), Article 239(1)",
+    "quote": "to such extent as he thinks fit, through an administrator to be appointed by him with such designation as he may specify"
+   },
+   {
+    "claim": "Term of a Governor: five years",
+    "basis": "Constitution of India (legislative.gov.in), Article 156(3)",
+    "quote": "a Governor shall hold office for a term of five years"
+   },
+   {
+    "claim": "A Governor must have completed thirty-five years of age",
+    "basis": "Constitution of India (legislative.gov.in), Article 157",
+    "quote": "has completed the age of thirty-five years"
+   },
+   {
+    "claim": "The administrator of Delhi is designated as Lieutenant Governor",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AA(1)",
+    "quote": "shall be designated as the Lieutenant Governor"
+   }
+  ]
+ },
+ {
+  "id": "n6-108",
+  "round": 2,
+  "point": "6.7",
+  "plan": "p6-120",
+  "idea": "The Lieutenant Governor is not bound by the Ministers where a law of Parliament gives the power to him: in Jammu and Kashmir for the All India Services, in Delhi for naming members of the Municipal Corporation (Supreme Court, 2024).",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Consider the following statements about the Lieutenant Governors of two Union territories:\n\n1. The Lieutenant Governor of Jammu and Kashmir has to follow the advice of the Council of Ministers also in matters of the All India Services.\n\n2. If a question arises whether a matter falls within the discretion of the Lieutenant Governor of Jammu and Kashmir, the decision of the President is final.\n\n3. In 2024 the Supreme Court held that the Lieutenant Governor of Delhi has to act on the advice of the Council of Ministers when he nominates members to the Municipal Corporation of Delhi.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Ministers advise the Lieutenant Governor only within the field of the Assembly. Where **a law of Parliament gives the decision to him**, he can act without their advice.\n\n- **Statement 1: not correct.** The Jammu and Kashmir Reorganisation Act, 2019 says that he acts in his discretion in matters of the All India Services and of the Anti Corruption Bureau.\n- **Statement 2: not correct.** Under section 53 of the same Act the decision of the Lieutenant Governor himself is final.\n- **Statement 3: not correct.** The Court held the opposite. A law of Parliament, the Delhi Municipal Corporation Act, 1957, gives this power to the Lieutenant Governor by name. So it is his own duty under that law, and he is not bound by the advice of the Ministers.\n\nFor Delhi, Article 239AA(4) says this openly: he acts on advice except where a law requires him to act in his discretion.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about the Lieutenant Governors of two Union territories:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Lieutenant Governor of Jammu and Kashmir has to follow the advice of the Council of Ministers also in matters of the All India Services.",
+     "truth": false,
+     "why": "The Jammu and Kashmir Reorganisation Act, 2019 says that he acts in his discretion in matters of the All India Services and of the Anti Corruption Bureau."
+    },
+    {
+     "label": "2",
+     "text": "If a question arises whether a matter falls within the discretion of the Lieutenant Governor of Jammu and Kashmir, the decision of the President is final.",
+     "truth": false,
+     "why": "Under section 53 of the same Act the decision of the Lieutenant Governor himself is final."
+    },
+    {
+     "label": "3",
+     "text": "In 2024 the Supreme Court held that the Lieutenant Governor of Delhi has to act on the advice of the Council of Ministers when he nominates members to the Municipal Corporation of Delhi.",
+     "truth": false,
+     "why": "The Court held the opposite. A law of Parliament, the Delhi Municipal Corporation Act, 1957, gives this power to the Lieutenant Governor by name. So it is his own duty under that law, and he is not bound by the advice of the Ministers."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Discretion of the Lieutenant Governor in matters of the All India Services and the Anti Corruption Bureau; his own decision on the extent of his discretion is final",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019, section 53(2) with proviso"
+   },
+   {
+    "claim": "He nominates ten persons to the Municipal Corporation of Delhi under section 3(3)(b)(i) of the Act of 1957; he is to act as this law says and not to be guided by the advice of the Council of Ministers",
+    "basis": "Supreme Court, Government of NCT of Delhi v Office of Lieutenant Governor of Delhi, 2024 INSC 578 (5 August 2024), paragraphs 1, 37, 38(x) and 39, https://api.sci.gov.in/supremecourt/2023/10697/10697_2023_15_1501_54592_Judgement_05-Aug-2024.pdf"
+   },
+   {
+    "claim": "In Delhi the Ministers advise except where a law requires him to act in his discretion",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AA(4)",
+    "quote": "except in so far as he is, by or under any law, required to act in his discretion"
+   }
+  ]
+ },
+ {
+  "id": "n6-109",
+  "round": 2,
+  "point": "6.4",
+  "plan": "p6-108",
+  "idea": "In 1950 the Constitution had four kinds of units: Part A States under a Governor, Part B States under a Rajpramukh and the general control of the Union, Part C States run by the Union, and the Part D territory of the Andaman and Nicobar Islands.",
+  "note": null,
+  "stem": "When the Constitution came into force in 1950, the First Schedule had four Parts. Consider the following pairs:\n\n|  | Part of the First Schedule | What was special about it |\n| --- | --- | --- |\n| 1. | Part A States | Were placed under the general control of the Government of India by the original Article 371 |\n| 2. | Part B States | Had a Rajpramukh as their constitutional head |\n| 3. | Part C States | Were administered by the Centre on a unitary basis |\n| 4. | Part D | Named the former French settlements, such as Pondicherry |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "In 1950 the units of the Union were **not equal**. The States Reorganisation Commission wanted this to end, and in 1956 the Seventh Amendment left only two kinds: States and Union territories.\n\n- **Pair 1: not correct.** The original Article 371 was about the Part B States. The Part A States had a Governor and no such control.\n- **Pair 2: correct.** They were made mainly of former princely States. The Rajpramukh had much the same position as the Governor of a Part A State.\n- **Pair 3: correct.** Some of them received a legislature under an Act of 1951, but Parliament kept its full power to make laws for them.\n- **Pair 4: not correct.** Part D named the Andaman and Nicobar Islands. Pondicherry came into the First Schedule only later, as a Union territory.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "When the Constitution came into force in 1950, the First Schedule had four Parts. Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Part A States – Were placed under the general control of the Government of India by the original Article 371",
+     "truth": false,
+     "why": "The original Article 371 was about the Part B States. The Part A States had a Governor and no such control."
+    },
+    {
+     "label": "2",
+     "text": "Part B States – Had a Rajpramukh as their constitutional head",
+     "truth": true,
+     "why": "They were made mainly of former princely States. The Rajpramukh had much the same position as the Governor of a Part A State."
+    },
+    {
+     "label": "3",
+     "text": "Part C States – Were administered by the Centre on a unitary basis",
+     "truth": true,
+     "why": "Some of them received a legislature under an Act of 1951, but Parliament kept its full power to make laws for them."
+    },
+    {
+     "label": "4",
+     "text": "Part D – Named the former French settlements, such as Pondicherry",
+     "truth": false,
+     "why": "Part D named the Andaman and Nicobar Islands. Pondicherry came into the First Schedule only later, as a Union territory."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Part of the First Schedule",
+    "What was special about it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Three categories of States; Part B States had a Rajpramukh and were under Article 371; Part C States were administered by the Centre on a unitary basis",
+    "basis": "Report of the States Reorganisation Commission, 1955 (Government of India), https://archive.org/details/dli.csl.689 (paragraphs 33, 240, 242 and 271)"
+   },
+   {
+    "claim": "Part D of the First Schedule as adopted in 1949 names only the Andaman and Nicobar Islands",
+    "basis": "The Constitution of India as adopted on 26 November 1949 (Gazette of India Extraordinary), First Schedule, Part D, https://archive.org/details/TheConstitutionOfIndia1949"
+   },
+   {
+    "claim": "Puducherry entered the First Schedule by the Fourteenth Amendment of 1962",
+    "basis": "Constitution of India (legislative.gov.in), First Schedule, Union territories, entry 6 with footnote 5",
+    "quote": "the French Establishments in India known as Pondicherry, Karikal, Mahe and Yanam"
+   },
+   {
+    "claim": "The Seventh Amendment of 1956 replaced the Part C States by the Union territories",
+    "basis": "Constitution of India (legislative.gov.in), Part VIII, footnote 1",
+    "quote": "THE STATES IN PART C OF THE FIRST SCHEDULE"
+   }
+  ]
+ },
+ {
+  "id": "n6-110",
+  "round": 2,
+  "point": "6.6",
+  "plan": "p6-103",
+  "idea": "A regulation of the President for a Union territory (Article 240) is not an emergency measure like an Ordinance: it can be made at any time and does not lapse; but like an Ordinance it can change an Act of Parliament.",
+  "note": "k6-6",
+  "stem": "Consider the following comparison of two law-making powers of the President, an Ordinance under Article 123 and a regulation for a Union territory such as Lakshadweep under Article 240:\n\n|  | Feature | Ordinance | Regulation |\n| --- | --- | --- | --- |\n| 1. | Can be made while both Houses of Parliament are in session | No | Yes |\n| 2. | Ceases to operate six weeks after Parliament meets again, unless Parliament acts on it | Yes | Yes |\n| 3. | Can amend or repeal an Act of Parliament | Yes | No |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "An Ordinance is a **temporary** power for the time when Parliament is not sitting. A regulation under Article 240 is a **normal** way of making law for some Union territories.\n\n- **Row 1: correct.** Article 123 can be used except when both Houses are in session. Article 240 contains no such limit.\n- **Row 2: not correct.** This holds for an Ordinance only. Article 240 gives a regulation the same force and effect as an Act of Parliament, and sets no end date.\n- **Row 3: not correct.** An Ordinance has the force of an Act. A regulation too \"may repeal or amend any Act made by Parliament\" that applies to the Union territory.\n\nArticle 240 names the Andaman and Nicobar Islands, Lakshadweep, and Dadra and Nagar Haveli and Daman and Diu. For Puducherry it can be used only while the Assembly is dissolved or suspended.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following comparison of two law-making powers of the President, an Ordinance under Article 123 and a regulation for a Union territory such as Lakshadweep under Article 240:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Can be made while both Houses of Parliament are in session – No – Yes",
+     "truth": true,
+     "why": "Article 123 can be used except when both Houses are in session. Article 240 contains no such limit."
+    },
+    {
+     "label": "2",
+     "text": "Ceases to operate six weeks after Parliament meets again, unless Parliament acts on it – Yes – Yes",
+     "truth": false,
+     "why": "This holds for an Ordinance only. Article 240 gives a regulation the same force and effect as an Act of Parliament, and sets no end date."
+    },
+    {
+     "label": "3",
+     "text": "Can amend or repeal an Act of Parliament – Yes – No",
+     "truth": false,
+     "why": "An Ordinance has the force of an Act. A regulation too \"may repeal or amend any Act made by Parliament\" that applies to the Union territory."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Feature",
+    "Ordinance",
+    "Regulation"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "An Ordinance can be made except when both Houses are in session",
+    "basis": "Constitution of India (legislative.gov.in), Article 123(1)",
+    "quote": "except when both Houses of Parliament are in session"
+   },
+   {
+    "claim": "An Ordinance has the force of an Act and ceases six weeks from the reassembly of Parliament",
+    "basis": "Constitution of India (legislative.gov.in), Article 123(2)",
+    "quote": "cease to operate at the expiration of six weeks from the reassembly of Parliament"
+   },
+   {
+    "claim": "A regulation can repeal or amend an Act of Parliament",
+    "basis": "Constitution of India (legislative.gov.in), Article 240(2)",
+    "quote": "may repeal or amend any Act made by Parliament"
+   },
+   {
+    "claim": "A regulation has the same force and effect as an Act of Parliament",
+    "basis": "Constitution of India (legislative.gov.in), Article 240(2)",
+    "quote": "shall have the same force and effect as an Act of Parliament which applies to that territory"
+   },
+   {
+    "claim": "For Puducherry only while the legislature is dissolved or suspended",
+    "basis": "Constitution of India (legislative.gov.in), Article 240(1), second proviso",
+    "quote": "may, during the period of such dissolution or suspension, make regulations"
+   }
+  ]
+ },
+ {
+  "id": "n6-111",
+  "round": 2,
+  "point": "6.1",
+  "plan": "p6-106",
+  "idea": "The name of the country stands in Article 1 and can be changed only by a constitutional amendment with the special majority of Parliament, without the States; the name of a State can be changed by an ordinary law.",
+  "note": null,
+  "stem": "Article 1 of the Constitution calls the country by two names: \"India, that is Bharat\". Suppose that one of the two names is to be removed from this Article. What does the Constitution require for such a change?",
+  "options": {
+   "a": "An ordinary law of Parliament, as for the change of the name of a State",
+   "b": "A constitutional amendment, ratified by the Legislatures of at least half of the States",
+   "c": "An order of the President, approved by both Houses of Parliament within a fixed time",
+   "d": "A constitutional amendment passed by each House with a special majority"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The name of the country stands in **Article 1** itself. Any change of an Article needs an amendment under **Article 368**, and each House must pass the Bill with the special majority. Ratification by the States is needed only for the provisions named in the proviso to Article 368(2), and Article 1 is not one of them.\n\nThe name of a **State** is different. Articles 3 and 4 let Parliament change it, together with the First Schedule, by an ordinary law. This easier way is not open for the name of the country. No order of the President can change an Article either.",
+  "facts": [
+   {
+    "claim": "The two names of the country",
+    "basis": "Constitution of India (legislative.gov.in), Article 1(1)",
+    "quote": "India, that is Bharat, shall be a Union of States"
+   },
+   {
+    "claim": "Special majority in each House",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2)",
+    "quote": "by a majority of not less than two-thirds of the members of that House present and voting"
+   },
+   {
+    "claim": "Ratification only for the provisions listed in the proviso, which does not name Article 1",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso",
+    "quote": "ratified by the Legislatures of not less than one-half of the States"
+   },
+   {
+    "claim": "Parliament can alter the name of a State by law",
+    "basis": "Constitution of India (legislative.gov.in), Article 3(e)",
+    "quote": "alter the name of any State"
+   }
+  ]
+ },
+ {
+  "id": "n6-112",
+  "round": 2,
+  "point": "6.8",
+  "plan": "p6-117",
+  "idea": "The Act of 2019 made two different Union territories: Jammu and Kashmir with an Assembly and a Council of Ministers, Ladakh with advisers appointed by the Central Government; and one common High Court.",
+  "note": "k6-4",
+  "asOf": "2026-12-26",
+  "stem": "The Jammu and Kashmir Reorganisation Act, 2019 formed two Union territories, Jammu and Kashmir, and Ladakh. With reference to the provisions of this Act, consider the following statements:\n\n1. In both of them a Council of Ministers aids and advises the Lieutenant Governor.\n\n2. Both of them have the same High Court.\n\n3. It provided a Legislative Assembly only for Jammu and Kashmir, and not for Ladakh.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Jammu and Kashmir became a Union territory **with** a legislature, Ladakh one **without** a legislature. So only the first has Ministers who answer to an Assembly.\n\n- **Statement 1: not correct.** The Act provides a Council of Ministers only for Jammu and Kashmir. The Lieutenant Governor of Ladakh is assisted by advisers whom the Central Government appoints.\n- **Statement 2: correct.** Section 75 made the High Court of Jammu and Kashmir the common High Court for the two Union territories.\n- **Statement 3: correct.** Section 3 formed Ladakh \"without Legislature\", and section 14 gave Jammu and Kashmir an Assembly.\n\nAs Ladakh has no legislature, the Act lets the President make regulations for it under Article 240.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Jammu and Kashmir Reorganisation Act, 2019 formed two Union territories, Jammu and Kashmir, and Ladakh. With reference to the provisions of this Act, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In both of them a Council of Ministers aids and advises the Lieutenant Governor.",
+     "truth": false,
+     "why": "The Act provides a Council of Ministers only for Jammu and Kashmir. The Lieutenant Governor of Ladakh is assisted by advisers whom the Central Government appoints."
+    },
+    {
+     "label": "2",
+     "text": "Both of them have the same High Court.",
+     "truth": true,
+     "why": "Section 75 made the High Court of Jammu and Kashmir the common High Court for the two Union territories."
+    },
+    {
+     "label": "3",
+     "text": "It provided a Legislative Assembly only for Jammu and Kashmir, and not for Ladakh.",
+     "truth": true,
+     "why": "Section 3 formed Ladakh \"without Legislature\", and section 14 gave Jammu and Kashmir an Assembly."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Ladakh was formed without a legislature, Jammu and Kashmir has a Legislative Assembly",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019, sections 3, 4 and 14(2)"
+   },
+   {
+    "claim": "A Council of Ministers for Jammu and Kashmir; advisers appointed by the Central Government for Ladakh",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019, sections 53(1) and 58(4)"
+   },
+   {
+    "claim": "The High Court of Jammu and Kashmir is the common High Court",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019, section 75(1)(a)"
+   },
+   {
+    "claim": "The President may make regulations for Ladakh",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019, section 58(2)"
+   }
+  ]
+ },
+ {
+  "id": "n6-113",
+  "round": 2,
+  "point": "6.7",
+  "plan": "p6-104",
+  "idea": "In Delhi a law of the Assembly gives way to a law of Parliament even on a subject of the State List, whichever came first, unless it was reserved for the President and got his assent.",
+  "note": "k6-7",
+  "asOf": "2026-12-26",
+  "stem": "Parliament has made a law on public health for the Union territory of Delhi. Public health is a subject of the State List. Later the Legislative Assembly of Delhi passes a law on the same matter. One of its provisions is repugnant to the law of Parliament. The Lieutenant Governor gives his assent and does not reserve the Bill for the President.\n\nWith reference to this situation, consider the following statements:\n\n1. The provision made by the Assembly prevails, because public health is a subject of the State List.\n\n2. If the Bill had been reserved for the President and had received his assent, the law of the Assembly would prevail in Delhi.\n\n3. If the law of Parliament had been passed after the law of the Assembly, the law of Parliament would prevail.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1 and 2 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "For a State, Parliament normally cannot make laws on a subject of the State List. For **a Union territory it can**, and in a conflict its law comes first.\n\n- **Statement 1: not correct.** Article 239AA(3)(b) lets Parliament make laws for Delhi on any matter. So the State List does not protect the Assembly against Parliament.\n- **Statement 2: correct.** This is the exception in the first proviso to Article 239AA(3)(c).\n- **Statement 3: correct.** It prevails \"whether passed before or after the law made by the Legislative Assembly\".\n\nEven after the assent of the President, Parliament can later amend or repeal the law of the Assembly.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Parliament has made a law on public health for the Union territory of Delhi. Public health is a subject of the State List. Later the Legislative Assembly of Delhi passes a law on the same matter. One of its provisions is repugnant to the law of Parliament. The Lieutenant Governor gives his assent and does not reserve the Bill for the President.\n\nWith reference to this situation, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The provision made by the Assembly prevails, because public health is a subject of the State List.",
+     "truth": false,
+     "why": "Article 239AA(3)(b) lets Parliament make laws for Delhi on any matter. So the State List does not protect the Assembly against Parliament."
+    },
+    {
+     "label": "2",
+     "text": "If the Bill had been reserved for the President and had received his assent, the law of the Assembly would prevail in Delhi.",
+     "truth": true,
+     "why": "This is the exception in the first proviso to Article 239AA(3)(c)."
+    },
+    {
+     "label": "3",
+     "text": "If the law of Parliament had been passed after the law of the Assembly, the law of Parliament would prevail.",
+     "truth": true,
+     "why": "It prevails \"whether passed before or after the law made by the Legislative Assembly\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Parliament can make laws for Delhi on any matter",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AA(3)(b)",
+    "quote": "to make laws with respect to any matter for a Union territory or any part thereof"
+   },
+   {
+    "claim": "The law of Parliament prevails, whether passed before or after",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AA(3)(c)",
+    "quote": "whether passed before or after the law made by the Legislative Assembly"
+   },
+   {
+    "claim": "Exception after the assent of the President",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AA(3)(c), first proviso",
+    "quote": "reserved for the consideration of the President and has received his assent, such law shall prevail in the National Capital Territory"
+   },
+   {
+    "claim": "Parliament can still amend or repeal it",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AA(3)(c), second proviso",
+    "quote": "adding to, amending, varying or repealing the law so made"
+   },
+   {
+    "claim": "Public health is in the State List",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, State List, entry 6",
+    "quote": "Public health and sanitation"
+   }
+  ]
+ },
+ {
+  "id": "n6-114",
+  "round": 2,
+  "point": "6.5",
+  "plan": "p6-127",
+  "idea": "The Union territories have different roots: Puducherry from the French, Dadra and Nagar Haveli from the Portuguese, Chandigarh out of the division of Punjab, Lakshadweep out of the old State of Madras.",
+  "note": null,
+  "stem": "Consider the following pairs:\n\n|  | Union territory (or a part of it) | What it was before |\n| --- | --- | --- |\n| 1. | Puducherry | Settlements of the French in India |\n| 2. | Chandigarh | A part of the State of Punjab, until that State was reorganised in 1966 |\n| 3. | Lakshadweep | A possession of the Portuguese, until 1961 |\n| 4. | Dadra and Nagar Haveli | A territory known as \"Free Dadra and Nagar Haveli\", until 1961 |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1, 2 and 4 only",
+   "b": "2 and 3 only",
+   "c": "1, 3 and 4 only",
+   "d": "1 and 4 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "The Union territories have **different roots**: some came from another European power, some were cut out of a State.\n\n- **Pair 1: correct.** The First Schedule names four of them: Pondicherry, Karikal, Mahe and Yanam.\n- **Pair 2: correct.** It is defined in the First Schedule through the Punjab Reorganisation Act, 1966.\n- **Pair 3: not correct.** The islands belonged to India already. In 1956 the reorganisation of the States made them a Union territory; the Laccadive Islands had been a part of the Malabar district of Madras.\n- **Pair 4: correct.** The First Schedule itself uses this name. The Tenth Amendment made it a Union territory on 11 August 1961.\n\nIn 1962 the settlements of the French became a Union territory by the Fourteenth Amendment.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Puducherry – Settlements of the French in India",
+     "truth": true,
+     "why": "The First Schedule names four of them: Pondicherry, Karikal, Mahe and Yanam."
+    },
+    {
+     "label": "2",
+     "text": "Chandigarh – A part of the State of Punjab, until that State was reorganised in 1966",
+     "truth": true,
+     "why": "It is defined in the First Schedule through the Punjab Reorganisation Act, 1966."
+    },
+    {
+     "label": "3",
+     "text": "Lakshadweep – A possession of the Portuguese, until 1961",
+     "truth": false,
+     "why": "The islands belonged to India already. In 1956 the reorganisation of the States made them a Union territory; the Laccadive Islands had been a part of the Malabar district of Madras."
+    },
+    {
+     "label": "4",
+     "text": "Dadra and Nagar Haveli – A territory known as \"Free Dadra and Nagar Haveli\", until 1961",
+     "truth": true,
+     "why": "The First Schedule itself uses this name. The Tenth Amendment made it a Union territory on 11 August 1961."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    }
+   },
+   "columns": [
+    "Union territory (or a part of it)",
+    "What it was before"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Puducherry: former French Establishments",
+    "basis": "Constitution of India (legislative.gov.in), First Schedule, Union territories, entry 6",
+    "quote": "the French Establishments in India known as Pondicherry, Karikal, Mahe and Yanam"
+   },
+   {
+    "claim": "Chandigarh: Punjab Reorganisation Act, 1966",
+    "basis": "Constitution of India (legislative.gov.in), First Schedule, Union territories, entry 7",
+    "quote": "The territories specified in section 4 of the Punjab Reorganisation Act, 1966"
+   },
+   {
+    "claim": "Lakshadweep: section 6 of the States Reorganisation Act, 1956",
+    "basis": "Constitution of India (legislative.gov.in), First Schedule, Union territories, entry 3",
+    "quote": "The territory specified in section 6 of the States Reorganisation Act, 1956"
+   },
+   {
+    "claim": "The Laccadive Islands belonged to the Malabar district of Madras",
+    "basis": "Report of the States Reorganisation Commission, 1955 (Government of India), https://archive.org/details/dli.csl.689 (summary, point 28, under Kerala, with paragraphs 302 to 318)"
+   },
+   {
+    "claim": "Dadra and Nagar Haveli: \"Free Dadra and Nagar Haveli\" until 11 August 1961",
+    "basis": "Constitution of India (legislative.gov.in), First Schedule, Union territories, entry 4 with footnote 3",
+    "quote": "Free Dadra and Nagar Haveli"
+   }
+  ]
+ },
+ {
+  "id": "n6-115",
+  "round": 2,
+  "point": "6.8",
+  "plan": "p6-123",
+  "idea": "The changes of 2019 rest on two different things: an order of the President under Article 370 brought the whole Constitution to Jammu and Kashmir, while the Act of Parliament made the two Union territories, abolished the Legislative Council and took police and public order from the Assembly.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Several changes were made for Jammu and Kashmir in 2019. Some rest on orders of the President under Article 370, others on the Jammu and Kashmir Reorganisation Act, 2019. Which one of the following rests on an order of the President, and not on the Act?",
+  "options": {
+   "a": "The application of all the provisions of the Constitution of India",
+   "b": "The formation of Ladakh as a separate Union territory",
+   "c": "The abolition of the Legislative Council of Jammu and Kashmir",
+   "d": "The removal of police and public order from the powers of the Legislative Assembly"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Until 2019 only a part of the Constitution of India applied to Jammu and Kashmir, by orders made under Article 370. An **order of the President** of August 2019 applied **all its provisions**. In 2023 the Supreme Court held that this application was valid.\n\nThe other three changes are in the **Reorganisation Act**, a law of Parliament. Section 3 formed Ladakh, section 57 abolished the Legislative Council, and section 32 keeps \"Public Order\" and \"Police\" out of the field of the Assembly.",
+  "facts": [
+   {
+    "claim": "Paragraph 2 of the order CO 272, made by the President under Article 370(1)(d), applied all the provisions of the Constitution and is valid",
+    "basis": "Supreme Court, In re: Article 370 of the Constitution, 2023 INSC 1058 (11 December 2023), https://www.livelaw.in/pdf_upload/inrearticle370oftheconstitutionvsappearedonbehalfoftheon11december2023-597159.pdf (paragraph 514(i))"
+   },
+   {
+    "claim": "Ladakh; end of the Legislative Council; no power of the Assembly over public order and police",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019, sections 3, 32(1) and 57(1)"
+   }
+  ]
+ },
+ {
+  "id": "n6-116",
+  "round": 2,
+  "point": "6.7",
+  "plan": "p6-109",
+  "idea": "The Central Government nominates members to the Assembly of Puducherry; they vote like elected members, even on a motion of no confidence. The Assembly of Delhi has no nominated members.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the members of the Legislative Assemblies of Puducherry and Delhi, consider the following statements:\n\n1. The Central Government can nominate members to the Assembly of Puducherry only with the concurrence of the Government of Puducherry.\n\n2. A nominated member of the Assembly of Puducherry can vote on a motion of no confidence against the Council of Ministers.\n\n3. All the members of the Assembly of Delhi are chosen by direct election.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Article 239A itself allows for Puducherry a legislature that is **partly nominated and partly elected**. Article 239AA allows for Delhi only an elected one.\n\n- **Statement 1: not correct.** Section 3(3) of the Act of 1963 gives the power to the Central Government. In 2018 the Supreme Court held that no concurrence is needed.\n- **Statement 2: correct.** The Court held that nominated members can vote on all questions in the Assembly, also on the Budget and on such a motion.\n- **Statement 3: correct.** Article 239AA(2) says that its seats are filled by direct election.\n\nIn the election of the President of India only the elected members of an Assembly vote. This rule in Article 54 also covers Delhi, Puducherry and, since December 2026, Jammu and Kashmir.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the members of the Legislative Assemblies of Puducherry and Delhi, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Central Government can nominate members to the Assembly of Puducherry only with the concurrence of the Government of Puducherry.",
+     "truth": false,
+     "why": "Section 3(3) of the Act of 1963 gives the power to the Central Government. In 2018 the Supreme Court held that no concurrence is needed."
+    },
+    {
+     "label": "2",
+     "text": "A nominated member of the Assembly of Puducherry can vote on a motion of no confidence against the Council of Ministers.",
+     "truth": true,
+     "why": "The Court held that nominated members can vote on all questions in the Assembly, also on the Budget and on such a motion."
+    },
+    {
+     "label": "3",
+     "text": "All the members of the Assembly of Delhi are chosen by direct election.",
+     "truth": true,
+     "why": "Article 239AA(2) says that its seats are filled by direct election."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Central Government may nominate members",
+    "basis": "Government of Union Territory of Puducherry Act, 1963 (Government of Union Territories Act until December 2026), section 3(3)"
+   },
+   {
+    "claim": "No concurrence of the Government of Puducherry is needed; nominated members vote on the Budget and on a motion of no confidence",
+    "basis": "Supreme Court, K. Lakshminarayanan v Union of India, 6 December 2018, https://api.sci.gov.in/supremecourt/2018/11254/11254_2018_Judgement_06-Dec-2018.pdf (paragraphs 54, 88 and 94)"
+   },
+   {
+    "claim": "Article 239A allows a partly nominated legislature",
+    "basis": "Constitution of India (legislative.gov.in), Article 239A(1)(a)",
+    "quote": "whether elected or partly nominated and partly elected"
+   },
+   {
+    "claim": "The seats in the Assembly of Delhi are filled by direct election",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AA(2)(a)",
+    "quote": "shall be filled by members chosen by direct election"
+   },
+   {
+    "claim": "Only elected members vote for the President, also in Delhi and Puducherry",
+    "basis": "Constitution of India (legislative.gov.in), Article 54",
+    "quote": "the elected members of the Legislative Assemblies of the States"
+   },
+   {
+    "claim": "Since 12 December 2026 \"State\" in Article 54 also includes the Union territory of Jammu and Kashmir",
+    "basis": "Constitution (One Hundred and Seventh Amendment) Act, 2026, section 2, https://egazette.gov.in/WriteReadData/2026/278682.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n6-117",
+  "round": 2,
+  "point": "6.1",
+  "plan": "p6-125",
+  "idea": "The territory of India takes in the States, the Union territories and whatever land is acquired later; land not named in the First Schedule is governed like a Union territory, so Parliament can make laws for it on every subject.",
+  "note": "k6-9",
+  "stem": "Suppose that India acquires an island from another country, and that the First Schedule to the Constitution has not yet been changed. Consider the following statements about the position under the Constitution:\n\n1. The island is not a part of the territory of India until it is named in the First Schedule.\n\n2. The rules of the Constitution on Union territories cannot be applied to the island.\n\n3. Parliament cannot make a law for the island on a subject of the State List.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There is only one correct statement.",
+   "b": "There are two correct statements, that include statement 3.",
+   "c": "All three statements are correct.",
+   "d": "There is no correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The territory of India is **wider** than the list in the First Schedule. Land that is acquired but not yet named there is treated like a **Union territory**.\n\n- **Statement 1: not correct.** Article 1(3) has three parts: the States, the Union territories named in the First Schedule, and \"such other territories as may be acquired\".\n- **Statement 2: not correct.** Article 366(30) says that \"Union territory\" includes any other territory of India that is not named in the First Schedule.\n- **Statement 3: not correct.** Under Article 246(4) Parliament can make laws on any matter for a part of India that is not included in a State, even on a matter of the State List.\n\nParliament can later admit such a territory into the Union as a State under Article 2.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Suppose that India acquires an island from another country, and that the First Schedule to the Constitution has not yet been changed. Consider the following statements about the position under the Constitution:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The island is not a part of the territory of India until it is named in the First Schedule.",
+     "truth": false,
+     "why": "Article 1(3) has three parts: the States, the Union territories named in the First Schedule, and \"such other territories as may be acquired\"."
+    },
+    {
+     "label": "2",
+     "text": "The rules of the Constitution on Union territories cannot be applied to the island.",
+     "truth": false,
+     "why": "Article 366(30) says that \"Union territory\" includes any other territory of India that is not named in the First Schedule."
+    },
+    {
+     "label": "3",
+     "text": "Parliament cannot make a law for the island on a subject of the State List.",
+     "truth": false,
+     "why": "Under Article 246(4) Parliament can make laws on any matter for a part of India that is not included in a State, even on a matter of the State List."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The territory of India includes territories that may be acquired",
+    "basis": "Constitution of India (legislative.gov.in), Article 1(3)(c)",
+    "quote": "such other territories as may be acquired"
+   },
+   {
+    "claim": "\"Union territory\" includes territory of India not specified in the First Schedule",
+    "basis": "Constitution of India (legislative.gov.in), Article 366(30)",
+    "quote": "includes any other territory comprised within the territory of India but not specified in that Schedule"
+   },
+   {
+    "claim": "Parliament can make laws on any matter for a part of India not included in a State",
+    "basis": "Constitution of India (legislative.gov.in), Article 246(4)",
+    "quote": "notwithstanding that such matter is a matter enumerated in the State List"
+   },
+   {
+    "claim": "Parliament can admit new States",
+    "basis": "Constitution of India (legislative.gov.in), Article 2",
+    "quote": "Parliament may by law admit into the Union, or establish, new States"
+   }
+  ]
+ },
+ {
+  "id": "n6-118",
+  "round": 2,
+  "point": "6.6",
+  "plan": "p6-121",
+  "idea": "A State must have a High Court, a Union territory need not have one of its own: Parliament decides by law, and may even give an existing court there the rank of a High Court for some purposes only.",
+  "note": null,
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nParliament can by law declare a court that already exists in a Union territory to be a High Court for only some of the purposes of the Constitution.\n\n**Statement II:**  \nThe Constitution lays down that there shall be a High Court for each State and for each Union territory.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "A High Court for **each State** is a rule of the Constitution. A High Court for a **Union territory** is a choice of Parliament.\n\n- **Statement I: correct.** Article 241(1) lets Parliament set up a High Court for a Union territory, or declare a court there to be a High Court \"for all or any of the purposes of this Constitution\".\n- **Statement II: not correct.** Article 214 says this only for each State. For a Union territory, Article 241 says that Parliament \"may\" make such a law.\n\nUnder Article 230 Parliament can also extend the jurisdiction of the High Court of a State to a Union territory. A High Court for each State does not mean a separate one: under Article 231 Parliament can set up a common High Court for two or more States.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Parliament can by law declare a court that already exists in a Union territory to be a High Court for only some of the purposes of the Constitution.",
+     "truth": true,
+     "why": "Article 241(1) lets Parliament set up a High Court for a Union territory, or declare a court there to be a High Court \"for all or any of the purposes of this Constitution\"."
+    },
+    {
+     "label": "2",
+     "text": "The Constitution lays down that there shall be a High Court for each State and for each Union territory.",
+     "truth": false,
+     "why": "Article 214 says this only for each State. For a Union territory, Article 241 says that Parliament \"may\" make such a law."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Parliament may constitute a High Court for a Union territory or declare a court to be one",
+    "basis": "Constitution of India (legislative.gov.in), Article 241(1)",
+    "quote": "to be a High Court for all or any of the purposes of this Constitution"
+   },
+   {
+    "claim": "There shall be a High Court for each State",
+    "basis": "Constitution of India (legislative.gov.in), Article 214",
+    "quote": "There shall be a High Court for each State"
+   },
+   {
+    "claim": "Extension of the jurisdiction of a High Court to a Union territory",
+    "basis": "Constitution of India (legislative.gov.in), Article 230(1)",
+    "quote": "extend the jurisdiction of a High Court to, or exclude the jurisdiction of a High Court from, any Union territory"
+   },
+   {
+    "claim": "Common High Court",
+    "basis": "Constitution of India (legislative.gov.in), Article 231(1)",
+    "quote": "establish a common High Court for two or more States"
+   }
+  ]
+ },
+ {
+  "id": "n6-119",
+  "round": 2,
+  "point": "6.2",
+  "plan": "p6-116",
+  "idea": "Settling where a doubtful boundary runs is not giving away territory: an award that fixes the line can be carried out by the executive, while handing over land that is admittedly Indian needs an amendment of the Constitution.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "India and a neighbouring country have never agreed where their boundary runs through a marsh. Both agree in writing to accept the award of a tribunal. The tribunal fixes the line, and a part of the marsh that India had claimed falls on the other side. Some citizens go to court. They say that the award cannot be carried out without an amendment of the First Schedule. According to the judgment of the Supreme Court in the case on the Rann of Kutch award (1969), which one of the following is correct?",
+  "options": {
+   "a": "The executive can carry out the award, because fixing a disputed boundary is not cession of territory",
+   "b": "The award needs an amendment of the Constitution, because every loss of an area claimed by India is cession",
+   "c": "The award needs a law under Article 3, because the boundary of a State changes",
+   "d": "The award cannot be carried out at all, because the territory of India can never be given up"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Supreme Court made a clear difference. If land that is **known to be Indian** is given to another country, this is cession, and it needs an amendment of the Constitution. If the line itself was **never certain**, an award only shows where it runs. It gives nothing away, and the executive can carry it out.\n\nSo a claim alone does not make the land Indian territory, and the award does not alter a State under Article 3. Territory can be given up, but only by an amendment. The Court had said this in 1960 in the Berubari case, where the land was Indian in law and in fact.",
+  "facts": [
+   {
+    "claim": "A settlement of a boundary dispute is not a cession of territory; the executive can implement it; no cession of Indian territory without a constitutional amendment",
+    "basis": "Supreme Court, Maganbhai Ishwarbhai Patel v Union of India, 9 January 1969, https://api.sci.gov.in/jonew/judis/1860.pdf (3 SCR 254, at pages 283, 284, 287 to 289)"
+   },
+   {
+    "claim": "In the first Berubari case an amendment was needed, because the territory was Indian in law and in fact",
+    "basis": "Supreme Court, Maganbhai Ishwarbhai Patel v Union of India, 9 January 1969, https://api.sci.gov.in/jonew/judis/1860.pdf (headnote (ii) and page 282)"
+   }
+  ]
+ },
+ {
+  "id": "n6-120",
+  "round": 2,
+  "point": "6.7",
+  "plan": "p6-113",
+  "idea": "Under the Act of 2026 the size of the Assemblies of Delhi, Puducherry and Jammu and Kashmir is no longer written in the law: the Delimitation Commission fixes it, but not below a minimum.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Legislative Assemblies of Union territories after the Union Territories Laws (Amendment) Act, 2026, consider the following statements:\n\n1. The number of elected members of the Assembly of Delhi is to be determined by the Delimitation Commission.\n\n2. The Assembly of Delhi cannot be given fewer than seventy elected members.\n\n3. The seats kept vacant for the area of Jammu and Kashmir under the occupation of Pakistan are not counted in the total membership of its Assembly.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act of 2026 moves the decision on the size of these Assemblies **from the law to the Delimitation Commission**. The number can rise, but it cannot fall below the minimum.\n\n- **Statement 1: correct.** The Act no longer writes a fixed number into the law for Delhi, Puducherry, or Jammu and Kashmir.\n- **Statement 2: correct.** The Act sets a minimum: seventy for Delhi, thirty for Puducherry, and one hundred and fourteen for Jammu and Kashmir.\n- **Statement 3: correct.** Twenty-four seats remain vacant until the people of that area can elect their representatives.\n\n**What changed after the book:** until December 2026 the laws themselves fixed the number, for example seventy for Delhi.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Legislative Assemblies of Union territories after the Union Territories Laws (Amendment) Act, 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The number of elected members of the Assembly of Delhi is to be determined by the Delimitation Commission.",
+     "truth": true,
+     "why": "The Act no longer writes a fixed number into the law for Delhi, Puducherry, or Jammu and Kashmir."
+    },
+    {
+     "label": "2",
+     "text": "The Assembly of Delhi cannot be given fewer than seventy elected members.",
+     "truth": true,
+     "why": "The Act sets a minimum: seventy for Delhi, thirty for Puducherry, and one hundred and fourteen for Jammu and Kashmir."
+    },
+    {
+     "label": "3",
+     "text": "The seats kept vacant for the area of Jammu and Kashmir under the occupation of Pakistan are not counted in the total membership of its Assembly.",
+     "truth": true,
+     "why": "Twenty-four seats remain vacant until the people of that area can elect their representatives."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Delhi: number determined by the Delimitation Commission, not less than seventy",
+    "basis": "Government of National Capital Territory of Delhi Act, 1991, section 3, as changed by the Union Territories Laws (Amendment) Act, 2026 (22 of 2026), https://egazette.gov.in/WriteReadData/2026/278680.pdf"
+   },
+   {
+    "claim": "Puducherry: not less than thirty",
+    "basis": "Government of Union Territory of Puducherry Act, 1963 (Government of Union Territories Act until December 2026), section 3(2), as changed by the Act of 2026"
+   },
+   {
+    "claim": "Jammu and Kashmir: not less than one hundred and fourteen; twenty-four seats remain vacant and are not counted",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019, section 14(3) and (4), as changed by the Act of 2026"
+   }
+  ]
+ },
+ {
+  "id": "n6-121",
+  "round": 2,
+  "point": "6.4",
+  "plan": "p6-122",
+  "idea": "The States Reorganisation Commission refused to make language the only test and wanted the unequal kinds of States to go.",
+  "note": "k6-10",
+  "stem": "With reference to the recommendations of the States Reorganisation Commission (1955), consider the following statements:\n\n1. Every language group should have a State of its own.\n\n2. The constitutional differences between the Part A, Part B and Part C States should come to an end.\n\n3. India should consist of two kinds of units: States, and territories administered by the Centre.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There is only one correct statement.",
+   "b": "There are two correct statements, that are statements 2 and 3.",
+   "c": "There are two correct statements, that include statement 1.",
+   "d": "All three statements are correct."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Commission accepted language as an important factor, but it **refused \"one language, one State\"**. It looked at all the circumstances of each case.\n\n- **Statement 1: not correct.** The Commission said that no proposal should be decided by a single test. Language was one factor. National unity, finance and administration also counted.\n- **Statement 2: correct.** It called the existing disparity between the units something that \"should disappear\" with the reorganisation.\n- **Statement 3: correct.** It wanted the small Part C States to join their larger neighbours where possible, and the rest to become centrally administered territories.\n\nIn 1956 the Seventh Amendment and the States Reorganisation Act carried out the plan of two kinds of units. But the Commission had proposed sixteen States and three territories, and the law made fourteen States and six Union territories.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the recommendations of the States Reorganisation Commission (1955), consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Every language group should have a State of its own.",
+     "truth": false,
+     "why": "The Commission said that no proposal should be decided by a single test. Language was one factor. National unity, finance and administration also counted."
+    },
+    {
+     "label": "2",
+     "text": "The constitutional differences between the Part A, Part B and Part C States should come to an end.",
+     "truth": true,
+     "why": "It called the existing disparity between the units something that \"should disappear\" with the reorganisation."
+    },
+    {
+     "label": "3",
+     "text": "India should consist of two kinds of units: States, and territories administered by the Centre.",
+     "truth": true,
+     "why": "It wanted the small Part C States to join their larger neighbours where possible, and the rest to become centrally administered territories."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "2": true,
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "1": true,
+     "count": 2
+    },
+    "d": {
+     "count": 3
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No single test; the disparity between the units should disappear; two categories of units",
+    "basis": "Report of the States Reorganisation Commission, 1955 (Government of India), https://archive.org/details/dli.csl.689 (summary, points 20, 21, 23, 25 and 26)"
+   },
+   {
+    "claim": "The Commission refused the theory of one language, one State",
+    "basis": "Report of the States Reorganisation Commission, 1955 (Government of India), https://archive.org/details/dli.csl.689 (paragraph 163)"
+   },
+   {
+    "claim": "The Commission proposed sixteen States and three territories; the States Reorganisation Act of 1956 led to fourteen States and six Union territories",
+    "basis": "Report of the States Reorganisation Commission, 1955 (Government of India), https://archive.org/details/dli.csl.689 (summary, point 27); NCERT Class XII, Politics in India since Independence, Chapter 1 (Challenges of Nation Building), https://ncert.nic.in/textbook/pdf/leps201.pdf"
+   },
+   {
+    "claim": "The Seventh Amendment of 1956 introduced the Union territories",
+    "basis": "Constitution of India (legislative.gov.in), Part VIII, footnote 1",
+    "quote": "Subs. by the Constitution (Seventh Amendment) Act, 1956, s. 17, for the heading"
+   }
+  ]
+ },
+ {
+  "id": "n6-122",
+  "round": 2,
+  "point": "6.5",
+  "plan": "p6-112",
+  "idea": "Every Union territory has at least one member in the Lok Sabha, but only the three with an Assembly have seats in the Rajya Sabha, and there the elected members of the Assembly choose them.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the representation of the Union territories in Parliament, consider the following statements:\n\n1. Every Union territory has at least one seat in the Lok Sabha.\n\n2. Chandigarh and Ladakh have one seat each in the Rajya Sabha.\n\n3. The member of the Rajya Sabha from Puducherry is chosen by the elected members of its Legislative Assembly.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A seat in the **Lok Sabha** needs only voters. A seat in the **Rajya Sabha** needs, as things stand, an Assembly whose elected members can choose the member.\n\n- **Statement 1: correct.** Even Lakshadweep and Ladakh elect one member each. Delhi has the largest number, seven.\n- **Statement 2: not correct.** In the Fourth Schedule only three Union territories have seats: Delhi, Puducherry, and Jammu and Kashmir. These are the three that have a Legislative Assembly.\n- **Statement 3: correct.** They form the electoral college under section 27A of the Representation of the People Act, 1950.\n\nArticle 80 leaves the manner of choosing the members from the Union territories to a law of Parliament.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the representation of the Union territories in Parliament, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Every Union territory has at least one seat in the Lok Sabha.",
+     "truth": true,
+     "why": "Even Lakshadweep and Ladakh elect one member each. Delhi has the largest number, seven."
+    },
+    {
+     "label": "2",
+     "text": "Chandigarh and Ladakh have one seat each in the Rajya Sabha.",
+     "truth": false,
+     "why": "In the Fourth Schedule only three Union territories have seats: Delhi, Puducherry, and Jammu and Kashmir. These are the three that have a Legislative Assembly."
+    },
+    {
+     "label": "3",
+     "text": "The member of the Rajya Sabha from Puducherry is chosen by the elected members of its Legislative Assembly.",
+     "truth": true,
+     "why": "They form the electoral college under section 27A of the Representation of the People Act, 1950."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Only Delhi, Puducherry and Jammu and Kashmir among the Union territories have seats in the Rajya Sabha",
+    "basis": "Constitution of India (legislative.gov.in), Fourth Schedule",
+    "quote": "Puducherry"
+   },
+   {
+    "claim": "Seats of the Union territories in the Lok Sabha",
+    "basis": "Representation of the People Act, 1950, First Schedule, and Jammu and Kashmir Reorganisation Act, 2019, section 10"
+   },
+   {
+    "claim": "Electoral college for Puducherry: the elected members of the Legislative Assembly",
+    "basis": "Representation of the People Act, 1950, section 27A(4)"
+   },
+   {
+    "claim": "Parliament prescribes the manner",
+    "basis": "Constitution of India (legislative.gov.in), Article 80(5)",
+    "quote": "chosen in such manner as Parliament may by law prescribe"
+   }
+  ]
+ },
+ {
+  "id": "n6-301",
+  "round": 2,
+  "point": "6.4",
+  "plan": "p6-301",
+  "idea": "To make a State an ordinary Act of Parliament is enough, but the special provision for it needs an amendment; Sikkim was made a full State by an amendment itself.",
+  "note": "t6-2",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the way in which some States came into being, consider the following statements:\n\n1. Mizoram, until then a Union territory, became a State by an Act of Parliament that was not an amendment under Article 368.\n\n2. Article 371G, the special provision for Mizoram, was put into the Constitution by the same Act.\n\n3. Sikkim became a full State of the Union in the same way as Mizoram.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Two things are easily mixed up: **making a State** and **giving it a special provision** in Part XXI. For the first, Parliament can use an ordinary law under Article 2 or 3. The Articles 371 to 371J are a part of the Constitution itself, and new ones were added by amendments.\n\n- **Statement 1: correct.** This was the State of Mizoram Act, 1986. It put Mizoram into the list of States in the **First Schedule**. By Article 4(2) such a law does not count as an amendment under Article 368.\n- **Statement 2: not correct.** It came by a **separate amendment** of the Constitution, which started on the same day.\n- **Statement 3: not correct.** Sikkim was entered in the First Schedule as a State by an **amendment of the Constitution**, in 1975.\n\nFor a few weeks before that, from 1 March 1975, Sikkim was not a State but was \"associated with the Union\" under Article 2A, which is now omitted.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the way in which some States came into being, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Mizoram, until then a Union territory, became a State by an Act of Parliament that was not an amendment under Article 368.",
+     "truth": true,
+     "why": "This was the State of Mizoram Act, 1986. It put Mizoram into the list of States in the **First Schedule**. By Article 4(2) such a law does not count as an amendment under Article 368."
+    },
+    {
+     "label": "2",
+     "text": "Article 371G, the special provision for Mizoram, was put into the Constitution by the same Act.",
+     "truth": false,
+     "why": "It came by a **separate amendment** of the Constitution, which started on the same day."
+    },
+    {
+     "label": "3",
+     "text": "Sikkim became a full State of the Union in the same way as Mizoram.",
+     "truth": false,
+     "why": "Sikkim was entered in the First Schedule as a State by an **amendment of the Constitution**, in 1975."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The entry for Mizoram among the States was inserted by the State of Mizoram Act, 1986 (34 of 1986), section 4, with effect from 20 February 1987",
+    "basis": "Constitution of India (legislative.gov.in), First Schedule, entry 22 and its footnote",
+    "quote": "Ins. by the State of Mizoram Act, 1986"
+   },
+   {
+    "claim": "A law under Article 2 or 3 is not deemed an amendment for the purposes of Article 368",
+    "basis": "Constitution of India (legislative.gov.in), Article 4(2)",
+    "quote": "No such law as aforesaid shall be deemed to be an amendment of this Constitution"
+   },
+   {
+    "claim": "Article 371G was inserted by the Fifty-third Amendment, with effect from 20 February 1987",
+    "basis": "Constitution of India (legislative.gov.in), Article 371G, footnote",
+    "quote": "Art. 371G ins. by the Constitution (Fifty-third Amendment) Act, 1986"
+   },
+   {
+    "claim": "The entry for Sikkim among the States was inserted by the Thirty-sixth Amendment",
+    "basis": "Constitution of India (legislative.gov.in), First Schedule, entry 21 and its footnote",
+    "quote": "Ins. by the Constitution (Thirty-sixth Amendment) Act, 1975"
+   },
+   {
+    "claim": "Article 2A was inserted with effect from 1 March 1975 and omitted with effect from 26 April 1975, the day on which Sikkim became a State",
+    "basis": "Constitution of India (legislative.gov.in), Article 2A (omitted), with the footnotes",
+    "quote": "Sikkim to be associated with the Union"
+   }
+  ]
+ },
+ {
+  "id": "n6-302",
+  "round": 2,
+  "point": "6.6",
+  "plan": "p6-302",
+  "idea": "The merger of Dadra and Nagar Haveli with Daman and Diu: an ordinary Act of Parliament, no Assembly, and still two seats in the Lok Sabha.",
+  "note": "x6-2",
+  "asOf": "2026-12-26",
+  "stem": "The Union territories of Dadra and Nagar Haveli and of Daman and Diu were merged into one Union territory. With reference to this merger, consider the following statements:\n\n1. Parliament made it by an Act, without an amendment of the Constitution under Article 368.\n\n2. It gave the merged territory a Legislative Assembly.\n\n3. It left the people of the two territories with two seats in the Lok Sabha, as before.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The merger changed the **administration**, not the kind of government: one Union territory instead of two, still governed for the President by an administrator.\n\n- **Statement 1: correct.** The Act of 2019 itself changed the **First Schedule** and the list in **Article 240**. Under **Article 4** a law that unites territories in this way does not count as an amendment under Article 368.\n- **Statement 2: not correct.** There is none. Only **Puducherry, Delhi, and Jammu and Kashmir** are Union territories with an Assembly.\n- **Statement 3: correct.** Each territory had **one seat**; the merged one has two, of which one is reserved for the Scheduled Tribes.\n\nArticle 240 names the merged territory, so the President can make **regulations** for it, as for Lakshadweep.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Union territories of Dadra and Nagar Haveli and of Daman and Diu were merged into one Union territory. With reference to this merger, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Parliament made it by an Act, without an amendment of the Constitution under Article 368.",
+     "truth": true,
+     "why": "The Act of 2019 itself changed the **First Schedule** and the list in **Article 240**. Under **Article 4** a law that unites territories in this way does not count as an amendment under Article 368."
+    },
+    {
+     "label": "2",
+     "text": "It gave the merged territory a Legislative Assembly.",
+     "truth": false,
+     "why": "There is none. Only **Puducherry, Delhi, and Jammu and Kashmir** are Union territories with an Assembly."
+    },
+    {
+     "label": "3",
+     "text": "It left the people of the two territories with two seats in the Lok Sabha, as before.",
+     "truth": true,
+     "why": "Each territory had **one seat**; the merged one has two, of which one is reserved for the Scheduled Tribes."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The entries in the First Schedule and in Article 240 were changed by Act 44 of 2019",
+    "basis": "Constitution of India (legislative.gov.in), Article 240(1)(c) and First Schedule, with the footnotes",
+    "quote": "Subs. by the Dadra and Nagar Haveli and Daman and Diu (Merger of Union territories) Act"
+   },
+   {
+    "claim": "The Bill amended the First Schedule and Article 240; each of the two territories had one seat in the Lok Sabha and the merged one was to have two",
+    "basis": "PRS Legislative Research on the Dadra and Nagar Haveli and Daman and Diu (Merger of Union Territories) Bill, 2019, https://prsindia.org/billtrack/the-dadra-and-nagar-haveli-and-daman-and-diu-merger-of-union-territories-bill-2019"
+   },
+   {
+    "claim": "The merged territory has two seats in the House of the People, one of them reserved for the Scheduled Tribes",
+    "basis": "Representation of the People Act, 1950, First Schedule, Part II, entry 3"
+   },
+   {
+    "claim": "Article 239A allows Parliament to create a Legislature for Puducherry",
+    "basis": "Constitution of India (legislative.gov.in), Article 239A(1)",
+    "quote": "to function as a Legislature for the Union territory"
+   },
+   {
+    "claim": "A Union territory is administered by the President through an administrator",
+    "basis": "Constitution of India (legislative.gov.in), Article 239(1)",
+    "quote": "every Union territory shall be administered by the President acting, to such extent as he thinks fit, through an administrator"
+   },
+   {
+    "claim": "Delhi has a Legislative Assembly",
+    "basis": "Constitution of India (legislative.gov.in), Article 239AA(2)(a)",
+    "quote": "There shall be a Legislative Assembly for the National Capital Territory"
+   },
+   {
+    "claim": "The Union territory of Jammu and Kashmir has a Legislative Assembly",
+    "basis": "Jammu and Kashmir Reorganisation Act, 2019, sections 13 and 14"
+   },
+   {
+    "claim": "A law made under Article 2 or 3 is not deemed to be an amendment of the Constitution for the purposes of Article 368",
+    "basis": "Constitution of India (legislative.gov.in), Article 4(2)",
+    "quote": "No such law as aforesaid shall be deemed to be an amendment of this Constitution for the purposes of article 368"
+   }
+  ]
+ },
+ {
+  "id": "n6-701",
+  "round": 2,
+  "point": "6.4",
+  "plan": "p6-701",
+  "idea": "The people of Goa (1967) and of Sikkim (1975) were asked in a vote, although the Constitution does not ask for a vote of the people when the map of India changes.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to votes of the people on changes to the map of India, consider the following statements:\n\n1. The Constitution asks for a vote of the people concerned before Parliament unites two States.\n\n2. In 1967 the voters of Goa were asked whether Goa should merge with Maharashtra, and the majority was against it.\n\n3. In 1975 the request of the Assembly of Sikkim for full integration with India was put to a vote of the people.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There are two correct statements, that include statement 3.",
+   "b": "All three statements are correct.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Such votes have been held, but **not because the Constitution demands them**. For a change of States it asks for a law of Parliament.\n\n- **Statement 1: not correct.** Article 3 asks for something else: the President recommends the Bill, and the **Legislatures** of the States concerned may give their views. It does not speak of a vote of the people.\n- **Statement 2: correct.** The Central Government held this **opinion poll** in January 1967. Goa stayed a Union territory and became a State in **1987**.\n- **Statement 3: correct.** The Assembly passed its resolution in April 1975. A **referendum** followed, and it approved the request.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to votes of the people on changes to the map of India, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Constitution asks for a vote of the people concerned before Parliament unites two States.",
+     "truth": false,
+     "why": "Article 3 asks for something else: the President recommends the Bill, and the **Legislatures** of the States concerned may give their views. It does not speak of a vote of the people."
+    },
+    {
+     "label": "2",
+     "text": "In 1967 the voters of Goa were asked whether Goa should merge with Maharashtra, and the majority was against it.",
+     "truth": true,
+     "why": "The Central Government held this **opinion poll** in January 1967. Goa stayed a Union territory and became a State in **1987**."
+    },
+    {
+     "label": "3",
+     "text": "In 1975 the request of the Assembly of Sikkim for full integration with India was put to a vote of the people.",
+     "truth": true,
+     "why": "The Assembly passed its resolution in April 1975. A **referendum** followed, and it approved the request."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "3": true,
+     "count": 2
+    },
+    "b": {
+     "count": 3
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Parliament may by law form a new State by uniting two or more States",
+    "basis": "Constitution of India (legislative.gov.in), Article 3(a)",
+    "quote": "uniting two or more States or parts of States"
+   },
+   {
+    "claim": "The Bill needs the recommendation of the President, and he refers it to the Legislature of the State for its views",
+    "basis": "Constitution of India (legislative.gov.in), Article 3, proviso",
+    "quote": "except on the recommendation of the President"
+   },
+   {
+    "claim": "Goa, January 1967: a special opinion poll of the Central Government; the majority voted in favour of remaining outside Maharashtra; Goa continued as a Union territory and became a State in 1987",
+    "basis": "NCERT, class 12, Politics in India since Independence, chapter 7, https://ncert.nic.in/textbook/pdf/leps207.pdf"
+   },
+   {
+    "claim": "Sikkim, April 1975: a resolution of the Assembly asking for full integration, followed by a referendum that approved the request",
+    "basis": "NCERT, class 12, Politics in India since Independence, chapter 7, https://ncert.nic.in/textbook/pdf/leps207.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n6-801",
+  "round": 2,
+  "point": "6.3",
+  "plan": "p6-801",
+  "idea": "Articles 3 and 4 open the easier way only for the name of a State and what follows from it in the First and Fourth Schedules; the name of a language in the Eighth Schedule needs an amendment under Article 368.",
+  "note": "x6-2",
+  "asOf": "2026-12-26",
+  "stem": "In 2011 the name of a State of India was changed. The name of its main language in the Eighth Schedule to the Constitution was changed in the same year. Parliament passed an ordinary law for the first change, but an amendment of the Constitution for the second. What is the reason for this difference?",
+  "options": {
+   "a": "The Legislatures of half of the States had to agree to the new name of the language, but not to the new name of the State.",
+   "b": "The official language of a State is a matter for its own Legislature, so Parliament needed a stronger power to change its name.",
+   "c": "The Constitution allows an ordinary law for the name of a State, but it has no such rule for the Eighth Schedule.",
+   "d": "An order of the President is enough for both changes, but Parliament chose a more solemn form for the language."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Every change in the text of the Constitution needs an amendment under **Article 368**, unless the Constitution itself opens another way. For the name of a State it does so: Articles 3 and 4 allow a law of Parliament, which may also change the First and the Fourth Schedule and does not count as an amendment. No Article opens such a way for the Eighth Schedule.\n\nOption (a) is wrong because the Eighth Schedule is not among the matters that half of the States must ratify. Option (b) mixes up two things: a State Legislature chooses the official language of the State, but it cannot change the text of a Schedule. Option (d) is wrong because the President cannot make either change by an order.\n\nOrissa became **Odisha** by the Orissa (Alteration of Name) Act, 2011. \"Oriya\" became **\"Odia\"** by the Ninety-sixth Amendment, 2011.",
+  "facts": [
+   {
+    "claim": "Parliament may by law alter the name of any State",
+    "basis": "Constitution of India (legislative.gov.in), Article 3(e)",
+    "quote": "alter the name of any State"
+   },
+   {
+    "claim": "Such a law contains the necessary amendments of the First and the Fourth Schedule",
+    "basis": "Constitution of India (legislative.gov.in), Article 4(1)",
+    "quote": "amendment of the First Schedule and the Fourth Schedule as may be"
+   },
+   {
+    "claim": "Such a law is not an amendment of the Constitution for the purposes of Article 368",
+    "basis": "Constitution of India (legislative.gov.in), Article 4(2)",
+    "quote": "No such law as aforesaid shall be deemed to be an"
+   },
+   {
+    "claim": "An amendment is made by a Bill passed in each House by the special majority; only the matters named in the proviso need ratification by half of the States",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2) with its proviso",
+    "quote": "shall also require to be ratified by the Legislatures of not less"
+   },
+   {
+    "claim": "\"Odisha\" was substituted for \"Orissa\" in the First and the Fourth Schedule",
+    "basis": "Orissa (Alteration of Name) Act, 2011 (15 of 2011), sections 6 and 7; footnotes to the First and the Fourth Schedule"
+   },
+   {
+    "claim": "\"Odia\" was substituted for \"Oriya\" in the Eighth Schedule",
+    "basis": "Constitution (Ninety-sixth Amendment) Act, 2011; footnote to the Eighth Schedule"
+   },
+   {
+    "claim": "The Legislature of a State may by law adopt a language as the official language of the State",
+    "basis": "Constitution of India (legislative.gov.in), Article 345",
+    "quote": "the Legislature of a State may by law adopt any"
+   }
+  ]
+ }
+]

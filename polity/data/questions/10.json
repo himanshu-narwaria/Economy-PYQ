@@ -1,0 +1,1132 @@
+[
+ {
+  "id": "n10-1",
+  "point": "10.2",
+  "stem": "Consider the following:\n\n1. To vote in elections\n\n2. To pay taxes honestly\n\n3. To render national service when called upon to do so\n\nHow many of the above are Fundamental Duties under Article 51A of the Constitution of India?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Voting and paying taxes are the two duties that many people **expect** in Article 51A. They were **proposed**, but never added.\n\n- **Item 1: not a Fundamental Duty.** Article 51A does not mention voting.\n- **Item 2: not a Fundamental Duty.** Article 51A does not mention taxes. The duty to pay them comes from the tax laws.\n- **Item 3: a Fundamental Duty.** Article 51A(d) names it together with the defence of the country.\n\nThe Verma Committee (1999) recommended a duty to vote and a duty to pay tax. Parliament has since added only one duty, on the education of a child or ward (86th Amendment).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "How many of the above are Fundamental Duties under Article 51A of the Constitution of India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "To vote in elections",
+     "truth": false,
+     "why": "Article 51A does not mention voting."
+    },
+    {
+     "label": "2",
+     "text": "To pay taxes honestly",
+     "truth": false,
+     "why": "Article 51A does not mention taxes. The duty to pay them comes from the tax laws."
+    },
+    {
+     "label": "3",
+     "text": "To render national service when called upon to do so",
+     "truth": true,
+     "why": "Article 51A(d) names it together with the defence of the country."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "National service.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(d)",
+    "quote": "to defend the country and render national service when called upon to do so"
+   },
+   {
+    "claim": "The list is one of duties of every citizen; none of its clauses (a) to (k) is on voting or taxes.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A",
+    "quote": "It shall be the duty of every citizen of India"
+   },
+   {
+    "claim": "The Verma Committee recommended duties to vote and to pay tax; the eleventh duty came by the 86th Amendment.",
+    "basis": "Attorney General's written note, Durga Dutt v Union of India, writ petition 67 of 2022, https://scobserver.in/wp-content/uploads/2022/03/Written-Note-by-Attorney-General-on-Fundamental-Duties-enforcement.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n10-2",
+  "point": "10.3",
+  "stem": "Consider the following pairs:\n\n|  | Law | Fundamental Duty that it supports |\n| --- | --- | --- |\n| 1. | Prevention of Insults to National Honour Act, 1971 | Respect for the National Flag and the National Anthem |\n| 2. | Wild Life (Protection) Act, 1972 | Protection and improvement of the natural environment |\n| 3. | Prevention of Damage to Public Property Act, 1984 | Preserving the rich heritage of our composite culture |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Article 51A itself has no punishment. But **ordinary laws** punish many acts that go against a duty. Two of these laws are **older than the duties**, which came in 1977.\n\n- **Pair 1: correct.** This is the duty in Article 51A(a).\n- **Pair 2: correct.** Article 51A(g) names forests, lakes, rivers and wild life.\n- **Pair 3: not correct.** It supports the duty to safeguard public property and to abjure violence, Article 51A(i). The heritage is served by the laws on ancient monuments and antiquities.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Prevention of Insults to National Honour Act, 1971 – Respect for the National Flag and the National Anthem",
+     "truth": true,
+     "why": "This is the duty in Article 51A(a)."
+    },
+    {
+     "label": "2",
+     "text": "Wild Life (Protection) Act, 1972 – Protection and improvement of the natural environment",
+     "truth": true,
+     "why": "Article 51A(g) names forests, lakes, rivers and wild life."
+    },
+    {
+     "label": "3",
+     "text": "Prevention of Damage to Public Property Act, 1984 – Preserving the rich heritage of our composite culture",
+     "truth": false,
+     "why": "It supports the duty to safeguard public property and to abjure violence, Article 51A(i). The heritage is served by the laws on ancient monuments and antiquities."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   },
+   "columns": [
+    "Law",
+    "Fundamental Duty that it supports"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The laws behind the duties, as the Attorney General listed them.",
+    "basis": "Attorney General's written note, Durga Dutt v Union of India, writ petition 67 of 2022, https://scobserver.in/wp-content/uploads/2022/03/Written-Note-by-Attorney-General-on-Fundamental-Duties-enforcement.pdf"
+   },
+   {
+    "claim": "The Flag and the Anthem.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(a)",
+    "quote": "respect its ideals and institutions, the National Flag and the National Anthem"
+   },
+   {
+    "claim": "Wild life.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(g)",
+    "quote": "the natural environment including forests, lakes, rivers and wild life"
+   },
+   {
+    "claim": "Public property.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(i)",
+    "quote": "to safeguard public property and to abjure violence"
+   },
+   {
+    "claim": "Part IVA is in force from 3 January 1977.",
+    "basis": "Constitution of India (legislative.gov.in), Part IVA, footnote",
+    "quote": "Forty-second Amendment) Act, 1976, s. 11 (w.e.f. 3-1-1977)"
+   }
+  ]
+ },
+ {
+  "id": "n10-3",
+  "point": "10.4",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the National Song 'Vande Mataram' and the law and official orders on it as they stand in December 2026, consider the following statements:\n\n1. Intentionally preventing the singing of the National Song is an offence, as it is for the National Anthem.\n\n2. When both the National Song and the National Anthem are sung or played, the National Song is to come first.\n\n3. The audience need not stand when the National Song is played as a part of a newsreel or documentary film.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "In 2026 the National Song came much closer to the National Anthem, by an **Act** (the offence) and by **orders of the Home Ministry** (the manner of singing).\n\n- **Statement 1: correct.** The amendment of August 2026 put the National Song into section 3 of the Prevention of Insults to National Honour Act, 1971.\n- **Statement 2: correct.** The orders on the National Song that the Ministry of Home Affairs circulated in July 2026 say so.\n- **Statement 3: correct.** The audience is to stand to attention for the official version. The orders make an exception for a newsreel or documentary, because standing may interrupt the show.\n\n**What changed after the book:** before 2026 the Act of 1971 protected the Flag, the Constitution and the Anthem, but not the Song. Article 51A(a) has not changed: it names only the Flag and the Anthem.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Song 'Vande Mataram' and the law and official orders on it as they stand in December 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Intentionally preventing the singing of the National Song is an offence, as it is for the National Anthem.",
+     "truth": true,
+     "why": "The amendment of August 2026 put the National Song into section 3 of the Prevention of Insults to National Honour Act, 1971."
+    },
+    {
+     "label": "2",
+     "text": "When both the National Song and the National Anthem are sung or played, the National Song is to come first.",
+     "truth": true,
+     "why": "The orders on the National Song that the Ministry of Home Affairs circulated in July 2026 say so."
+    },
+    {
+     "label": "3",
+     "text": "The audience need not stand when the National Song is played as a part of a newsreel or documentary film.",
+     "truth": true,
+     "why": "The audience is to stand to attention for the official version. The orders make an exception for a newsreel or documentary, because standing may interrupt the show."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Section 3 now covers the National Anthem and the National Song, in force from 6 August 2026.",
+    "basis": "Prevention of Insults to National Honour Act, 1971, section 3 (India Code, as on 6 August 2026), https://indiacode.gov.in/server/api/core/bitstreams/5ce60ff0-4444-49de-b570-0c375906b9fe/content ; Prevention of Insults to National Honour (Amendment) Act, 2026, https://prsindia.org/files/bills_acts/bills_parliament/2026/Prevention_of_Insults_to_National_Honour_(A)Act_2026.pdf"
+   },
+   {
+    "claim": "The Act of 1971 protected the Flag and the Constitution (section 2) and the Anthem (section 3).",
+    "basis": "Bijoe Emmanuel v State of Kerala, 1986, https://indiankanoon.org/doc/1508089/"
+   },
+   {
+    "claim": "The National Song is to come first; the audience is to stand to attention; exception for newsreels and documentaries.",
+    "basis": "Ministry of Home Affairs, Orders relating to the National Song, circulated on 9 July 2026, Annexure I, https://www.mha.gov.in/files/national_flag_emblem_anthem_documents/5Orders_relatingto_singingplayingNationalsong_NationalAnthemofIndiaEng_09072026_0_4.pdf"
+   },
+   {
+    "claim": "Article 51A(a) names the Flag and the Anthem.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(a)",
+    "quote": "the National Flag and the National Anthem"
+   }
+  ]
+ },
+ {
+  "id": "n10-4",
+  "point": "10.2",
+  "stem": "'X' is the uncle and legal guardian of an orphan girl of ten years. He does not send her to school. He says that under the Constitution of India only the State has to care for her education, because Article 21A is addressed to the State.\n\nWhich one of the following is correct?",
+  "options": {
+   "a": "He is right, because the Constitution puts no duty about education on private persons.",
+   "b": "He is wrong, because Article 51A puts a duty on a guardian for a ward of her age.",
+   "c": "He is right, because the duty in Article 51A falls on the parents of a child, and not on a guardian.",
+   "d": "He is wrong, because Article 51A itself lays down a punishment for a guardian who neglects this duty."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Two provisions stand side by side, both added by the 86th Amendment. **Article 21A** obliges the State to provide education from six to fourteen. **Article 51A(k)** makes it the duty of a citizen \"who is a **parent or guardian**\" to provide opportunities for education to his child or **ward** of the same age.\n\n- **(a)** overlooks Article 51A(k).\n- **(c)** is wrong because the clause names the guardian too.\n- **(d)** is wrong because Article 51A lays down no punishment for any duty.",
+  "facts": [
+   {
+    "claim": "Article 51A(k).",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(k)",
+    "quote": "who is a parent or guardian to provide opportunities for education to his child"
+   },
+   {
+    "claim": "The age.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(k)",
+    "quote": "ward between the age of six and fourteen years"
+   },
+   {
+    "claim": "Article 21A is addressed to the State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 21A",
+    "quote": "The State shall provide free and compulsory education to all children"
+   },
+   {
+    "claim": "The Constitution says nothing about enforcing the duties.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 2, https://ncert.nic.in/textbook/pdf/keps202.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n10-5",
+  "point": "10.1",
+  "stem": "With reference to the Fundamental Duties in the Constitution of India, consider the following statements:\n\n1. The Constitution contained a list of Fundamental Duties when it came into force in 1950.\n\n2. All eleven duties of the present list were inserted by the 42nd Amendment.\n\n3. The Constitution takes the Fundamental Rights away from a citizen who fails in these duties.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 3.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The duties are a **later addition**, came in **two steps** (ten, then one), and are **not a condition** for the rights.\n\n- **Statement 1: not correct.** Part IVA was inserted by the 42nd Amendment, with effect from January 1977, on the recommendation of the Swaran Singh Committee.\n- **Statement 2: not correct.** It inserted ten. The eleventh, on the education of a child or ward, came by the 86th Amendment.\n- **Statement 3: not correct.** The enjoyment of rights is not made conditional on the fulfilment of duties.\n\nThey are not useless in court: judges use them as a guide when they interpret laws or decide whether an action is valid.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Fundamental Duties in the Constitution of India, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Constitution contained a list of Fundamental Duties when it came into force in 1950.",
+     "truth": false,
+     "why": "Part IVA was inserted by the 42nd Amendment, with effect from January 1977, on the recommendation of the Swaran Singh Committee."
+    },
+    {
+     "label": "2",
+     "text": "All eleven duties of the present list were inserted by the 42nd Amendment.",
+     "truth": false,
+     "why": "It inserted ten. The eleventh, on the education of a child or ward, came by the 86th Amendment."
+    },
+    {
+     "label": "3",
+     "text": "The Constitution takes the Fundamental Rights away from a citizen who fails in these duties.",
+     "truth": false,
+     "why": "The enjoyment of rights is not made conditional on the fulfilment of duties."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Part IVA was inserted by the 42nd Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Part IVA, footnote",
+    "quote": "Forty-second Amendment) Act, 1976, s. 11 (w.e.f. 3-1-1977)"
+   },
+   {
+    "claim": "The eleventh duty came by the 86th Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(k), footnote",
+    "quote": "Eighty-sixth Amendment) Act, 2002, s. 4"
+   },
+   {
+    "claim": "Ten duties on the recommendation of the Swaran Singh Committee; use in interpretation.",
+    "basis": "Attorney General's written note, Durga Dutt v Union of India, writ petition 67 of 2022, https://scobserver.in/wp-content/uploads/2022/03/Written-Note-by-Attorney-General-on-Fundamental-Duties-enforcement.pdf"
+   },
+   {
+    "claim": "Rights are not conditional on duties.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 2, https://ncert.nic.in/textbook/pdf/keps202.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n10-6",
+  "point": "10.3",
+  "stem": "A Committee headed by Justice J.S. Verma was set up by the Government of India in 1998 and gave its final report in 1999. What was its subject?",
+  "options": {
+   "a": "Quicker trial and stronger punishment for crimes against women",
+   "b": "Relations between the Union and the States after the Bommai judgment",
+   "c": "Teaching the Fundamental Duties to the citizens of the country",
+   "d": "Making the Directive Principles enforceable in the High Courts"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Committee had to work out how suggestions to **teach the Fundamental Duties** could be put into practice, from primary school to university and in the training of teachers.\n\n- **(a)** was the task of **another** committee under the same Judge. It was set up in December 2012 to recommend changes in criminal law.\n- **(b)** and **(d)** were not the subject of a committee under Justice Verma in 1998.\n\nSo in a question on the 'Verma Committee', look at the **year** first.",
+  "facts": [
+   {
+    "claim": "The Verma Committee of 1998 was set up to operationalise the suggestions to teach Fundamental Duties to the citizens; final report in October 1999.",
+    "basis": "Attorney General's written note, Durga Dutt v Union of India, writ petition 67 of 2022, https://scobserver.in/wp-content/uploads/2022/03/Written-Note-by-Attorney-General-on-Fundamental-Duties-enforcement.pdf"
+   },
+   {
+    "claim": "The Verma Committee of December 2012 was on criminal law and sexual assault against women.",
+    "basis": "PRS, Justice Verma Committee Report Summary, https://prsindia.org/policy/report-summaries/justice-verma-committee-report-summary"
+   }
+  ]
+ },
+ {
+  "id": "n10-101",
+  "round": 2,
+  "point": "10.4",
+  "plan": "p10-109",
+  "idea": "Pupils who stand respectfully but do not sing the National Anthem commit no offence, and the Supreme Court protected their freedom of speech and conscience.",
+  "note": "k10-8",
+  "asOf": "2026-12-26",
+  "stem": "A school sings the National Anthem every morning. Three pupils stand up respectfully, but they do not sing, because their religious faith does not allow it. The school expels them. It points to the Fundamental Duty to respect the National Anthem and to the Prevention of Insults to National Honour Act, 1971.\n\nWhich one of the following is correct, in the light of the judgment of the Supreme Court of India in such a case?",
+  "options": {
+   "a": "The expulsion is valid, because a Fundamental Duty comes before the freedom of conscience.",
+   "b": "The expulsion is not valid, because no law obliges them to sing and they show respect by standing.",
+   "c": "The expulsion is valid, because the Act of 1971 makes it an offence to stay silent during the Anthem.",
+   "d": "The expulsion is not valid, because Article 51A does not apply to persons who are under eighteen years."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "In **Bijoe Emmanuel v. State of Kerala (1986)** the Supreme Court decided a case of this kind. It held that no provision of law obliges anyone to sing the Anthem, and that a person who stands up respectfully shows proper respect. The expulsion violated the freedom of speech (Article 19) and the freedom of conscience and religion (Article 25).\n\nOption (a) turns the matter round: a Duty alone cannot take a Right away. Option (c) misreads the Act. It punishes a person who intentionally **prevents** the singing or **disturbs** those who sing. Option (d) reaches the right result for a wrong reason, because Article 51A speaks of every citizen and sets no age.",
+  "facts": [
+   {
+    "claim": "No provision of law obliges anyone to sing; standing up respectfully shows proper respect; the expulsion violated Articles 19(1)(a) and 25(1).",
+    "basis": "Bijoe Emmanuel v. State of Kerala (1986), https://indiankanoon.org/doc/1508089/"
+   },
+   {
+    "claim": "The offence is to prevent the singing or to disturb an assembly that sings.",
+    "basis": "Prevention of Insults to National Honour Act, 1971, section 3 (as substituted by Act 11 of 2026)"
+   },
+   {
+    "claim": "Article 51A speaks of every citizen.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A",
+    "quote": "It shall be the duty of every citizen of India"
+   },
+   {
+    "claim": "Respect for the National Anthem is a Fundamental Duty.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(a)",
+    "quote": "to abide by the Constitution and respect its ideals and institutions"
+   }
+  ]
+ },
+ {
+  "id": "n10-102",
+  "round": 2,
+  "point": "10.1",
+  "plan": "p10-103",
+  "idea": "What the Duties do in a court: nobody can be punished on them alone, but judges use them to interpret, and Parliament can back them by a law.",
+  "note": "k10-1",
+  "stem": "With reference to the legal effect of the Fundamental Duties in India, consider the following statements:\n\n1. A court can punish a citizen on the basis of Article 51A alone.\n\n2. Courts use the Fundamental Duties as an aid when they interpret the Constitution and the laws.\n\n3. Parliament can make a law that punishes conduct against a Fundamental Duty.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A Fundamental Duty works in two ways: **through a law** that takes it up, and as a **guide for judges**. It does not work as an offence by itself.\n\n- **Statement 1: not correct.** Article 51A names no offence and no punishment. The Supreme Court has said that the Duties cannot be enforced by a writ.\n- **Statement 2: correct.** The Supreme Court has called them a **valuable guide** to the interpretation of constitutional and legal questions.\n- **Statement 3: correct.** It has done so. The Prevention of Insults to National Honour Act, 1971 punishes insults to the Flag, which Article 51A(a) asks citizens to respect.\n\nThe Directive Principles are similar in this: no court can enforce them, but Article 37 asks the State to apply them in making laws.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the legal effect of the Fundamental Duties in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A court can punish a citizen on the basis of Article 51A alone.",
+     "truth": false,
+     "why": "Article 51A names no offence and no punishment. The Supreme Court has said that the Duties cannot be enforced by a writ."
+    },
+    {
+     "label": "2",
+     "text": "Courts use the Fundamental Duties as an aid when they interpret the Constitution and the laws.",
+     "truth": true,
+     "why": "The Supreme Court has called them a **valuable guide** to the interpretation of constitutional and legal questions."
+    },
+    {
+     "label": "3",
+     "text": "Parliament can make a law that punishes conduct against a Fundamental Duty.",
+     "truth": true,
+     "why": "It has done so. The Prevention of Insults to National Honour Act, 1971 punishes insults to the Flag, which Article 51A(a) asks citizens to respect."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Fundamental Duties are not enforceable by a writ of court, but are a valuable guide and aid to the interpretation of constitutional and legal issues.",
+    "basis": "A.I.I.M.S. Students Union v. A.I.I.M.S., 24 August 2001, https://indiankanoon.org/doc/1496684/"
+   },
+   {
+    "claim": "The same line of cases, summed up for the Supreme Court in 2022.",
+    "basis": "Attorney General's written note, Durga Dutt v. Union of India, writ petition 67 of 2022, paragraph 9, https://scobserver.in/wp-content/uploads/2022/03/Written-Note-by-Attorney-General-on-Fundamental-Duties-enforcement.pdf"
+   },
+   {
+    "claim": "Insult to the National Flag is punishable.",
+    "basis": "Prevention of Insults to National Honour Act, 1971, section 2"
+   },
+   {
+    "claim": "Respect for the National Flag is a Fundamental Duty.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(a)",
+    "quote": "institutions, the National Flag and the National Anthem"
+   },
+   {
+    "claim": "Directive Principles are not enforceable by any court, but the State has to apply them in making laws.",
+    "basis": "Constitution of India (legislative.gov.in), Article 37",
+    "quote": "the duty of the State to apply these principles in making laws"
+   }
+  ]
+ },
+ {
+  "id": "n10-103",
+  "round": 2,
+  "point": "10.2",
+  "plan": "p10-104",
+  "idea": "The exact list: following the ideals of the freedom struggle and striving for excellence are duties; raising the level of nutrition and public assistance in old age are Directives for the State.",
+  "note": "k10-2",
+  "stem": "Consider the following:\n\n1. To raise the level of nutrition of the people\n\n2. To strive towards excellence in all spheres of individual and collective activity\n\n3. To cherish and follow the noble ideals which inspired our national struggle for freedom\n\n4. To give public assistance in cases of old age and sickness\n\nWhich of the above are Fundamental Duties of a citizen under the Constitution of India?",
+  "options": {
+   "a": "2 and 3 only",
+   "b": "1 and 2 only",
+   "c": "3 and 4 only",
+   "d": "1, 2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Ask who can do it. What needs money and offices, such as food programmes and pensions, is put before the **State** in Part IV. What a person can do by his own conduct stands in **Part IVA**.\n\n- **Item 1: not a Fundamental Duty.** Article 47 makes this a primary duty **of the State**. It is a Directive Principle.\n- **Item 2: a Fundamental Duty.** This is Article 51A(j).\n- **Item 3: a Fundamental Duty.** This is Article 51A(b).\n- **Item 4: not a Fundamental Duty.** Article 41 asks this **of the State**, within the limits of its economic capacity.\n\nThe word \"duty\" alone does not help: Article 47 also speaks of the \"primary duties\" of the State.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "Which of the above are Fundamental Duties of a citizen under the Constitution of India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "To raise the level of nutrition of the people",
+     "truth": false,
+     "why": "Article 47 makes this a primary duty **of the State**. It is a Directive Principle."
+    },
+    {
+     "label": "2",
+     "text": "To strive towards excellence in all spheres of individual and collective activity",
+     "truth": true,
+     "why": "This is Article 51A(j)."
+    },
+    {
+     "label": "3",
+     "text": "To cherish and follow the noble ideals which inspired our national struggle for freedom",
+     "truth": true,
+     "why": "This is Article 51A(b)."
+    },
+    {
+     "label": "4",
+     "text": "To give public assistance in cases of old age and sickness",
+     "truth": false,
+     "why": "Article 41 asks this **of the State**, within the limits of its economic capacity."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Nutrition is a primary duty of the State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 47",
+    "quote": "the level of nutrition and the standard of living of its people"
+   },
+   {
+    "claim": "Excellence.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(j)",
+    "quote": "to strive towards excellence in all spheres of individual and collective activity"
+   },
+   {
+    "claim": "Ideals of the freedom struggle.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(b)",
+    "quote": "to cherish and follow the noble ideals which inspired our"
+   },
+   {
+    "claim": "Public assistance.",
+    "basis": "Constitution of India (legislative.gov.in), Article 41",
+    "quote": "to public assistance in cases of unemployment, old age, sickness and disablement"
+   }
+  ]
+ },
+ {
+  "id": "n10-104",
+  "round": 2,
+  "point": "10.1",
+  "plan": "p10-101",
+  "idea": "Article 51A does not bind a foreign tourist, since it speaks of citizens, but the Act of 1971 punishes \"whoever\" insults the National Flag in public.",
+  "note": "k10-4",
+  "stem": "A tourist from another country tears up the National Flag of India in a public square in Jaipur in order to insult India. When the police arrest him, he says that the Fundamental Duties bind only the citizens of India.\n\nWhich one of the following is correct?",
+  "options": {
+   "a": "He is right about the Duties, and for this reason he cannot be punished in India.",
+   "b": "He is wrong about the Duties, because Article 51A binds every person in the territory of India.",
+   "c": "He is right about the Duties, but an Act of Parliament punishes whoever does such an act.",
+   "d": "He is wrong about the Duties, because respect for the Flag binds foreigners as well as citizens."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article 51A speaks of \"every **citizen** of India\", so the tourist has no Fundamental Duty. But the punishment does not come from Article 51A. It comes from the **Prevention of Insults to National Honour Act, 1971**, which says \"**whoever**\" and covers the whole of India.\n\nOption (a) forgets this Act: a person who tears or burns the Flag in a public place can get up to three years in prison, or a fine, or both. Options (b) and (d) widen Article 51A beyond its words. None of the eleven Duties, not even the one on the Flag, is laid on foreigners.",
+  "facts": [
+   {
+    "claim": "Only citizens have Fundamental Duties.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A",
+    "quote": "It shall be the duty of every citizen of India"
+   },
+   {
+    "claim": "Whoever mutilates or destroys the National Flag in a public place is punished with imprisonment up to three years, or fine, or both; the Act extends to the whole of India.",
+    "basis": "Prevention of Insults to National Honour Act, 1971, sections 1(2) and 2"
+   }
+  ]
+ },
+ {
+  "id": "n10-105",
+  "round": 2,
+  "point": "10.4",
+  "plan": "p10-110",
+  "idea": "Use of the Flag today: not on a coffin at a private funeral, a damaged Flag is destroyed in private, and use in trade needs permission.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the use of the National Flag of India, consider the following statements:\n\n1. A family may cover the coffin of a relative with the National Flag at a private funeral.\n\n2. A damaged National Flag is to be destroyed as a whole in private, in a way that keeps its dignity.\n\n3. A firm needs the permission of the Central Government before it uses the National Flag in its trade mark.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Every citizen may **fly** the Flag on all days. But as a rule it may not be used to cover things (as a drapery), for a commercial purpose or as a decoration.\n\n- **Statement 1: not correct.** Only **State funerals** and funerals of the armed forces or para-military forces are excepted. Any other use as a drapery counts as disrespect.\n- **Statement 2: correct.** The Flag Code says so and prefers burning.\n- **Statement 3: correct.** The Flag is on the list of the **Emblems and Names (Prevention of Improper Use) Act, 1950**.\n\nBurning is thus right for a damaged Flag in private, but an offence when it is done in public as an insult.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the use of the National Flag of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A family may cover the coffin of a relative with the National Flag at a private funeral.",
+     "truth": false,
+     "why": "Only **State funerals** and funerals of the armed forces or para-military forces are excepted. Any other use as a drapery counts as disrespect."
+    },
+    {
+     "label": "2",
+     "text": "A damaged National Flag is to be destroyed as a whole in private, in a way that keeps its dignity.",
+     "truth": true,
+     "why": "The Flag Code says so and prefers burning."
+    },
+    {
+     "label": "3",
+     "text": "A firm needs the permission of the Central Government before it uses the National Flag in its trade mark.",
+     "truth": true,
+     "why": "The Flag is on the list of the **Emblems and Names (Prevention of Improper Use) Act, 1950**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Drapery is disrespect except in State funerals or armed forces or other para-military forces funerals.",
+    "basis": "Prevention of Insults to National Honour Act, 1971, section 2, Explanation 4(d)"
+   },
+   {
+    "claim": "The Flag shall not be used as a drapery, including private funerals.",
+    "basis": "Flag Code of India, 2002, https://www.mha.gov.in/files/national_flag_emblem_anthem_documents/flagcode2002_20072023.pdf, paragraph 2.1(iv)"
+   },
+   {
+    "claim": "A damaged Flag is destroyed as a whole in private, preferably by burning.",
+    "basis": "Flag Code of India, 2002, https://www.mha.gov.in/files/national_flag_emblem_anthem_documents/flagcode2002_20072023.pdf, paragraph 2.2(xiii)"
+   },
+   {
+    "claim": "No use for trade or in a trade mark without the previous permission of the Central Government; the Flag is in the Schedule.",
+    "basis": "Emblems and Names (Prevention of Improper Use) Act, 1950, section 3 and Schedule, as printed in the Flag Code of India, 2002, paragraph 2.1, https://www.mha.gov.in/files/national_flag_emblem_anthem_documents/flagcode2002_20072023.pdf"
+   },
+   {
+    "claim": "The Flag is not used for commercial purposes in violation of the Act of 1950, nor for decoration.",
+    "basis": "Flag Code of India, 2002, https://www.mha.gov.in/files/national_flag_emblem_anthem_documents/flagcode2002_20072023.pdf, paragraphs 2.1(i) and 2.2(ix)"
+   },
+   {
+    "claim": "A member of the public may fly the Flag on all days.",
+    "basis": "Flag Code of India, 2002, https://www.mha.gov.in/files/national_flag_emblem_anthem_documents/flagcode2002_20072023.pdf, paragraph 2.2"
+   }
+  ]
+ },
+ {
+  "id": "n10-106",
+  "round": 2,
+  "point": "10.1",
+  "plan": "p10-113",
+  "idea": "Where the Fundamental Duties come from: the Swaran Singh Committee of the ruling party; the 44th Amendment left them; the Universal Declaration of Human Rights speaks of duties too.",
+  "note": "k10-3",
+  "stem": "With reference to the origin of the Fundamental Duties in the Constitution of India, consider the following statements:\n\n1. They were put into the Constitution on the recommendation of the Swaran Singh Committee.\n\n2. The 44th Amendment, which undid many changes of the 42nd, left them untouched.\n\n3. They have no parallel in the Universal Declaration of Human Rights, which speaks only of rights.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There is only one correct statement.",
+   "c": "There are two correct statements, that include statement 3.",
+   "d": "There are two correct statements, that are statements 1 and 2."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Duties were born during the **Emergency**, on the advice of a committee of the ruling party. All the same, no later Parliament has taken them out.\n\n- **Statement 1: correct.** The Congress Party, then in power, had appointed this Committee for a review of the Constitution. Its proposal led to Article 51A in 1976.\n- **Statement 2: correct.** So they were accepted by the parties that came to power after the Emergency too. Later the 86th Amendment even added one duty.\n- **Statement 3: not correct.** Article 29(1) of the Declaration of 1948 says that everyone has **duties to the community**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the origin of the Fundamental Duties in the Constitution of India, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "They were put into the Constitution on the recommendation of the Swaran Singh Committee.",
+     "truth": true,
+     "why": "The Congress Party, then in power, had appointed this Committee for a review of the Constitution. Its proposal led to Article 51A in 1976."
+    },
+    {
+     "label": "2",
+     "text": "The 44th Amendment, which undid many changes of the 42nd, left them untouched.",
+     "truth": true,
+     "why": "So they were accepted by the parties that came to power after the Emergency too. Later the 86th Amendment even added one duty."
+    },
+    {
+     "label": "3",
+     "text": "They have no parallel in the Universal Declaration of Human Rights, which speaks only of rights.",
+     "truth": false,
+     "why": "Article 29(1) of the Declaration of 1948 says that everyone has **duties to the community**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "count": 1
+    },
+    "c": {
+     "3": true,
+     "count": 2
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "count": 2
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Swaran Singh Committee, appointed by the Congress Party for a review of the Constitution, recommended Fundamental Duties; this led to Article 51A.",
+    "basis": "National Commission to Review the Working of the Constitution, consultation paper on Fundamental Duties, https://www.legalaffairs.gov.in/static/uploads/2025/11/f92d7872193210c978e92700c79f2cb8.pdf, paragraph 1.2.1"
+   },
+   {
+    "claim": "The 44th Amendment did not disturb these provisions.",
+    "basis": "National Commission to Review the Working of the Constitution, consultation paper on Fundamental Duties, https://www.legalaffairs.gov.in/static/uploads/2025/11/f92d7872193210c978e92700c79f2cb8.pdf, paragraph 1.2.2"
+   },
+   {
+    "claim": "The Duties brought the Constitution in line with Article 29(1) of the Universal Declaration.",
+    "basis": "National Commission to Review the Working of the Constitution, consultation paper on Fundamental Duties, https://www.legalaffairs.gov.in/static/uploads/2025/11/f92d7872193210c978e92700c79f2cb8.pdf, paragraph 1.2.3"
+   },
+   {
+    "claim": "Everyone has duties to the community.",
+    "basis": "Universal Declaration of Human Rights, Article 29(1), https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+   },
+   {
+    "claim": "Part IVA came by the 42nd, clause (k) by the 86th Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), footnotes to Article 51A",
+    "quote": "Ins. by the Constitution (Eighty-sixth Amendment) Act, 2002, s. 4"
+   }
+  ]
+ },
+ {
+  "id": "n10-107",
+  "round": 2,
+  "point": "10.3",
+  "plan": "p10-102",
+  "idea": "The Act of 1971 protects the Constitution as well as the Flag, but criticism that aims at a change by lawful means is no offence.",
+  "note": null,
+  "stem": "With reference to the Prevention of Insults to National Honour Act, 1971, consider the following statements:\n\n1. A person who burns a copy of the Constitution of India in a public place can be punished under it.\n\n2. A speaker who calls at a public meeting for an amendment of the Constitution by lawful means commits an offence under it.\n\n3. It protects the National Flag only when it flies on a public building.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There is only one correct statement.",
+   "b": "There is no correct statement.",
+   "c": "There are two correct statements, that include statement 3.",
+   "d": "All three statements are correct."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Act punishes **insult**, not **criticism**. Its objects are the Flag, the Constitution, the National Anthem and, since 2026, the National Song.\n\n- **Statement 1: correct.** Section 2 protects the National Flag **and the Constitution** against insults in public.\n- **Statement 2: not correct.** Explanation 1 to section 2 says the opposite. Criticism of the Constitution with a view to a change **by lawful means** is no offence.\n- **Statement 3: not correct.** The place that counts is any public place or a place in public view. Even a **picture** of the Flag is covered.\n\nSo it supports the first of the Fundamental Duties: to abide by the Constitution and to respect the Flag and the Anthem.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Prevention of Insults to National Honour Act, 1971, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A person who burns a copy of the Constitution of India in a public place can be punished under it.",
+     "truth": true,
+     "why": "Section 2 protects the National Flag **and the Constitution** against insults in public."
+    },
+    {
+     "label": "2",
+     "text": "A speaker who calls at a public meeting for an amendment of the Constitution by lawful means commits an offence under it.",
+     "truth": false,
+     "why": "Explanation 1 to section 2 says the opposite. Criticism of the Constitution with a view to a change **by lawful means** is no offence."
+    },
+    {
+     "label": "3",
+     "text": "It protects the National Flag only when it flies on a public building.",
+     "truth": false,
+     "why": "The place that counts is any public place or a place in public view. Even a **picture** of the Flag is covered."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 0
+    },
+    "c": {
+     "3": true,
+     "count": 2
+    },
+    "d": {
+     "count": 3
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Whoever burns or otherwise insults the National Flag or the Constitution or any part of it in public is punished.",
+    "basis": "Prevention of Insults to National Honour Act, 1971, section 2"
+   },
+   {
+    "claim": "Criticism with a view to an amendment by lawful means is no offence.",
+    "basis": "Prevention of Insults to National Honour Act, 1971, section 2, Explanation 1"
+   },
+   {
+    "claim": "The Flag includes any picture, painting, drawing or photograph of it.",
+    "basis": "Prevention of Insults to National Honour Act, 1971, section 2, Explanation 2"
+   },
+   {
+    "claim": "The National Song is protected since August 2026.",
+    "basis": "Prevention of Insults to National Honour Act, 1971, section 3, as substituted by Act 11 of 2026"
+   },
+   {
+    "claim": "The first Fundamental Duty.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(a)",
+    "quote": "to abide by the Constitution and respect its ideals and institutions"
+   }
+  ]
+ },
+ {
+  "id": "n10-109",
+  "round": 2,
+  "point": "10.4",
+  "plan": "p10-111",
+  "idea": "What belongs to the State Emblem and who may use it: the motto is part of it, the lotus is left out, and a former Minister has no right to it.",
+  "note": "k10-9",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the State Emblem of India, consider the following statements:\n\n1. The motto \"Satyameva Jayate\" in Devanagari script is a part of it.\n\n2. It shows the lotus on which the Lion Capital of Sarnath rests.\n\n3. A former Minister may go on using it on his letter paper without permission.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Emblem is the **official seal of the Government**. A citizen may fly the Flag on any day, but may not use the Emblem as he likes.\n\n- **Statement 1: correct.** The Schedule to the Act of 2005 on the Emblem says so. The motto stands below the Lion Capital.\n- **Statement 2: not correct.** The **bell-shaped lotus was left out**. The Emblem shows three of the four lions, a wheel in the centre, a bull and a galloping horse.\n- **Statement 3: not correct.** Without permission no person may use it in a way that looks official. The Act says that \"person\" includes a **former functionary** of the Government.\n\nIt is also forbidden to use the Emblem for a trade, a business or a trade mark, except in cases that the rules allow.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the State Emblem of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The motto \"Satyameva Jayate\" in Devanagari script is a part of it.",
+     "truth": true,
+     "why": "The Schedule to the Act of 2005 on the Emblem says so. The motto stands below the Lion Capital."
+    },
+    {
+     "label": "2",
+     "text": "It shows the lotus on which the Lion Capital of Sarnath rests.",
+     "truth": false,
+     "why": "The **bell-shaped lotus was left out**. The Emblem shows three of the four lions, a wheel in the centre, a bull and a galloping horse."
+    },
+    {
+     "label": "3",
+     "text": "A former Minister may go on using it on his letter paper without permission.",
+     "truth": false,
+     "why": "Without permission no person may use it in a way that looks official. The Act says that \"person\" includes a **former functionary** of the Government."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Three lions, the wheel, the bull and the horse; the lotus omitted; the motto is part of the Emblem.",
+    "basis": "State Emblem of India (Prohibition of Improper Use) Act, 2005, Schedule, https://prsindia.org/files/bills_acts/acts_parliament/2005/the-state-emblem-of-india-(prohibition-of-improper-use)-act-2005.pdf"
+   },
+   {
+    "claim": "No use that gives the impression of an official document without permission; \"person\" includes a former functionary.",
+    "basis": "State Emblem of India (Prohibition of Improper Use) Act, 2005, section 3 with Explanation, https://prsindia.org/files/bills_acts/acts_parliament/2005/the-state-emblem-of-india-(prohibition-of-improper-use)-act-2005.pdf"
+   },
+   {
+    "claim": "The Emblem is used as an official seal of the Government.",
+    "basis": "State Emblem of India (Prohibition of Improper Use) Act, 2005, section 2(b), https://prsindia.org/files/bills_acts/acts_parliament/2005/the-state-emblem-of-india-(prohibition-of-improper-use)-act-2005.pdf"
+   },
+   {
+    "claim": "No use for trade, except as prescribed.",
+    "basis": "State Emblem of India (Prohibition of Improper Use) Act, 2005, section 4, https://prsindia.org/files/bills_acts/acts_parliament/2005/the-state-emblem-of-india-(prohibition-of-improper-use)-act-2005.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n10-111",
+  "round": 2,
+  "point": "10.2",
+  "plan": "p10-105",
+  "idea": "The dignity of women stands in the Duties in one form: to renounce practices derogatory to it. Equal pay and maternity relief are Directives, equal access to shops is a Right.",
+  "note": null,
+  "stem": "The Constitution of India deals with the position of women in several of its Parts. Which one of the following is laid down as a Fundamental Duty?",
+  "options": {
+   "a": "To give men and women equal pay for equal work",
+   "b": "To renounce practices derogatory to the dignity of women",
+   "c": "To provide maternity relief to women who work",
+   "d": "To let women enter shops and public restaurants on equal terms"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article 51A(e) has two halves. The first asks every citizen to promote harmony and brotherhood among all the people of India. The second asks him **to renounce practices derogatory to the dignity of women**.\n\nEqual pay for equal work (Article 39(d)) and maternity relief (Article 42) are **Directive Principles**, addressed to the State. Equal access to shops, public restaurants and hotels is part of a **Fundamental Right**: Article 15(2) forbids any disability there on the ground of sex, among others. So the same theme appears as a Right, as a Directive and as a Duty.",
+  "facts": [
+   {
+    "claim": "The duty.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(e)",
+    "quote": "to renounce practices derogatory to the dignity of women"
+   },
+   {
+    "claim": "Equal pay.",
+    "basis": "Constitution of India (legislative.gov.in), Article 39(d)",
+    "quote": "that there is equal pay for equal work for both men and women"
+   },
+   {
+    "claim": "Maternity relief.",
+    "basis": "Constitution of India (legislative.gov.in), Article 42",
+    "quote": "just and humane conditions of work and for maternity relief"
+   },
+   {
+    "claim": "Access to shops and public restaurants.",
+    "basis": "Constitution of India (legislative.gov.in), Article 15(2)(a)",
+    "quote": "access to shops, public restaurants, hotels and places of public entertainment"
+   }
+  ]
+ },
+ {
+  "id": "n10-901",
+  "round": 2,
+  "point": "10.4",
+  "plan": "p10-901",
+  "idea": "A cinema does not have to play the National Anthem before a film since January 2018, but if it does, the audience has to stand to attention; at the reception of a foreign guest with the National Salute, the Anthem of his country comes first.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the National Anthem of India and the rules on it as they stand in December 2026, consider the following statements:\n\n1. A cinema has to play the National Anthem before it shows a feature film.\n\n2. When a cinema plays the National Anthem before a film, the audience has to stand to attention.\n\n3. When a foreign dignitary is received in India with the National Salute, the National Anthem of India is to be played before the Anthem of the country of the guest.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two things must be kept apart: whether the Anthem **has to be played**, and how people have to behave **when it is played**.\n\n- **Statement 1: not correct.** The Supreme Court had ordered this in November 2016. On 9 January 2018 it changed its order: playing the Anthem is **optional** for a cinema.\n- **Statement 2: correct.** The orders of the Home Ministry say this for **every** time when the Anthem is sung or played. An exception is made for a newsreel or documentary in which the Anthem is a part of the film.\n- **Statement 3: not correct.** It is the other way round. The Anthem of the country of the **guest** is to be played first, and then the Anthem of India.\n\nThe Court had exempted certain groups of persons with disabilities from standing up. In 2018 it left this exemption in force until the Government takes a final decision.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Anthem of India and the rules on it as they stand in December 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A cinema has to play the National Anthem before it shows a feature film.",
+     "truth": false,
+     "why": "The Supreme Court had ordered this in November 2016. On 9 January 2018 it changed its order: playing the Anthem is **optional** for a cinema."
+    },
+    {
+     "label": "2",
+     "text": "When a cinema plays the National Anthem before a film, the audience has to stand to attention.",
+     "truth": true,
+     "why": "The orders of the Home Ministry say this for **every** time when the Anthem is sung or played. An exception is made for a newsreel or documentary in which the Anthem is a part of the film."
+    },
+    {
+     "label": "3",
+     "text": "When a foreign dignitary is received in India with the National Salute, the National Anthem of India is to be played before the Anthem of the country of the guest.",
+     "truth": false,
+     "why": "It is the other way round. The Anthem of the country of the **guest** is to be played first, and then the Anthem of India."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The order of 30 November 2016 is modified: playing the National Anthem before feature films in cinema halls is not mandatory, but optional or directory",
+    "basis": "Shyam Narayan Chouksey v. Union of India (9 January 2018), https://api.sci.gov.in/supremecourt/2016/30892/30892_2016_Judgement_09-Jan-2018.pdf, paragraph 33, direction (ii)"
+   },
+   {
+    "claim": "The Court exempted certain categories of disabled persons; the exemption remains in force till the final decision of the competent authority",
+    "basis": "Shyam Narayan Chouksey v. Union of India (9 January 2018), https://api.sci.gov.in/supremecourt/2016/30892/30892_2016_Judgement_09-Jan-2018.pdf, paragraphs 6 and 7; paragraph 33, direction (v)"
+   },
+   {
+    "claim": "Whenever the Anthem is sung or played, the audience shall stand to attention, but not when it is played as a part of a newsreel or documentary",
+    "basis": "Orders relating to the National Anthem of India, circulated by the Ministry of Home Affairs on 9 July 2026, https://www.mha.gov.in/files/national_flag_emblem_anthem_documents/5Orders_relatingto_singingplayingNationalsong_NationalAnthemofIndiaEng_09072026_0_4.pdf, Annexure II, Part V(1)"
+   },
+   {
+    "claim": "At receptions to foreign dignitaries with the National Salute, the Anthem of the visiting dignitary's country should be played first, followed by the National Anthem of India",
+    "basis": "Orders relating to the National Anthem of India, circulated by the Ministry of Home Affairs on 9 July 2026, https://www.mha.gov.in/files/national_flag_emblem_anthem_documents/5Orders_relatingto_singingplayingNationalsong_NationalAnthemofIndiaEng_09072026_0_4.pdf, Annexure II, Part IV(1)"
+   }
+  ]
+ }
+]

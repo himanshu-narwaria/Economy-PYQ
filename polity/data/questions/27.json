@@ -1,0 +1,3151 @@
+[
+ {
+  "id": "n27-1",
+  "point": "27.1",
+  "stem": "The Montevideo Convention on the Rights and Duties of States, 1933, lists what a State should possess as a person of international law. Consider the following:\n\n1. A permanent population\n\n2. A defined territory\n\n3. Recognition by the other States\n\n4. Capacity to enter into relations with the other States\n\nWhich of the above are in that list?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 2 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A State needs four things: **people, territory, government and the capacity to deal with other States**. The last one is what we call sovereignty seen from outside.\n\n- **Item 1: in the list.** Article 1 of the Convention names it first.\n- **Item 2: in the list.** Article 1 names it. The other two are a government and the capacity to enter into relations with other States.\n- **Item 3: not in the list.** Article 3 says the opposite: the political existence of a State is independent of recognition by the other States.\n- **Item 4: in the list.** This is the fourth qualification in Article 1.\n\nRecognition only means that the other State accepts the new State as a person of international law. It does not create the State. A **government** is one part of a State, and it changes while the State goes on.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Montevideo Convention on the Rights and Duties of States, 1933, lists what a State should possess as a person of international law. Consider the following:",
+   "ask": "Which of the above are in that list?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A permanent population",
+     "truth": true,
+     "why": "Article 1 of the Convention names it first."
+    },
+    {
+     "label": "2",
+     "text": "A defined territory",
+     "truth": true,
+     "why": "Article 1 names it. The other two are a government and the capacity to enter into relations with other States."
+    },
+    {
+     "label": "3",
+     "text": "Recognition by the other States",
+     "truth": false,
+     "why": "Article 3 says the opposite: the political existence of a State is independent of recognition by the other States."
+    },
+    {
+     "label": "4",
+     "text": "Capacity to enter into relations with the other States",
+     "truth": true,
+     "why": "This is the fourth qualification in Article 1."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A State should possess a permanent population, a defined territory, government, and capacity to enter into relations with the other States.",
+    "basis": "Montevideo Convention on the Rights and Duties of States, 1933 (https://avalon.law.yale.edu/20th_century/intam03.asp), Article 1"
+   },
+   {
+    "claim": "The political existence of the State is independent of recognition by the other States.",
+    "basis": "Montevideo Convention on the Rights and Duties of States, 1933 (https://avalon.law.yale.edu/20th_century/intam03.asp), Article 3"
+   },
+   {
+    "claim": "Recognition signifies that the recognising State accepts the personality of the other.",
+    "basis": "Montevideo Convention on the Rights and Duties of States, 1933 (https://avalon.law.yale.edu/20th_century/intam03.asp), Article 6"
+   }
+  ]
+ },
+ {
+  "id": "n27-2",
+  "point": "27.2",
+  "stem": "Three persons live in the same block of flats. 'P' smokes alone in his own room, and only his own health suffers. 'Q' plays loud music on some evenings, and the neighbours cannot sleep well. 'R' runs a campaign that spreads hatred against one family, and the family is now afraid to go out.\n\nJ.S. Mill's harm principle separates acts that concern only oneself from acts that harm others. As NCERT explains this principle, in whose case may the force of law be used?",
+  "options": {
+   "a": "R only",
+   "b": "Q and R only",
+   "c": "P and Q only",
+   "d": "P, Q and R"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The law may step in only when an act causes **serious harm to others**. An act that concerns only oneself is outside its reach. An act that causes **minor harm** to others deserves social disapproval, not legal punishment.\n\n'P' harms only himself, so his act is self-regarding. 'Q' harms others, but NCERT gives loud music in a block of flats as its own example of minor harm: the neighbours should show their disapproval and not involve the police. 'R' does what NCERT calls serious harm: hate campaigns harm the freedom of others and may be restricted. Even then the restriction must be reasonable: it must not be out of proportion to the act.",
+  "facts": [
+   {
+    "claim": "For minor harm, Mill recommends only social disapproval and not the force of law; loud music in an apartment building is the example.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 2, Freedom (https://ncert.nic.in/textbook/pdf/keps102.pdf)"
+   },
+   {
+    "claim": "Hate campaigns cause serious harm to the freedom of others, and constraints can be imposed on such actions.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 2, Freedom (https://ncert.nic.in/textbook/pdf/keps102.pdf)"
+   },
+   {
+    "claim": "Restrictions must be capable of being defended by reason, not excessive and not out of proportion to the action being restricted.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 2, Freedom (https://ncert.nic.in/textbook/pdf/keps102.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-3",
+  "point": "27.2",
+  "stem": "With reference to the idea of freedom, consider the following statements:\n\n1. In *Hind Swaraj*, Mahatma Gandhi used the word 'Swaraj' to mean only that a people is free from foreign rule.\n\n2. A restriction on freedom is a 'reasonable restriction' if it can be defended by reason and is not out of proportion to the act that it restricts.\n\n3. Modern liberalism holds that the family and the community have value in themselves, whatever the individuals in them may think.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Freedom has two sides: fewer limits from outside, and the power to develop oneself. Gandhi's Swaraj covers both, and liberal thought starts from the individual.\n\n- **Statement 1: not correct.** He wrote: \"It is Swaraj when we learn to rule ourselves\". Swaraj is rule **of** the self and also rule **over** the self.\n- **Statement 2: correct.** This is how NCERT explains the words. A restriction that is excessive harms the general condition of freedom in society.\n- **Statement 3: not correct.** Its focus is the **individual**. For liberals the family, society and community have value only if individuals value them.\n\nGandhi wrote *Hind Swaraj* in 1909.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the idea of freedom, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In *Hind Swaraj*, Mahatma Gandhi used the word 'Swaraj' to mean only that a people is free from foreign rule.",
+     "truth": false,
+     "why": "He wrote: \"It is Swaraj when we learn to rule ourselves\". Swaraj is rule **of** the self and also rule **over** the self."
+    },
+    {
+     "label": "2",
+     "text": "A restriction on freedom is a 'reasonable restriction' if it can be defended by reason and is not out of proportion to the act that it restricts.",
+     "truth": true,
+     "why": "This is how NCERT explains the words. A restriction that is excessive harms the general condition of freedom in society."
+    },
+    {
+     "label": "3",
+     "text": "Modern liberalism holds that the family and the community have value in themselves, whatever the individuals in them may think.",
+     "truth": false,
+     "why": "Its focus is the **individual**. For liberals the family, society and community have value only if individuals value them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Hind Swaraj states: \"It is Swaraj when we learn to rule ourselves\"; Swaraj is not just freedom but liberation in redeeming one's self-respect and self-responsibility.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 2, Freedom (https://ncert.nic.in/textbook/pdf/keps102.pdf)"
+   },
+   {
+    "claim": "Reasonable restrictions must be capable of being defended by reason, not excessive, not out of proportion.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 2, Freedom (https://ncert.nic.in/textbook/pdf/keps102.pdf)"
+   },
+   {
+    "claim": "For liberals, entities like family, society and community have no value in themselves, but only if these are valued by individuals.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 2, Freedom (https://ncert.nic.in/textbook/pdf/keps102.pdf)"
+   },
+   {
+    "claim": "Gandhi wrote Hind Swaraj in 1909.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 2, Freedom (https://ncert.nic.in/textbook/pdf/keps102.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-4",
+  "point": "27.3",
+  "stem": "With reference to the idea of equality, consider the following statements:\n\n1. To give people equal respect, the State must treat all of them in an identical way in every case.\n\n2. Socially-produced inequalities arise from unequal opportunities or from the exploitation of some groups by others.\n\n3. Affirmative action is meant to correct the effect of past inequalities that has built up over time.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Equality does not ask for the same treatment for everyone. It asks that people's treatment and chances should **not be fixed in advance by birth or social circumstance**.\n\n- **Statement 1: not correct.** Treating people **as equals** is not the same as treating them **identically**. A ramp for a disabled person is different treatment that makes equality real.\n- **Statement 2: correct.** Natural inequalities are different: they are said to come from different abilities and talents.\n- **Statement 3: correct.** It rests on the idea that equality before the law alone is not enough where inequalities are deeply rooted.\n\nAffirmative action can be scholarships, hostels or reserved seats. NCERT adds that it is expected to be a temporary or time-bound measure.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the idea of equality, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "To give people equal respect, the State must treat all of them in an identical way in every case.",
+     "truth": false,
+     "why": "Treating people **as equals** is not the same as treating them **identically**. A ramp for a disabled person is different treatment that makes equality real."
+    },
+    {
+     "label": "2",
+     "text": "Socially-produced inequalities arise from unequal opportunities or from the exploitation of some groups by others.",
+     "truth": true,
+     "why": "Natural inequalities are different: they are said to come from different abilities and talents."
+    },
+    {
+     "label": "3",
+     "text": "Affirmative action is meant to correct the effect of past inequalities that has built up over time.",
+     "truth": true,
+     "why": "It rests on the idea that equality before the law alone is not enough where inequalities are deeply rooted."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A distinction must be made between treating everyone in an identical manner and treating everyone as equal; the latter may need differential treatment.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 3, Equality (https://ncert.nic.in/textbook/pdf/keps103.pdf)"
+   },
+   {
+    "claim": "Socially-produced inequalities emerge as a consequence of inequalities of opportunity or the exploitation of some groups in a society by others.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 3, Equality (https://ncert.nic.in/textbook/pdf/keps103.pdf)"
+   },
+   {
+    "claim": "Most policies of affirmative action are designed to correct the cumulative effect of past inequalities; it is expected to be temporary or time-bound.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 3, Equality (https://ncert.nic.in/textbook/pdf/keps103.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-5",
+  "point": "27.3",
+  "stem": "Ten persons must decide how a new society will share its schools, jobs and incomes. None of them knows the family, caste, sex or talents that he or she will have in it. The philosopher John Rawls called this a 'veil of ignorance'. He argued that the ten would choose rules that give fair chances to the weaker sections. Why would they do so, according to Rawls?",
+  "options": {
+   "a": "Because each of them wants to make a sacrifice for the poor",
+   "b": "Because each of them may turn out to be among the worst-off",
+   "c": "Because all of them believe that incomes must be exactly equal",
+   "d": "Because the State will punish them if their rules are not fair"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The answer is **self-interest that is made fair by not knowing**. A person who does not know his own place looks at society from the point of view of the worst-off, because he may be born there.\n\nRawls does not need generosity or sacrifice: people under the veil think for themselves in their own interest. He does not ask for exactly equal incomes, but for reasonable opportunities for the weaker sections. No punishment is involved: the ten are choosing freely. NCERT sums it up by saying that rational thought, not generosity, leads us to be fair.",
+  "facts": [
+   {
+    "claim": "Since no one knows who he would be, each will envisage the future society from the point of view of the worst-off.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 4, Social Justice (https://ncert.nic.in/textbook/pdf/keps104.pdf)"
+   },
+   {
+    "claim": "Each person decides in terms of his or her own interests; the veil of ignorance expects people to be their usual rational selves.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 4, Social Justice (https://ncert.nic.in/textbook/pdf/keps104.pdf)"
+   },
+   {
+    "claim": "Rational action, not benevolence or generosity, is what leads people to judge the distribution impartially.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 4, Social Justice (https://ncert.nic.in/textbook/pdf/keps104.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-6",
+  "point": "27.4",
+  "stem": "Consider the following pairs:\n\n|  | Right | Kind of right, as NCERT classifies it |\n| --- | --- | --- |\n| 1. | Right to contest elections | Political right |\n| 2. | Right to a free and fair trial | Civil liberty |\n| 3. | Right to primary education in one's mother tongue | Economic right |\n| 4. | Right to an adequate wage and reasonable conditions of work | Economic right |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Ask what the right protects: a share in ruling (**political**), freedom from arbitrary power (**civil**), basic needs (**economic**), or a way of life (**cultural**).\n\n- **Pair 1: correct.** Political rights let citizens take part in the political process. NCERT also places equality before law among them.\n- **Pair 2: correct.** Civil liberties also include the right to express one's views freely and the right to protest.\n- **Pair 3: not correct.** It is a **cultural** right, like the right to set up institutions for teaching one's language and culture.\n- **Pair 4: correct.** Economic rights meet basic needs, such as food, shelter and health.\n\nPolitical rights mean little to a person who has no food or shelter, so democracies have come to add economic rights to them.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Right to contest elections – Political right",
+     "truth": true,
+     "why": "Political rights let citizens take part in the political process. NCERT also places equality before law among them."
+    },
+    {
+     "label": "2",
+     "text": "Right to a free and fair trial – Civil liberty",
+     "truth": true,
+     "why": "Civil liberties also include the right to express one's views freely and the right to protest."
+    },
+    {
+     "label": "3",
+     "text": "Right to primary education in one's mother tongue – Economic right",
+     "truth": false,
+     "why": "It is a **cultural** right, like the right to set up institutions for teaching one's language and culture."
+    },
+    {
+     "label": "4",
+     "text": "Right to an adequate wage and reasonable conditions of work – Economic right",
+     "truth": true,
+     "why": "Economic rights meet basic needs, such as food, shelter and health."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Right",
+    "Kind of right, as NCERT classifies it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Political rights include the right to vote, to contest elections and to form political parties, and the right to equality before law.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 5, Rights (https://ncert.nic.in/textbook/pdf/keps105.pdf)"
+   },
+   {
+    "claim": "Civil liberties refer to the right to a free and fair trial, the right to express one's views freely, the right to protest and express dissent.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 5, Rights (https://ncert.nic.in/textbook/pdf/keps105.pdf)"
+   },
+   {
+    "claim": "Primary education in one's mother tongue and institutions for teaching one's language and culture are recognised as cultural claims.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 5, Rights (https://ncert.nic.in/textbook/pdf/keps105.pdf)"
+   },
+   {
+    "claim": "Adequate wage and reasonable conditions of work belong to economic rights.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 5, Rights (https://ncert.nic.in/textbook/pdf/keps105.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-7",
+  "point": "27.4",
+  "stem": "Political thinkers of the seventeenth and eighteenth centuries spoke of 'natural rights'. Today the term 'human rights' is used more. Which one of the following is the reason for this change?",
+  "options": {
+   "a": "Rights are now owed only to the citizens of a State, not to every person.",
+   "b": "Natural rights did not cover life and liberty, which human rights now do.",
+   "c": "Rights are now seen as guarantees that human beings themselves arrive at.",
+   "d": "Rights now exist only where a law passed by a legislature recognises them."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Natural rights were said to come from **nature or God**. That idea finds less acceptance today, so rights are seen as guarantees that human beings themselves seek or arrive at in order to lead a minimally good life.\n\nHuman rights belong to every person simply because he or she is a human being, not only to citizens. The older thinkers did name life and liberty: their three natural rights were life, liberty and property. Recognition in law gives a right a special status, but it is not the basis on which people claim it.",
+  "facts": [
+   {
+    "claim": "The idea of norms laid down by nature or God appears unacceptable today; rights are increasingly seen as guarantees that human beings themselves seek or arrive at.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 5, Rights (https://ncert.nic.in/textbook/pdf/keps105.pdf)"
+   },
+   {
+    "claim": "The three natural rights were the right to life, liberty and property.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 5, Rights (https://ncert.nic.in/textbook/pdf/keps105.pdf)"
+   },
+   {
+    "claim": "The assumption behind human rights is that all persons are entitled to certain things simply because they are human beings.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 5, Rights (https://ncert.nic.in/textbook/pdf/keps105.pdf)"
+   },
+   {
+    "claim": "Legal endorsement gives rights a special status but is not the basis on which rights are claimed.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 5, Rights (https://ncert.nic.in/textbook/pdf/keps105.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-8",
+  "point": "27.5",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA democratic government may take more time to reach a decision than a government that is not democratic.\n\n**Statement II:**  \nDemocracy is based on deliberation and negotiation.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Democracy talks before it decides. **Talking takes time**, and that is why the delay is there.\n\n- **Statement I: correct.** Rulers who are not democratic do not have to face assemblies, majorities or public opinion, so they can decide very fast.\n- **Statement II: correct.** NCERT says this in so many words and draws the result from it: \"some delay is bound to take place\". So Statement II explains Statement I.\n\nThe delay is not a sign of failure. A decision taken after following procedures may be more acceptable to the people and more effective, so NCERT says that the cost of time is perhaps worth it.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A democratic government may take more time to reach a decision than a government that is not democratic.",
+     "truth": true,
+     "why": "Rulers who are not democratic do not have to face assemblies, majorities or public opinion, so they can decide very fast."
+    },
+    {
+     "label": "2",
+     "text": "Democracy is based on deliberation and negotiation.",
+     "truth": true,
+     "why": "NCERT says this in so many words and draws the result from it: \"some delay is bound to take place\". So Statement II explains Statement I."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Democracy is based on the idea of deliberation and negotiation. So, some delay is bound to take place.",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 5, Outcomes of Democracy (https://ncert.nic.in/textbook/pdf/jess405.pdf)"
+   },
+   {
+    "claim": "Non-democratic rulers do not have to bother about deliberation in assemblies or worry about majorities and public opinion.",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 5, Outcomes of Democracy (https://ncert.nic.in/textbook/pdf/jess405.pdf)"
+   },
+   {
+    "claim": "Because it has followed procedures, its decisions may be both more acceptable to the people and more effective.",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 5, Outcomes of Democracy (https://ncert.nic.in/textbook/pdf/jess405.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-9",
+  "point": "27.5",
+  "stem": "In a country, seventy per cent of the people speak language 'X' and thirty per cent speak language 'Y'. The Assembly passes, by a large majority, a law that only a person born into a family speaking 'X' can become a minister. A member says that this law goes against democracy itself, although the majority supports it. Which one of the following is the best reason for this view?",
+  "options": {
+   "a": "A law in a democracy needs the consent of every group in the country.",
+   "b": "A democracy must give the smaller group as many ministers as the larger.",
+   "c": "An Assembly in a democracy cannot decide who may become a minister.",
+   "d": "The law shuts some citizens out of the ruling majority by their birth."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Rule by majority must not become **rule by a majority community**. In a democracy a majority is formed afresh for every decision and every election, and each citizen must have a chance of being in it at some time.\n\nDemocracy does not need everyone's consent for every law; the majority decides, but works with the minority. It does not promise equal numbers of ministers to groups of unequal size. An Assembly may lay down who can hold an office. What it may not do, and still be democratic, is to bar people from power for ever because of their birth.",
+  "facts": [
+   {
+    "claim": "Democracy is not simply rule by majority opinion; the majority always needs to work with the minority.",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 5, Outcomes of Democracy (https://ncert.nic.in/textbook/pdf/jess405.pdf)"
+   },
+   {
+    "claim": "It is necessary that rule by majority does not become rule by majority community in terms of religion or race or linguistic group.",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 5, Outcomes of Democracy (https://ncert.nic.in/textbook/pdf/jess405.pdf)"
+   },
+   {
+    "claim": "If someone is barred from being in majority on the basis of birth, then the democratic rule ceases to be accommodative for that person or group.",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 5, Outcomes of Democracy (https://ncert.nic.in/textbook/pdf/jess405.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-10",
+  "point": "27.6",
+  "stem": "A country has a written constitution with a long list of rights. Under it, the ruler can suspend any right by an order, no court can question the order, and no other body has a share in his power. The ruler obeys the text of the constitution in every detail. Which one of the following best describes this country?",
+  "options": {
+   "a": "It has constitutionalism, because the ruler follows the written text.",
+   "b": "It has constitutionalism, because the rights of the people are listed.",
+   "c": "It has neither a constitution nor constitutionalism of any kind.",
+   "d": "It has a constitution, but it does not have constitutionalism."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A constitution is a **document**; constitutionalism is **power under control**. A text that gives one person power without limits is a constitution that does not limit government.\n\nIn I.R. Coelho (2007) the Supreme Court said that constitutionalism requires control over the exercise of governmental power, checks and balances, and more than one independent centre of decision. Obeying such a text (a) or listing rights that an order can remove (b) does not control the ruler. Option (c) goes too far, because the country does have a constitution.",
+  "facts": [
+   {
+    "claim": "Constitutionalism requires control over the exercise of Governmental power to ensure that it does not destroy the democratic principles upon which it is based.",
+    "basis": "I.R. Coelho v. State of Tamil Nadu, 2007, Supreme Court (https://indiankanoon.org/doc/322504/)"
+   },
+   {
+    "claim": "It advocates a check and balance model of the separation of powers and requires a diffusion of powers, with different independent centers of decision making.",
+    "basis": "I.R. Coelho v. State of Tamil Nadu, 2007, Supreme Court (https://indiankanoon.org/doc/322504/)"
+   }
+  ]
+ },
+ {
+  "id": "n27-11",
+  "point": "27.6",
+  "stem": "On 4 November 1948, B.R. Ambedkar spoke of 'constitutional morality' in the Constituent Assembly, using the words of the historian Grote. Which one of the following is closest to what the term meant in that speech?",
+  "options": {
+   "a": "Obedience to the government of the day, without open criticism of its acts",
+   "b": "Following the moral opinion of the majority when the Constitution is silent",
+   "c": "Reverence for the forms of the Constitution, along with the habit of open speech",
+   "d": "A natural feeling for democracy that the people of India had always possessed"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Grote joined two things: **reverence for the forms of the Constitution** and obedience to authority acting under them, and **free criticism** of those very authorities for their public acts.\n\nOption (a) keeps the obedience and drops the criticism. Option (b) puts the opinion of the majority in place of the Constitution. Option (d) is the reverse of what Ambedkar said: constitutional morality \"is not a natural sentiment. It has to be cultivated\", and \"our people have yet to learn it\". This was his reason for writing the details of administration into the Constitution.",
+  "facts": [
+   {
+    "claim": "Grote meant a paramount reverence for the forms of the Constitution, combined with the habit of open speech and unrestrained censure of the authorities as to their public acts.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, speech of B.R. Ambedkar (https://www.constitutionofindia.net/debates/04-nov-1948/)"
+   },
+   {
+    "claim": "Ambedkar: \"Constitutional morality is not a natural sentiment. It has to be cultivated. We must realize that our people have yet to learn it.\"",
+    "basis": "Constituent Assembly Debates, 4 November 1948, speech of B.R. Ambedkar (https://www.constitutionofindia.net/debates/04-nov-1948/)"
+   },
+   {
+    "claim": "He used this to justify putting the forms of administration into the Constitution.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, speech of B.R. Ambedkar (https://www.constitutionofindia.net/debates/04-nov-1948/)"
+   }
+  ]
+ },
+ {
+  "id": "n27-12",
+  "point": "27.7",
+  "stem": "Consider the following information:\n\n|  | Check | Who uses it | On whom it acts |\n| --- | --- | --- | --- |\n| 1. | Refusing a demand for a grant | Lok Sabha | The executive |\n| 2. | Address for the removal of a Judge of the Supreme Court | Council of Ministers | The judiciary |\n| 3. | Holding a law void because it takes away a fundamental right | Supreme Court and High Courts | The legislature |\n| 4. | Holding the Council of Ministers collectively responsible to itself | Rajya Sabha | The executive |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "Only three rows",
+   "d": "All four rows"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Checks and balances means that **each organ holds some power over the others**, so that none has unlimited power. Ask who holds the check, and over whom.\n\n- **Row 1: correct.** Article 113(2) lets the House of the People assent to a demand, refuse it or reduce it.\n- **Row 2: not correct.** Article 124(4) gives this to **each House of Parliament**, with a special majority, on the ground of proved misbehaviour or incapacity.\n- **Row 3: correct.** Article 13(2) makes such a law void, and the courts say so under Articles 32 and 226.\n- **Row 4: not correct.** Article 75(3) makes the Council of Ministers responsible to the **Lok Sabha**.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Refusing a demand for a grant – Lok Sabha – The executive",
+     "truth": true,
+     "why": "Article 113(2) lets the House of the People assent to a demand, refuse it or reduce it."
+    },
+    {
+     "label": "2",
+     "text": "Address for the removal of a Judge of the Supreme Court – Council of Ministers – The judiciary",
+     "truth": false,
+     "why": "Article 124(4) gives this to **each House of Parliament**, with a special majority, on the ground of proved misbehaviour or incapacity."
+    },
+    {
+     "label": "3",
+     "text": "Holding a law void because it takes away a fundamental right – Supreme Court and High Courts – The legislature",
+     "truth": true,
+     "why": "Article 13(2) makes such a law void, and the courts say so under Articles 32 and 226."
+    },
+    {
+     "label": "4",
+     "text": "Holding the Council of Ministers collectively responsible to itself – Rajya Sabha – The executive",
+     "truth": false,
+     "why": "Article 75(3) makes the Council of Ministers responsible to the **Lok Sabha**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Check",
+    "Who uses it",
+    "On whom it acts"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The House of the People may refuse or reduce a demand for a grant.",
+    "basis": "Constitution of India (legislative.gov.in), Article 113(2)",
+    "quote": "shall have power to assent, or to refuse to assent, to any demand"
+   },
+   {
+    "claim": "The Council of Ministers is collectively responsible to the House of the People.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(3)",
+    "quote": "shall be collectively responsible to the House of the People"
+   },
+   {
+    "claim": "A Judge of the Supreme Court is removed after an address by each House of Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 124(4)",
+    "quote": "after an address by each House of Parliament"
+   },
+   {
+    "claim": "The State shall not make a law that takes away or abridges fundamental rights, and such a law is void.",
+    "basis": "Constitution of India (legislative.gov.in), Article 13(2)",
+    "quote": "shall not make any law which takes away or abridges the rights"
+   },
+   {
+    "claim": "Each organ checks the others, which results in a balance of power.",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 1, Power-sharing (https://ncert.nic.in/textbook/pdf/jess401.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-13",
+  "point": "27.8",
+  "stem": "With reference to political ideologies as NCERT describes them, consider the following statements:\n\n1. Present-day liberalism accepts a role for the welfare State and for measures that reduce social and economic inequalities.\n\n2. Karl Marx held that the root cause of deep inequality is the private ownership of important economic resources.\n\n3. Rammanohar Lohia held that inequalities of caste and gender would end by themselves once economic inequality had ended.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The three ideologies differ on **what causes inequality** and on **what the State should do about it**.\n\n- **Statement 1: correct.** In the past liberalism favoured the free market and a minimal role for the State. NCERT says that this has changed.\n- **Statement 2: correct.** Oil, land and forests are NCERT's examples. Such ownership gives its owners political power as well as wealth.\n- **Statement 3: not correct.** He argued against this view. Each inequality has its own roots, so all must be fought **separately and at the same time**.\n\nLohia named five inequalities: between man and woman, of skin colour, of caste, of colonial rule and of wealth. With civil liberties and non-violence they make his seven revolutions, *Sapta Kranti*.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to political ideologies as NCERT describes them, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Present-day liberalism accepts a role for the welfare State and for measures that reduce social and economic inequalities.",
+     "truth": true,
+     "why": "In the past liberalism favoured the free market and a minimal role for the State. NCERT says that this has changed."
+    },
+    {
+     "label": "2",
+     "text": "Karl Marx held that the root cause of deep inequality is the private ownership of important economic resources.",
+     "truth": true,
+     "why": "Oil, land and forests are NCERT's examples. Such ownership gives its owners political power as well as wealth."
+    },
+    {
+     "label": "3",
+     "text": "Rammanohar Lohia held that inequalities of caste and gender would end by themselves once economic inequality had ended.",
+     "truth": false,
+     "why": "He argued against this view. Each inequality has its own roots, so all must be fought **separately and at the same time**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Present day liberalism acknowledges a role for the welfare state and accepts the need for measures to reduce both social and economic inequalities.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 2, Freedom (https://ncert.nic.in/textbook/pdf/keps102.pdf)"
+   },
+   {
+    "claim": "Marx argued that the root cause of entrenched inequality was private ownership of important economic resources such as oil, or land, or forests.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 3, Equality (https://ncert.nic.in/textbook/pdf/keps103.pdf)"
+   },
+   {
+    "claim": "Lohia argued that each of these inequalities had independent roots and had to be fought separately and simultaneously; with two more revolutions they form Sapta Kranti.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 3, Equality (https://ncert.nic.in/textbook/pdf/keps103.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-14",
+  "point": "27.9",
+  "stem": "With reference to the two models of secularism that NCERT compares, consider the following statements:\n\n1. In the American model, the State may take part in the affairs of religion in order to reform it.\n\n2. Indian secularism deals with the religious freedom of individuals, but not with that of minority communities.\n\n3. Indian secularism is opposed to domination of one religion by another, but it leaves domination inside a religion alone.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 3.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Western model keeps State and religion **apart**. The Indian model keeps a **principled distance**: the State may help a religion, or act against a practice in it, if that serves freedom and equality.\n\n- **Statement 1: not correct.** That model rests on **mutual exclusion**: neither the State nor religion enters the affairs of the other.\n- **Statement 2: not correct.** It deals with **both**. Religious minorities have a right to exist and to keep their own culture and educational institutions.\n- **Statement 3: not correct.** It opposes **both kinds** of domination. That is why the ban on untouchability fits with it.\n\nBoth models agree on one thing: a secular State is not theocratic and does not establish a religion.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the two models of secularism that NCERT compares, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In the American model, the State may take part in the affairs of religion in order to reform it.",
+     "truth": false,
+     "why": "That model rests on **mutual exclusion**: neither the State nor religion enters the affairs of the other."
+    },
+    {
+     "label": "2",
+     "text": "Indian secularism deals with the religious freedom of individuals, but not with that of minority communities.",
+     "truth": false,
+     "why": "It deals with **both**. Religious minorities have a right to exist and to keep their own culture and educational institutions."
+    },
+    {
+     "label": "3",
+     "text": "Indian secularism is opposed to domination of one religion by another, but it leaves domination inside a religion alone.",
+     "truth": false,
+     "why": "It opposes **both kinds** of domination. That is why the ban on untouchability fits with it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In the American model the state will not intervene in the affairs of religion and religion will not interfere in the affairs of the state.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 8, Secularism (https://ncert.nic.in/textbook/pdf/keps108.pdf)"
+   },
+   {
+    "claim": "Indian secularism deals not only with religious freedom of individuals but also with religious freedom of minority communities.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 8, Secularism (https://ncert.nic.in/textbook/pdf/keps108.pdf)"
+   },
+   {
+    "claim": "Indian secularism is equally concerned with intra-religious domination and is compatible with state-supported religious reform, as in the ban on untouchability.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 8, Secularism (https://ncert.nic.in/textbook/pdf/keps108.pdf)"
+   },
+   {
+    "claim": "All secular states are neither theocratic nor do they establish a religion.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 8, Secularism (https://ncert.nic.in/textbook/pdf/keps108.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-15",
+  "point": "27.9",
+  "stem": "A family, a caste or a religious group also gives its members a feeling of belonging together. According to NCERT, what is it that sets a **nation** apart from such groups?",
+  "options": {
+   "a": "Its members share the wish for an independent political existence.",
+   "b": "Its members speak one language and use one script in public life.",
+   "c": "Its members come from the same ancestors or belong to one race.",
+   "d": "Its members already live together under a State of their own."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A nation is held together by a **shared vision of the future** and by the common wish to have an independent political existence. Its members share an idea of the kind of State that they want to build.\n\nNo one language, religion or line of descent is common to all nations: many nations have more than one language. Option (d) mixes up **nation** and **State**. Nations seek the right to govern themselves, so a nation may exist before it has a State of its own.",
+  "facts": [
+   {
+    "claim": "It is a shared vision of the future and the collective aspiration to have an independent political existence that distinguishes groups from nations.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 7, Nationalism (https://ncert.nic.in/textbook/pdf/keps107.pdf)"
+   },
+   {
+    "claim": "There is no common set of characteristics, such as language, religion or descent, present in all nations.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 7, Nationalism (https://ncert.nic.in/textbook/pdf/keps107.pdf)"
+   },
+   {
+    "claim": "Nations, unlike other social groups, seek the right to govern themselves and determine their future development.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 7, Nationalism (https://ncert.nic.in/textbook/pdf/keps107.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-16",
+  "point": "27.10",
+  "stem": "Consider the following statements about pressure groups in a democracy:\n\n1. A pressure group usually works by contesting elections on its own, so that it can form a part of the government.\n\n2. A pressure group may be an extension of a political party among one section of society.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The test is **power**: a party wants to hold it, while a pressure group wants to influence those who hold it.\n\n- **Statement 1: not correct.** Contesting elections in order to hold power is the mark of a **political party**. A pressure group tries to influence decisions **from outside**.\n- **Statement 2: correct.** NCERT says that many pressure groups are such extensions of political parties. So a pressure group need not be independent of parties.\n\nThere is a second difference. A party has policies for society as a whole, while a pressure group has a limited and narrow focus, such as the interest of traders, workers or students. Pressure groups also help to mobilise public opinion.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about pressure groups in a democracy:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A pressure group usually works by contesting elections on its own, so that it can form a part of the government.",
+     "truth": false,
+     "why": "Contesting elections in order to hold power is the mark of a **political party**. A pressure group tries to influence decisions **from outside**."
+    },
+    {
+     "label": "2",
+     "text": "A pressure group may be an extension of a political party among one section of society.",
+     "truth": true,
+     "why": "NCERT says that many pressure groups are such extensions of political parties. So a pressure group need not be independent of parties."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A political party is a group of people who come together to contest elections and hold power in the government.",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 4, Political Parties (https://ncert.nic.in/textbook/pdf/jess404.pdf)"
+   },
+   {
+    "claim": "Many of the pressure groups are the extensions of political parties among different sections of society.",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 4, Political Parties (https://ncert.nic.in/textbook/pdf/jess404.pdf)"
+   },
+   {
+    "claim": "Pressure groups, unlike political parties, do not contest elections; they influence decision making by putting pressure from outside, and have a limited and narrow focused issue.",
+    "basis": "NIOS, Political Science 317, lesson 21, Public Opinion and Pressure Groups (https://www.nios.ac.in/media/documents/srsec317newE/317EL21.pdf)"
+   },
+   {
+    "claim": "Pressure groups help in mobilizing the public opinion.",
+    "basis": "NIOS, Political Science 317, lesson 21, Public Opinion and Pressure Groups (https://www.nios.ac.in/media/documents/srsec317newE/317EL21.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-61",
+  "point": "27.6",
+  "stem": "The rule of law does not mean that every act of the Government needs a law of its own. Consider the following acts of a State Government. The Legislature has voted the money for them, but there is no law on the matter:\n\n1. Starting a trading business of its own\n\n2. Collecting a new tax from shopkeepers\n\n3. Taking a farmer's land against his will\n\n4. Reserving some of its posts for a backward class that is not adequately represented\n\nWhich of the above would be unlawful if they rest on an executive order alone?",
+  "options": {
+   "a": "2 and 3 only",
+   "b": "1 and 4 only",
+   "c": "1, 2 and 3 only",
+   "d": "2, 3 and 4 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The test: does the act **take something away** from a person? Then a law must allow it. Other acts can rest on executive power, if the Constitution does not say otherwise.\n\n- **Act 1: an order is enough.** Article 298 says that the **executive power** of a State extends to carrying on a trade or business.\n- **Act 2: needs a law.** Article 265 allows no tax without the authority of law. An order of the Government is not enough.\n- **Act 3: needs a law.** Article 300A protects property 'save by authority of law'. An executive order alone cannot take it.\n- **Act 4: an order is enough.** Article 16(4) speaks of 'any provision'. In *Indra Sawhney* (1992) the Supreme Court held that an **executive order** can make it.\n\nIf the State wants to keep other traders out of a business, the case changes: that limits the freedom of trade in Article 19(1)(g), and it needs a law.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The rule of law does not mean that every act of the Government needs a law of its own. Consider the following acts of a State Government. The Legislature has voted the money for them, but there is no law on the matter:",
+   "ask": "Which of the above would be unlawful if they rest on an executive order alone?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Starting a trading business of its own",
+     "truth": false,
+     "why": "Article 298 says that the **executive power** of a State extends to carrying on a trade or business."
+    },
+    {
+     "label": "2",
+     "text": "Collecting a new tax from shopkeepers",
+     "truth": true,
+     "why": "Article 265 allows no tax without the authority of law. An order of the Government is not enough."
+    },
+    {
+     "label": "3",
+     "text": "Taking a farmer's land against his will",
+     "truth": true,
+     "why": "Article 300A protects property 'save by authority of law'. An executive order alone cannot take it."
+    },
+    {
+     "label": "4",
+     "text": "Reserving some of its posts for a backward class that is not adequately represented",
+     "truth": false,
+     "why": "Article 16(4) speaks of 'any provision'. In *Indra Sawhney* (1992) the Supreme Court held that an **executive order** can make it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The executive power of the Union and of each State extends to carrying on a trade or business.",
+    "basis": "Constitution of India (legislative.gov.in), Article 298",
+    "quote": "The executive power of the Union and of each State shall extend to the carrying on of any trade or business"
+   },
+   {
+    "claim": "No tax without authority of law.",
+    "basis": "Constitution of India (legislative.gov.in), Article 265",
+    "quote": "No tax shall be levied or collected except by authority of law"
+   },
+   {
+    "claim": "No person is deprived of property save by authority of law.",
+    "basis": "Constitution of India (legislative.gov.in), Article 300A",
+    "quote": "No person shall be deprived of his property save by authority of law"
+   },
+   {
+    "claim": "The State may make any provision for the reservation of posts for a backward class that is not adequately represented.",
+    "basis": "Constitution of India (legislative.gov.in), Article 16(4)",
+    "quote": "making any provision for the reservation of appointments or posts in favour of any backward class of citizens"
+   },
+   {
+    "claim": "The provision under Article 16(4) can be made by an executive order.",
+    "basis": "Indra Sawhney v. Union of India, 1992, Supreme Court (https://indiankanoon.org/doc/1363234/)"
+   },
+   {
+    "claim": "A law can give the State a trade to the exclusion of citizens.",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(6)(ii)",
+    "quote": "whether to the exclusion, complete or partial, of citizens or otherwise"
+   }
+  ]
+ },
+ {
+  "id": "n27-62",
+  "point": "27.7",
+  "stem": "Separation of powers is not strict in India. Consider the following questions:\n\n1. What is the age of a Judge of a High Court, when it is in doubt?\n\n2. Is the election of the President valid?\n\n3. Has a member of the Rajya Sabha lost the seat because of an office of profit?\n\n4. Is the charge of violating the Constitution proved against the President?\n\nHow many of the above questions does the Constitution give to an authority other than a court?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Deciding a dispute is the work of a court. In some cases the Constitution gives it to the President or to a House instead, as part of the checks between the organs.\n\n- **Question 1: another authority decides.** Under Article 217(3) the **President** decides it after consulting the Chief Justice of India, and his decision is final.\n- **Question 2: a court decides.** Article 71 gives this dispute to the **Supreme Court**, and its decision is final.\n- **Question 3: another authority decides.** Under Article 103 the **President** decides it, on the opinion of the Election Commission.\n- **Question 4: another authority decides.** Under Article 61 the **other House** of Parliament decides this by a resolution. A House may name a court or another body for the investigation, but the decision stays with the House.\n\nSo look at who is named, not at the words 'shall be final': Article 71 says them of the Supreme Court, Articles 103 and 217(3) of the President.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Separation of powers is not strict in India. Consider the following questions:",
+   "ask": "How many of the above questions does the Constitution give to an authority other than a court?",
+   "items": [
+    {
+     "label": "1",
+     "text": "What is the age of a Judge of a High Court, when it is in doubt?",
+     "truth": true,
+     "why": "Under Article 217(3) the **President** decides it after consulting the Chief Justice of India, and his decision is final."
+    },
+    {
+     "label": "2",
+     "text": "Is the election of the President valid?",
+     "truth": false,
+     "why": "Article 71 gives this dispute to the **Supreme Court**, and its decision is final."
+    },
+    {
+     "label": "3",
+     "text": "Has a member of the Rajya Sabha lost the seat because of an office of profit?",
+     "truth": true,
+     "why": "Under Article 103 the **President** decides it, on the opinion of the Election Commission."
+    },
+    {
+     "label": "4",
+     "text": "Is the charge of violating the Constitution proved against the President?",
+     "truth": true,
+     "why": "Under Article 61 the **other House** of Parliament decides this by a resolution. A House may name a court or another body for the investigation, but the decision stays with the House."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The age of a Judge of a High Court is decided by the President after consultation with the Chief Justice of India.",
+    "basis": "Constitution of India (legislative.gov.in), Article 217(3)",
+    "quote": "the question shall be decided by the President after consultation with the Chief Justice of India and the decision of the President shall be final"
+   },
+   {
+    "claim": "Disputes on the election of the President are decided by the Supreme Court.",
+    "basis": "Constitution of India (legislative.gov.in), Article 71(1)",
+    "quote": "shall be inquired into and decided by the Supreme Court whose decision shall be final"
+   },
+   {
+    "claim": "The President decides on the disqualification of a member of Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 103(1)",
+    "quote": "the question shall be referred for the decision of the President and his decision shall be final"
+   },
+   {
+    "claim": "The other House investigates the charge and decides by resolution.",
+    "basis": "Constitution of India (legislative.gov.in), Article 61(3) and (4)",
+    "quote": "the other House shall investigate the charge or cause the charge to be investigated"
+   },
+   {
+    "claim": "A House of Parliament may appoint or designate a court, tribunal or body for the investigation of the charge.",
+    "basis": "Constitution of India (legislative.gov.in), Article 361(1), first proviso",
+    "quote": "by any court, tribunal or body appointed or designated by either House of Parliament for the investigation of a charge under article 61"
+   }
+  ]
+ },
+ {
+  "id": "n27-63",
+  "point": "27.9",
+  "stem": "According to NCERT, secularism in India opposes not only the domination of one religion over another. It also opposes domination **inside** a religion, and therefore it accepts reform that is supported by the State.\n\nWhich one of the following rules of the Constitution carries out this second part of the idea?",
+  "options": {
+   "a": "The State may by law open Hindu religious institutions of a public character to all classes of Hindus",
+   "b": "No person can be compelled to pay a tax whose proceeds are set apart to promote a particular religion",
+   "c": "No religious instruction can be given in an educational institution that is run wholly out of State funds",
+   "d": "Every religious denomination has the right to manage its own affairs in matters of religion"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Domination inside a religion means that some members of it are kept down by others. NCERT gives the example of Dalits who were barred from Hindu temples. **Article 25(2)(b)** lets the State act against this by a law.\n\nArticle 27 (tax) and Article 28(1) (religious instruction) keep the State itself from favouring a religion. They do nothing for a weaker group inside a religion. Article 26 protects a denomination **from** the State, so it points the other way.",
+  "facts": [
+   {
+    "claim": "Secularism challenges not merely inter-religious but also intra-religious domination; Dalits were barred from entering Hindu temples.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 8, Secularism (https://ncert.nic.in/textbook/pdf/keps108.pdf)"
+   },
+   {
+    "claim": "Indian secularism is compatible with the idea of State-supported religious reform.",
+    "basis": "NCERT, Class XI, Political Theory, chapter 8, Secularism (https://ncert.nic.in/textbook/pdf/keps108.pdf)"
+   },
+   {
+    "claim": "The State may make a law to throw open Hindu religious institutions of a public character.",
+    "basis": "Constitution of India (legislative.gov.in), Article 25(2)(b)",
+    "quote": "the throwing open of Hindu religious institutions of a public character to all classes and sections of Hindus"
+   },
+   {
+    "claim": "No tax for the promotion of a particular religion.",
+    "basis": "Constitution of India (legislative.gov.in), Article 27",
+    "quote": "No person shall be compelled to pay any taxes, the proceeds of which are specifically appropriated"
+   },
+   {
+    "claim": "Every religious denomination may manage its own affairs in matters of religion.",
+    "basis": "Constitution of India (legislative.gov.in), Article 26(b)",
+    "quote": "to manage its own affairs in matters of religion"
+   }
+  ]
+ },
+ {
+  "id": "n27-101",
+  "round": 2,
+  "point": "27.2",
+  "plan": "p27-103",
+  "idea": "Mill defends even false ideas, because a truth stays alive only as long as it has to answer its opponents.",
+  "note": null,
+  "stem": "In his book 'On Liberty', J.S. Mill gives reasons why even ideas that seem false should not be banned. With reference to these reasons, as NCERT presents them, consider the following statements:\n\n1. Truth comes out by itself in the end, and so a false idea needs no answer.\n\n2. An idea that seems false may hold a part of the truth.\n\n3. Even a true idea can sink to a phrase that people repeat without thinking, if nobody may oppose it.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Mill does not defend false ideas because they are good. He defends the **conflict of ideas**, because truth needs it.\n\n- **Statement 1: not correct.** Mill says the opposite. Truth **does not** come out by itself. It comes out only when opposing views meet.\n- **Statement 2: correct.** For Mill no idea is completely false. A ban would also take away the true part.\n- **Statement 3: correct.** Only when an idea is exposed to opposing views can we be sure that it deserves trust.\n\nHis fourth reason: we can never be sure that what we hold true today is true.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In his book 'On Liberty', J.S. Mill gives reasons why even ideas that seem false should not be banned. With reference to these reasons, as NCERT presents them, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Truth comes out by itself in the end, and so a false idea needs no answer.",
+     "truth": false,
+     "why": "Mill says the opposite. Truth **does not** come out by itself. It comes out only when opposing views meet."
+    },
+    {
+     "label": "2",
+     "text": "An idea that seems false may hold a part of the truth.",
+     "truth": true,
+     "why": "For Mill no idea is completely false. A ban would also take away the true part."
+    },
+    {
+     "label": "3",
+     "text": "Even a true idea can sink to a phrase that people repeat without thinking, if nobody may oppose it.",
+     "truth": true,
+     "why": "Only when an idea is exposed to opposing views can we be sure that it deserves trust."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Four reasons of Mill for freedom of expression",
+    "basis": "NCERT, Class XI, Political Theory, chapter 2, \"Freedom\" (https://ncert.nic.in/textbook/pdf/keps102.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-102",
+  "round": 2,
+  "point": "27.9",
+  "plan": "p27-110",
+  "idea": "Common festivals and symbols can bind people, but a nation in a democracy should rest on shared political values, because a single religious or cultural identity shuts some people out.",
+  "note": null,
+  "stem": "What should hold a nation together? With reference to the answer in the NCERT chapter on nationalism, consider the following statements:\n\n1. Every major religion has different groups inside it, and an identity built on one common religion is likely to ignore these differences.\n\n2. Common festivals and symbols bring people together, and so they are no threat to the values of a democracy.\n\n3. It is better to imagine a nation in political terms, as loyalty to common values, than in cultural terms.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 3.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The question is **who is left out**. A common culture leaves out those who have another one. Common **political values** are open to all.\n\n- **Statement 1: correct.** NCERT adds that such an identity is likely to create a society that is highly authoritative and oppressive.\n- **Statement 2: not correct.** They **can** bring people together. But NCERT warns that they can also be a threat, as many societies have more than one religion and language.\n- **Statement 3: correct.** These values may be written in the constitution. People of every religion and language can share them.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "What should hold a nation together? With reference to the answer in the NCERT chapter on nationalism, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Every major religion has different groups inside it, and an identity built on one common religion is likely to ignore these differences.",
+     "truth": true,
+     "why": "NCERT adds that such an identity is likely to create a society that is highly authoritative and oppressive."
+    },
+    {
+     "label": "2",
+     "text": "Common festivals and symbols bring people together, and so they are no threat to the values of a democracy.",
+     "truth": false,
+     "why": "They **can** bring people together. But NCERT warns that they can also be a threat, as many societies have more than one religion and language."
+    },
+    {
+     "label": "3",
+     "text": "It is better to imagine a nation in political terms, as loyalty to common values, than in cultural terms.",
+     "truth": true,
+     "why": "These values may be written in the constitution. People of every religion and language can share them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "3": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Religions are internally diverse; common symbols can also pose a threat; the nation in political rather than cultural terms",
+    "basis": "NCERT, Class XI, Political Theory, chapter 7, \"Nationalism\" (https://ncert.nic.in/textbook/pdf/keps107.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-103",
+  "round": 2,
+  "point": "27.4",
+  "plan": "p27-101",
+  "idea": "A law gives a right its special status, but it is not the ground on which the right is claimed.",
+  "note": null,
+  "stem": "In a country, a landless worker has to work for years without wages, because his grandfather left a debt. No law of that country forbids this. A speaker says: 'He has a right to be free from such work.' Another replies: 'Where there is no law, there is no right.' On which ground can the first speaker defend his view, according to the NCERT chapter on rights?",
+  "options": {
+   "a": "A person has a right to everything that would be good for him",
+   "b": "A claim becomes a right as soon as most people in the society support it",
+   "c": "A right rests on what people regard as necessary for a life of respect and dignity",
+   "d": "A right exists as soon as an agreement between States contains it"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "NCERT says that rights are claims that \"I along with others\" regard as necessary for a **life of respect and dignity**. The recognition by law gives a right a **special status**. But it \"is not the basis on which rights are claimed\".\n\nNot everything that is good or wanted is a right: a pupil may wish to come to school without a uniform, but this gives him no right to it. The support of a majority is no test either, because rights must also protect a person against the majority. Agreements between States are again a form of legal recognition, so they do not answer the second speaker. Several thinkers do define rights as claims recognised by the State. This is the view of the second speaker.",
+  "facts": [
+   {
+    "claim": "Rights as claims necessary for a life of respect and dignity; legal endorsement is not the basis on which rights are claimed",
+    "basis": "NCERT, Class XI, Political Theory, chapter 5, \"Rights\" (https://ncert.nic.in/textbook/pdf/keps105.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-104",
+  "round": 2,
+  "point": "27.7",
+  "plan": "p27-118",
+  "idea": "Power is shared in more than one direction: between organs, between levels, among social groups and among parties.",
+  "note": null,
+  "stem": "NCERT describes the forms in which power is shared in modern democracies. Consider the following pairs:\n\n|  | Arrangement | Form of sharing power |\n| --- | --- | --- |\n| 1. | Legislature, executive and judiciary check one another | Horizontal distribution |\n| 2. | Union, States and Panchayats have powers of their own | Vertical division |\n| 3. | Some constituencies are reserved for the Scheduled Castes | Vertical division |\n| 4. | Two parties without a majority form a government together | Sharing among political parties |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Ask **between whom** the power is shared: organs, levels, social groups or parties.\n\n- **Pair 1: correct.** The three organs stand at the **same level**.\n- **Pair 2: correct.** Here there are **higher and lower levels** of government.\n- **Pair 3: not correct.** This shares power among **social groups**. It gives weaker sections a place in the legislature. No other level of government comes in.\n- **Pair 4: correct.** A coalition is the usual example of this form.\n\nSeparation of powers is therefore only **one** of the four forms. Federalism is another.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "NCERT describes the forms in which power is shared in modern democracies. Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Legislature, executive and judiciary check one another – Horizontal distribution",
+     "truth": true,
+     "why": "The three organs stand at the **same level**."
+    },
+    {
+     "label": "2",
+     "text": "Union, States and Panchayats have powers of their own – Vertical division",
+     "truth": true,
+     "why": "Here there are **higher and lower levels** of government."
+    },
+    {
+     "label": "3",
+     "text": "Some constituencies are reserved for the Scheduled Castes – Vertical division",
+     "truth": false,
+     "why": "This shares power among **social groups**. It gives weaker sections a place in the legislature. No other level of government comes in."
+    },
+    {
+     "label": "4",
+     "text": "Two parties without a majority form a government together – Sharing among political parties",
+     "truth": true,
+     "why": "A coalition is the usual example of this form."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Arrangement",
+    "Form of sharing power"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Horizontal distribution, vertical division, sharing among social groups, sharing among parties",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 1, \"Power-sharing\" (https://ncert.nic.in/textbook/pdf/jess401.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-105",
+  "round": 2,
+  "point": "27.3",
+  "plan": "p27-130",
+  "idea": "Liberals and socialists quarrel about which inequalities matter and what links them. Neither of them holds the simple view that is often put into their mouths.",
+  "note": null,
+  "stem": "With reference to socialism and liberalism, as the NCERT chapter on equality describes them, consider the following statements:\n\n1. Socialists want the market to be replaced by the government in all areas.\n\n2. Liberals regard inequality of income as unjust in itself.\n\n3. Both agree that political, economic and social inequalities are necessarily linked.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Both schools care about equality. They differ on **how the inequalities hang together** and on **how much the government should do**.\n\n- **Statement 1: not correct.** They are **not entirely opposed** to the market. They want regulation, planning and control by the government in certain key areas, such as education and health care.\n- **Statement 2: not correct.** Their problem is \"not inequality as such\". It is **unjust and entrenched** inequality, which keeps persons from developing their abilities.\n- **Statement 3: not correct.** Only the socialists hold this. The liberals want to deal with each kind of inequality in its own way.\n\nFor liberals, competition under free and fair conditions is the most just way to share out jobs and places. But the State may have to ensure a minimum standard of living.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to socialism and liberalism, as the NCERT chapter on equality describes them, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Socialists want the market to be replaced by the government in all areas.",
+     "truth": false,
+     "why": "They are **not entirely opposed** to the market. They want regulation, planning and control by the government in certain key areas, such as education and health care."
+    },
+    {
+     "label": "2",
+     "text": "Liberals regard inequality of income as unjust in itself.",
+     "truth": false,
+     "why": "Their problem is \"not inequality as such\". It is **unjust and entrenched** inequality, which keeps persons from developing their abilities."
+    },
+    {
+     "label": "3",
+     "text": "Both agree that political, economic and social inequalities are necessarily linked.",
+     "truth": false,
+     "why": "Only the socialists hold this. The liberals want to deal with each kind of inequality in its own way."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Socialists not entirely opposed to the market; liberals: not inequality as such; not necessarily linked; minimum standard of living",
+    "basis": "NCERT, Class XI, Political Theory, chapter 3, \"Equality\" (https://ncert.nic.in/textbook/pdf/keps103.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-106",
+  "round": 2,
+  "point": "27.9",
+  "plan": "p27-112",
+  "idea": "Tagore could oppose British rule and still refuse to put the nation above humanity, or to reject what is good in the West.",
+  "note": null,
+  "stem": "With reference to Rabindranath Tagore's views on nationalism, as NCERT presents them, consider the following statements:\n\n1. He was against colonial rule and asserted India's right to independence.\n\n2. He held that whoever opposes Western imperialism must also reject Western civilisation.\n\n3. He refused to let patriotism triumph over humanity.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Tagore criticised **narrow** nationalism, not the wish to be free.\n\n- **Statement 1: correct.** His criticism of nationalism was not a defence of British rule.\n- **Statement 2: not correct.** He kept the two apart. Indians should be rooted in their own culture, but they should also learn freely from abroad.\n- **Statement 3: correct.** He wrote that patriotism cannot be our final spiritual shelter: 'my refuge is humanity'.\n\nHe was very critical of the narrow expressions of nationalism that he saw in parts of the freedom movement itself.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Rabindranath Tagore's views on nationalism, as NCERT presents them, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "He was against colonial rule and asserted India's right to independence.",
+     "truth": true,
+     "why": "His criticism of nationalism was not a defence of British rule."
+    },
+    {
+     "label": "2",
+     "text": "He held that whoever opposes Western imperialism must also reject Western civilisation.",
+     "truth": false,
+     "why": "He kept the two apart. Indians should be rooted in their own culture, but they should also learn freely from abroad."
+    },
+    {
+     "label": "3",
+     "text": "He refused to let patriotism triumph over humanity.",
+     "truth": true,
+     "why": "He wrote that patriotism cannot be our final spiritual shelter: 'my refuge is humanity'."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Tagore on patriotism, colonial rule and Western civilisation",
+    "basis": "NCERT, Class XI, Political Theory, chapter 7, \"Nationalism\" (https://ncert.nic.in/textbook/pdf/keps107.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-107",
+  "round": 2,
+  "point": "27.10",
+  "plan": "p27-124",
+  "idea": "Without parties each member would answer for his own area, but nobody would answer for the country.",
+  "note": null,
+  "stem": "Imagine a country where parties are not allowed. Every candidate stands alone, and every elected member does good work for his own constituency. According to the NCERT chapter on political parties, which need of a democracy would remain unmet?",
+  "options": {
+   "a": "No one could be elected to represent a local area.",
+   "b": "No government of any kind could be formed.",
+   "c": "No one would be responsible for how the country is run.",
+   "d": "No member could be held to account by his voters."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "NCERT asks us to imagine exactly this. The members would be accountable to **their constituency** for what they do there. But \"no one will be responsible for how the **country** will be run\".\n\nThe story itself rules out the first option: members are elected for each area. A government could be formed too, but nobody would know what use it is, because no one could promise a major change of policy. Local voters could still hold their own member to account. That is the one kind of accountability that would remain.",
+  "facts": [
+   {
+    "claim": "Without parties elected representatives are accountable to their constituency, but no one is responsible for how the country will be run",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 4, \"Political Parties\" (https://ncert.nic.in/textbook/pdf/jess404.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-108",
+  "round": 2,
+  "point": "27.2",
+  "plan": "p27-125",
+  "idea": "Negative and positive liberty usually support each other. The danger comes when a ruler claims to know what makes people truly free.",
+  "note": "t27-1",
+  "stem": "NCERT distinguishes negative liberty ('freedom from') and positive liberty ('freedom to'). In this context, consider the following statements:\n\n1. Free schools for poor children are an example of negative liberty.\n\n2. Tyrants have been able to use the arguments of positive liberty to justify their rule.\n\n3. The two kinds of liberty exclude each other, so that a society has to choose one of them.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Negative liberty asks: **where am I left alone?** Positive liberty asks: **do I have the conditions to develop?**\n\n- **Statement 1: not correct.** Negative liberty is an area in which no one **interferes** with a person. Schools are one of the **conditions** that help a person to develop. This is positive liberty.\n- **Statement 2: correct.** A ruler can say that he forces people for the sake of their own development.\n- **Statement 3: not correct.** Generally they go together and support each other. A person needs both: a space of his own, and the means to use it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "NCERT distinguishes negative liberty ('freedom from') and positive liberty ('freedom to'). In this context, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Free schools for poor children are an example of negative liberty.",
+     "truth": false,
+     "why": "Negative liberty is an area in which no one **interferes** with a person. Schools are one of the **conditions** that help a person to develop. This is positive liberty."
+    },
+    {
+     "label": "2",
+     "text": "Tyrants have been able to use the arguments of positive liberty to justify their rule.",
+     "truth": true,
+     "why": "A ruler can say that he forces people for the sake of their own development."
+    },
+    {
+     "label": "3",
+     "text": "The two kinds of liberty exclude each other, so that a society has to choose one of them.",
+     "truth": false,
+     "why": "Generally they go together and support each other. A person needs both: a space of his own, and the means to use it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Negative and positive liberty; they generally support each other; tyrants may invoke positive liberty",
+    "basis": "NCERT, Class XI, Political Theory, chapter 2, \"Freedom\" (https://ncert.nic.in/textbook/pdf/keps102.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-109",
+  "round": 2,
+  "point": "27.9",
+  "plan": "p27-107",
+  "idea": "Not every State that calls itself secular means the same: it may stay out of religion, suppress it, or protect all religions alike.",
+  "note": "k27-11",
+  "stem": "With reference to the forms of secularism that NCERT compares, consider the following pairs:\n\n|  | Model or leader | Relation of the State to religion |\n| --- | --- | --- |\n| 1. | American model | Mutual exclusion: neither intervenes in the affairs of the other |\n| 2. | Turkey under Kemal Ataturk | Principled distance: the State keeps out or intervenes, as equality demands |\n| 3. | Jawaharlal Nehru | The State protects all religions, but does not favour one at the expense of others |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Two States can both interfere with religion, and still differ. The question is **why**: for the equality of all, or to push religion out of public life.\n\n- **Pair 1: correct.** The State stays out of religion, and religion stays out of the State.\n- **Pair 2: not correct.** NCERT says that his secularism was **not** about principled distance. It was active intervention in religion and its **suppression**. Principled distance is the Indian model.\n- **Pair 3: correct.** This is his description of a secular State. He did not want a complete separation of religion and State.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "With reference to the forms of secularism that NCERT compares, consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "American model – Mutual exclusion: neither intervenes in the affairs of the other",
+     "truth": true,
+     "why": "The State stays out of religion, and religion stays out of the State."
+    },
+    {
+     "label": "2",
+     "text": "Turkey under Kemal Ataturk – Principled distance: the State keeps out or intervenes, as equality demands",
+     "truth": false,
+     "why": "NCERT says that his secularism was **not** about principled distance. It was active intervention in religion and its **suppression**. Principled distance is the Indian model."
+    },
+    {
+     "label": "3",
+     "text": "Jawaharlal Nehru – The State protects all religions, but does not favour one at the expense of others",
+     "truth": true,
+     "why": "This is his description of a secular State. He did not want a complete separation of religion and State."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   },
+   "columns": [
+    "Model or leader",
+    "Relation of the State to religion"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "American model; Ataturk; Nehru; principled distance",
+    "basis": "NCERT, Class XI, Political Theory, chapter 8, \"Secularism\" (https://ncert.nic.in/textbook/pdf/keps108.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-110",
+  "round": 2,
+  "point": "27.6",
+  "plan": "p27-133",
+  "idea": "Judges must be independent so that the law can be the same for all. This does not place them above accountability.",
+  "note": null,
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nThe independence of the judiciary means that the judiciary is accountable to no one.\n\n**Statement II:**  \nThe rule of law needs an independent body that also settles disputes between citizens and the government.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Independence is a **means**. It frees judges from pressure, so that they can decide without fear or favour. It is not a privilege of the judges.\n\n- **Statement I: not correct.** NCERT says that independence does not mean arbitrariness or the absence of accountability. The judiciary is accountable to the **Constitution**, to the **democratic traditions** and to the **people** of the country.\n- **Statement II: correct.** If the government judged its own disputes, it would stand above the law. The same law applies to all: rich and poor, forward and backward castes.\n\nIndependence means above all that the other organs do not interfere with the decisions of the courts.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The independence of the judiciary means that the judiciary is accountable to no one.",
+     "truth": false,
+     "why": "NCERT says that independence does not mean arbitrariness or the absence of accountability. The judiciary is accountable to the **Constitution**, to the **democratic traditions** and to the **people** of the country."
+    },
+    {
+     "label": "2",
+     "text": "The rule of law needs an independent body that also settles disputes between citizens and the government.",
+     "truth": true,
+     "why": "If the government judged its own disputes, it would stand above the law. The same law applies to all: rich and poor, forward and backward castes."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Disputes settled by an independent body under the rule of law; independence does not imply absence of accountability",
+    "basis": "NCERT, Class XI, Indian Constitution at Work, chapter 6, \"Judiciary\" (https://ncert.nic.in/textbook/pdf/keps206.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-111",
+  "round": 2,
+  "point": "27.3",
+  "plan": "p27-104",
+  "idea": "Justice uses three principles side by side: equals are treated equally, reward follows the work, and special needs are recognised.",
+  "note": null,
+  "stem": "NCERT names three principles of a just distribution in a society. Consider the following pairs:\n\n|  | Case | Principle |\n| --- | --- | --- |\n| 1. | A woman and a man teach the same classes in a school and get the same salary. | Equal treatment for equals |\n| 2. | Men who work in a dangerous mine get higher pay than office clerks. | Recognition of special needs |\n| 3. | A student who can hardly see gets more time for the same paper. | Proportionate justice |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "All three pairs",
+   "d": "None of the pairs"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Ask **why** the treatment is equal or different: the same work, a different contribution, or a different need.\n\n- **Pair 1: correct.** The work is the same. To pay one of them less would be unjust.\n- **Pair 2: not correct.** This is **proportionate justice**. The reward follows the effort, the skill and the danger of the work.\n- **Pair 3: not correct.** This is the **recognition of special needs**. She gets no reward for more work, but a fair chance to do the same work.\n\nThe third principle does not contradict the first one. NCERT says that it extends it.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "NCERT names three principles of a just distribution in a society. Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A woman and a man teach the same classes in a school and get the same salary. – Equal treatment for equals",
+     "truth": true,
+     "why": "The work is the same. To pay one of them less would be unjust."
+    },
+    {
+     "label": "2",
+     "text": "Men who work in a dangerous mine get higher pay than office clerks. – Recognition of special needs",
+     "truth": false,
+     "why": "This is **proportionate justice**. The reward follows the effort, the skill and the danger of the work."
+    },
+    {
+     "label": "3",
+     "text": "A student who can hardly see gets more time for the same paper. – Proportionate justice",
+     "truth": false,
+     "why": "This is the **recognition of special needs**. She gets no reward for more work, but a fair chance to do the same work."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Case",
+    "Principle"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Equal treatment for equals, proportionate justice, recognition of special needs",
+    "basis": "NCERT, Class XI, Political Theory, chapter 4, \"Social Justice\" (https://ncert.nic.in/textbook/pdf/keps104.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-112",
+  "round": 2,
+  "point": "27.5",
+  "plan": "p27-121",
+  "idea": "Power is shared for two kinds of reasons: because it brings good results, and because people have a right to it.",
+  "note": null,
+  "stem": "NCERT gives two sets of reasons for the sharing of power. Prudential reasons look at the good results that it brings. Moral reasons say that it is right in itself. Consider the following reasons:\n\n1. Social groups are less likely to come into conflict.\n\n2. Those who have to live with the effects of a decision should share in the power to take it.\n\n3. The political order becomes more stable.\n\n4. People have a right to be consulted on how they are governed.\n\nWhich of the above are moral reasons in this sense?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 4 only",
+   "d": "2 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A test: does the reason still hold if power-sharing brings **no visible gain**? Then it is a moral reason.\n\n- **Reason 1: prudential.** Less conflict is a good **result**. This is a prudential reason.\n- **Reason 2: moral.** It would hold even if the decision took longer. NCERT calls power-sharing the very spirit of democracy.\n- **Reason 3: prudential.** Stability is again a useful **result**.\n- **Reason 4: moral.** It speaks of a **right**, not of a gain.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "NCERT gives two sets of reasons for the sharing of power. Prudential reasons look at the good results that it brings. Moral reasons say that it is right in itself. Consider the following reasons:",
+   "ask": "Which of the above are moral reasons in this sense?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Social groups are less likely to come into conflict.",
+     "truth": false,
+     "why": "Less conflict is a good **result**. This is a prudential reason."
+    },
+    {
+     "label": "2",
+     "text": "Those who have to live with the effects of a decision should share in the power to take it.",
+     "truth": true,
+     "why": "It would hold even if the decision took longer. NCERT calls power-sharing the very spirit of democracy."
+    },
+    {
+     "label": "3",
+     "text": "The political order becomes more stable.",
+     "truth": false,
+     "why": "Stability is again a useful **result**."
+    },
+    {
+     "label": "4",
+     "text": "People have a right to be consulted on how they are governed.",
+     "truth": true,
+     "why": "It speaks of a **right**, not of a gain."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Prudential and moral reasons for power-sharing",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 1, \"Power-sharing\" (https://ncert.nic.in/textbook/pdf/jess401.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-113",
+  "round": 2,
+  "point": "27.4",
+  "plan": "p27-128",
+  "idea": "Kant's idea of dignity forbids using a person only as a means, however great the gain for others.",
+  "note": null,
+  "stem": "A hospital tries a new medicine on some patients without telling them. The doctors say: 'It harms nobody, and thousands of future patients will gain from what we learn.' Which argument against this follows from the view of Immanuel Kant on human dignity, as NCERT presents it?",
+  "options": {
+   "a": "The patients are used as a means to the ends of others.",
+   "b": "Patients who hear of it will lose their trust, and in the end more people will suffer.",
+   "c": "The medicine may still do serious harm that nobody can see today.",
+   "d": "Such a trial is wrong as soon as the law of the country forbids it."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "For Kant every person has **dignity** and a worth of his own, simply as a human being. We respect people not because they are useful to us. The patients here are used like an instrument, even if the purpose is good and nobody is hurt.\n\nThe other three also speak against the doctors, but on other grounds. The second counts the **results** for the greater number. The third asks about **harm**, as the harm principle of J.S. Mill does. The fourth looks only at the **law**. All three fall away if the trust holds, the medicine is safe and the law is silent. The argument of Kant holds even then.",
+  "facts": [
+   {
+    "claim": "Kant's moral conception of rights: we should not treat the other person as means to our ends",
+    "basis": "NCERT, Class XI, Political Theory, chapter 5, \"Rights\" (https://ncert.nic.in/textbook/pdf/keps105.pdf)"
+   },
+   {
+    "claim": "Mill's harm principle",
+    "basis": "NCERT, Class XI, Political Theory, chapter 2, \"Freedom\" (https://ncert.nic.in/textbook/pdf/keps102.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-114",
+  "round": 2,
+  "point": "27.9",
+  "plan": "p27-106",
+  "idea": "A State is not yet secular because no priest rules it, and not even because it has no official religion. It must also want to end domination by religion.",
+  "note": null,
+  "stem": "Consider the following information, which uses the terms of the NCERT chapter on secularism:\n\n|  | State | Is it theocratic? | Is it secular? |\n| --- | --- | --- | --- |\n| 1. | The Papal States in medieval Europe | Yes | No |\n| 2. | England in the sixteenth century | No | Yes |\n| 3. | A State with no official religion that lets one religious group dominate the others | No | Yes |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "There are three steps, not two: a State run by priests, a State tied to one religion, and a State that is **secular** in its aims.\n\n- **Row 1: correct.** They were governed directly by a priestly order. This is what theocratic means.\n- **Row 2: not correct.** Priests did not run it. But it had an **established religion**, the Anglican one, and favoured its members. So it was not secular.\n- **Row 3: not correct.** The separation of State and religion is necessary, but **not sufficient**. A secular State must also aim at freedom from religious oppression and at equality between and within religions.\n\n\"Not theocratic\" is therefore less than \"secular\".",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information, which uses the terms of the NCERT chapter on secularism:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Papal States in medieval Europe – Yes – No",
+     "truth": true,
+     "why": "They were governed directly by a priestly order. This is what theocratic means."
+    },
+    {
+     "label": "2",
+     "text": "England in the sixteenth century – No – Yes",
+     "truth": false,
+     "why": "Priests did not run it. But it had an **established religion**, the Anglican one, and favoured its members. So it was not secular."
+    },
+    {
+     "label": "3",
+     "text": "A State with no official religion that lets one religious group dominate the others – No – Yes",
+     "truth": false,
+     "why": "The separation of State and religion is necessary, but **not sufficient**. A secular State must also aim at freedom from religious oppression and at equality between and within religions."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "State",
+    "Is it theocratic?",
+    "Is it secular?"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Theocratic States; sixteenth-century England; separation necessary but not sufficient",
+    "basis": "NCERT, Class XI, Political Theory, chapter 8, \"Secularism\" (https://ncert.nic.in/textbook/pdf/keps108.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-115",
+  "round": 2,
+  "point": "27.7",
+  "plan": "p27-119",
+  "idea": "Who does an act and what kind of act it is are two different questions. In India the executive also does work of a legislative kind.",
+  "note": null,
+  "stem": "In India the organs of the State do not keep strictly to one kind of work. Consider the following information:\n\n|  | Act | Organ that does it | Nature of the act |\n| --- | --- | --- | --- |\n| 1. | Promulgating an Ordinance under Article 123 | The executive | Legislative |\n| 2. | Making rules under an Act of Parliament that gives this power | The executive | Legislative |\n| 3. | Appointing the officers and servants of the Supreme Court | The judiciary | Judicial |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Do not conclude from the **organ** to the **nature** of the act. To lay down a general rule is legislative, to decide a dispute is judicial, to run the daily work is administrative.\n\n- **Row 1: correct.** The President acts on the advice of the Ministers. But the Ordinance has the same force and effect as an Act of Parliament.\n- **Row 2: correct.** This is **delegated** or subordinate legislation. The Supreme Court accepted in 1955 that the executive may do this when the Legislature gives it the power.\n- **Row 3: not correct.** The Chief Justice of India, or a Judge or officer whom he directs, does appoint them. But this decides no dispute. It is work of an **administrative** nature.\n\nWhat the Constitution does not allow, the Court said in 1955, is that one organ takes over functions that **essentially** belong to another.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "In India the organs of the State do not keep strictly to one kind of work. Consider the following information:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Promulgating an Ordinance under Article 123 – The executive – Legislative",
+     "truth": true,
+     "why": "The President acts on the advice of the Ministers. But the Ordinance has the same force and effect as an Act of Parliament."
+    },
+    {
+     "label": "2",
+     "text": "Making rules under an Act of Parliament that gives this power – The executive – Legislative",
+     "truth": true,
+     "why": "This is **delegated** or subordinate legislation. The Supreme Court accepted in 1955 that the executive may do this when the Legislature gives it the power."
+    },
+    {
+     "label": "3",
+     "text": "Appointing the officers and servants of the Supreme Court – The judiciary – Judicial",
+     "truth": false,
+     "why": "The Chief Justice of India, or a Judge or officer whom he directs, does appoint them. But this decides no dispute. It is work of an **administrative** nature."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Act",
+    "Organ that does it",
+    "Nature of the act"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "An Ordinance has the same force and effect as an Act of Parliament",
+    "basis": "Constitution of India (legislative.gov.in), Article 123(2)",
+    "quote": "shall have the same force and effect as an Act of Parliament"
+   },
+   {
+    "claim": "The executive can exercise powers of subordinate legislation when they are delegated to it; no assumption of functions that essentially belong to another organ",
+    "basis": "Rai Sahib Ram Jawaya Kapur v. State of Punjab, Supreme Court, 1955 (https://indiankanoon.org/doc/1446086/)"
+   },
+   {
+    "claim": "Officers and servants of the Supreme Court are appointed by the Chief Justice of India or a Judge or officer whom he directs",
+    "basis": "Constitution of India (legislative.gov.in), Article 146(1)",
+    "quote": "Appointments of officers and servants of the Supreme Court shall be made by the Chief Justice of India"
+   }
+  ]
+ },
+ {
+  "id": "n27-116",
+  "round": 2,
+  "point": "27.4",
+  "plan": "p27-126",
+  "idea": "A right speaks in two directions: it tells the State what to do and what not to do, and it binds the holder to respect the same right of others.",
+  "note": "k27-3",
+  "stem": "With reference to the nature of rights, as NCERT explains it, consider the following statements:\n\n1. Every right tells the State both what it must do and what it must not do.\n\n2. The person who claims a right must be ready to grant the same right to others.\n\n3. That a person strongly wishes for something, and feels entitled to it, does not make it a right.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A right is not a private wish. It puts **obligations** on the State and also on the person who holds it.\n\n- **Statement 1: correct.** This is how NCERT puts it. The right to life, for example, obliges the State to make laws that protect people from injury by others.\n- **Statement 2: correct.** If I want to express my views, I must let others express theirs.\n- **Statement 3: correct.** A right needs more than a wish. It is a claim that I **along with others** regard as necessary for a life of respect and dignity.\n\nThe right to liberty shows the forbidding side: the State cannot arrest a person just as it likes. It has to give its reasons before a court.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the nature of rights, as NCERT explains it, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Every right tells the State both what it must do and what it must not do.",
+     "truth": true,
+     "why": "This is how NCERT puts it. The right to life, for example, obliges the State to make laws that protect people from injury by others."
+    },
+    {
+     "label": "2",
+     "text": "The person who claims a right must be ready to grant the same right to others.",
+     "truth": true,
+     "why": "If I want to express my views, I must let others express theirs."
+    },
+    {
+     "label": "3",
+     "text": "That a person strongly wishes for something, and feels entitled to it, does not make it a right.",
+     "truth": true,
+     "why": "A right needs more than a wish. It is a claim that I **along with others** regard as necessary for a life of respect and dignity."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Each right indicates what the State must do and must not do; grant the same right to others; wants and rights are different",
+    "basis": "NCERT, Class XI, Political Theory, chapter 5, \"Rights\" (https://ncert.nic.in/textbook/pdf/keps105.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-117",
+  "round": 2,
+  "point": "27.9",
+  "plan": "p27-109",
+  "idea": "A separate arrangement can be the only way to give equal respect. For this reason minority rights are not a privilege.",
+  "note": null,
+  "stem": "A film is shown on the first floor of a hall, which can be reached only by a staircase. Some say that a lift for people in wheelchairs would be a special favour, because everybody is free to use the stairs. NCERT uses this example in its chapter on secularism. What does it want to show about the rights of minorities?",
+  "options": {
+   "a": "They are a help for a limited time, until a minority has become strong enough.",
+   "b": "They are no privilege, because equal respect may need a different way.",
+   "c": "They are the price that a majority pays to keep the peace in a diverse society.",
+   "d": "They make up for a wrong that a minority has suffered in the past."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The lift gives the persons in wheelchairs **exactly what the others get** by the stairs, and nothing more. NCERT concludes that minority rights \"need not be nor should be viewed as **special privileges**\". Such an arrangement treats a minority with the same respect and dignity as all others.\n\nThe other three views also defend these rights, but they rest on another ground: a limited period, peace, or a past wrong. In the example nobody has done a wrong to the persons in wheelchairs, and their need does not end after some years. The hall was simply built for one kind of person.",
+  "facts": [
+   {
+    "claim": "Lift or ramp in the auditorium; minority rights need not be viewed as special privileges",
+    "basis": "NCERT, Class XI, Political Theory, chapter 8, \"Secularism\" (https://ncert.nic.in/textbook/pdf/keps108.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-118",
+  "round": 2,
+  "point": "27.3",
+  "plan": "p27-105",
+  "idea": "What troubles a society that values equality is not every difference, but the difference that comes from a person's birth or circumstances and not from choice.",
+  "note": "k27-6",
+  "stem": "Many theorists today, says NCERT, distinguish inequality that comes from our own choices from inequality that comes from the family or the circumstances into which a person is born. Consider the following cases:\n\n1. A girl leaves school early, because her family spends its money on the education of the sons.\n\n2. A lawyer earns less than her friends, because she has decided to take the cases of poor people.\n\n3. A boy never learns to read, because there is no school near the hamlet where he was born.\n\n4. A trained singer earns less than her sister, because she has chosen to sing only three times a year.\n\nHow many of the above cases show the kind of inequality that advocates of equality wish to minimise and eliminate?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The question is not **how large** the difference is, but **where it comes from**.\n\n- **Case 1: of this kind.** She did not choose this. It comes from the family into which she was born, and from ideas about girls.\n- **Case 2: not of this kind.** It is the result of her own **choice**. She could earn more, but she prefers other goals.\n- **Case 3: of this kind.** The place of birth is a **circumstance** that nobody chooses.\n- **Case 4: not of this kind.** Again it is her own **choice**. She had the same training and the same chances as her sister.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Many theorists today, says NCERT, distinguish inequality that comes from our own choices from inequality that comes from the family or the circumstances into which a person is born. Consider the following cases:",
+   "ask": "How many of the above cases show the kind of inequality that advocates of equality wish to minimise and eliminate?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A girl leaves school early, because her family spends its money on the education of the sons.",
+     "truth": true,
+     "why": "She did not choose this. It comes from the family into which she was born, and from ideas about girls."
+    },
+    {
+     "label": "2",
+     "text": "A lawyer earns less than her friends, because she has decided to take the cases of poor people.",
+     "truth": false,
+     "why": "It is the result of her own **choice**. She could earn more, but she prefers other goals."
+    },
+    {
+     "label": "3",
+     "text": "A boy never learns to read, because there is no school near the hamlet where he was born.",
+     "truth": true,
+     "why": "The place of birth is a **circumstance** that nobody chooses."
+    },
+    {
+     "label": "4",
+     "text": "A trained singer earns less than her sister, because she has chosen to sing only three times a year.",
+     "truth": false,
+     "why": "Again it is her own **choice**. She had the same training and the same chances as her sister."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Inequality arising from choices and inequality on account of family or circumstance of birth; the latter is to be minimised and eliminated",
+    "basis": "NCERT, Class XI, Political Theory, chapter 3, \"Equality\" (https://ncert.nic.in/textbook/pdf/keps103.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-119",
+  "round": 2,
+  "point": "27.5",
+  "plan": "p27-120",
+  "idea": "An election alone does not prove a democracy. The test is whether the rulers can lose it.",
+  "note": null,
+  "stem": "NCERT writes in its chapter on elections that a large number of non-democratic countries also hold elections. Why do the rulers of these countries do so, according to the chapter?",
+  "options": {
+   "a": "To find out which of their plans the people reject, before anger builds up",
+   "b": "To obey a constitution that they have no power to change",
+   "c": "To appear democratic, without putting their own rule in danger",
+   "d": "To hand over power to elected rivals in small, orderly steps"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "NCERT says that such rulers are very keen to **present themselves as democratic**. They hold the election \"in such a way that it does not threaten their rule\". So the presence of an election proves little. One has to ask whether the rulers can **lose** it.\n\nThe other three may be true of one country or another, but the chapter does not give them as the reason. To hand over power is even the opposite of what these rulers want. The chapter then asks what can be done so that elections are really democratic, and it answers that this is where the constitution comes in.",
+  "facts": [
+   {
+    "claim": "Non-democratic rulers hold elections in such a way that it does not threaten their rule",
+    "basis": "NCERT, Class XI, Indian Constitution at Work, chapter 3, \"Election and Representation\" (https://ncert.nic.in/textbook/pdf/keps203.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-120",
+  "round": 2,
+  "point": "27.9",
+  "plan": "p27-113",
+  "idea": "In the view of Marshall each of the three kinds of rights does its own work: civil rights protect, political rights give a voice, social rights give access.",
+  "note": "k27-12",
+  "stem": "T.H. Marshall described three kinds of rights in the idea of citizenship. As NCERT presents his view, consider the following pairs:\n\n|  | Kind of right | What it gives to the citizen |\n| --- | --- | --- |\n| 1. | Civil rights | Protection of the individual's life, liberty and property |\n| 2. | Political rights | Access to education and employment |\n| 3. | Social rights | Taking part in the process of governance |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "All three pairs",
+   "d": "None of the pairs"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Civil rights **protect**, political rights give a **share in governance**, and social rights give **access** to education and work. Only together do they make a life of dignity possible.\n\n- **Pair 1: correct.** They guard the person and what he owns.\n- **Pair 2: not correct.** This is the work of **social** rights. Political rights let a person take part in the process of governance.\n- **Pair 3: not correct.** This is the work of **political** rights. Social rights open the way to education and work.\n\nThe key idea of Marshall is **equality**. Citizenship works against the divisive effects of social class, which he called a 'system of inequality'.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "T.H. Marshall described three kinds of rights in the idea of citizenship. As NCERT presents his view, consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Civil rights – Protection of the individual's life, liberty and property",
+     "truth": true,
+     "why": "They guard the person and what he owns."
+    },
+    {
+     "label": "2",
+     "text": "Political rights – Access to education and employment",
+     "truth": false,
+     "why": "This is the work of **social** rights. Political rights let a person take part in the process of governance."
+    },
+    {
+     "label": "3",
+     "text": "Social rights – Taking part in the process of governance",
+     "truth": false,
+     "why": "This is the work of **political** rights. Social rights open the way to education and work."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Kind of right",
+    "What it gives to the citizen"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Marshall's three kinds of rights and what each does",
+    "basis": "NCERT, Class XI, Political Theory, chapter 6, \"Citizenship\" (https://ncert.nic.in/textbook/pdf/keps106.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-121",
+  "round": 2,
+  "point": "27.2",
+  "plan": "p27-102",
+  "idea": "The State is not the only power that can take away freedom. Social inequality can do it too.",
+  "note": null,
+  "stem": "In a country, no law keeps the families of a low caste out of anything. But by custom they may not live on the main street of a village, and nobody gives them any work other than cleaning. A minister says: 'These families are free, because the State does not restrict them.' What is wrong with this sentence, according to the NCERT chapter on freedom?",
+  "options": {
+   "a": "A State that does not forbid a custom has itself ordered it.",
+   "b": "Nobody who lives in a society is free, because every custom is a restriction.",
+   "c": "These families will be free only when a written constitution lists their freedoms.",
+   "d": "Restrictions on freedom can come from inequality in society as well as from the State."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The minister sees only **one** source of constraint: the force of a government. NCERT names a second one: constraints on freedom \"can also result from **social inequality** of the kind implicit in the caste system\". Extreme **economic** inequality can have the same effect.\n\nThe first option looks for the State again, but in the story it gave no order: it is the **custom** that binds. The second goes too far. No one in a society can be without any constraint, says NCERT, and one has to ask which constraints are **justified**. A written list of freedoms does not help by itself, as long as the custom goes on. NCERT adds that constraints backed by organised social or religious authority are difficult to fight against.",
+  "facts": [
+   {
+    "claim": "Constraints on freedom can also result from social inequality or extreme economic inequality; some social constraints are justified",
+    "basis": "NCERT, Class XI, Political Theory, chapter 2, \"Freedom\" (https://ncert.nic.in/textbook/pdf/keps102.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-122",
+  "round": 2,
+  "point": "27.8",
+  "plan": "p27-131",
+  "idea": "The liberalism of the Indian Constitution is not a copy of the Western one: it is tied to social justice, and it sees communities as well as individuals.",
+  "note": null,
+  "stem": "With reference to the liberalism of the Constitution of India, as NCERT describes it, consider the following statements:\n\n1. Like classical liberalism, it always puts the rights of the individual above social justice.\n\n2. Its commitment to individual freedom grew out of more than a century of intellectual and political work.\n\n3. It recognises communities, which most Western liberal constitutions do not do.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Indian Constitution is liberal, but not only in the **classical Western** sense. It adds **social justice** and the rights of **communities**.\n\n- **Statement 1: not correct.** This is the main difference between the two. In India liberalism was always **linked to social justice**. The best example is reservation for the Scheduled Castes and the Scheduled Tribes.\n- **Statement 2: correct.** NCERT goes back to Rammohan Roy, who protested against limits on the freedom of the press early in the nineteenth century.\n- **Statement 3: correct.** The makers of the Constitution found that in India it would not work to leave the communities out.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the liberalism of the Constitution of India, as NCERT describes it, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Like classical liberalism, it always puts the rights of the individual above social justice.",
+     "truth": false,
+     "why": "This is the main difference between the two. In India liberalism was always **linked to social justice**. The best example is reservation for the Scheduled Castes and the Scheduled Tribes."
+    },
+    {
+     "label": "2",
+     "text": "Its commitment to individual freedom grew out of more than a century of intellectual and political work.",
+     "truth": true,
+     "why": "NCERT goes back to Rammohan Roy, who protested against limits on the freedom of the press early in the nineteenth century."
+    },
+    {
+     "label": "3",
+     "text": "It recognises communities, which most Western liberal constitutions do not do.",
+     "truth": true,
+     "why": "The makers of the Constitution found that in India it would not work to leave the communities out."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Individual freedom as the product of well over a century; classical liberalism; link with social justice; recognition of communities",
+    "basis": "NCERT, Class XI, Indian Constitution at Work, chapter 10, \"The Philosophy of the Constitution\" (https://ncert.nic.in/textbook/pdf/keps210.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-123",
+  "round": 2,
+  "point": "27.3",
+  "plan": "p27-139",
+  "idea": "Sex is a fact of biology, gender is a role that society gives. From the first one cannot derive the second.",
+  "note": null,
+  "stem": "With reference to feminism, as the NCERT chapter on equality describes it, consider the following statements:\n\n1. It uses 'sex' for the biological difference between men and women, and 'gender' for the roles that they play in society.\n\n2. Since only women can bear children, it regards the care of children as a task that falls to women by nature.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "For feminists much of the inequality between men and women is **produced by society** and not by nature. Therefore it can be changed.\n\n- **Statement 1: correct.** With these two words feminists separate what nature gives from what society makes.\n- **Statement 2: not correct.** The biological fact is right, but the conclusion does not follow. To bear a child is a matter of **sex**. Who looks after the child later is a matter of **gender**, which a society can change.\n\nNCERT also speaks of a 'double burden': women who work outside the home often still do all the housework.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to feminism, as the NCERT chapter on equality describes it, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It uses 'sex' for the biological difference between men and women, and 'gender' for the roles that they play in society.",
+     "truth": true,
+     "why": "With these two words feminists separate what nature gives from what society makes."
+    },
+    {
+     "label": "2",
+     "text": "Since only women can bear children, it regards the care of children as a task that falls to women by nature.",
+     "truth": false,
+     "why": "The biological fact is right, but the conclusion does not follow. To bear a child is a matter of **sex**. Who looks after the child later is a matter of **gender**, which a society can change."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "'Sex' and 'gender'; bearing children does not require that only women look after them; double burden",
+    "basis": "NCERT, Class XI, Political Theory, chapter 3, \"Equality\" (https://ncert.nic.in/textbook/pdf/keps103.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-124",
+  "round": 2,
+  "point": "27.9",
+  "plan": "p27-111",
+  "idea": "Self-determination once promised each nation a State. Today it is read as democratic rights for a nationality inside the State.",
+  "note": null,
+  "stem": "The right of nations to self-determination was often understood as a right of each nationality to a State of its own. According to the NCERT chapter on nationalism, how has this right now been reinterpreted?",
+  "options": {
+   "a": "As certain democratic rights for a nationality within a State",
+   "b": "As the right of a colony to become free from a foreign ruler",
+   "c": "As the right of each State to be free from interference by other States",
+   "d": "As the right of the largest nationality to shape the culture of the State"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "NCERT says that the right now means **granting certain democratic rights for a nationality within a State**. The boundaries stay, and the group gets recognition and a voice.\n\nIt would be impossible to give a State to every group that sees itself as a distinct nation. NCERT thinks that it would not even be desirable: many States would be too small to live on their own, and each new State would have minorities of its own. Freedom from colonial rule was one great use of the idea, but it is not the new meaning. Freedom from interference is a matter of the **sovereignty** of States. The last option turns the idea round, as it would silence the smaller groups.",
+  "facts": [
+   {
+    "claim": "Self-determination reinterpreted as certain democratic rights for a nationality within a State",
+    "basis": "NCERT, Class XI, Political Theory, chapter 7, \"Nationalism\" (https://ncert.nic.in/textbook/pdf/keps107.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-125",
+  "round": 2,
+  "point": "27.5",
+  "plan": "p27-122",
+  "idea": "What democracy surely gives is a legitimate government that can be examined. It does not promise the fastest growth or an end to inequality.",
+  "note": null,
+  "stem": "The NCERT chapter on the outcomes of democracy compares what is expected of democracies with what they have achieved. With reference to this chapter, consider the following statements:\n\n1. Between 1950 and 2000 the dictatorships as a group had a slightly higher rate of economic growth than the democracies.\n\n2. Democracies have been very successful in reducing economic inequality.\n\n3. A democratic government is a legitimate government, the people's own government.\n\n4. A citizen has the right and the means to examine how a decision was taken.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "NCERT does not defend democracy with growth figures. It points to a government that is **accountable, responsive and legitimate**.\n\n- **Statement 1: correct.** The table in the chapter shows this. Among **poor** countries the difference between the two was very small.\n- **Statement 2: not correct.** NCERT says that they \"do not appear to be very successful\" in this, although each citizen has an equal vote.\n- **Statement 3: correct.** In this respect, says NCERT, it is certainly better than its alternatives.\n- **Statement 4: correct.** NCERT calls this **transparency**. It is often missing in other forms of government.\n\nIt may be slow and not always clean, but it is chosen by the people and can be corrected by them.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The NCERT chapter on the outcomes of democracy compares what is expected of democracies with what they have achieved. With reference to this chapter, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Between 1950 and 2000 the dictatorships as a group had a slightly higher rate of economic growth than the democracies.",
+     "truth": true,
+     "why": "The table in the chapter shows this. Among **poor** countries the difference between the two was very small."
+    },
+    {
+     "label": "2",
+     "text": "Democracies have been very successful in reducing economic inequality.",
+     "truth": false,
+     "why": "NCERT says that they \"do not appear to be very successful\" in this, although each citizen has an equal vote."
+    },
+    {
+     "label": "3",
+     "text": "A democratic government is a legitimate government, the people's own government.",
+     "truth": true,
+     "why": "In this respect, says NCERT, it is certainly better than its alternatives."
+    },
+    {
+     "label": "4",
+     "text": "A citizen has the right and the means to examine how a decision was taken.",
+     "truth": true,
+     "why": "NCERT calls this **transparency**. It is often missing in other forms of government."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Growth rates 1950-2000, economic inequality, legitimate government, transparency",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 5, \"Outcomes of Democracy\" (https://ncert.nic.in/textbook/pdf/jess405.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-129",
+  "round": 2,
+  "point": "27.1",
+  "plan": "p27-136",
+  "idea": "The State may be sovereign and may enforce its laws, but it does not exist for its own sake.",
+  "note": null,
+  "stem": "The Government of a country says: 'The State is sovereign. It makes the laws and may enforce them with force. Therefore the citizens are there for the State.' According to the NCERT chapter on rights, what is the right answer to this?",
+  "options": {
+   "a": "The conclusion is right, provided that the laws are made by an elected parliament.",
+   "b": "The conclusion is wrong, because the State exists for the sake of the individual.",
+   "c": "The conclusion is wrong, because a State that is bound by rights is no longer sovereign.",
+   "d": "The conclusion is wrong, because in a democracy laws may not be enforced with force."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "NCERT accepts the first part: the State may be the sovereign authority, and its laws may be **enforced with force**. But it denies the conclusion. The State exists \"not for its own sake but for the sake of **the individual**\". The rulers are accountable, and law exists for the good of the people.\n\nAn election does not change this: an elected parliament also makes its laws for the people, and not the other way round. Rights limit **how** the State uses its power over the individual. They do not end its sovereignty. And without any force a law could not protect one person against another.",
+  "facts": [
+   {
+    "claim": "The sovereign State exists not for its own sake but for the sake of the individual; laws may be enforced with force",
+    "basis": "NCERT, Class XI, Political Theory, chapter 5, \"Rights\" (https://ncert.nic.in/textbook/pdf/keps105.pdf)"
+   }
+  ]
+ },
+ {
+  "id": "n27-301",
+  "round": 2,
+  "point": "27.5",
+  "plan": "p27-301",
+  "idea": "Direct and representative democracy differ in who decides; deliberative democracy asks how a decision is prepared, by an open discussion of the alternatives, and does not replace elections.",
+  "note": null,
+  "stem": "Consider the following information:\n\n|  | Kind of democracy | What marks it | What goes with it |\n| --- | --- | --- | --- |\n| 1. | Direct | Citizens themselves take part in the day-to-day decisions | NCERT gives the gram sabha as the closest example in India |\n| 2. | Representative | Citizens choose the persons who decide for them | It becomes necessary when lakhs and crores of people have to take a decision |\n| 3. | Deliberative | Decisions come after an open discussion of the alternatives | It makes elections and votes unnecessary |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The first two kinds answer the question **who decides**: the citizens or their representatives. The third kind answers another question: **how is the decision prepared?** So it can go together with both.\n\n- **Row 1: correct.** NCERT says that many would consider local governments, especially gram sabhas, the closest examples.\n- **Row 2: correct.** Crores of people cannot take each decision together. So the rule by the people usually means the rule by their representatives.\n- **Row 3: not correct.** The second column is right. But an open discussion **prepares** a decision, also a vote. It does not take the place of elections.\n\nA good discussion needs correct information, and the arguments of all sides have to be weighed. A Judge of the Supreme Court used this idea in 2024 in the case on electoral bonds.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Direct – Citizens themselves take part in the day-to-day decisions – NCERT gives the gram sabha as the closest example in India",
+     "truth": true,
+     "why": "NCERT says that many would consider local governments, especially gram sabhas, the closest examples."
+    },
+    {
+     "label": "2",
+     "text": "Representative – Citizens choose the persons who decide for them – It becomes necessary when lakhs and crores of people have to take a decision",
+     "truth": true,
+     "why": "Crores of people cannot take each decision together. So the rule by the people usually means the rule by their representatives."
+    },
+    {
+     "label": "3",
+     "text": "Deliberative – Decisions come after an open discussion of the alternatives – It makes elections and votes unnecessary",
+     "truth": false,
+     "why": "The second column is right. But an open discussion **prepares** a decision, also a vote. It does not take the place of elections."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Kind of democracy",
+    "What marks it",
+    "What goes with it"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Direct democracy: citizens take part in day-to-day decision-making; gram sabhas as the closest examples; not possible for lakhs and crores of people",
+    "basis": "NCERT, Indian Constitution at Work, chapter 3"
+   },
+   {
+    "claim": "Deliberative democracy requires that decisions of public importance, including voting, be undertaken after frank public discussion of the alternatives",
+    "basis": "Law Commission of India, Report No. 255 (2015), https://cdnbbsr.s3waas.gov.in/s3ca0daec69b5adc880fb464895726dbdf/uploads/2022/08/2022081635.pdf, paragraph 8.18"
+   },
+   {
+    "claim": "Marks of a good deliberation: accurate information, arguments answered by the other side, equal consideration of all arguments",
+    "basis": "Association for Democratic Reforms v Union of India (15 February 2024), separate opinion, paragraph 22, https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n27-302",
+  "round": 2,
+  "point": "27.3",
+  "plan": "p27-302",
+  "idea": "Of the three sides of equality in NCERT, the political one means equal citizenship, the social one a fair and equal chance, and the economic one equal opportunities, not equal incomes.",
+  "note": null,
+  "stem": "NCERT speaks of three dimensions of equality. Consider the following pairs:\n\n|  | Dimension | What it asks for |\n| --- | --- | --- |\n| 1. | Economic equality | The same income and the same wealth for every citizen |\n| 2. | Political equality | Equal citizenship, with rights such as the vote and the freedom of expression |\n| 3. | Social equality | A fair chance for people of all groups, with a minimum of health care, food and education |\n\nWhich of the pairs given above is/are correctly matched?",
+  "options": {
+   "a": "2 and 3 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Economic equality does not mean that all have the **same** income. It means that a person can improve his or her place by effort, and that no class stays rich or poor over generations.\n\n- **Pair 1: not correct.** NCERT says that absolute equality of wealth or income has probably never existed. Most democracies try to give **equal opportunities**, so that people can improve their condition.\n- **Pair 2: correct.** These are legal rights. They let every citizen take part in the affairs of the State.\n- **Pair 3: correct.** It also asks for an end to customs that hold some groups back, for example women.\n\nNCERT adds that equal rights in law are an important first step, but may not be enough for a just society.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "NCERT speaks of three dimensions of equality. Consider the following pairs:",
+   "ask": "Which of the pairs given above is/are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Economic equality – The same income and the same wealth for every citizen",
+     "truth": false,
+     "why": "NCERT says that absolute equality of wealth or income has probably never existed. Most democracies try to give **equal opportunities**, so that people can improve their condition."
+    },
+    {
+     "label": "2",
+     "text": "Political equality – Equal citizenship, with rights such as the vote and the freedom of expression",
+     "truth": true,
+     "why": "These are legal rights. They let every citizen take part in the affairs of the State."
+    },
+    {
+     "label": "3",
+     "text": "Social equality – A fair chance for people of all groups, with a minimum of health care, food and education",
+     "truth": true,
+     "why": "It also asks for an end to customs that hold some groups back, for example women."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": false
+    }
+   },
+   "columns": [
+    "Dimension",
+    "What it asks for"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Three main dimensions of equality: political, social and economic",
+    "basis": "NCERT, Political Theory, chapter 3, section 3.3"
+   },
+   {
+    "claim": "Political equality normally includes equal citizenship, with the right to vote and freedom of expression",
+    "basis": "NCERT, Political Theory, chapter 3, Political Equality"
+   },
+   {
+    "claim": "Social equality: a fair and equal chance to compete, and certain minimum conditions of life such as health care, education and nourishment",
+    "basis": "NCERT, Political Theory, chapter 3, Social Equality"
+   },
+   {
+    "claim": "Absolute equality of wealth or income has probably never existed; most democracies try to make equal opportunities available; entrenched inequalities are more dangerous",
+    "basis": "NCERT, Political Theory, chapter 3, Economic Equality"
+   }
+  ]
+ },
+ {
+  "id": "n27-501",
+  "round": 2,
+  "point": "27.1",
+  "plan": "p27-502",
+  "idea": "A government has power when it can make people obey; it has authority when they accept its orders as rightful, even those who voted against it.",
+  "note": null,
+  "stem": "A woman voted against the party that now governs. The government brings in a new tax, and nobody checks whether she pays it. She pays it all the same, because the law was made in the proper way.\n\nPolitical thought separates the power of a government from its authority. What does her case show?",
+  "options": {
+   "a": "Authority, because she takes the order to be rightful and needs no threat.",
+   "b": "Power, because the government can punish a person who does not pay a tax.",
+   "c": "Power, because she did not vote for the party that now gives the orders.",
+   "d": "Authority, because a government that can make people obey has authority by this fact alone."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Power can force people to obey. **Authority** is power that people accept as **rightful**. The woman did not vote for this government, and she need not fear a check. She obeys because the law came about in the proper way. This belief in the right to rule is called **legitimacy**.\n\nOption (b): the government has this power, but it does not explain her conduct, because nobody checks her. Option (c) confuses **support for a party** with acceptance of the government: she did not vote for it and still accepts its right to make laws. Option (d) uses the right word but takes force for right. A gang can also make people obey, and this does not give it a right to rule.\n\nThe thinker Max Weber named three grounds on which people hold a rule to be rightful: old **tradition**, faith in a **person**, and trust in the **legality** of the order. The woman stands on the third.",
+  "facts": [
+   {
+    "claim": "Legitimacy, for Weber, is the acceptance both of authority and of the need to obey its commands; people may have faith in an order because it has been there for a long time (tradition), because they have faith in the rulers (charisma), or because they trust its legality",
+    "basis": "Stanford Encyclopedia of Philosophy, Political Legitimacy, https://plato.stanford.edu/entries/legitimacy/, section 1"
+   },
+   {
+    "claim": "Authority stands for a right to rule, a right to issue commands and, possibly, to enforce them using coercive power",
+    "basis": "Stanford Encyclopedia of Philosophy, Political Legitimacy, https://plato.stanford.edu/entries/legitimacy/, opening section and section 2"
+   },
+   {
+    "claim": "Legitimacy explains the difference between merely effective or de facto authority and legitimate authority; on one view the attempt to rule without legitimacy is an attempt to exercise coercive power, not authority",
+    "basis": "Stanford Encyclopedia of Philosophy, Political Legitimacy, https://plato.stanford.edu/entries/legitimacy/, sections 2.1 and 2.2"
+   }
+  ]
+ },
+ {
+  "id": "n27-701",
+  "round": 2,
+  "point": "27.3",
+  "plan": "p27-706",
+  "idea": "Affirmative action rests on the view that equality before the law is not enough. It can take many forms, and its critics, too, speak in the name of equality.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to 'affirmative action', as the NCERT chapter on equality describes it, consider the following statements:\n\n1. It rests on the view that a society has reached equality as soon as its laws treat the citizens alike.\n\n2. It can also take the form of spending on scholarships and hostels for disadvantaged communities.\n\n3. The critics of reserved seats also appeal to the principle of equality.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Both sides of this debate speak of equality, but they do not mean the same thing. The supporters think of **equality of opportunity** for groups that were kept out. The critics think of **equal treatment** of every person.\n\n- **Statement 1: not correct.** It rests on the opposite view: equality by law is **not sufficient**. To remove inequalities that are deeply rooted, more positive measures are needed.\n- **Statement 2: correct.** NCERT names this next to special consideration for admissions and jobs. Reserved seats are the policy that **India** has adopted, and not the only form.\n- **Statement 3: correct.** In their view a quota denies the other sections of society their right to **equal treatment**. NCERT reports this as the view of the critics.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to 'affirmative action', as the NCERT chapter on equality describes it, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It rests on the view that a society has reached equality as soon as its laws treat the citizens alike.",
+     "truth": false,
+     "why": "It rests on the opposite view: equality by law is **not sufficient**. To remove inequalities that are deeply rooted, more positive measures are needed."
+    },
+    {
+     "label": "2",
+     "text": "It can also take the form of spending on scholarships and hostels for disadvantaged communities.",
+     "truth": true,
+     "why": "NCERT names this next to special consideration for admissions and jobs. Reserved seats are the policy that **India** has adopted, and not the only form."
+    },
+    {
+     "label": "3",
+     "text": "The critics of reserved seats also appeal to the principle of equality.",
+     "truth": true,
+     "why": "In their view a quota denies the other sections of society their right to **equal treatment**. NCERT reports this as the view of the critics."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Affirmative action is based on the idea that it is not sufficient to establish formal equality by law; more positive measures are necessary to eliminate deeply rooted inequalities",
+    "basis": "NCERT, class 11, Political Theory, chapter 3, \"Affirmative Action\""
+   },
+   {
+    "claim": "It can take many forms, from spending on facilities such as scholarships and hostels to special consideration for admissions and jobs; India has adopted quotas or reserved seats",
+    "basis": "NCERT, class 11, Political Theory, chapter 3, \"Affirmative Action\""
+   },
+   {
+    "claim": "Critics of reservations invoke the principle of equality and say that quotas deny other sections of society their right to equal treatment",
+    "basis": "NCERT, class 11, Political Theory, chapter 3, \"Affirmative Action\""
+   }
+  ]
+ },
+ {
+  "id": "n27-702",
+  "round": 2,
+  "point": "27.1",
+  "plan": "p27-701",
+  "idea": "The government changes with an election, but the State goes on; what an earlier Government has borrowed or agreed in the name of India still binds India.",
+  "note": "k27-7",
+  "asOf": "2026-12-26",
+  "stem": "After a general election another party forms the Union Government. A new Minister says: 'The last Government took these loans and signed these agreements with other countries. We had no part in it, so they no longer bind India.'\n\nWhich one of the following is the best answer to him?",
+  "options": {
+   "a": "He is right, because the voters have given the new Government a mandate of its own.",
+   "b": "He is right, because only the Government that signs a paper can be bound by it.",
+   "c": "He is wrong, because State and government are two words for the same thing.",
+   "d": "He is wrong, because the government changes, but the State goes on."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A **government** comes and goes with elections. The **State** remains, whoever forms the Government. The loans and the agreements were made for **India**, and not for a party or for the Ministers of that time. The Constitution shows the same idea: the Union borrows on the security of the **Consolidated Fund of India** (Article 292).\n\n**Why the others are wrong:** the voters decide who governs, but their vote does not cancel what India already owes or has agreed to (a). The Ministers who sign act for India and not for themselves (b). Option (c) comes to the right result for a wrong reason: the government is only **one part** of the State. If the two were the same, a change of Government would be a change of the State.",
+  "facts": [
+   {
+    "claim": "The government can change with elections; the State is a political institution that represents a sovereign people who occupy a definite territory; the government is one part of the State, and the two words cannot be used interchangeably",
+    "basis": "Social and Political Life III (the class 8 book of NCERT that has since been replaced), chapter 1, https://ncert.nic.in/textbook/pdf/hess301.pdf"
+   },
+   {
+    "claim": "The Union borrows upon the security of the Consolidated Fund of India",
+    "basis": "Constitution of India (legislative.gov.in), Article 292",
+    "quote": "extends to borrowing upon the security of the Consolidated Fund of India"
+   }
+  ]
+ },
+ {
+  "id": "n27-703",
+  "round": 2,
+  "point": "27.10",
+  "plan": "p27-703",
+  "idea": "Of the known proposals to reform parties, the loss of the seat on defection and the affidavit on criminal cases are law; the share of tickets for women and fixed elections inside a party are not.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Many reforms have been proposed to make political parties in India more open and more democratic. Consider the following matters:\n\n1. A party gives at least one-third of its tickets to women.\n\n2. A party holds elections for its own offices at fixed times.\n\n3. As a rule, a member of the Lok Sabha loses the seat if he gives up the membership of the party on whose ticket he was elected.\n\n4. A candidate swears an affidavit on serious criminal cases that are pending against him.\n\nHow many of the above are laid down by law today, that is, in the Constitution or in an Act of Parliament?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Ask of each matter: is it a **rule of law**, a demand of the **Election Commission**, or only a **proposal**?\n\n- **Matter 1: not laid down by law.** This is a **proposal**. The Constitution now has Articles that reserve **seats** for women (330A and 332A), but they do not tell a party whom it has to choose as its candidates.\n- **Matter 2: not laid down by law.** No Act says so. It is the **Election Commission** that asks for it: its guidelines want a new party to write regular elections into its constitution before it is registered.\n- **Matter 3: laid down by law.** This is in the **Tenth Schedule** to the Constitution, paragraph 2. There are a few exceptions, for example for a member who is elected Speaker.\n- **Matter 4: laid down by law.** Section 33A of the **Representation of the People Act, 1951** asks for it. It covers cases in which a court has framed a charge and the offence can bring two years in prison or more.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Many reforms have been proposed to make political parties in India more open and more democratic. Consider the following matters:",
+   "ask": "How many of the above are laid down by law today, that is, in the Constitution or in an Act of Parliament?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A party gives at least one-third of its tickets to women.",
+     "truth": false,
+     "why": "This is a **proposal**. The Constitution now has Articles that reserve **seats** for women (330A and 332A), but they do not tell a party whom it has to choose as its candidates."
+    },
+    {
+     "label": "2",
+     "text": "A party holds elections for its own offices at fixed times.",
+     "truth": false,
+     "why": "No Act says so. It is the **Election Commission** that asks for it: its guidelines want a new party to write regular elections into its constitution before it is registered."
+    },
+    {
+     "label": "3",
+     "text": "As a rule, a member of the Lok Sabha loses the seat if he gives up the membership of the party on whose ticket he was elected.",
+     "truth": true,
+     "why": "This is in the **Tenth Schedule** to the Constitution, paragraph 2. There are a few exceptions, for example for a member who is elected Speaker."
+    },
+    {
+     "label": "4",
+     "text": "A candidate swears an affidavit on serious criminal cases that are pending against him.",
+     "truth": true,
+     "why": "Section 33A of the **Representation of the People Act, 1951** asks for it. It covers cases in which a court has framed a charge and the offence can bring two years in prison or more."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "One-third of the tickets for women is a suggestion for the reform of parties; the suggestions have not yet been accepted by the parties",
+    "basis": "NCERT, class 10, Democratic Politics II, chapter 4, \"How can parties be reformed?\", https://ncert.nic.in/textbook/pdf/jess404.pdf"
+   },
+   {
+    "claim": "The Articles reserve seats in the House and in the Assemblies",
+    "basis": "Constitution of India (legislative.gov.in), Article 330A",
+    "quote": "Seats shall be reserved for women in the House of the People"
+   },
+   {
+    "claim": "There is no express provision in the law on democracy inside parties; the guidelines of the Election Commission for registration under section 29A want the constitution of a party to provide for periodic elections",
+    "basis": "Law Commission of India, Report No. 255 (2015), paragraphs 3.9 to 3.11, https://cdnbbsr.s3waas.gov.in/s3ca0daec69b5adc880fb464895726dbdf/uploads/2022/08/2022081635.pdf ; Representation of the People Act, 1951, section 29A, as on 25 August 2025"
+   },
+   {
+    "claim": "An elected member who has voluntarily given up his membership of his political party is disqualified",
+    "basis": "Constitution of India (legislative.gov.in), Tenth Schedule, paragraph 2(1)(a)",
+    "quote": "if he has voluntarily given up his membership of such political"
+   },
+   {
+    "claim": "A member who gives up his party because he is elected to an office like that of the Speaker is not disqualified",
+    "basis": "Constitution of India (legislative.gov.in), Tenth Schedule, paragraph 5",
+    "quote": "by reason of his election to such office, voluntarily gives"
+   },
+   {
+    "claim": "Information on a pending case with a charge framed and an offence punishable with two years or more, verified by an affidavit",
+    "basis": "Representation of the People Act, 1951, section 33A"
+   }
+  ]
+ },
+ {
+  "id": "n27-705",
+  "round": 2,
+  "point": "27.9",
+  "plan": "p27-708",
+  "idea": "Politics is communal when it takes religion as the basis of social community. This can happen without riots, and a politics guided by moral values that all religions share is something else.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to religion and politics, as the NCERT book on democratic politics describes them, consider the following statements:\n\n1. Communal politics is based on the idea that religion is the principal basis of social community.\n\n2. Prejudices about other communities in daily life do not count as communalism, as long as there is no violence.\n\n3. When Gandhi said that religion can never be separated from politics, he meant moral values that inform all religions, and not one particular religion.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Not every link between religion and politics is communal. It becomes communal when religion is taken as the basis of the community, and when **one religion and its followers are set against another**.\n\n- **Statement 1: correct.** From this idea follows the claim that all followers of a religion have **the same interests**. NCERT rejects it: every person has other roles and identities as well.\n- **Statement 2: not correct.** NCERT says the opposite: **everyday beliefs** of this kind are the **most common** form in which communalism shows itself. Riots are its ugliest form, but not the only one.\n- **Statement 3: correct.** He believed that politics must be guided by **ethics** drawn from religion.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to religion and politics, as the NCERT book on democratic politics describes them, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Communal politics is based on the idea that religion is the principal basis of social community.",
+     "truth": true,
+     "why": "From this idea follows the claim that all followers of a religion have **the same interests**. NCERT rejects it: every person has other roles and identities as well."
+    },
+    {
+     "label": "2",
+     "text": "Prejudices about other communities in daily life do not count as communalism, as long as there is no violence.",
+     "truth": false,
+     "why": "NCERT says the opposite: **everyday beliefs** of this kind are the **most common** form in which communalism shows itself. Riots are its ugliest form, but not the only one."
+    },
+    {
+     "label": "3",
+     "text": "When Gandhi said that religion can never be separated from politics, he meant moral values that inform all religions, and not one particular religion.",
+     "truth": true,
+     "why": "He believed that politics must be guided by **ethics** drawn from religion."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Communal politics is based on the idea that religion is the principal basis of social community; its followers are said to have the same fundamental interests; this belief is fundamentally flawed",
+    "basis": "NCERT, class 10, Democratic Politics II, chapter 3, https://ncert.nic.in/textbook/pdf/jess403.pdf"
+   },
+   {
+    "claim": "Communalism can take various forms in politics; its most common expression is in everyday beliefs, such as prejudices; its most ugly form is violence and riots",
+    "basis": "NCERT, class 10, Democratic Politics II, chapter 3, https://ncert.nic.in/textbook/pdf/jess403.pdf"
+   },
+   {
+    "claim": "By religion Gandhi meant not any particular religion but moral values that inform all religions; politics must be guided by ethics drawn from religion",
+    "basis": "NCERT, class 10, Democratic Politics II, chapter 3, https://ncert.nic.in/textbook/pdf/jess403.pdf"
+   },
+   {
+    "claim": "The problem becomes more acute when one religion and its followers are pitted against another",
+    "basis": "NCERT, class 10, Democratic Politics II, chapter 3, https://ncert.nic.in/textbook/pdf/jess403.pdf"
+   }
+  ]
+ }
+]

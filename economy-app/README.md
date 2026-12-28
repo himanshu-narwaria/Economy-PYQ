@@ -27,6 +27,7 @@ Needs Node.js. From this folder:
 |---|---|
 | `npm install` | once, to fetch the tools |
 | `npm run build` | checks the data, then makes `dist/` (what the opener opens) |
+| `npm run site` | builds the whole website, this app, Polity and the start page, into `site/` (see `../README.md`) |
 | `npm test` | tests of the logic |
 | `node scripts/check-new.mjs 10 11` | checks the new questions of those chapters: one key each, answers spread over a to d, no wording close to another question |
 | `npm run check` | opens the built app in Chrome and uses it: every question, UPSC and new, every screen, and a timed test from start to result |

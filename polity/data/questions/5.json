@@ -1,0 +1,799 @@
+[
+ {
+  "id": "n5-1",
+  "point": "5.1",
+  "stem": "With reference to the text of the Preamble to the Constitution of India, consider the following statements:\n\n1. It gives 26 January 1950 as the date on which the people of India adopted and enacted the Constitution.\n\n2. It resolves to secure justice, liberty and equality to all persons within the territory of India.\n\n3. It speaks of the dignity of the individual under the head of fraternity.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Preamble has to be known **word for word**: for whom it speaks, what stands under which head, and which date it carries.\n\n- **Statement 1: not correct.** The date in the Preamble is **26 November 1949**. 26 January 1950 is the date of commencement, and it is found in Article 394.\n- **Statement 2: not correct.** The words are \"to all its **citizens**\". \"Any person within the territory of India\" is the language of Article 14.\n- **Statement 3: correct.** The words are \"FRATERNITY assuring the dignity of the individual and the unity and integrity of the Nation\".",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the text of the Preamble to the Constitution of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It gives 26 January 1950 as the date on which the people of India adopted and enacted the Constitution.",
+     "truth": false,
+     "why": "The date in the Preamble is **26 November 1949**. 26 January 1950 is the date of commencement, and it is found in Article 394."
+    },
+    {
+     "label": "2",
+     "text": "It resolves to secure justice, liberty and equality to all persons within the territory of India.",
+     "truth": false,
+     "why": "The words are \"to all its **citizens**\". \"Any person within the territory of India\" is the language of Article 14."
+    },
+    {
+     "label": "3",
+     "text": "It speaks of the dignity of the individual under the head of fraternity.",
+     "truth": true,
+     "why": "The words are \"FRATERNITY assuring the dignity of the individual and the unity and integrity of the Nation\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Preamble carries the date 26 November 1949.",
+    "basis": "Constitution of India (legislative.gov.in), Preamble",
+    "quote": "this twenty-sixth day of November, 1949, do HEREBY ADOPT"
+   },
+   {
+    "claim": "The remaining provisions came into force on 26 January 1950, called the commencement.",
+    "basis": "Constitution of India (legislative.gov.in), Article 394",
+    "quote": "twenty-sixth day of January, 1950, which day is referred to in this Constitution"
+   },
+   {
+    "claim": "The Preamble secures its ideals to all citizens.",
+    "basis": "Constitution of India (legislative.gov.in), Preamble",
+    "quote": "and to secure to all its citizens"
+   },
+   {
+    "claim": "Article 14 speaks of any person within the territory of India.",
+    "basis": "Constitution of India (legislative.gov.in), Article 14",
+    "quote": "equal protection of the laws within the territory of India"
+   },
+   {
+    "claim": "Dignity of the individual stands under fraternity.",
+    "basis": "Constitution of India (legislative.gov.in), Preamble",
+    "quote": "FRATERNITY assuring the dignity of the individual"
+   }
+  ]
+ },
+ {
+  "id": "n5-2",
+  "point": "5.2",
+  "stem": "Consider the following information about words of the Preamble:\n\n|  | Word | Where it stands | In the Preamble since |\n| --- | --- | --- | --- |\n| 1. | Socialist | In the description of the State | The original text |\n| 2. | Integrity | Under fraternity | The Forty-second Amendment |\n| 3. | Opportunity | Under equality | The original text |\n| 4. | Belief | Under liberty | The original text |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "Only three rows",
+   "d": "All four rows"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Only **three words** were added in 1976: socialist, secular and integrity. The lines on justice, liberty and equality are those of 1949.\n\n- **Row 1: not correct.** The State was first described as a \"Sovereign Democratic Republic\". \"Socialist\" and \"secular\" were added by the Forty-second Amendment, with effect from 3 January 1977.\n- **Row 2: correct.** \"Unity of the Nation\" became \"unity and integrity of the Nation\" by the same Amendment.\n- **Row 3: correct.** Equality is \"of status and of opportunity\". This line was not changed.\n- **Row 4: correct.** Liberty is \"of thought, expression, belief, faith and worship\". This line was not changed.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information about words of the Preamble:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Socialist – In the description of the State – The original text",
+     "truth": false,
+     "why": "The State was first described as a \"Sovereign Democratic Republic\". \"Socialist\" and \"secular\" were added by the Forty-second Amendment, with effect from 3 January 1977."
+    },
+    {
+     "label": "2",
+     "text": "Integrity – Under fraternity – The Forty-second Amendment",
+     "truth": true,
+     "why": "\"Unity of the Nation\" became \"unity and integrity of the Nation\" by the same Amendment."
+    },
+    {
+     "label": "3",
+     "text": "Opportunity – Under equality – The original text",
+     "truth": true,
+     "why": "Equality is \"of status and of opportunity\". This line was not changed."
+    },
+    {
+     "label": "4",
+     "text": "Belief – Under liberty – The original text",
+     "truth": true,
+     "why": "Liberty is \"of thought, expression, belief, faith and worship\". This line was not changed."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Word",
+    "Where it stands",
+    "In the Preamble since"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The Forty-second Amendment replaced \"SOVEREIGN DEMOCRATIC REPUBLIC\" with effect from 3-1-1977.",
+    "basis": "Constitution of India (legislative.gov.in), Preamble, footnote 1",
+    "quote": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s.2"
+   },
+   {
+    "claim": "It replaced \"Unity of the Nation\" by \"unity and integrity of the Nation\".",
+    "basis": "Constitution of India (legislative.gov.in), Preamble, footnote 2",
+    "quote": "for \"Unity of the Nation\" (w.e.f. 3-1-1977)"
+   },
+   {
+    "claim": "Equality is of status and of opportunity.",
+    "basis": "Constitution of India (legislative.gov.in), Preamble",
+    "quote": "EQUALITY of status and of opportunity"
+   },
+   {
+    "claim": "Liberty is of thought, expression, belief, faith and worship.",
+    "basis": "Constitution of India (legislative.gov.in), Preamble",
+    "quote": "LIBERTY of thought, expression, belief, faith and worship"
+   }
+  ]
+ },
+ {
+  "id": "n5-3",
+  "point": "5.5",
+  "stem": "With reference to the Supreme Court on the Preamble, consider the following statements:\n\n1. In its opinion in the Berubari Union case (1960), the Court said that the Preamble is a part of the Constitution.\n\n2. In Kesavananda Bharati (1973), the Court held that no word of the Preamble can be changed by Parliament.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Court changed its view between 1960 and 1973: from **not a part** to **a part** of the Constitution. If it is a part, the power of amendment reaches it.\n\n- **Statement 1: not correct.** It said the opposite. The Preamble is \"a key to open the mind of the makers\", but \"**not a part** of the Constitution\".\n- **Statement 2: not correct.** The Preamble was treated as a **part** of the Constitution, so it can be amended under Article 368, but not so as to damage the basic structure. It was in fact amended in 1976.\n\nIn Kesavananda, Justice Khanna relied on the record of the Constituent Assembly, which had adopted the motion that the Preamble \"stands part of the Constitution\". In Balram Singh (2024) the Court said again that the amending power extends to the Preamble.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Supreme Court on the Preamble, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In its opinion in the Berubari Union case (1960), the Court said that the Preamble is a part of the Constitution.",
+     "truth": false,
+     "why": "It said the opposite. The Preamble is \"a key to open the mind of the makers\", but \"**not a part** of the Constitution\"."
+    },
+    {
+     "label": "2",
+     "text": "In Kesavananda Bharati (1973), the Court held that no word of the Preamble can be changed by Parliament.",
+     "truth": false,
+     "why": "The Preamble was treated as a **part** of the Constitution, so it can be amended under Article 368, but not so as to damage the basic structure. It was in fact amended in 1976."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Preamble is a key to open the mind of the makers but is not a part of the Constitution.",
+    "basis": "In re: The Berubari Union (1960), https://indiankanoon.org/doc/1120103/ (paragraph 31)"
+   },
+   {
+    "claim": "The Preamble is a part of the Constitution and its provisions other than those relating to the basic structure are subject to Article 368 (Khanna J.).",
+    "basis": "Kesavananda Bharati v. State of Kerala (1973), https://indiankanoon.org/doc/257876/ (paragraphs 1524 to 1526)"
+   },
+   {
+    "claim": "The power to amend rests with Parliament and extends to the Preamble.",
+    "basis": "SCC Online on Dr Balram Singh v. Union of India (25 November 2024), https://www.scconline.com/blog/post/2024/11/25/socialist-secular-insertion-of-in-the-preamble-constitutional-amendment-challenge-sc-legal-news/"
+   },
+   {
+    "claim": "Two phrases of the Preamble were changed by the Forty-second Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Preamble, footnotes",
+    "quote": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s.2"
+   }
+  ]
+ },
+ {
+  "id": "n5-4",
+  "point": "5.4",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the words 'socialist' and 'secular' in the Preamble, as explained by the Supreme Court in Balram Singh v. Union of India (2024), consider the following statements:\n\n1. The word 'socialist' obliges an elected government to follow one particular economic policy.\n\n2. Secularism in India means that the State neither supports any religion nor penalises the practice of any faith.\n\n3. Secularism was regarded as a basic feature of the Constitution even before the word 'secular' was placed in the Preamble.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There are two correct statements, that are statements 2 and 3.",
+   "b": "All three statements are correct.",
+   "c": "There are two correct statements, that include statement 1.",
+   "d": "There is only one correct statement."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Adding the two words in 1976 made plain what the Constitution already held. It **did not tie the hands** of elected governments.\n\n- **Statement 1: not correct.** The Court said that neither the Constitution nor the Preamble lays down a specific economic policy. The word shows the commitment to a **welfare State** and to equality of opportunity, and does not restrict private business.\n- **Statement 2: correct.** These are close to the words of the Court, which called secularism one of the facets of the right to equality.\n- **Statement 3: correct.** Kesavananda Bharati (1973) had already counted the secular character of the Constitution among its basic features.\n\n**What changed after the book:** the challenge to the two words was dismissed on 25 November 2024, and a fresh petition was dismissed on 16 December 2026.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the words 'socialist' and 'secular' in the Preamble, as explained by the Supreme Court in Balram Singh v. Union of India (2024), consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The word 'socialist' obliges an elected government to follow one particular economic policy.",
+     "truth": false,
+     "why": "The Court said that neither the Constitution nor the Preamble lays down a specific economic policy. The word shows the commitment to a **welfare State** and to equality of opportunity, and does not restrict private business."
+    },
+    {
+     "label": "2",
+     "text": "Secularism in India means that the State neither supports any religion nor penalises the practice of any faith.",
+     "truth": true,
+     "why": "These are close to the words of the Court, which called secularism one of the facets of the right to equality."
+    },
+    {
+     "label": "3",
+     "text": "Secularism was regarded as a basic feature of the Constitution even before the word 'secular' was placed in the Preamble.",
+     "truth": true,
+     "why": "Kesavananda Bharati (1973) had already counted the secular character of the Constitution among its basic features."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "2": true,
+     "3": true,
+     "count": 2
+    },
+    "b": {
+     "count": 3
+    },
+    "c": {
+     "1": true,
+     "count": 2
+    },
+    "d": {
+     "count": 1
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Neither the Constitution nor the Preamble mandates a specific economic policy; \"socialist\" denotes the commitment to be a welfare State and to equality of opportunity, and does not restrict private entrepreneurship.",
+    "basis": "SCC Online on Dr Balram Singh v. Union of India (25 November 2024), https://www.scconline.com/blog/post/2024/11/25/socialist-secular-insertion-of-in-the-preamble-constitutional-amendment-challenge-sc-legal-news/"
+   },
+   {
+    "claim": "The State neither supports any religion nor penalises the profession and practice of any faith; secularism is one of the facets of the right to equality.",
+    "basis": "SCC Online on Dr Balram Singh v. Union of India (25 November 2024), https://www.scconline.com/blog/post/2024/11/25/socialist-secular-insertion-of-in-the-preamble-constitutional-amendment-challenge-sc-legal-news/"
+   },
+   {
+    "claim": "Chief Justice Sikri listed the secular character of the Constitution in its basic structure in 1973.",
+    "basis": "Kesavananda Bharati v. State of Kerala (1973), https://indiankanoon.org/doc/257876/"
+   },
+   {
+    "claim": "A fresh petition against the Forty-second Amendment words was dismissed on 16 December 2026.",
+    "basis": "LiveLaw, 16 December 2026, https://www.livelaw.in/top-stories/supreme-court-dismisses-fresh-challenge-to-42nd-amendment-inserting-secular-socialist-in-constitutions-preamble-562779"
+   }
+  ]
+ },
+ {
+  "id": "n5-5",
+  "point": "5.3",
+  "stem": "In the Constituent Assembly on 25 November 1949, Dr. B. R. Ambedkar said that liberty, equality and fraternity are \"not to be treated as separate items in a trinity\". What did he mean?",
+  "options": {
+   "a": "They must be secured one after another, beginning with liberty",
+   "b": "They are ideals for the citizen, and lay no duty on the State",
+   "c": "Fraternity will follow by itself once liberty and equality are secured",
+   "d": "To separate any one from the others defeats the purpose of democracy"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "He called them a **union of trinity**. Without equality, liberty would produce the supremacy of the few over the many. Equality without liberty would kill individual initiative. Without **fraternity**, liberty and equality could not become a natural course of things.\n\nOption (a) gives an order in time that he did not give. Option (c) turns his point round, because he said that it would need \"a constable to enforce\" liberty and equality if there were no fraternity. Option (b) has nothing to do with the passage: he was speaking of social democracy as a way of life, without which political democracy cannot last. He described fraternity as a sense of common brotherhood of all Indians.",
+  "facts": [
+   {
+    "claim": "To divorce one from the other is to defeat the very purpose of democracy; without equality liberty would produce the supremacy of the few over the many; equality without liberty would kill individual initiative; without fraternity a constable would be needed to enforce them.",
+    "basis": "Constituent Assembly Debates, 25 November 1949, https://www.constitutionofindia.net/debates/25-nov-1949/"
+   },
+   {
+    "claim": "Political democracy cannot last unless there lies at the base of it social democracy; fraternity means a sense of common brotherhood of all Indians.",
+    "basis": "Constituent Assembly Debates, 25 November 1949, https://www.constitutionofindia.net/debates/25-nov-1949/"
+   }
+  ]
+ },
+ {
+  "id": "n5-6",
+  "point": "5.5",
+  "stem": "In a case before the Supreme Court, the words of an Article of the Constitution can be read in two ways. 'X', a lawyer, asks the Court to look at the objectives stated in the Preamble in order to choose between the two meanings. 'Y', the lawyer on the other side, asks the Court to strike down an Act of Parliament only because it goes against the Preamble. 'Y' cannot name any Article that the Act violates.\n\nGoing by the opinion of the Supreme Court in the Berubari Union case (1960) on the use of the Preamble, whose request has a basis?",
+  "options": {
+   "a": "Only that of 'X'",
+   "b": "Only that of 'Y'",
+   "c": "Those of both 'X' and 'Y'",
+   "d": "That of neither 'X' nor 'Y'"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The Preamble is a **guide to meaning**, not a separate source of rules. The Court said that, at the most, some help may be sought in the objectives in the Preamble if the terms of an Article are ambiguous or capable of two meanings. That is the request of 'X'.\n\n'Y' asks for more. The Court said that the Preamble is **not a source of any substantive power**, and that this is equally true of prohibitions and limitations. A law must be tested against the Articles of the Constitution. In Kesavananda Bharati (1973), Justice Khanna held that the Preamble is a part of the Constitution, but said that it cannot be used against the plain words of an Article.",
+  "facts": [
+   {
+    "claim": "If the terms of an Article are ambiguous or capable of two meanings, some assistance may be sought in the objectives in the Preamble.",
+    "basis": "In re: The Berubari Union (1960), https://indiankanoon.org/doc/1120103/ (paragraph 32)"
+   },
+   {
+    "claim": "The Preamble has never been regarded as the source of any substantive power, and this is equally true of prohibitions and limitations.",
+    "basis": "In re: The Berubari Union (1960), https://indiankanoon.org/doc/1120103/ (paragraphs 31 and 32)"
+   },
+   {
+    "claim": "Khanna J.: the Preamble is a part of the Constitution; it can be used when words are ambiguous or obscure, and not when the language of an Article is plain; it cannot confer any power per se.",
+    "basis": "Kesavananda Bharati v. State of Kerala (1973), https://indiankanoon.org/doc/257876/ (paragraphs 1524 to 1526)"
+   }
+  ]
+ },
+ {
+  "id": "n5-7",
+  "point": "5.2",
+  "stem": "Consider the following:\n\n1. The source from which the Constitution draws its authority\n\n2. The date on which the Constitution was adopted\n\n3. The federal character of the Union\n\n4. The objectives to be secured to the citizens\n\nHow many of the above are stated in the Preamble to the Constitution of India?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Preamble answers four questions: **who** gives the Constitution, **what kind of State** it sets up, **what it aims at** and **when** it was adopted. It does not say how power is divided.\n\n- **Item 1: stated.** It opens with \"We, the People of India\", who give the Constitution to themselves.\n- **Item 2: stated.** It names the twenty-sixth day of November, 1949.\n- **Item 3: not stated.** The words \"federal\" and \"Union of States\" are not in the Preamble. \"Union of States\" is in **Article 1**.\n- **Item 4: stated.** It names justice, liberty and equality, and then fraternity, which is to be promoted among them.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "How many of the above are stated in the Preamble to the Constitution of India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The source from which the Constitution draws its authority",
+     "truth": true,
+     "why": "It opens with \"We, the People of India\", who give the Constitution to themselves."
+    },
+    {
+     "label": "2",
+     "text": "The date on which the Constitution was adopted",
+     "truth": true,
+     "why": "It names the twenty-sixth day of November, 1949."
+    },
+    {
+     "label": "3",
+     "text": "The federal character of the Union",
+     "truth": false,
+     "why": "The words \"federal\" and \"Union of States\" are not in the Preamble. \"Union of States\" is in **Article 1**."
+    },
+    {
+     "label": "4",
+     "text": "The objectives to be secured to the citizens",
+     "truth": true,
+     "why": "It names justice, liberty and equality, and then fraternity, which is to be promoted among them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The people of India give the Constitution to themselves.",
+    "basis": "Constitution of India (legislative.gov.in), Preamble",
+    "quote": "WE, THE PEOPLE OF INDIA, having solemnly resolved to constitute India"
+   },
+   {
+    "claim": "It names the date of adoption.",
+    "basis": "Constitution of India (legislative.gov.in), Preamble",
+    "quote": "this twenty-sixth day of November, 1949"
+   },
+   {
+    "claim": "India is called a Union of States in Article 1.",
+    "basis": "Constitution of India (legislative.gov.in), Article 1(1)",
+    "quote": "India, that is Bharat, shall be a Union of States"
+   },
+   {
+    "claim": "The objectives are to be secured to all citizens and fraternity promoted among them all.",
+    "basis": "Constitution of India (legislative.gov.in), Preamble",
+    "quote": "and to promote among them all"
+   }
+  ]
+ },
+ {
+  "id": "n5-8",
+  "point": "5.3",
+  "stem": "Ideals named in the Preamble appear again in other parts of the Constitution. Consider the following statements:\n\n1. The words 'justice, social, economic and political' occur in a Directive Principle of State Policy.\n\n2. Every citizen has a Fundamental Duty to uphold and protect the sovereignty, unity and integrity of India.\n\n3. The sovereignty and integrity of India is a ground for reasonable restrictions on freedom of speech.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Preamble cannot be enforced by itself, but its ideals **work through the Articles**: as rights, as directives and as duties.\n\n- **Statement 1: correct.** Article 38(1) asks the State to secure a social order in which such justice \"shall inform all the institutions of the national life\".\n- **Statement 2: correct.** This is Article 51A(c). Clause (e) adds the spirit of common brotherhood, which is the idea of fraternity.\n- **Statement 3: correct.** It is one of the grounds in Article 19(2).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Ideals named in the Preamble appear again in other parts of the Constitution. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The words 'justice, social, economic and political' occur in a Directive Principle of State Policy.",
+     "truth": true,
+     "why": "Article 38(1) asks the State to secure a social order in which such justice \"shall inform all the institutions of the national life\"."
+    },
+    {
+     "label": "2",
+     "text": "Every citizen has a Fundamental Duty to uphold and protect the sovereignty, unity and integrity of India.",
+     "truth": true,
+     "why": "This is Article 51A(c). Clause (e) adds the spirit of common brotherhood, which is the idea of fraternity."
+    },
+    {
+     "label": "3",
+     "text": "The sovereignty and integrity of India is a ground for reasonable restrictions on freedom of speech.",
+     "truth": true,
+     "why": "It is one of the grounds in Article 19(2)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 38(1) repeats the words on justice.",
+    "basis": "Constitution of India (legislative.gov.in), Article 38(1)",
+    "quote": "a social order in which justice, social, economic and political"
+   },
+   {
+    "claim": "The duty to uphold and protect the sovereignty, unity and integrity of India.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(c)",
+    "quote": "to uphold and protect the sovereignty, unity and integrity of India"
+   },
+   {
+    "claim": "Reasonable restrictions on free speech in the interests of the sovereignty and integrity of India.",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(2)",
+    "quote": "the sovereignty and integrity of India"
+   },
+   {
+    "claim": "The duty to promote the spirit of common brotherhood.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(e)",
+    "quote": "to promote harmony and the spirit of common brotherhood"
+   },
+   {
+    "claim": "The Preamble is not a source of power or of limits by itself.",
+    "basis": "In re: The Berubari Union (1960), https://indiankanoon.org/doc/1120103/ (paragraphs 31 and 32)"
+   }
+  ]
+ },
+ {
+  "id": "n5-101",
+  "round": 2,
+  "point": "5.4",
+  "plan": "p5-102",
+  "idea": "The word \"secular\" came in 1976, but the rules that make the State secular (Articles 27, 28 and 325) stood in the Constitution from the beginning.",
+  "note": "x5-3",
+  "asOf": "2026-12-26",
+  "stem": "The word \"secular\" was placed in the Preamble in 1976. The idea was older. Consider the following provisions of the Constitution of India:\n\n1. The duty of every citizen to promote harmony among all the people of India beyond their religious differences\n\n2. The freedom from being forced to pay a tax that is specially meant for the promotion of one religion\n\n3. The ban on religious instruction in an educational institution that is wholly maintained out of State funds\n\n4. One general electoral roll for every constituency, from which nobody is left out only because of religion\n\nHow many of the above were already in force on 26 January 1950?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The State was secular by its **rules** long before the **word** was written into the Preamble.\n\n- **Provision 1: added later.** This is Article 51A(e). The Fundamental Duties were added by the Forty-second Amendment of 1976, the same one that added the word \"secular\".\n- **Provision 2: in force in 1950.** This is Article 27, a Fundamental Right from the beginning.\n- **Provision 3: in force in 1950.** This is Article 28(1), also in Part III from the beginning.\n- **Provision 4: in force in 1950.** This is Article 325. It leaves no room for separate rolls for the voters of one religion.\n\nIn Kesavananda Bharati (1973) Chief Justice Sikri named the secular character of the Constitution among its basic features. The word was not yet in the Preamble.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The word \"secular\" was placed in the Preamble in 1976. The idea was older. Consider the following provisions of the Constitution of India:",
+   "ask": "How many of the above were already in force on 26 January 1950?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The duty of every citizen to promote harmony among all the people of India beyond their religious differences",
+     "truth": false,
+     "why": "This is Article 51A(e). The Fundamental Duties were added by the Forty-second Amendment of 1976, the same one that added the word \"secular\"."
+    },
+    {
+     "label": "2",
+     "text": "The freedom from being forced to pay a tax that is specially meant for the promotion of one religion",
+     "truth": true,
+     "why": "This is Article 27, a Fundamental Right from the beginning."
+    },
+    {
+     "label": "3",
+     "text": "The ban on religious instruction in an educational institution that is wholly maintained out of State funds",
+     "truth": true,
+     "why": "This is Article 28(1), also in Part III from the beginning."
+    },
+    {
+     "label": "4",
+     "text": "One general electoral roll for every constituency, from which nobody is left out only because of religion",
+     "truth": true,
+     "why": "This is Article 325. It leaves no room for separate rolls for the voters of one religion."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Part IVA, with Article 51A, was inserted by the Forty-second Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Part IVA and Article 51A(e)",
+    "quote": "to promote harmony and the spirit of common brotherhood amongst all the people of India transcending religious"
+   },
+   {
+    "claim": "No person can be compelled to pay such a tax.",
+    "basis": "Constitution of India (legislative.gov.in), Article 27",
+    "quote": "No person shall be compelled to pay any taxes, the proceeds of which are specifically appropriated"
+   },
+   {
+    "claim": "No religious instruction in institutions wholly maintained out of State funds.",
+    "basis": "Constitution of India (legislative.gov.in), Article 28(1)",
+    "quote": "No religious instruction shall be provided in any educational institution wholly maintained out of State funds"
+   },
+   {
+    "claim": "One general electoral roll for every territorial constituency.",
+    "basis": "Constitution of India (legislative.gov.in), Article 325",
+    "quote": "There shall be one general electoral roll for every territorial constituency"
+   },
+   {
+    "claim": "The words \"socialist\", \"secular\" and \"integrity\" were inserted in the Preamble by the Forty-second Amendment Act, 1976.",
+    "basis": "SCC Online on Dr Balram Singh v. Union of India (25 November 2024), https://www.scconline.com/blog/post/2024/11/25/socialist-secular-insertion-of-in-the-preamble-constitutional-amendment-challenge-sc-legal-news/"
+   },
+   {
+    "claim": "Chief Justice Sikri named the secular character of the Constitution among the basic features.",
+    "basis": "Kesavananda Bharati v. State of Kerala (1973), https://www.scobserver.in/wp-content/uploads/2024/03/Suprme-Court-Judgement_-Kesavananda-Bharati-v-State-of-Kerala-1973.pdf, Sikri C.J., paragraph 316"
+   }
+  ]
+ },
+ {
+  "id": "n5-103",
+  "round": 2,
+  "point": "5.4",
+  "plan": "p5-104",
+  "idea": "The Preamble names three kinds of justice, and the Constitution has rules for each: abolition of untouchability, one vote for every adult, no concentration of wealth.",
+  "note": "k5-3",
+  "asOf": "2026-12-26",
+  "stem": "The Preamble promises justice, \"social, economic and political\". Consider the following pairs:\n\n|  | Kind of justice | Provision of the Constitution that serves it most directly |\n| --- | --- | --- |\n| 1. | Social justice | Abolition of untouchability |\n| 2. | Political justice | Election of the Lok Sabha by adult suffrage |\n| 3. | Political justice | Equal pay for equal work for men and women |\n| 4. | Economic justice | No concentration of wealth to the common detriment |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1, 2 and 4 only",
+   "b": "1 and 3 only",
+   "c": "2 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Ask what the provision shares out more fairly: **respect and standing** in society, **income and wealth**, or **political power**.\n\n- **Pair 1: correct.** Article 17 ends a treatment of people as lower by birth.\n- **Pair 2: correct.** Under Article 326 neither property nor education counts for the right to vote. So rich and poor have the same share in political power.\n- **Pair 3: not correct.** Article 39(d) is about wages. It serves **economic** justice.\n- **Pair 4: correct.** Article 39(c) is about the ownership of wealth and of the means of production.\n\nArticle 38 takes up the same three words: the State is to strive for a social order in which this justice informs all the institutions of the national life.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "The Preamble promises justice, \"social, economic and political\". Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Social justice – Abolition of untouchability",
+     "truth": true,
+     "why": "Article 17 ends a treatment of people as lower by birth."
+    },
+    {
+     "label": "2",
+     "text": "Political justice – Election of the Lok Sabha by adult suffrage",
+     "truth": true,
+     "why": "Under Article 326 neither property nor education counts for the right to vote. So rich and poor have the same share in political power."
+    },
+    {
+     "label": "3",
+     "text": "Political justice – Equal pay for equal work for men and women",
+     "truth": false,
+     "why": "Article 39(d) is about wages. It serves **economic** justice."
+    },
+    {
+     "label": "4",
+     "text": "Economic justice – No concentration of wealth to the common detriment",
+     "truth": true,
+     "why": "Article 39(c) is about the ownership of wealth and of the means of production."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   },
+   "columns": [
+    "Kind of justice",
+    "Provision of the Constitution that serves it most directly"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Untouchability is abolished.",
+    "basis": "Constitution of India (legislative.gov.in), Article 17",
+    "quote": "is abolished and its practice in any form is forbidden"
+   },
+   {
+    "claim": "Elections to the Lok Sabha and the Legislative Assemblies are on the basis of adult suffrage.",
+    "basis": "Constitution of India (legislative.gov.in), Article 326",
+    "quote": "on the basis of adult suffrage"
+   },
+   {
+    "claim": "Equal pay for equal work.",
+    "basis": "Constitution of India (legislative.gov.in), Article 39(d)",
+    "quote": "that there is equal pay for equal work for both men and women"
+   },
+   {
+    "claim": "No concentration of wealth to the common detriment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 39(c)",
+    "quote": "does not result in the concentration of wealth and means of production to the common detriment"
+   },
+   {
+    "claim": "Article 38 repeats the three kinds of justice.",
+    "basis": "Constitution of India (legislative.gov.in), Article 38(1)",
+    "quote": "a social order in which justice, social, economic and political, shall inform all the institutions of the national life"
+   }
+  ]
+ },
+ {
+  "id": "n5-105",
+  "round": 2,
+  "point": "5.4",
+  "plan": "p5-107",
+  "idea": "Fraternity is the ideal that caste wounds most: Ambedkar called castes anti-national because they separate people in social life.",
+  "note": "k5-10",
+  "asOf": "2026-12-26",
+  "stem": "Speaking in the Constituent Assembly on 25 November 1949, Dr. B.R. Ambedkar called the castes \"anti-national\". What was his reason?",
+  "options": {
+   "a": "The leaders of the castes had worked with the British against the freedom movement.",
+   "b": "The voters of a caste would vote together and make strong governments impossible.",
+   "c": "The castes wanted to have separate laws, which one Constitution could not allow.",
+   "d": "They separate people in social life and create jealousy between caste and caste."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "He spoke about **fraternity**, which he explained as \"a sense of common brotherhood of all Indians\". Castes work against it: they bring about \"separation in social life\" and \"jealousy and antipathy between caste and caste\". People who live apart in this way are not yet **one nation** in the social sense.\n\nWhy it matters: \"Without fraternity equality and liberty will be no deeper than coats of paint.\" The Preamble joins the same two things. Fraternity is to assure the dignity of the individual **and** the unity and integrity of the Nation. The other options name dangers of a political or legal kind; he did not give them as his reason.",
+  "facts": [
+   {
+    "claim": "The castes are anti-national because they bring about separation in social life and because they generate jealousy and antipathy between caste and caste. Fraternity means a sense of common brotherhood of all Indians. Without fraternity equality and liberty will be no deeper than coats of paint.",
+    "basis": "Constituent Assembly Debates, 25 November 1949, https://www.constitutionofindia.net/debates/25-nov-1949/ (Dr. B.R. Ambedkar)"
+   },
+   {
+    "claim": "The Preamble names fraternity as assuring the dignity of the individual and the unity and integrity of the Nation.",
+    "basis": "Constitution of India (legislative.gov.in), Preamble",
+    "quote": "assuring the dignity of the individual and the"
+   }
+  ]
+ }
+]

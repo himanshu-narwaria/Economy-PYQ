@@ -1,0 +1,1866 @@
+[
+ {
+  "id": "n21-1",
+  "point": "21.1",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Chairperson and Members of the Lokpal, consider the following statements:\n\n1. The President can remove a Member for misbehaviour only after an inquiry by the Supreme Court, on a reference that starts with a petition signed by at least one hundred Members of Parliament.\n\n2. A Member who completes his term may be appointed as a Member for a second term.\n\n3. The administrative expenses of the Lokpal are charged on the Consolidated Fund of India.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Parliament gave this statutory body the kind of protection that the Constitution gives to the **Union Public Service Commission**: removal through the Supreme Court and money outside the vote.\n\n- **Statement 1: correct.** Section 37 of the Act of 2013 needs the **petition, the reference and the inquiry** before the President can act.\n- **Statement 2: not correct.** Section 8 bars **reappointment** as Chairperson or Member. A Member can still become Chairperson if his total time does not pass five years.\n- **Statement 3: correct.** Section 13 says so, and it includes the salaries of the Chairperson and the Members.\n\nNo such petition by Members of Parliament is needed for a member of a Public Service Commission.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Chairperson and Members of the Lokpal, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The President can remove a Member for misbehaviour only after an inquiry by the Supreme Court, on a reference that starts with a petition signed by at least one hundred Members of Parliament.",
+     "truth": true,
+     "why": "Section 37 of the Act of 2013 needs the **petition, the reference and the inquiry** before the President can act."
+    },
+    {
+     "label": "2",
+     "text": "A Member who completes his term may be appointed as a Member for a second term.",
+     "truth": false,
+     "why": "Section 8 bars **reappointment** as Chairperson or Member. A Member can still become Chairperson if his total time does not pass five years."
+    },
+    {
+     "label": "3",
+     "text": "The administrative expenses of the Lokpal are charged on the Consolidated Fund of India.",
+     "truth": true,
+     "why": "Section 13 says so, and it includes the salaries of the Chairperson and the Members."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Removal by the President on grounds of misbehaviour after the Supreme Court, on a reference by the President on a petition signed by at least one hundred Members of Parliament, has held an inquiry.",
+    "basis": "Lokpal and Lokayuktas Act, 2013 (India Code, https://indiacode.gov.in/items/15f6da06-72aa-4959-8a6c-e0490a72122c), section 37(2)"
+   },
+   {
+    "claim": "On ceasing to hold office they are ineligible for reappointment as Chairperson or Member; a Member may be appointed Chairperson if the total tenure does not exceed five years.",
+    "basis": "Lokpal and Lokayuktas Act, 2013 (India Code, https://indiacode.gov.in/items/15f6da06-72aa-4959-8a6c-e0490a72122c), section 8"
+   },
+   {
+    "claim": "The administrative expenses are charged upon the Consolidated Fund of India.",
+    "basis": "Lokpal and Lokayuktas Act, 2013 (India Code, https://indiacode.gov.in/items/15f6da06-72aa-4959-8a6c-e0490a72122c), section 13"
+   },
+   {
+    "claim": "For a member of a Public Service Commission only a reference by the President is needed.",
+    "basis": "Constitution of India (legislative.gov.in), Article 317(1)",
+    "quote": "Supreme Court, on reference being made to it by the President, has, on inquiry"
+   }
+  ]
+ },
+ {
+  "id": "n21-2",
+  "point": "21.1",
+  "asOf": "2026-12-26",
+  "stem": "Four complaints of corruption reach the Lokpal in the same week. None of the persons complained against is working for a State Government, except where this is stated:\n\n1. Against a retired Group 'A' officer of the Central Government, about a contract he signed in office two years ago\n\n2. Against a former Union Minister, about an offence said to have been committed ten years ago\n\n3. Against a Minister of a State Government, about a purchase by his department last year\n\n4. Against a manager employed by a company controlled by the Central Government, about a payment taken last year\n\nWhich of the above are complaints that the Lokpal can inquire into under the Act of 2013?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Ask two things: does the person belong to the **Union side**, and is the complaint made **within seven years**?\n\n- **Item 1: the Lokpal can inquire.** Section 14 covers officers who are serving **or have served** in connection with the affairs of the Union.\n- **Item 2: the Lokpal cannot inquire.** A former Minister is covered, but the complaint is too late. Section 53 sets a limit of **seven years** from the date of the alleged offence.\n- **Item 3: the Lokpal cannot inquire.** Section 14 lists Ministers **of the Union**. For its own public servants each State is to set up a Lokayukta by its own law (section 63).\n- **Item 4: the Lokpal can inquire.** Section 14(1)(f) covers officers and employees of bodies and companies that the Central Government finances or controls.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Four complaints of corruption reach the Lokpal in the same week. None of the persons complained against is working for a State Government, except where this is stated:",
+   "ask": "Which of the above are complaints that the Lokpal can inquire into under the Act of 2013?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Against a retired Group 'A' officer of the Central Government, about a contract he signed in office two years ago",
+     "truth": true,
+     "why": "Section 14 covers officers who are serving **or have served** in connection with the affairs of the Union."
+    },
+    {
+     "label": "2",
+     "text": "Against a former Union Minister, about an offence said to have been committed ten years ago",
+     "truth": false,
+     "why": "A former Minister is covered, but the complaint is too late. Section 53 sets a limit of **seven years** from the date of the alleged offence."
+    },
+    {
+     "label": "3",
+     "text": "Against a Minister of a State Government, about a purchase by his department last year",
+     "truth": false,
+     "why": "Section 14 lists Ministers **of the Union**. For its own public servants each State is to set up a Lokayukta by its own law (section 63)."
+    },
+    {
+     "label": "4",
+     "text": "Against a manager employed by a company controlled by the Central Government, about a payment taken last year",
+     "truth": true,
+     "why": "Section 14(1)(f) covers officers and employees of bodies and companies that the Central Government finances or controls."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Jurisdiction over Union Ministers, Members of Parliament, officers of Groups A to D serving or having served the Union, and officers and employees of bodies, companies and societies financed or controlled by the Central Government.",
+    "basis": "Lokpal and Lokayuktas Act, 2013 (India Code, https://indiacode.gov.in/items/15f6da06-72aa-4959-8a6c-e0490a72122c), section 14(1)"
+   },
+   {
+    "claim": "No inquiry if the complaint is made after seven years from the date of the alleged offence.",
+    "basis": "Lokpal and Lokayuktas Act, 2013 (India Code, https://indiacode.gov.in/items/15f6da06-72aa-4959-8a6c-e0490a72122c), section 53"
+   },
+   {
+    "claim": "Every State is to establish a Lokayukta by law for complaints of corruption against certain public functionaries.",
+    "basis": "Lokpal and Lokayuktas Act, 2013 (India Code, https://indiacode.gov.in/items/15f6da06-72aa-4959-8a6c-e0490a72122c), section 63"
+   }
+  ]
+ },
+ {
+  "id": "n21-3",
+  "point": "21.2",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Central Bureau of Investigation (CBI), consider the following statements:\n\n1. The Central Vigilance Commission has superintendence over it in the investigation of offences under the Prevention of Corruption Act, 1988.\n\n2. Under its parent Act, its members cannot use their powers in an area of a State, other than a railway area, without the consent of the State Government.\n\n3. Its Director holds office for at least two years, and extensions can take the total to five years at the most.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The CBI has **no Act of its own**. It was set up by a resolution of 1963 and takes its powers from the Act of 1946.\n\n- **Statement 1: correct.** Section 4(1) of the Delhi Special Police Establishment Act, 1946 says so. In **all other matters** superintendence is with the Central Government.\n- **Statement 2: correct.** Section 6 of the Act of 1946 requires the consent. Police is a State subject, so the Union's police cannot simply walk in.\n- **Statement 3: correct.** Section 4B, as amended in **2021**, allows extensions of up to one year at a time, on the recommendation of the selection committee.\n\nThe need for consent does not bind the courts: the **Supreme Court or a High Court** can order the CBI to investigate in any State without it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Central Bureau of Investigation (CBI), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Central Vigilance Commission has superintendence over it in the investigation of offences under the Prevention of Corruption Act, 1988.",
+     "truth": true,
+     "why": "Section 4(1) of the Delhi Special Police Establishment Act, 1946 says so. In **all other matters** superintendence is with the Central Government."
+    },
+    {
+     "label": "2",
+     "text": "Under its parent Act, its members cannot use their powers in an area of a State, other than a railway area, without the consent of the State Government.",
+     "truth": true,
+     "why": "Section 6 of the Act of 1946 requires the consent. Police is a State subject, so the Union's police cannot simply walk in."
+    },
+    {
+     "label": "3",
+     "text": "Its Director holds office for at least two years, and extensions can take the total to five years at the most.",
+     "truth": true,
+     "why": "Section 4B, as amended in **2021**, allows extensions of up to one year at a time, on the recommendation of the selection committee."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Superintendence in cases under the Prevention of Corruption Act vests in the Central Vigilance Commission; in all other matters in the Central Government.",
+    "basis": "Delhi Special Police Establishment Act, 1946 (India Code, https://indiacode.gov.in/items/15d1c8e3-51b1-437b-8da8-5bf0c8dc111a), section 4"
+   },
+   {
+    "claim": "Consent of the State Government is needed for powers in a State, not being a Union Territory or railway area.",
+    "basis": "Delhi Special Police Establishment Act, 1946 (India Code, https://indiacode.gov.in/items/15d1c8e3-51b1-437b-8da8-5bf0c8dc111a), section 6"
+   },
+   {
+    "claim": "Director: not less than two years; extensions of up to one year at a time; not beyond five years in total.",
+    "basis": "Delhi Special Police Establishment Act, 1946 (India Code, https://indiacode.gov.in/items/15d1c8e3-51b1-437b-8da8-5bf0c8dc111a), section 4B(1) with provisos"
+   },
+   {
+    "claim": "Set up by a resolution of 1 April 1963; it derives its power to investigate from the Act of 1946.",
+    "basis": "Central Bureau of Investigation, https://cbi.gov.in/about-us"
+   },
+   {
+    "claim": "The Supreme Court and the High Courts can order the CBI to investigate anywhere in the country without the consent of the State.",
+    "basis": "Central Bureau of Investigation, questions and answers, https://cbi.gov.in/faq"
+   }
+  ]
+ },
+ {
+  "id": "n21-4",
+  "point": "21.3",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the National Investigation Agency (NIA), consider the following statements:\n\n1. The Central Government can direct it to investigate a scheduled offence only if the State Government concerned agrees.\n\n2. After the Central Government gives it a case, the State police may carry on their own investigation of the same offence.\n\n3. The Central Government can direct it to investigate a scheduled offence committed outside India.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The NIA Act gives the first word to the **Central Government**; the State's duty is to report, to assist and to step aside.\n\n- **Statement 1: not correct.** Section 6(5) of the Act of 2008 lets the Central Government direct it **on its own motion**. The consent rule belongs to the CBI, not to the NIA.\n- **Statement 2: not correct.** Section 6(6) says that the State Government and its police \"shall not proceed with the investigation\" and must hand over the papers.\n- **Statement 3: correct.** Section 6(8), added in **2019**, allows this where the Act extends to that offence. The Special Court at New Delhi has jurisdiction.\n\nThe State police are not idle before that: till the Agency takes up the case, the officer in charge of the police station must continue the investigation (section 6(7)).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the National Investigation Agency (NIA), consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Central Government can direct it to investigate a scheduled offence only if the State Government concerned agrees.",
+     "truth": false,
+     "why": "Section 6(5) of the Act of 2008 lets the Central Government direct it **on its own motion**. The consent rule belongs to the CBI, not to the NIA."
+    },
+    {
+     "label": "2",
+     "text": "After the Central Government gives it a case, the State police may carry on their own investigation of the same offence.",
+     "truth": false,
+     "why": "Section 6(6) says that the State Government and its police \"shall not proceed with the investigation\" and must hand over the papers."
+    },
+    {
+     "label": "3",
+     "text": "The Central Government can direct it to investigate a scheduled offence committed outside India.",
+     "truth": true,
+     "why": "Section 6(8), added in **2019**, allows this where the Act extends to that offence. The Special Court at New Delhi has jurisdiction."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Central Government may direct the Agency suo motu.",
+    "basis": "National Investigation Agency Act, 2008 (India Code, https://indiacode.gov.in/items/4bdc7685-15f7-4a59-b450-2cd286416959), section 6(5)"
+   },
+   {
+    "claim": "After a direction the State Government and its police shall not proceed with the investigation.",
+    "basis": "National Investigation Agency Act, 2008 (India Code, https://indiacode.gov.in/items/4bdc7685-15f7-4a59-b450-2cd286416959), section 6(6)"
+   },
+   {
+    "claim": "Scheduled offences outside India; Special Court at New Delhi.",
+    "basis": "National Investigation Agency Act, 2008 (India Code, https://indiacode.gov.in/items/4bdc7685-15f7-4a59-b450-2cd286416959), section 6(8) and (9), inserted by Act 16 of 2019"
+   },
+   {
+    "claim": "Till the Agency takes up the case, the officer-in-charge of the police station continues.",
+    "basis": "National Investigation Agency Act, 2008 (India Code, https://indiacode.gov.in/items/4bdc7685-15f7-4a59-b450-2cd286416959), section 6(7)"
+   },
+   {
+    "claim": "The CBI needs the consent of the State.",
+    "basis": "Delhi Special Police Establishment Act, 1946 (India Code, https://indiacode.gov.in/items/15d1c8e3-51b1-437b-8da8-5bf0c8dc111a), section 6"
+   }
+  ]
+ },
+ {
+  "id": "n21-5",
+  "point": "21.3",
+  "asOf": "2026-12-26",
+  "stem": "A police station in a State records information about an offence that is listed in the Schedule to the National Investigation Agency Act, 2008. The report is sent on as the Act requires. Who then decides whether it is a fit case for the National Investigation Agency (NIA)?",
+  "options": {
+   "a": "The Director-General of the NIA, after a preliminary inquiry at the place of the offence",
+   "b": "The Central Government, within fifteen days of receiving the report from the State",
+   "c": "The State Government, because police and public order are subjects in the State List",
+   "d": "The Special Court designated for the area, on an application by the NIA"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The report travels **police station, State Government, Central Government**. The Central Government then has **fifteen days** to decide two things: is it a scheduled offence, and is it grave enough for the Agency (section 6(3)).\n\n- **(a)** The Agency investigates when it is directed to. It does not choose its cases.\n- **(c)** The State Government must forward the report as quickly as possible. The Act gives the decision to the Central Government.\n- **(d)** The Special Court tries the case; it does not allot the investigation.",
+  "facts": [
+   {
+    "claim": "The officer-in-charge forwards the report to the State Government, and the State Government to the Central Government.",
+    "basis": "National Investigation Agency Act, 2008 (India Code, https://indiacode.gov.in/items/4bdc7685-15f7-4a59-b450-2cd286416959), section 6(1) and (2)"
+   },
+   {
+    "claim": "The Central Government determines within fifteen days from the receipt of the report whether it is a scheduled offence and a fit case.",
+    "basis": "National Investigation Agency Act, 2008 (India Code, https://indiacode.gov.in/items/4bdc7685-15f7-4a59-b450-2cd286416959), section 6(3)"
+   },
+   {
+    "claim": "The Central Government then directs the Agency to investigate.",
+    "basis": "National Investigation Agency Act, 2008 (India Code, https://indiacode.gov.in/items/4bdc7685-15f7-4a59-b450-2cd286416959), section 6(4)"
+   },
+   {
+    "claim": "Special Courts are for the trial of scheduled offences.",
+    "basis": "National Investigation Agency Act, 2008 (India Code, https://indiacode.gov.in/items/4bdc7685-15f7-4a59-b450-2cd286416959), section 11"
+   }
+  ]
+ },
+ {
+  "id": "n21-6",
+  "point": "21.4",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the composition of NITI Aayog as laid down in the Union Cabinet's resolution of 2015, consider the following statements:\n\n1. Its Regional Councils are permanent bodies, one for each zone of the country.\n\n2. The Prime Minister nominates up to four members of the Union Council of Ministers as its ex officio members.\n\n3. Its Governing Council consists of the Prime Minister and the Chief Ministers of the States, and leaves out the Lieutenant Governors.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "NITI Aayog stands on a **resolution of the Union Cabinet**, so its shape must be learnt from the resolution: the Prime Minister chairs it and also chooses its Vice-Chairperson, its Chief Executive Officer and its ex officio members.\n\n- **Statement 1: not correct.** They are formed for a **specified tenure**, to deal with an issue that affects more than one State or a region.\n- **Statement 2: correct.** The resolution sets a **maximum of four**. They sit in it by reason of their office as Ministers.\n- **Statement 3: not correct.** The Governing Council includes the Chief Ministers of all the States **and the Lieutenant Governors of the Union Territories**.\n\nDo not mix the Regional Councils with the Zonal Councils, which are **statutory** bodies under the States Reorganisation Act, 1956.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the composition of NITI Aayog as laid down in the Union Cabinet's resolution of 2015, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its Regional Councils are permanent bodies, one for each zone of the country.",
+     "truth": false,
+     "why": "They are formed for a **specified tenure**, to deal with an issue that affects more than one State or a region."
+    },
+    {
+     "label": "2",
+     "text": "The Prime Minister nominates up to four members of the Union Council of Ministers as its ex officio members.",
+     "truth": true,
+     "why": "The resolution sets a **maximum of four**. They sit in it by reason of their office as Ministers."
+    },
+    {
+     "label": "3",
+     "text": "Its Governing Council consists of the Prime Minister and the Chief Ministers of the States, and leaves out the Lieutenant Governors.",
+     "truth": false,
+     "why": "The Governing Council includes the Chief Ministers of all the States **and the Lieutenant Governors of the Union Territories**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Regional Councils are formed to address specific issues affecting more than one State or a region, for a specified tenure, and are convened by the Prime Minister.",
+    "basis": "Cabinet Secretariat resolution of 1 January 2015 (PIB, https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=114268)"
+   },
+   {
+    "claim": "Ex officio members: maximum of four members of the Union Council of Ministers nominated by the Prime Minister.",
+    "basis": "Cabinet Secretariat resolution of 1 January 2015 (PIB, https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=114268)"
+   },
+   {
+    "claim": "The Governing Council comprises the Chief Ministers of all the States and the Lieutenant Governors of the Union Territories.",
+    "basis": "Cabinet Secretariat resolution of 1 January 2015 (PIB, https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=114268)"
+   },
+   {
+    "claim": "Zonal Councils are set up by the States Reorganisation Act, 1956.",
+    "basis": "States Reorganisation Act, 1956 (India Code, https://indiacode.gov.in/items/7ac874a6-3ddb-4ed6-abdb-ceebbaa0014a), section 15"
+   }
+  ]
+ },
+ {
+  "id": "n21-7",
+  "point": "21.5",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the working of the Law Commission of India, consider the following statements:\n\n1. It can take up a subject for study on its own, without a reference from the Government.\n\n2. It submits its final reports to the two Houses of Parliament.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Law Commission **advises the Government**. It does not make law, and its report goes to the Government, not straight to Parliament.\n\n- **Statement 1: correct.** It works mostly on references from the Central Government, the Supreme Court and the High Courts, but at times it starts a study **suo motu**, which means on its own.\n- **Statement 2: not correct.** The final report goes to the **Central Government** for consideration. The Government decides whether to bring a Bill.\n\nEach Commission is appointed for a term of three years. **What changed after the book:** the 23rd Commission has the term from September 2024 to August 2027.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the working of the Law Commission of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It can take up a subject for study on its own, without a reference from the Government.",
+     "truth": true,
+     "why": "It works mostly on references from the Central Government, the Supreme Court and the High Courts, but at times it starts a study **suo motu**, which means on its own."
+    },
+    {
+     "label": "2",
+     "text": "It submits its final reports to the two Houses of Parliament.",
+     "truth": false,
+     "why": "The final report goes to the **Central Government** for consideration. The Government decides whether to bring a Bill."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "References come from the Central Government, the Supreme Court and the High Courts; at times it initiates studies suo motu; the final report is submitted to the Central Government.",
+    "basis": "Law Commission of India, https://lawcommissionofindia.nic.in/function-of-department/"
+   },
+   {
+    "claim": "Each Commission has had a three-year term with definite terms of reference.",
+    "basis": "Law Commission of India, https://lawcommissionofindia.nic.in/post-independence-developments/"
+   },
+   {
+    "claim": "The 23rd Commission: 1 September 2024 to 31 August 2027.",
+    "basis": "LiveLaw, https://www.livelaw.in/top-stories/justice-dinesh-maheshwari-chairperson-23rd-law-commission-of-india-289455"
+   }
+  ]
+ },
+ {
+  "id": "n21-8",
+  "point": "21.6",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Home Guards in India, consider the following statements:\n\n1. The Central Government bears the whole of the expenditure on them.\n\n2. The Union Ministry of Home Affairs frames the policy on their role, raising and training.\n\n3. After the war with China in 1962, the Centre advised the States to merge their volunteer bodies into one uniform force.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There is only one correct statement.",
+   "c": "There are two correct statements, that are statements 1 and 2.",
+   "d": "There are two correct statements, that are statements 2 and 3."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "**Policy from the Centre, law and force from the States, cost shared.**\n\n- **Statement 1: not correct.** The cost is **shared**. In general the Centre repays 25% of it and the State bears 75%.\n- **Statement 2: correct.** The Ministry frames the policy, but the force itself is raised under the Home Guards Acts and Rules of the **States and Union Territories**.\n- **Statement 3: correct.** Until then several States had voluntary forces of their own, which followed the first one, raised in December 1946.\n\nFor the North-Eastern States, except Assam, the cost is shared half and half.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Home Guards in India, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Central Government bears the whole of the expenditure on them.",
+     "truth": false,
+     "why": "The cost is **shared**. In general the Centre repays 25% of it and the State bears 75%."
+    },
+    {
+     "label": "2",
+     "text": "The Union Ministry of Home Affairs frames the policy on their role, raising and training.",
+     "truth": true,
+     "why": "The Ministry frames the policy, but the force itself is raised under the Home Guards Acts and Rules of the **States and Union Territories**."
+    },
+    {
+     "label": "3",
+     "text": "After the war with China in 1962, the Centre advised the States to merge their volunteer bodies into one uniform force.",
+     "truth": true,
+     "why": "Until then several States had voluntary forces of their own, which followed the first one, raised in December 1946."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "count": 1
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "count": 2
+    },
+    "d": {
+     "2": true,
+     "3": true,
+     "count": 2
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Expenditure is generally shared 25% by the Centre and 75% by the State, on reimbursement basis; 50:50 for the North-Eastern States except Assam.",
+    "basis": "Directorate General Fire Services, Civil Defence and Home Guards, About Home Guards (copy kept by the Internet Archive), https://web.archive.org/web/2024/https://dgfscdhg.gov.in/about-homeguard"
+   },
+   {
+    "claim": "The Ministry of Home Affairs formulates the policy on role, raising, training, equipping and establishment; they are raised under the Home Guards Act and Rules of the States and Union Territories.",
+    "basis": "Directorate General Fire Services, Civil Defence and Home Guards, About Home Guards (copy kept by the Internet Archive), https://web.archive.org/web/2024/https://dgfscdhg.gov.in/about-homeguard"
+   },
+   {
+    "claim": "First raised in December 1946; after the Chinese aggression in 1962 the Centre advised the States and Union Territories to merge their voluntary organisations into one uniform voluntary force.",
+    "basis": "Directorate General Fire Services, Civil Defence and Home Guards, About Home Guards (copy kept by the Internet Archive), https://web.archive.org/web/2024/https://dgfscdhg.gov.in/about-homeguard"
+   }
+  ]
+ },
+ {
+  "id": "n21-9",
+  "point": "21.8",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Central Consumer Protection Authority (CCPA), consider the following statements:\n\n1. It decides whether an individual consumer is to be paid compensation for defective goods.\n\n2. It can begin an inquiry into a violation of consumer rights without waiting for a complaint.\n\n3. An appeal against its order on a misleading advertisement goes to the National Commission.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act of 2019 has two arms: **Commissions that settle disputes** between a buyer and a seller, and an **Authority that polices the market**.\n\n- **Statement 1: not correct.** That is the work of the District, State and National **Commissions**. The Authority protects the rights of consumers **as a class** (section 18).\n- **Statement 2: correct.** Section 18(2)(a) lets it act **suo motu**, on a complaint, or on the directions of the Central Government.\n- **Statement 3: correct.** Under section 24, an order under section 20 or 21 can be challenged there within **thirty days**.\n\nThe Authority can also file a complaint before a Commission, or join a case that is going on there.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Central Consumer Protection Authority (CCPA), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It decides whether an individual consumer is to be paid compensation for defective goods.",
+     "truth": false,
+     "why": "That is the work of the District, State and National **Commissions**. The Authority protects the rights of consumers **as a class** (section 18)."
+    },
+    {
+     "label": "2",
+     "text": "It can begin an inquiry into a violation of consumer rights without waiting for a complaint.",
+     "truth": true,
+     "why": "Section 18(2)(a) lets it act **suo motu**, on a complaint, or on the directions of the Central Government."
+    },
+    {
+     "label": "3",
+     "text": "An appeal against its order on a misleading advertisement goes to the National Commission.",
+     "truth": true,
+     "why": "Under section 24, an order under section 20 or 21 can be challenged there within **thirty days**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Authority protects, promotes and enforces the rights of consumers as a class; it may inquire suo motu, on a complaint or on directions of the Central Government; it may file complaints and intervene before the Commissions.",
+    "basis": "Consumer Protection Act, 2019 (India Code, https://indiacode.gov.in/items/1b6c1754-47b1-411e-9607-1712a9caf368), section 18"
+   },
+   {
+    "claim": "Section 21 deals with false or misleading advertisements; appeals from orders under sections 20 and 21 go to the National Commission within thirty days.",
+    "basis": "Consumer Protection Act, 2019 (India Code, https://indiacode.gov.in/items/1b6c1754-47b1-411e-9607-1712a9caf368), sections 21 and 24"
+   },
+   {
+    "claim": "A District Commission may order compensation to the consumer.",
+    "basis": "Consumer Protection Act, 2019 (India Code, https://indiacode.gov.in/items/1b6c1754-47b1-411e-9607-1712a9caf368), section 39"
+   }
+  ]
+ },
+ {
+  "id": "n21-10",
+  "point": "21.8",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Consumer Disputes Redressal Commissions under the Consumer Protection Act, 2019, consider the following statements:\n\n1. Which Commission hears a complaint depends on the amount of compensation that the consumer claims.\n\n2. A consumer can file a complaint in the District Commission of the place where he lives.\n\n3. An appeal against an order of the National Commission on a complaint filed directly before it lies to the High Court.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Under the Act of 2019 the consumer can go to the Commission **near his home**, and the limit is measured by **what he paid**.\n\n- **Statement 1: not correct.** It depends on the **price paid** for the goods or services (sections 34, 47 and 58). The compensation claimed does not count.\n- **Statement 2: correct.** Section 34(2)(d) allows it where the complainant resides or personally works for gain, if the price paid is within the limit of that Commission.\n- **Statement 3: not correct.** Section 67 sends this appeal to the **Supreme Court**, within thirty days.\n\nLimits since December 2021: District up to ₹50 lakh, State above that and up to ₹2 crore, National above ₹2 crore.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Consumer Disputes Redressal Commissions under the Consumer Protection Act, 2019, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Which Commission hears a complaint depends on the amount of compensation that the consumer claims.",
+     "truth": false,
+     "why": "It depends on the **price paid** for the goods or services (sections 34, 47 and 58). The compensation claimed does not count."
+    },
+    {
+     "label": "2",
+     "text": "A consumer can file a complaint in the District Commission of the place where he lives.",
+     "truth": true,
+     "why": "Section 34(2)(d) allows it where the complainant resides or personally works for gain, if the price paid is within the limit of that Commission."
+    },
+    {
+     "label": "3",
+     "text": "An appeal against an order of the National Commission on a complaint filed directly before it lies to the High Court.",
+     "truth": false,
+     "why": "Section 67 sends this appeal to the **Supreme Court**, within thirty days."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Jurisdiction rests on the value of the goods or services paid as consideration.",
+    "basis": "Consumer Protection Act, 2019 (India Code, https://indiacode.gov.in/items/1b6c1754-47b1-411e-9607-1712a9caf368), sections 34(1), 47 and 58(1)"
+   },
+   {
+    "claim": "A complaint may be filed where the complainant resides or personally works for gain.",
+    "basis": "Consumer Protection Act, 2019 (India Code, https://indiacode.gov.in/items/1b6c1754-47b1-411e-9607-1712a9caf368), section 34(2)(d)"
+   },
+   {
+    "claim": "Appeal from original orders of the National Commission to the Supreme Court within thirty days.",
+    "basis": "Consumer Protection Act, 2019 (India Code, https://indiacode.gov.in/items/1b6c1754-47b1-411e-9607-1712a9caf368), section 67"
+   },
+   {
+    "claim": "Limits of 2021: up to 50 lakh, 50 lakh to 2 crore, above 2 crore rupees.",
+    "basis": "PIB, https://www.pib.gov.in/PressReleasePage.aspx?PRID=1786342"
+   }
+  ]
+ },
+ {
+  "id": "n21-101",
+  "round": 2,
+  "point": "21.1",
+  "plan": "p21-105",
+  "idea": "The Lokpal needs the consent of a State only where the person now serves that State; for a private bribe giver or a Union Minister it needs none.",
+  "note": "k21-5",
+  "asOf": "2026-12-26",
+  "stem": "The Lokpal gets complaints of corruption against the following persons:\n\n1. An officer who served in a Union Ministry until last year and now works under a State Government, about a bribe he took in the Ministry\n\n2. A private contractor who paid a bribe to an officer of a Union Ministry\n\n3. A Union Minister, about a bribe for the contract of a road in his home State\n\n4. An officer of a State Government who helped an officer of the Union to take a bribe\n\nWhich of the above need the consent of the State Government before the Lokpal can act against them?",
+  "options": {
+   "a": "1 and 4 only",
+   "b": "1, 3 and 4 only",
+   "c": "2 and 4 only",
+   "d": "1 and 2 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Lokpal is a body for public servants of the **Union**. When a person **serves a State at present**, the law protects the federal balance: the **State Government** has to agree first.\n\n- **Person 1: consent needed.** He is now working for the State, so the Act asks for its consent.\n- **Person 2: no consent needed.** The Act reaches bribe givers too, and asks for no consent here.\n- **Person 3: no consent needed.** What counts is the office he holds, not the place of the road.\n- **Person 4: consent needed.** He can be brought in as a helper, but only with the consent of his State.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Lokpal gets complaints of corruption against the following persons:",
+   "ask": "Which of the above need the consent of the State Government before the Lokpal can act against them?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An officer who served in a Union Ministry until last year and now works under a State Government, about a bribe he took in the Ministry",
+     "truth": true,
+     "why": "He is now working for the State, so the Act asks for its consent."
+    },
+    {
+     "label": "2",
+     "text": "A private contractor who paid a bribe to an officer of a Union Ministry",
+     "truth": false,
+     "why": "The Act reaches bribe givers too, and asks for no consent here."
+    },
+    {
+     "label": "3",
+     "text": "A Union Minister, about a bribe for the contract of a road in his home State",
+     "truth": false,
+     "why": "What counts is the office he holds, not the place of the road."
+    },
+    {
+     "label": "4",
+     "text": "An officer of a State Government who helped an officer of the Union to take a bribe",
+     "truth": true,
+     "why": "He can be brought in as a helper, but only with the consent of his State."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Officers who served the Union but now work for a State: only after the consent of the State Government",
+    "basis": "Lokpal and Lokayuktas Act, 2013 (India Code, https://indiacode.gov.in/items/15f6da06-72aa-4959-8a6c-e0490a72122c), section 14(1)(f), proviso"
+   },
+   {
+    "claim": "Other persons who abet, give or take bribes can be covered; a person serving a State only with the consent of the State Government",
+    "basis": "Lokpal and Lokayuktas Act, 2013 (India Code, https://indiacode.gov.in/items/15f6da06-72aa-4959-8a6c-e0490a72122c), section 14(3)"
+   },
+   {
+    "claim": "Union Ministers",
+    "basis": "Lokpal and Lokayuktas Act, 2013 (India Code, https://indiacode.gov.in/items/15f6da06-72aa-4959-8a6c-e0490a72122c), section 14(1)(b)"
+   }
+  ]
+ },
+ {
+  "id": "n21-102",
+  "round": 2,
+  "point": "21.2",
+  "plan": "p21-107",
+  "idea": "The CBI enters a State in two steps, an order of the Union Government and the consent of the State; the Constitution knows the same condition for a police force in another State.",
+  "note": "k21-2",
+  "asOf": "2026-12-26",
+  "stem": "The Central Bureau of Investigation (CBI) has its police powers from the Delhi Special Police Establishment Act, 1946. With reference to its work in the States, consider the following statements:\n\n1. Parliament has to pass a separate law for each State in which the CBI is to work.\n\n2. The Union Government extends the powers of the CBI to an area in a State by an order.\n\n3. The idea that a State has to consent to police from outside comes from this Act; the Constitution contains nothing like it.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There is only one correct statement.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There are two correct statements, that are statements 2 and 3.",
+   "d": "All three statements are correct."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "\"Police\" is in the **State List**. So, as a rule, a police force of the Union needs **two steps** to work in a State: an **order of the Union Government** and the **consent of the State**.\n\n- **Statement 1: not correct.** The Act of 1946 is enough. Its section 5 leaves the extension to the Union Government.\n- **Statement 2: correct.** Section 5 says so. As a rule the State has to consent as well (section 6).\n- **Statement 3: not correct.** Entry 80 of the Union List lets police powers be extended to another State, but not without the consent of that State.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Central Bureau of Investigation (CBI) has its police powers from the Delhi Special Police Establishment Act, 1946. With reference to its work in the States, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Parliament has to pass a separate law for each State in which the CBI is to work.",
+     "truth": false,
+     "why": "The Act of 1946 is enough. Its section 5 leaves the extension to the Union Government."
+    },
+    {
+     "label": "2",
+     "text": "The Union Government extends the powers of the CBI to an area in a State by an order.",
+     "truth": true,
+     "why": "Section 5 says so. As a rule the State has to consent as well (section 6)."
+    },
+    {
+     "label": "3",
+     "text": "The idea that a State has to consent to police from outside comes from this Act; the Constitution contains nothing like it.",
+     "truth": false,
+     "why": "Entry 80 of the Union List lets police powers be extended to another State, but not without the consent of that State."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "2": true,
+     "3": true,
+     "count": 2
+    },
+    "d": {
+     "count": 3
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Union Government may by order extend the powers to any area in a State",
+    "basis": "Delhi Special Police Establishment Act, 1946 (India Code, https://indiacode.gov.in/items/15d1c8e3-51b1-437b-8da8-5bf0c8dc111a), section 5(1)"
+   },
+   {
+    "claim": "Consent of the Government of the State, except in a railway area",
+    "basis": "Delhi Special Police Establishment Act, 1946 (India Code, https://indiacode.gov.in/items/15d1c8e3-51b1-437b-8da8-5bf0c8dc111a), section 6"
+   },
+   {
+    "claim": "Police of one State in another State only with its consent",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, Union List, entry 80",
+    "quote": "without the consent of the Government of the State in which such area is"
+   }
+  ]
+ },
+ {
+  "id": "n21-104",
+  "round": 2,
+  "point": "21.8",
+  "plan": "p21-110",
+  "idea": "Not only the buyer can complain to a District Commission: a consumer association, the Government and a user with the consent of the buyer can do so too, a mere onlooker cannot.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "A District Consumer Commission receives complaints from the following under the Consumer Protection Act, 2019:\n\n1. A person who saw unsafe toys in a shop but bought nothing\n\n2. A registered consumer association, for a buyer who is not its member\n\n3. The State Government\n\n4. A daughter who uses the phone that her father has bought for her\n\nWhich of the above can file a complaint about goods before the Commission?",
+  "options": {
+   "a": "1, 2 and 4 only",
+   "b": "2 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Commission settles the dispute of a **consumer**. But a single buyer is often weak, so the Act also opens the door to **associations** and to the **Government**.\n\n- **Person 1: cannot complain.** He is not a consumer of these goods. But he can write to the District Collector or to the Central Consumer Protection Authority.\n- **Person 2: can complain.** The Act says that it does not matter if the buyer is a member.\n- **Person 3: can complain.** The Act names the Central and the State Governments among those who may complain.\n- **Person 4: can complain.** A person who uses the goods with the approval of the buyer is a consumer too.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A District Consumer Commission receives complaints from the following under the Consumer Protection Act, 2019:",
+   "ask": "Which of the above can file a complaint about goods before the Commission?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A person who saw unsafe toys in a shop but bought nothing",
+     "truth": false,
+     "why": "He is not a consumer of these goods. But he can write to the District Collector or to the Central Consumer Protection Authority."
+    },
+    {
+     "label": "2",
+     "text": "A registered consumer association, for a buyer who is not its member",
+     "truth": true,
+     "why": "The Act says that it does not matter if the buyer is a member."
+    },
+    {
+     "label": "3",
+     "text": "The State Government",
+     "truth": true,
+     "why": "The Act names the Central and the State Governments among those who may complain."
+    },
+    {
+     "label": "4",
+     "text": "A daughter who uses the phone that her father has bought for her",
+     "truth": true,
+     "why": "A person who uses the goods with the approval of the buyer is a consumer too."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Who may file a complaint with a District Commission",
+    "basis": "Consumer Protection Act, 2019 (India Code, https://indiacode.gov.in/items/1b6c1754-47b1-411e-9607-1712a9caf368), section 35(1)"
+   },
+   {
+    "claim": "A consumer includes a user of the goods with the approval of the buyer",
+    "basis": "Consumer Protection Act, 2019 (India Code, https://indiacode.gov.in/items/1b6c1754-47b1-411e-9607-1712a9caf368), section 2(7)(i)"
+   },
+   {
+    "claim": "Complaints on matters that harm consumers as a class can go to the District Collector, the Commissioner of the regional office or the Central Authority",
+    "basis": "Consumer Protection Act, 2019 (India Code, https://indiacode.gov.in/items/1b6c1754-47b1-411e-9607-1712a9caf368), section 17"
+   }
+  ]
+ },
+ {
+  "id": "n21-105",
+  "round": 2,
+  "point": "21.1",
+  "plan": "p21-114",
+  "idea": "The competent authority to which the Lokpal turns follows the office: the House of the People for the Prime Minister, the Prime Minister for a Minister, the presiding officer for an ordinary member.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "After an investigation the Lokpal sends its findings to a \"competent authority\", which differs with the office of the person. Consider the following pairs:\n\n|  | Person | Competent authority under the Lokpal and Lokayuktas Act, 2013 |\n| --- | --- | --- |\n| 1. | The Prime Minister | The House of the People |\n| 2. | A Union Minister who is a member of the Council of States | The Chairman of the Council of States |\n| 3. | A member of the House of the People who is not a Minister | The Speaker |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Ask **to whom the person answers**. A Minister answers to the **Prime Minister**, whichever House he sits in. The Prime Minister himself has no superior in the Government, so it is the **House of the People**.\n\n- **Pair 1: correct.** The Council of Ministers is responsible to this House.\n- **Pair 2: not correct.** For every member of the Council of Ministers it is the Prime Minister.\n- **Pair 3: correct.** For members who are not Ministers it is the presiding officer of their House.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "After an investigation the Lokpal sends its findings to a \"competent authority\", which differs with the office of the person. Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Prime Minister – The House of the People",
+     "truth": true,
+     "why": "The Council of Ministers is responsible to this House."
+    },
+    {
+     "label": "2",
+     "text": "A Union Minister who is a member of the Council of States – The Chairman of the Council of States",
+     "truth": false,
+     "why": "For every member of the Council of Ministers it is the Prime Minister."
+    },
+    {
+     "label": "3",
+     "text": "A member of the House of the People who is not a Minister – The Speaker",
+     "truth": true,
+     "why": "For members who are not Ministers it is the presiding officer of their House."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   },
+   "columns": [
+    "Person",
+    "Competent authority under the Lokpal and Lokayuktas Act, 2013"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Competent authority for the Prime Minister, Ministers and members of Parliament",
+    "basis": "Lokpal and Lokayuktas Act, 2013 (India Code, https://indiacode.gov.in/items/15f6da06-72aa-4959-8a6c-e0490a72122c), section 2(1)(c)(i) to (iii)"
+   },
+   {
+    "claim": "A copy of the report with the findings goes to the competent authority",
+    "basis": "Lokpal and Lokayuktas Act, 2013 (India Code, https://indiacode.gov.in/items/15f6da06-72aa-4959-8a6c-e0490a72122c), section 24"
+   },
+   {
+    "claim": "Collective responsibility to the House of the People",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(3)",
+    "quote": "The Council of Ministers shall be collectively responsible to the House of the People"
+   }
+  ]
+ },
+ {
+  "id": "n21-108",
+  "round": 2,
+  "point": "21.4",
+  "plan": "p21-106",
+  "idea": "NITI Aayog plans from the village upwards, monitors and advises, but it does not hand out money to the States as the Planning Commission did.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the tasks of NITI Aayog, consider the following:\n\n1. Working out ways to make plans at the village level and to join them at higher levels of government\n\n2. Releasing Central assistance for the plans of the States\n\n3. Monitoring and evaluating the implementation of programmes\n\n4. Seeing to it that the interests of national security are part of economic policy, in areas referred to it\n\nWhich of the above does the Cabinet resolution of 2015 give to NITI Aayog?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2, 3 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "NITI Aayog is a **think tank**: it designs, advises and monitors. It does **not hand out plan money** to the States. This is a main difference from the earlier Planning Commission.\n\n- **Task 1: in the resolution.** The resolution puts it as making \"credible plans at the village level\".\n- **Task 2: not in the resolution.** The Department of Expenditure in the Ministry of Finance does this.\n- **Task 3: in the resolution.** The resolution asks it to do so actively.\n- **Task 4: in the resolution.** This is one of its tasks, but only where a matter is specially referred to it.\n\nAnother task in the resolution is to foster cooperative federalism, \"recognizing that strong States make a strong nation\".",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the tasks of NITI Aayog, consider the following:",
+   "ask": "Which of the above does the Cabinet resolution of 2015 give to NITI Aayog?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Working out ways to make plans at the village level and to join them at higher levels of government",
+     "truth": true,
+     "why": "The resolution puts it as making \"credible plans at the village level\"."
+    },
+    {
+     "label": "2",
+     "text": "Releasing Central assistance for the plans of the States",
+     "truth": false,
+     "why": "The Department of Expenditure in the Ministry of Finance does this."
+    },
+    {
+     "label": "3",
+     "text": "Monitoring and evaluating the implementation of programmes",
+     "truth": true,
+     "why": "The resolution asks it to do so actively."
+    },
+    {
+     "label": "4",
+     "text": "Seeing to it that the interests of national security are part of economic policy, in areas referred to it",
+     "truth": true,
+     "why": "This is one of its tasks, but only where a matter is specially referred to it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Plans at the village level aggregated at higher levels; monitoring and evaluation; national security in areas referred to it; strong States make a strong nation",
+    "basis": "Resolution of the Union Cabinet on NITI Aayog, 1 January 2015 (Press Information Bureau, https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=114268)"
+   },
+   {
+    "claim": "Release of Central assistance for the State's Annual Plan is a subject of the Department of Expenditure",
+    "basis": "Government of India (Allocation of Business) Rules, 1961 (Cabinet Secretariat, https://cabsec.gov.in/report_document/c7ba835d-385b-4a25-a0d2-8db9cbe670dc.pdf), Department of Expenditure, item 7"
+   }
+  ]
+ },
+ {
+  "id": "n21-111",
+  "round": 2,
+  "point": "21.8",
+  "plan": "p21-111",
+  "idea": "A Consumer Commission has teeth: its order is enforced like the decree of a court and disobedience can end in prison; a late complaint is not always lost.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "A District Consumer Commission orders a trader to pay money back to a consumer. With reference to the Consumer Protection Act, 2019, consider the following statements:\n\n1. The order is only advice, and the consumer has to file a civil suit to get his money.\n\n2. If the trader does not obey, the Commission itself can sentence him to prison.\n\n3. If the complaint had been filed after two years, the Commission would have had to reject it in every case.\n\nHow many of the above statements are correct?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Commission is made for a **quick and cheap remedy**, but its orders are not weak. It can **enforce** them and **punish** a person who does not obey.\n\n- **Statement 1: not correct.** The Commission enforces its order itself, like the decree of a court in a suit.\n- **Statement 2: correct.** For this offence it has the power of a Judicial Magistrate of the first class. The term is from one month to three years, and a fine is possible too.\n- **Statement 3: not correct.** Two years is the limit, but it can accept a late complaint if there was a sufficient cause. It must record its reasons.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A District Consumer Commission orders a trader to pay money back to a consumer. With reference to the Consumer Protection Act, 2019, consider the following statements:",
+   "ask": "How many of the above statements are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The order is only advice, and the consumer has to file a civil suit to get his money.",
+     "truth": false,
+     "why": "The Commission enforces its order itself, like the decree of a court in a suit."
+    },
+    {
+     "label": "2",
+     "text": "If the trader does not obey, the Commission itself can sentence him to prison.",
+     "truth": true,
+     "why": "For this offence it has the power of a Judicial Magistrate of the first class. The term is from one month to three years, and a fine is possible too."
+    },
+    {
+     "label": "3",
+     "text": "If the complaint had been filed after two years, the Commission would have had to reject it in every case.",
+     "truth": false,
+     "why": "Two years is the limit, but it can accept a late complaint if there was a sufficient cause. It must record its reasons."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Orders are enforced like a decree of a court",
+    "basis": "Consumer Protection Act, 2019 (India Code, https://indiacode.gov.in/items/1b6c1754-47b1-411e-9607-1712a9caf368), section 71"
+   },
+   {
+    "claim": "Prison from one month to three years, or fine, or both; power of a Judicial Magistrate of the first class",
+    "basis": "Consumer Protection Act, 2019 (India Code, https://indiacode.gov.in/items/1b6c1754-47b1-411e-9607-1712a9caf368), section 72"
+   },
+   {
+    "claim": "Two years; a later complaint for sufficient cause, with reasons recorded",
+    "basis": "Consumer Protection Act, 2019 (India Code, https://indiacode.gov.in/items/1b6c1754-47b1-411e-9607-1712a9caf368), section 69"
+   }
+  ]
+ },
+ {
+  "id": "n21-112",
+  "round": 2,
+  "point": "21.1",
+  "plan": "p21-103",
+  "idea": "The Lokpal gives the sanction to prosecute that otherwise belongs to the government, but it does not judge: a Special Court tries the case.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The Lokpal has had a complaint against a Joint Secretary of a Union Ministry investigated. The report says that he took a bribe. With reference to the Lokpal and Lokayuktas Act, 2013, consider the following statements:\n\n1. He can be prosecuted only if the Minister in charge of his Ministry gives the sanction.\n\n2. If the report convinces the Lokpal, it can declare him guilty and fix the punishment.\n\n3. The trial is held by a Special Court that the Central Government constitutes.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The key is the **sanction** to prosecute: in these cases the Government cannot protect its officer by refusing it. But the Lokpal stays on the side of the **prosecution**. The verdict is for a **court**.\n\n- **Statement 1: not correct.** In such cases the Lokpal itself has the power to give the sanction. It asks the Minister only for his comments.\n- **Statement 2: not correct.** The Lokpal is not a court. It can have a charge-sheet filed, or ask for departmental action against him.\n- **Statement 3: correct.** The Lokpal recommends how many such courts are needed.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Lokpal has had a complaint against a Joint Secretary of a Union Ministry investigated. The report says that he took a bribe. With reference to the Lokpal and Lokayuktas Act, 2013, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "He can be prosecuted only if the Minister in charge of his Ministry gives the sanction.",
+     "truth": false,
+     "why": "In such cases the Lokpal itself has the power to give the sanction. It asks the Minister only for his comments."
+    },
+    {
+     "label": "2",
+     "text": "If the report convinces the Lokpal, it can declare him guilty and fix the punishment.",
+     "truth": false,
+     "why": "The Lokpal is not a court. It can have a charge-sheet filed, or ask for departmental action against him."
+    },
+    {
+     "label": "3",
+     "text": "The trial is held by a Special Court that the Central Government constitutes.",
+     "truth": true,
+     "why": "The Lokpal recommends how many such courts are needed."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A bench of the Lokpal considers the report, gets the comments of the competent authority and may grant sanction or direct departmental proceedings",
+    "basis": "Lokpal and Lokayuktas Act, 2013 (India Code, https://indiacode.gov.in/items/15f6da06-72aa-4959-8a6c-e0490a72122c), section 20(7)"
+   },
+   {
+    "claim": "The Lokpal has the power to grant sanction for prosecution",
+    "basis": "Lokpal and Lokayuktas Act, 2013 (India Code, https://indiacode.gov.in/items/15f6da06-72aa-4959-8a6c-e0490a72122c), section 23(1)"
+   },
+   {
+    "claim": "Special Courts constituted by the Central Government, as recommended by the Lokpal",
+    "basis": "Lokpal and Lokayuktas Act, 2013 (India Code, https://indiacode.gov.in/items/15f6da06-72aa-4959-8a6c-e0490a72122c), section 35(1)"
+   }
+  ]
+ },
+ {
+  "id": "n21-113",
+  "round": 2,
+  "point": "21.3",
+  "plan": "p21-108",
+  "idea": "The State police are not out of a case of the National Investigation Agency: they go on until the Agency takes over, may be asked to join, and may even get the case back.",
+  "note": "k21-3",
+  "asOf": "2026-12-26",
+  "stem": "A police station records an offence that is listed in the Schedule of the National Investigation Agency Act, 2008, and sends its report on. With reference to what follows, consider the following statements:\n\n1. The police station has to stop its investigation while the Union Government decides if the Agency should take the case.\n\n2. After it has taken over, the Agency may ask the State Government to join in the investigation.\n\n3. With the previous approval of the Union Government, the Agency may hand the case over to the State.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act gives the Union the **choice of the case**, but it does not push the State aside. The State police **bridge the time** before the take-over, must **help** the Agency, and can **get the case back**.\n\n- **Statement 1: not correct.** It has the duty to go on until the Agency takes up the investigation. So no evidence is lost.\n- **Statement 2: correct.** The Act allows it where this is useful.\n- **Statement 3: correct.** The State then takes over the investigation and the trial.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A police station records an offence that is listed in the Schedule of the National Investigation Agency Act, 2008, and sends its report on. With reference to what follows, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The police station has to stop its investigation while the Union Government decides if the Agency should take the case.",
+     "truth": false,
+     "why": "It has the duty to go on until the Agency takes up the investigation. So no evidence is lost."
+    },
+    {
+     "label": "2",
+     "text": "After it has taken over, the Agency may ask the State Government to join in the investigation.",
+     "truth": true,
+     "why": "The Act allows it where this is useful."
+    },
+    {
+     "label": "3",
+     "text": "With the previous approval of the Union Government, the Agency may hand the case over to the State.",
+     "truth": true,
+     "why": "The State then takes over the investigation and the trial."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The police station continues until the Agency takes up the investigation",
+    "basis": "National Investigation Agency Act, 2008 (India Code, https://indiacode.gov.in/items/4bdc7685-15f7-4a59-b450-2cd286416959), section 6(7)"
+   },
+   {
+    "claim": "The Agency may ask the State Government to associate itself, or transfer the case with the previous approval of the Central Government",
+    "basis": "National Investigation Agency Act, 2008 (India Code, https://indiacode.gov.in/items/4bdc7685-15f7-4a59-b450-2cd286416959), section 7"
+   },
+   {
+    "claim": "The State Government gives all help to the Agency",
+    "basis": "National Investigation Agency Act, 2008 (India Code, https://indiacode.gov.in/items/4bdc7685-15f7-4a59-b450-2cd286416959), section 9"
+   }
+  ]
+ },
+ {
+  "id": "n21-601",
+  "round": 2,
+  "point": "21.4",
+  "plan": "p21-601",
+  "idea": "The Aspirational Districts Programme of NITI Aayog works in three ways: it brings existing Central and State schemes together in the most under-developed districts, makes officers of all levels work together, and lets the districts compete by a ranking of their progress.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Aspirational Districts Programme of NITI Aayog, consider the following statements:\n\n1. It is meant for the least developed districts of the country.\n\n2. Its ranking shows how much progress a district has made, and not how developed the district is.\n\n3. In the chosen districts it takes the place of the schemes of the Central Government and of the State.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "NITI Aayog describes the Programme with three words: **convergence** (of schemes), **collaboration** (of officers) and **competition** (among districts).\n\n- **Statement 1: correct.** NITI Aayog speaks of the \"most under-developed districts\".\n- **Statement 2: correct.** It is called the **delta ranking**. \"Delta\" stands for change: the ranking measures the progress of a district between two dates.\n- **Statement 3: not correct.** It brings these schemes together. NITI Aayog calls this \"convergence\".\n\nCollaboration means that officers of the Centre, officers of the State and the District Collector work together. The areas that count for the ranking include health and nutrition, education, and agriculture and water.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Aspirational Districts Programme of NITI Aayog, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is meant for the least developed districts of the country.",
+     "truth": true,
+     "why": "NITI Aayog speaks of the \"most under-developed districts\"."
+    },
+    {
+     "label": "2",
+     "text": "Its ranking shows how much progress a district has made, and not how developed the district is.",
+     "truth": true,
+     "why": "It is called the **delta ranking**. \"Delta\" stands for change: the ranking measures the progress of a district between two dates."
+    },
+    {
+     "label": "3",
+     "text": "In the chosen districts it takes the place of the schemes of the Central Government and of the State.",
+     "truth": false,
+     "why": "It brings these schemes together. NITI Aayog calls this \"convergence\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Programme aims to transform the most under-developed districts; convergence of Central and State schemes, collaboration of officers, competition through the delta ranking",
+    "basis": "NITI Aayog, home page, entry \"ADP/ABP\", https://www.niti.gov.in/"
+   },
+   {
+    "claim": "The delta ranking measures the incremental progress of the districts between two dates; health and nutrition, education, agriculture and water resources are among the areas",
+    "basis": "Press Information Bureau, 28 June 2018, https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1537036"
+   }
+  ]
+ },
+ {
+  "id": "n21-801",
+  "round": 2,
+  "point": "21.2",
+  "plan": "p21-802",
+  "idea": "When a State takes back its consent to the CBI, this works for the future only: inquiries already begun go on. For a Union territory no such consent is needed at all.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "A State had given the Central Bureau of Investigation (CBI) a general consent to work in its area. It now takes this consent back. The cases below are all of kinds for which the CBI has been given powers. No court has made an order about them, and the State agrees to none of them:\n\n1. A fraud in this State, which the CBI had begun to investigate before the consent was taken back\n\n2. A kidnapping in a village of this State, committed after the consent was taken back\n\n3. A theft in a Union territory\n\nWhich of the above may the CBI investigate under the Delhi Special Police Establishment Act, 1946?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two questions decide: **where** was the offence committed, and **when** did the investigation begin?\n\n- **Case 1: it may.** Taking back the consent works only for the **future**. The Supreme Court held in 1994 that such an investigation may be completed.\n- **Case 2: it may not.** This is a new case in the area of the State, and there is no consent for it any more.\n- **Case 3: it may.** The law asks for the consent of a **State**. It leaves out Union territories.\n\nA State can also give its consent for a single case. So even a State that has taken back its general consent can still ask the CBI to take up one matter.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A State had given the Central Bureau of Investigation (CBI) a general consent to work in its area. It now takes this consent back. The cases below are all of kinds for which the CBI has been given powers. No court has made an order about them, and the State agrees to none of them:",
+   "ask": "Which of the above may the CBI investigate under the Delhi Special Police Establishment Act, 1946?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A fraud in this State, which the CBI had begun to investigate before the consent was taken back",
+     "truth": true,
+     "why": "Taking back the consent works only for the **future**. The Supreme Court held in 1994 that such an investigation may be completed."
+    },
+    {
+     "label": "2",
+     "text": "A kidnapping in a village of this State, committed after the consent was taken back",
+     "truth": false,
+     "why": "This is a new case in the area of the State, and there is no consent for it any more."
+    },
+    {
+     "label": "3",
+     "text": "A theft in a Union territory",
+     "truth": true,
+     "why": "The law asks for the consent of a **State**. It leaves out Union territories."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An order that revokes consent has only prospective operation; investigation commenced before the withdrawal had to be completed",
+    "basis": "Kazi Lhendup Dorji v. Central Bureau of Investigation (1994), https://indiankanoon.org/doc/1911405/, paragraphs 16 and 17"
+   },
+   {
+    "claim": "Without the consent of the State Government no powers in any area in a State, not being a Union territory or railway area",
+    "basis": "Delhi Special Police Establishment Act, 1946 (India Code, https://indiacode.gov.in/items/15d1c8e3-51b1-437b-8da8-5bf0c8dc111a), section 6"
+   },
+   {
+    "claim": "The establishment investigates the offences that the Central Government specifies by notification",
+    "basis": "Delhi Special Police Establishment Act, 1946 (India Code, https://indiacode.gov.in/items/15d1c8e3-51b1-437b-8da8-5bf0c8dc111a), section 3"
+   },
+   {
+    "claim": "Consent can be general, or given for each single case",
+    "basis": "Central Bureau of Investigation v. A. Satish Kumar, 2025 INSC 11, paragraphs 20, 26 and 27, https://api.sci.gov.in/supremecourt/2023/27856/27856_2023_9_1509_58236_Judgement_02-Jan-2025.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n21-802",
+  "round": 2,
+  "point": "21.4",
+  "plan": "p21-801",
+  "idea": "The Planning Commission made the plans and recommended the plan money for the States, although Article 280 names another body for grants; the National Development Council was the place where Centre and States looked at the plans together.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to planning in India before 2015, as the Sarkaria Commission on Centre-State relations described it, consider the following statements:\n\n1. The Planning Commission was the body that Article 280 of the Constitution asks the President to set up.\n\n2. Money for the development plans of the States was transferred on the recommendation of the Planning Commission.\n\n3. The National Development Council was the body in which the Prime Minister, the Chief Ministers and the members of the Planning Commission met.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "3 only",
+   "b": "2 and 3 only",
+   "c": "1 and 2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two bodies, two tasks: the **Planning Commission** prepared the plans and advised on plan money; the **National Development Council** was the meeting of the Union and the States on these plans. The Constitution provides for neither of them.\n\n- **Statement 1: not correct.** Article 280 is about the **Finance Commission**. The Planning Commission was not named in any Article.\n- **Statement 2: correct.** In practice the Finance Commission was left mainly with the transfer of revenue.\n- **Statement 3: correct.** It was to look at the working of the plans from time to time and to recommend how to reach their aims.\n\nIn 2015 NITI Aayog took the place of the Planning Commission. It is a think tank that gives advice to the Government.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to planning in India before 2015, as the Sarkaria Commission on Centre-State relations described it, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Planning Commission was the body that Article 280 of the Constitution asks the President to set up.",
+     "truth": false,
+     "why": "Article 280 is about the **Finance Commission**. The Planning Commission was not named in any Article."
+    },
+    {
+     "label": "2",
+     "text": "Money for the development plans of the States was transferred on the recommendation of the Planning Commission.",
+     "truth": true,
+     "why": "In practice the Finance Commission was left mainly with the transfer of revenue."
+    },
+    {
+     "label": "3",
+     "text": "The National Development Council was the body in which the Prime Minister, the Chief Ministers and the members of the Planning Commission met.",
+     "truth": true,
+     "why": "It was to look at the working of the plans from time to time and to recommend how to reach their aims."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Planning Commission was set up by a resolution of the Union Cabinet in 1950 to prepare plans; capital resources for planned development, including a revenue component, were transferred on its recommendation; the Finance Commission was in practice limited to revenue transfers",
+    "basis": "Sarkaria Commission, Report, chapter I, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERI.pdf, paragraph 1.4.09"
+   },
+   {
+    "claim": "The National Development Council, set up in 1952 by a resolution, includes the Prime Minister, the members of the Planning Commission and the Chief Ministers of all the States; it oversees the working of the plans from time to time",
+    "basis": "Sarkaria Commission, Report, chapter I, https://interstatecouncil.mha.gov.in/wp-content/uploads/2015/06/CHAPTERI.pdf, paragraph 1.4.10"
+   },
+   {
+    "claim": "The President constitutes a Finance Commission",
+    "basis": "Constitution of India (legislative.gov.in), Article 280(1)",
+    "quote": "by order constitute a Finance Commission"
+   },
+   {
+    "claim": "NITI Aayog replaced the Planning Commission and serves as a think tank of the Government",
+    "basis": "Press Information Bureau, 1 January 2015, https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=114268"
+   }
+  ]
+ },
+ {
+  "id": "n21-803",
+  "round": 2,
+  "point": "21.2",
+  "plan": "p21-803",
+  "idea": "The police of a State may investigate a central employee who demands a bribe there; the CBI has no monopoly, and the prior approval for inquiries into official decisions does not cover a demand for a bribe.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "An officer of the Central Government works in a State and demands a bribe from a contractor there. The contractor goes to the anti-corruption bureau of the State police. Going by what the Supreme Court held in 2026, consider the following statements:\n\n1. The State bureau may register a case against the officer and investigate it.\n\n2. The State bureau needs the approval of the Central Bureau of Investigation before it files the charge-sheet.\n\n3. The inquiry cannot begin before the Central Government has approved it, because the officer was on duty.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "What counts is the **place** and the **kind** of the offence, not who employs the accused.\n\n- **Statement 1: correct.** The offence was committed in the State. It does not matter that the accused is an employee of the Centre.\n- **Statement 2: not correct.** It is **wrong** to say that only the Central Bureau of Investigation could bring such a case. Its approval is not needed.\n- **Statement 3: not correct.** The law asks for such an approval only where the offence is about a **decision or recommendation** made in office. A demand for a bribe is neither.\n\nThe rule on prior approval is section 17A of the Prevention of Corruption Act, 1988. In January 2026 two Judges of the Supreme Court disagreed on whether this section is valid, so a larger Bench has to decide. The answer here does not depend on it: in October 2026 the Court said again that the section does not cover a demand for a bribe.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "An officer of the Central Government works in a State and demands a bribe from a contractor there. The contractor goes to the anti-corruption bureau of the State police. Going by what the Supreme Court held in 2026, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The State bureau may register a case against the officer and investigate it.",
+     "truth": true,
+     "why": "The offence was committed in the State. It does not matter that the accused is an employee of the Centre."
+    },
+    {
+     "label": "2",
+     "text": "The State bureau needs the approval of the Central Bureau of Investigation before it files the charge-sheet.",
+     "truth": false,
+     "why": "It is **wrong** to say that only the Central Bureau of Investigation could bring such a case. Its approval is not needed."
+    },
+    {
+     "label": "3",
+     "text": "The inquiry cannot begin before the Central Government has approved it, because the officer was on duty.",
+     "truth": false,
+     "why": "The law asks for such an approval only where the offence is about a **decision or recommendation** made in office. A demand for a bribe is neither."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The bureau of the State has jurisdiction to register the case although the accused is an employee of the Central Government; it is incorrect to say that only the CBI could have instituted the prosecution",
+    "basis": "Anil Daima v. State of Rajasthan, Supreme Court, 19 January 2026, 2026 LiveLaw (SC) 108, https://www.livelaw.in/pdf_upload/2026/03/03/2026-livelaw-sc-108-anil-daima-v-state-of-rajasthan-19-jan-2026-659467.pdf, paragraphs 2 and 3"
+   },
+   {
+    "claim": "Section 17A is about recommendations made or decisions taken in the discharge of official functions; it cannot be applied to a demand of illegal gratification",
+    "basis": "Anil Daima v. State of Rajasthan, Supreme Court, 19 January 2026, 2026 LiveLaw (SC) 108, https://www.livelaw.in/pdf_upload/2026/03/03/2026-livelaw-sc-108-anil-daima-v-state-of-rajasthan-19-jan-2026-659467.pdf, paragraphs 6 and 7"
+   },
+   {
+    "claim": "The act of demanding a bribe is a pure criminal act, not connected with official functions; the reference of section 17A to a larger bench has no connection with such a case",
+    "basis": "Tejaram v. State of Rajasthan, Supreme Court, 16 October 2026, 2026 INSC 1147, https://www.verdictum.in/pdf_upload/2026/10/16/tejaram-sc-pc-actwatermark-1786312.pdf, paragraphs 6.3 and 7"
+   },
+   {
+    "claim": "Split verdict of 13 January 2026 on section 17A; the question goes to a larger bench",
+    "basis": "newsonair, https://www.newsonair.gov.in/sc-delivers-split-verdict-on-validity-of-section-17a-of-prevention-of-corruption-act-mandates-prior-sanction-before-initiating-inquiry"
+   }
+  ]
+ },
+ {
+  "id": "n21-901",
+  "round": 2,
+  "point": "21.3",
+  "plan": "p21-902",
+  "idea": "The Schedule of the NIA Act is wider than terrorism: it also has counterfeit currency and, since 2019, human trafficking. Any other offence comes to the Agency only if it is connected with a scheduled one.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The National Investigation Agency (NIA) works under an Act of 2008, which has a Schedule of offences. Consider the following cases:\n\n1. A gang prints counterfeit currency notes.\n\n2. A company cheats a public sector bank of a very large sum, and no scheduled offence is connected with this.\n\n3. A gang takes women to another State by force and sells them into prostitution.\n\n4. The accused in a case under the Unlawful Activities (Prevention) Act got the money for their attack by a robbery.\n\nHow many of the above cases can be given to the NIA, because the offence is a scheduled one or is connected with a scheduled one?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "What counts is the **Schedule** of the Act, and not how serious the crime is or how much money is lost. The Schedule is wider than terrorism.\n\n- **Case 1: can be given to the NIA.** Offences with counterfeit currency notes are **in the Schedule**. They were already there in 2008.\n- **Case 2: cannot be given to the NIA.** Cheating a bank is **not in the Schedule**, however large the sum is. Without a link to a scheduled offence the Agency has no power over it.\n- **Case 3: can be given to the NIA.** This is human trafficking. It was added to the Schedule in **2019**.\n- **Case 4: can be given to the NIA.** The Schedule has offences under this Act, but not robbery. While the Agency investigates a scheduled offence, it may also take up **another offence of the accused that is connected with it**.\n\nOffences with prohibited arms and cyber-terrorism were added in 2019 as well. Offences against the State and under the Act against hijacking are in the Schedule, too.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The National Investigation Agency (NIA) works under an Act of 2008, which has a Schedule of offences. Consider the following cases:",
+   "ask": "How many of the above cases can be given to the NIA, because the offence is a scheduled one or is connected with a scheduled one?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A gang prints counterfeit currency notes.",
+     "truth": true,
+     "why": "Offences with counterfeit currency notes are **in the Schedule**. They were already there in 2008."
+    },
+    {
+     "label": "2",
+     "text": "A company cheats a public sector bank of a very large sum, and no scheduled offence is connected with this.",
+     "truth": false,
+     "why": "Cheating a bank is **not in the Schedule**, however large the sum is. Without a link to a scheduled offence the Agency has no power over it."
+    },
+    {
+     "label": "3",
+     "text": "A gang takes women to another State by force and sells them into prostitution.",
+     "truth": true,
+     "why": "This is human trafficking. It was added to the Schedule in **2019**."
+    },
+    {
+     "label": "4",
+     "text": "The accused in a case under the Unlawful Activities (Prevention) Act got the money for their attack by a robbery.",
+     "truth": true,
+     "why": "The Schedule has offences under this Act, but not robbery. While the Agency investigates a scheduled offence, it may also take up **another offence of the accused that is connected with it**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Schedule has, since 2 August 2019, the sections of the Penal Code on trafficking of persons (370, 370A), prohibited arms (Arms Act, section 25(1AA)) and cyber-terrorism (Information Technology Act, section 66F)",
+    "basis": "National Investigation Agency Act, 2008, as on 1 September 2026 (India Code, https://indiacode.gov.in/items/4bdc7685-15f7-4a59-b450-2cd286416959), Schedule, entry 8(b), (d) and (e), inserted by Act 16 of 2019"
+   },
+   {
+    "claim": "The offences with counterfeit currency notes (Penal Code, sections 489A to 489E) are in the Schedule; they stood there already before the change of 2019, as entry 8(b)",
+    "basis": "National Investigation Agency Act, 2008, as on 1 September 2026 (India Code, https://indiacode.gov.in/items/4bdc7685-15f7-4a59-b450-2cd286416959), Schedule, entry 8(c); the Act as it stood before 2019 (Tripura High Court, https://www.thc.nic.in/Central%20Governmental%20Acts/National%20Investigation%20Agency%20Act%2C%202008.pdf), Schedule, entry 8(b)"
+   },
+   {
+    "claim": "While investigating a scheduled offence, the Agency may also investigate any other offence which the accused is alleged to have committed if it is connected with the scheduled offence",
+    "basis": "National Investigation Agency Act, 2008, as on 1 September 2026 (India Code, https://indiacode.gov.in/items/4bdc7685-15f7-4a59-b450-2cd286416959), section 8"
+   },
+   {
+    "claim": "The Schedule names the Explosive Substances Act, the Atomic Energy Act, the Unlawful Activities (Prevention) Act, the Anti-Hijacking Act and Chapter VI of the Penal Code on offences against the State; it has no offence of cheating or bank fraud",
+    "basis": "National Investigation Agency Act, 2008, as on 1 September 2026 (India Code, https://indiacode.gov.in/items/4bdc7685-15f7-4a59-b450-2cd286416959), Schedule"
+   }
+  ]
+ }
+]

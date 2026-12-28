@@ -1,0 +1,2625 @@
+[
+ {
+  "id": "n9-1",
+  "point": "9.1",
+  "stem": "With reference to the Directive Principles of State Policy as they stand in the Constitution of India today, consider the following statements:\n\n1. Article 45 asks the State to provide free and compulsory education for all children until they complete the age of fourteen years.\n\n2. Article 47 asks the State to bring about a ban on the consumption of intoxicating drinks for all purposes.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Both statements sound familiar. Each has **one detail changed**: the age in Article 45 and the exception in Article 47.\n\n- **Statement 1: not correct.** Since the 86th Amendment, Article 45 is about early childhood care and education until the age of six. Free and compulsory education from six to fourteen is now Article 21A.\n- **Statement 2: not correct.** The Article makes an exception for medicinal purposes.\n\nArticle 47 also asks the State to raise the level of nutrition and the standard of living and to improve public health, \"as among its primary duties\".",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Directive Principles of State Policy as they stand in the Constitution of India today, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Article 45 asks the State to provide free and compulsory education for all children until they complete the age of fourteen years.",
+     "truth": false,
+     "why": "Since the 86th Amendment, Article 45 is about early childhood care and education until the age of six. Free and compulsory education from six to fourteen is now Article 21A."
+    },
+    {
+     "label": "2",
+     "text": "Article 47 asks the State to bring about a ban on the consumption of intoxicating drinks for all purposes.",
+     "truth": false,
+     "why": "The Article makes an exception for medicinal purposes."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 45 today.",
+    "basis": "Constitution of India (legislative.gov.in), Article 45",
+    "quote": "early childhood care and education for all children until they complete the age of six years"
+   },
+   {
+    "claim": "Education from six to fourteen is a Fundamental Right.",
+    "basis": "Constitution of India (legislative.gov.in), Article 21A",
+    "quote": "to all children of the age of six to fourteen years"
+   },
+   {
+    "claim": "Article 47 excepts medicinal purposes.",
+    "basis": "Constitution of India (legislative.gov.in), Article 47",
+    "quote": "prohibition of the consumption except for medicinal purposes of intoxicating drinks"
+   },
+   {
+    "claim": "Nutrition and public health.",
+    "basis": "Constitution of India (legislative.gov.in), Article 47",
+    "quote": "the improvement of public health as among its primary duties"
+   }
+  ]
+ },
+ {
+  "id": "n9-2",
+  "point": "9.1",
+  "stem": "With reference to the legal force of the Directive Principles of State Policy, consider the following statements:\n\n1. A person can ask a court to order the State to carry out Article 41, because it uses the words \"right to work\".\n\n2. The Constitution makes it the duty of the State to apply these principles in making laws.\n\n3. A court may take them into account when it decides whether a restriction on a Fundamental Right is reasonable.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There is only one correct statement.",
+   "d": "There are two correct statements, that are statements 2 and 3."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "**Not enforceable** does not mean **without effect**. Article 37 puts a duty on those who make the laws, and the courts use the Directives when they read the Constitution.\n\n- **Statement 1: not correct.** Article 37 says that the provisions of Part IV \"shall not be enforceable by any court\". The word \"right\" in Article 41 does not change this.\n- **Statement 2: correct.** This is the second half of Article 37. It also calls the principles fundamental in the governance of the country.\n- **Statement 3: correct.** The Supreme Court did so in 1951, when it used Article 47 to judge the prohibition law of Bombay.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the legal force of the Directive Principles of State Policy, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A person can ask a court to order the State to carry out Article 41, because it uses the words \"right to work\".",
+     "truth": false,
+     "why": "Article 37 says that the provisions of Part IV \"shall not be enforceable by any court\". The word \"right\" in Article 41 does not change this."
+    },
+    {
+     "label": "2",
+     "text": "The Constitution makes it the duty of the State to apply these principles in making laws.",
+     "truth": true,
+     "why": "This is the second half of Article 37. It also calls the principles fundamental in the governance of the country."
+    },
+    {
+     "label": "3",
+     "text": "A court may take them into account when it decides whether a restriction on a Fundamental Right is reasonable.",
+     "truth": true,
+     "why": "The Supreme Court did so in 1951, when it used Article 47 to judge the prohibition law of Bombay."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "2": true,
+     "3": true,
+     "count": 2
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 37, first half.",
+    "basis": "Constitution of India (legislative.gov.in), Article 37",
+    "quote": "The provisions contained in this Part shall not be enforceable by any court"
+   },
+   {
+    "claim": "Article 37, second half.",
+    "basis": "Constitution of India (legislative.gov.in), Article 37",
+    "quote": "it shall be the duty of the State to apply these principles in making laws"
+   },
+   {
+    "claim": "Article 41 speaks of the right to work.",
+    "basis": "Constitution of India (legislative.gov.in), Article 41",
+    "quote": "make effective provision for securing the right to work, to education and to public assistance"
+   },
+   {
+    "claim": "In judging the reasonableness of restrictions, one has to bear in mind the Directive Principles.",
+    "basis": "State of Bombay v F.N. Balsara, 1951, https://indiankanoon.org/doc/334293/"
+   }
+  ]
+ },
+ {
+  "id": "n9-3",
+  "point": "9.1",
+  "stem": "Many Directive Principles say that the State 'shall endeavour' or 'shall take steps' to do something. For which one of the following does the Constitution of India itself add the words 'within the limits of its economic capacity and development'?",
+  "options": {
+   "a": "Free legal aid for citizens with economic or other disabilities",
+   "b": "Public assistance in old age, sickness and unemployment",
+   "c": "A living wage and a decent standard of life for all workers",
+   "d": "Early childhood care for all children below the age of six years"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The words stand in **Article 41**: the right to work, to education and to public assistance in cases of unemployment, old age, sickness and disablement. These cost money, so the Constitution ties them to what the State can afford.\n\n- **(a)** is Article 39A. It says that the State \"shall\" provide free legal aid, with no such limit.\n- **(c)** is Article 43, where the State \"shall endeavour to secure\" a living wage.\n- **(d)** is Article 45, where the State \"shall endeavour to provide\" early childhood care.",
+  "facts": [
+   {
+    "claim": "Article 41 has the limit.",
+    "basis": "Constitution of India (legislative.gov.in), Article 41",
+    "quote": "within the limits of its economic capacity and development"
+   },
+   {
+    "claim": "What Article 41 covers.",
+    "basis": "Constitution of India (legislative.gov.in), Article 41",
+    "quote": "public assistance in cases of unemployment, old age, sickness and disablement"
+   },
+   {
+    "claim": "Article 39A.",
+    "basis": "Constitution of India (legislative.gov.in), Article 39A",
+    "quote": "provide free legal aid, by suitable legislation or schemes or in any other way"
+   },
+   {
+    "claim": "Article 43.",
+    "basis": "Constitution of India (legislative.gov.in), Article 43",
+    "quote": "a living wage, conditions of work ensuring a decent standard of life"
+   },
+   {
+    "claim": "Article 45.",
+    "basis": "Constitution of India (legislative.gov.in), Article 45",
+    "quote": "The State shall endeavour to provide early childhood care and education"
+   }
+  ]
+ },
+ {
+  "id": "n9-4",
+  "point": "9.2",
+  "stem": "Consider the following:\n\n1. Promotion of cottage industries in rural areas\n\n2. Prohibition of the employment of children below fourteen in factories\n\n3. Participation of workers in the management of industries\n\n4. Instruction in the mother tongue at the primary stage for children of linguistic minorities\n\nWhich of the above are Directive Principles contained in Part IV of the Constitution of India?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 4 only",
+   "c": "1 and 3 only",
+   "d": "1, 3 and 4 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Ask **where a sentence stands**, not only whether it sounds like a social aim. UPSC moves such aims between Part III, Part IV, Part IVA and other Parts.\n\n- **Item 1: in Part IV.** It is part of Article 43, next to the living wage.\n- **Item 2: not in Part IV.** This is Article 24, a Fundamental Right against exploitation.\n- **Item 3: in Part IV.** This is Article 43A.\n- **Item 4: not in Part IV.** This is Article 350A. It is also a kind of directive, but it stands in Part XVII (Official Language), not in Part IV.\n\nArticle 39(e) and (f), on children who are not to be abused or exploited, are in Part IV. The flat ban of Article 24 is in Part III.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "Which of the above are Directive Principles contained in Part IV of the Constitution of India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Promotion of cottage industries in rural areas",
+     "truth": true,
+     "why": "It is part of Article 43, next to the living wage."
+    },
+    {
+     "label": "2",
+     "text": "Prohibition of the employment of children below fourteen in factories",
+     "truth": false,
+     "why": "This is Article 24, a Fundamental Right against exploitation."
+    },
+    {
+     "label": "3",
+     "text": "Participation of workers in the management of industries",
+     "truth": true,
+     "why": "This is Article 43A."
+    },
+    {
+     "label": "4",
+     "text": "Instruction in the mother tongue at the primary stage for children of linguistic minorities",
+     "truth": false,
+     "why": "This is Article 350A. It is also a kind of directive, but it stands in Part XVII (Official Language), not in Part IV."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Cottage industries.",
+    "basis": "Constitution of India (legislative.gov.in), Article 43",
+    "quote": "promote cottage industries on an individual or co-operative basis in rural areas"
+   },
+   {
+    "claim": "Children in factories.",
+    "basis": "Constitution of India (legislative.gov.in), Article 24",
+    "quote": "No child below the age of fourteen years shall be employed"
+   },
+   {
+    "claim": "Workers in management.",
+    "basis": "Constitution of India (legislative.gov.in), Article 43A",
+    "quote": "to secure the participation of workers in the management of undertakings"
+   },
+   {
+    "claim": "Mother tongue at the primary stage.",
+    "basis": "Constitution of India (legislative.gov.in), Article 350A",
+    "quote": "adequate facilities for instruction in the mother-tongue at the primary stage of education"
+   },
+   {
+    "claim": "Article 39(e) is on the tender age of children.",
+    "basis": "Constitution of India (legislative.gov.in), Article 39(e)",
+    "quote": "the tender age of children are not abused"
+   }
+  ]
+ },
+ {
+  "id": "n9-5",
+  "point": "9.3",
+  "stem": "Consider the following information:\n\n|  | Directive Principle | Article | Amendment that gave it its present form |\n| --- | --- | --- | --- |\n| 1. | Children to develop in a healthy manner, in freedom and dignity | 39(f) | 42nd |\n| 2. | Protection of the environment, forests and wild life | 48A | 44th |\n| 3. | Promotion of co-operative societies | 43B | 97th |\n| 4. | Early childhood care and education | 45 | 86th |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "Only three rows",
+   "d": "All four rows"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The **42nd** Amendment gave Part IV four changes: 39(f), 39A, 43A and 48A. The **44th** gave it one: Article 38(2), on inequalities.\n\n- **Row 1: correct.** The 42nd Amendment replaced the older clause (f) of Article 39.\n- **Row 2: not correct.** Article 48A was inserted by the 42nd Amendment.\n- **Row 3: correct.** The 97th Amendment (2011) inserted Article 43B.\n- **Row 4: correct.** The 86th Amendment (2002) replaced the older Article 45.\n\nSo **in Part IV** the 42nd is about children, legal aid, workers in management and the environment.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Children to develop in a healthy manner, in freedom and dignity – 39(f) – 42nd",
+     "truth": true,
+     "why": "The 42nd Amendment replaced the older clause (f) of Article 39."
+    },
+    {
+     "label": "2",
+     "text": "Protection of the environment, forests and wild life – 48A – 44th",
+     "truth": false,
+     "why": "Article 48A was inserted by the 42nd Amendment."
+    },
+    {
+     "label": "3",
+     "text": "Promotion of co-operative societies – 43B – 97th",
+     "truth": true,
+     "why": "The 97th Amendment (2011) inserted Article 43B."
+    },
+    {
+     "label": "4",
+     "text": "Early childhood care and education – 45 – 86th",
+     "truth": true,
+     "why": "The 86th Amendment (2002) replaced the older Article 45."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Directive Principle",
+    "Article",
+    "Amendment that gave it its present form"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Article 39(f).",
+    "basis": "Constitution of India (legislative.gov.in), Article 39(f)",
+    "quote": "children are given opportunities and facilities to develop in a healthy manner"
+   },
+   {
+    "claim": "Article 39(f) was substituted by the 42nd Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 39, footnote",
+    "quote": "Forty-second Amendment) Act, 1976, s. 7, for cl. (f)"
+   },
+   {
+    "claim": "Article 48A was inserted by the 42nd Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 48A, footnote",
+    "quote": "Forty-second Amendment) Act, 1976, s. 10"
+   },
+   {
+    "claim": "Article 43B was inserted by the 97th Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 43B, footnote",
+    "quote": "Ninety-seventh Amendment) Act, 2011, s. 3"
+   },
+   {
+    "claim": "Article 45 was substituted by the 86th Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 45, footnote",
+    "quote": "Eighty-sixth Amendment) Act, 2002, s. 3, for art. 45"
+   },
+   {
+    "claim": "Article 38(2) came by the 44th Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 38(2)",
+    "quote": "strive to minimise the inequalities in income"
+   }
+  ]
+ },
+ {
+  "id": "n9-6",
+  "point": "9.4",
+  "stem": "The Constitution of India also contains directives outside Part IV. Consider the following pairs:\n\n|  | Subject of the directive | To whom it applies |\n| --- | --- | --- |\n| 1. | Claims of Scheduled Castes and Scheduled Tribes to services and posts | The Union only |\n| 2. | Facilities for instruction in the mother tongue at the primary stage | Every State and every local authority in it |\n| 3. | Spread and development of the Hindi language | The Union |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "All three pairs",
+   "d": "None of the pairs"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "These directives stand near their subject: Article 335 in Part XVI, Articles 350A and 351 in Part XVII. Look at **who** has to act.\n\n- **Pair 1: not correct.** Article 335 covers appointments in connection with the affairs of the Union or of a State.\n- **Pair 2: correct.** Article 350A says so. The President may give directions to a State about it.\n- **Pair 3: correct.** Article 351 makes it \"the duty of the Union\".\n\nArticle 335 also sets a condition: the claims are to be considered \"consistently with the maintenance of efficiency of administration\".",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "The Constitution of India also contains directives outside Part IV. Consider the following pairs:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Claims of Scheduled Castes and Scheduled Tribes to services and posts – The Union only",
+     "truth": false,
+     "why": "Article 335 covers appointments in connection with the affairs of the Union or of a State."
+    },
+    {
+     "label": "2",
+     "text": "Facilities for instruction in the mother tongue at the primary stage – Every State and every local authority in it",
+     "truth": true,
+     "why": "Article 350A says so. The President may give directions to a State about it."
+    },
+    {
+     "label": "3",
+     "text": "Spread and development of the Hindi language – The Union",
+     "truth": true,
+     "why": "Article 351 makes it \"the duty of the Union\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Subject of the directive",
+    "To whom it applies"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Article 335 is for the Union and the States.",
+    "basis": "Constitution of India (legislative.gov.in), Article 335",
+    "quote": "services and posts in connection with the affairs of the Union or of a State"
+   },
+   {
+    "claim": "Article 335 and efficiency.",
+    "basis": "Constitution of India (legislative.gov.in), Article 335",
+    "quote": "consistently with the maintenance of efficiency of administration"
+   },
+   {
+    "claim": "Article 350A is addressed to States and local authorities.",
+    "basis": "Constitution of India (legislative.gov.in), Article 350A",
+    "quote": "the endeavour of every State and of every local authority within the State"
+   },
+   {
+    "claim": "The President may issue directions.",
+    "basis": "Constitution of India (legislative.gov.in), Article 350A",
+    "quote": "the President may issue such directions to any State as he considers necessary"
+   },
+   {
+    "claim": "Article 351 is addressed to the Union.",
+    "basis": "Constitution of India (legislative.gov.in), Article 351",
+    "quote": "It shall be the duty of the Union to promote the spread of the Hindi language"
+   }
+  ]
+ },
+ {
+  "id": "n9-7",
+  "point": "9.5",
+  "stem": "Consider the following aims:\n\n1. Protection and improvement of the environment\n\n2. Promotion of international peace and security\n\n3. Development of the scientific temper and of the spirit of inquiry\n\nHow many of the above are mentioned both in the Directive Principles of State Policy and in the Fundamental Duties?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The 42nd Amendment put the **environment** into both Parts at the same time: Article 48A for the State and Article 51A(g) for the citizen.\n\n- **Aim 1: in both.** It is a Directive (Article 48A) and also a duty of every citizen (Article 51A(g)).\n- **Aim 2: not in both.** It is a Directive (Article 51). The list of duties does not mention it.\n- **Aim 3: not in both.** It is a duty (Article 51A(h)). Part IV speaks of \"scientific lines\" only for agriculture and animal husbandry (Article 48).\n\nThe heritage is also close in both: monuments of national importance in Article 49, the \"rich heritage of our composite culture\" in Article 51A(f).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following aims:",
+   "ask": "How many of the above are mentioned both in the Directive Principles of State Policy and in the Fundamental Duties?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Protection and improvement of the environment",
+     "truth": true,
+     "why": "It is a Directive (Article 48A) and also a duty of every citizen (Article 51A(g))."
+    },
+    {
+     "label": "2",
+     "text": "Promotion of international peace and security",
+     "truth": false,
+     "why": "It is a Directive (Article 51). The list of duties does not mention it."
+    },
+    {
+     "label": "3",
+     "text": "Development of the scientific temper and of the spirit of inquiry",
+     "truth": false,
+     "why": "It is a duty (Article 51A(h)). Part IV speaks of \"scientific lines\" only for agriculture and animal husbandry (Article 48)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The environment in Part IV.",
+    "basis": "Constitution of India (legislative.gov.in), Article 48A",
+    "quote": "endeavour to protect and improve the environment and to safeguard the forests"
+   },
+   {
+    "claim": "The environment in Part IVA.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(g)",
+    "quote": "to protect and improve the natural environment including forests, lakes, rivers and wild life"
+   },
+   {
+    "claim": "International peace.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51",
+    "quote": "promote international peace and security"
+   },
+   {
+    "claim": "Scientific temper.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A(h)",
+    "quote": "to develop the scientific temper, humanism and the spirit of inquiry and reform"
+   },
+   {
+    "claim": "Scientific lines in Article 48.",
+    "basis": "Constitution of India (legislative.gov.in), Article 48",
+    "quote": "agriculture and animal husbandry on modern and scientific lines"
+   }
+  ]
+ },
+ {
+  "id": "n9-8",
+  "point": "9.5",
+  "stem": "With reference to Fundamental Rights, Directive Principles and Fundamental Duties in the Constitution of India, consider the following statements:\n\n1. Directive Principles are addressed to the State, and Fundamental Duties are addressed to every citizen.\n\n2. Both Part IV and Part IVA say in express words that no court can enforce them.\n\n3. A law that gives effect to a Directive Principle can be struck down under Article 14 or 19, whichever Directive it serves.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Compare the three by **who is addressed** and by **what the text says about courts**.\n\n- **Statement 1: correct.** Part IV says \"the State shall\". Article 51A says \"the duty of every citizen of India\".\n- **Statement 2: not correct.** Only Part IV says so, in Article 37. Article 51A is silent on enforcement.\n- **Statement 3: not correct.** Article 31C protects a law for Article 39(b) or (c) from a challenge under Articles 14 and 19.\n\nFundamental Rights carry their own remedy in Article 32. The Directives have a bar in Article 37. The duties have neither, but courts can use them to interpret laws.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Fundamental Rights, Directive Principles and Fundamental Duties in the Constitution of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Directive Principles are addressed to the State, and Fundamental Duties are addressed to every citizen.",
+     "truth": true,
+     "why": "Part IV says \"the State shall\". Article 51A says \"the duty of every citizen of India\"."
+    },
+    {
+     "label": "2",
+     "text": "Both Part IV and Part IVA say in express words that no court can enforce them.",
+     "truth": false,
+     "why": "Only Part IV says so, in Article 37. Article 51A is silent on enforcement."
+    },
+    {
+     "label": "3",
+     "text": "A law that gives effect to a Directive Principle can be struck down under Article 14 or 19, whichever Directive it serves.",
+     "truth": false,
+     "why": "Article 31C protects a law for Article 39(b) or (c) from a challenge under Articles 14 and 19."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Duties are for every citizen.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51A",
+    "quote": "It shall be the duty of every citizen of India"
+   },
+   {
+    "claim": "The bar on courts is in Article 37.",
+    "basis": "Constitution of India (legislative.gov.in), Article 37",
+    "quote": "shall not be enforceable by any court"
+   },
+   {
+    "claim": "Article 31C and Articles 14 and 19.",
+    "basis": "Constitution of India (legislative.gov.in), Article 31C",
+    "quote": "takes away or abridges any of the rights conferred by article 14 or article 19"
+   },
+   {
+    "claim": "Article 31C is in force for Article 39(b) and (c).",
+    "basis": "Property Owners Association v State of Maharashtra, 5 November 2024, paragraph 229, https://api.sci.gov.in/supremecourt/1992/78629/78629_1992_1_1501_57003_Judgement_05-Nov-2024.pdf"
+   },
+   {
+    "claim": "The Constitution says nothing about the enforcement of the duties.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 2, https://ncert.nic.in/textbook/pdf/keps202.pdf"
+   },
+   {
+    "claim": "Duties are not enforceable by themselves but help in interpretation.",
+    "basis": "Attorney General's written note, Durga Dutt v Union of India, 2022, https://scobserver.in/wp-content/uploads/2022/03/Written-Note-by-Attorney-General-on-Fundamental-Duties-enforcement.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n9-9",
+  "point": "9.6",
+  "stem": "To carry out Article 47 on public health, a State makes a law that bans the sale of sugary drinks in shops near schools. The law has received the President's assent. An Indian citizen who owns such a shop challenges it under Article 19(1)(g). The State replies that Article 31C of the Constitution protects the law.\n\nWhich one of the following is correct?",
+  "options": {
+   "a": "The law is safe, because Article 31C protects every law that gives effect to a Directive Principle.",
+   "b": "The law is safe, because the President's assent bars a challenge based on Fundamental Rights.",
+   "c": "Article 31C does not help; the Court asks if the restriction is reasonable and for the general public.",
+   "d": "The law is void, because a Directive Principle can never justify a limit on a Fundamental Right."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article 31C protects laws for **Article 39(b) and (c) only**. The words \"all or any of the principles laid down in Part IV\" came by the 42nd Amendment and were held invalid in Minerva Mills (1980). So a law for Article 47 must pass the normal test of **Article 19(6)**: a reasonable restriction in the interests of the general public.\n\n- **(a)** relies on the words that were held invalid, although they are still printed in the Constitution.\n- **(b)** is wrong: the assent is a condition for the shield of Article 31C, not a shield in itself.\n- **(d)** goes too far: a court may take a Directive into account when it judges whether a restriction is reasonable. In 1951 the Supreme Court did so with this very Article 47.",
+  "facts": [
+   {
+    "claim": "Public health is part of Article 47.",
+    "basis": "Constitution of India (legislative.gov.in), Article 47",
+    "quote": "the improvement of public health as among its primary duties"
+   },
+   {
+    "claim": "The extension to all Directives was declared invalid.",
+    "basis": "Constitution of India (legislative.gov.in), Article 31C, footnote",
+    "quote": "Section 4 has been declared invalid by the Supreme Court in Minerva Mills"
+   },
+   {
+    "claim": "Article 31C survives for Article 39(b) and (c).",
+    "basis": "Property Owners Association v State of Maharashtra, 5 November 2024, paragraph 229, https://api.sci.gov.in/supremecourt/1992/78629/78629_1992_1_1501_57003_Judgement_05-Nov-2024.pdf"
+   },
+   {
+    "claim": "The test for trade and business.",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(6)",
+    "quote": "in the interests of the general public, reasonable restrictions on the exercise of the right"
+   },
+   {
+    "claim": "In judging the reasonableness of restrictions, one has to bear in mind Article 47.",
+    "basis": "State of Bombay v F.N. Balsara, 1951, https://indiankanoon.org/doc/334293/"
+   },
+   {
+    "claim": "Directives may be taken into account in judging reasonableness.",
+    "basis": "Minerva Mills v Union of India, 1980, https://indiankanoon.org/doc/1939993/"
+   }
+  ]
+ },
+ {
+  "id": "n9-10",
+  "point": "9.6",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the judgment of nine Judges of the Supreme Court of India in November 2024 on 'material resources of the community' in Article 39(b), consider the following statements:\n\n1. Every resource that is owned by a private person is a material resource of the community.\n\n2. Some privately owned resources can still be covered by these words.\n\n3. Article 31C continues in force for laws that give effect to Article 39(b) or (c).\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The answer lies in the middle: **not all** private property is a resource of the community, but **some may be**.\n\n- **Statement 1: not correct.** The majority held that not all private property is covered. It moved away from the wider reading of the Sanjeev Coke case (1982).\n- **Statement 2: correct.** The majority did not shut private property out. It depends on the resource and on its effect on the community.\n- **Statement 3: correct.** The nine Judges agreed on this, in the form that Kesavananda Bharati had upheld.\n\n**What changed after the book:** books of early 2024 follow Sanjeev Coke, where all private resources could be meant. This is no longer the law (Property Owners Association, 5 November 2024).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the judgment of nine Judges of the Supreme Court of India in November 2024 on 'material resources of the community' in Article 39(b), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Every resource that is owned by a private person is a material resource of the community.",
+     "truth": false,
+     "why": "The majority held that not all private property is covered. It moved away from the wider reading of the Sanjeev Coke case (1982)."
+    },
+    {
+     "label": "2",
+     "text": "Some privately owned resources can still be covered by these words.",
+     "truth": true,
+     "why": "The majority did not shut private property out. It depends on the resource and on its effect on the community."
+    },
+    {
+     "label": "3",
+     "text": "Article 31C continues in force for laws that give effect to Article 39(b) or (c).",
+     "truth": true,
+     "why": "The nine Judges agreed on this, in the form that Kesavananda Bharati had upheld."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Not every resource owned by an individual is a material resource of the community, but the phrase may include privately owned resources.",
+    "basis": "Property Owners Association v State of Maharashtra, 5 November 2024, paragraph 229, https://api.sci.gov.in/supremecourt/1992/78629/78629_1992_1_1501_57003_Judgement_05-Nov-2024.pdf"
+   },
+   {
+    "claim": "Article 31C, to the extent upheld in Kesavananda Bharati, remains in force.",
+    "basis": "Property Owners Association v State of Maharashtra, 5 November 2024, paragraph 229, https://api.sci.gov.in/supremecourt/1992/78629/78629_1992_1_1501_57003_Judgement_05-Nov-2024.pdf"
+   },
+   {
+    "claim": "The majority was 8 to 1 on private property; on Article 31C the nine Judges agreed.",
+    "basis": "Supreme Court Observer, https://www.scobserver.in/reports/nature-of-private-property-judgement-summary/"
+   },
+   {
+    "claim": "The words of Article 39(b).",
+    "basis": "Constitution of India (legislative.gov.in), Article 39(b)",
+    "quote": "the ownership and control of the material resources of the community are so distributed"
+   }
+  ]
+ },
+ {
+  "id": "n9-11",
+  "point": "9.7",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following pairs:\n\n|  | Directive Principle | Law that serves it today |\n| --- | --- | --- |\n| 1. | Equal pay for equal work for men and women | Code on Wages, 2019 |\n| 2. | Maternity relief | Code on Social Security, 2020 |\n| 3. | Organisation of village panchayats | 74th Amendment |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Many Directives have become law. The older Acts on equal pay (1976) and maternity benefit (1961) were replaced by the **Labour Codes**.\n\n- **Pair 1: correct.** The Code replaced the Equal Remuneration Act, 1976. It forbids discrimination in wages for the same work or work of a similar nature.\n- **Pair 2: correct.** Maternity benefit is now a part of this Code, for example section 60.\n- **Pair 3: not correct.** The 73rd Amendment is on panchayats. The 74th is on municipalities.\n\n**What changed after the book:** the four Labour Codes came into force on 21 November 2025. In March 2026 the Supreme Court struck down the rule that gave an adoptive mother this benefit only for a child below three months.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Equal pay for equal work for men and women – Code on Wages, 2019",
+     "truth": true,
+     "why": "The Code replaced the Equal Remuneration Act, 1976. It forbids discrimination in wages for the same work or work of a similar nature."
+    },
+    {
+     "label": "2",
+     "text": "Maternity relief – Code on Social Security, 2020",
+     "truth": true,
+     "why": "Maternity benefit is now a part of this Code, for example section 60."
+    },
+    {
+     "label": "3",
+     "text": "Organisation of village panchayats – 74th Amendment",
+     "truth": false,
+     "why": "The 73rd Amendment is on panchayats. The 74th is on municipalities."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   },
+   "columns": [
+    "Directive Principle",
+    "Law that serves it today"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The Code on Wages replaced four laws, among them the Equal Remuneration Act, 1976; no discrimination for the same or similar work.",
+    "basis": "PRS, Code on Wages, 2019, https://prsindia.org/billtrack/the-code-on-wages-2019"
+   },
+   {
+    "claim": "The four Codes are in force from 21 November 2025.",
+    "basis": "PIB, 21 November 2025, https://pib.gov.in/PressReleasePage.aspx?PRID=2192463"
+   },
+   {
+    "claim": "Maternity benefit is in the Code on Social Security, section 60; the three-month limit was struck down.",
+    "basis": "Hamsaanandini Nanduri v Union of India, 17 March 2026, https://www.scobserver.in/supreme-court-observer-law-reports-scolr/maternity-benefit-for-adoptive-mothers/"
+   },
+   {
+    "claim": "Equal pay is Article 39(d).",
+    "basis": "Constitution of India (legislative.gov.in), Article 39(d)",
+    "quote": "equal pay for equal work for both men and women"
+   },
+   {
+    "claim": "Maternity relief is Article 42.",
+    "basis": "Constitution of India (legislative.gov.in), Article 42",
+    "quote": "just and humane conditions of work and for maternity relief"
+   },
+   {
+    "claim": "The 73rd Amendment inserted Part IX on panchayats.",
+    "basis": "Constitution of India (legislative.gov.in), Part IX, footnote",
+    "quote": "Seventy-third Amendment) Act, 1992, s. 2"
+   },
+   {
+    "claim": "The 74th Amendment inserted Part IXA on municipalities.",
+    "basis": "Constitution of India (legislative.gov.in), Part IXA, footnote",
+    "quote": "Seventy-fourth Amendment) Act, 1992, s. 2"
+   }
+  ]
+ },
+ {
+  "id": "n9-12",
+  "point": "9.7",
+  "asOf": "2026-12-26",
+  "stem": "With reference to a uniform civil code in India, consider the following statements:\n\n1. Article 44 gives the task of securing such a code to Parliament alone.\n\n2. A State Legislature can make a law on marriage, divorce, adoption and succession.\n\n3. Where such a State law conflicts with an earlier law of Parliament, it prevails in that State if it has received the President's assent.\n\n4. The code that has been in force in Uttarakhand since January 2025 also applies to members of the Scheduled Tribes.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 4 only",
+   "b": "1, 2 and 3 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Personal laws are a **Concurrent** subject. That is why a State can act on Article 44, and why the **President's assent** matters where its code conflicts with an earlier law of Parliament.\n\n- **Statement 1: not correct.** Article 44 speaks of \"the State\", which has the same wide meaning as in Part III. So it covers the States as well.\n- **Statement 2: correct.** These subjects are in entry 5 of the Concurrent List.\n- **Statement 3: correct.** This is the rule of Article 254(2) for the Concurrent List. Parliament can still change the position by a later law.\n- **Statement 4: not correct.** Section 2 of the code says that nothing in it applies to the members of any Scheduled Tribe.\n\n**What changed after the book:** Uttarakhand put its code into force on 27 January 2025. In 2026 the President gave assent to codes of other States, among them Gujarat and Madhya Pradesh.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a uniform civil code in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Article 44 gives the task of securing such a code to Parliament alone.",
+     "truth": false,
+     "why": "Article 44 speaks of \"the State\", which has the same wide meaning as in Part III. So it covers the States as well."
+    },
+    {
+     "label": "2",
+     "text": "A State Legislature can make a law on marriage, divorce, adoption and succession.",
+     "truth": true,
+     "why": "These subjects are in entry 5 of the Concurrent List."
+    },
+    {
+     "label": "3",
+     "text": "Where such a State law conflicts with an earlier law of Parliament, it prevails in that State if it has received the President's assent.",
+     "truth": true,
+     "why": "This is the rule of Article 254(2) for the Concurrent List. Parliament can still change the position by a later law."
+    },
+    {
+     "label": "4",
+     "text": "The code that has been in force in Uttarakhand since January 2025 also applies to members of the Scheduled Tribes.",
+     "truth": false,
+     "why": "Section 2 of the code says that nothing in it applies to the members of any Scheduled Tribe."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 44 speaks of the State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 44",
+    "quote": "The State shall endeavour to secure for the citizens a uniform civil code"
+   },
+   {
+    "claim": "The State has the same meaning as in Part III.",
+    "basis": "Constitution of India (legislative.gov.in), Article 36",
+    "quote": "\"the State\" has the same meaning as in Part III"
+   },
+   {
+    "claim": "Entry 5 of the Concurrent List.",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, List III, entry 5",
+    "quote": "Marriage and divorce; infants and minors; adoption; wills, intestacy and succession"
+   },
+   {
+    "claim": "A State law with the President's assent prevails in that State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 254(2)",
+    "quote": "reserved for the consideration of the President and has received his assent, prevail in that State"
+   },
+   {
+    "claim": "Nothing in the code of Uttarakhand applies to the members of any Scheduled Tribes. The amending Act 2 of 2026 did not change this section.",
+    "basis": "Uniform Civil Code, Uttarakhand, 2024 (Act 3 of 2024), section 2, https://prsindia.org/files/bills_acts/acts_states/uttarakhand/2024/Act3of2024UK.pdf (the same file also holds the amending Act 2 of 2026)"
+   },
+   {
+    "claim": "The President gave assent to the code of Gujarat.",
+    "basis": "LiveLaw, 3 October 2026, https://www.livelaw.in/news-updates/president-gives-assent-to-gujarats-uniform-civil-code-552901"
+   },
+   {
+    "claim": "The President gave assent to the code of Madhya Pradesh.",
+    "basis": "Akashvani News, December 2026, https://newsonair.gov.in/president-gives-assent-to-madhya-pradesh-uniform-civil-code-bill-2026/"
+   },
+   {
+    "claim": "The code of Uttarakhand has been in force since January 2025.",
+    "basis": "Akashvani News, 27 January 2026, https://newsonair.gov.in/uttarakhand-govt-implements-the-ucc-amendment-ordinance-2026/"
+   }
+  ]
+ },
+ {
+  "id": "n9-13",
+  "point": "9.1",
+  "stem": "Article 51 of the Constitution of India is on the promotion of international peace and security. Consider the following aims:\n\n1. To encourage the settlement of international disputes by arbitration\n\n2. To foster respect for international law and treaty obligations\n\n3. To maintain just and honourable relations between nations\n\nWhich of the above are contained in Article 51?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Article 51 has four clauses. The fourth aim, not in this list, is the first of the Article: to promote **international peace and security**.\n\n- **Aim 1: contained.** This is Article 51(d).\n- **Aim 2: contained.** This is Article 51(c).\n- **Aim 3: contained.** This is Article 51(b).\n\nArticle 51 does not name any policy of the day. Words such as non-alignment are not in it, and like every Directive it cannot be enforced by a court.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Article 51 of the Constitution of India is on the promotion of international peace and security. Consider the following aims:",
+   "ask": "Which of the above are contained in Article 51?",
+   "items": [
+    {
+     "label": "1",
+     "text": "To encourage the settlement of international disputes by arbitration",
+     "truth": true,
+     "why": "This is Article 51(d)."
+    },
+    {
+     "label": "2",
+     "text": "To foster respect for international law and treaty obligations",
+     "truth": true,
+     "why": "This is Article 51(c)."
+    },
+    {
+     "label": "3",
+     "text": "To maintain just and honourable relations between nations",
+     "truth": true,
+     "why": "This is Article 51(b)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Arbitration.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51(d)",
+    "quote": "encourage settlement of international disputes by arbitration"
+   },
+   {
+    "claim": "International law and treaties.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51(c)",
+    "quote": "foster respect for international law and treaty obligations"
+   },
+   {
+    "claim": "Peace and security.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51(a)",
+    "quote": "promote international peace and security"
+   },
+   {
+    "claim": "Article 51 is in Part IV, which no court can enforce.",
+    "basis": "Constitution of India (legislative.gov.in), Article 37",
+    "quote": "shall not be enforceable by any court"
+   },
+   {
+    "claim": "Just and honourable relations.",
+    "basis": "Constitution of India (legislative.gov.in), Article 51(b)",
+    "quote": "maintain just and honourable relations between nations"
+   }
+  ]
+ },
+ {
+  "id": "n9-14",
+  "point": "9.1",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nA farm worker cannot get a court order for a living wage on the strength of Article 43 alone.\n\n**Statement II:**  \nArticle 43 of the Constitution of India covers agricultural workers as well as industrial workers.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both statements are correct. The reason for Statement I is **Article 37**, not the range of workers in Article 43.\n\n- **Statement I: correct.** Article 43 is a Directive Principle, and Article 37 says that no court can enforce Part IV.\n- **Statement II: correct.** It speaks of \"all workers, agricultural, industrial or otherwise\". This is about who is meant, and it does not explain Statement I.\n\nA **minimum wage** is different from a living wage: it is fixed under the Code on Wages, 2019, and an employer who pays less breaks the law.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A farm worker cannot get a court order for a living wage on the strength of Article 43 alone.",
+     "truth": true,
+     "why": "Article 43 is a Directive Principle, and Article 37 says that no court can enforce Part IV."
+    },
+    {
+     "label": "2",
+     "text": "Article 43 of the Constitution of India covers agricultural workers as well as industrial workers.",
+     "truth": true,
+     "why": "It speaks of \"all workers, agricultural, industrial or otherwise\". This is about who is meant, and it does not explain Statement I."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No court can enforce Part IV.",
+    "basis": "Constitution of India (legislative.gov.in), Article 37",
+    "quote": "The provisions contained in this Part shall not be enforceable by any court"
+   },
+   {
+    "claim": "Article 43 covers all workers.",
+    "basis": "Constitution of India (legislative.gov.in), Article 43",
+    "quote": "to all workers, agricultural, industrial or otherwise, work, a living wage"
+   },
+   {
+    "claim": "Employers may not pay less than the minimum wage.",
+    "basis": "PRS, Code on Wages, 2019, https://prsindia.org/billtrack/the-code-on-wages-2019"
+   }
+  ]
+ },
+ {
+  "id": "n9-101",
+  "round": 2,
+  "point": "9.5",
+  "plan": "p9-107",
+  "idea": "Equal pay stands only in Article 39(d), but a public servant can win it through Articles 14 and 16 read in its light.",
+  "note": "k9-2",
+  "asOf": "2026-12-26",
+  "stem": "'A' and 'B' are drivers of the same government. They do the same work with the same qualifications, but 'B' gets less pay because he belongs to another department. In the light of the Supreme Court's judgment in Randhir Singh (1982), consider the following statements:\n\n1. 'B' can go to court with Article 39(d) alone, because it names equal pay for equal work.\n\n2. 'B' can rely on Articles 14 and 16, read in the light of Article 39(d).\n\n3. A higher scale for drivers with higher qualifications or longer experience would not violate this principle.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "1, 2 and 3",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "This is how a Directive reaches a court: not by itself, but by giving **meaning to a Fundamental Right**.\n\n- **Statement 1: not correct.** Article 39(d) is a **Directive Principle**. By Article 37 no court can enforce it.\n- **Statement 2: correct.** The Court found the principle in the two **equality Articles** when they are read together with the Directive.\n- **Statement 3: correct.** The principle is for **equal** work under equal conditions. Different grades can rest on qualifications or experience.\n\nThe Court read \"for both men and women\" as equal pay for everyone, and not only as between the sexes.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "'A' and 'B' are drivers of the same government. They do the same work with the same qualifications, but 'B' gets less pay because he belongs to another department. In the light of the Supreme Court's judgment in Randhir Singh (1982), consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "'B' can go to court with Article 39(d) alone, because it names equal pay for equal work.",
+     "truth": false,
+     "why": "Article 39(d) is a **Directive Principle**. By Article 37 no court can enforce it."
+    },
+    {
+     "label": "2",
+     "text": "'B' can rely on Articles 14 and 16, read in the light of Article 39(d).",
+     "truth": true,
+     "why": "The Court found the principle in the two **equality Articles** when they are read together with the Directive."
+    },
+    {
+     "label": "3",
+     "text": "A higher scale for drivers with higher qualifications or longer experience would not violate this principle.",
+     "truth": true,
+     "why": "The principle is for **equal** work under equal conditions. Different grades can rest on qualifications or experience."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Equal pay for equal work is not expressly a Fundamental Right; it can be deduced from Articles 14 and 16 read in the light of the Preamble and Article 39(d); grades based on higher qualifications or experience are allowed; belonging to different departments is by itself no reason for unequal pay.",
+    "basis": "Randhir Singh v. Union of India, 1982, https://indiankanoon.org/doc/1230349/"
+   },
+   {
+    "claim": "Equal pay for equal work is a Directive Principle.",
+    "basis": "Constitution of India (legislative.gov.in), Article 39(d)",
+    "quote": "equal pay for equal work for both men and women"
+   },
+   {
+    "claim": "Directive Principles cannot be enforced by a court.",
+    "basis": "Constitution of India (legislative.gov.in), Article 37",
+    "quote": "shall not be enforceable by any court"
+   }
+  ]
+ },
+ {
+  "id": "n9-102",
+  "round": 2,
+  "point": "9.1",
+  "plan": "p9-101",
+  "idea": "A Directive sets an aim for the State but gives no legislature a new power: the Lists still say who may make the law.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the laws needed to carry out some Directive Principles of State Policy, consider the following statements:\n\n1. Article 48 gives Parliament the power to make a law for all States on the slaughter of cows and calves.\n\n2. Village panchayats, which Article 40 wants to see organised, belong to a subject of the State List.\n\n3. On forests and on the protection of wild animals, which Article 48A wants to see safeguarded, both Parliament and the State Legislatures can make laws.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Directives speak to \"the State\", which means the Union and the States alike. **Who** makes the law is still decided by the Seventh Schedule.\n\n- **Statement 1: not correct.** A Directive gives **no power to legislate**. The preservation of stock is a subject of the **State List**.\n- **Statement 2: correct.** Local government is **entry 5 of the State List**.\n- **Statement 3: correct.** Both subjects are in the **Concurrent List**, where the 42nd Amendment put them.\n\nSo Parliament could regulate such a State subject only in the special ways that the Constitution opens, for example at the request of two or more States (Article 252).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the laws needed to carry out some Directive Principles of State Policy, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Article 48 gives Parliament the power to make a law for all States on the slaughter of cows and calves.",
+     "truth": false,
+     "why": "A Directive gives **no power to legislate**. The preservation of stock is a subject of the **State List**."
+    },
+    {
+     "label": "2",
+     "text": "Village panchayats, which Article 40 wants to see organised, belong to a subject of the State List.",
+     "truth": true,
+     "why": "Local government is **entry 5 of the State List**."
+    },
+    {
+     "label": "3",
+     "text": "On forests and on the protection of wild animals, which Article 48A wants to see safeguarded, both Parliament and the State Legislatures can make laws.",
+     "truth": true,
+     "why": "Both subjects are in the **Concurrent List**, where the 42nd Amendment put them."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Local government is a State subject.",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, List II, entry 5",
+    "quote": "local authorities for the purpose of local self-government or village administration"
+   },
+   {
+    "claim": "The preservation of stock is a State subject; the laws of the States on the slaughter of cattle were made under this entry.",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, List II, entry 15; Mohd. Hanif Quareshi v. State of Bihar, 1958, https://indiankanoon.org/doc/93885/",
+    "quote": "Preservation, protection and improvement of stock and prevention of animal diseases"
+   },
+   {
+    "claim": "Forests and the protection of wild animals and birds are in the Concurrent List since the 42nd Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, List III, entries 17A and 17B",
+    "quote": "Protection of wild animals and birds"
+   },
+   {
+    "claim": "Parliament can make a law on a State subject for States that ask for it by resolution.",
+    "basis": "Constitution of India (legislative.gov.in), Article 252(1)",
+    "quote": "should be regulated in such States by Parliament by law"
+   }
+  ]
+ },
+ {
+  "id": "n9-103",
+  "round": 2,
+  "point": "9.7",
+  "plan": "p9-129",
+  "idea": "The living wage is the aim of Article 43; the floor wage is fixed by the Centre; the minimum wage may not lie below the floor and may not be cut down to it.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the wages of workers in India, consider the following statements:\n\n1. The Constitution of India speaks of a living wage, but nowhere of a minimum wage.\n\n2. Under the Code on Wages, 2019, the floor wage may differ from one geographical area to another.\n\n3. Under the same Code, a State whose minimum wage is already above the floor wage may not lower it to the floor.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Three words, three levels: the **living wage** is an aim of the Constitution, the **minimum wage** is what an employer has to pay by law, and the **floor wage** is the line under which no minimum wage may be fixed.\n\n- **Statement 1: correct.** **Article 43** names a living wage \"to all workers, agricultural, industrial or otherwise\". The minimum wage comes from ordinary law.\n- **Statement 2: correct.** The **Central Government** fixes the floor wage, not the States, but it may fix different ones for different areas.\n- **Statement 3: correct.** The minimum wage may not be **below** the floor, and one that is already higher may not be **reduced** for this reason.\n\n**What changed after the book:** the Code on Wages has been in force since 21 November 2025. It replaced the Minimum Wages Act, 1948.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the wages of workers in India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Constitution of India speaks of a living wage, but nowhere of a minimum wage.",
+     "truth": true,
+     "why": "**Article 43** names a living wage \"to all workers, agricultural, industrial or otherwise\". The minimum wage comes from ordinary law."
+    },
+    {
+     "label": "2",
+     "text": "Under the Code on Wages, 2019, the floor wage may differ from one geographical area to another.",
+     "truth": true,
+     "why": "The **Central Government** fixes the floor wage, not the States, but it may fix different ones for different areas."
+    },
+    {
+     "label": "3",
+     "text": "Under the same Code, a State whose minimum wage is already above the floor wage may not lower it to the floor.",
+     "truth": true,
+     "why": "The minimum wage may not be **below** the floor, and one that is already higher may not be **reduced** for this reason."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The State shall endeavour to secure a living wage to all workers; the words \"minimum wage\" do not occur in the Constitution.",
+    "basis": "Constitution of India (legislative.gov.in), Article 43",
+    "quote": "to all workers, agricultural, industrial or otherwise, work, a living wage"
+   },
+   {
+    "claim": "The Central Government fixes the floor wage, which may differ between geographical areas; minimum rates may not be less than the floor wage, and higher ones may not be reduced.",
+    "basis": "Code on Wages, 2019, section 9 (https://indiacode.gov.in/handle/123456789/496699)"
+   },
+   {
+    "claim": "The Code has been in force since 21 November 2025.",
+    "basis": "PIB, 21 November 2025, https://pib.gov.in/PressReleasePage.aspx?PRID=2192463"
+   }
+  ]
+ },
+ {
+  "id": "n9-104",
+  "round": 2,
+  "point": "9.2",
+  "plan": "p9-105",
+  "idea": "That nobody is forced by economic need into work unsuited to age or strength is a Directive, not a part of the Right against Exploitation.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "'Citizens are not to be forced by economic necessity to enter avocations unsuited to their age or strength.'\n\nIn which one of the following does the Constitution of India lay down this aim?",
+  "options": {
+   "a": "The Right against Exploitation",
+   "b": "The Directive Principles of State Policy",
+   "c": "The Fundamental Duties",
+   "d": "The Right to Freedom"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "It is a part of **Article 39(e)**, a Directive Principle, together with the health and strength of workers and the tender age of children.\n\nOption (a) is the trap. The Right against Exploitation (Articles 23 and 24) forbids three definite things: traffic in human beings, forced labour, and the work of children below fourteen in factories, mines and other hazardous employment. The pressure of **poverty** cannot be forbidden in this way, so the Constitution makes it an aim of the policy of the State. Option (c) speaks to citizens and not to the State. Option (d), in Article 19(1)(g), lets a person choose his occupation but does not free him from economic need.",
+  "facts": [
+   {
+    "claim": "The aim is a part of Article 39(e).",
+    "basis": "Constitution of India (legislative.gov.in), Article 39(e)",
+    "quote": "that citizens are not forced by economic necessity to enter avocations unsuited to their age or strength"
+   },
+   {
+    "claim": "Article 23 prohibits traffic in human beings and forced labour.",
+    "basis": "Constitution of India (legislative.gov.in), Article 23(1)",
+    "quote": "Traffic in human beings and begar and other similar forms of forced labour are prohibited"
+   },
+   {
+    "claim": "Article 24 forbids the work of children below fourteen in factories, mines and other hazardous employment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 24",
+    "quote": "No child below the age of fourteen years shall be employed to work in any factory or mine or engaged in any other hazardous employment"
+   }
+  ]
+ },
+ {
+  "id": "n9-105",
+  "round": 2,
+  "point": "9.6",
+  "plan": "p9-103",
+  "idea": "The Directives make no law void and give no officer a power: they guide the making of laws.",
+  "note": "x9-4",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the effect of the Directive Principles of State Policy, consider the following statements:\n\n1. A court can strike down a law for the sole reason that it goes against Article 47.\n\n2. A law that was made to serve Article 46 can still be struck down if it violates Article 15.\n\n3. A District Collector may close a lawful trade by an order that rests on Article 48A alone, though no law gives him this power.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 2.",
+   "c": "There is no correct statement.",
+   "d": "There is only one correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "A Directive guides the **law-maker**. It cannot bring a law down, and it cannot stand in the place of a law.\n\n- **Statement 1: not correct.** No court can enforce a Directive (**Article 37**), so a conflict with a Directive alone does not make a law void.\n- **Statement 2: correct.** A good aim does not save a law from the **Fundamental Rights**. Article 31C protects only laws for Article 39(b) and (c), and only against Articles 14 and 19.\n- **Statement 3: not correct.** A freedom in Article 19 can be restricted only by a **law**. Article 37 tells the State to apply the Directives \"in making laws\"; a Directive does not replace the law.\n\nIf a law did give the Collector this power, Article 48A could help to show that the restriction is reasonable.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the effect of the Directive Principles of State Policy, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A court can strike down a law for the sole reason that it goes against Article 47.",
+     "truth": false,
+     "why": "No court can enforce a Directive (**Article 37**), so a conflict with a Directive alone does not make a law void."
+    },
+    {
+     "label": "2",
+     "text": "A law that was made to serve Article 46 can still be struck down if it violates Article 15.",
+     "truth": true,
+     "why": "A good aim does not save a law from the **Fundamental Rights**. Article 31C protects only laws for Article 39(b) and (c), and only against Articles 14 and 19."
+    },
+    {
+     "label": "3",
+     "text": "A District Collector may close a lawful trade by an order that rests on Article 48A alone, though no law gives him this power.",
+     "truth": false,
+     "why": "A freedom in Article 19 can be restricted only by a **law**. Article 37 tells the State to apply the Directives \"in making laws\"; a Directive does not replace the law."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "2": true,
+     "count": 2
+    },
+    "c": {
+     "count": 0
+    },
+    "d": {
+     "count": 1
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Directives are not enforceable by any court, and the State has the duty to apply them in making laws.",
+    "basis": "Constitution of India (legislative.gov.in), Article 37",
+    "quote": "it shall be the duty of the State to apply these principles in making laws"
+   },
+   {
+    "claim": "A restriction on the freedom of trade needs a law.",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(6)",
+    "quote": "or prevent the State from making any law imposing, in the interests of the general public, reasonable restrictions"
+   },
+   {
+    "claim": "A restriction under Article 19(2) to (6) must rest on a law with statutory force, not on an executive or departmental instruction.",
+    "basis": "Bijoe Emmanuel v. State of Kerala, 1986, https://indiankanoon.org/doc/1508089/"
+   },
+   {
+    "claim": "A law under Article 31C is protected from Articles 14 and 19.",
+    "basis": "Constitution of India (legislative.gov.in), Article 31C",
+    "quote": "shall be deemed to be void on the ground that it is inconsistent with, or takes away or abridges any of the rights"
+   }
+  ]
+ },
+ {
+  "id": "n9-106",
+  "round": 2,
+  "point": "9.5",
+  "plan": "p9-128",
+  "idea": "The right to education is unconditional only up to fourteen; beyond that it depends on the economic capacity of the State.",
+  "note": "k9-7",
+  "asOf": "2026-12-26",
+  "stem": "A student of nineteen says: \"The right to education is a Fundamental Right. So the State has to pay for my college.\"\n\nWhich one of the following is the best reply under the Constitution of India as the Supreme Court has read it?",
+  "options": {
+   "a": "She is right, because Article 21A covers every stage of education.",
+   "b": "She is wrong, because beyond fourteen the right depends on what the State can afford.",
+   "c": "She is right, because Article 41 names a right to education without any condition.",
+   "d": "She is wrong, because the Court has never found a right to education in Article 21."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "In 1993 the Court found the right to education in Article 21 and took its limits from the **Directives**: free education until the age of **fourteen**, and after that within the economic capacity and development of the State, as **Article 41** says.\n\nOption (a): Article 21A, in force since 2010, is for children of **six to fourteen years**. Option (c): Article 41 does name education, but \"within the limits of its economic capacity and development\". Option (d): the judgment of 1993 (Unni Krishnan) did find this right in Article 21, nine years before the amendment that brought Article 21A was passed.",
+  "facts": [
+   {
+    "claim": "Every child has a right to free education until fourteen; thereafter the right is subject to the limits of the economic capacity and development of the State.",
+    "basis": "Unni Krishnan v. State of Andhra Pradesh, 1993, https://indiankanoon.org/doc/1775396/"
+   },
+   {
+    "claim": "Article 21A is for children of six to fourteen years.",
+    "basis": "Constitution of India (legislative.gov.in), Article 21A",
+    "quote": "free and compulsory education to all children of the age of six to fourteen years"
+   },
+   {
+    "claim": "Article 41 makes provision for education within the limits of economic capacity.",
+    "basis": "Constitution of India (legislative.gov.in), Article 41",
+    "quote": "within the limits of its economic capacity and development, make effective provision for securing the right to work, to education"
+   }
+  ]
+ },
+ {
+  "id": "n9-107",
+  "round": 2,
+  "point": "9.7",
+  "plan": "p9-106",
+  "idea": "What became of some Directives: one turned into a Fundamental Right, one got a Part of its own, others are still only Directives in the text.",
+  "note": "k9-2",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following pairs about matters that the Constitution of 1950 placed, or a later amendment put, in the Directive Principles:\n\n|  | Matter | Where it stands in the text today |\n| --- | --- | --- |\n| 1. | Free and compulsory education from six to fourteen years | A Fundamental Right |\n| 2. | Organisation of village panchayats | Still a Directive, and also a separate Part of the Constitution |\n| 3. | Free legal aid | A Fundamental Right named in Part III |\n| 4. | Uniform civil code | Still only a Directive |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "A Directive can bear fruit in four ways: by an **amendment** (21A, Part IX), by a **law**, by a **judgment**, or not yet at all.\n\n- **Pair 1: correct.** It moved to **Article 21A**. Article 45 now speaks of care and education before the age of six.\n- **Pair 2: correct.** Article 40 has stayed. The 73rd Amendment added **Part IX** to it.\n- **Pair 3: not correct.** The text names it only in **Article 39A**, a Directive. The courts have read it into Article 21.\n- **Pair 4: correct.** **Article 44** has not been changed. A State may make such a code by its own law, but that does not change the Article.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs about matters that the Constitution of 1950 placed, or a later amendment put, in the Directive Principles:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Free and compulsory education from six to fourteen years – A Fundamental Right",
+     "truth": true,
+     "why": "It moved to **Article 21A**. Article 45 now speaks of care and education before the age of six."
+    },
+    {
+     "label": "2",
+     "text": "Organisation of village panchayats – Still a Directive, and also a separate Part of the Constitution",
+     "truth": true,
+     "why": "Article 40 has stayed. The 73rd Amendment added **Part IX** to it."
+    },
+    {
+     "label": "3",
+     "text": "Free legal aid – A Fundamental Right named in Part III",
+     "truth": false,
+     "why": "The text names it only in **Article 39A**, a Directive. The courts have read it into Article 21."
+    },
+    {
+     "label": "4",
+     "text": "Uniform civil code – Still only a Directive",
+     "truth": true,
+     "why": "**Article 44** has not been changed. A State may make such a code by its own law, but that does not change the Article."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Matter",
+    "Where it stands in the text today"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Free and compulsory education from six to fourteen is a Fundamental Right.",
+    "basis": "Constitution of India (legislative.gov.in), Article 21A",
+    "quote": "free and compulsory education to all children of the age of six to fourteen years"
+   },
+   {
+    "claim": "Article 45 now deals with children below six.",
+    "basis": "Constitution of India (legislative.gov.in), Article 45",
+    "quote": "early childhood care and education for all children until they complete the age of six years"
+   },
+   {
+    "claim": "Article 40 is still in Part IV; the panchayats have Part IX.",
+    "basis": "Constitution of India (legislative.gov.in), Article 40 and Part IX",
+    "quote": "The State shall take steps to organise village panchayats"
+   },
+   {
+    "claim": "Free legal aid is named in Article 39A.",
+    "basis": "Constitution of India (legislative.gov.in), Article 39A",
+    "quote": "provide free legal aid, by suitable legislation or schemes"
+   },
+   {
+    "claim": "The uniform civil code is a Directive.",
+    "basis": "Constitution of India (legislative.gov.in), Article 44",
+    "quote": "The State shall endeavour to secure for the citizens a uniform civil code"
+   }
+  ]
+ },
+ {
+  "id": "n9-108",
+  "round": 2,
+  "point": "9.2",
+  "plan": "p9-118",
+  "idea": "Article 46 covers all weaker sections, not only the Scheduled Castes and Tribes, and asks for promotion and protection, not for reserved seats.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to Article 46 of the Constitution of India, consider the following statements:\n\n1. Its promise covers weaker sections other than the Scheduled Castes and the Scheduled Tribes as well.\n\n2. It directs the State to reserve seats for the weaker sections in the legislatures.\n\n3. It asks the State to protect them from social injustice and all forms of exploitation.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Article 46 has two verbs: **promote** the educational and economic interests, and **protect** from injustice and exploitation.\n\n- **Statement 1: correct.** It speaks of \"**the weaker sections of the people**\" and names the Scheduled Castes and Tribes \"in particular\".\n- **Statement 2: not correct.** It speaks of **educational and economic interests**. Reserved seats in the Lok Sabha and the Assemblies come from Articles 330 and 332.\n- **Statement 3: correct.** This is the second half of the Article: not only help, but also **protection**.\n\nThe Article does not say who else belongs to the weaker sections.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Article 46 of the Constitution of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Its promise covers weaker sections other than the Scheduled Castes and the Scheduled Tribes as well.",
+     "truth": true,
+     "why": "It speaks of \"**the weaker sections of the people**\" and names the Scheduled Castes and Tribes \"in particular\"."
+    },
+    {
+     "label": "2",
+     "text": "It directs the State to reserve seats for the weaker sections in the legislatures.",
+     "truth": false,
+     "why": "It speaks of **educational and economic interests**. Reserved seats in the Lok Sabha and the Assemblies come from Articles 330 and 332."
+    },
+    {
+     "label": "3",
+     "text": "It asks the State to protect them from social injustice and all forms of exploitation.",
+     "truth": true,
+     "why": "This is the second half of the Article: not only help, but also **protection**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Article 46 speaks of the weaker sections, in particular the Scheduled Castes and Tribes.",
+    "basis": "Constitution of India (legislative.gov.in), Article 46",
+    "quote": "the educational and economic interests of the weaker sections of the people, and, in particular, of the Scheduled Castes and the Scheduled Tribes"
+   },
+   {
+    "claim": "The State shall protect them from social injustice and exploitation.",
+    "basis": "Constitution of India (legislative.gov.in), Article 46",
+    "quote": "shall protect them from social injustice and all forms of exploitation"
+   },
+   {
+    "claim": "Seats in the Lok Sabha are reserved for the Scheduled Castes and Tribes.",
+    "basis": "Constitution of India (legislative.gov.in), Article 330(1)",
+    "quote": "Seats shall be reserved in the House of the People for"
+   }
+  ]
+ },
+ {
+  "id": "n9-109",
+  "round": 2,
+  "point": "9.1",
+  "plan": "p9-117",
+  "idea": "For Ambedkar the sanction behind the Directives is the voter: a government need not answer in court, but it must answer at the election.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Critics in the Constituent Assembly said that the Directive Principles would have no legal force behind them. Speaking on the Draft Constitution in November 1948, B. R. Ambedkar replied that whoever holds power cannot ignore them.\n\nBefore whom, according to him, would a government certainly have to answer if it did?",
+  "options": {
+   "a": "The Supreme Court, when somebody brings a petition",
+   "b": "The President, when a Bill comes to him for assent",
+   "c": "The electorate, at the time of the election",
+   "d": "The Upper House, when it debates the budget"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Ambedkar's point: a government \"may not have to answer for their breach in a Court of Law\", but it will have to answer for them \"**before the electorate at election time**\". The sanction is political and not legal.\n\nOption (a) is what Article 37 rules out. Options (b) and (d) have no basis in his speech or in Part IV. In the same speech he compared the Directives to the Instruments of Instructions that had been given to Governors, with one difference: these are instructions to the Legislature and the Executive.",
+  "facts": [
+   {
+    "claim": "Ambedkar said that whoever captures power will have to respect the Directive Principles; he may not have to answer for their breach in a court of law, but will certainly have to answer for them before the electorate at election time.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/"
+   },
+   {
+    "claim": "The Directives are another name for Instruments of Instructions; the difference is that they are instructions to the Legislature and the Executive.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/"
+   },
+   {
+    "claim": "No court can enforce the Directives.",
+    "basis": "Constitution of India (legislative.gov.in), Article 37",
+    "quote": "shall not be enforceable by any court"
+   }
+  ]
+ },
+ {
+  "id": "n9-111",
+  "round": 2,
+  "point": "9.2",
+  "plan": "p9-115",
+  "idea": "Housing, a right to information and land reform sound like Directives but are not named in Part IV.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Consider the following aims of public policy:\n\n1. Provision of housing for all\n\n2. Raising the level of nutrition of the people\n\n3. Access of citizens to the information held by public offices\n\n4. Redistribution of agricultural land to the landless\n\nHow many of the above are expressly mentioned in the Directive Principles of State Policy in the Constitution of India?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Many good aims of today are not named in Part IV. Ask for the **words** of Articles 38 to 51, not for what a welfare State should do.\n\n- **Aim 1: not mentioned.** Part IV speaks of a decent standard of life, but **housing is not named**. The courts have found a right to shelter in Article 21.\n- **Aim 2: mentioned.** **Article 47** puts this among the primary duties of the State.\n- **Aim 3: not mentioned.** It is not in Part IV. The courts found this right in **Article 19(1)(a)**, and an Act of 2005 gives it effect.\n- **Aim 4: not mentioned.** Part IV has no such words. Article 39(b) speaks in general of the **material resources of the community**; laws on estates are protected by Article 31A in Part III.\n\nSuch aims can still rest on a general Directive, such as Article 38 on a just social order.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following aims of public policy:",
+   "ask": "How many of the above are expressly mentioned in the Directive Principles of State Policy in the Constitution of India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Provision of housing for all",
+     "truth": false,
+     "why": "Part IV speaks of a decent standard of life, but **housing is not named**. The courts have found a right to shelter in Article 21."
+    },
+    {
+     "label": "2",
+     "text": "Raising the level of nutrition of the people",
+     "truth": true,
+     "why": "**Article 47** puts this among the primary duties of the State."
+    },
+    {
+     "label": "3",
+     "text": "Access of citizens to the information held by public offices",
+     "truth": false,
+     "why": "It is not in Part IV. The courts found this right in **Article 19(1)(a)**, and an Act of 2005 gives it effect."
+    },
+    {
+     "label": "4",
+     "text": "Redistribution of agricultural land to the landless",
+     "truth": false,
+     "why": "Part IV has no such words. Article 39(b) speaks in general of the **material resources of the community**; laws on estates are protected by Article 31A in Part III."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Raising the level of nutrition is among the primary duties of the State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 47",
+    "quote": "the raising of the level of nutrition and the standard of living of its people"
+   },
+   {
+    "claim": "Article 39(b) speaks of the material resources of the community.",
+    "basis": "Constitution of India (legislative.gov.in), Article 39(b)",
+    "quote": "the ownership and control of the material resources of the community are so distributed as best to subserve the common good"
+   },
+   {
+    "claim": "Article 31A protects laws on the acquisition of estates.",
+    "basis": "Constitution of India (legislative.gov.in), Article 31A(1)(a)",
+    "quote": "the acquisition by the State of any estate or of any rights therein"
+   },
+   {
+    "claim": "The right to shelter is one of the facets of Article 21.",
+    "basis": "In Re: Directions in the Matter of Demolition of Structures, 13 November 2024, paragraph 78, https://api.sci.gov.in/supremecourt/2022/12239/12239_2022_2_1501_57147_Judgement_13-Nov-2024.pdf"
+   },
+   {
+    "claim": "The right to know flows from the freedom of expression in Article 19(1)(a).",
+    "basis": "Public Interest Foundation v. Union of India, 2018, https://www.scobserver.in/reports/public-interest-foundation-uoi-framing-of-charges-electoral-disqualification-judgment-in-plain-english/"
+   },
+   {
+    "claim": "The Right to Information Act, 2005 gives citizens access to information under the control of public authorities.",
+    "basis": "Right to Information Act, 2005, long title and section 3"
+   }
+  ]
+ },
+ {
+  "id": "n9-113",
+  "round": 2,
+  "point": "9.4",
+  "plan": "p9-113",
+  "idea": "Article 350A asks for primary teaching in the mother tongue for children of linguistic minorities, in any language, and lets the President give directions to a State.",
+  "note": "k9-9",
+  "asOf": "2026-12-26",
+  "stem": "Article 350A of the Constitution of India is a directive that stands outside Part IV. With reference to instruction in the mother tongue under this Article, consider the following statements:\n\n1. It is to be provided up to the end of the secondary stage of education.\n\n2. It is meant only for languages listed in the Eighth Schedule.\n\n3. The President may issue directions to a State to secure such facilities.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "2 and 3 only",
+   "d": "3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Look for three points in the Article: **which children** (linguistic minorities), **which stage** (primary), and **who can press a State** (the President).\n\n- **Statement 1: not correct.** The Article speaks only of the **primary stage**.\n- **Statement 2: not correct.** The Article names no list. It asks who the children are: they must belong to a **linguistic minority group**.\n- **Statement 3: correct.** This is unusual for a directive: the **President** can tell a State what is necessary or proper.\n\nIn May 2026 the Supreme Court used this Article together with Articles 19(1)(a) and 21A in a case about Rajasthani, a language that is not in the Eighth Schedule. It said that education cannot be tied to the languages of that Schedule.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Article 350A of the Constitution of India is a directive that stands outside Part IV. With reference to instruction in the mother tongue under this Article, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is to be provided up to the end of the secondary stage of education.",
+     "truth": false,
+     "why": "The Article speaks only of the **primary stage**."
+    },
+    {
+     "label": "2",
+     "text": "It is meant only for languages listed in the Eighth Schedule.",
+     "truth": false,
+     "why": "The Article names no list. It asks who the children are: they must belong to a **linguistic minority group**."
+    },
+    {
+     "label": "3",
+     "text": "The President may issue directions to a State to secure such facilities.",
+     "truth": true,
+     "why": "This is unusual for a directive: the **President** can tell a State what is necessary or proper."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Every State and local authority shall endeavour to provide instruction in the mother tongue at the primary stage to children of linguistic minority groups.",
+    "basis": "Constitution of India (legislative.gov.in), Article 350A",
+    "quote": "instruction in the mother-tongue at the primary stage of education to children belonging to linguistic minority groups"
+   },
+   {
+    "claim": "The President may issue directions to a State for this.",
+    "basis": "Constitution of India (legislative.gov.in), Article 350A",
+    "quote": "the President may issue such directions to any State as he considers necessary or proper"
+   },
+   {
+    "claim": "Articles 19(1)(a), 21A and 350A recognise that meaningful education cannot be strictly confined to the languages listed in the Eighth Schedule.",
+    "basis": "Padam Mehta v. State of Rajasthan, 12 May 2026, 2026 INSC 476, https://www.scobserver.in/supreme-court-observer-law-reports-scolr/padan-mehta-v-state-of-rajasthan-right-to-education-in-regional-language/"
+   }
+  ]
+ },
+ {
+  "id": "n9-114",
+  "round": 2,
+  "point": "9.6",
+  "plan": "p9-114",
+  "idea": "Nobody has a Fundamental Right to deal in liquor as a drink, but a State that allows the trade must treat qualified persons equally.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to trade in liquor as a drink, and to Article 47 of the Constitution of India as the Supreme Court has read it together with Article 19, consider the following statements:\n\n1. The owner of a hotel can defeat a complete ban on such liquor by relying on his freedom to carry on a trade.\n\n2. A State may sell such liquor itself, although Article 47 asks it to bring about prohibition.\n\n3. A State that gives licences to private sellers may prefer one qualified applicant to another as it likes.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "2 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Directive in Article 47 makes the hand of the State very free: ban, monopoly or licences. What stays is **equal treatment** of those who are allowed to trade.\n\n- **Statement 1: not correct.** Nobody has a **Fundamental Right** to trade in liquor as a drink. A State may ban the trade completely.\n- **Statement 2: correct.** The Court allows even a **monopoly of the State**. It sees in it one way to control the trade.\n- **Statement 3: not correct.** Once the State permits the trade, it **cannot discriminate** between citizens who are qualified for it.\n\nIt is different with medicines and toilet preparations that contain alcohol: that trade cannot be banned, only restricted in a reasonable way.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to trade in liquor as a drink, and to Article 47 of the Constitution of India as the Supreme Court has read it together with Article 19, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The owner of a hotel can defeat a complete ban on such liquor by relying on his freedom to carry on a trade.",
+     "truth": false,
+     "why": "Nobody has a **Fundamental Right** to trade in liquor as a drink. A State may ban the trade completely."
+    },
+    {
+     "label": "2",
+     "text": "A State may sell such liquor itself, although Article 47 asks it to bring about prohibition.",
+     "truth": true,
+     "why": "The Court allows even a **monopoly of the State**. It sees in it one way to control the trade."
+    },
+    {
+     "label": "3",
+     "text": "A State that gives licences to private sellers may prefer one qualified applicant to another as it likes.",
+     "truth": false,
+     "why": "Once the State permits the trade, it **cannot discriminate** between citizens who are qualified for it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "There is no Fundamental Right to trade in liquor as a beverage; the State may prohibit it, create a monopoly for itself or sell licences; when it permits the trade it cannot discriminate between qualified citizens; it cannot prohibit trade in medicinal and toilet preparations containing alcohol.",
+    "basis": "Khoday Distilleries v. State of Karnataka, 1994, paragraphs 60 and 62, https://indiankanoon.org/doc/675008/"
+   },
+   {
+    "claim": "The State shall endeavour to bring about prohibition.",
+    "basis": "Constitution of India (legislative.gov.in), Article 47",
+    "quote": "prohibition of the consumption except for medicinal purposes of intoxicating drinks"
+   }
+  ]
+ },
+ {
+  "id": "n9-115",
+  "round": 2,
+  "point": "9.2",
+  "plan": "p9-124",
+  "idea": "Article 48 is first about modern farming; its ban on slaughter covers milch and draught cattle, not all animals.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to Article 48 of the Constitution of India, consider the following statements:\n\n1. It asks the State to take steps for prohibiting the slaughter of all animals that are kept on farms.\n\n2. It asks the State to organise agriculture and animal husbandry on modern and scientific lines.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Article 48 is known for the cow, but its heading is \"**Organisation of agriculture and animal husbandry**\".\n\n- **Statement 1: not correct.** It names **cows and calves and other milch and draught cattle**. Goats, sheep or poultry are not named.\n- **Statement 2: correct.** This is how the Article **begins**. The lines on cattle follow as a particular step.\n\nIt also asks the State to preserve and improve the breeds. Do not mix it up with Article 48A, which is about the environment, forests and wild life.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to Article 48 of the Constitution of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It asks the State to take steps for prohibiting the slaughter of all animals that are kept on farms.",
+     "truth": false,
+     "why": "It names **cows and calves and other milch and draught cattle**. Goats, sheep or poultry are not named."
+    },
+    {
+     "label": "2",
+     "text": "It asks the State to organise agriculture and animal husbandry on modern and scientific lines.",
+     "truth": true,
+     "why": "This is how the Article **begins**. The lines on cattle follow as a particular step."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The State shall endeavour to organise agriculture and animal husbandry on modern and scientific lines.",
+    "basis": "Constitution of India (legislative.gov.in), Article 48",
+    "quote": "organise agriculture and animal husbandry on modern and scientific lines"
+   },
+   {
+    "claim": "The words on slaughter name cows, calves and other milch and draught cattle.",
+    "basis": "Constitution of India (legislative.gov.in), Article 48",
+    "quote": "prohibiting the slaughter, of cows and calves and other milch and draught cattle"
+   }
+  ]
+ },
+ {
+  "id": "n9-116",
+  "round": 2,
+  "point": "9.7",
+  "plan": "p9-102",
+  "idea": "Work and its allowance can be claimed because an Act gives them, not because Article 41 names a right to work.",
+  "note": "k9-1",
+  "asOf": "2026-12-26",
+  "stem": "'S' lives in a village where the Act of 2025 on guaranteed rural employment applies. She asks for work for her registered household, which has had no work under the Act this year. No farming season in which the Act stops such work falls in this time. Three weeks later she has received neither work nor an answer. Consider the following statements about her position:\n\n1. Even without the Act, she could go to court for an allowance under Article 41 of the Constitution of India.\n\n2. The Act made the right to work in Article 41 a Fundamental Right.\n\n3. She can claim an unemployment allowance, because the Act provides for one.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 2.",
+   "c": "There is only one correct statement.",
+   "d": "There are two correct statements, that are statements 1 and 3."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Directive gives the **aim**, the Act gives the **claim**. This is how most Directives become useful to a citizen.\n\n- **Statement 1: not correct.** Article 41 names public assistance in cases of unemployment, but no court can enforce a **Directive Principle**.\n- **Statement 2: not correct.** An ordinary Act cannot add to **Part III**. It gives a legal right, which Parliament can change by another Act.\n- **Statement 3: correct.** The Act promises it if no work is given within **fifteen days** of the application, or of the day from which work was asked for, if that is later.\n\n**What changed after the book:** this Act, the **Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025**, is in force in all States since 1 July 2026. It replaced the Mahatma Gandhi National Rural Employment Guarantee Act, 2005. It guarantees 125 days of work in a year to a rural household instead of 100, but in the main farming seasons, sixty days in a year, no work is done under it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "'S' lives in a village where the Act of 2025 on guaranteed rural employment applies. She asks for work for her registered household, which has had no work under the Act this year. No farming season in which the Act stops such work falls in this time. Three weeks later she has received neither work nor an answer. Consider the following statements about her position:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Even without the Act, she could go to court for an allowance under Article 41 of the Constitution of India.",
+     "truth": false,
+     "why": "Article 41 names public assistance in cases of unemployment, but no court can enforce a **Directive Principle**."
+    },
+    {
+     "label": "2",
+     "text": "The Act made the right to work in Article 41 a Fundamental Right.",
+     "truth": false,
+     "why": "An ordinary Act cannot add to **Part III**. It gives a legal right, which Parliament can change by another Act."
+    },
+    {
+     "label": "3",
+     "text": "She can claim an unemployment allowance, because the Act provides for one.",
+     "truth": true,
+     "why": "The Act promises it if no work is given within **fifteen days** of the application, or of the day from which work was asked for, if that is later."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "2": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "1": true,
+     "3": true,
+     "count": 2
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An applicant who does not get work within fifteen days is entitled to an unemployment allowance, subject to the conditions of the Act.",
+    "basis": "Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, section 11(1) and (2), https://indiacode.gov.in/server/api/core/bitstreams/0e53763d-6f7a-44f4-8184-3b1bf3374768/content"
+   },
+   {
+    "claim": "The Act guarantees not less than 125 days of employment in a financial year to a rural household; it repeals the Act of 2005 from a notified date.",
+    "basis": "Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, sections 5(1) and 37, https://indiacode.gov.in/server/api/core/bitstreams/0e53763d-6f7a-44f4-8184-3b1bf3374768/content"
+   },
+   {
+    "claim": "The Act came into force on 1 July 2026 in all States and Union territories.",
+    "basis": "Gazette of India, S.O. 2382(E), 11 May 2026, https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/may/doc2026511868001.pdf"
+   },
+   {
+    "claim": "The Act of 2005 was repealed from the same date.",
+    "basis": "SCC Online, 12 May 2026, https://www.scconline.com/blog/post/2026/05/12/vbgramg-act-implemented-from-1-july-2026/ ; PRS Monthly Policy Review, July 2026, https://prsindia.org/files/policy/policy_annual_policy_review/Monthly%20Policy%20Review/2026-07-01/July_2026.pdf"
+   },
+   {
+    "claim": "No work is done under the Act in the notified peak farming seasons, together sixty days in a financial year.",
+    "basis": "Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, section 6, https://indiacode.gov.in/server/api/core/bitstreams/0e53763d-6f7a-44f4-8184-3b1bf3374768/content"
+   },
+   {
+    "claim": "Article 41 names the right to work and public assistance in cases of unemployment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 41",
+    "quote": "public assistance in cases of unemployment, old age, sickness and disablement"
+   },
+   {
+    "claim": "Directives cannot be enforced by a court.",
+    "basis": "Constitution of India (legislative.gov.in), Article 37",
+    "quote": "shall not be enforceable by any court"
+   }
+  ]
+ },
+ {
+  "id": "n9-117",
+  "round": 2,
+  "point": "9.2",
+  "plan": "p9-116",
+  "idea": "Health limits the freedom of religion and is a duty of the State under Article 47, but it is not a ground for limiting speech.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to the places in which the Constitution of India speaks of 'health', consider the following statements:\n\n1. It is one of the grounds to which the freedom of religion in Article 25 is subject.\n\n2. It is one of the grounds in Article 19(2) for restricting the freedom of speech and expression.\n\n3. The improvement of public health is among the primary duties of the State under a Directive Principle.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The same word does different work: in Article 25 it **limits a right**, in Article 47 it **sets an aim** for the State.\n\n- **Statement 1: correct.** Article 25(1) begins \"Subject to public order, morality and **health**\".\n- **Statement 2: not correct.** Article 19(2) has a closed list, and **health is not in it**. Decency or morality is.\n- **Statement 3: correct.** These are the words of **Article 47**.\n\nArticle 39(e) speaks of the health and strength of workers. Trade can also be restricted for the sake of health, because Article 19(6) allows restrictions \"in the interests of the general public\".",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the places in which the Constitution of India speaks of 'health', consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is one of the grounds to which the freedom of religion in Article 25 is subject.",
+     "truth": true,
+     "why": "Article 25(1) begins \"Subject to public order, morality and **health**\"."
+    },
+    {
+     "label": "2",
+     "text": "It is one of the grounds in Article 19(2) for restricting the freedom of speech and expression.",
+     "truth": false,
+     "why": "Article 19(2) has a closed list, and **health is not in it**. Decency or morality is."
+    },
+    {
+     "label": "3",
+     "text": "The improvement of public health is among the primary duties of the State under a Directive Principle.",
+     "truth": true,
+     "why": "These are the words of **Article 47**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The freedom of religion is subject to public order, morality and health.",
+    "basis": "Constitution of India (legislative.gov.in), Article 25(1)",
+    "quote": "Subject to public order, morality and health"
+   },
+   {
+    "claim": "The grounds in Article 19(2) do not include health.",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(2)",
+    "quote": "public order, decency or morality, or in relation to contempt of court, defamation or incitement to an offence"
+   },
+   {
+    "claim": "The improvement of public health is among the primary duties of the State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 47",
+    "quote": "the improvement of public health as among its primary duties"
+   },
+   {
+    "claim": "The health and strength of workers are to be protected.",
+    "basis": "Constitution of India (legislative.gov.in), Article 39(e)",
+    "quote": "that the health and strength of workers, men and women"
+   }
+  ]
+ },
+ {
+  "id": "n9-118",
+  "round": 2,
+  "point": "9.5",
+  "plan": "p9-127",
+  "idea": "Work appears both as a Fundamental Right (chance in public employment, choice of occupation) and as a Directive (livelihood, humane conditions).",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Consider the following pairs about work and the Constitution of India:\n\n|  | Provision | Where it stands |\n| --- | --- | --- |\n| 1. | Equality of opportunity in employment under the State | Fundamental Rights |\n| 2. | Equal right of men and women to an adequate means of livelihood | Fundamental Rights |\n| 3. | Freedom to carry on any occupation, trade or business | Fundamental Rights |\n| 4. | Just and humane conditions of work | Directive Principles |\n\nHow many of the above pairs are correctly matched?",
+  "options": {
+   "a": "Only one pair",
+   "b": "Only two pairs",
+   "c": "Only three pairs",
+   "d": "All four pairs"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "The Fundamental Rights open the **door** to work: an equal chance and a free choice. That there **is** work, with a living and decent conditions, is an aim for the State.\n\n- **Pair 1: correct.** It is the subject of **Article 16**, for all citizens.\n- **Pair 2: not correct.** It is **Article 39(a)**, a Directive, although its text uses the word \"right\".\n- **Pair 3: correct.** It is **Article 19(1)(g)**, for citizens, with reasonable restrictions.\n- **Pair 4: correct.** It is **Article 42**, together with maternity relief.\n\nThe word \"right\" does not decide. Articles 39(a) and 41 use it as well, and both are Directives.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs about work and the Constitution of India:",
+   "ask": "How many of the above pairs are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Equality of opportunity in employment under the State – Fundamental Rights",
+     "truth": true,
+     "why": "It is the subject of **Article 16**, for all citizens."
+    },
+    {
+     "label": "2",
+     "text": "Equal right of men and women to an adequate means of livelihood – Fundamental Rights",
+     "truth": false,
+     "why": "It is **Article 39(a)**, a Directive, although its text uses the word \"right\"."
+    },
+    {
+     "label": "3",
+     "text": "Freedom to carry on any occupation, trade or business – Fundamental Rights",
+     "truth": true,
+     "why": "It is **Article 19(1)(g)**, for citizens, with reasonable restrictions."
+    },
+    {
+     "label": "4",
+     "text": "Just and humane conditions of work – Directive Principles",
+     "truth": true,
+     "why": "It is **Article 42**, together with maternity relief."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Provision",
+    "Where it stands"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Equality of opportunity in public employment is a Fundamental Right.",
+    "basis": "Constitution of India (legislative.gov.in), Article 16(1)",
+    "quote": "equality of opportunity for all citizens in matters relating to employment"
+   },
+   {
+    "claim": "The adequate means of livelihood is a Directive.",
+    "basis": "Constitution of India (legislative.gov.in), Article 39(a)",
+    "quote": "the citizens, men and women equally, have the right to an adequate means of livelihood"
+   },
+   {
+    "claim": "The freedom of occupation is a Fundamental Right.",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(1)(g)",
+    "quote": "to practise any profession, or to carry on any occupation, trade or business"
+   },
+   {
+    "claim": "Just and humane conditions of work are a Directive.",
+    "basis": "Constitution of India (legislative.gov.in), Article 42",
+    "quote": "The State shall make provision for securing just and humane conditions of work and for maternity relief"
+   }
+  ]
+ },
+ {
+  "id": "n9-120",
+  "round": 2,
+  "point": "9.2",
+  "plan": "p9-125",
+  "idea": "The groups socialist, Gandhian and liberal are the work of writers; the Constitution does not sort the Directives.",
+  "note": "k9-10",
+  "asOf": "2026-12-26",
+  "stem": "Many books divide the Directive Principles of State Policy into 'socialist', 'Gandhian' and 'liberal' principles. Which one of the following is correct about this division?",
+  "options": {
+   "a": "Part IV of the Constitution uses these three names as headings.",
+   "b": "The 42nd Amendment put it into the Constitution.",
+   "c": "Article 37 gives each of the three groups a different legal force.",
+   "d": "It was made by writers, and Part IV does not contain it."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Part IV simply lists its Articles, **without any groups**. The names describe where an idea is thought to come from, and writers do not sort every Article in the same way.\n\nOption (a): each Article has its own heading, for example \"Uniform civil code for the citizens\", but there are no headings for groups. Option (b): the 42nd Amendment added new Directives, not a division. Option (c): Article 37 treats all provisions of the Part alike: no court can enforce them, and all are fundamental in the governance of the country. NCERT sorts them in another way: goals, policies, and rights that cannot be claimed in court.",
+  "facts": [
+   {
+    "claim": "Part IV contains no division into socialist, Gandhian and liberal principles.",
+    "basis": "Constitution of India (legislative.gov.in), Part IV, Articles 36 to 51"
+   },
+   {
+    "claim": "Article 37 speaks of all provisions of the Part in the same way.",
+    "basis": "Constitution of India (legislative.gov.in), Article 37",
+    "quote": "The provisions contained in this Part shall not be enforceable by any court"
+   },
+   {
+    "claim": "NCERT lists goals, policies and non-justiciable rights.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 2, https://ncert.nic.in/textbook/pdf/keps202.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n9-501",
+  "round": 2,
+  "point": "9.5",
+  "plan": "p9-501",
+  "idea": "Three famous phrases have three owners and three objects: Austin called Parts III and IV together the conscience, Ambedkar called Article 32 the soul and heart, and he called the Directive Principles another name for the Instruments of Instructions.",
+  "note": null,
+  "stem": "Consider the following information about well-known words on the Constitution of India:\n\n|  | What the words describe | Who said them | The words |\n| --- | --- | --- | --- |\n| 1. | The Fundamental Rights and the Directive Principles together | Granville Austin, in his book on the Constitution | The conscience of the Constitution |\n| 2. | The Preamble | B. R. Ambedkar | The very soul of the Constitution and the very heart of it |\n| 3. | The Directive Principles | B. R. Ambedkar | Another name for the Instruments of Instructions, but addressed to the Legislature and the Executive |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Each phrase shows what its author valued in that part of the Constitution. So ask what the words are about: a **goal**, a **remedy** or an **instruction**.\n\n- **Row 1: correct.** For Austin the wish for a **social revolution** is at the core of the Constitution, and this core lies in **both** Parts, III and IV.\n- **Row 2: not correct.** Ambedkar said this of the Article on constitutional remedies, today **Article 32**. Without it, he said, the Constitution would be a **nullity**.\n- **Row 3: correct.** Under the Act of 1935 the British Government had issued such instructions to the Governor-General and the Governors.\n\nA right without a remedy is worth little. So Ambedkar gave the highest place to the Article that opens the way to the Supreme Court.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information about well-known words on the Constitution of India:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Fundamental Rights and the Directive Principles together – Granville Austin, in his book on the Constitution – The conscience of the Constitution",
+     "truth": true,
+     "why": "For Austin the wish for a **social revolution** is at the core of the Constitution, and this core lies in **both** Parts, III and IV."
+    },
+    {
+     "label": "2",
+     "text": "The Preamble – B. R. Ambedkar – The very soul of the Constitution and the very heart of it",
+     "truth": false,
+     "why": "Ambedkar said this of the Article on constitutional remedies, today **Article 32**. Without it, he said, the Constitution would be a **nullity**."
+    },
+    {
+     "label": "3",
+     "text": "The Directive Principles – B. R. Ambedkar – Another name for the Instruments of Instructions, but addressed to the Legislature and the Executive",
+     "truth": true,
+     "why": "Under the Act of 1935 the British Government had issued such instructions to the Governor-General and the Governors."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "What the words describe",
+    "Who said them",
+    "The words"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Parts III and IV, the Fundamental Rights and the Directive Principles, have been described as the conscience of the Constitution; the core of the commitment to the social revolution lies in them",
+    "basis": "Granville Austin, The Indian Constitution, p. 50, as quoted in Kesavananda Bharati v State of Kerala (24 April 1973), https://indiankanoon.org/doc/257876/"
+   },
+   {
+    "claim": "Ambedkar on Article 32: an Article without which this Constitution would be a nullity; \"It is the very soul of the Constitution and the very heart of it\"",
+    "basis": "Shatrughan Chauhan v Union of India (21 January 2014), https://indiankanoon.org/doc/59968841/, quoting Minerva Mills (1980), paragraph 87"
+   },
+   {
+    "claim": "\"What are called Directive Principles is merely another name for Instrument of Instructions. The only difference is that they are instructions to the Legislature and the Executive.\"",
+    "basis": "B. R. Ambedkar, Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/"
+   },
+   {
+    "claim": "Article 32 gives the right to move the Supreme Court for the enforcement of the rights of Part III",
+    "basis": "Constitution of India (legislative.gov.in), Article 32(1)",
+    "quote": "right to move the Supreme Court by appropriate proceedings for the enforcement"
+   }
+  ]
+ },
+ {
+  "id": "n9-601",
+  "round": 2,
+  "point": "9.7",
+  "plan": "p9-601",
+  "idea": "There is already a civil law of marriage open to all: under the Special Marriage Act two persons of any religion can marry without changing it, and the Indian Succession Act then governs their property, except where both are Hindu, Buddhist, Sikh or Jain.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "With reference to what the Special Marriage Act, 1954 provides, consider the following statements:\n\n1. The Act can be used only if the two persons belong to different religions.\n\n2. Two persons of different religions can marry under the Act, and each of them can keep his or her own religion.\n\n3. If a Hindu and a Muslim marry under the Act, the Indian Succession Act, 1925 governs who inherits their property.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "2 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Act offers a **civil form of marriage**. For the marriage itself the religion of the two persons does not matter.\n\n- **Statement 1: not correct.** Section 4 speaks of a marriage between \"any two persons\". A couple of the same religion can use the Act too.\n- **Statement 2: correct.** Section 4 lists the conditions, for example the age and that neither has a living spouse. A change of religion is not among them. Under the earlier Act of 1872, a Hindu and a Muslim still had to give up their religion first.\n- **Statement 3: correct.** Section 21 says so. Here the personal law of neither of them applies.\n\nSection 21A makes an exception for property. If both are Hindu, Buddhist, Sikh or Jain, section 21 does not apply to them. The Act is a choice and not a duty, so the personal laws stay beside it. In a State with a civil code of its own, such as Uttarakhand, that code has rules on succession too.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to what the Special Marriage Act, 1954 provides, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The Act can be used only if the two persons belong to different religions.",
+     "truth": false,
+     "why": "Section 4 speaks of a marriage between \"any two persons\". A couple of the same religion can use the Act too."
+    },
+    {
+     "label": "2",
+     "text": "Two persons of different religions can marry under the Act, and each of them can keep his or her own religion.",
+     "truth": true,
+     "why": "Section 4 lists the conditions, for example the age and that neither has a living spouse. A change of religion is not among them. Under the earlier Act of 1872, a Hindu and a Muslim still had to give up their religion first."
+    },
+    {
+     "label": "3",
+     "text": "If a Hindu and a Muslim marry under the Act, the Indian Succession Act, 1925 governs who inherits their property.",
+     "truth": true,
+     "why": "Section 21 says so. Here the personal law of neither of them applies."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A marriage between any two persons may be solemnized under the Act; the conditions do not name religion",
+    "basis": "Special Marriage Act, 1954 (https://indiacode.gov.in/server/api/core/bitstreams/2e72a4fa-d870-4e61-a802-1ca0ce7b8b1c/content), section 4"
+   },
+   {
+    "claim": "Under the Act of 1872 persons of different religions had to renounce their religion; under the Act of 1954 any two persons can marry without this",
+    "basis": "Supriyo v. Union of India (17 October 2023), 2023 INSC 920, opinion of the Chief Justice, paragraphs 116 and 117; Special Marriage Act, 1954, section 4"
+   },
+   {
+    "claim": "Succession to the property of persons married under the Act is regulated by the Indian Succession Act, 1925",
+    "basis": "Special Marriage Act, 1954 (https://indiacode.gov.in/server/api/core/bitstreams/2e72a4fa-d870-4e61-a802-1ca0ce7b8b1c/content), section 21"
+   },
+   {
+    "claim": "The Uniform Civil Code of Uttarakhand covers marriage, divorce and succession",
+    "basis": "Uniform Civil Code portal of the Government of Uttarakhand, https://ucc.uk.gov.in/"
+   },
+   {
+    "claim": "Sections 19 and 21 do not apply where both are Hindu, Buddhist, Sikh or Jain",
+    "basis": "Special Marriage Act, 1954 (https://indiacode.gov.in/server/api/core/bitstreams/2e72a4fa-d870-4e61-a802-1ca0ce7b8b1c/content), section 21A"
+   }
+  ]
+ }
+]

@@ -1,0 +1,428 @@
+/* What this app adds to the Prelims PYQ app's styles. Those are in the other files, copied as they are. */
+
+/* ---- timed tests: the mixed test first and across the whole width, then one card per unit in its colour */
+.timed-tests .test-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+}
+.test-grid.is-wide {
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+}
+.test-card.is-mixed {
+  background: var(--accent-soft);
+}
+/* the quiet text stays readable on the tinted card, in the dark theme too */
+.test-card.is-mixed .muted {
+  color: var(--ink-2);
+}
+.test-card.is-unit {
+  border-left: 4px solid var(--subj-edge);
+}
+
+/* ---- colours: a dark unit colour on a dark page is hard to see on rings, bars and card edges */
+@supports (color: color-mix(in srgb, red, blue)) {
+  @media (prefers-color-scheme: dark) {
+    html:not([data-theme='light']) [style*='--subj'] {
+      --subj-edge: color-mix(in srgb, var(--subj) 62%, #fff);
+    }
+  }
+  html[data-theme='dark'] [style*='--subj'] {
+    --subj-edge: color-mix(in srgb, var(--subj) 62%, #fff);
+  }
+}
+
+/* ---- questions per year, as small bars. styles.css has a second .spark (an svg this app does not use)
+   that would otherwise flatten these. Phones leave them out, as before. */
+span.spark {
+  display: inline-flex;
+  width: auto;
+  height: 26px;
+}
+
+/* ---- unit page */
+.chapter-order {
+  margin-bottom: 14px;
+}
+.chapter-n {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.topic-card.is-target {
+  outline: 2px solid var(--subj);
+  outline-offset: 2px;
+}
+.book-points ul {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  columns: 2 280px;
+  column-gap: 24px;
+}
+.book-points li {
+  break-inside: avoid;
+  padding: 3px 0;
+  overflow-wrap: anywhere;
+}
+
+/* ---- Me: "Settings" is the second part of the page, as large as its title */
+h2.h1-second {
+  font-size: var(--fs-2xl);
+}
+
+/* ---- Sure / Fairly sure / Guess on phones 351 to 400px wide: with the key hints the three were wider than the
+   card. r3-a11y.css does this only up to 350px. */
+@media (max-width: 400px) {
+  .commit-buttons {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .commit-buttons .btn {
+    padding: 8px 4px;
+    font-size: var(--fs-sm);
+  }
+  .commit-buttons kbd {
+    display: none;
+  }
+}
+
+/* ---- result tables of a test on small phones: the marks column stood 11px outside its card at 360px */
+@media (max-width: 400px) {
+  .table-wrap table.data th,
+  .table-wrap table.data td {
+    padding-inline: 4px;
+  }
+}
+
+/* the "New question" label stands in one line with the unit and chapter beside it */
+.q-meta .options-badge {
+  align-self: center;
+}
+.answer-panel .sources + .muted {
+  margin-top: 10px;
+}
+
+/* ---- questions whose items are the rows of a table. On a wide screen the cells stand in columns under their
+   headings, with the ✓ ✗ buttons at the end of the row; on a phone each row is a block, every cell under its heading. */
+.judge-cols {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 0 104px 8px 34px;
+  font: 600 var(--fs-sm)/1.3 var(--head);
+  color: var(--ink-2);
+}
+.judge.is-revealed .judge-cols {
+  padding: 0 130px 8px 44px;
+}
+.judge-cells {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 4px 16px;
+}
+.judge.is-inline.is-table .judge-text {
+  font-size: var(--fs-md);
+}
+.judge.is-table .judge-truth {
+  width: 120px;
+  max-width: none;
+}
+.judge.is-table .judge-truth em {
+  display: block;
+}
+.judge-col {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+@media (max-width: 640px) {
+  .judge-cols {
+    display: none;
+  }
+  .judge-cells {
+    grid-auto-flow: row;
+    gap: 8px;
+  }
+  .judge-col {
+    position: static;
+    display: block;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip: auto;
+    font-size: var(--fs-xs);
+    line-height: 1.3;
+    color: var(--muted);
+  }
+  .judge.is-table .judge-buttons {
+    flex-direction: column;
+  }
+  .judge.is-table .judge-truth {
+    width: auto;
+  }
+  .judge.is-table .judge-truth em {
+    display: inline;
+  }
+
+  /* the same for a wide table inside a text (.stacks: more than two columns beside the numbers) */
+  .md table.stacks,
+  .md table.stacks tbody,
+  .md table.stacks tr,
+  .md table.stacks td {
+    display: block;
+    width: auto;
+    border: 0;
+  }
+  .md table.stacks thead {
+    display: none;
+  }
+  .md table.stacks tr {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 6px 10px;
+    padding: 10px 0;
+    border-top: 1px solid var(--line);
+  }
+  .md table.stacks tr:last-child {
+    border-bottom: 1px solid var(--line);
+  }
+  .md table.stacks td {
+    grid-column: 2;
+    padding: 0;
+    min-width: 0;
+    background: none;
+  }
+  .md table.stacks td:first-child {
+    grid-column: 1;
+    font-weight: 600;
+  }
+  .md table.stacks td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-size: var(--fs-xs);
+    line-height: 1.3;
+    color: var(--muted);
+  }
+}
+
+/* ---------- from a question back to its chapter ---------- */
+.chapter-link {
+  text-decoration: none;
+  position: relative;
+}
+.chapter-link:hover {
+  text-decoration: underline;
+}
+.read-again {
+  display: grid;
+  gap: 3px;
+  margin: 0 0 12px;
+  padding: 11px 14px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--subj, var(--accent));
+  border-radius: var(--r-control);
+  color: var(--ink);
+  text-decoration: none;
+}
+.read-again strong {
+  font: 600 var(--fs-sm)/1.4 var(--head);
+}
+.read-again:hover .read-again-go {
+  text-decoration: underline;
+}
+.read-again-go {
+  font-size: var(--fs-sm);
+  color: var(--accent);
+}
+.fact-quote {
+  font-style: italic;
+}
+@media (pointer: coarse) {
+  .chapter-link::after {
+    content: '';
+    position: absolute;
+    inset: -14px -4px;
+  }
+}
+.topic-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  align-items: center;
+}
+.topic-labels .level {
+  align-self: auto;
+}
+.topic-title a {
+  color: inherit;
+  text-decoration: none;
+}
+.topic-title a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Tests: UPSC's papers, one line for each year ---------- */
+.year-tests {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  columns: 2 300px;
+  column-gap: 32px;
+}
+.year-tests li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  break-inside: avoid;
+}
+.year-tests-main {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+.guess-advice {
+  margin: 0 0 12px;
+  max-width: 70ch;
+}
+
+/* ---------- Today: the days to the exam ---------- */
+.exam-line {
+  margin: 0 0 14px;
+  color: var(--ink-2);
+  max-width: 75ch;
+}
+.exam-line strong {
+  font: 600 var(--fs-md)/1.5 var(--head);
+  color: var(--ink);
+}
+/* the last days, the day of the exam and after it: one sentence and one quiet way on */
+.calm p {
+  margin: 0 0 18px;
+  font-size: var(--fs-md);
+  color: var(--ink-2);
+  max-width: 40ch;
+}
+.calm-row {
+  margin-top: 14px;
+}
+.mission-head + .row {
+  margin-top: 18px;
+}
+.today-rows:empty {
+  display: none;
+}
+
+/* ---------- Me: the day of the exam ---------- */
+.exam-date {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+.exam-date input {
+  min-height: 44px;
+  padding: 8px 12px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--control-line);
+  border-radius: var(--r-control);
+}
+.exam-date p {
+  margin: 0;
+}
+
+/* the list that explains the revision ladder: close to its heading, bullets in line with the text around it */
+.how-revision > ul.lede {
+  margin: 4px 0 0;
+  padding-left: 20px;
+}
+.how-revision > ul.lede > li + li {
+  margin-top: 4px;
+}
+
+/* the filter sheet of a phone has room below: its chips go to a second line and none is cut off */
+.filter-sheet .chips {
+  flex-wrap: wrap;
+  overflow-x: visible;
+}
+.answer-panel .sources ul.plain-list {
+  padding-left: 0;
+}
+@media (max-width: 640px) {
+  /* six steps in two full rows */
+  .ladder {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  /* in a test: the question on its own line, the three answers together below it */
+  .conf-inline > span:first-child {
+    flex: 1 0 100%;
+  }
+}
+/* three tiles on a phone: two in the first row, the third as wide as both */
+@media (max-width: 699px) {
+  .quick.is-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .quick.is-3 > :last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* a full ring: "100%" is wider than the numbers before it and ran into the line */
+.ring.is-full .ring-inner strong {
+  font-size: var(--fs-lg);
+}
+
+/* what each daily goal brings: four short lines under the choice, the chosen one marked */
+.goal-lines p {
+  margin: 0 0 6px;
+}
+.goal-lines ul {
+  list-style: none;
+  margin: 0 0 8px;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+.goal-lines li {
+  padding: 5px 10px;
+  border-left: 3px solid transparent;
+}
+.goal-lines li.is-on {
+  border-left-color: var(--accent);
+  background: var(--soft);
+}
+
+/* ---- back to the page where a subject is chosen: in the top bar on a wide screen, above Today on a phone */
+.to-subjects {
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent);
+  font: 600 var(--fs-sm)/1.2 var(--head);
+  text-decoration: none;
+  white-space: pre;
+}
+.to-subjects:hover {
+  text-decoration: underline;
+}
+main > .to-subjects {
+  display: inline-flex;
+  padding: 0 16px;
+}
+.nav > .to-subjects {
+  display: none;
+}
+@media (min-width: 940px) {
+  main > .to-subjects {
+    display: none;
+  }
+  .nav > .to-subjects {
+    display: flex;
+    margin-left: auto;
+  }
+}

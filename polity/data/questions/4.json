@@ -1,0 +1,1720 @@
+[
+ {
+  "id": "n4-1",
+  "point": "4.1",
+  "stem": "With reference to forms of government, consider the following statements:\n\n1. A country whose head of the State is a hereditary monarch can have a parliamentary system of government.\n\n2. A country that is a republic must have a presidential system of government.\n\n3. A country that is a federation must have a presidential system of government.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 2.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Three separate questions are mixed here. **How does the head of the State come to office?** (monarchy or republic). **Whom does the executive answer to?** (parliamentary or presidential). **Is power divided between two levels?** (federal or unitary). An answer to one does not settle the others.\n\n- **Statement 1: correct.** The United Kingdom and Japan have a monarch as the formal head of the State and a Prime Minister who leads a government answerable to the legislature.\n- **Statement 2: not correct.** In a republic the head of the State is elected and not hereditary. Germany, Italy and India are republics with a parliamentary system.\n- **Statement 3: not correct.** India and Canada divide powers between two levels of government and are parliamentary. The United States is a federation with a presidential system.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to forms of government, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A country whose head of the State is a hereditary monarch can have a parliamentary system of government.",
+     "truth": true,
+     "why": "The United Kingdom and Japan have a monarch as the formal head of the State and a Prime Minister who leads a government answerable to the legislature."
+    },
+    {
+     "label": "2",
+     "text": "A country that is a republic must have a presidential system of government.",
+     "truth": false,
+     "why": "In a republic the head of the State is elected and not hereditary. Germany, Italy and India are republics with a parliamentary system."
+    },
+    {
+     "label": "3",
+     "text": "A country that is a federation must have a presidential system of government.",
+     "truth": false,
+     "why": "India and Canada divide powers between two levels of government and are parliamentary. The United States is a federation with a presidential system."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "2": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The UK and Japan are parliamentary systems with a monarch as the nominal or formal head of the State; Italy and Germany are parliamentary with a president as the head of the State.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, Chapter 4 (Executive), https://ncert.nic.in/textbook/pdf/keps204.pdf"
+   },
+   {
+    "claim": "Canada has a parliamentary democracy with a constitutional monarchy, and its Constitution divides powers between Parliament and the Provinces.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, Chapter 4 (Executive), https://ncert.nic.in/textbook/pdf/keps204.pdf"
+   },
+   {
+    "claim": "India has an elected President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 54",
+    "quote": "The President shall be elected by the members of an electoral college"
+   }
+  ]
+ },
+ {
+  "id": "n4-2",
+  "point": "4.4",
+  "stem": "The Prime Minister is a member of the Rajya Sabha. An ordinary Bill of the Government, passed by the Lok Sabha, is defeated in the Rajya Sabha.\n\n'X' says that the whole Council of Ministers must resign. 'Y' says that the Prime Minister alone must resign, as he has lost in his own House. 'Z' says that nobody has to resign.\n\nWho is right?",
+  "options": {
+   "a": "'Z', because the Council of Ministers is responsible to the Lok Sabha",
+   "b": "'X', because the Council of Ministers is responsible to both the Houses of Parliament",
+   "c": "'Y', because a Prime Minister is responsible to the House to which he belongs",
+   "d": "'Z', because Ministers hold office during the pleasure of the President and answer to no House"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Ask **to which House** the Council of Ministers is responsible. Article 75(3) names only the **House of the People** (the Lok Sabha). A defeat in the Rajya Sabha, even on an important Bill, does not oblige the Government to resign. If the two Houses disagree on an ordinary Bill, the President may call a joint sitting under Article 108.\n\nThe other options fail for these reasons. The Rajya Sabha can question and criticise Ministers, but responsibility in the sense of Article 75(3) is not owed to it. A Minister may be a member of either House, and this does not change the House to which the Council is responsible. Ministers do hold office during the pleasure of the President under Article 75(2), but the same Article makes the Council collectively responsible to the Lok Sabha, so option (d) gives the right conclusion for a wrong reason.",
+  "facts": [
+   {
+    "claim": "The Council of Ministers is collectively responsible to the Lok Sabha.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(3)",
+    "quote": "The Council of Ministers shall be collectively responsible to the House of the People"
+   },
+   {
+    "claim": "Ministers hold office during the pleasure of the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(2)",
+    "quote": "The Ministers shall hold office during the pleasure of the President"
+   },
+   {
+    "claim": "A Minister may be a member of either House.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(5)",
+    "quote": "is not a member of either House of Parliament shall at the expiration of that period"
+   },
+   {
+    "claim": "The President may summon a joint sitting when a Bill passed by one House is rejected by the other.",
+    "basis": "Constitution of India (legislative.gov.in), Article 108",
+    "quote": "the Bill is rejected by the other House"
+   }
+  ]
+ },
+ {
+  "id": "n4-3",
+  "point": "4.4",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nIn India, the Lok Sabha can bring down the Council of Ministers without first agreeing on who will form the next government.\n\n**Statement II:**  \nLike the Basic Law of Germany, the Constitution of India requires the lower House to elect a successor when it votes out the head of the government.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "Both India and Germany are parliamentary, but they protect stability in different ways. In India, **losing the confidence of the Lok Sabha is enough** to bring the Government down.\n\n- **Statement I: correct.** The Council holds office only while it has the confidence of the Lok Sabha (Article 75(3)). The Constitution does not ask the House to name a successor.\n- **Statement II: not correct.** This is the rule in Germany, called the constructive vote of no confidence. Under Article 67 of the Basic Law, the Bundestag can remove the Chancellor only by electing a successor. India has no such rule.\n\nSo a vote of no confidence in India can lead to a period of uncertainty or to fresh elections, while in Germany the same vote elects the new Chancellor.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In India, the Lok Sabha can bring down the Council of Ministers without first agreeing on who will form the next government.",
+     "truth": true,
+     "why": "The Council holds office only while it has the confidence of the Lok Sabha (Article 75(3)). The Constitution does not ask the House to name a successor."
+    },
+    {
+     "label": "2",
+     "text": "Like the Basic Law of Germany, the Constitution of India requires the lower House to elect a successor when it votes out the head of the government.",
+     "truth": false,
+     "why": "This is the rule in Germany, called the constructive vote of no confidence. Under Article 67 of the Basic Law, the Bundestag can remove the Chancellor only by electing a successor. India has no such rule."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Council of Ministers is collectively responsible to the Lok Sabha.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(3)",
+    "quote": "The Council of Ministers shall be collectively responsible to the House of the People"
+   },
+   {
+    "claim": "The Bundestag may express its lack of confidence in the Federal Chancellor only by electing a successor by a majority of its members.",
+    "basis": "Basic Law for the Federal Republic of Germany, https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html (Article 67)"
+   }
+  ]
+ },
+ {
+  "id": "n4-4",
+  "point": "4.5",
+  "stem": "With reference to the parliamentary systems of India and the United Kingdom, consider the following statements:\n\n1. In both the countries, the rule that Ministers should be members of the legislature rests on convention alone.\n\n2. A member of the upper House can be the Prime Minister in India, but by modern convention the Prime Minister always sits in the lower House in the United Kingdom.\n\n3. An Act of the national legislature can be declared void for being contrary to the Constitution in India, but there is no constitutional court with such a power over Acts of Parliament in the United Kingdom.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "India took the parliamentary form from Britain, but put it **under a written Constitution**. Much that is only a convention there is a rule of the Constitution here, and Parliament here is not sovereign.\n\n- **Statement 1: not correct.** In the United Kingdom it is a convention. In India it is **in the Constitution**: a Minister who is not a member of either House for six consecutive months ceases to be a Minister (Article 75(5)).\n- **Statement 2: correct.** Article 75 asks only for membership of either House. The British Cabinet Manual records the convention that the Prime Minister always sits in the House of Commons.\n- **Statement 3: correct.** In India, a law that takes away or abridges a fundamental right is void (Article 13). The United Kingdom has no codified constitution and its Parliament is sovereign.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the parliamentary systems of India and the United Kingdom, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In both the countries, the rule that Ministers should be members of the legislature rests on convention alone.",
+     "truth": false,
+     "why": "In the United Kingdom it is a convention. In India it is **in the Constitution**: a Minister who is not a member of either House for six consecutive months ceases to be a Minister (Article 75(5))."
+    },
+    {
+     "label": "2",
+     "text": "A member of the upper House can be the Prime Minister in India, but by modern convention the Prime Minister always sits in the lower House in the United Kingdom.",
+     "truth": true,
+     "why": "Article 75 asks only for membership of either House. The British Cabinet Manual records the convention that the Prime Minister always sits in the House of Commons."
+    },
+    {
+     "label": "3",
+     "text": "An Act of the national legislature can be declared void for being contrary to the Constitution in India, but there is no constitutional court with such a power over Acts of Parliament in the United Kingdom.",
+     "truth": true,
+     "why": "In India, a law that takes away or abridges a fundamental right is void (Article 13). The United Kingdom has no codified constitution and its Parliament is sovereign."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A Minister who is not a member of either House for six consecutive months ceases to be a Minister.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(5)",
+    "quote": "A Minister who for any period of six consecutive months is not a member of either House of Parliament"
+   },
+   {
+    "claim": "By modern convention the British Prime Minister always sits in the House of Commons, and there is a convention that ministers are members of one of the two Houses.",
+    "basis": "The Cabinet Manual (UK Cabinet Office, 2011), https://assets.publishing.service.gov.uk/media/5a79d5d7e5274a18ba50f2b6/cabinet-manual.pdf (paragraphs 3.1 and 3.8)"
+   },
+   {
+    "claim": "The UK has no codified constitution and no constitutional court to rule on one; the sovereignty of Parliament is unrestrained by such a court.",
+    "basis": "The Cabinet Manual (UK Cabinet Office, 2011), https://assets.publishing.service.gov.uk/media/5a79d5d7e5274a18ba50f2b6/cabinet-manual.pdf (Introduction, paragraph 4)"
+   },
+   {
+    "claim": "In India a law that takes away or abridges fundamental rights is void.",
+    "basis": "Constitution of India (legislative.gov.in), Article 13(2)",
+    "quote": "any law made in contravention of this clause shall, to the extent of the contravention, be void"
+   }
+  ]
+ },
+ {
+  "id": "n4-5",
+  "point": "4.9",
+  "stem": "Consider the following information about two federations:\n\n|  | Matter | India | United States of America |\n| --- | --- | --- | --- |\n| 1. | Seats of the States in the upper House | Not equal for all the States | Two for every State |\n| 2. | Forming a new State out of an existing one | The Legislature of the State is asked for its views | The consent of the Legislature of the State is needed |\n| 3. | Citizenship | Of India only | Of the United States only |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "In the United States the States are equal partners whose existence the Union cannot change on its own. In India, **Parliament can change the area, boundaries and name of a State by an ordinary law**.\n\n- **Row 1: correct.** The Fourth Schedule gives larger States more seats in the Rajya Sabha. In the United States every State has two Senators, whatever its size.\n- **Row 2: correct.** Under Article 3, the views of the State are sought but do not bind Parliament. Article IV of the US Constitution asks for the consent of the Legislatures of the States concerned and of Congress.\n- **Row 3: not correct.** India has a single citizenship. In the United States a person is a citizen of the **United States and of the State** in which he resides (Fourteenth Amendment).",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information about two federations:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Seats of the States in the upper House – Not equal for all the States – Two for every State",
+     "truth": true,
+     "why": "The Fourth Schedule gives larger States more seats in the Rajya Sabha. In the United States every State has two Senators, whatever its size."
+    },
+    {
+     "label": "2",
+     "text": "Forming a new State out of an existing one – The Legislature of the State is asked for its views – The consent of the Legislature of the State is needed",
+     "truth": true,
+     "why": "Under Article 3, the views of the State are sought but do not bind Parliament. Article IV of the US Constitution asks for the consent of the Legislatures of the States concerned and of Congress."
+    },
+    {
+     "label": "3",
+     "text": "Citizenship – Of India only – Of the United States only",
+     "truth": false,
+     "why": "India has a single citizenship. In the United States a person is a citizen of the **United States and of the State** in which he resides (Fourteenth Amendment)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Matter",
+    "India",
+    "United States of America"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Seats in the Rajya Sabha are allocated to States by the Fourth Schedule and differ from State to State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 80(2)",
+    "quote": "shall be in accordance with the provisions in that behalf contained in the Fourth Schedule"
+   },
+   {
+    "claim": "The Bill is referred to the State Legislature only for its views.",
+    "basis": "Constitution of India (legislative.gov.in), Article 3, proviso",
+    "quote": "to the Legislature of that State for expressing its views thereon"
+   },
+   {
+    "claim": "Two Senators from each State; no new State out of a State without the consent of the Legislatures concerned and of Congress.",
+    "basis": "Constitution of the United States, National Archives, https://www.archives.gov/founding-docs/constitution-transcript (Article I, section 3; Article IV, section 3)"
+   },
+   {
+    "claim": "Persons born or naturalized in the United States are citizens of the United States and of the State wherein they reside.",
+    "basis": "Amendments 11 to 27 to the US Constitution, National Archives, https://www.archives.gov/founding-docs/amendments-11-27 (Fourteenth Amendment)"
+   },
+   {
+    "claim": "India has only a single citizenship.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, Chapter 7 (Federalism), https://ncert.nic.in/textbook/pdf/keps207.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n4-6",
+  "point": "4.9",
+  "stem": "Consider the following pairs about federations of the world:\n\n|  | Federation | Feature |\n| --- | --- | --- |\n| 1. | Canada | Powers not assigned to either level belong to the Provinces |\n| 2. | Australia | All the original States have an equal number of members in the Senate |\n| 3. | Germany | The Bundesrat is made up of members of the State governments |\n| 4. | United States of America | An amendment of the Constitution needs ratification by one-half of the States |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "1, 2 and 4 only",
+   "b": "1 and 3 only",
+   "c": "3 and 4 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Federations differ in who keeps the **left-over powers**, how the units are represented in the upper House and how many units must agree to an amendment. India follows Canada on the first point.\n\n- **Pair 1: not correct.** It is the other way round. Matters not assigned exclusively to the Provinces belong to the **Parliament of Canada**, as residuary powers belong to Parliament in India.\n- **Pair 2: correct.** The Constitution of Australia keeps equal representation of the original States in the Senate.\n- **Pair 3: correct.** Members of the Bundesrat are appointed and recalled by the governments of the States (Länder).\n- **Pair 4: not correct.** It needs ratification by **three-fourths** of the States. One-half of the States is the Indian rule, and only for the matters listed in the proviso to Article 368(2).",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following pairs about federations of the world:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Canada – Powers not assigned to either level belong to the Provinces",
+     "truth": false,
+     "why": "It is the other way round. Matters not assigned exclusively to the Provinces belong to the **Parliament of Canada**, as residuary powers belong to Parliament in India."
+    },
+    {
+     "label": "2",
+     "text": "Australia – All the original States have an equal number of members in the Senate",
+     "truth": true,
+     "why": "The Constitution of Australia keeps equal representation of the original States in the Senate."
+    },
+    {
+     "label": "3",
+     "text": "Germany – The Bundesrat is made up of members of the State governments",
+     "truth": true,
+     "why": "Members of the Bundesrat are appointed and recalled by the governments of the States (Länder)."
+    },
+    {
+     "label": "4",
+     "text": "United States of America – An amendment of the Constitution needs ratification by one-half of the States",
+     "truth": false,
+     "why": "It needs ratification by **three-fourths** of the States. One-half of the States is the Indian rule, and only for the matters listed in the proviso to Article 368(2)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    }
+   },
+   "columns": [
+    "Federation",
+    "Feature"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The Parliament of Canada makes laws on all matters not assigned exclusively to the Legislatures of the Provinces.",
+    "basis": "Constitution of Canada, https://www.constituteproject.org/constitution/Canada_2011 (section 91)"
+   },
+   {
+    "claim": "In Australia no original State may have fewer than six senators and equal representation of the original States is maintained.",
+    "basis": "Constitution of Australia, https://www.constituteproject.org/constitution/Australia_1985 (section 7)"
+   },
+   {
+    "claim": "The Bundesrat consists of members of the Land governments, which appoint and recall them.",
+    "basis": "Basic Law for the Federal Republic of Germany, https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html (Article 51)"
+   },
+   {
+    "claim": "Amendments are ratified by the Legislatures of, or Conventions in, three fourths of the States.",
+    "basis": "Constitution of the United States, National Archives, https://www.archives.gov/founding-docs/constitution-transcript (Article V)"
+   },
+   {
+    "claim": "In India ratification by not less than one-half of the States is needed for the listed matters.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso",
+    "quote": "ratified by the Legislatures of not less than one-half of the States"
+   },
+   {
+    "claim": "Residuary powers of legislation are with Parliament in India.",
+    "basis": "Constitution of India (legislative.gov.in), Article 248",
+    "quote": "Parliament has exclusive power to make any law with respect to any matter not enumerated in the Concurrent List or State List"
+   }
+  ]
+ },
+ {
+  "id": "n4-7",
+  "point": "4.3",
+  "stem": "Moving the Draft Constitution on 4 November 1948, Dr. B. R. Ambedkar said that a democratic executive must be both stable and responsible. How did he compare the presidential and the parliamentary systems on this test?",
+  "options": {
+   "a": "The presidential gives more stability, the parliamentary more responsibility",
+   "b": "The parliamentary gives more of both, because Ministers sit in the legislature",
+   "c": "The presidential gives more responsibility, the parliamentary more stability",
+   "d": "Both are equally responsible, but the parliamentary is the more stable one"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Dr. Ambedkar said that no system had yet been found that gives both in equal degree. The American and the Swiss systems give **more stability but less responsibility**. The British system gives **more responsibility but less stability**. The Draft Constitution preferred more responsibility to more stability.\n\nHe gave a reason. Where the executive has a fixed term and does not depend on a majority in the legislature, its responsibility is assessed only from time to time, by the voters. In the parliamentary system it is assessed **both daily and periodically**: daily by members through questions, resolutions, no-confidence motions and debates, and periodically by the voters at an election. Options (b) and (d) therefore give the parliamentary system a stability that he did not claim for it, and option (c) turns his comparison round.",
+  "facts": [
+   {
+    "claim": "A democratic executive must be stable and responsible; the American system gives more stability but less responsibility, the British more responsibility but less stability.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/"
+   },
+   {
+    "claim": "The assessment of responsibility in the parliamentary system is both daily and periodic; the Draft Constitution preferred more responsibility to more stability.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/"
+   }
+  ]
+ },
+ {
+  "id": "n4-8",
+  "point": "4.6",
+  "stem": "With reference to what follows from the federal system under the Constitution of India, consider the following statements:\n\n1. Parliament alone cannot shift a subject from the State List to the Union List, as such an amendment must also be ratified by the Legislatures of at least one-half of the States.\n\n2. A dispute between the Government of India and a State on a question of legal right can be brought directly before the Supreme Court.\n\n3. The boundaries and the name of a State enjoy the same protection as the distribution of legislative powers.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Constitution protects the **powers** of the States more strongly than their **territory**. Dr. Ambedkar called the Constitution federal, and said that the federation was not the result of an agreement by the States to join it.\n\n- **Statement 1: correct.** A change in any of the Lists in the Seventh Schedule needs ratification (proviso to Article 368(2)).\n- **Statement 2: correct.** Article 131 gives the Supreme Court original jurisdiction in such a dispute, to the exclusion of any other court.\n- **Statement 3: not correct.** Parliament can change them by an **ordinary law** under Article 3. Article 4 says that such a law is not an amendment under Article 368. The State is only asked for its views.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to what follows from the federal system under the Constitution of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Parliament alone cannot shift a subject from the State List to the Union List, as such an amendment must also be ratified by the Legislatures of at least one-half of the States.",
+     "truth": true,
+     "why": "A change in any of the Lists in the Seventh Schedule needs ratification (proviso to Article 368(2))."
+    },
+    {
+     "label": "2",
+     "text": "A dispute between the Government of India and a State on a question of legal right can be brought directly before the Supreme Court.",
+     "truth": true,
+     "why": "Article 131 gives the Supreme Court original jurisdiction in such a dispute, to the exclusion of any other court."
+    },
+    {
+     "label": "3",
+     "text": "The boundaries and the name of a State enjoy the same protection as the distribution of legislative powers.",
+     "truth": false,
+     "why": "Parliament can change them by an **ordinary law** under Article 3. Article 4 says that such a law is not an amendment under Article 368. The State is only asked for its views."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An amendment that changes any of the Lists in the Seventh Schedule needs ratification by not less than one-half of the State Legislatures.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso",
+    "quote": "any of the Lists in the Seventh Schedule"
+   },
+   {
+    "claim": "The Supreme Court has exclusive original jurisdiction in disputes between the Government of India and States.",
+    "basis": "Constitution of India (legislative.gov.in), Article 131",
+    "quote": "between the Government of India and one or more States"
+   },
+   {
+    "claim": "A law under Article 3 is not an amendment for the purposes of Article 368.",
+    "basis": "Constitution of India (legislative.gov.in), Article 4(2)",
+    "quote": "shall be deemed to be an amendment of this Constitution for the purposes of article 368"
+   },
+   {
+    "claim": "The federation was not the result of an agreement by the States to join in a federation.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/"
+   }
+  ]
+ },
+ {
+  "id": "n4-9",
+  "point": "4.4",
+  "stem": "Consider the following practices of the parliamentary system in India:\n\n1. Appointing the leader of the majority party in the Lok Sabha as Prime Minister\n\n2. Administering an oath of secrecy to a Minister\n\n3. Resignation of a Minister who cannot support a Cabinet decision\n\n4. Informing the President of all decisions of the Council of Ministers on the affairs of the Union\n\nWhich of the above are laid down in the text of the Constitution of India?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1, 3 and 4 only",
+   "c": "3 and 4 only",
+   "d": "2 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Constitution of India writes down the **frame** of the parliamentary system: appointment, collective responsibility, oaths and the duty to inform the President. Much of its daily working is left to conventions.\n\n- **Item 1: not in the text.** Article 75(1) says only that the President shall appoint the Prime Minister. Choosing the leader who has the support of the majority is a **convention**.\n- **Item 2: in the text.** Article 75(4) requires the President to administer the oaths of office and of secrecy. Their forms are in the Third Schedule.\n- **Item 3: not in the text.** This is a **convention** that follows from collective responsibility. The Constitution does not state it.\n- **Item 4: in the text.** Article 78 makes it the duty of the Prime Minister to communicate these decisions to the President.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following practices of the parliamentary system in India:",
+   "ask": "Which of the above are laid down in the text of the Constitution of India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Appointing the leader of the majority party in the Lok Sabha as Prime Minister",
+     "truth": false,
+     "why": "Article 75(1) says only that the President shall appoint the Prime Minister. Choosing the leader who has the support of the majority is a **convention**."
+    },
+    {
+     "label": "2",
+     "text": "Administering an oath of secrecy to a Minister",
+     "truth": true,
+     "why": "Article 75(4) requires the President to administer the oaths of office and of secrecy. Their forms are in the Third Schedule."
+    },
+    {
+     "label": "3",
+     "text": "Resignation of a Minister who cannot support a Cabinet decision",
+     "truth": false,
+     "why": "This is a **convention** that follows from collective responsibility. The Constitution does not state it."
+    },
+    {
+     "label": "4",
+     "text": "Informing the President of all decisions of the Council of Ministers on the affairs of the Union",
+     "truth": true,
+     "why": "Article 78 makes it the duty of the Prime Minister to communicate these decisions to the President."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Prime Minister is appointed by the President; no test for the choice is stated.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(1)",
+    "quote": "The Prime Minister shall be appointed by the President"
+   },
+   {
+    "claim": "The President administers the oaths of office and of secrecy to a Minister.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(4)",
+    "quote": "the oaths of office and of secrecy according to the forms set out"
+   },
+   {
+    "claim": "The Prime Minister must communicate all decisions of the Council of Ministers relating to the affairs of the Union.",
+    "basis": "Constitution of India (legislative.gov.in), Article 78(a)",
+    "quote": "to communicate to the President all decisions of the Council of"
+   },
+   {
+    "claim": "Normally a leader who has the support of the majority in the Lok Sabha is appointed Prime Minister; a minister who does not agree with a decision of the Cabinet must accept it or resign (principle of collective responsibility).",
+    "basis": "NCERT Class XI, Indian Constitution at Work, Chapter 4 (Executive), https://ncert.nic.in/textbook/pdf/keps204.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n4-10",
+  "point": "4.2",
+  "stem": "In country 'X', the President is elected and has real powers in the day-to-day government. The President appoints the Prime Minister and the other Ministers, but cannot dismiss them, because they are responsible to the parliament. The President and the Prime Minister may belong to two different parties.\n\nWhich one of the following best describes the executive of country 'X'?",
+  "options": {
+   "a": "Parliamentary executive with a nominal head",
+   "b": "Semi-presidential executive",
+   "c": "Presidential executive with a fixed term",
+   "d": "Collegial executive elected by the legislature"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Two marks decide it. The President has **real powers**, so the system is not simply parliamentary. The Prime Minister and the Ministers **answer to the parliament**, so it is not presidential. A system with both is called semi-presidential. NCERT gives France, Russia and Sri Lanka as examples.\n\nIn a parliamentary executive the President or the monarch is mainly a ceremonial head, and the Prime Minister with the Cabinet holds effective power, as in India, Italy and Germany. In a presidential executive, as in the United States, the President is both the head of the State and the head of the government, and there is no Prime Minister responsible to the legislature. An executive elected by the legislature for a fixed term, option (d), would have no separately elected President with real powers.",
+  "facts": [
+   {
+    "claim": "In France the President appoints the Prime Minister and the ministers but cannot dismiss them, as they are responsible to the parliament.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, Chapter 4 (Executive), https://ncert.nic.in/textbook/pdf/keps204.pdf"
+   },
+   {
+    "claim": "In a semi-presidential system the President may possess significant day-to-day powers and may belong to a party other than that of the Prime Minister; examples are France, Russia and Sri Lanka.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, Chapter 4 (Executive), https://ncert.nic.in/textbook/pdf/keps204.pdf"
+   },
+   {
+    "claim": "In a presidential system the president is the head of the State and the head of the government.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, Chapter 4 (Executive), https://ncert.nic.in/textbook/pdf/keps204.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n4-101",
+  "round": 2,
+  "point": "4.6",
+  "plan": "p4-104",
+  "idea": "Two levels of elected government are not yet a federation: what counts is whether the Constitution itself, or only a law of the centre, gives the lower level its powers.",
+  "note": "k4-8",
+  "asOf": "2026-12-26",
+  "stem": "In country 'X' the parliament has set up elected assemblies in four regions by an ordinary law. The assemblies make laws on schools and health. The parliament can still make laws on these subjects itself, and it can end the assemblies by another ordinary law. Consider the following statements:\n\n1. Country 'X' has a unitary system, although it has two levels of elected government.\n\n2. The States of India, too, have their power to make laws from an ordinary law of Parliament.\n\n3. As the Union of India has the residuary powers and a longer list of subjects, the States of India are in the same position as the regions of 'X'.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1 and 3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The test of a federation is not how **many** powers the lower level has, but **who gives them**: the Constitution or a law of the centre.\n\n- **Statement 1: correct.** The regions stay under the central parliament, which gave them their powers and can take them back.\n- **Statement 2: not correct.** The Constitution itself gives them this power. Article 246(3) speaks of the \"exclusive power\" of a State Legislature over the State List.\n- **Statement 3: not correct.** These features make the Union strong. But Dr. Ambedkar said that they \"do not form the essence of federalism\". The Union cannot move the dividing line on its own.\n\nIn the United Kingdom, Acts of Parliament gave powers to elected legislatures in Scotland, Wales and Northern Ireland. Parliament keeps the legal power to make laws on the same subjects.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In country 'X' the parliament has set up elected assemblies in four regions by an ordinary law. The assemblies make laws on schools and health. The parliament can still make laws on these subjects itself, and it can end the assemblies by another ordinary law. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Country 'X' has a unitary system, although it has two levels of elected government.",
+     "truth": true,
+     "why": "The regions stay under the central parliament, which gave them their powers and can take them back."
+    },
+    {
+     "label": "2",
+     "text": "The States of India, too, have their power to make laws from an ordinary law of Parliament.",
+     "truth": false,
+     "why": "The Constitution itself gives them this power. Article 246(3) speaks of the \"exclusive power\" of a State Legislature over the State List."
+    },
+    {
+     "label": "3",
+     "text": "As the Union of India has the residuary powers and a longer list of subjects, the States of India are in the same position as the regions of 'X'.",
+     "truth": false,
+     "why": "These features make the Union strong. But Dr. Ambedkar said that they \"do not form the essence of federalism\". The Union cannot move the dividing line on its own."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Under a unitary system there is only one level of government, or the sub-units are subordinate to the central government. In a federation the constitution specifies the jurisdiction of each tier.",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 2, Federalism, https://ncert.nic.in/textbook/pdf/jess402.pdf"
+   },
+   {
+    "claim": "A State Legislature has exclusive power over the State List.",
+    "basis": "Constitution of India (legislative.gov.in), Article 246(3)",
+    "quote": "exclusive power to make laws for such State or any part thereof with respect to"
+   },
+   {
+    "claim": "The authority is partitioned between the Centre and the States not by any law of the Centre but by the Constitution itself; the residuary powers do not form the essence of federalism; the Centre cannot by its own will alter the partition.",
+    "basis": "Constituent Assembly Debates, 25 November 1949, https://www.constitutionofindia.net/debates/25-nov-1949/ (Dr. B.R. Ambedkar)"
+   },
+   {
+    "claim": "Parliament devolved powers by Acts to legislatures in Scotland, Wales and Northern Ireland and retains the legal power to legislate on these matters.",
+    "basis": "The Cabinet Manual (United Kingdom, 2011), https://assets.publishing.service.gov.uk/media/5a79d5d7e5274a18ba50f2b6/cabinet-manual.pdf, Introduction, paragraph 11"
+   }
+  ]
+ },
+ {
+  "id": "n4-102",
+  "round": 2,
+  "point": "4.3",
+  "plan": "p4-101",
+  "idea": "In the parliamentary system the government answers daily to the members and at intervals to the voters; in the presidential system only the second kind exists.",
+  "note": "k4-6",
+  "asOf": "2026-12-26",
+  "stem": "In the Constituent Assembly Dr. B.R. Ambedkar said that the assessment of the responsibility of an executive can be \"daily\" or \"periodic\". With reference to his comparison, consider the following statements:\n\n1. In the parliamentary system both kinds of assessment take place.\n\n2. In the United States of America, Congress makes the daily assessment through motions of no confidence.\n\n3. Adjournment motions and debates on Addresses are means of the daily assessment.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 3 only",
+   "c": "2 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "\"Daily\" means at any time **between** two elections. This is possible only where the executive depends on the confidence of the legislature.\n\n- **Statement 1: correct.** Members of Parliament make the daily assessment. The voters make the periodic one at the elections.\n- **Statement 2: not correct.** He said that the daily assessment is not available there. Congress cannot dismiss the executive for want of confidence. The voters assess it at intervals.\n- **Statement 3: correct.** He named them together with questions, resolutions and motions of no confidence.\n\nHe found the daily assessment far more effective than the periodic one, and more necessary in a country like India.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In the Constituent Assembly Dr. B.R. Ambedkar said that the assessment of the responsibility of an executive can be \"daily\" or \"periodic\". With reference to his comparison, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In the parliamentary system both kinds of assessment take place.",
+     "truth": true,
+     "why": "Members of Parliament make the daily assessment. The voters make the periodic one at the elections."
+    },
+    {
+     "label": "2",
+     "text": "In the United States of America, Congress makes the daily assessment through motions of no confidence.",
+     "truth": false,
+     "why": "He said that the daily assessment is not available there. Congress cannot dismiss the executive for want of confidence. The voters assess it at intervals."
+    },
+    {
+     "label": "3",
+     "text": "Adjournment motions and debates on Addresses are means of the daily assessment.",
+     "truth": true,
+     "why": "He named them together with questions, resolutions and motions of no confidence."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "In England the assessment is both daily and periodic; the daily one is done by members of Parliament through questions, resolutions, no-confidence motions, adjournment motions and debates on Addresses, the periodic one by the electorate.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/ (Dr. B.R. Ambedkar)"
+   },
+   {
+    "claim": "In the United States the assessment is periodic and done by the electorate, and Congress cannot dismiss the executive. The daily assessment is far more effective and far more necessary in a country like India.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/ (Dr. B.R. Ambedkar)"
+   }
+  ]
+ },
+ {
+  "id": "n4-103",
+  "round": 2,
+  "point": "4.7",
+  "plan": "p4-107",
+  "idea": "\"Quasi-federal\" means that the Constitution divides the powers as in a federation but also lets the Union step into the affairs of the States.",
+  "note": "k4-10",
+  "asOf": "2026-12-26",
+  "stem": "In S.R. Bommai v. Union of India (1994), one of the judges said that the Constitution of India is \"more appropriately\" described as \"quasi-federal\". What is meant by this word?",
+  "options": {
+   "a": "The States have no field of their own in which they alone can make laws.",
+   "b": "The States joined by an agreement, which the Union can end when it wants.",
+   "c": "Powers are divided as in a federation, but the Union can step in.",
+   "d": "Powers are divided only by an ordinary law, which Parliament can change alone."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Justice Ahmadi called the Constitution \"a mixture of the federal and unitary elements, leaning more towards the latter\". There is a real **division of powers**. But the Constitution itself also allows the Union to **step in**. His examples: Parliament can by law form a new State or change the size and the name of a State. The case itself was about another example, President's Rule under Article 356.\n\nOption (a) is wrong because Article 246 gives the States exclusive power over the State List. Option (b) describes a union by treaty; India was not made by an agreement of the States. Option (d) would make India a unitary country. The powers are divided by the Constitution.",
+  "facts": [
+   {
+    "claim": "Justice Ahmadi: the Constitution is differently described, more appropriately as quasi-federal, because it is a mixture of the federal and unitary elements, leaning more towards the latter; he quotes K.C. Wheare on the powers of intervention in the affairs of the States.",
+    "basis": "S.R. Bommai v. Union of India (1994), https://indiankanoon.org/doc/60799/, Ahmadi J., paragraph 24"
+   },
+   {
+    "claim": "A State Legislature has exclusive power over the State List.",
+    "basis": "Constitution of India (legislative.gov.in), Article 246(3)",
+    "quote": "exclusive power to make laws for such State or any part thereof with respect to"
+   },
+   {
+    "claim": "Parliament may by law form new States and change the area and the name of a State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 3",
+    "quote": "Parliament may by law"
+   },
+   {
+    "claim": "The Federation was not the result of an agreement by the States.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/ (Dr. B.R. Ambedkar)"
+   }
+  ]
+ },
+ {
+  "id": "n4-104",
+  "round": 2,
+  "point": "4.4",
+  "plan": "p4-109",
+  "idea": "A government can be representative without being responsible to the legislature: elected by the people, but not removable by their representatives.",
+  "note": "t4-1",
+  "asOf": "2026-12-26",
+  "stem": "In country 'Y' the people elect the head of the executive directly for five years. They elect the legislature separately. The legislature can reject his Bills and refuse him money, but it has no power to remove him for his policy. Consider the following statements about the executive of 'Y':\n\n1. It is not representative, because the legislature has no part in choosing it.\n\n2. It is not responsible to the legislature in the sense of the parliamentary system.\n\n3. It has to resign when the legislature rejects its budget.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that are statements 1 and 2.",
+   "c": "There are two correct statements, that include statement 3.",
+   "d": "There is only one correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "**Representative** asks where a government comes from. **Responsible** asks who can remove it. The two do not always go together.\n\n- **Statement 1: not correct.** The people choose it themselves. An executive is representative if it comes from the vote of the people, directly or through their representatives.\n- **Statement 2: correct.** There, a government must go when it loses the confidence of the House. In 'Y' no vote of the legislature can bring this about.\n- **Statement 3: not correct.** It has to find another way to get the money, but it stays in office until its five years are over.\n\nThe government of 'Y' is of the **presidential** type. In India the Council of Ministers is responsible to the Lok Sabha (Article 75).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "In country 'Y' the people elect the head of the executive directly for five years. They elect the legislature separately. The legislature can reject his Bills and refuse him money, but it has no power to remove him for his policy. Consider the following statements about the executive of 'Y':",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is not representative, because the legislature has no part in choosing it.",
+     "truth": false,
+     "why": "The people choose it themselves. An executive is representative if it comes from the vote of the people, directly or through their representatives."
+    },
+    {
+     "label": "2",
+     "text": "It is not responsible to the legislature in the sense of the parliamentary system.",
+     "truth": true,
+     "why": "There, a government must go when it loses the confidence of the House. In 'Y' no vote of the legislature can bring this about."
+    },
+    {
+     "label": "3",
+     "text": "It has to resign when the legislature rejects its budget.",
+     "truth": false,
+     "why": "It has to find another way to get the money, but it stays in office until its five years are over."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "count": 2
+    },
+    "c": {
+     "3": true,
+     "count": 2
+    },
+    "d": {
+     "count": 1
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A non-parliamentary executive does not depend for its existence on a majority in the legislature; both systems are democratic; a parliamentary government must resign the moment it loses the confidence of a majority.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/ (Dr. B.R. Ambedkar)"
+   },
+   {
+    "claim": "The Council of Ministers is responsible to the Lok Sabha.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(3)",
+    "quote": "collectively responsible to the House of the People"
+   },
+   {
+    "claim": "In a presidential system the president is the head of the State as well as the head of the government.",
+    "basis": "NCERT, Class XI, Indian Constitution at Work, chapter 4, https://ncert.nic.in/textbook/pdf/keps204.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n4-105",
+  "round": 2,
+  "point": "4.8",
+  "plan": "p4-105",
+  "idea": "Ambedkar named three means by which India keeps unity in basic matters without giving up the federal form: one judiciary, uniform basic laws and common all-India services.",
+  "note": "k4-3",
+  "asOf": "2026-12-26",
+  "stem": "A federation tends to have different laws, courts and services in every State. In November 1948 Dr. B.R. Ambedkar explained how the Draft Constitution would keep India uniform in basic matters all the same. Consider the following:\n\n1. One official language for the Union and all the States\n\n2. A single judiciary\n\n3. Uniformity in the fundamental laws, civil and criminal\n\n4. A common All-India Civil Service for important posts\n\nWhich of the above did he name as means of this uniformity?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "3 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "India is federal in its **powers**, but it has common courts, codes and services. In the United States of America, Dr. Ambedkar said, the federal and the State judiciaries are separate.\n\n- **Item 1: not named by him.** The Constitution lets every State choose its own official language (Article 345).\n- **Item 2: named by him.** The High Courts and the Supreme Court form one system, which deals with all cases under the constitutional, civil and criminal law.\n- **Item 3: named by him.** The great Codes stand in the Concurrent List, so that Parliament can keep them uniform.\n- **Item 4: named by him.** The States keep their own services, but the \"strategic posts\" go to officers recruited for the whole of India.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A federation tends to have different laws, courts and services in every State. In November 1948 Dr. B.R. Ambedkar explained how the Draft Constitution would keep India uniform in basic matters all the same. Consider the following:",
+   "ask": "Which of the above did he name as means of this uniformity?",
+   "items": [
+    {
+     "label": "1",
+     "text": "One official language for the Union and all the States",
+     "truth": false,
+     "why": "The Constitution lets every State choose its own official language (Article 345)."
+    },
+    {
+     "label": "2",
+     "text": "A single judiciary",
+     "truth": true,
+     "why": "The High Courts and the Supreme Court form one system, which deals with all cases under the constitutional, civil and criminal law."
+    },
+    {
+     "label": "3",
+     "text": "Uniformity in the fundamental laws, civil and criminal",
+     "truth": true,
+     "why": "The great Codes stand in the Concurrent List, so that Parliament can keep them uniform."
+    },
+    {
+     "label": "4",
+     "text": "A common All-India Civil Service for important posts",
+     "truth": true,
+     "why": "The States keep their own services, but the \"strategic posts\" go to officers recruited for the whole of India."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The three means are a single judiciary, uniformity in fundamental laws, civil and criminal, and a common All-India Civil Service to man important posts. The Codes are placed in the Concurrent List.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/ (Dr. B.R. Ambedkar)"
+   },
+   {
+    "claim": "The Legislature of a State may choose the official language of the State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 345",
+    "quote": "any one or more of the languages in use in the State or Hindi"
+   },
+   {
+    "claim": "All-India services are common to the Union and the States.",
+    "basis": "Constitution of India (legislative.gov.in), Article 312(1)",
+    "quote": "common to the Union and the States"
+   }
+  ]
+ },
+ {
+  "id": "n4-106",
+  "round": 2,
+  "point": "4.4",
+  "plan": "p4-103",
+  "idea": "Control runs both ways in the parliamentary system: the Lok Sabha can vote the Government out, and the Government can advise the dissolution of the Lok Sabha.",
+  "note": "k4-1",
+  "asOf": "2026-12-26",
+  "stem": "Which one of the following describes the relation between the Union Government and Parliament in India?",
+  "options": {
+   "a": "The Lok Sabha can bring down the Government, but nobody can end the term of the Lok Sabha before its five years are over.",
+   "b": "The Lok Sabha can bring down the Government, and the Government can advise the President to dissolve the Lok Sabha.",
+   "c": "Either House can bring down the Government, and the Government can advise the President to dissolve either House.",
+   "d": "The Government and the Lok Sabha have fixed terms, and neither of them can end the term of the other."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "In the parliamentary system the control runs **both ways**. The Government needs the confidence of the Lok Sabha at all times. In return, the President can dissolve the Lok Sabha before its five years are over, and he acts on the advice of the Council of Ministers. Then the voters decide.\n\nOption (a) leaves out the second half: the Lok Sabha lasts for five years \"unless sooner dissolved\". Option (c) is wrong twice: the Government is responsible only to the Lok Sabha, and the Rajya Sabha can never be dissolved. Option (d) describes a separation of powers as in the presidential system.",
+  "facts": [
+   {
+    "claim": "The Council of Ministers is responsible to the Lok Sabha.",
+    "basis": "Constitution of India (legislative.gov.in), Article 75(3)",
+    "quote": "collectively responsible to the House of the People"
+   },
+   {
+    "claim": "The President may dissolve the Lok Sabha.",
+    "basis": "Constitution of India (legislative.gov.in), Article 85(2)(b)",
+    "quote": "dissolve the House of the People"
+   },
+   {
+    "claim": "He acts on the advice of the Council of Ministers.",
+    "basis": "Constitution of India (legislative.gov.in), Article 74(1)",
+    "quote": "act in accordance with such advice"
+   },
+   {
+    "claim": "The Lok Sabha continues for five years unless sooner dissolved; the Rajya Sabha is not subject to dissolution.",
+    "basis": "Constitution of India (legislative.gov.in), Article 83",
+    "quote": "shall not be subject to dissolution"
+   }
+  ]
+ },
+ {
+  "id": "n4-107",
+  "round": 2,
+  "point": "4.6",
+  "plan": "p4-110",
+  "idea": "In India the Union cannot be broken, but a State can be divided or united with another by a law of Parliament.",
+  "note": "k4-7",
+  "asOf": "2026-12-26",
+  "stem": "The United States of America is often described as an indestructible Union of indestructible States. Which one of the following is true of India?",
+  "options": {
+   "a": "The Union is indestructible, but a law of Parliament can divide a State or unite two.",
+   "b": "Both are indestructible, because the area of a State cannot be changed without its consent.",
+   "c": "The States are indestructible, and a State may leave the Union if its Legislature decides so.",
+   "d": "Neither is indestructible, because the Union came about by an agreement among the States."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Dr. Ambedkar explained the word \"Union\" in Article 1: the Federation is not the result of an agreement, so **no State has the right to leave it**. It is \"a Union because it is indestructible\". The **States** have no such protection. Under Article 3 Parliament can form new States, unite States and change their boundaries by an ordinary law.\n\nOption (b) is wrong because the Legislature of the State is only asked for its **views**. Options (c) and (d) turn round what the word \"Union\" was meant to say.",
+  "facts": [
+   {
+    "claim": "The Federation is not the result of an agreement, no State has the right to secede from it, and it is a Union because it is indestructible.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/ (Dr. B.R. Ambedkar)"
+   },
+   {
+    "claim": "Parliament may by law unite two or more States and alter the boundaries of a State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 3",
+    "quote": "uniting two or more States or parts of States"
+   },
+   {
+    "claim": "A law under Article 3 is not an amendment of the Constitution.",
+    "basis": "Constitution of India (legislative.gov.in), Article 4(2)",
+    "quote": "No such law as aforesaid shall be deemed to be an amendment of this Constitution for the purposes of article 368"
+   },
+   {
+    "claim": "The State Legislature is asked to express its views on the Bill.",
+    "basis": "Constitution of India (legislative.gov.in), Article 3, proviso",
+    "quote": "for expressing its views thereon"
+   },
+   {
+    "claim": "The States of the United States are described as indestructible States of an indestructible Union.",
+    "basis": "S.R. Bommai v. Union of India (1994), https://indiankanoon.org/doc/60799/, Ahmadi J., paragraph 24"
+   }
+  ]
+ },
+ {
+  "id": "n4-108",
+  "round": 2,
+  "point": "4.5",
+  "plan": "p4-115",
+  "idea": "India took the parliamentary system from Britain but wrote down what rests on convention there, and has an elected head and an upper House that can hold up a Bill.",
+  "note": "k4-5",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following information about the parliamentary systems of India and the United Kingdom:\n\n|  | Matter | India | United Kingdom |\n| --- | --- | --- | --- |\n| 1. | An ordinary Bill on which the two Houses disagree | Can be decided at a joint sitting | Can become law without the consent of the House of Lords |\n| 2. | Prime Minister and Cabinet | The Constitution has Articles on the Prime Minister | An Act of Parliament lays down their powers and duties |\n| 3. | Head of the State | Elected for five years | Comes to the office by succession |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "All three rows",
+   "d": "None of the rows"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "India took over the **system**, but not every part of it. What rests on convention in Britain is in large part **written down** in India.\n\n- **Row 1: correct.** Article 108 allows a joint sitting. Under the Parliament Acts, a Bill that the House of Commons passes again in the next session can go for Royal Assent without the Lords.\n- **Row 2: not correct.** India is right: Articles 74, 75 and 78. In the United Kingdom the roles of the Prime Minister and the Cabinet rest largely on **convention**.\n- **Row 3: correct.** India is a republic (Articles 54 and 56). The United Kingdom is a constitutional monarchy.\n\nThe Parliament Acts do not cover every Bill. The House of Lords can still stop a Bill that would extend the life of Parliament beyond five years.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information about the parliamentary systems of India and the United Kingdom:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An ordinary Bill on which the two Houses disagree – Can be decided at a joint sitting – Can become law without the consent of the House of Lords",
+     "truth": true,
+     "why": "Article 108 allows a joint sitting. Under the Parliament Acts, a Bill that the House of Commons passes again in the next session can go for Royal Assent without the Lords."
+    },
+    {
+     "label": "2",
+     "text": "Prime Minister and Cabinet – The Constitution has Articles on the Prime Minister – An Act of Parliament lays down their powers and duties",
+     "truth": false,
+     "why": "India is right: Articles 74, 75 and 78. In the United Kingdom the roles of the Prime Minister and the Cabinet rest largely on **convention**."
+    },
+    {
+     "label": "3",
+     "text": "Head of the State – Elected for five years – Comes to the office by succession",
+     "truth": true,
+     "why": "India is a republic (Articles 54 and 56). The United Kingdom is a constitutional monarchy."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   },
+   "columns": [
+    "Matter",
+    "India",
+    "United Kingdom"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "The President may call a joint sitting if the Houses disagree on a Bill.",
+    "basis": "Constitution of India (legislative.gov.in), Article 108(1)",
+    "quote": "the Bill is rejected by the other House"
+   },
+   {
+    "claim": "Under the Parliament Acts a Bill passed again by the Commons in the following session can receive Royal Assent without being passed by the Lords, except a Bill to extend the maximum duration of Parliament beyond five years.",
+    "basis": "The Cabinet Manual (United Kingdom, 2011), https://assets.publishing.service.gov.uk/media/5a79d5d7e5274a18ba50f2b6/cabinet-manual.pdf, paragraph 5.4"
+   },
+   {
+    "claim": "The Prime Minister heads the Council of Ministers.",
+    "basis": "Constitution of India (legislative.gov.in), Article 74(1)",
+    "quote": "be a Council of Ministers with the Prime Minister at the head to aid and advise"
+   },
+   {
+    "claim": "The roles of the Prime Minister and Cabinet are governed largely by convention.",
+    "basis": "The Cabinet Manual (United Kingdom, 2011), https://assets.publishing.service.gov.uk/media/5a79d5d7e5274a18ba50f2b6/cabinet-manual.pdf, Introduction, paragraph 13"
+   },
+   {
+    "claim": "The President of India holds office for five years.",
+    "basis": "Constitution of India (legislative.gov.in), Article 56(1)",
+    "quote": "The President shall hold office for a term of five years"
+   },
+   {
+    "claim": "The United Kingdom is a constitutional monarchy, and the succession to the Crown is automatic.",
+    "basis": "The Cabinet Manual (United Kingdom, 2011), https://assets.publishing.service.gov.uk/media/5a79d5d7e5274a18ba50f2b6/cabinet-manual.pdf, chapter 1 and paragraph 1.6"
+   }
+  ]
+ },
+ {
+  "id": "n4-109",
+  "round": 2,
+  "point": "4.6",
+  "plan": "p4-113",
+  "idea": "How federal India is depends also on politics: coalition governments after 1990 gave the States more weight without any change in the three Lists.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nAccording to NCERT, the period of coalition governments at the Centre that began after 1990 led to more respect for the autonomy of the State Governments.\n\n**Statement II:**  \nIn the 1990s the Constitution was amended to move several subjects from the Union List to the State List.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The States gained weight through **politics**, not through a new text. How a federation works depends also on which parties rule at the Centre and in the States.\n\n- **Statement I: correct.** No party had a clear majority in the Lok Sabha, and the large parties needed regional parties to form a government. NCERT speaks of \"a new culture of power sharing\".\n- **Statement II: not correct.** No amendment of the 1990s changed the Union List or the State List.\n\nA judgment helped as well: the Supreme Court made it difficult to dismiss a State Government in an arbitrary manner.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "According to NCERT, the period of coalition governments at the Centre that began after 1990 led to more respect for the autonomy of the State Governments.",
+     "truth": true,
+     "why": "No party had a clear majority in the Lok Sabha, and the large parties needed regional parties to form a government. NCERT speaks of \"a new culture of power sharing\"."
+    },
+    {
+     "label": "2",
+     "text": "In the 1990s the Constitution was amended to move several subjects from the Union List to the State List.",
+     "truth": false,
+     "why": "No amendment of the 1990s changed the Union List or the State List."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "After 1990 regional parties rose and the era of coalition governments began, as no single party got a clear majority in the Lok Sabha; this led to a new culture of power sharing and respect for the autonomy of State Governments, supported by a major judgment of the Supreme Court.",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 2, Federalism, https://ncert.nic.in/textbook/pdf/jess402.pdf (section \"Centre-State relations\")"
+   },
+   {
+    "claim": "The notes to the Union List and the State List name no amendment between that of 1982 and that of 2003.",
+    "basis": "Constitution of India (legislative.gov.in), Seventh Schedule, footnotes to the Lists",
+    "quote": "Entry 92C was ins. by the Constitution (Eighty-eighth Amendment) Act, 2003"
+   }
+  ]
+ },
+ {
+  "id": "n4-110",
+  "round": 2,
+  "point": "4.3",
+  "plan": "p4-114",
+  "idea": "Why the makers chose the parliamentary executive: the experience under the Acts of 1919 and 1935, and the fear of a personality cult round a president.",
+  "note": "k4-6",
+  "asOf": "2026-12-26",
+  "stem": "The makers of the Constitution could choose between a parliamentary and a presidential executive. According to NCERT, which reasons spoke for the parliamentary one?",
+  "options": {
+   "a": "It gives the government a fixed term, and so it gives the country more stability.",
+   "b": "It keeps the executive and the legislature more strictly apart from each other.",
+   "c": "It is the only form of executive that can work in a country with States.",
+   "d": "It was known from earlier Acts, and it guards against a personality cult."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Under the Acts of 1919 and 1935 India already had **some experience** of the parliamentary system. It had shown that the representatives of the people can control the executive in this way. The presidential executive puts so much weight on one person that there is always the danger of a **personality cult**.\n\nOptions (a) and (b) are marks of the **presidential** system: a fixed term and a separation of the executive from the legislature. Option (c) is false: the United States of America is a federation with a president at the head of the executive.",
+  "facts": [
+   {
+    "claim": "India had some experience of the parliamentary system under the Acts of 1919 and 1935, which showed that the representatives can control the executive; there is always the danger of personality cult in a presidential executive.",
+    "basis": "NCERT, Class XI, Indian Constitution at Work, chapter 4, https://ncert.nic.in/textbook/pdf/keps204.pdf"
+   },
+   {
+    "claim": "The presidential system of America is based on the separation of the executive and the legislature and gives more stability.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/ (Dr. B.R. Ambedkar)"
+   }
+  ]
+ },
+ {
+  "id": "n4-111",
+  "round": 2,
+  "point": "4.9",
+  "plan": "p4-117",
+  "idea": "Two roads to a federation: independent States come together and stay equal and strong, or a large country divides its power and holds together under a stronger centre.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "NCERT describes two ways in which federations have been formed: independent States \"coming together\" to form a bigger unit, and a country \"holding together\" by dividing its power among its parts. Consider the following pairs:\n\n|  | Federation | Way in which it was formed |\n| --- | --- | --- |\n| 1. | Switzerland | Holding together |\n| 2. | Australia | Coming together |\n| 3. | Spain | Holding together |\n| 4. | Belgium | Coming together |\n\nWhich of the pairs given above are correctly matched?",
+  "options": {
+   "a": "2 and 3 only",
+   "b": "1 and 4 only",
+   "c": "2, 3 and 4 only",
+   "d": "1 and 2 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "pairs-code",
+  "explanation": "Ask what was there **first**: the units or the country. If the units were first, the federation came together. If the country was first, it is holding together.\n\n- **Pair 1: not correct.** It was formed by States that came together on their own.\n- **Pair 2: correct.** NCERT names it in this group, with the United States of America and Switzerland.\n- **Pair 3: correct.** One country divided its power between the centre and its units, as India did.\n- **Pair 4: not correct.** It was a unitary country. In 1993 its regional governments received powers of their own from the Constitution.\n\nThe way matters for the result. After \"coming together\" the States usually have equal power and are strong. In \"holding together\" federations such as India the centre tends to be stronger, and some units often have special powers.",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "NCERT describes two ways in which federations have been formed: independent States \"coming together\" to form a bigger unit, and a country \"holding together\" by dividing its power among its parts. Consider the following pairs:",
+   "ask": "Which of the pairs given above are correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Switzerland – Holding together",
+     "truth": false,
+     "why": "It was formed by States that came together on their own."
+    },
+    {
+     "label": "2",
+     "text": "Australia – Coming together",
+     "truth": true,
+     "why": "NCERT names it in this group, with the United States of America and Switzerland."
+    },
+    {
+     "label": "3",
+     "text": "Spain – Holding together",
+     "truth": true,
+     "why": "One country divided its power between the centre and its units, as India did."
+    },
+    {
+     "label": "4",
+     "text": "Belgium – Coming together",
+     "truth": false,
+     "why": "It was a unitary country. In 1993 its regional governments received powers of their own from the Constitution."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    }
+   },
+   "columns": [
+    "Federation",
+    "Way in which it was formed"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Coming together: the USA, Switzerland and Australia; the constituent States usually have equal power and are strong. Holding together: India, Spain and Belgium; the Central Government tends to be more powerful, and very often the units have unequal powers.",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 2, Federalism, https://ncert.nic.in/textbook/pdf/jess402.pdf"
+   },
+   {
+    "claim": "Belgium shifted from a unitary to a federal form of government in 1993.",
+    "basis": "NCERT, Class X, Democratic Politics II, chapter 2, Federalism, https://ncert.nic.in/textbook/pdf/jess402.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n4-112",
+  "round": 2,
+  "point": "4.8",
+  "plan": "p4-108",
+  "idea": "There is no citizenship of a State in India, but to stand for a Legislative Assembly one must be a voter of that State; any constituency of it will do.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "'M' is a citizen of India, thirty years old, and enrolled as a voter in Odisha. She wants to stand for election to the Legislative Assembly of Karnataka from a seat that is not reserved. What does the Representation of the People Act, 1951 ask of her?",
+  "options": {
+   "a": "It is enough that she is a voter in some constituency anywhere in India.",
+   "b": "She must be a voter in the very constituency in which she wants to stand.",
+   "c": "She must have been born in Karnataka or have a parent who was born there.",
+   "d": "She must be a voter in Karnataka, but any constituency of the State will do."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Section 5(c) of the Act asks that the candidate is \"an elector for **any Assembly constituency in that State**\". So her enrolment in Odisha is not enough. She has to be entered on the roll in Karnataka first, and for that she must be ordinarily resident there.\n\nOption (a) is the rule for the **Lok Sabha**: for a seat that is not reserved, a voter of any constituency in India may stand. Option (b) is too strict. Option (c) would divide citizens by their State. India has one citizenship only, so birth in a State does not count.",
+  "facts": [
+   {
+    "claim": "For an unreserved seat in a Legislative Assembly a person must be an elector for any Assembly constituency in that State.",
+    "basis": "Representation of the People Act, 1951, section 5(c)"
+   },
+   {
+    "claim": "For an unreserved seat in the Lok Sabha it is enough to be an elector for any Parliamentary constituency.",
+    "basis": "Representation of the People Act, 1951, section 4(d)"
+   },
+   {
+    "claim": "A person is registered in a constituency in which he is ordinarily resident.",
+    "basis": "Representation of the People Act, 1950, section 19"
+   },
+   {
+    "claim": "There is only one citizenship for the whole of India and no State citizenship.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/ (Dr. B.R. Ambedkar)"
+   }
+  ]
+ },
+ {
+  "id": "n4-301",
+  "round": 2,
+  "point": "4.7",
+  "plan": "p4-301",
+  "idea": "Cooperative federalism: each level keeps its own field, and both iron out their differences by negotiation and coordination.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The Supreme Court of India has called the relation between the Union and the States \"collaborative\" or \"cooperative\" federalism. Which one of the following best states what the Court means by it?",
+  "options": {
+   "a": "The Union decides the common policy, and the States carry it out on its behalf.",
+   "b": "The States compete with one another for investment by offering better government.",
+   "c": "On matters of common concern the division of powers falls away, and the two levels act as one government.",
+   "d": "Each level keeps to its own field, and both settle their differences by talks and coordination."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The word speaks of **how** the two levels deal with each other, not of a new division of powers. In 2018 the Court said that the idea is \"negotiation and coordination\", so that differences are ironed out, and that the Centre and the States must each work **within their spheres**.\n\nOption (a) makes the States agents of the Union; that is subordination. Option (b) is what people call competitive federalism. Option (c) is wrong because the division of powers stays, also where both deal with a common problem.\n\nWorking together does not mean always agreeing. In a tax case of 2022 the Court said that the States may use means \"ranging from collaboration to contestation\".",
+  "facts": [
+   {
+    "claim": "The idea is negotiation and coordination so as to iron out differences; the Centre and the States must work within their spheres",
+    "basis": "Supreme Court, opinion on the assent to Bills, 20 November 2025 (2025 INSC 1333), https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf, paragraph 61, which quotes paragraphs 111 to 119 of Government (NCT of Delhi) v. Union of India (2018)"
+   },
+   {
+    "claim": "The federal units are at liberty to use means of persuasion ranging from collaboration to contestation",
+    "basis": "Union of India v. Mohit Minerals Pvt. Ltd., Supreme Court, 19 May 2022, https://indiankanoon.org/doc/98511521/, conclusion (b)"
+   }
+  ]
+ },
+ {
+  "id": "n4-801",
+  "round": 2,
+  "point": "4.8",
+  "plan": "p4-806",
+  "idea": "In a National Emergency the Union gets the power to make laws on State subjects and to direct the States, without any change in the text: this is what Dr. Ambedkar meant by \"both unitary as well as federal\".",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Dr. Ambedkar said that the Draft Constitution can be \"both unitary as well as federal according to the requirements of time and circumstances\". What did he mean?",
+  "options": {
+   "a": "In a National Emergency the Union can make laws on State subjects and direct the States, without any amendment.",
+   "b": "Parliament can turn the federation into a unitary State at any time by passing an ordinary law.",
+   "c": "In a National Emergency the Governments and Legislatures of the States cease to exist until the danger has passed.",
+   "d": "The Union directs the States in the first years, and later they get powers of their own."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "In normal times the Constitution works as a **federal** system. In a time of war the same text, without any amendment, lets it work \"as though it was a unitary system\". Dr. Ambedkar named, among others, the power of the Union to make laws on subjects in the State List and to give directions to the States.\n\nOption (b) is wrong because the change comes only with a Proclamation of Emergency and is not meant to last; an ordinary law cannot alter the division of powers itself. Option (c) goes too far: even then a State Legislature keeps its power to make laws, but a law of Parliament prevails over a State law that conflicts with it. Option (d) is wrong because the States have had powers of their own since 1950.\n\nHe said this on 4 November 1948, and in the same speech he spoke of a \"flexible federation\".",
+  "facts": [
+   {
+    "claim": "The Draft Constitution can be both unitary as well as federal; in normal times it works as a federal system, in times of war as though it was a unitary system; the Union can then legislate on State subjects and give directions to the States",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/, speech of Dr. B.R. Ambedkar, paragraph 7.48.211"
+   },
+   {
+    "claim": "While a Proclamation of Emergency is in operation, Parliament can make laws on any matter in the State List",
+    "basis": "Constitution of India (legislative.gov.in), Article 250(1)",
+    "quote": "any of the matters enumerated in the State"
+   },
+   {
+    "claim": "During an Emergency the executive power of the Union extends to directions to any State",
+    "basis": "Constitution of India (legislative.gov.in), Article 353(a)",
+    "quote": "power of the Union shall extend to the giving of directions"
+   },
+   {
+    "claim": "The power of a State Legislature to make laws is not restricted by Article 250, but the law of Parliament prevails",
+    "basis": "Constitution of India (legislative.gov.in), Article 251",
+    "quote": "shall restrict the power of the Legislature of a State"
+   },
+   {
+    "claim": "The phrase \"a flexible federation\"",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/, speech of Dr. B.R. Ambedkar, paragraph 7.48.219"
+   }
+  ]
+ },
+ {
+  "id": "n4-802",
+  "round": 2,
+  "point": "4.2",
+  "plan": "p4-802",
+  "idea": "A system is parliamentary because the Government needs the confidence of the lower House, also where the people elect the head of the State directly.",
+  "note": "k4-8",
+  "asOf": "2026-12-26",
+  "stem": "In a certain country the people elect the President directly for a term of seven years. With a few exceptions, he uses his powers only on the advice of the Government. The Government is led by a Prime Minister. It is responsible to the lower House, and the Prime Minister has to resign when he loses the support of the majority there, unless the House is dissolved. What is the system of government of this country, and why?",
+  "options": {
+   "a": "Presidential, because the people themselves elect the head of the State",
+   "b": "Presidential, because the head of the State holds office for a fixed term",
+   "c": "Not parliamentary, because in that system the head of the State is a monarch or is elected by the legislature",
+   "d": "Parliamentary, because the Government depends on the confidence of the lower House"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "The question that decides is this: **to whom does the Government answer?** Here it answers to the lower House and has to go when it loses the support of that House. So the system is parliamentary.\n\nOptions (a) and (b) look at how the head of the State is chosen and for how long. In a presidential system the President is also the head of the Government and does not depend on the confidence of the legislature. This President acts on the advice of others. Option (c) is wrong because a parliamentary system does not need one special way of choosing the head of the State.\n\n**Ireland** has such a system. In India, too, the President has a fixed term, but he is elected indirectly.",
+  "facts": [
+   {
+    "claim": "The President of Ireland is elected by direct vote of the people and holds office for seven years",
+    "basis": "Constitution of Ireland, 1937, https://www.irishstatutebook.ie/eli/cons/en/html, Article 12.2.1 and 12.3.1"
+   },
+   {
+    "claim": "He uses his powers only on the advice of the Government, with exceptions named in the Constitution",
+    "basis": "Constitution of Ireland, 1937, https://www.irishstatutebook.ie/eli/cons/en/html, Article 13.9 and 13.11"
+   },
+   {
+    "claim": "The Government is responsible to the lower House (Dáil Éireann); the Prime Minister resigns when he loses the support of the majority, unless the House is dissolved on his advice",
+    "basis": "Constitution of Ireland, 1937, https://www.irishstatutebook.ie/eli/cons/en/html, Article 28.4.1 and 28.10"
+   },
+   {
+    "claim": "In a presidential system the President is the head of the State and of the Government; in a parliamentary system the head of the Government is responsible to the legislature",
+    "basis": "NCERT, Indian Constitution at Work (Class XI), chapter 4, https://ncert.nic.in/textbook/pdf/keps204.pdf"
+   },
+   {
+    "claim": "The President of India holds office for five years",
+    "basis": "Constitution of India (legislative.gov.in), Article 56(1)",
+    "quote": "The President shall hold office for a term of five years"
+   },
+   {
+    "claim": "The President of India is elected by an electoral college",
+    "basis": "Constitution of India (legislative.gov.in), Article 54",
+    "quote": "shall be elected by the members of an electoral college"
+   }
+  ]
+ },
+ {
+  "id": "n4-803",
+  "round": 2,
+  "point": "4.5",
+  "plan": "p4-803",
+  "idea": "In Britain the Speaker is expected to give up the party, and the major parties usually do not oppose her or him at a general election; India has not established this custom.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Some customs are meant to keep the Speaker of a House neutral. Consider the following statements:\n\n1. In the United Kingdom, the Speaker of the House of Commons is expected to resign from her or his party.\n\n2. There, the major parties usually put up no candidate against the Speaker at a general election.\n\n3. In India the same custom is established, and a Speaker returns to the Lok Sabha without a contest.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "1 and 3 only",
+   "c": "1 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "A Speaker who depends on a party for the next election finds it harder to be neutral. Britain has answered this problem with **two customs**, not with a law.\n\n- **Statement 1: correct.** This is a custom. The Speaker is then above the parties for the rest of the time in office.\n- **Statement 2: correct.** So the Speaker does not need the help of a party to come back to the House. It is only a custom, and others may stand.\n- **Statement 3: not correct.** The first Speaker of the Lok Sabha, G.V. Mavalankar, tried to win the parties for this custom, but had little success. A Speaker who wants to come back has to contest the election like others.\n\nIn India the Tenth Schedule goes only half of the way: it allows a Speaker to leave the party on being elected to the office, without losing the seat for defection. It does not ask for it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Some customs are meant to keep the Speaker of a House neutral. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In the United Kingdom, the Speaker of the House of Commons is expected to resign from her or his party.",
+     "truth": true,
+     "why": "This is a custom. The Speaker is then above the parties for the rest of the time in office."
+    },
+    {
+     "label": "2",
+     "text": "There, the major parties usually put up no candidate against the Speaker at a general election.",
+     "truth": true,
+     "why": "So the Speaker does not need the help of a party to come back to the House. It is only a custom, and others may stand."
+    },
+    {
+     "label": "3",
+     "text": "In India the same custom is established, and a Speaker returns to the Lok Sabha without a contest.",
+     "truth": false,
+     "why": "The first Speaker of the Lok Sabha, G.V. Mavalankar, tried to win the parties for this custom, but had little success. A Speaker who wants to come back has to contest the election like others."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Speaker is expected to resign from the party on appointment and usually stands unopposed by the major parties",
+    "basis": "Institute for Government, \"Speaker of the House of Commons\", https://www.instituteforgovernment.org.uk/explainer/speaker-house-commons"
+   },
+   {
+    "claim": "By convention parties in Britain usually put up no candidate against the Speaker; Mavalankar tried to create a consensus on this convention but made little headway; the Working Committee of the Congress found it \"not a feasible proposition for the present\"; without security of office the Speaker depends on the party for re-election",
+    "basis": "PRS Legislative Research, \"Speakers must rise above party loyalties, with Constitution as their guiding light\", https://prsindia.org/articles-by-prs-team/speakers-must-rise-above-party-loyalties-with-constitution-as-their-guiding-light"
+   },
+   {
+    "claim": "A Speaker who gives up the membership of the party by reason of the election to the office is not disqualified",
+    "basis": "Constitution of India (legislative.gov.in), Tenth Schedule, paragraph 5",
+    "quote": "by reason of his election to such office"
+   }
+  ]
+ },
+ {
+  "id": "n4-804",
+  "round": 2,
+  "point": "4.1",
+  "plan": "p4-801",
+  "idea": "Where States stay sovereign and give a common body only the powers that they name, there is a confederation; in a federation one constitution divides the powers.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Five countries conclude a treaty and set up a common council for defence and trade. Each of the five remains a sovereign State. The council has only the powers that the five have expressly given to it, and all other powers stay with them. Which one of the following is the best name for this arrangement?",
+  "options": {
+   "a": "A federation with a strong centre",
+   "b": "A confederation",
+   "c": "A unitary State with devolution",
+   "d": "A federation"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "What decides is **where sovereignty stays**. Here each member remains sovereign, and the council has only what the members have handed over. This is a confederation.\n\nOptions (a) and (d) are wrong for the same reason. In a federation, whether its centre is strong or weak, one constitution stands above both levels and divides the powers between them; the units are no longer separate sovereign countries. Option (c) is the opposite case: there one State has all the power and lets its regions use a part of it.\n\nThe thirteen American States first joined in a confederation. The Constitution that went into effect in 1789 put a federation in its place.",
+  "facts": [
+   {
+    "claim": "Each State keeps its sovereignty, freedom and independence, and every power that is not expressly delegated",
+    "basis": "Articles of Confederation, 1777, https://www.archives.gov/milestone-documents/articles-of-confederation, Article II"
+   },
+   {
+    "claim": "The Articles of Confederation were in force from 1781 until 1789, when the present Constitution went into effect",
+    "basis": "Articles of Confederation, 1777, https://www.archives.gov/milestone-documents/articles-of-confederation, introduction"
+   },
+   {
+    "claim": "In a federation the Constitution sets up a dual polity, with the Union at the Centre and the States at the periphery, each with powers in the field assigned to it by the Constitution",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/, speech of Dr. B.R. Ambedkar"
+   }
+  ]
+ }
+]

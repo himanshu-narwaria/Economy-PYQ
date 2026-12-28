@@ -1,0 +1,2225 @@
+[
+ {
+  "id": "n3-1",
+  "point": "3.2",
+  "asOf": "2026-12-26",
+  "stem": "A Bill to amend the Constitution is put to the vote in a House of Parliament with a total membership of 540. On that day 480 members are present. When the votes are counted, 300 members have voted for the Bill and 150 against it; 30 members did not vote. The amendment does not need the consent of the States. Which one of the following is correct?",
+  "options": {
+   "a": "The House has passed the Bill, because 300 is more than half of 540 and two-thirds of 450",
+   "b": "The House has not passed the Bill, because two-thirds of all 540 members, that is 360, had to support it",
+   "c": "The House has not passed the Bill, because two-thirds of the 480 members present, that is 320, had to support it",
+   "d": "The House has passed the Bill, because more members voted for it than against it, and nothing else is needed"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article 368 sets **two tests, and both must be met**: a majority of the **total** membership (271 of 540) and at least two-thirds of the members **present and voting** (300 of the 450 who voted). The Bill meets both, the second one exactly.\n\n- **(b)** The two-thirds is not counted on the total membership.\n- **(c)** Members who are present but do not vote are left out of the two-thirds.\n- **(d)** A simple majority passes an ordinary Bill, not this one.\n\nThe second test is often the harder one. In April 2026 the Lok Sabha gave the 131st Amendment Bill 298 votes, more than half of the House, but 230 members voted against. Two-thirds of 528 is 352, so the Bill failed.",
+  "facts": [
+   {
+    "claim": "Majority of the total membership of the House and majority of not less than two-thirds of the members present and voting.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2)",
+    "quote": "by a majority of not less than two-thirds of the members of that House present and voting"
+   },
+   {
+    "claim": "Supporters must be at least two-thirds of those who actually take part in voting.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 9, https://ncert.nic.in/textbook/pdf/keps209.pdf"
+   },
+   {
+    "claim": "The 131st Amendment Bill was negatived on 17 April 2026: 298 for and 230 against, 528 votes in all. Two-thirds of 528 is 352.",
+    "basis": "Constitution (131st Amendment) Bill, 2026: PRS, https://prsindia.org/billtrack/the-constitution-131st-amendment-bill-2026 ; votes, https://lawbeat.in/amp/top-stories/women-reservation-president-murmu-gives-assent-to-three-laws-providing-for-50-increase-in-lok-sabha-assembly-seats-1660310"
+   }
+  ]
+ },
+ {
+  "id": "n3-2",
+  "point": "3.2",
+  "stem": "Consider the following changes to the Constitution of India:\n\n1. Raising the age at which Judges of the Supreme Court retire\n\n2. Adding a new Fundamental Duty\n\n3. Changing the voting rules of the Goods and Services Tax Council\n\n4. Adding a language to the Eighth Schedule\n\nWhich of the above need, besides the special majority in Parliament, ratification by the Legislatures of at least half of the States?",
+  "options": {
+   "a": "1, 2 and 3 only",
+   "b": "1 and 3 only",
+   "c": "2 and 4 only",
+   "d": "3 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The States have a say where the **federal balance** is touched: election of the President, extent of executive power, the higher judiciary, law-making powers, the GST Council, seats of the States in Parliament, and Article 368 itself. Important alone is not enough: Fundamental Rights are not in the list.\n\n- **Item 1: needs ratification.** This age stands in Article 124, in Chapter IV of Part V, \"The Union Judiciary\". The proviso to Article 368(2) names this **whole chapter**.\n- **Item 2: does not need it.** Part IV-A is not in the proviso. The special majority in Parliament is enough.\n- **Item 3: needs ratification.** They stand in **Article 279A**, which was added to the proviso by the 101st Amendment, 2016.\n- **Item 4: does not need it.** Of the Schedules, the proviso names only the **Lists of the Seventh**.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following changes to the Constitution of India:",
+   "ask": "Which of the above need, besides the special majority in Parliament, ratification by the Legislatures of at least half of the States?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Raising the age at which Judges of the Supreme Court retire",
+     "truth": true,
+     "why": "This age stands in Article 124, in Chapter IV of Part V, \"The Union Judiciary\". The proviso to Article 368(2) names this **whole chapter**."
+    },
+    {
+     "label": "2",
+     "text": "Adding a new Fundamental Duty",
+     "truth": false,
+     "why": "Part IV-A is not in the proviso. The special majority in Parliament is enough."
+    },
+    {
+     "label": "3",
+     "text": "Changing the voting rules of the Goods and Services Tax Council",
+     "truth": true,
+     "why": "They stand in **Article 279A**, which was added to the proviso by the 101st Amendment, 2016."
+    },
+    {
+     "label": "4",
+     "text": "Adding a language to the Eighth Schedule",
+     "truth": false,
+     "why": "Of the Schedules, the proviso names only the **Lists of the Seventh**."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The proviso names Articles 54, 55, 73, 162, 241 and 279A.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso (a)",
+    "quote": "article 54, article 55, article 73"
+   },
+   {
+    "claim": "The proviso names Chapter IV of Part V, Chapter V of Part VI and Chapter I of Part XI.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso (b)",
+    "quote": "Chapter IV of Part V, Chapter V of Part VI, or Chapter I of Part XI"
+   },
+   {
+    "claim": "The proviso names any of the Lists in the Seventh Schedule.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso (c)",
+    "quote": "any of the Lists in the Seventh Schedule"
+   },
+   {
+    "claim": "A Supreme Court Judge holds office until the age of sixty-five years.",
+    "basis": "Constitution of India (legislative.gov.in), Article 124(2)",
+    "quote": "shall hold office until he attains the age of sixty-five years"
+   },
+   {
+    "claim": "The GST Council takes decisions by a majority of not less than three-fourths of the weighted votes.",
+    "basis": "Constitution of India (legislative.gov.in), Article 279A(9)",
+    "quote": "by a majority of not less than three-fourths of the weighted votes"
+   }
+  ]
+ },
+ {
+  "id": "n3-3",
+  "point": "3.2",
+  "stem": "With reference to a Bill to amend the Constitution under Article 368, consider the following statements:\n\n1. It must be passed in each House by a majority of the total membership of that House, and by at least two-thirds of the members present and voting.\n\n2. Where the States must ratify it, the Legislatures of at least two-thirds of the States must agree.\n\n3. A State Legislature must ratify it by the same special majority as Parliament.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 only",
+   "d": "1 and 3 only"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Two-thirds appears **once** in Article 368: in the vote of each House of Parliament. For the States the rule is lighter: half of them, by simple resolutions.\n\n- **Statement 1: correct.** These are the words of clause (2). Each House votes separately.\n- **Statement 2: not correct.** The number is **one-half** of the States. Two-thirds belongs to the vote in Parliament.\n- **Statement 3: not correct.** The Article asks only for \"resolutions to that effect passed by those Legislatures\". A **simple majority** is sufficient.\n\nThe resolutions of the States must come before the Bill goes to the President, who then \"shall give his assent\".",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to a Bill to amend the Constitution under Article 368, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It must be passed in each House by a majority of the total membership of that House, and by at least two-thirds of the members present and voting.",
+     "truth": true,
+     "why": "These are the words of clause (2). Each House votes separately."
+    },
+    {
+     "label": "2",
+     "text": "Where the States must ratify it, the Legislatures of at least two-thirds of the States must agree.",
+     "truth": false,
+     "why": "The number is **one-half** of the States. Two-thirds belongs to the vote in Parliament."
+    },
+    {
+     "label": "3",
+     "text": "A State Legislature must ratify it by the same special majority as Parliament.",
+     "truth": false,
+     "why": "The Article asks only for \"resolutions to that effect passed by those Legislatures\". A **simple majority** is sufficient."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": false
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Majority of the total membership and not less than two-thirds present and voting, in each House.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2)",
+    "quote": "the Bill is passed in each House by a majority of the total membership of that House"
+   },
+   {
+    "claim": "Ratification by the Legislatures of not less than one-half of the States, by resolutions to that effect, before presentation to the President.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso",
+    "quote": "by resolutions to that effect passed by those Legislatures before the Bill"
+   },
+   {
+    "claim": "A simple majority of the State legislature is sufficient.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 9, https://ncert.nic.in/textbook/pdf/keps209.pdf"
+   },
+   {
+    "claim": "The President shall give his assent to the Bill.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2)",
+    "quote": "it shall be presented to the President who shall give his assent to the Bill"
+   }
+  ]
+ },
+ {
+  "id": "n3-4",
+  "point": "3.2",
+  "stem": "Consider the following statements about the amendment of the Constitution under Article 368:\n\n1. A State Legislature can start an amendment by a resolution passed by a two-thirds majority.\n\n2. If one House passes the Bill and the other rejects it, the President may call a joint sitting.\n\n3. Article 368 names the parts of the Constitution that no amendment may touch.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "All three statements are correct.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There is only one correct statement.",
+   "d": "There is no correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Read Article 368 for what it **does not say**: no start in the States, no joint sitting, and no list of untouchable provisions.\n\n- **Statement 1: not correct.** An amendment can be initiated **only by a Bill in a House of Parliament**. The States can only agree or not agree at the end, and only in some cases.\n- **Statement 2: not correct.** Each House must pass the Bill **separately**. If one House says no, the Bill is lost.\n- **Statement 3: not correct.** Clause (1) speaks of \"any provision of this Constitution\". The limit, the basic structure, comes from the **Supreme Court**, not from the text.\n\nIt is also silent on a time limit for the States to ratify a Bill.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following statements about the amendment of the Constitution under Article 368:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "A State Legislature can start an amendment by a resolution passed by a two-thirds majority.",
+     "truth": false,
+     "why": "An amendment can be initiated **only by a Bill in a House of Parliament**. The States can only agree or not agree at the end, and only in some cases."
+    },
+    {
+     "label": "2",
+     "text": "If one House passes the Bill and the other rejects it, the President may call a joint sitting.",
+     "truth": false,
+     "why": "Each House must pass the Bill **separately**. If one House says no, the Bill is lost."
+    },
+    {
+     "label": "3",
+     "text": "Article 368 names the parts of the Constitution that no amendment may touch.",
+     "truth": false,
+     "why": "Clause (1) speaks of \"any provision of this Constitution\". The limit, the basic structure, comes from the **Supreme Court**, not from the text."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 3
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "An amendment may be initiated only by the introduction of a Bill in either House of Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2)",
+    "quote": "may be initiated only by the introduction of a Bill for the purpose in either House of Parliament"
+   },
+   {
+    "claim": "Both Houses must pass the amendment bill separately; there is no provision for a joint session.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 9, https://ncert.nic.in/textbook/pdf/keps209.pdf"
+   },
+   {
+    "claim": "Parliament may amend any provision of the Constitution.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(1)",
+    "quote": "amend by way of addition, variation or repeal any provision of this Constitution"
+   },
+   {
+    "claim": "The basic structure is the product of judicial interpretation; the Constitution does not mention it.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 9, https://ncert.nic.in/textbook/pdf/keps209.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n3-5",
+  "point": "3.3",
+  "stem": "In 1976 Parliament added a clause to Article 368: there shall be \"no limitation whatever\" on its power to amend the Constitution. In 1980 the Supreme Court declared this clause invalid. What was its main reason?",
+  "options": {
+   "a": "The Legislatures of half of the States had not ratified the clause, as Article 368 requires",
+   "b": "The clause had been added during an Emergency, and such an amendment ends with the Emergency",
+   "c": "The power to amend is a limited one, and Parliament cannot use it to make it unlimited",
+   "d": "Article 368 is the one Article of the Constitution that Parliament may not amend"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "In Minerva Mills the Court said that a **limited power to amend is itself a basic feature** of the Constitution. Whoever holds a limited power cannot use that same power to free it from its limits. The clause that shut the courts out fell with it.\n\n- **(a)** A change in Article 368 does need their ratification, but the Court did not rest its judgment on this.\n- **(b)** The Constitution has no such rule. An amendment stays until it is changed or declared invalid.\n- **(d)** Article 368 can be amended: the proviso to clause (2) names \"the provisions of this article\".\n\nBoth clauses, (4) and (5), are **still printed** in the official text, with a footnote that they were declared invalid. A court cannot delete words, but it can take away their force.",
+  "facts": [
+   {
+    "claim": "Clauses (4) and (5) were inserted by section 55 of the 42nd Amendment (w.e.f. 3-1-1977) and are printed in the edition of September 2026.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(4) and (5)",
+    "quote": "limitation whatever on the constituent power of Parliament"
+   },
+   {
+    "claim": "The Court: a limited amending power is one of the basic features; the holder of a limited power cannot by the exercise of that power convert it into an unlimited one; clause (4) is equally void.",
+    "basis": "Minerva Mills v. Union of India (1980), https://indiankanoon.org/doc/1939993/"
+   },
+   {
+    "claim": "Footnote: this section has been declared invalid by the Supreme Court in Minerva Mills, AIR 1980 SC 1789.",
+    "basis": "Constitution of India (legislative.gov.in), footnote to Article 368",
+    "quote": "declared invalid by the Supreme Court in Minerva Mills Ltd"
+   },
+   {
+    "claim": "A change in the provisions of Article 368 itself needs ratification by half of the States.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso (e)",
+    "quote": "the provisions of this article"
+   }
+  ]
+ },
+ {
+  "id": "n3-6",
+  "point": "3.4",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the doctrine of basic structure, consider the following statements:\n\n1. Under this doctrine, Parliament cannot amend any Article on Fundamental Rights.\n\n2. There is no complete list of the elements of the basic structure; the judges decide in each case.\n\n3. The Supreme Court has said that an ordinary law cannot be struck down only because it offends the basic structure.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Basic structure is a limit on the power to **amend**. It protects ideas, not single Articles, and it is a test for amendments, not for every law.\n\n- **Statement 1: not correct.** Parliament **can** amend them. In 1978 it even took the right to property out of Part III. What it cannot do is damage the basic structure.\n- **Statement 2: correct.** Judges have named many elements, such as judicial review and the rule of law, but no closed list exists.\n- **Statement 3: correct.** The Court said so in November 2024. An ordinary law falls if it breaks a **provision** of the Constitution or if the legislature had no power to make it.\n\n**What changed after the book:** the third point comes from the ruling of 5 November 2024 on the Uttar Pradesh Madarsa Act. The High Court had struck down that law for breaking secularism as a basic feature.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the doctrine of basic structure, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Under this doctrine, Parliament cannot amend any Article on Fundamental Rights.",
+     "truth": false,
+     "why": "Parliament **can** amend them. In 1978 it even took the right to property out of Part III. What it cannot do is damage the basic structure."
+    },
+    {
+     "label": "2",
+     "text": "There is no complete list of the elements of the basic structure; the judges decide in each case.",
+     "truth": true,
+     "why": "Judges have named many elements, such as judicial review and the rule of law, but no closed list exists."
+    },
+    {
+     "label": "3",
+     "text": "The Supreme Court has said that an ordinary law cannot be struck down only because it offends the basic structure.",
+     "truth": true,
+     "why": "The Court said so in November 2024. An ordinary law falls if it breaks a **provision** of the Constitution or if the legislature had no power to make it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Court has never listed the basic structure completely; judicial interpretation decides.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 9, https://ncert.nic.in/textbook/pdf/keps209.pdf"
+   },
+   {
+    "claim": "Equality, rule of law, judicial review and separation of powers form parts of the basic structure; whether a particular feature is part of it is considered in each case.",
+    "basis": "I.R. Coelho v. State of Tamil Nadu (2007), https://indiankanoon.org/doc/322504/"
+   },
+   {
+    "claim": "A statute cannot be struck down for violating the basic structure; it must violate provisions of the Constitution.",
+    "basis": "Supreme Court on the Uttar Pradesh Madarsa Act, 5 November 2024, Supreme Court Observer, https://www.scobserver.in/journal/supreme-court-overturns-hc-judgement-ordering-accommodation-of-up-madarsa-students-in-formal-education-system/"
+   },
+   {
+    "claim": "The 44th Amendment, 1978 omitted Article 31 on property and inserted Article 300A.",
+    "basis": "Constitution of India (legislative.gov.in), Article 300A",
+    "quote": "No person shall be deprived of his property save by authority of law"
+   }
+  ]
+ },
+ {
+  "id": "n3-7",
+  "point": "3.3",
+  "stem": "Until 1973 the Supreme Court had given two opposite answers to one question: can Parliament use Article 368 to take away Fundamental Rights? At first it said yes, without limit. In 1967 it said no. Which position did the Court take in 1973?",
+  "options": {
+   "a": "Parliament may amend every part of the Constitution except Part III, on Fundamental Rights",
+   "b": "Parliament may amend Fundamental Rights only if at least half of the States ratify the amendment",
+   "c": "Parliament may amend every part of the Constitution, and no court can examine an amendment",
+   "d": "Parliament may amend every part of the Constitution, but it may not alter its basic structure"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "In Kesavananda Bharati the Court took a **middle path**. It gave up the ruling of 1967: Fundamental Rights can be amended. But the power to amend is not a power to destroy: the **basic structure** must stay.\n\n- **(a)** This was the view of 1967 (Golaknath).\n- **(b)** Part III is not among the provisions that the States must ratify.\n- **(c)** Parliament tried to write this into the Constitution with the 42nd Amendment. The Court struck it down in 1980.",
+  "facts": [
+   {
+    "claim": "Shankari Prasad (1951) and Sajjan Singh upheld the power to amend Fundamental Rights; Golaknath (1967) held that Article 368 is hit by Article 13; Kesavananda (1973): Parliament could amend any part so long as it did not alter the basic structure.",
+    "basis": "Kesavananda Bharati v. State of Kerala (1973), SCC Online, https://www.scconline.com/blog/post/2023/04/24/kesavananda-bharati-vs-state-of-kerala/"
+   },
+   {
+    "claim": "The majority in Kesavananda held that Article 368 did not enable Parliament to alter the basic structure.",
+    "basis": "I.R. Coelho v. State of Tamil Nadu (2007), https://indiankanoon.org/doc/322504/"
+   },
+   {
+    "claim": "The proviso to Article 368(2) does not name Part III.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso",
+    "quote": "if such amendment seeks to make any change in"
+   },
+   {
+    "claim": "Clause (4) of Article 368 was held invalid in 1980.",
+    "basis": "Minerva Mills v. Union of India (1980), https://indiankanoon.org/doc/1939993/"
+   }
+  ]
+ },
+ {
+  "id": "n3-8",
+  "point": "3.2",
+  "stem": "Consider the following information:\n\n|  | Change | Majority in each House of Parliament | Role of the States |\n| --- | --- | --- | --- |\n| 1. | Forming a new State out of an existing one | Simple | The Legislature of the State concerned is asked for its views |\n| 2. | Abolishing the Legislative Council of a State | Simple | The Assembly of that State must first pass a resolution by a special majority |\n| 3. | Adding a new Fundamental Right | Special | Legislatures of at least half of the States must ratify it |\n| 4. | Moving a subject from the State List to the Concurrent List | Special | Legislatures of at least half of the States must ratify it |\n\nIn how many of the above rows are the given details correctly matched?",
+  "options": {
+   "a": "Only one row",
+   "b": "Only two rows",
+   "c": "Only three rows",
+   "d": "All four rows"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "pairs-how-many",
+  "explanation": "Ask two separate questions: **which majority** in Parliament, and **what do the States do**. The States may be asked for views, for a resolution, for ratification, or for nothing.\n\n- **Row 1: correct.** Article 3. The views do not bind Parliament. Under Article 4 the law is not an amendment under Article 368.\n- **Row 2: correct.** Article 169. Here Parliament **cannot act** without the State, though a simple majority is enough in Parliament.\n- **Row 3: not correct.** The majority is right, but the States have **no role**. Part III is not in the proviso to Article 368(2).\n- **Row 4: correct.** The proviso names \"any of the Lists in the Seventh Schedule\".",
+  "statements": {
+   "kind": "pairs",
+   "polarity": "positive",
+   "lead": "Consider the following information:",
+   "ask": "In how many of the above rows are the given details correctly matched?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Forming a new State out of an existing one – Simple – The Legislature of the State concerned is asked for its views",
+     "truth": true,
+     "why": "Article 3. The views do not bind Parliament. Under Article 4 the law is not an amendment under Article 368."
+    },
+    {
+     "label": "2",
+     "text": "Abolishing the Legislative Council of a State – Simple – The Assembly of that State must first pass a resolution by a special majority",
+     "truth": true,
+     "why": "Article 169. Here Parliament **cannot act** without the State, though a simple majority is enough in Parliament."
+    },
+    {
+     "label": "3",
+     "text": "Adding a new Fundamental Right – Special – Legislatures of at least half of the States must ratify it",
+     "truth": false,
+     "why": "The majority is right, but the States have **no role**. Part III is not in the proviso to Article 368(2)."
+    },
+    {
+     "label": "4",
+     "text": "Moving a subject from the State List to the Concurrent List – Special – Legislatures of at least half of the States must ratify it",
+     "truth": true,
+     "why": "The proviso names \"any of the Lists in the Seventh Schedule\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   },
+   "columns": [
+    "Change",
+    "Majority in each House of Parliament",
+    "Role of the States"
+   ]
+  },
+  "facts": [
+   {
+    "claim": "Article 3: Parliament may by law form a new State; the Bill is referred to the Legislature of that State for expressing its views.",
+    "basis": "Constitution of India (legislative.gov.in), Article 3",
+    "quote": "the Bill has been referred by the President to the Legislature of that State for expressing its views thereon"
+   },
+   {
+    "claim": "Article 4(2): such a law is not an amendment for the purposes of Article 368.",
+    "basis": "Constitution of India (legislative.gov.in), Article 4(2)",
+    "quote": "No such law as aforesaid shall be deemed to be an amendment of this Constitution"
+   },
+   {
+    "claim": "Article 169(1): resolution by a majority of the total membership of the Assembly and two-thirds present and voting.",
+    "basis": "Constitution of India (legislative.gov.in), Article 169(1)",
+    "quote": "if the Legislative Assembly of the State passes a resolution to that effect"
+   },
+   {
+    "claim": "Other questions in a House are decided by a majority of votes of the members present and voting.",
+    "basis": "Constitution of India (legislative.gov.in), Article 100(1)",
+    "quote": "shall be determined by a majority of votes of the members present and voting"
+   },
+   {
+    "claim": "Lists of the Seventh Schedule are in the proviso.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso (c)",
+    "quote": "any of the Lists in the Seventh Schedule"
+   }
+  ]
+ },
+ {
+  "id": "n3-9",
+  "point": "3.1",
+  "stem": "The Constitution of India is often called both \"flexible\" and \"rigid\". Which one of the following gives the best reason?",
+  "options": {
+   "a": "Different parts of it can be changed in different ways: some by an ordinary law, others only with a special majority",
+   "b": "It has been amended more than a hundred times, but its Preamble cannot be amended at all",
+   "c": "The Lok Sabha can amend it by a simple majority, while the Rajya Sabha needs a majority of two-thirds of its members",
+   "d": "Parliament can amend it in normal times, but it cannot be amended while a Proclamation of Emergency is in force"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Flexible means easy to change, rigid means hard to change. The Constitution **combines both**. Words like \"Parliament may by law\" (Articles 2 and 3) allow a change by a simple majority. Article 368 asks for a special majority, and for matters of the federation also for the consent of half of the States.\n\n- **(b)** The Preamble was amended in 1976, and the Supreme Court has upheld this.\n- **(c)** Both Houses need the same special majority.\n- **(d)** The Constitution has no such rule. The 42nd Amendment was passed during an Emergency.\n\nThe States gain most from the rigid part: Parliament alone cannot change the three Lists of subjects.",
+  "facts": [
+   {
+    "claim": "The Indian Constitution combines both characteristics; simple majority for Articles like 2 and 3, special majority, and special majority with the consent of half the States.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 9, https://ncert.nic.in/textbook/pdf/keps209.pdf"
+   },
+   {
+    "claim": "Both Houses must pass the Bill by the same majority.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2)",
+    "quote": "the Bill is passed in each House by a majority of the total membership of that House"
+   },
+   {
+    "claim": "The Preamble was amended by the 42nd Amendment, 1976.",
+    "basis": "Constitution of India (legislative.gov.in), footnote to the Preamble"
+   },
+   {
+    "claim": "The 42nd Amendment was made during the internal emergency.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 9, https://ncert.nic.in/textbook/pdf/keps209.pdf"
+   },
+   {
+    "claim": "Balram Singh v. Union of India (25 November 2024): Article 368 extends to the Preamble.",
+    "basis": "https://www.scconline.com/blog/post/2024/11/25/socialist-secular-insertion-of-in-the-preamble-constitutional-amendment-challenge-sc-legal-news/"
+   }
+  ]
+ },
+ {
+  "id": "n3-10",
+  "point": "3.1",
+  "stem": "With reference to the features of the Constitution of India, consider the following statements:\n\n1. It requires adult suffrage for elections to the Lok Sabha, but leaves the franchise for the Legislative Assemblies to the States.\n\n2. It has provisions on bodies such as the Election Commission and the Public Service Commissions, which many other countries do not have in their constitutions.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "Both 1 and 2",
+   "d": "Neither 1 nor 2"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The Constitution is long because it settles in one document what other countries spread over **laws and practices**, and because one document serves the Union and the States.\n\n- **Statement 1: not correct.** Article 326 lays down **adult suffrage for both**. A law can only disqualify a person on the grounds that the Article names, such as crime or unsoundness of mind.\n- **Statement 2: correct.** This is one reason for its great length: many matters of administration stand in the document itself.\n\nCritics called it \"unwieldy\", that is, too bulky to handle. NCERT answers that a constitution is more than one compact document in every country, even in the United States.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the features of the Constitution of India, consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It requires adult suffrage for elections to the Lok Sabha, but leaves the franchise for the Legislative Assemblies to the States.",
+     "truth": false,
+     "why": "Article 326 lays down **adult suffrage for both**. A law can only disqualify a person on the grounds that the Article names, such as crime or unsoundness of mind."
+    },
+    {
+     "label": "2",
+     "text": "It has provisions on bodies such as the Election Commission and the Public Service Commissions, which many other countries do not have in their constitutions.",
+     "truth": true,
+     "why": "This is one reason for its great length: many matters of administration stand in the document itself."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false
+    },
+    "b": {
+     "1": false,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": true
+    },
+    "d": {
+     "1": false,
+     "2": false
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Elections to the House of the People and to the Legislative Assembly of every State shall be on the basis of adult suffrage.",
+    "basis": "Constitution of India (legislative.gov.in), Article 326",
+    "quote": "Assembly of every State shall be on the basis of adult suffrage"
+   },
+   {
+    "claim": "Many countries do not have provisions for an election commission or a civil service commission in their constitution; in India these are in the document itself.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 10, https://ncert.nic.in/textbook/pdf/keps210.pdf"
+   },
+   {
+    "claim": "The criticism that it is unwieldy, and the answer to it.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 10, https://ncert.nic.in/textbook/pdf/keps210.pdf"
+   },
+   {
+    "claim": "The Constitution provides for the government of the Union (Part V) and of the States (Part VI).",
+    "basis": "Constitution of India (legislative.gov.in), Parts V and VI"
+   }
+  ]
+ },
+ {
+  "id": "n3-11",
+  "point": "3.4",
+  "stem": "Think of the basic structure of the Constitution as the Supreme Court has explained it. Consider the following amendments:\n\n1. An amendment that adds one new subject to the Union List\n\n2. An amendment that takes away all three Lists, so that the States have no law-making field of their own\n\n3. An amendment that takes away from every court the power to test laws\n\nHow many of the above would damage the basic structure?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "All three",
+   "d": "None"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The basic structure protects **principles, not details**. Ask: is the Constitution still the same Constitution after the change? A new entry in a List leaves it the same. The end of federalism or of judicial review does not.\n\n- **Amendment 1: does not.** Parliament can add to the three Lists. This changes a detail of the federal system, not the system itself.\n- **Amendment 2: damages it.** The Court has said that Parliament cannot take away all the Lists, because this would end the **federal structure**.\n- **Amendment 3: damages it.** **Judicial review** is a part of the basic structure.\n\nThe Court gave the example of the Lists itself, in 2007. It also named equality, the rule of law, secularism and the separation of powers.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Think of the basic structure of the Constitution as the Supreme Court has explained it. Consider the following amendments:",
+   "ask": "How many of the above would damage the basic structure?",
+   "items": [
+    {
+     "label": "1",
+     "text": "An amendment that adds one new subject to the Union List",
+     "truth": false,
+     "why": "Parliament can add to the three Lists. This changes a detail of the federal system, not the system itself."
+    },
+    {
+     "label": "2",
+     "text": "An amendment that takes away all three Lists, so that the States have no law-making field of their own",
+     "truth": true,
+     "why": "The Court has said that Parliament cannot take away all the Lists, because this would end the **federal structure**."
+    },
+    {
+     "label": "3",
+     "text": "An amendment that takes away from every court the power to test laws",
+     "truth": true,
+     "why": "**Judicial review** is a part of the basic structure."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "\"Parliament can make additions in the three legislative lists, but cannot abrogate all the lists as it would abrogate the federal structure.\"",
+    "basis": "I.R. Coelho v. State of Tamil Nadu (2007), https://indiankanoon.org/doc/322504/"
+   },
+   {
+    "claim": "Equality, rule of law, judicial review and separation of powers form parts of the basic structure; secularism is named as a fundamental of the Constitution.",
+    "basis": "I.R. Coelho v. State of Tamil Nadu (2007), https://indiankanoon.org/doc/322504/"
+   },
+   {
+    "claim": "If changes brought about by amendments destroy the identity of the Constitution, such amendments would be void.",
+    "basis": "I.R. Coelho v. State of Tamil Nadu (2007), https://indiankanoon.org/doc/322504/"
+   }
+  ]
+ },
+ {
+  "id": "n3-12",
+  "point": "3.2",
+  "stem": "India's way of amending its Constitution is often compared with that of other countries. Consider the following statements about India:\n\n1. Every amendment needs the consent of the Legislatures of at least half of the States.\n\n2. No amendment has to be put to the people in a referendum.\n\n3. No separate body, such as a constitution commission, has to approve an amendment.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There are two correct statements, that are statements 2 and 3.",
+   "b": "There are two correct statements, that include statement 1.",
+   "c": "There is only one correct statement.",
+   "d": "All three statements are correct."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The principle behind Article 368 is that **only elected representatives** consider and decide on amendments: always Parliament, and in federal matters the State Legislatures too.\n\n- **Statement 1: not correct.** Only the amendments named in the proviso to Article 368(2) do. For the others, **Parliament alone** decides.\n- **Statement 2: correct.** In Switzerland, for example, the people can even start an amendment. In India only elected representatives decide.\n- **Statement 3: correct.** Besides the special majority in Parliament, no outside agency is required.\n\nIn 2000 a commission under M.N. Venkatachaliah reviewed the working of the Constitution. It could suggest changes, but not make or approve them.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "India's way of amending its Constitution is often compared with that of other countries. Consider the following statements about India:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Every amendment needs the consent of the Legislatures of at least half of the States.",
+     "truth": false,
+     "why": "Only the amendments named in the proviso to Article 368(2) do. For the others, **Parliament alone** decides."
+    },
+    {
+     "label": "2",
+     "text": "No amendment has to be put to the people in a referendum.",
+     "truth": true,
+     "why": "In Switzerland, for example, the people can even start an amendment. In India only elected representatives decide."
+    },
+    {
+     "label": "3",
+     "text": "No separate body, such as a constitution commission, has to approve an amendment.",
+     "truth": true,
+     "why": "Besides the special majority in Parliament, no outside agency is required."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "2": true,
+     "3": true,
+     "count": 2
+    },
+    "b": {
+     "1": true,
+     "count": 2
+    },
+    "c": {
+     "count": 1
+    },
+    "d": {
+     "count": 3
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No outside agency such as a constitution commission is required; no referendum is required; only elected representatives take final decisions; in Switzerland people can initiate an amendment.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 9, https://ncert.nic.in/textbook/pdf/keps209.pdf"
+   },
+   {
+    "claim": "Only changes named in the proviso need ratification.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso",
+    "quote": "if such amendment seeks to make any change in"
+   },
+   {
+    "claim": "The commission of 2000, headed by the retired Chief Justice Venkatachaliah, reviewed the working of the Constitution.",
+    "basis": "NCERT Class XI, Indian Constitution at Work, chapter 9, https://ncert.nic.in/textbook/pdf/keps209.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n3-61",
+  "point": "3.2",
+  "stem": "Under Article 368 each House passes an amendment Bill by a majority of its total membership **and** by two-thirds of the members present and voting. Consider the following statements about other votes:\n\n1. The approval of a Proclamation of National Emergency needs this same majority.\n\n2. The resolution that charges the President with violating the Constitution needs this same majority.\n\n3. The address for the removal of a High Court Judge needs this same majority.\n\n4. The resolution of the Rajya Sabha that lets Parliament make a law on a State subject needs this same majority.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There are three correct statements, that include statement 2.",
+   "b": "There is only one correct statement.",
+   "c": "There are two correct statements, that are statements 1 and 3.",
+   "d": "There are two correct statements, that include statement 4."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Three special majorities look alike. Ask each time: two-thirds **of what**, and is a majority of the total membership needed as well?\n\n- **Statement 1: correct.** Article 352(6) asks for both parts, in each House. The 44th Amendment wrote this in; before it a simple majority was enough.\n- **Statement 2: not correct.** Article 61(2) asks for more: two-thirds of the **total membership** of the House, whoever is present.\n- **Statement 3: correct.** Article 218 applies the rule for Supreme Court Judges in Article 124(4) to High Court Judges.\n- **Statement 4: not correct.** Article 249 asks only for two-thirds of the members **present and voting**. It does not ask for a majority of the total membership.\n\nSo the hardest vote is the one against the President, and the easiest of these four is the one under Article 249.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Under Article 368 each House passes an amendment Bill by a majority of its total membership **and** by two-thirds of the members present and voting. Consider the following statements about other votes:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The approval of a Proclamation of National Emergency needs this same majority.",
+     "truth": true,
+     "why": "Article 352(6) asks for both parts, in each House. The 44th Amendment wrote this in; before it a simple majority was enough."
+    },
+    {
+     "label": "2",
+     "text": "The resolution that charges the President with violating the Constitution needs this same majority.",
+     "truth": false,
+     "why": "Article 61(2) asks for more: two-thirds of the **total membership** of the House, whoever is present."
+    },
+    {
+     "label": "3",
+     "text": "The address for the removal of a High Court Judge needs this same majority.",
+     "truth": true,
+     "why": "Article 218 applies the rule for Supreme Court Judges in Article 124(4) to High Court Judges."
+    },
+    {
+     "label": "4",
+     "text": "The resolution of the Rajya Sabha that lets Parliament make a law on a State subject needs this same majority.",
+     "truth": false,
+     "why": "Article 249 asks only for two-thirds of the members **present and voting**. It does not ask for a majority of the total membership."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "2": true,
+     "count": 3
+    },
+    "b": {
+     "count": 1
+    },
+    "c": {
+     "1": true,
+     "3": true,
+     "count": 2
+    },
+    "d": {
+     "4": true,
+     "count": 2
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "A Bill under Article 368 is passed in each House by a majority of the total membership and by two-thirds of the members present and voting.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2)",
+    "quote": "by a majority of not less than two-thirds of the members of that House present and voting"
+   },
+   {
+    "claim": "Approval of a National Emergency needs a majority of the total membership of each House and two-thirds of the members present and voting.",
+    "basis": "Constitution of India (legislative.gov.in), Article 352(6)",
+    "quote": "by a majority of the total membership of that House"
+   },
+   {
+    "claim": "The 44th Amendment put the special majority into Article 352; the older text asked only for approval by resolutions of both Houses.",
+    "basis": "Constitution (Forty-fourth Amendment) Act, 1978, section 37 (footnotes to Article 352, legislative.gov.in)"
+   },
+   {
+    "claim": "The resolution to charge the President needs two-thirds of the total membership of the House.",
+    "basis": "Constitution of India (legislative.gov.in), Article 61(2)(b)",
+    "quote": "not less than two-thirds of the total membership of the House"
+   },
+   {
+    "claim": "The rule of Article 124(4) applies to a Judge of a High Court.",
+    "basis": "Constitution of India (legislative.gov.in), Articles 124(4) and 218",
+    "quote": "shall apply in relation to a High Court as they apply in relation to the Supreme Court"
+   },
+   {
+    "claim": "The resolution under Article 249 needs two-thirds of the members present and voting.",
+    "basis": "Constitution of India (legislative.gov.in), Article 249(1)",
+    "quote": "supported by not less than two-thirds of the members present and voting"
+   }
+  ]
+ },
+ {
+  "id": "n3-101",
+  "round": 2,
+  "point": "3.2",
+  "plan": "p3-103",
+  "idea": "A government with a clear majority in the Lok Sabha but not in the Rajya Sabha can pass its budget and even win a joint sitting, but cannot amend the Constitution.",
+  "note": "t3-2",
+  "asOf": "2026-12-26",
+  "stem": "A party has 300 of the 543 members of the Lok Sabha and 100 of the 245 members of the Rajya Sabha. All the other members are against it, and everybody attends and votes. Consider the following:\n\n1. The passing of an Appropriation Bill\n\n2. The passing of an ordinary Bill that the Rajya Sabha has rejected, if the President calls a joint sitting\n\n3. The raising of the lowest age for membership of the Lok Sabha from 25 to 30 years\n\n4. A resolution of the Rajya Sabha that allows Parliament to make a law on a subject in the State List\n\nWhich of the above can the party carry through with its own votes?",
+  "options": {
+   "a": "1 only",
+   "b": "1 and 2 only",
+   "c": "1, 2 and 3 only",
+   "d": "2 and 4 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "On money the Lok Sabha decides alone, and at a joint sitting all the members of both Houses are counted together. For an **amendment** each House has to agree **separately**, so a majority in one House is not enough.\n\n- **Item 1: possible.** It is a Money Bill. The Lok Sabha passes it by a simple majority, and the Rajya Sabha can only make recommendations (Articles 109 and 110).\n- **Item 2: possible.** The two Houses vote together. The party has 400 of the 788 votes, which is more than half (Article 108).\n- **Item 3: not possible.** The age stands in Article 84, so the Constitution has to be amended. Two-thirds of those voting are needed in each House: 362 in the Lok Sabha and 164 in the Rajya Sabha.\n- **Item 4: not possible.** Article 249 asks for two-thirds of the members present and voting in the Rajya Sabha.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "A party has 300 of the 543 members of the Lok Sabha and 100 of the 245 members of the Rajya Sabha. All the other members are against it, and everybody attends and votes. Consider the following:",
+   "ask": "Which of the above can the party carry through with its own votes?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The passing of an Appropriation Bill",
+     "truth": true,
+     "why": "It is a Money Bill. The Lok Sabha passes it by a simple majority, and the Rajya Sabha can only make recommendations (Articles 109 and 110)."
+    },
+    {
+     "label": "2",
+     "text": "The passing of an ordinary Bill that the Rajya Sabha has rejected, if the President calls a joint sitting",
+     "truth": true,
+     "why": "The two Houses vote together. The party has 400 of the 788 votes, which is more than half (Article 108)."
+    },
+    {
+     "label": "3",
+     "text": "The raising of the lowest age for membership of the Lok Sabha from 25 to 30 years",
+     "truth": false,
+     "why": "The age stands in Article 84, so the Constitution has to be amended. Two-thirds of those voting are needed in each House: 362 in the Lok Sabha and 164 in the Rajya Sabha."
+    },
+    {
+     "label": "4",
+     "text": "A resolution of the Rajya Sabha that allows Parliament to make a law on a subject in the State List",
+     "truth": false,
+     "why": "Article 249 asks for two-thirds of the members present and voting in the Rajya Sabha."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Rajya Sabha can only recommend changes in a Money Bill.",
+    "basis": "Constitution of India (legislative.gov.in), Article 109(2)",
+    "quote": "it shall be transmitted to the Council of States for its recommendations"
+   },
+   {
+    "claim": "A Bill on the appropriation of moneys out of the Consolidated Fund is a Money Bill.",
+    "basis": "Constitution of India (legislative.gov.in), Article 110(1)(d)",
+    "quote": "the appropriation of moneys out of the Consolidated Fund of India"
+   },
+   {
+    "claim": "At a joint sitting a Bill is passed by a majority of the members of both Houses present and voting.",
+    "basis": "Constitution of India (legislative.gov.in), Article 108(4)",
+    "quote": "passed by a majority of the total number of members of both Houses present and voting"
+   },
+   {
+    "claim": "The lowest age for the Lok Sabha stands in the Constitution.",
+    "basis": "Constitution of India (legislative.gov.in), Article 84(b)",
+    "quote": "in the case of a seat in the House of the People, not less than twenty-five years of age"
+   },
+   {
+    "claim": "An amendment needs the special majority in each House.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2)",
+    "quote": "the Bill is passed in each House by a majority of the total membership of that House"
+   },
+   {
+    "claim": "The resolution of the Rajya Sabha needs two-thirds of the members present and voting.",
+    "basis": "Constitution of India (legislative.gov.in), Article 249(1)",
+    "quote": "resolution supported by not less than two-thirds of the members present and voting"
+   }
+  ]
+ },
+ {
+  "id": "n3-102",
+  "round": 2,
+  "point": "3.4",
+  "plan": "p3-113",
+  "idea": "What the Supreme Court has held to be basic features (supremacy of the Constitution, federal character, balance of Parts III and IV) and what it has not (the right to property).",
+  "note": "k3-3",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following:\n\n1. Supremacy of the Constitution\n\n2. Right to property\n\n3. Balance between the Fundamental Rights and the Directive Principles\n\n4. Federal character of the Constitution\n\nWhich of the above have been held to be part of the basic structure of the Constitution in judgments of the Supreme Court of India?",
+  "options": {
+   "a": "1 and 4 only",
+   "b": "2 and 3 only",
+   "c": "1, 3 and 4 only",
+   "d": "1, 2, 3 and 4"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The basic structure is what gives the Constitution its **identity**. For Justice Khanna it meant the \"broad outlines\" of the Constitution, while the right to property was \"a matter of detail\".\n\n- **Item 1: part of it.** Chief Justice Sikri put it first among the basic features in Kesavananda Bharati (1973).\n- **Item 2: not part of it.** In the same case Justice Khanna held that it does not belong to the basic structure. The Forty-fourth Amendment later took it out of the Fundamental Rights.\n- **Item 3: part of it.** In Minerva Mills (1980) the Court said that to destroy this balance is to destroy an essential element of the basic structure.\n- **Item 4: part of it.** It is on the list of Chief Justice Sikri in Kesavananda Bharati. In S.R. Bommai (1994) Justice Sawant too called federalism a part of the basic structure.\n\nThere is no closed list. The judges decide from case to case.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following:",
+   "ask": "Which of the above have been held to be part of the basic structure of the Constitution in judgments of the Supreme Court of India?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Supremacy of the Constitution",
+     "truth": true,
+     "why": "Chief Justice Sikri put it first among the basic features in Kesavananda Bharati (1973)."
+    },
+    {
+     "label": "2",
+     "text": "Right to property",
+     "truth": false,
+     "why": "In the same case Justice Khanna held that it does not belong to the basic structure. The Forty-fourth Amendment later took it out of the Fundamental Rights."
+    },
+    {
+     "label": "3",
+     "text": "Balance between the Fundamental Rights and the Directive Principles",
+     "truth": true,
+     "why": "In Minerva Mills (1980) the Court said that to destroy this balance is to destroy an essential element of the basic structure."
+    },
+    {
+     "label": "4",
+     "text": "Federal character of the Constitution",
+     "truth": true,
+     "why": "It is on the list of Chief Justice Sikri in Kesavananda Bharati. In S.R. Bommai (1994) Justice Sawant too called federalism a part of the basic structure."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Chief Justice Sikri named supremacy of the Constitution and its federal character as basic features.",
+    "basis": "Kesavananda Bharati v. State of Kerala (1973), https://www.scobserver.in/wp-content/uploads/2024/03/Suprme-Court-Judgement_-Kesavananda-Bharati-v-State-of-Kerala-1973.pdf, Sikri C.J., paragraph 316"
+   },
+   {
+    "claim": "Justice Khanna held that the right to property does not pertain to the basic structure and is a matter of detail.",
+    "basis": "Kesavananda Bharati v. State of Kerala (1973), https://www.scobserver.in/wp-content/uploads/2024/03/Suprme-Court-Judgement_-Kesavananda-Bharati-v-State-of-Kerala-1973.pdf, Khanna J., paragraph 1539 and conclusion (viii)"
+   },
+   {
+    "claim": "Democracy and federalism are essential features of the Constitution and part of its basic structure.",
+    "basis": "S.R. Bommai v. Union of India (1994), https://indiankanoon.org/doc/60799/, Sawant J. (for Kuldip Singh J. and himself)"
+   },
+   {
+    "claim": "Minerva Mills: anything that destroys the balance between Parts III and IV destroys an essential element of the basic structure.",
+    "basis": "I.R. Coelho v. State of Tamil Nadu (2007), https://indiankanoon.org/doc/322504/, which quotes Minerva Mills v. Union of India (1980), paragraph 57"
+   },
+   {
+    "claim": "The right to property was not seen as part of the basic structure, and the Forty-fourth Amendment removed it from the Fundamental Rights.",
+    "basis": "NCERT, Class XI, Indian Constitution at Work, chapter 2, https://ncert.nic.in/textbook/pdf/keps202.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n3-103",
+  "round": 2,
+  "point": "3.2",
+  "plan": "p3-101",
+  "idea": "The proviso to Article 368(2) protects the division of law-making power (Chapter I of Part XI), not everything that concerns the States: Articles 356 and 371A are outside it.",
+  "note": "k3-2",
+  "asOf": "2026-12-26",
+  "stem": "Suppose that Parliament wants to amend the Constitution in one of the following ways:\n\n1. Adding a new ground on which President's Rule can be imposed under Article 356\n\n2. Giving the residuary power of making laws to the States\n\n3. Ending the special provision for the State of Nagaland in Article 371A\n\n4. Removing Article 249, under which Parliament can make a law on a State subject after a resolution of the Rajya Sabha\n\nWhich of the above would have to be ratified by the Legislatures of at least one-half of the States?",
+  "options": {
+   "a": "2 and 4 only",
+   "b": "1 and 3 only",
+   "c": "1, 2 and 4 only",
+   "d": "2, 3 and 4 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Do not ask whether a matter **concerns** the States. Ask whether the proviso to Article 368(2) **names** it. It protects above all who makes laws on what.\n\n- **Change 1: not to be ratified.** Article 356 stands in Part XVIII, on Emergency. The proviso to Article 368(2) does not name this Part.\n- **Change 2: to be ratified.** This power stands in Article 248, in Chapter I of Part XI (legislative relations). The proviso names this Chapter.\n- **Change 3: not to be ratified.** Part XXI is not in the proviso. Article 371A asks for a decision of the Assembly of Nagaland on certain **Acts of Parliament**, not on an amendment of the Constitution.\n- **Change 4: to be ratified.** Article 249 too stands in Chapter I of Part XI. The States would gain by this change, but their Legislatures still have to ratify it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Suppose that Parliament wants to amend the Constitution in one of the following ways:",
+   "ask": "Which of the above would have to be ratified by the Legislatures of at least one-half of the States?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Adding a new ground on which President's Rule can be imposed under Article 356",
+     "truth": false,
+     "why": "Article 356 stands in Part XVIII, on Emergency. The proviso to Article 368(2) does not name this Part."
+    },
+    {
+     "label": "2",
+     "text": "Giving the residuary power of making laws to the States",
+     "truth": true,
+     "why": "This power stands in Article 248, in Chapter I of Part XI (legislative relations). The proviso names this Chapter."
+    },
+    {
+     "label": "3",
+     "text": "Ending the special provision for the State of Nagaland in Article 371A",
+     "truth": false,
+     "why": "Part XXI is not in the proviso. Article 371A asks for a decision of the Assembly of Nagaland on certain **Acts of Parliament**, not on an amendment of the Constitution."
+    },
+    {
+     "label": "4",
+     "text": "Removing Article 249, under which Parliament can make a law on a State subject after a resolution of the Rajya Sabha",
+     "truth": true,
+     "why": "Article 249 too stands in Chapter I of Part XI. The States would gain by this change, but their Legislatures still have to ratify it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "b": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The proviso names Chapter I of Part XI and the three Lists.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso",
+    "quote": "Chapter IV of Part V, Chapter V of Part VI, or Chapter I of Part XI"
+   },
+   {
+    "claim": "Residuary power belongs to Parliament under Article 248, in Chapter I of Part XI.",
+    "basis": "Constitution of India (legislative.gov.in), Article 248(1)",
+    "quote": "exclusive power to make any law with respect to any matter not enumerated in the Concurrent List or State List"
+   },
+   {
+    "claim": "Article 249, on a matter in the State List, stands in the same Chapter.",
+    "basis": "Constitution of India (legislative.gov.in), Article 249(1)",
+    "quote": "it is necessary or expedient in the national interest that Parliament should make laws"
+   },
+   {
+    "claim": "The Assembly of Nagaland decides whether certain Acts of Parliament apply to the State.",
+    "basis": "Constitution of India (legislative.gov.in), Article 371A(1)",
+    "quote": "shall apply to the State of Nagaland unless the Legislative Assembly of Nagaland by a resolution so decides"
+   },
+   {
+    "claim": "Article 356 stands in Part XVIII.",
+    "basis": "Constitution of India (legislative.gov.in), Article 356(1)",
+    "quote": "the Government of the State cannot be carried on in accordance with the provisions of this Constitution"
+   }
+  ]
+ },
+ {
+  "id": "n3-104",
+  "round": 2,
+  "point": "3.1",
+  "plan": "p3-115",
+  "idea": "A living document: some of what we take for constitutional law came from judgments without any change of the text, some only by amendment.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "The Constitution of India has grown in two ways: through amendments, and through the way in which the Supreme Court has read it. Consider the following:\n\n1. Any public-spirited person can go to court for people whose rights are violated\n\n2. A citizen can vote at the age of eighteen, and not only at twenty-one\n\n3. A member of a legislature can lose the seat for defection\n\n4. Reservations in jobs and educational institutions should as a rule not go beyond fifty per cent\n\nWhich of the above came through judgments of the Supreme Court, and not by an amendment of the Constitution?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "2 and 3 only",
+   "c": "1, 2 and 4 only",
+   "d": "1 and 4 only"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "NCERT calls the Constitution a **living document**: judges have changed what it means without a change of its words. But a fixed age or a new ground for losing a seat has to be written into the text.\n\n- **Item 1: came through judgments.** This is public interest litigation. The Court opened its doors to it around 1979. No amendment was made for it.\n- **Item 2: came by an amendment.** The Sixty-first Amendment changed the age in Article 326.\n- **Item 3: came by an amendment.** The Fifty-second Amendment added the Tenth Schedule for this.\n- **Item 4: came through judgments.** The Supreme Court laid down this limit in its decisions. Article 16(4B), added later, only refers to it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Constitution of India has grown in two ways: through amendments, and through the way in which the Supreme Court has read it. Consider the following:",
+   "ask": "Which of the above came through judgments of the Supreme Court, and not by an amendment of the Constitution?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Any public-spirited person can go to court for people whose rights are violated",
+     "truth": true,
+     "why": "This is public interest litigation. The Court opened its doors to it around 1979. No amendment was made for it."
+    },
+    {
+     "label": "2",
+     "text": "A citizen can vote at the age of eighteen, and not only at twenty-one",
+     "truth": false,
+     "why": "The Sixty-first Amendment changed the age in Article 326."
+    },
+    {
+     "label": "3",
+     "text": "A member of a legislature can lose the seat for defection",
+     "truth": false,
+     "why": "The Fifty-second Amendment added the Tenth Schedule for this."
+    },
+    {
+     "label": "4",
+     "text": "Reservations in jobs and educational institutions should as a rule not go beyond fifty per cent",
+     "truth": true,
+     "why": "The Supreme Court laid down this limit in its decisions. Article 16(4B), added later, only refers to it."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true,
+     "4": false
+    },
+    "c": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "d": {
+     "1": true,
+     "2": false,
+     "3": false,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Around 1979 the Supreme Court began to hear cases filed by others on behalf of those who were wronged.",
+    "basis": "NCERT, Class XI, Indian Constitution at Work, chapter 6, https://ncert.nic.in/textbook/pdf/keps206.pdf"
+   },
+   {
+    "claim": "In many decisions the Court had held that reservations in jobs and educational institutions cannot exceed fifty per cent; its interpretation has changed the Constitution without a formal amendment.",
+    "basis": "NCERT, Class XI, Indian Constitution at Work, chapter 9, https://ncert.nic.in/textbook/pdf/keps209.pdf"
+   },
+   {
+    "claim": "Article 16(4B), inserted by the Eighty-first Amendment, refers to the ceiling of fifty per cent.",
+    "basis": "Constitution of India (legislative.gov.in), Article 16(4B)",
+    "quote": "ceiling of fifty per cent. reservation on total number of vacancies of that year"
+   },
+   {
+    "claim": "The voting age stands in Article 326.",
+    "basis": "Constitution of India (legislative.gov.in), Article 326 and the footnote on the Sixty-first Amendment",
+    "quote": "not less than 4[eighteen years] of age"
+   },
+   {
+    "claim": "The Fifty-second Amendment is the anti-defection amendment.",
+    "basis": "NCERT, Class XI, Indian Constitution at Work, chapter 9, https://ncert.nic.in/textbook/pdf/keps209.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n3-105",
+  "round": 2,
+  "point": "3.2",
+  "plan": "p3-102",
+  "idea": "Vacant seats still count in the \"total membership\": an amendment Bill can have two-thirds of the votes and still fail.",
+  "note": "k3-1",
+  "asOf": "2026-12-26",
+  "stem": "A Bill to amend the Constitution is put to the final vote in a House of Parliament that has 543 seats. On that day 43 seats are vacant. 400 members attend, and all of them vote: 270 for the Bill and 130 against it. Which one of the following is correct?",
+  "options": {
+   "a": "The Bill is passed, because 270 is more than half of the 500 members in office.",
+   "b": "The Bill is passed, because 270 is more than two-thirds of the members who voted.",
+   "c": "The Bill is not passed, because 270 is less than half of the 543 seats.",
+   "d": "The Bill is not passed, because 270 is less than two-thirds of the 500 members in office."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Article 368 sets two tests, and a Bill must pass **both**. Two-thirds is counted on those **present and voting**: 270 of 400 is enough. But more than half is counted on the **total membership**, and vacant seats belong to it. More than half of 543 is at least 272. So the Bill fails by two votes.\n\nThe rules of the Lok Sabha say this in so many words: \"total membership\" means the number of members of which the House consists, whether or not there are vacancies or absent members. Option (a) leaves out the vacant seats. Option (b) looks at one test only. Option (d) counts the two-thirds on the wrong number.",
+  "facts": [
+   {
+    "claim": "Each House must pass the Bill by a majority of its total membership and two-thirds of the members present and voting.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2)",
+    "quote": "by a majority of not less than two-thirds of the members of that House present and voting"
+   },
+   {
+    "claim": "\"Total membership\" means the total number of members comprising the House irrespective of vacancies or absentees.",
+    "basis": "Rules of Procedure and Conduct of Business in Lok Sabha, https://sansad.in/uploads/Rules_of_Procedures_E_9d8fd0f4c3.pdf, Rule 159, Explanation"
+   }
+  ]
+ },
+ {
+  "id": "n3-106",
+  "round": 2,
+  "point": "3.3",
+  "plan": "p3-109",
+  "idea": "Grounds on which the Supreme Court can test an amendment: majority, ratification and basic structure; that it takes away a Fundamental Right is by itself no ground.",
+  "note": "t3-2",
+  "asOf": "2026-12-26",
+  "stem": "An amendment of the Constitution is challenged before the Supreme Court of India. The following grounds are put forward:\n\n1. In one House it got two-thirds of the votes cast, but these were less than half of the total membership of the House.\n\n2. It changes a List of the Seventh Schedule, and no State Legislature was asked to ratify it.\n\n3. It takes away one of the Fundamental Rights.\n\n4. It damages the basic structure of the Constitution.\n\nHow many of the above are, each taken by itself, a ground on which the Court can declare the amendment void?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "Two questions are open to the Court: was the **procedure** of Article 368 followed, and is the **basic structure** safe? The loss of a Fundamental Right counts only if it damages the basic structure.\n\n- **Ground 1: a good ground.** Both parts of the special majority are needed in each House. An amendment under Article 368 is valid only if its procedure was followed.\n- **Ground 2: a good ground.** The proviso to Article 368(2) names the three Lists.\n- **Ground 3: not a ground by itself.** Article 13 does not apply to an amendment (Articles 13(4) and 368(3)). A Fundamental Right can be changed or removed, as the right to property was.\n- **Ground 4: a good ground.** This limit was found by the Court itself in Kesavananda Bharati (1973).",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "An amendment of the Constitution is challenged before the Supreme Court of India. The following grounds are put forward:",
+   "ask": "How many of the above are, each taken by itself, a ground on which the Court can declare the amendment void?",
+   "items": [
+    {
+     "label": "1",
+     "text": "In one House it got two-thirds of the votes cast, but these were less than half of the total membership of the House.",
+     "truth": true,
+     "why": "Both parts of the special majority are needed in each House. An amendment under Article 368 is valid only if its procedure was followed."
+    },
+    {
+     "label": "2",
+     "text": "It changes a List of the Seventh Schedule, and no State Legislature was asked to ratify it.",
+     "truth": true,
+     "why": "The proviso to Article 368(2) names the three Lists."
+    },
+    {
+     "label": "3",
+     "text": "It takes away one of the Fundamental Rights.",
+     "truth": false,
+     "why": "Article 13 does not apply to an amendment (Articles 13(4) and 368(3)). A Fundamental Right can be changed or removed, as the right to property was."
+    },
+    {
+     "label": "4",
+     "text": "It damages the basic structure of the Constitution.",
+     "truth": true,
+     "why": "This limit was found by the Court itself in Kesavananda Bharati (1973)."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Parliament amends in accordance with the procedure of Article 368.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(1)",
+    "quote": "in accordance with the procedure laid down in this article"
+   },
+   {
+    "claim": "Without the prescribed form and manner no amendment can validly result.",
+    "basis": "Kesavananda Bharati v. State of Kerala (1973), https://www.scobserver.in/wp-content/uploads/2024/03/Suprme-Court-Judgement_-Kesavananda-Bharati-v-State-of-Kerala-1973.pdf, Shelat and Grover JJ., paragraph 572"
+   },
+   {
+    "claim": "A change in a List of the Seventh Schedule also needs ratification by the Legislatures of not less than one-half of the States.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso",
+    "quote": "ratified by the Legislatures of not less than one-half of the States"
+   },
+   {
+    "claim": "Article 13 does not apply to an amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(3)",
+    "quote": "Nothing in article 13 shall apply to any amendment made under this article"
+   },
+   {
+    "claim": "The power to amend does not include the power to alter the basic structure.",
+    "basis": "Kesavananda Bharati v. State of Kerala (1973), https://www.scobserver.in/wp-content/uploads/2024/03/Suprme-Court-Judgement_-Kesavananda-Bharati-v-State-of-Kerala-1973.pdf, Khanna J., conclusion (vii)"
+   }
+  ]
+ },
+ {
+  "id": "n3-107",
+  "round": 2,
+  "point": "3.2",
+  "plan": "p3-104",
+  "idea": "How ratification works: exactly half of the States is enough, the amendment then binds the States that refused too, and Parliament cannot get round a refusal by voting again.",
+  "note": "k3-2",
+  "asOf": "2026-12-26",
+  "stem": "India has 28 States. A Bill to amend the Constitution needs the ratification of the State Legislatures under Article 368. Consider the following statements:\n\n1. Ratification by the Legislatures of 14 States is enough.\n\n2. Once it is in force, the amendment applies also in a State whose Legislature rejected it.\n\n3. If more than half of the States refuse, the two Houses of Parliament cannot make the Bill law by passing it again.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 3 only",
+   "c": "1 and 3 only",
+   "d": "1, 2 and 3"
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "Ratification asks for **half** of the States. If half of them agree, the amendment holds for all of them. If they do not, there is no amendment.\n\n- **Statement 1: correct.** The words are \"not less than one-half of the States\". Half is enough; more than half is not needed. The 107th Amendment of 2026 was ratified by 14 of the 28 States.\n- **Statement 2: correct.** The Constitution itself \"shall stand amended\". There is one Constitution for all the States, and no State can stay out.\n- **Statement 3: correct.** Article 368 has no second vote that replaces the States. Without ratification by half of the States the Bill cannot go to the President for assent.\n\nIt is different when a State is to be divided: Article 3 asks only for the views of the State concerned.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "India has 28 States. A Bill to amend the Constitution needs the ratification of the State Legislatures under Article 368. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Ratification by the Legislatures of 14 States is enough.",
+     "truth": true,
+     "why": "The words are \"not less than one-half of the States\". Half is enough; more than half is not needed. The 107th Amendment of 2026 was ratified by 14 of the 28 States."
+    },
+    {
+     "label": "2",
+     "text": "Once it is in force, the amendment applies also in a State whose Legislature rejected it.",
+     "truth": true,
+     "why": "The Constitution itself \"shall stand amended\". There is one Constitution for all the States, and no State can stay out."
+    },
+    {
+     "label": "3",
+     "text": "If more than half of the States refuse, the two Houses of Parliament cannot make the Bill law by passing it again.",
+     "truth": true,
+     "why": "Article 368 has no second vote that replaces the States. Without ratification by half of the States the Bill cannot go to the President for assent."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": true,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Ratification is by the Legislatures of not less than one-half of the States.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso",
+    "quote": "ratified by the Legislatures of not less than one-half of the States"
+   },
+   {
+    "claim": "The ratification has to come before the Bill is presented to the President; the proviso gives no way round it.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso",
+    "quote": "before the Bill making provision for such amendment is presented to the President for assent"
+   },
+   {
+    "claim": "After assent the Constitution stands amended.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2)",
+    "quote": "the Constitution shall stand amended in accordance with the terms of the Bill"
+   },
+   {
+    "claim": "A State Legislature only expresses its views on a Bill under Article 3.",
+    "basis": "Constitution of India (legislative.gov.in), Article 3, proviso",
+    "quote": "for expressing its views thereon"
+   },
+   {
+    "claim": "The 107th Amendment was ratified by the required half of the States, 14 of 28.",
+    "basis": "Press Information Bureau, 16 December 2026, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350310"
+   }
+  ]
+ },
+ {
+  "id": "n3-108",
+  "round": 2,
+  "point": "3.1",
+  "plan": "p3-116",
+  "idea": "One document holds the Constitution of the Union and of the States: a State in India has no constitution of its own because the Constitution of India already lays down how it is governed.",
+  "note": "k3-10",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following statements:\n\n**Statement I:**  \nUnlike a State of the United States of America, a State of India has no constitution of its own.\n\n**Statement II:**  \nThe Constitution of India itself lays down how the States are to be governed: their Governors, Ministers, Legislatures and High Courts.\n\nWhich one of the following is correct in respect of the above statements?",
+  "options": {
+   "a": "Both Statement I and Statement II are correct and Statement II explains Statement I",
+   "b": "Both Statement I and Statement II are correct but Statement II does not explain Statement I",
+   "c": "Statement I is correct but Statement II is not correct",
+   "d": "Statement I is not correct but Statement II is correct"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statement-reason",
+  "explanation": "The makers put the government of the Union **and** of the States into **one document**. So nothing is left for a State to frame, and Statement II is the reason for Statement I.\n\n- **Statement I: correct.** Dr. Ambedkar told the Constituent Assembly that the Constitution of the Union and of the States is \"a single frame from which neither can get out\". In America each State has its own constitution. Jammu and Kashmir, which had one until 2019, was the exception in India.\n- **Statement II: correct.** This is done in Part VI, for all the States together.\n\nThis is also one of the reasons why the Constitution of India is so long.",
+  "statements": {
+   "kind": "sr",
+   "polarity": "positive",
+   "lead": "Consider the following statements:",
+   "ask": "Which one of the following is correct in respect of the above statements?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Unlike a State of the United States of America, a State of India has no constitution of its own.",
+     "truth": true,
+     "why": "Dr. Ambedkar told the Constituent Assembly that the Constitution of the Union and of the States is \"a single frame from which neither can get out\". In America each State has its own constitution. Jammu and Kashmir, which had one until 2019, was the exception in India."
+    },
+    {
+     "label": "2",
+     "text": "The Constitution of India itself lays down how the States are to be governed: their Governors, Ministers, Legislatures and High Courts.",
+     "truth": true,
+     "why": "This is done in Part VI, for all the States together."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true
+    },
+    "b": {
+     "1": true,
+     "2": true
+    },
+    "c": {
+     "1": true,
+     "2": false
+    },
+    "d": {
+     "1": false,
+     "2": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "No State has a right to frame its own Constitution; the Constitution of the Union and of the States is a single frame. A State in America exists by virtue of its own Constitution.",
+    "basis": "Constituent Assembly Debates, 4 November 1948, https://www.constitutionofindia.net/debates/04-nov-1948/ (Dr. B.R. Ambedkar, who quotes Bryce on America)"
+   },
+   {
+    "claim": "Part VI lays down the executive, the Legislature and the High Courts of the States.",
+    "basis": "Constitution of India (legislative.gov.in), Part VI, Articles 153, 163, 168 and 214",
+    "quote": "There shall be a High Court for each State"
+   },
+   {
+    "claim": "Jammu and Kashmir had a separate constitution; its special status no longer exists since 2019.",
+    "basis": "NCERT, Class XI, Indian Constitution at Work, chapter 7, https://ncert.nic.in/textbook/pdf/keps207.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n3-110",
+  "round": 2,
+  "point": "3.1",
+  "plan": "p3-114",
+  "idea": "Neither Parliament nor the Court has the last word alone: Parliament can amend the provision on which a judgment rested, and the Court can test that amendment.",
+  "note": "t3-2",
+  "asOf": "2026-12-26",
+  "stem": "The Supreme Court strikes down an Act of Parliament because it violates an Article of the Constitution. Parliament does not want to give up the aim of the Act. Consider the following statements:\n\n1. Parliament may amend the Article and then make such a law again.\n\n2. If each House passes the same Act again by the special majority, the courts can no longer test it.\n\n3. The amendment of the Article can itself be challenged before the Supreme Court.\n\nWhich of the statements given above is/are correct?",
+  "options": {
+   "a": "1 and 3 only",
+   "b": "1 and 2 only",
+   "c": "3 only",
+   "d": "2 and 3 only"
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "India stands between two models: Parliament is not sovereign as in Britain, and the judges do not always have the last word. The **Constitution** is supreme. Parliament can amend it under Article 368, but this power too has limits.\n\n- **Statement 1: correct.** It can use Article 368 to change the provision on which the judgment rested. It did so in 1951: the First Amendment changed Article 19(2) after the judgment in Romesh Thappar (1950).\n- **Statement 2: not correct.** An Act stays an ordinary law, whatever its majority. Under Article 13 it is void if it takes away a Fundamental Right.\n- **Statement 3: correct.** The Court can ask whether it damages the basic structure. The clauses that tried to shut out this challenge were held invalid in 1980.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "The Supreme Court strikes down an Act of Parliament because it violates an Article of the Constitution. Parliament does not want to give up the aim of the Act. Consider the following statements:",
+   "ask": "Which of the statements given above is/are correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Parliament may amend the Article and then make such a law again.",
+     "truth": true,
+     "why": "It can use Article 368 to change the provision on which the judgment rested. It did so in 1951: the First Amendment changed Article 19(2) after the judgment in Romesh Thappar (1950)."
+    },
+    {
+     "label": "2",
+     "text": "If each House passes the same Act again by the special majority, the courts can no longer test it.",
+     "truth": false,
+     "why": "An Act stays an ordinary law, whatever its majority. Under Article 13 it is void if it takes away a Fundamental Right."
+    },
+    {
+     "label": "3",
+     "text": "The amendment of the Article can itself be challenged before the Supreme Court.",
+     "truth": true,
+     "why": "The Court can ask whether it damages the basic structure. The clauses that tried to shut out this challenge were held invalid in 1980."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": false,
+     "3": true
+    },
+    "b": {
+     "1": true,
+     "2": true,
+     "3": false
+    },
+    "c": {
+     "1": false,
+     "2": false,
+     "3": true
+    },
+    "d": {
+     "1": false,
+     "2": true,
+     "3": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Parliament may amend any provision of the Constitution by the procedure of Article 368.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(1)",
+    "quote": "amend by way of addition, variation or repeal any provision of this Constitution"
+   },
+   {
+    "claim": "A law that takes away or abridges a Fundamental Right is void.",
+    "basis": "Constitution of India (legislative.gov.in), Article 13(2)",
+    "quote": "any law made in contravention of this clause shall, to the extent of the contravention, be void"
+   },
+   {
+    "claim": "The change of Article 19(2) by the First Amendment was made necessary by the decision in Romesh Thappar v. State of Madras (1950).",
+    "basis": "Kesavananda Bharati v. State of Kerala (1973), https://www.scobserver.in/wp-content/uploads/2024/03/Suprme-Court-Judgement_-Kesavananda-Bharati-v-State-of-Kerala-1973.pdf, which discusses the two texts of Article 19(2)"
+   },
+   {
+    "claim": "Amendments have been made to overcome a ruling of the judiciary, and the judiciary decides whether an amendment violates the basic structure.",
+    "basis": "NCERT, Class XI, Indian Constitution at Work, chapter 9, https://ncert.nic.in/textbook/pdf/keps209.pdf"
+   },
+   {
+    "claim": "Clauses (4) and (5) of Article 368, which kept amendments away from the courts, were struck down in Minerva Mills (1980).",
+    "basis": "I.R. Coelho v. State of Tamil Nadu (2007), https://indiankanoon.org/doc/322504/, on Minerva Mills"
+   }
+  ]
+ },
+ {
+  "id": "n3-111",
+  "round": 2,
+  "point": "3.2",
+  "plan": "p3-105",
+  "idea": "Inside the same subject the proviso draws a line: the election of the President but not his term, the High Courts but not the district judges.",
+  "note": "k3-2",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following changes in the Constitution of India:\n\n1. Raising the term of office of the President from five to six years\n\n2. Giving the members of the Legislative Councils a vote in the election of the President\n\n3. Taking away from the High Courts the power to issue writs for purposes other than the Fundamental Rights\n\n4. Giving the appointment of district judges to the President instead of the Governor\n\nHow many of the above need ratification by the Legislatures of at least one-half of the States?",
+  "options": {
+   "a": "Only one",
+   "b": "Only two",
+   "c": "Only three",
+   "d": "All four"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The proviso to Article 368(2) goes by **Articles and Chapters**. Among them are the election of the President, the Supreme Court and the High Courts. It does not name the rest of the President's office or the lower courts.\n\n- **Change 1: needs no ratification.** The term stands in Article 56. The proviso names only Articles 54 and 55, on the **election** of the President.\n- **Change 2: needs ratification.** This changes the electoral college in Article 54, which the proviso names.\n- **Change 3: needs ratification.** This power stands in Article 226, in Chapter V of Part VI (the High Courts in the States). The proviso names this Chapter.\n- **Change 4: needs no ratification.** District judges come under Article 233, in Chapter VI of Part VI (subordinate courts). The proviso does not name this Chapter.\n\nAll four need the special majority in both Houses.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following changes in the Constitution of India:",
+   "ask": "How many of the above need ratification by the Legislatures of at least one-half of the States?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Raising the term of office of the President from five to six years",
+     "truth": false,
+     "why": "The term stands in Article 56. The proviso names only Articles 54 and 55, on the **election** of the President."
+    },
+    {
+     "label": "2",
+     "text": "Giving the members of the Legislative Councils a vote in the election of the President",
+     "truth": true,
+     "why": "This changes the electoral college in Article 54, which the proviso names."
+    },
+    {
+     "label": "3",
+     "text": "Taking away from the High Courts the power to issue writs for purposes other than the Fundamental Rights",
+     "truth": true,
+     "why": "This power stands in Article 226, in Chapter V of Part VI (the High Courts in the States). The proviso names this Chapter."
+    },
+    {
+     "label": "4",
+     "text": "Giving the appointment of district judges to the President instead of the Governor",
+     "truth": false,
+     "why": "District judges come under Article 233, in Chapter VI of Part VI (subordinate courts). The proviso does not name this Chapter."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 1
+    },
+    "b": {
+     "count": 2
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 4
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The proviso names Articles 54 and 55 and Chapter V of Part VI.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso",
+    "quote": "article 54, article 55, article 73"
+   },
+   {
+    "claim": "The term of the President is five years.",
+    "basis": "Constitution of India (legislative.gov.in), Article 56(1)",
+    "quote": "The President shall hold office for a term of five years"
+   },
+   {
+    "claim": "Only elected members of the Legislative Assemblies vote for the President, besides the elected members of Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 54",
+    "quote": "the elected members of the Legislative Assemblies of the States"
+   },
+   {
+    "claim": "Article 226 gives the power to issue writs for the enforcement of Fundamental Rights and for any other purpose.",
+    "basis": "Constitution of India (legislative.gov.in), Article 226(1)",
+    "quote": "for the enforcement of any of the rights conferred by Part III and for any other purpose"
+   },
+   {
+    "claim": "The Governor appoints the district judges.",
+    "basis": "Constitution of India (legislative.gov.in), Article 233(1)",
+    "quote": "shall be made by the Governor of the State in consultation with the High Court"
+   }
+  ]
+ },
+ {
+  "id": "n3-112",
+  "round": 2,
+  "point": "3.5",
+  "plan": "p3-119",
+  "idea": "The Order of Precedence is only for ceremonies: it is no part of the Constitution, gives no power, and a Governor ranks lower outside his State.",
+  "note": "k3-11",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the Order of Precedence (Table of Precedence) in India, consider the following statements:\n\n1. It is laid down in a Schedule to the Constitution.\n\n2. It decides which Minister does the work of the Prime Minister when he is away.\n\n3. A Governor has the same rank outside his State as inside it.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There are two correct statements, that include statement 3.",
+   "b": "There is only one correct statement.",
+   "c": "All three statements are correct.",
+   "d": "There is no correct statement."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "The Table answers one question only: who comes before whom at a **ceremony**. It gives nobody a power.\n\n- **Statement 1: not correct.** It was issued by the President's Secretariat in a notification of 1979 and has been amended since.\n- **Statement 2: not correct.** The Table says that it is meant for State and ceremonial occasions and has no application in the day-to-day business of Government.\n- **Statement 3: not correct.** Inside his own State a Governor stands at number 4, after the Prime Minister. Outside it he stands at number 8.\n\nThe rank of a Chief Minister changes in the same way: number 7 in his own State and number 8 outside it.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the Order of Precedence (Table of Precedence) in India, consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "It is laid down in a Schedule to the Constitution.",
+     "truth": false,
+     "why": "It was issued by the President's Secretariat in a notification of 1979 and has been amended since."
+    },
+    {
+     "label": "2",
+     "text": "It decides which Minister does the work of the Prime Minister when he is away.",
+     "truth": false,
+     "why": "The Table says that it is meant for State and ceremonial occasions and has no application in the day-to-day business of Government."
+    },
+    {
+     "label": "3",
+     "text": "A Governor has the same rank outside his State as inside it.",
+     "truth": false,
+     "why": "Inside his own State a Governor stands at number 4, after the Prime Minister. Outside it he stands at number 8."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "3": true,
+     "count": 2
+    },
+    "b": {
+     "count": 1
+    },
+    "c": {
+     "count": 3
+    },
+    "d": {
+     "count": 0
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Table is a notification of the President's Secretariat of 26 July 1979, as amended; Governors within their States are at number 4 and outside at number 8; Chief Ministers at 7 and 8.",
+    "basis": "Table of Precedence, Ministry of Home Affairs, https://www.mha.gov.in/files/guidelines_documents/TablePrecedence.pdf"
+   },
+   {
+    "claim": "The order is meant for State and ceremonial occasions and has no application in the day-to-day business of Government.",
+    "basis": "Table of Precedence, Note 1, https://www.mha.gov.in/files/guidelines_documents/TablePrecedence.pdf"
+   }
+  ]
+ },
+ {
+  "id": "n3-113",
+  "round": 2,
+  "point": "3.2",
+  "plan": "p3-112",
+  "idea": "Where the Constitution itself hands a matter to a law of Parliament, an ordinary law is enough, although the subject looks fundamental; where it does not, even a number needs an amendment.",
+  "note": "k3-5",
+  "asOf": "2026-12-26",
+  "stem": "Consider the following matters, on which the Constitution of India has provisions:\n\n1. The longest gap that is allowed between two sessions of Parliament\n\n2. The longest period for which a person may be held under a law on preventive detention\n\n3. The grounds on which the freedom of speech may be restricted\n\n4. The way in which the members of a Legislative Council are chosen\n\nWhich of the above can Parliament change or fix by an ordinary law, without an amendment of the Constitution?",
+  "options": {
+   "a": "1 and 2 only",
+   "b": "2 and 4 only",
+   "c": "1, 3 and 4 only",
+   "d": "3 and 4 only"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "statements-code",
+  "explanation": "The weight of a subject does not decide. Look for words such as **\"Parliament may by law\"** or **\"until Parliament by law otherwise provides\"**. Without such words, as a rule, a change needs an amendment under Article 368, even if it is only a change of a number.\n\n- **Matter 1: only by an amendment.** Article 85(1) fixes it: six months must not pass between the last sitting of one session and the first sitting of the next. It leaves nothing to a law.\n- **Matter 2: by an ordinary law.** Article 22(7) leaves this maximum to a law of Parliament.\n- **Matter 3: only by an amendment.** Article 19(2) lists them. A law can use these grounds, but it cannot add a new one.\n- **Matter 4: by an ordinary law.** The scheme in Article 171(3) holds only \"until Parliament by law otherwise provides\".",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "Consider the following matters, on which the Constitution of India has provisions:",
+   "ask": "Which of the above can Parliament change or fix by an ordinary law, without an amendment of the Constitution?",
+   "items": [
+    {
+     "label": "1",
+     "text": "The longest gap that is allowed between two sessions of Parliament",
+     "truth": false,
+     "why": "Article 85(1) fixes it: six months must not pass between the last sitting of one session and the first sitting of the next. It leaves nothing to a law."
+    },
+    {
+     "label": "2",
+     "text": "The longest period for which a person may be held under a law on preventive detention",
+     "truth": true,
+     "why": "Article 22(7) leaves this maximum to a law of Parliament."
+    },
+    {
+     "label": "3",
+     "text": "The grounds on which the freedom of speech may be restricted",
+     "truth": false,
+     "why": "Article 19(2) lists them. A law can use these grounds, but it cannot add a new one."
+    },
+    {
+     "label": "4",
+     "text": "The way in which the members of a Legislative Council are chosen",
+     "truth": true,
+     "why": "The scheme in Article 171(3) holds only \"until Parliament by law otherwise provides\"."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "4": false
+    },
+    "b": {
+     "1": false,
+     "2": true,
+     "3": false,
+     "4": true
+    },
+    "c": {
+     "1": true,
+     "2": false,
+     "3": true,
+     "4": true
+    },
+    "d": {
+     "1": false,
+     "2": false,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "The Constitution itself fixes the longest gap between two sessions.",
+    "basis": "Constitution of India (legislative.gov.in), Article 85(1)",
+    "quote": "six months shall not intervene between its last sitting in one session and the date appointed for its first sitting in the next session"
+   },
+   {
+    "claim": "Parliament may prescribe the maximum period of preventive detention.",
+    "basis": "Constitution of India (legislative.gov.in), Article 22(7)(b)",
+    "quote": "the maximum period for which any person may in any class or classes of cases be detained under any law providing for preventive detention"
+   },
+   {
+    "claim": "Article 19(2) lists the grounds for restricting speech.",
+    "basis": "Constitution of India (legislative.gov.in), Article 19(2)",
+    "quote": "imposes reasonable restrictions on the exercise of the right conferred by the said sub-clause in the interests of"
+   },
+   {
+    "claim": "The composition of a Legislative Council can be changed by a law of Parliament.",
+    "basis": "Constitution of India (legislative.gov.in), Article 171(2)",
+    "quote": "Until Parliament by law otherwise provides, the composition of the Legislative Council of a State shall be as provided in clause (3)"
+   }
+  ]
+ },
+ {
+  "id": "n3-114",
+  "round": 2,
+  "point": "3.2",
+  "plan": "p3-121",
+  "idea": "Why the Constitution asks for a special majority: an amendment should rest on wide agreement, not on the thin majority that is enough to form a government.",
+  "note": null,
+  "asOf": "2026-12-26",
+  "stem": "Parliament makes ordinary laws by a simple majority, but it needs a special majority to amend the Constitution. According to NCERT, what is the basic principle behind this special majority?",
+  "options": {
+   "a": "An amendment should rest on broad support among parties and members of Parliament.",
+   "b": "An amendment should have the consent of the States, which are partners in the federation.",
+   "c": "An amendment should carry out the programme of the government that the voters have elected.",
+   "d": "An amendment should have such large support that the courts need not test it any more."
+  },
+  "answer": "a",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "A government with a thin majority can pass its laws and its budget alone. The special majority forces it to **talk to other parties** before it amends the Constitution. As Dr. Ambedkar said, those who cannot even get a two-thirds majority cannot claim that the general public shares their dissatisfaction with the Constitution.\n\nOption (b) is the reason for **ratification**, a second and separate protection, which only some amendments need. Option (c) turns the idea round: the party in power should not be able to amend the Constitution alone. Option (d) is wrong because the Supreme Court can test an amendment whatever its majority was.",
+  "facts": [
+   {
+    "claim": "A party with a very thin majority can pass laws and the budget, but needs some opposition parties to amend; amendments should be based on broad support.",
+    "basis": "NCERT, Class XI, Indian Constitution at Work, chapter 9, https://ncert.nic.in/textbook/pdf/keps209.pdf"
+   },
+   {
+    "claim": "Dr. Ambedkar on those who cannot obtain a two-thirds majority.",
+    "basis": "NCERT, Class XI, Indian Constitution at Work, chapter 9, https://ncert.nic.in/textbook/pdf/keps209.pdf, which quotes the Constituent Assembly Debates of 25 November 1949"
+   },
+   {
+    "claim": "Ratification protects the powers of the States: they must be consulted and give their consent to some amendments.",
+    "basis": "NCERT, Class XI, Indian Constitution at Work, chapter 9, https://ncert.nic.in/textbook/pdf/keps209.pdf"
+   },
+   {
+    "claim": "The power to amend does not include the power to alter the basic structure, so the Court can test an amendment.",
+    "basis": "Kesavananda Bharati v. State of Kerala (1973), https://www.scobserver.in/wp-content/uploads/2024/03/Suprme-Court-Judgement_-Kesavananda-Bharati-v-State-of-Kerala-1973.pdf, Khanna J., conclusion (vii)"
+   }
+  ]
+ },
+ {
+  "id": "n3-115",
+  "round": 2,
+  "point": "3.2",
+  "plan": "p3-111",
+  "idea": "\"Addition, variation or repeal\" is about any provision, not about the Constitution as a whole.",
+  "note": "x3-5",
+  "asOf": "2026-12-26",
+  "stem": "With reference to the power of Parliament under Article 368 to amend the Constitution \"by way of addition, variation or repeal\", consider the following statements:\n\n1. Parliament can repeal the whole Constitution and put a new one in its place, if half of the States ratify this.\n\n2. Parliament can remove a provision that was itself added by an earlier amendment.\n\n3. Parliament can add a new Part on a matter on which the Constitution had no Part of its own.\n\nWhich one of the following conclusions based on the above statements is correct?",
+  "options": {
+   "a": "There is no correct statement.",
+   "b": "There is only one correct statement.",
+   "c": "There are two correct statements, that are statements 2 and 3.",
+   "d": "All three statements are correct."
+  },
+  "answer": "c",
+  "answerStatus": "ai-checked",
+  "format": "statements-how-many",
+  "explanation": "An amendment changes the Constitution but lets it **live on**. Under Article 368 provisions can be added, changed or repealed as long as the basic structure is safe, but the Constitution itself cannot be swept away.\n\n- **Statement 1: not correct.** The words are \"any provision of this Constitution\". The Supreme Court has held that the power to amend does not include the power to abrogate the Constitution. The consent of the States does not change this.\n- **Statement 2: correct.** It did so with Article 268A, on service tax: the Eighty-eighth Amendment added it, and the 101st took it out.\n- **Statement 3: correct.** This is \"addition\". Part IXA, on the Municipalities, came in this way by the Seventy-fourth Amendment.",
+  "statements": {
+   "kind": "statements",
+   "polarity": "positive",
+   "lead": "With reference to the power of Parliament under Article 368 to amend the Constitution \"by way of addition, variation or repeal\", consider the following statements:",
+   "ask": "Which one of the following conclusions based on the above statements is correct?",
+   "items": [
+    {
+     "label": "1",
+     "text": "Parliament can repeal the whole Constitution and put a new one in its place, if half of the States ratify this.",
+     "truth": false,
+     "why": "The words are \"any provision of this Constitution\". The Supreme Court has held that the power to amend does not include the power to abrogate the Constitution. The consent of the States does not change this."
+    },
+    {
+     "label": "2",
+     "text": "Parliament can remove a provision that was itself added by an earlier amendment.",
+     "truth": true,
+     "why": "It did so with Article 268A, on service tax: the Eighty-eighth Amendment added it, and the 101st took it out."
+    },
+    {
+     "label": "3",
+     "text": "Parliament can add a new Part on a matter on which the Constitution had no Part of its own.",
+     "truth": true,
+     "why": "This is \"addition\". Part IXA, on the Municipalities, came in this way by the Seventy-fourth Amendment."
+    }
+   ],
+   "source": "ai",
+   "implies": {
+    "a": {
+     "count": 0
+    },
+    "b": {
+     "count": 1
+    },
+    "c": {
+     "2": true,
+     "3": true,
+     "count": 2
+    },
+    "d": {
+     "count": 3
+    }
+   }
+  },
+  "facts": [
+   {
+    "claim": "Parliament may add to, vary or repeal any provision of the Constitution.",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(1)",
+    "quote": "amend by way of addition, variation or repeal any provision of this Constitution"
+   },
+   {
+    "claim": "The power of amendment does not include the power to abrogate the Constitution.",
+    "basis": "Kesavananda Bharati v. State of Kerala (1973), https://www.scobserver.in/wp-content/uploads/2024/03/Suprme-Court-Judgement_-Kesavananda-Bharati-v-State-of-Kerala-1973.pdf, Khanna J., conclusion (vii)"
+   },
+   {
+    "claim": "Article 268A was omitted by the 101st Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Article 268A",
+    "quote": "Service tax levied by Union and collected and appropriated by the Union and the States"
+   },
+   {
+    "claim": "Part IXA was added by the Seventy-fourth Amendment.",
+    "basis": "Constitution of India (legislative.gov.in), Part IXA, footnote",
+    "quote": "Constitution (Seventy-fourth Amendment) Act, 1992"
+   }
+  ]
+ },
+ {
+  "id": "n3-301",
+  "round": 2,
+  "point": "3.5",
+  "plan": "p3-301",
+  "idea": "In the Order of Precedence the Governor within his own State stands before a former President, and the Chief Justice of India before a Cabinet Minister of the Union.",
+  "note": "k3-11",
+  "asOf": "2026-12-26",
+  "stem": "Which one of the following is the right order in the Table of Precedence of India, beginning with the highest place?",
+  "options": {
+   "a": "Former President – Governor within his own State – Chief Justice of India – Cabinet Minister of the Union",
+   "b": "Governor within his own State – Former President – Chief Justice of India – Cabinet Minister of the Union",
+   "c": "Chief Justice of India – Former President – Governor within his own State – Cabinet Minister of the Union",
+   "d": "Governor within his own State – Former President – Cabinet Minister of the Union – Chief Justice of India"
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "Within his own State the **Governor** comes directly after the President, the Vice-President and the Prime Minister. A **former President** follows him. The **Chief Justice of India** comes later, on one place with the Speaker of the Lok Sabha, but still **before** the Cabinet Ministers of the Union.\n\nOption (a) puts the former President before the Governor. Option (c) puts the Chief Justice before both of them. Option (d) puts a Cabinet Minister before the Chief Justice: the Cabinet Ministers of the Union stand one place lower, together with the Chief Ministers within their own States and the former Prime Ministers.\n\nThe table is for State and ceremonial occasions. It gives nobody any power over another office.",
+  "facts": [
+   {
+    "claim": "Governors of States within their respective States are at serial 4, former Presidents at serial 5",
+    "basis": "Table of Precedence, President's Secretariat, No. 33-Pres/79 of 26 July 1979 as amended, https://www.mha.gov.in/files/guidelines_documents/TablePrecedence.pdf, serials 4 and 5"
+   },
+   {
+    "claim": "The Chief Justice of India and the Speaker of the Lok Sabha are together at serial 6",
+    "basis": "Table of Precedence, President's Secretariat, No. 33-Pres/79 of 26 July 1979 as amended, https://www.mha.gov.in/files/guidelines_documents/TablePrecedence.pdf, serial 6"
+   },
+   {
+    "claim": "Cabinet Ministers of the Union, Chief Ministers within their respective States and former Prime Ministers are at serial 7",
+    "basis": "Table of Precedence, President's Secretariat, No. 33-Pres/79 of 26 July 1979 as amended, https://www.mha.gov.in/files/guidelines_documents/TablePrecedence.pdf, serial 7"
+   },
+   {
+    "claim": "The order is meant for State and ceremonial occasions",
+    "basis": "Table of Precedence, President's Secretariat, No. 33-Pres/79 of 26 July 1979 as amended, https://www.mha.gov.in/files/guidelines_documents/TablePrecedence.pdf, note 1"
+   }
+  ]
+ },
+ {
+  "id": "n3-901",
+  "round": 2,
+  "point": "3.3",
+  "plan": "p3-901",
+  "idea": "A High Court too can test an amendment of the Constitution and declare it void, for example because the States did not ratify it; the Union can then go to the Supreme Court. No Article keeps amendments for the Supreme Court alone.",
+  "note": null,
+  "stem": "An Amendment of the Constitution of India makes a change for which Article 368 also requires the ratification of the States. It is brought into force without this ratification. A citizen asks a High Court to declare the Amendment void for this reason. Which one of the following is correct?",
+  "options": {
+   "a": "The High Court has to dismiss the case, because only the Supreme Court can declare an amendment void.",
+   "b": "The High Court can declare the Amendment void, and the Union can appeal to the Supreme Court.",
+   "c": "The High Court has to send the question to the Supreme Court and wait for its answer.",
+   "d": "The High Court can declare Acts of Parliament void, but Article 368 keeps an amendment away from every court."
+  },
+  "answer": "b",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "No Article keeps the review of **amendments** for the Supreme Court alone. A High Court can test an amendment under its own writ power (Article 226). The Union can then go to the Supreme Court, with a certificate of the High Court or by special leave.\n\nThis has happened. In 2013 the Gujarat High Court declared **Part IXB**, on co-operative societies, void, because the States had not ratified it. The Union appealed. In 2021 the Supreme Court agreed with the High Court about the societies within one State. For multi-State societies it kept Part IXB in force.\n\n- (a) and (c): the case of 2013 shows the opposite. The High Court decided the question itself.\n- (d) comes from clause (4) of Article 368, which is still printed. The Supreme Court declared it invalid in 1980 (Minerva Mills).",
+  "facts": [
+   {
+    "claim": "The Gujarat High Court declared by its judgment of 22 April 2013 that the amendment inserting Part IXB is ultra vires for want of ratification under the proviso to Article 368(2)",
+    "basis": "Union of India v. Rajendra N. Shah (20 July 2021), https://api.sci.gov.in/supremecourt/2013/21321/21321_2013_32_1501_28728_Judgement_20-Jul-2021.pdf, paragraph 2"
+   },
+   {
+    "claim": "The judgment of the High Court is upheld except that Part IXB is operative for multi-State co-operative societies",
+    "basis": "Union of India v. Rajendra N. Shah (20 July 2021), https://api.sci.gov.in/supremecourt/2013/21321/21321_2013_32_1501_28728_Judgement_20-Jul-2021.pdf, paragraph 80"
+   },
+   {
+    "claim": "High Courts can issue writs for the enforcement of rights and for any other purpose",
+    "basis": "Constitution of India (legislative.gov.in), Article 226(1)",
+    "quote": "conferred by Part III and for any other purpose"
+   },
+   {
+    "claim": "Appeal from a High Court to the Supreme Court on the interpretation of the Constitution, with a certificate",
+    "basis": "Constitution of India (legislative.gov.in), Article 132(1)",
+    "quote": "as to the interpretation of this Constitution"
+   },
+   {
+    "claim": "Special leave to appeal",
+    "basis": "Constitution of India (legislative.gov.in), Article 136(1)",
+    "quote": "grant special leave to appeal from any judgment"
+   },
+   {
+    "claim": "Some amendments also need ratification by the Legislatures of not less than one-half of the States",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2), proviso",
+    "quote": "shall also require to be ratified by the Legislatures"
+   },
+   {
+    "claim": "Clause (4) is still printed; the section that inserted it was declared invalid in Minerva Mills",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(4) and footnote",
+    "quote": "shall be called in question in any court on any ground"
+   }
+  ]
+ },
+ {
+  "id": "n3-902",
+  "round": 2,
+  "point": "3.3",
+  "plan": "p3-902",
+  "idea": "When an amendment that replaced the words of an Article is struck down, no gap is left: the older words are in force again, as the collegium system was in 2015 and the older Article 31C after 1980.",
+  "note": null,
+  "stem": "An Article of the Constitution of India lays down how the members of a certain body are chosen. Parliament wants another method in its place. An Amendment, passed by both Houses and ratified by the States, replaces the words of the Article by new words. Later the Supreme Court declares the Amendment void and gives no other direction. How are the members to be chosen until Parliament acts again, going by what the Supreme Court has held in such cases?",
+  "options": {
+   "a": "They cannot be chosen at all, because the older words are repealed and the new words are void.",
+   "b": "By the new method, because its words stay in the text of the Constitution until Parliament removes them.",
+   "c": "By a method which the President lays down by order, because the Article has no valid words left.",
+   "d": "By the older method, because the older words are in force again."
+  },
+  "answer": "d",
+  "answerStatus": "ai-checked",
+  "format": "direct",
+  "explanation": "An amendment that **replaces** words takes one step: the older words go because new ones come. If the amendment is void, both effects fall, and the older words are in force again without a new amendment.\n\nThe 99th Amendment had set up a new Commission to recommend the Judges. When it fell in **2015**, the Supreme Court declared that the earlier system, the collegium, was operative. In *Property Owners Association v. State of Maharashtra* (2024) it held the same for Article 31C, in which the 42nd Amendment had replaced some words: the older text continues in force, as far as it was upheld in 1973.\n\n- (a) would keep the repeal without the new rule, which Parliament did not want. It can be different if Parliament would clearly have repealed the older words in any case.\n- (b): words that are still printed have no force once the Court has declared them void.\n- (c): only a Bill in Parliament can start an amendment (Article 368).",
+  "facts": [
+   {
+    "claim": "Order of 2015: the system of appointment of Judges as existing prior to the 99th Amendment, called the collegium system, is declared to be operative",
+    "basis": "Supreme Court Advocates-on-Record Association v. Union of India (16 October 2015), https://indiankanoon.org/doc/66970168/, order of the Court, point 4"
+   },
+   {
+    "claim": "Where an amendment substituting certain text with other text is invalidated, the unamended text continues in force, because the intent to repeal and to enact is composite",
+    "basis": "Property Owners Association v. State of Maharashtra, 2024 INSC 835 (5 November 2024), https://www.scobserver.in/wp-content/uploads/2024/11/DY-Chandrachud-majority-Judgement-Property-Owners-Association-Private-Property-Material-Resource-of-community-nine-judge-1-193.pdf, paragraphs 65, 66 and 69; paragraph 72 for amendments of the Constitution"
+   },
+   {
+    "claim": "It can be different where there is clear evidence that the legislature would have repealed the text independently of the new text",
+    "basis": "Property Owners Association v. State of Maharashtra, 2024 INSC 835 (5 November 2024), https://www.scobserver.in/wp-content/uploads/2024/11/DY-Chandrachud-majority-Judgement-Property-Owners-Association-Private-Property-Material-Resource-of-community-nine-judge-1-193.pdf, paragraph 66"
+   },
+   {
+    "claim": "The unamended Article 31C continues in force after section 4 of the 42nd Amendment was struck down in Minerva Mills; its first half had been upheld in Kesavananda Bharati",
+    "basis": "Property Owners Association v. State of Maharashtra, 2024 INSC 835 (5 November 2024), https://www.scobserver.in/wp-content/uploads/2024/11/DY-Chandrachud-majority-Judgement-Property-Owners-Association-Private-Property-Material-Resource-of-community-nine-judge-1-193.pdf, paragraphs 69 to 72"
+   },
+   {
+    "claim": "An amendment may be initiated only by a Bill in Parliament",
+    "basis": "Constitution of India (legislative.gov.in), Article 368(2)",
+    "quote": "may be initiated only by the introduction of a Bill"
+   }
+  ]
+ }
+]

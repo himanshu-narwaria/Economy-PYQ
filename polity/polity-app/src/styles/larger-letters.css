@@ -1,0 +1,62 @@
+/* For readers who set larger letters in the browser. Widths and heights are in em here: in a media query 1em is that
+   letter size, so "19.5em wide" is any phone at 120% or more, and no phone of 320 px or wider at 100%. */
+
+/* Sure, Fairly sure, Guess: side by side only while each word fits, otherwise one above the other */
+@media (max-width: 19.5em) {
+  .commit-buttons {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.5rem), 1fr));
+  }
+  /* long buttons take two lines instead of leaving the screen */
+  .btn,
+  .commit-buttons .btn,
+  .options-badge,
+  .chip {
+    max-width: 100%;
+    white-space: normal;
+  }
+  /* a word longer than the line ("recommendations") breaks instead of making the page wider than the screen */
+  main {
+    overflow-wrap: anywhere;
+  }
+  .commit-idle,
+  .result-bar .row {
+    flex-wrap: wrap;
+  }
+  .drill-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* the bar over a question: its buttons in one row, the name of the set in full below */
+  .session-bar {
+    position: static;
+    flex-wrap: wrap;
+  }
+  .session-title {
+    order: 1;
+    flex-basis: 100%;
+  }
+  .session-title .truncate {
+    white-space: normal;
+  }
+  .pager,
+  .page-tabs {
+    flex-wrap: wrap;
+  }
+  /* the five tabs at the bottom grow only as far as all of them stay on the screen */
+  .nav .nav-tab,
+  .goal-label {
+    font-size: min(var(--fs-xs), 4.4vw);
+  }
+  .nav-top .brand {
+    font-size: min(var(--fs-md), 6vw);
+  }
+  .nav .badge {
+    font-size: min(0.75rem, 3.6vw);
+  }
+}
+/* a bar that stays in sight must leave the question in sight too */
+@media (max-width: 30em) and (max-height: 34em) {
+  .commit,
+  .pager.is-sticky {
+    position: static;
+  }
+}
