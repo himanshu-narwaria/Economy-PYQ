@@ -48,7 +48,8 @@ async function visit(name, home, options, colorScheme) {
   const page = await context.newPage()
   const wrong = []
   page.on('pageerror', (e) => wrong.push(e.message))
-  page.on('requestfailed', (r) => wrong.push('not loaded: ' + r.url()))
+  // "aborted" only means that the next page was opened before this one had finished
+  page.on('requestfailed', (r) => r.failure()?.errorText !== 'net::ERR_ABORTED' && wrong.push(`${r.failure()?.errorText} ${r.url()}`))
   page.on('response', (r) => r.status() >= 400 && wrong.push(r.status() + ' ' + r.url()))
   const shot = (what) => shots && page.screenshot({ path: path.join(shots, `${name}-${what}.png`) })
   const fits = async (what) => check(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${name}: ${what} fits the screen`)
